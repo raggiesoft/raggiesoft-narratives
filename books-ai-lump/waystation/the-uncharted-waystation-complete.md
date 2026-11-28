@@ -946,11 +946,11 @@ With a Chesapeake sheriff's deputy standing civil standby outside Pinecrest Cour
 
 *[← Return to the Story Crossroads](#crossroads-norfolk-bay-four-boarding-2001)*
 
-# Pathfinder Westbound Route: From Norfolk to Missed Shift One
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
 
-## Chapter 1A: Ninety-Six Hours Westbound and Missed Shift Number One
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
 
-### Part 1: Sweet Voice at Gate Four, Dropped Mask in Richmond, and Crossing Bristol
+### Part 1: Sweet Voice at Gate Four and Across the Tunnel to Hampton
 
 **Date:** 2001-08-21 at 09:57 America/New_York
 
@@ -982,55 +982,565 @@ Halfway back on the right side in Row Seven, Tammy slid into the window seat, pa
 
 Tammy reached down and squeezed my hand once with that soft Week-One half-smile. "Interstate Sixty-Four's flat as a pancake all the way to Richmond, baby, and I didn't want cold metal bumping your shins while you rest your wrists. Just lean back with me—we'll be at the Richmond phones before lunch."
 
-Two minutes later, air brakes hissed, reverse gears whined, and the nineteen-sixty-one Norfolk terminal slid out of sight behind a chain-link fence while Tammy rested her head lightly against my shoulder—holding that gentle mask steady until Tidewater was safely behind us.
+***
+
+#### 10:24 AM — West Pembroke Avenue and One Familiar Bus Across the Island
+
+Twenty-five minutes after reversing out of the Monticello Avenue bays—rolling north past the gray cranes of Naval Station Norfolk, across the sunlit Causeway trestles over Willoughby Spit, and down between the gleaming white ceramic tiles of the Hampton Roads Bridge-Tunnel beneath sixty feet of Chesapeake Bay channel water—our driver downshifted off Interstate 64 onto Settlers Landing Road for his first Peninsula pickup.
+
+<pa>Hampton—brief passenger stop at Hampton Transit Center on West Pembroke Avenue. Keep your seat checks handy if you're riding through to Newport News, Williamsburg, and Richmond.</pa>
+
+Even after barely half an hour upright on the rigid, unpadded commercial bus vinyl without my contoured foam wheelchair cushion underneath me, a dull ache had already begun settling across the base of my spine where the narrow aisle armrest kept me wedged too tight to push up on my palms and relieve my weight.
+
+Out beyond Tammy's shoulder as our silver-and-navy cruiser swung alongside the brick canopy at two West Pembroke Avenue in downtown Hampton, something bright and unmistakable sat idling in the sawtooth municipal bus bay right across the concrete island.
+
+Wearing classic horizontal navy-and-teal Tidewater stripes with a crisp white Coastal Virginia Transit Authority decal pasted beside its front stairwell lift door, a high-floor forty-foot Beacon V transit coach waited with its amber destination sign glowing clear in the morning sun:
+
+<led>61 | DOWNTOWN NORFOLK</led>
+
+Right inside the back pocket of my jeans sat my wallet—and tucked inside the plastic window sat my active thirty-day CVTA magnetic pass, paid up through the first week of September. Under the brick transit shelter twenty yards behind that waiting Route 61 bus hung two stainless-steel public payphones. One quiet word to our Pathfinder driver while he loaded three Hampton passengers' suitcases at the open luggage bay would put my manual wheelchair right back under me on West Pembroke Avenue; either Grandpa Walter could drive across the tunnel to get me, or my thirty-day pass would carry me straight back under the water on Route 61 to Route 20 and Route 15 without spending a single dime, putting me home on Eden Way North before noon with zero shifts missed at Store Four-Twenty-One.
+
+Beside the window, Tammy noticed my gaze lingering on that CVTA bus sign and gently laced her fingers over my wrist, still keeping every note of her soft morning voice intact.
+
+"Don't get cold feet on me just 'cause your seat's a little stiff, baby," Tammy murmured warmly as the driver latched the Hampton luggage door below us and stepped back up to check his mirror. "Once we hit Richmond in seventy minutes, we'll call your grandpa and your store right on schedule."
 
 ***
 
-#### 10:55 PM — When the Mask Dropped in Richmond, Marion's Crowd, and Losing Virginia
+#### Story Crossroads — Across the Bridge-Tunnel in Hampton: Catch CVTA Route 61 Home or Stay Aboard? {#crossroads-hampton-transit-center-2001}
 
-Two hours up Interstate 64 inside the noisy, crowded Richmond Pathfinder transfer concourse, the Week-One voice died as if it had never existed.
+*Twenty-five minutes out of Norfolk, rigid bus vinyl is already aching beneath Nolan's tailbone—and right across the sawtooth brick island at Hampton Transit Center idles a familiar high-floor CVTA Route 61 bus heading straight back across the Hampton Roads Bridge-Tunnel into Norfolk on the thirty-day pass in Nolan's wallet, twenty yards from working payphones.*
 
-The instant we stepped off the Norfolk coach—a hundred highway miles away from Chesapeake, with my folded manual wheelchair already transferred by baggage handlers behind the locked steel belly door of our connecting westbound Charlottesville and Roanoke cruiser under the white claim tag stapled inside Tammy's ticket folder—I reached into my jeans pocket for three quarters and crutched straight toward a bank of chrome wall payphones beside the vending machines, eager to call Ray Halstead or Mallory Walsh at the Emerald Creek Blue Tech well ahead of tomorrow's four-to-eight Wednesday shift and let Grandpa Walter and Gwen know where I was.
+*Select a Story Path below to jump directly to your chosen continuation:*
 
-Ten feet short of the receivers, Tammy stepped squarely across my rubber crutch tips—every trace of morning sweetness gone cold and hard behind her dark eyes.
+1. [**Get Off at West Pembroke Avenue & Ride CVTA Route 61 Home**](#crossroads-path-hampton-cvta-escape) — Have the Pathfinder driver pull your wheelchair out of the bay right in Hampton, call Grandpa Walter and Gwen from the brick shelter payphone, and ride CVTA Routes 61, 20, and 15 straight home on your monthly pass with zero shifts missed.
+2. [**Believe Tammy's Richmond Promise & Stay on the Coach**](#crossroads-path-continue-past-hampton) — Take Tammy's gentle reassurance at face value—letting the Hampton luggage door latch shut and continuing northwest up the Virginia Peninsula toward Newport News.
 
-"Put those quarters away right now and get in the Gate Two line, Nolan," Tammy snapped loud enough to make my stomach drop straight through my shoes.
+***
 
-"Wait—Tammy, you promised in Norfolk I could call Mr. Halstead and Grandpa here in Richmond!" I protested in stunned confusion. "And what about asking the desk for a wheelchair lift—"
+# Story Path: Get Off at West Pembroke Avenue & Ride CVTA Route 61 Home {#crossroads-path-hampton-cvta-escape}
 
-"Nobody's waiting six hours in Richmond for some special bus, and you aren't calling your nosy sister or your nerd store so they can talk you into quitting on me!" Tammy hissed, tapping the white baggage-claim stub inside her purse. "That Charlottesville bus pulls out in four minutes with your wheelchair locked underneath it. Touch that payphone, and I swear to God I'll get on Gate Two without you and let you figure out how to hop back to Chesapeake with no chair and seventy-five cents!"
+*Have the Pathfinder driver pull your wheelchair out of the bay right in Hampton, call Grandpa Walter and Gwen from the brick shelter payphone, and ride CVTA Routes 61, 20, and 15 straight home on your monthly pass with zero shifts missed.*
 
-Paralyzed by the sudden whiplash from two hours of velvet kindness back into pure, unveiled threats—stranded a hundred miles from home on aching wrists with zero debit card and my wheelchair already locked under a departing bus—I froze long enough for Tammy to grab my olive sleeve and march me straight up the four steep steps of the second coach.
+*[← Return to the Story Crossroads](#crossroads-hampton-transit-center-2001)*
 
-By the time our westbound cruiser rumbled down dark Interstate 81 past Roanoke and Wytheville into the steep, mist-hung valleys of Southwest Virginia ten hours later, the rigid, unpadded commercial bus seat had already begun grinding like concrete beneath my tailbone and hips. Once again inside the second coach, Tammy had shoved my two loose steel wheelchair legrests right back up onto the shallow overhead parcel lip directly over her seat. Through Charlottesville's afternoon glare, a ten-minute diesel-and-vending rest stop in Staunton, and fading purple dusk outside the Roanoke terminal, she kept her foam headphones clamped over her ears, doling out one warm vending-machine soda and a single pack of cheese crackers while refusing to answer a single plain question about whose couch we were supposedly sleeping on in Seattle or how we were ever getting back to Virginia.
+# Hampton Escape: CVTA Route 61 Across the Tunnel Home
 
-At five minutes to eleven that night, orange sodium floodlights pierced the mountain fog as our driver downshifted off the interstate into Marion, Virginia.
+## Chapter 1B: West Pembroke Avenue and Three CVTA Buses Home
 
-Even near midnight, the small brick Marion stop was packed wall-to-wall under the canopy—because Pathfinder serviced Marion specifically as the primary regional loading and unloading point for the sprawling Federal Trade Corps residential vocational campus up the valley. Nearly two dozen exhausted eighteen- and nineteen-year-old trainees wearing creased khaki work shirts and hauling government-issue olive canvas sea bags filed off and on down the narrow center aisle, jostling past my silver crutch cuffs in a loud wave of teenage chatter, fried-potato grease, and damp mountain air until every single empty pair of vinyl seats on the coach filled solid.
+### West Pembroke Avenue, Elevate-U Lift 6102, and Home Before Noon
 
-Forty-five minutes farther down the dark valley, neon motel signs and a weathered brick depot slid up beside the right-hand curb: Bristol.
+**Date:** 2001-08-21 at 10:26 America/New_York
 
-Looking out past Tammy's sleeping shoulder at the painted municipal sign hanging under the terminal eaves, a cold, hollow weight dropped straight through the floor of my stomach. The Pathfinder station sat precisely on the Virginia side of the state line; the street asphalt twenty yards past the exit apron was already Tennessee.
+#### 10:26 AM — Two West Pembroke Avenue and One Active Thirty-Day Pass
 
-For twenty-three years—through our parents' one-story house when we were little, moving in full-time with Grandpa Walter near Emerald Creek Mall, Gwen's childhood leg surgeries, every quiet Sunday afternoon checking Gwen's straight-A binders, and nearly two spotless years of clocking into Store Four-Twenty-One on time—my whole life had lived inside Virginia. Back home right now in Chesapeake, seventy-nine-year-old Grandpa Walter was asleep with his weakened heart expecting me to call on Sunday, Gwen was sharpening pencils for her junior year at Emerald Creek High without knowing Tammy had tricked me onto a coast-to-coast bus, and seventeen hours from now my name sat printed in black ink on Mallory Walsh's Wednesday evening Computers schedule.
+Twenty-five minutes of sitting wedged upright on hard commercial vinyl without my wheelchair cushion had already told my spine a literal truth no sweet voice could talk away: if half an hour across one bridge-tunnel hurt this much, ninety-six hours across nine states was going to break my body in half.
 
-When the driver pulled out of the Bristol bay, turned across the state line into Tennessee, and accelerated west into the dark, I pressed my forehead silently against the cold aisle headrest and felt the last thread of home snap behind us.
+And sitting thirty feet outside that tinted window at two West Pembroke Avenue—idling right across the brick sawtooth bus island of the Hampton Transit Center—waited a familiar white forty-foot Beacon V transit bus wearing horizontal navy-and-teal Tidewater stripes, a white Coastal Virginia Transit Authority decal beside the front door, and <led>61 | DOWNTOWN NORFOLK</led> glowing warm amber above the windshield.
 
-### Part 2: Breaking Point in Nashville and Falling Steel Outside St. Louis
+"Actually, Tammy, I'm getting off right here in Hampton," I said plainly, unbuckling my seatbelt and clicking both matte-silver single-tube Lofstrand forearm crutches around my forearms before the driver could release the air brake.
+
+Tammy's soft morning smile vanished in half a blink. "Excuse me?! Sit back down, Nolan—we paid ninety-nine dollars apiece for Seattle!"
+
+"Keep your ticket, Tammy—my back hurts already without a lift coach, and the sixty-one bus goes straight back across the tunnel on my monthly pass," I answered evenly, standing up into the center aisle and reaching overhead to lift both of my loose chromed-steel wheelchair legrests carefully off the shallow parcel shelf before calling forward to the driver. "Sir! Hold the door, please—I need my manual wheelchair and olive duffel out of the bay right here in Hampton!"
+
+Stepping down onto the sunny West Pembroke Avenue concrete while two Hampton transit supervisors watched calmly from the brick shelter canopy, our Pathfinder driver popped the luggage latch back open and lifted my black manual wheelchair—along with my pinched foam seat cushion—straight out onto the pavement. Tammy followed two steps down the stairwell, face turning blotchy crimson as she realized forty people on the coach and two municipal supervisors on the island were looking straight at her.
+
+"Get off here and don't ever call my trailer again, Nolan—I'm not wasting two hundred dollars cash!" Tammy hissed from the bottom aluminum step.
+
+"I'm not calling again, Tammy—we're broken up for good," I told her clearly, snapping both steel footrests onto my front hanger pins, strapping my silver crutches upright into the rear backrest tubes, and settling onto my own contoured foam cushion with a long, dizzying exhale of relief. Glaring daggers for two seconds under the transit supervisors' steady eyes, Tammy spun around on her chunky platform sneakers and marched back up into Row Seven alone as the Pathfinder doors hissed shut and rolled away toward Newport News.
+
+Rolling twenty yards under the brick Hampton Transit Center canopy first, I dropped a quarter into the lowered stainless-steel payphone and dialed Grandpa Walter's kitchen line off Eden Way North—hearing seventeen-year-old Gwen gasp with relief on the second ring when I told her Tammy had tried talking me onto a bus to Seattle, I had hopped off right across the water in Hampton, and I was catching the sixty-one home right now.
+
+Three minutes later, rolling up to the yellow curb strip beside that waiting high-floor Beacon V transit coach, the friendly CVTA operator flipped his stairwell toggle switch: the three front steps flattened smoothly into a horizontal steel Elevate-U hydraulic elevator platform, lowered three feet down to the West Pembroke bricks with its yellow safety lip raised, lifted my manual wheelchair straight up to the cabin floor where four-point straps clicked tight, and stowed cleanly back into steps.
+
+"6102 to Dispatch," the operator called into his coiled radio handset as we pulled out toward Interstate 64 East.
+
+*"Dispatch, go ahead 6102."*
+
+"Dispatch, I've picked up one 10-16 at Hampton Transit Center."
+
+*"10-4."*
+
+Swiping my thirty-day CVTA pass without spending a cent beyond my quarter phone call, I rode smoothly back beneath the white-tiled Hampton Roads Bridge-Tunnel to Monticello Avenue in Downtown Norfolk, rolled onto outbound Route 20 out Virginia Beach Boulevard—where my veteran Route 20 driver called ahead across the open analog channel approaching Military Highway so outbound Route 15 held at Glenrock Mall—and stepped off short of the grassy Mall Ring Road bus-stop island at Emerald Creek Mall just after twelve-fifteen. That same afternoon, Danny from Blue Tech's warehouse and a Chesapeake sheriff's deputy cleared every piece of my furniture out of Pinecrest Court into Grandpa's garage, I filed my ninety-day written lot non-renewal notice so my name would clear Mr. Pruitt's lease automatically on November thirtieth, and Gwen hugged me tight on Grandpa Walter's porch without a single shift missed on my spotless Store Four-Twenty-One record.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-hampton-transit-center-2001)*
+
+# Story Path: Believe Tammy's Richmond Promise & Stay on the Coach {#crossroads-path-continue-past-hampton}
+
+*Take Tammy's gentle reassurance at face value—letting the Hampton luggage door latch shut and continuing northwest up the Virginia Peninsula toward Newport News.*
+
+*[← Return to the Story Crossroads](#crossroads-hampton-transit-center-2001)*
+
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
+
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
+
+### Part 2: Boarded Drive-Thru Lanes on Route 60 at Newport News
+
+**Date:** 2001-08-21 at 10:58 America/New_York
+
+#### 10:58 AM — A Former Burger Stand Called Fort Eustis
+
+Thirty minutes farther up the Peninsula, instead of staying out on eight-lane Interstate 64 past the Denbigh interchange, our driver eased down the exit ramp toward upper Newport News and turned onto four-lane US Highway 60—Warwick Boulevard—where strip plazas, auto muffler shops, and sun-faded brick apartments lined the busy corridor south of the Army post gates.
+
+<pa>Fort Eustis—Newport News stop on Warwick Boulevard! Five-minute agency stop only—stay right near the coach if you're continuing to Williamsburg and Richmond.</pa>
+
+Looking out through the tinted glass as air brakes hissed beside the curb cut, my literal brain blinked twice at the tiny building Pathfinder used for all of Newport News.
+
+Printed across our red-and-white ticket carbon, the stop read *FT. EUSTIS*, yet we weren't on a military base and we weren't at a real bus terminal. Parked in the middle of an asphalt commercial lot right off Route 60 sat a narrow, wedge-roofed cinderblock building that had clearly started life in the early nineteen-nineties as a budget double-drive-thru burger stand—complete with faded red metal eaves, twin concrete drive-thru islands now blocked off by yellow steel bollards, and plywood panels bolted over one of the old pass-through windows while a hand-lettered *PATHFINDER TICKETS & PARCELS* placard hung crookedly inside the glass walk-up vestibule.
+
+"Ugh, the air-conditioning on this bus is making my throat dry," Tammy sighed, unbuckling her purse and standing up out of Row Seven the second the front stairwell door folded open. Still keeping her tone light enough not to set off my alarms—though noticeably brisker than in Norfolk—she tapped my knee once. "Keep our seats saved for two minutes while I run inside that little counter and grab a cold bottle of root beer before the soldiers get in line."
+
+Sliding past my tucked silver forearm crutches, Tammy trotted down the four aluminum steps and pushed through the glass door of the converted Quick-N-Hot burger stand behind two young privates hauling olive canvas duffels.
+
+Left alone in Row Seven for the first time since boarding in Norfolk, every practical map circuit in my head woke up at once.
+
+Forty feet away at the edge of the Route 60 sidewalk stood a blue-and-white Coastal Virginia Transit Authority bus-stop sign serving Warwick Boulevard—where southbound Route 116 and Route 107 ran straight down the Peninsula to Newport News Transit Center to meet Expressways Route 61 across the bridge-tunnel into Norfolk. Bolted directly onto the painted cinderblock corner of the converted drive-thru twenty-five feet from our open coach doorway hung an outdoor chrome payphone with nobody waiting near it, and down beside the open underbelly bay stood our gray-shirted Pathfinder driver tossing two duffel bags inside right next to my folded black manual wheelchair.
+
+Tammy was indoors behind reflective glass waiting at a slow counter register. My CVTA thirty-day pass sat in my wallet, four silver quarters sat warm in my jeans pocket, and stepping down those four aluminum steps onto Warwick Boulevard right now meant getting home to Grandpa Walter and Gwen before supper without missing a single shift at Blue Tech.
+
+***
+
+#### Story Crossroads — Outside the Converted Route 60 Burger Stand: Catch CVTA South or Wait for Tammy? {#crossroads-newport-news-ft-eustis-2001}
+
+*Parked on Warwick Boulevard (US-60) outside Pathfinder's cramped Ft. Eustis / Newport News agency stop—a converted former Quick-N-Hot double-drive-thru burger stand—Tammy steps inside alone to buy a soda. Forty feet away stand a southbound CVTA Route 116 stop sign and an open corner payphone.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Step Off on Route 60 & Ride CVTA 116, 107, and 61 Home**](#crossroads-path-newport-news-ft-eustis-escape) — Reclaim your wheelchair on Warwick Boulevard while Tammy is inside, call Grandpa Walter from the corner payphone, and ride CVTA down the Peninsula and across the harbor home before mid-afternoon with zero shifts missed.
+2. [**Stay in Row Seven Until Tammy Returns & Roll Toward Williamsburg**](#crossroads-path-continue-past-newport-news) — Keep your seat saved while Tammy comes back out with her bottle of root beer and the coach turns back toward Interstate 64 for Williamsburg.
+
+***
+
+# Story Path: Step Off on Route 60 & Ride CVTA 116, 107, and 61 Home {#crossroads-path-newport-news-ft-eustis-escape}
+
+*Reclaim your wheelchair on Warwick Boulevard while Tammy is inside, call Grandpa Walter from the corner payphone, and ride CVTA down the Peninsula and across the harbor home before mid-afternoon with zero shifts missed.*
+
+*[← Return to the Story Crossroads](#crossroads-newport-news-ft-eustis-2001)*
+
+# Newport News Escape: From Route 60's Burger Stand to CVTA Home
+
+## Chapter 1B: Stepping Off at the Converted Drive-Thru on Warwick Boulevard
+
+### Stepping Off at the Route 60 Burger Stand and Riding 116 South
+
+**Date:** 2001-08-21 at 11:00 America/New_York
+
+#### 11:00 AM — Out the Stairwell While Tammy Waits for Root Beer
+
+Having sixty unguarded seconds to think in Row Seven while Tammy stood behind the reflective glass of a converted Quick-N-Hot double-drive-thru burger stand on Warwick Boulevard cleared the fog clean out of my head.
+
+Nobody who actually planned a real life for two people bought walk-up ninety-nine-dollar bus tickets without reserving a wheelchair lift, shoved bare steel footrests onto a sloped coat rack, and marched inside a tiny agency stop labeled *FT. EUSTIS* without even asking if I wanted a sip of water. And forty feet away along four-lane US Highway 60 stood a blue-and-white Coastal Virginia Transit Authority sign that connected straight back to Grandpa Walter's house on the thirty-day pass sitting in my wallet.
+
+I didn't wait for Tammy to come back out with her soda.
+
+Lifting both of my chromed-steel wheelchair legrests carefully down off the overhead parcel shelf first and tucking them under one arm while bracing my forearms into my matte-silver single-tube Lofstrand crutches, I eased down the four steep aluminum stairwell steps onto the hot Newport News asphalt right beside the open underbelly bay.
+
+"Excuse me, sir," I told the gray-shirted Pathfinder driver plainly as he finished loading the two Army privates' olive duffels. "I'm getting off right here in Newport News—that black manual wheelchair and the olive canvas duffel next to it are mine."
+
+"Change of plans, buddy?" the driver asked, pulling my folded wheelchair and battered duffel straight out onto the level lot beside the yellow steel bollards blocking the old burger drive-thru lane. "Better unfold it quick before I latch up for Williamsburg."
+
+I had just clicked both swing-away footrests onto their hanger pins, strapped my silver crutches upright into the vertical backrest tubes, and locked my rear brakes beside the outdoor corner payphone when the glass door of the converted burger stand swung open and Tammy froze dead on the walkway holding one cold bottle of root beer.
+
+"Nolan?! Why the hell is your chair out on the pavement?!" Tammy barked—her sweet morning voice evaporating on the spot as she stomped across the old drive-thru lane. "Get back on that bus right now!"
+
+"No, Tammy—I'm staying right here on Warwick Boulevard and catching CVTA home," I answered steadily, keeping both hands calm on my locked push-rims right as the two young Fort Eustis privates paused deliberately four feet from my shoulder to make sure she didn't touch my chair. "You didn't reserve a wheelchair lift, my spine already hurts, and I'm not missing work tomorrow. Go to Seattle if you want—we're breaking up for good."
+
+"Last call for Williamsburg and Richmond!" the Pathfinder driver called from the top step, glancing pointedly at his watch.
+
+Staring from my locked wheels to the two watching soldiers and two hundred dollars of non-refundable ticket paper burning a hole in her purse, Tammy spat a bitter curse under her breath, spun on her platform heels, and climbed furiously back onto the departing Williamsburg coach alone.
+
+Exhaling a breath that felt ten pounds lighter, I dropped a quarter into the cinderblock corner payphone, called Grandpa Walter and Gwen off Eden Way North to tell them I was safe on the Peninsula and heading home by bus, and rolled forty feet out to the Warwick Boulevard curb just as a southbound high-floor CVTA coach signed for Route 116 pulled up and lowered its Elevate-U stairwell lift.
+
+"11602 to Dispatch," the driver radioed as my thirty-day pass beeped green in the farebox. *"Picked up one 10-16 on Warwick Boulevard."*
+
+Stringing the Peninsula spine smoothly together from memory—Route 116 south down Route 60 to Warwick and Denbigh, Route 107 down into Newport News Transit Center, Expressways Route 61 beneath the Hampton Roads Bridge-Tunnel into Downtown Norfolk, outbound Route 20 to Glenrock Mall, and southbound Route 15 to Emerald Creek Mall—I rolled up Grandpa Walter's maple-shaded driveway before mid-afternoon, cleared my furniture out of Pinecrest Court with Danny from Blue Tech's warehouse and a Chesapeake deputy before supper, filed my ninety-day written lease non-renewal notice, and kept every single shift of my spotless Blue Tech career intact.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-newport-news-ft-eustis-2001)*
+
+# Story Path: Stay in Row Seven Until Tammy Returns & Roll Toward Williamsburg {#crossroads-path-continue-past-newport-news}
+
+*Keep your seat saved while Tammy comes back out with her bottle of root beer and the coach turns back toward Interstate 64 for Williamsburg.*
+
+*[← Return to the Story Crossroads](#crossroads-newport-news-ft-eustis-2001)*
+
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
+
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
+
+### Part 3: Colonial Brick and the Last Transit Link at Williamsburg
+
+**Date:** 2001-08-21 at 11:35 America/New_York
+
+#### 11:35 AM — Red Brick on North Boundary Street and Colonial Blue Across the Loop
+
+Tall loblolly pines and colonial brick walls replaced strip-mall asphalt half an hour later as our cruiser exited Interstate 64 onto Capitol Landing Road and swung smoothly around the curved red-brick bus loop of the Williamsburg Transportation Center on North Boundary Street.
+
+<pa>Williamsburg station—five-minute passenger stop at the train depot! Next stop after Williamsburg is Richmond terminal—all local Peninsula transit connections step off here.</pa>
+
+Sitting wedged upright in Row Seven while Tammy sipped the last of her root beer beside the window—having brushed off my quiet question back in Newport News about why she hadn't bought two sodas with a quick *oh, my bad, baby, we'll grab lunch in Richmond*—my lower back gave its first sharp, unmistakable twinge against the flat vinyl seam. Ninety-eight minutes without my contoured foam wheelchair cushion had already pressed my sitting bones sore against hard commercial upholstery, and we hadn't even cleared Tidewater yet.
+
+Through the tall coach window on the far side of the brick island, a white-and-colonial-blue transit bus wearing the emblem of the Colonial Triangle Transit Authority pulled smoothly up to the local curb stop, its amber front destination sign illuminating in clean block letters:
+
+<led>GREY LINE | NEWPORT NEWS / LEE HALL</led>
+
+Even though Gwen and I lived down on the Southside, anyone who memorized regional bus maps the way I did knew exactly how that puzzle piece fit together. Colonial Triangle's Grey Line ran southeast straight down Route 60—Pocahontas Trail—to Elmhurst Street beside the Lee Hall shopping center at the Newport News city line, where riders stepped directly onto CVTA Route 116 to connect down Warwick Boulevard and across the harbor into Norfolk and Chesapeake.
+
+More importantly, my literal geography brain knew what lay west of the North Boundary Street brick depot: forty-five miles of rural New Kent and Henrico pine forest with zero public transit lines bridging the gap.
+
+Williamsburg was the final city on the map where seventy-five cents of pocket change and my thirty-day CVTA pass could carry me home under my own power—or where stepping inside the historic brick ARTS train and bus waiting room to use the wall payphones kept me less than an hour's drive up Interstate 64 from Grandpa Walter's porch. Once those pneumatic front doors hissed shut on North Boundary Street, getting back to Chesapeake without Tammy's cash would be impossible without calling someone to rescue me.
+
+Down on the brick apron, our Pathfinder driver finished latching the rear parcel bay and glanced up the center aisle to count heads before releasing the parking brake.
+
+***
+
+#### Story Crossroads — Last Public-Transit Link Before New Kent: Board CTTA to Lee Hall or Ride to Richmond? {#crossroads-williamsburg-station-2001}
+
+*Across the colonial red-brick bus loop on North Boundary Street idles a Colonial Triangle Transit Authority Grey Line bus heading down Pocahontas Trail (US-60) to Lee Hall, where riders connect directly onto CVTA Route 116. West of Williamsburg lie forty-five miles of pine forest with zero transit routes.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Pay 75 Cents on CTTA to Lee Hall & Connect Into CVTA Home**](#crossroads-path-williamsburg-ctta-escape) — Pull your wheelchair off at the Williamsburg train depot, call home, feed a dollar bill into CTTA's Grey Line down Pocahontas Trail to Elmhurst Street at Lee Hall, and ride CVTA home on your monthly pass with zero shifts missed.
+2. [**Leave Tidewater Transit Behind & Continue Up I-64 to Richmond**](#crossroads-path-continue-past-williamsburg) — Let the front doors close on North Boundary Street—relying completely on Tammy's word that you will use the payphones once you reach the Richmond terminal.
+
+***
+
+# Story Path: Pay 75 Cents on CTTA to Lee Hall & Connect Into CVTA Home {#crossroads-path-williamsburg-ctta-escape}
+
+*Pull your wheelchair off at the Williamsburg train depot, call home, feed a dollar bill into CTTA's Grey Line down Pocahontas Trail to Elmhurst Street at Lee Hall, and ride CVTA home on your monthly pass with zero shifts missed.*
+
+*[← Return to the Story Crossroads](#crossroads-williamsburg-station-2001)*
+
+# Williamsburg Escape: CTTA Grey Line to Lee Hall and CVTA Home
+
+## Chapter 1B: Seventy-Five Cents at North Boundary Street and Six Buses Home
+
+### Seventy-Five Cents on Colonial Triangle and Elmhurst Street at Lee Hall
+
+**Date:** 2001-08-21 at 11:37 America/New_York
+
+#### 11:37 AM — One Dollar in the CTTA Farebox and Turning Around Before New Kent
+
+Staring out across the colonial red-brick bus loop on North Boundary Street at that white-and-colonial-blue transit coach signed <led>GREY LINE | NEWPORT NEWS / LEE HALL</led>, my map-memorizing brain refused to let those pneumatic Pathfinder doors close me off from Tidewater.
+
+One mile west of Williamsburg lay forty-five miles of pine trees with zero transit stops; right here across thirty feet of brick apron sat a seventy-five-cent bridge straight back into my thirty-day CVTA pass.
+
+"Hold the door, driver—I'm getting off here at Williamsburg!" I called out clearly, clicking my forearms into my matte-silver single-tube Lofstrand crutches, lifting my two chromed-steel wheelchair legrests down from the shallow overhead rack before Tammy could block my elbow, and stepping firmly out into the center aisle.
+
+"Are you serious right now, Nolan?!" Tammy hissed, grabbing at my olive jacket hem before letting go fast when the ARTS station agent standing beside the brick pillars looked straight up at our open doorway. "Richmond's the very next stop!"
+
+"And there aren't any city buses home from Richmond, Tammy," I said plainly at the top of the stairwell while the driver reopened the side luggage bay to lift out my folded manual wheelchair and olive duffel. "My tailbone's already hurting on these hard seats, you haven't kept a single word of what you promised in Norfolk, and we're done for good. Go on to Richmond without me."
+
+Faced with losing two hundred dollars of walk-up cash or climbing back onto a bus whose engine was already revving for Interstate 64 West, Tammy glared red-faced down from Row Seven and turned coldly back toward the window as the Pathfinder cruiser pulled away from North Boundary Street without me.
+
+Wheeling first inside the brick colonial depot just long enough to drop twenty-five cents into the wall payphone and tell Grandpa Walter and seventeen-year-old Gwen that I had hopped off safe at the Williamsburg train station and was riding the Peninsula buses home, I rolled straight back outside to the curved local bus island before noon.
+
+Spotting my manual wheelchair at the curb strip, the friendly Colonial Triangle Transit Authority Grey Line operator flipped his ramp switch. Rolling aboard, I pulled one crisp dollar bill out of my wallet for CTTA's seventy-five-cent Person with a Disability fare, fed it into the slot, and tucked the printed CTTA Change Card loaded with twenty-five cents in fare neatly into my shirt pocket while the operator hooked four floor straps onto my frame and turned southeast onto Route 60—Pocahontas Trail—toward Newport News.
+
+Thirty minutes down the pine-lined four-lane corridor at the Newport News city line, our Grey Line turned onto Elmhurst Street alongside the Lee Hall strip shopping center, pulling in directly behind an idling Coastal Virginia Transit Authority bus signed for Route 116. Because Colonial Triangle and CVTA ran on separate radio channels—and Elmhurst Street had no shelter and only a ribbon-thin concrete sidewalk squeezed against the grass—both operators stopped several feet out from the curb in the asphalt lane to deploy their lifts cleanly while a kind woman in hospital scrubs walked ahead to hold the 116 door for me.
+
+Swiping my CVTA thirty-day pass with a reassuring beep as the operator logged *"one 10-16 at Lee Hall"* with Dispatch, I rode Route 116 and Route 107 down Warwick Boulevard to Newport News Transit Center, crossed beneath Chesapeake Bay on Expressways Route 61 into Downtown Norfolk, connected from Route 20 to Route 15 at Glenrock Mall, and made it safely home to Grandpa Walter's porch well before supper—clearing my belongings out of Pinecrest Court under sheriff standby with my ninety-day lease non-renewal filed and zero shifts missed at Store Four-Twenty-One.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-williamsburg-station-2001)*
+
+# Story Path: Leave Tidewater Transit Behind & Continue Up I-64 to Richmond {#crossroads-path-continue-past-williamsburg}
+
+*Let the front doors close on North Boundary Street—relying completely on Tammy's word that you will use the payphones once you reach the Richmond terminal.*
+
+*[← Return to the Story Crossroads](#crossroads-williamsburg-station-2001)*
+
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
+
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
+
+### Part 4: When the Sweet Mask Died in Richmond
+
+**Date:** 2001-08-21 at 12:50 America/New_York
+
+#### 12:50 PM — Four Minutes Before Gate Two and Zero Sweetness Left
+
+Fifty miles up Interstate 64 inside the noisy, diesel-scented transfer concourse of the Richmond Pathfinder Terminal, Tammy's sweet Week-One voice died as suddenly as if somebody had yanked a power cord straight out of the wall.
+
+The instant we climbed stiffly down off our Norfolk coach—a hundred highway miles northwest of Chesapeake, well beyond the reach of any CVTA transit route, with my folded manual wheelchair already wheeled across the concrete apron by baggage handlers into the underbelly bay of our connecting Charlottesville and Roanoke cruiser under the white cardboard claim tag stapled inside Tammy's ticket folder—I reached into my jeans pocket for three silver quarters and crutched straight toward a bank of chrome wall payphones beside the vending machines.
+
+All morning since nine-fifty behind the Norfolk coin lockers, I had held onto Tammy's exact promise word for word: *the very minute we get inside the Richmond station, we'll walk straight over to the payphone together so you can call Mr. Halstead and Grandpa, and we'll ask the Richmond ticket desk to put a wheelchair lift on our afternoon bus.* Calling Store Four-Twenty-One right now at ten minutes to one on Tuesday afternoon gave Ray Halstead and Mallory Walsh more than twenty-seven hours' notice before tomorrow's four-to-eight Wednesday shift, and calling Grandpa Walter's kitchen line off Eden Way North meant Gwen wouldn't spend five minutes worrying.
+
+Ten feet short of the chrome receivers, Tammy stepped squarely across my rubber crutch tips—every single trace of morning warmth gone cold, flat, and hard behind her dark eyes.
+
+"Put those quarters away right now and get in the Gate Two line, Nolan," Tammy snapped loud enough to make my stomach drop straight through my sneakers.
+
+"Wait—Tammy, you promised me twice in Norfolk I could call Mr. Halstead and Grandpa here in Richmond!" I stammered in stunned confusion, my literal brain scrambling to reconcile two completely opposite people wearing the same pastel-blue cardigan. "And you said we were asking the Richmond counter for a wheelchair lift—"
+
+"Nobody's sitting around Richmond for six hours waiting on some special handicap bus, and you aren't calling your nosy teenage sister or your nerd store so they can talk you into quitting on me!" Tammy hissed, tapping the white baggage-claim stub poking out of her purse zipper. "That Charlottesville and Roanoke bus pulls out of Gate Two in four minutes with your wheelchair locked underneath it. Touch that payphone, and I swear to God I'll get on Gate Two without you and let you figure out how to hop a hundred miles back to Chesapeake with no wheelchair and seventy-five cents!"
+
+Cold shock hit my chest like a bucket of ice water.
+
+Every sweet smile at the Norfolk ticket window, every gentle apology on the Gate Four steps, every hand-squeeze passing Hampton and Williamsburg had been pure bait just to carry me far enough past the CVTA bus lines that I couldn't roll home by myself.
+
+Yet fifteen feet to my left—standing beside a lighted metal podium between Gate One and Gate Two with a manifest clipboard in one hand and a two-way terminal walkie-talkie clipped to his shoulder—stood a uniformed middle-aged Richmond Pathfinder terminal supervisor calling final boarding checks. One loud sentence across fifteen feet of terrazzo would stop Gate Two dead in its tracks, pull my folded manual wheelchair right back out onto the Richmond platform, and put a working telephone in my hand while Chesapeake was still less than two hours down Interstate 64 and my spotless record at Blue Tech hadn't missed a single punch.
+
+***
+
+#### Story Crossroads — Tammy Blocks the Richmond Payphones: Flag the Supervisor or Board Gate Two? {#crossroads-richmond-terminal-2001}
+
+*One hundred miles from Chesapeake—beyond all CVTA transit lines—Tammy drops her sweet Week-One mask completely, steps across Nolan's crutches ten feet from the wall payphones, and threatens to board Gate Two in four minutes with his wheelchair locked underneath. Fifteen feet away stands a uniformed Richmond terminal supervisor.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Call Out to the Richmond Terminal Supervisor & Phone Grandpa Walter**](#crossroads-path-richmond-call-escape) — Refuse Tammy's hostage bluff in plain view—having the Richmond supervisor hold Gate Two to pull your wheelchair off so Grandpa Walter and Gwen can drive up Interstate 64 and bring you home with zero shifts missed.
+2. [**Freeze at Tammy's Baggage Threat & Board Gate Two West**](#crossroads-path-continue-past-richmond) — Caught off guard by the sudden whiplash from kindness back to threats, freeze long enough for Tammy to march you up the steep steps toward Charlottesville and Roanoke.
+
+***
+
+# Story Path: Call Out to the Richmond Terminal Supervisor & Phone Grandpa Walter {#crossroads-path-richmond-call-escape}
+
+*Refuse Tammy's hostage bluff in plain view—having the Richmond supervisor hold Gate Two to pull your wheelchair off so Grandpa Walter and Gwen can drive up Interstate 64 and bring you home with zero shifts missed.*
+
+*[← Return to the Story Crossroads](#crossroads-richmond-terminal-2001)*
+
+# Richmond Escape: Stopping Gate Two and Calling Home
+
+## Chapter 1B: Refusing the Bluff in Richmond and Riding Down Sixty-Four
+
+### Calling the Richmond Supervisor and Grandpa's Sedan Up Sixty-Four
+
+**Date:** 2001-08-21 at 12:54 America/New_York
+
+#### 12:54 PM — Calling Out Across Fifteen Feet of Terrazzo
+
+For two solid years in Tammy's Pinecrest Court trailer, whenever she dropped her voice to a furious hiss and threatened me in public, embarrassment had frozen my vocal cords until I obeyed.
+
+Standing on aching wrists in Richmond a hundred miles from Chesapeake—hearing her laugh off her own Norfolk promise to my face and threaten to let Gate Two roll toward Charlottesville with my manual wheelchair locked underneath it—my literal brain realized something crystal clear: if I stayed quiet to avoid a scene right now, I was handing her the keys to every payphone between here and Washington State.
+
+I didn't put my three silver quarters back in my pocket. Instead, I turned thirty degrees to my left and raised my voice straight across fifteen feet of terrazzo toward the uniformed Richmond Pathfinder terminal supervisor standing at the lighted Gate Two podium.
+
+"Excuse me, sir! Please hold Gate Two!" I called out clearly, lifting my left crutch tip half an inch to point toward the idling Charlottesville coach. "My black manual wheelchair and olive duffel bag are locked in the luggage bay under her ticket folder, and I am NOT getting on that bus!"
+
+Every head in the Gate Two boarding line turned at once—and the veteran Richmond supervisor didn't hesitate for half a heartbeat.
+
+Keying his shoulder walkie-talkie immediately to hold the Gate Two driver at the bay apron, the supervisor strode briskly over to us with a baggage handler right on his heels.
+
+"Ma'am, federal carrier rules don't let anybody hold another adult's mobility device hostage on a baggage stub," the supervisor told Tammy flatly as her round cheeks went blotchy scarlet in front of thirty strangers. "Hand my clerk the claim tag for this gentleman's wheelchair and bag right now, or Richmond police walk over from Broad Street to sort out the manifest."
+
+Cornered under bright concourse lights with two minutes left before Gate Two's departure bell, Tammy yanked the white cardboard claim stub off her red ticket folder, slapped it onto the supervisor's clipboard without looking at me—"Rot in Richmond then, you pathetic baby—we're done!"—and stormed straight out the bay doors onto the Charlottesville cruiser alone.
+
+Within ninety seconds, the baggage handler rolled my unfolded manual wheelchair, pinched foam cushion, two chromed-steel footrests, and olive duffel right through the glass doors to my feet. Sitting back down in my own chair felt like getting my own legs back.
+
+Rolling straight over to the chrome wall payphone Tammy had just tried to block, I dropped my three quarters into the slot and dialed Grandpa Walter's kitchen landline off Eden Way North.
+
+"Nolan?!" seventeen-year-old Gwen's voice lit up on the very first ring—turning to fierce, protective steel five seconds later when I told her Tammy had tricked me up to the Richmond bus terminal and ridden west without me. "Lock your brakes right inside that waiting room where the supervisor can see you, big brother! Grandpa's already grabbing his Navy cap and his car keys—we're heading straight up Interstate Sixty-Four right now!"
+
+Ninety-five minutes later, seventy-nine-year-old Grandpa Walter pulled his silver-tan four-door sedan smoothly up to the Richmond passenger pickup curb with Gwen already throwing the rear door open on her charcoal forearm crutches to pull me into our tight, overdue greeting hug right on the sidewalk. Rolling back down Interstate 64 into Chesapeake before dinner—with Danny from Blue Tech's warehouse helping clear my furniture out of Pinecrest Court under sheriff civil standby the very next morning, my ninety-day written non-renewal notice filed at Mr. Pruitt's office, and my four-to-eight Wednesday Computers shift clocked in five minutes early—Tammy vanished west out of our lives without costing me a single shift at Store Four-Twenty-One.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-richmond-terminal-2001)*
+
+# Story Path: Freeze at Tammy's Baggage Threat & Board Gate Two West {#crossroads-path-continue-past-richmond}
+
+*Caught off guard by the sudden whiplash from kindness back to threats, freeze long enough for Tammy to march you up the steep steps toward Charlottesville and Roanoke.*
+
+*[← Return to the Story Crossroads](#crossroads-richmond-terminal-2001)*
+
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
+
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
+
+### Part 5: Purple Dusk in Roanoke and the Last Timetable Home Before Shift
+
+**Date:** 2001-08-21 at 18:30 America/New_York
+
+#### 6:30 PM — Two Hundred and Fifty-Five Miles Out and Counting Tomorrow's Clock
+
+By half past six that Tuesday evening, when our second Pathfinder cruiser hissed into the brick bus bays of downtown Roanoke beneath the darkening purple ridge of the Blue Ridge Mountains, the rigid commercial vinyl bench had already begun grinding like dry concrete underneath my tailbone and hips.
+
+Paralyzed by sudden whiplash back in Richmond when Tammy flipped from two hours of velvet kindness to threatening to leave me stranded without my wheelchair, I had frozen just long enough for her to march me up the four steep steps of Gate Two. Inside the second coach, Tammy had shoved both of my loose chromed-steel wheelchair legrests right back up onto the shallow, unlatched overhead parcel lip above her head, clamped foam cassette headphones tight over her ears through Charlottesville's afternoon glare and a ten-minute diesel stop in Staunton, and doled out one lukewarm vending-machine soda with a single pack of cheese crackers while refusing to answer one plain question about whose couch we were supposedly sleeping on in Seattle or how we were ever getting back to Virginia.
+
+<pa>Roanoke terminal—twenty-minute driver change and meal break! All passengers continuing down Interstate Eighty-One to Wytheville, Marion, Bristol, and Knoxville stretch your legs while we swap crews.</pa>
+
+Clicking my matte-silver single-tube Lofstrand forearm crutches onto my aching wrists and easing painfully down the four aluminum stairwell steps onto the Roanoke platform just to take the crushing vertical weight off my sitting bones for fifteen minutes, my eyes went automatically through the glass concourse window to the big white-letter schedule board hanging above the Roanoke ticket desk.
+
+My timetable-memorizing brain ran the mileage and clock math in three seconds flat.
+
+Roanoke sat two hundred and fifty-five highway miles west of Chesapeake. Tomorrow—Wednesday, August twenty-second, Week A—my Computers shift at the Emerald Creek Blue Tech started at four o'clock in the afternoon. Right up on that Roanoke departure board hung the morning eastbound schedule: a seven-o'clock Wednesday morning Pathfinder express out of Roanoke through Lynchburg and Richmond that pulled into Monticello Avenue in Norfolk at one-fifteen Wednesday afternoon—leaving nearly three full hours to spare before four o'clock! Even better, calling Grandpa Walter's house off Eden Way North or Store Four-Twenty-One right now at six-thirty Tuesday evening meant Grandpa, Gwen, and Mallory Walsh would know exactly where I was tonight before a single minute of work was ever missed.
+
+Once our new driver pulled out of Roanoke down dark Interstate 81 into the deep mountain valleys past Wytheville, no eastbound bus or car ride on Earth would get me back behind Register Two before four o'clock tomorrow afternoon.
+
+Ten paces away, Tammy stood leaning against a brick pillar eating a bag of vending-machine potato chips by herself while our outgoing driver and relief driver stood chatting beside the unlocked underbelly luggage door right next to my folded wheelchair.
+
+***
+
+#### Story Crossroads — Blue Ridge Dusk in Roanoke: Last Stop to Make Tomorrow's Shift or Roll Into the Night? {#crossroads-roanoke-blue-ridge-2001}
+
+*Two hundred and fifty-five miles from home at crew change in Roanoke, Nolan reads the eastbound departure board: Roanoke is the farthest city on the map where calling Grandpa Walter tonight puts him on the 7:00 AM Wednesday express back to Norfolk in time to clock into his 4:00 PM Blue Tech shift without missing a single day.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Reclaim Your Wheelchair in Roanoke & Make Wednesday's 4:00 PM Shift**](#crossroads-path-roanoke-call-escape) — Ask the crew-change drivers to pull your wheelchair off right in Roanoke, call Grandpa Walter from the ticket desk for a motel room and lift-equipped 7:00 AM eastbound express home, and clock in Wednesday on time.
+2. [**Stay Silent Beside Tammy & Roll Down Dark Interstate 81**](#crossroads-path-continue-past-roanoke) — Keep quiet as dusk fades over the Blue Ridge and the relief driver steers southwest down Interstate 81 past Wytheville toward Marion and Bristol.
+
+***
+
+# Story Path: Reclaim Your Wheelchair in Roanoke & Make Wednesday's 4:00 PM Shift {#crossroads-path-roanoke-call-escape}
+
+*Ask the crew-change drivers to pull your wheelchair off right in Roanoke, call Grandpa Walter from the ticket desk for a motel room and lift-equipped 7:00 AM eastbound express home, and clock in Wednesday on time.*
+
+*[← Return to the Story Crossroads](#crossroads-roanoke-blue-ridge-2001)*
+
+# Roanoke Escape: Blue Ridge Dusk and Back Before Shift
+
+## Chapter 1B: Turning Around in Roanoke Before Wednesday's Four-O'Clock Bell
+
+### Turning Around at Blue Ridge Dusk and Making Four O'Clock
+
+**Date:** 2001-08-21 at 18:35 America/New_York
+
+#### 6:35 PM — Pulling My Chair Off in Roanoke Before Nightfall Swallows Wednesday
+
+Staring through the Roanoke depot glass at that white-letter eastbound departure board while Blue Ridge shadows purpled across the brick platform, my schedule-loving brain drew one immovable line in the concrete.
+
+Two hundred and fifty-five miles lay behind me, my tailbone already throbbed raw from seven hours without my wheelchair cushion, and once that relief driver steered south down dark Interstate 81 past Wytheville, zero buses on Earth could get me back to Emerald Creek Parkway before four o'clock tomorrow afternoon.
+
+I didn't walk over to the brick pillar to ask Tammy's permission. Swinging steadily across the concrete apron on my matte-silver single-tube Lofstrand forearm crutches straight to where our outgoing driver and relief driver stood beside the open luggage bay, I pointed directly at my folded black manual wheelchair wedged behind two suitcases.
+
+"Excuse me, gentlemen—I'm ending my trip right here in Roanoke," I said clearly. "Could you pull my wheelchair and that olive canvas duffel bag off before you load for Knoxville? And my two metal footrests are sitting up on the Row Seven parcel rack."
+
+"Sure thing, son—let me grab 'em down for you," the outgoing driver nodded immediately, climbing two steps into the empty cabin to retrieve my chromed-steel legrests before unfolding my manual wheelchair right on the Roanoke platform.
+
+Thirty feet away beside the vending pillar, Tammy spun around mid-chip, her jaw dropping open as I strapped my silver crutches upright behind my backrest and rolled straight through the automatic glass concourse doors up to the lighted Roanoke ticket counter.
+
+"Nolan! Get out of that line right now—our Knoxville bus is boarding!" Tammy hissed, hurrying inside after me—stopping short when the burly, bearded Roanoke night station agent leaned forward across the counter and slid a corded black courtesy telephone across the laminate toward my wheelchair.
+
+"Everything okay here, young man?" the Roanoke agent asked evenly, looking straight past Tammy at me.
+
+"Yes, sir—we're breaking up right here, and I need to call my grandfather in Chesapeake and buy a ticket on tomorrow morning's seven-o'clock eastbound express back to Norfolk," I said plainly. Looking sideways at Tammy one final time without flinching, I told her, "Go on to Seattle by yourself, Tammy. I'm going home to Gwen and Grandpa, and I'm working my shift tomorrow."
+
+Realizing nobody at that counter was going to force a twenty-three-year-old wheelchair rider back onto an interstate bus—and refusing to throw away her paid Seattle fare—Tammy glared furiously across the linoleum, snatched up her purse, and stalked back out to the Knoxville bay alone.
+
+Two collect rings later on Grandpa Walter's kitchen phone off Eden Way North, Grandpa read his Tidewater Maritime Credit Union card number directly to the kind Roanoke station agent—covering a clean ground-floor motel room directly across Campbell Avenue so I could sleep flat off my aching tailbone all night plus a confirmed seat on Wednesday morning's seven-o'clock eastbound coach through Lynchburg and Richmond, with the Roanoke garage attaching a hydraulic wheelchair lift onto the morning run!
+
+Rolling off into Monticello Avenue in Downtown Norfolk at twelve minutes past one Wednesday afternoon—where Gwen and Grandpa Walter met me curbside in Grandpa's silver-tan sedan with lunch in a paper bag and our tightest greeting hug—I changed into a crisp, ironed royal-blue work polo back at Grandpa's house, punched my badge into Store Four-Twenty-One's breakroom timeclock at three-fifty-four with zero shifts missed, and cleared my belongings out of Pinecrest Court with Danny and a sheriff's deputy on my next morning off while my ninety-day written notice ticked cleanly toward December first.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-roanoke-blue-ridge-2001)*
+
+# Story Path: Stay Silent Beside Tammy & Roll Down Dark Interstate 81 {#crossroads-path-continue-past-roanoke}
+
+*Keep quiet as dusk fades over the Blue Ridge and the relief driver steers southwest down Interstate 81 past Wytheville toward Marion and Bristol.*
+
+*[← Return to the Story Crossroads](#crossroads-roanoke-blue-ridge-2001)*
+
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
+
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
+
+### Part 6: Marion's Midnight Crowd and Twenty Yards From Losing Virginia
+
+**Date:** 2001-08-21 at 22:55 America/New_York
+
+#### 10:55 PM — Sea Bags in Marion and Stopping on the Virginia Side of Bristol
+
+At five minutes to eleven that night, orange sodium floodlights pierced the cool Appalachian mountain fog as our relief driver downshifted off Interstate 81 into Marion, Virginia.
+
+Even near midnight, the small brick Marion stop was packed wall-to-wall under the canopy—because Pathfinder serviced Marion specifically as the primary regional loading and unloading point for the sprawling Federal Trade Corps residential vocational campus up the valley. Nearly two dozen exhausted eighteen- and nineteen-year-old trainees wearing creased khaki work shirts and hauling government-issue olive canvas sea bags filed off and on down the narrow center aisle, jostling past my silver crutch cuffs in a loud wave of teenage chatter, fried-potato grease, and damp mountain air until every single empty pair of vinyl seats on the forty-five-foot coach filled solid.
+
+Wedged even tighter between Tammy's shoulder and a broad-shouldered trainee across the narrow aisle so I couldn't shift my hips half an inch on the unpadded cushion, forty-five more minutes rumbled past in the dark before neon motel signs and a weathered brick depot slid up beside the right-hand curb: Bristol.
+
+<pa>Bristol—ten-minute manifest and freight check on the Virginia side! Keep your seat checks visible if you're riding across the line into Kingsport and Knoxville.</pa>
+
+Looking out past Tammy—whose head had drooped sideways against the tinted glass fast asleep under her foam headphones while the driver stepped off with his clipboard into the lighted brick depot office—a cold, hollow weight dropped straight through the floor of my stomach.
+
+Under the terminal eaves hung a painted municipal welcome sign that cut the street clean in half. Our Pathfinder cruiser sat parked on the Virginia side of the state line; the dark asphalt twenty yards past the exit apron was already Tennessee.
+
+For twenty-three years—through our parents' one-story house when we were little, moving in full-time with Grandpa Walter near Emerald Creek Mall, Gwen's childhood leg surgeries, every quiet Sunday afternoon checking Gwen's straight-A binders, and twenty-two spotless months of clocking into Store Four-Twenty-One five minutes early—my whole life had lived inside the Commonwealth of Virginia. Back home right now in Chesapeake, seventy-nine-year-old Grandpa Walter was asleep with his weakened heart expecting me to call on Sunday, seventeen-year-old Gwen was getting ready for her junior year at Emerald Creek High without knowing Tammy had tricked me onto a four-day bus, and sixteen hours from now my name sat printed in black ink on Mallory Walsh's Wednesday evening Computers schedule.
+
+Too many mountain miles lay behind us now to beat four o'clock tomorrow afternoon—turning back here in Bristol meant missing Wednesday's shift—yet calling Store Four-Twenty-One first thing in the morning from a Virginia depot would log one honest, excused emergency absence with Ray Halstead, save my Blue Tech job completely intact, and bring me home before this bus carried me across the border out of my home state.
+
+Outside the open front stairwell door, the night depot clerk and our driver stood under the warm yellow porch bulb sorting parcel tags ten feet from a working outdoor payphone while Tammy slept on against the glass.
+
+***
+
+#### Story Crossroads — Twenty Yards From Tennessee: Stay Inside Virginia or Cross the Border? {#crossroads-bristol-state-line-2001}
+
+*Packed solid after Marion's Federal Trade Corps crowd, the coach pauses ten minutes at the brick Bristol depot—twenty yards short of the Tennessee line—while Tammy sleeps under her headphones. Turning around here misses Wednesday's shift, yet calling Store #421 at daybreak logs one excused absence and saves Nolan's Blue Tech job.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Step Off on the Virginia Side of Bristol & Call Home at Daybreak**](#crossroads-path-bristol-state-line-escape) — Slip quietly down the stairwell while Tammy sleeps, have the driver unload your wheelchair twenty yards shy of Tennessee, call Ray Halstead for an excused Wednesday absence, and ride east home with your job intact.
+2. [**Stay in Row Seven as the Coach Crosses Into Tennessee**](#crossroads-path-continue-past-bristol) — Press your forehead silently against the aisle headrest as the driver pulls across State Street out of Virginia into the Tennessee dark.
+
+***
+
+# Story Path: Step Off on the Virginia Side of Bristol & Call Home at Daybreak {#crossroads-path-bristol-state-line-escape}
+
+*Slip quietly down the stairwell while Tammy sleeps, have the driver unload your wheelchair twenty yards shy of Tennessee, call Ray Halstead for an excused Wednesday absence, and ride east home with your job intact.*
+
+*[← Return to the Story Crossroads](#crossroads-bristol-state-line-2001)*
+
+# Bristol Escape: Twenty Yards Short of Leaving Virginia
+
+## Chapter 1B: Stopping on the Virginia Side of the Bristol Line
+
+### Twenty Yards Short of Tennessee and Saving My Blue Shirt
+
+**Date:** 2001-08-21 at 23:48 America/New_York
+
+#### 11:48 PM — Stepping Off on the Virginia Side of State Street
+
+Looking out past Tammy's sleeping shoulder at that painted municipal border sign hanging twenty yards ahead of our front bumper, every protective instinct inside my chest refused to let a midnight bus carry me out of Virginia.
+
+Three hundred and eighty miles of mountain highway meant I couldn't beat four o'clock tomorrow afternoon—yet one phone call to Ray Halstead in the morning from inside my own home state would mark Wednesday as a single excused out-of-town emergency rather than job abandonment, keeping two spotless years at Store Four-Twenty-One completely safe.
+
+Moving quietly so I wouldn't wake the Federal Trade Corps trainee across the aisle, I eased both of my chromed-steel wheelchair legrests down off the shallow overhead shelf above Tammy's head, clicked my matte-silver single-tube Lofstrand forearm crutches onto my forearms, and worked my way carefully down the center aisle and down all four aluminum steps onto the cool brick apron on the Virginia side of Bristol.
+
+"Sir," I whispered earnestly to our driver where he stood under the yellow porch bulb beside the night depot clerk, "please don't close the luggage door yet—my black manual wheelchair and olive duffel bag are underneath Row Seven, and I need to get off right here before we cross into Tennessee."
+
+Taking one look at my pale face and swollen wrists, the veteran driver nodded once without raising his voice, unlatched the center bay, and lifted my folded wheelchair and duffel quietly onto the Virginia bricks just as Tammy stirred awake at the hiss of the bay latch and hurried down to the doorway blinking furiously under the porch light.
+
+"Nolan?! What the hell are you doing out there at midnight?!" Tammy snapped from the bottom step while the Bristol night clerk stepped calmly between the stairwell and my unfolded wheelchair.
+
+"Not leaving Virginia, Tammy," I said steadily, locking both rear brakes beside the brick depot wall. "Go on to Seattle—we're through for good."
+
+With the driver already calling *all aboard for Kingsport and Knoxville* and refusing to refund a dime of her fare at midnight, Tammy slammed her palm furiously against the stainless-steel door rail, spun around, and climbed back aboard as the forty-five-foot cruiser pulled twenty yards forward across the state line into Tennessee without me.
+
+Inside the warm brick Bristol office, the kind night clerk brewed a fresh pot of decaf, let me stretch out across a padded vinyl bench off my aching sitting bones, and helped me dial Grandpa Walter's Chesapeake kitchen line at daybreak—followed right at eight-thirty Wednesday morning by calling Store Four-Twenty-One directly so fifty-two-year-old Ray Halstead gladly logged Wednesday as a single excused out-of-town travel delay with zero attendance strikes! Riding an eastbound wheelchair-lift Pathfinder cruiser back across Roanoke and Richmond on Grandpa's credit-union card, I hugged Gwen tight on Grandpa Walter's front porch Wednesday night, clocked cleanly into my Thursday morning nine-o'clock shift right on time, and cleared every stick of my furniture out of Pinecrest Court under sheriff standby with my ninety-day written notice ticking toward December first.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-bristol-state-line-2001)*
+
+# Story Path: Stay in Row Seven as the Coach Crosses Into Tennessee {#crossroads-path-continue-past-bristol}
+
+*Press your forehead silently against the aisle headrest as the driver pulls across State Street out of Virginia into the Tennessee dark.*
+
+*[← Return to the Story Crossroads](#crossroads-bristol-state-line-2001)*
+
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
+
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
+
+### Part 7: Rain on Cumberland Glass and Eastbound Bay Three in Nashville
 
 **Date:** 2001-08-22 at 09:30 America/Chicago
 
 ![Inside a dim commercial highway bus cabin on a rainy Wednesday morning in Nashville, exhausted twenty-three-year-old Nolan Lennox sits wedged on the narrow aisle seat in his olive jacket with his matte-silver single-tube Lofstrand forearm crutches resting beside his knee, gazing wistfully past sleeping Tammy (in her pastel-blue zip cardigan and foam headphones beneath the loose metal wheelchair footrests on the overhead parcel shelf) through rain-streaked glass toward an adjacent bus displaying NORFOLK in warm amber LED letters.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/exodus_p002_nashville_rain_window.jpg)
 
-#### 9:30 AM — Rain on Cumberland Glass and Twenty Feet From the Payphones
+#### 9:30 AM — Rain on Cumberland Glass and Five Paces From the Payphones
 
 Gray Tennessee morning rain lashed sideways across the tall tinted windows of our third Pathfinder coach as we downshifted across the muddy, rain-pocked swell of the Cumberland River into downtown Nashville.
 
-After a bleary four-in-the-morning transfer under flickering fluorescent tubes in Knoxville, the last shred of departure adrenaline had burned clean out of my veins, leaving nothing behind except a deep, hollow dread that grew heavier with every wet green mile-marker sliding past. Twenty-four straight hours upright on hard, unpadded commercial bus vinyl without my contoured foam wheelchair cushion—wedged tight between Tammy's knees and the rigid aisle armrest where I couldn't push up on my palms to relieve the pressure under my sitting bones, ankles swollen hot inside my laced sneakers, both wrists aching raw from hauling my weight up steep aluminum coach stairwells—had ground my body down to exposed nerve endings.
+After crossing out of Virginia in the dark and enduring a bleary four-in-the-morning transfer under flickering fluorescent tubes in Knoxville, the last shred of departure shock had burned clean out of my veins, leaving nothing behind except a deep, hollow dread that grew heavier with every wet green mile-marker sliding past. Twenty-four straight hours upright on hard, unpadded commercial bus vinyl without my contoured foam wheelchair cushion—wedged tight between Tammy's knees and the rigid aisle armrest where I couldn't push up on my palms to relieve the pressure under my sitting bones, ankles swollen hot inside my laced sneakers, both wrists aching raw from hauling my weight up steep aluminum coach stairwells—had ground my body down to exposed nerve endings.
 
 Out beyond Tammy's reflection in the rain-streaked pane, neon fiddle signs, brick recording studios, and wet honky-tonk awnings glowed pink and amber through the downpour—a whole town built on bright stages and chasing big dreams—while inside Row Seven my throat burned with quiet, suffocating shame at how easily a two-second flash and a soft promise in Norfolk had walked me straight into a rolling cage.
 
-<pa>Nashville station—twenty-minute smoke, meal, and crew break at Gate Five. Through passengers to Paducah and St. Louis, keep your seat checks in your pocket.</pa>
+<pa>Nashville station—twenty-minute meal and crew break at Gate Five. Through passengers to Paducah and St. Louis, keep your seat checks in your pocket.</pa>
 
 Pneumatic brakes sighed under the floor, the cabin door folded open onto the damp, echoing concrete of the Nashville bay apron, and forty stiff passengers stood up around us to stretch their backs and head inside toward the smell of griddle bacon and hot coffee.
 
@@ -1040,15 +1550,15 @@ Beside me, Tammy pulled her foam headphones down around her neck, rubbed sleep f
 
 My left hand went straight into my jeans pocket, closing over four warm quarters I had guarded like gold since Richmond.
 
-Down on my left wrist, my digital watch—still set stubbornly to Eastern Daylight Time—read nine-thirty-four Central, ten-thirty-four back home in Chesapeake. Less than five and a half hours remained before four o'clock. If I could just get inside that glass terminal doorway for ninety seconds while Tammy waited in the diner line, dial zero or feed coins into a wall payphone, and reach Ray Halstead or Mallory Walsh at Store Four-Twenty-One—or reach seventeen-year-old Gwen at Grandpa Walter's kitchen phone off Eden Way North—every single person I loved in Virginia would know I hadn't walked out on them. More than that, part of me knew deep in my bones that if Gwen and Grandpa Walter heard how Tammy had locked my folded wheelchair underneath a cross-country bus without lift reservations, Grandpa would move heaven and earth to get me off this highway today.
+Down on my left wrist, my digital watch—still set stubbornly to Eastern Daylight Time—read nine-thirty-four Central, ten-thirty-four back home in Chesapeake. Nearly five and a half hours still remained before four o'clock. If I could just get inside that glass terminal doorway for ninety seconds while Tammy waited in the diner line, feed coins into a wall payphone, and reach Ray Halstead or Mallory Walsh at Store Four-Twenty-One—or reach seventeen-year-old Gwen at Grandpa Walter's kitchen phone off Eden Way North—every single person I loved in Virginia would know I hadn't walked out on them, and Ray could hold my schedule spot before my shift even started.
 
 Clicking both matte-silver single-tube Lofstrand forearm crutches around my forearms with trembling hands, I eased painfully off the vinyl cushion, worked my way down the four slick aluminum stairwell steps onto the rain-misty concrete bay, and swung at my fastest steady crutch pace through the heavy glass concourse doors.
 
-Inside the smoky, crowded Nashville waiting room, a tinny country slide guitar drifted out of a cracked transistor radio behind the short-order lunch counter while couples laughed in vinyl booths over paper coffee cups. Thirty feet to my right, bolted in a gleaming row along yellow cinderblock beside the restrooms, hung six empty chrome payphones.
+Inside the bustling Nashville waiting room, a tinny country slide guitar drifted out of a cracked transistor radio behind the short-order lunch counter while couples laughed in vinyl booths over paper coffee cups. Thirty feet to my right, bolted in a gleaming row along yellow cinderblock beside the restrooms, hung six empty chrome payphones.
 
 Ten paces. Five paces. My left hand was already lifting four quarters toward the coin slot of the end receiver when hard, manicured fingers clamped straight around the damp sleeve of my olive jacket.
 
-![Inside the smoky, fluorescent-lit Nashville intercity bus terminal concourse beside a row of gleaming unbranded chrome wall payphones on yellow cinderblock, twenty-three-year-old Nolan Lennox stands braced on his two matte-silver single-tube Lofstrand forearm crutches reaching his left hand with silver quarters toward the end payphone while petite five-foot-tall Tammy stands at his right elbow in her pastel baby-blue fleece cardigan wearing a practiced half-smile for passing travelers as she grips his jacket sleeve and holds her purse with the white baggage claim tag]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/exodus_p002_nashville_payphone_block.jpg#fullwidth)
+![Inside the fluorescent-lit Nashville intercity bus terminal concourse beside a row of gleaming unbranded chrome wall payphones on yellow cinderblock, twenty-three-year-old Nolan Lennox stands braced on his two matte-silver single-tube Lofstrand forearm crutches reaching his left hand with silver quarters toward the end payphone while petite five-foot-tall Tammy stands at his right elbow in her pastel baby-blue fleece cardigan wearing a practiced half-smile for passing travelers as she grips his jacket sleeve and holds her purse with the white baggage claim tag]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/exodus_p002_nashville_payphone_block.jpg#fullwidth)
 
 "Where the hell do you think you're sneaking off to?" Tammy's voice dropped low and razor-thin right beside my ear—wearing a polite, practiced half-smile for two elderly women walking past toward the ladies' room while her knuckles twisted my sleeve tight enough to pull my crutch ferrule half an inch off the terrazzo.
 
@@ -1056,39 +1566,104 @@ Ten paces. Five paces. My left hand was already lifting four quarters toward the
 
 "Drop those quarters back in your pocket right now, Nolan," Tammy hissed behind that frozen smile, tapping the white cardboard baggage-claim stub poking out of her purse zipper. "Your wheelchair's tagged under *my* ticket folder in the belly of Gate Five. Touch that telephone to go crying back to Chesapeake so your bossy teenage sister can ruin our trip, and I'll walk straight out to that baggage clerk, pull my claim tag off the manifest, and let your chair ride to Missouri without you while you figure out Nashville on two sticks."
 
-All the blood drained out of my face. Standing on aching wrists three hundred and fifty miles across the Appalachians with zero debit card, four quarters in my palm, and my manual wheelchair locked behind a steel bay door under Tammy's claim stub, every protest froze solid in my throat.
-
 ***
 
-#### 10:05 AM — Eastbound to Norfolk and Counting Down to Four O'Clock
+#### 10:02 AM — Eastbound to Norfolk Across the Wet Concrete
 
-Back up inside the clammy vinyl prison of Row Seven ten minutes later—chewing dry saltines Tammy tossed onto my lap while rain drummed harder against the roof—something across the greasy concrete driveway outside Tammy's window made my breath catch sharp in my chest.
+Marched back out onto the damp concrete apron beside Gate Five with my stomach in ice water, something across the greasy driveway lane made my breath catch sharp in my chest before my rubber crutch tips even touched the bottom step.
 
-Idling cleanly in Bay Three right across the lane stood a spotless eastbound Pathfinder cruiser, its recessed front amber matrix glowing bright and clear through the grey Tennessee downpour:
+Idling cleanly in Bay Three directly across the lane stood a spotless eastbound Pathfinder cruiser, its recessed front amber matrix glowing bright and clear through the gray Tennessee downpour:
 
 <led>RICHMOND | NORFOLK</led>
 
-Watching the driver click the underbelly luggage doors shut while travelers in raincoats climbed aboard heading straight back across Bristol, Roanoke, and Route 58 toward Tidewater, something inside my chest cracked wide open.
+"Tammy," I pleaded quietly, staring at those golden letters heading straight back across Bristol, Roanoke, and Route 58 toward Tidewater while passengers in raincoats handed bags to the Bay Three driver. "Look at Bay Three—that coach goes straight home to Norfolk. My back is killing me without my wheelchair pad, and my shift at Blue Tech starts at four o'clock Eastern today. Please, let's trade the rest of our tickets in at the window—"
 
-Never in my twenty-three years on Earth had I wanted anything as fiercely as I wanted to stand up on my silver forearm crutches right there in Row Seven, push past the aisle, stumble out into the pouring Nashville rain, and beg that eastbound driver to carry me home.
+"Good! Who cares about some minimum-wage nerd store?!" Tammy snapped loud enough to make two travelers by the pillar glance over, yanking her pastel-blue cardigan tighter around her shoulders. "You make barely seven bucks an hour fixing broken computers for stuck-up supervisors in glasses! Once we get out to Seattle, nobody's dragging us back to Chesapeake, so get up those steps right now!"
 
-"Tammy," I whispered, my voice shaking despite every effort to keep it flat. "Look at Bay Three—that coach goes straight back to Norfolk. We're both miserable, my back is killing me without my wheelchair pad, and my shift at Blue Tech starts at four o'clock Eastern today. Please, let's trade the rest of our tickets in at the window and go home before corporate flags my badge—"
-
-"Good! Who cares about some minimum-wage nerd store?!" Tammy snapped loud enough to make an older couple across the aisle glance sharply over their newspaper, yanking her pastel-blue cardigan tighter around her shoulders. "You make barely seven bucks an hour fixing broken computers for stuck-up supervisors in glasses! Once we get out to Seattle, we'll get our own place and nobody's dragging us back to Chesapeake, so shut up about your stupid shift and let me sleep!"
-
-My stomach dropped into ice water.
-
-In nearly two full years at the Emerald Creek Blue Tech, I had never once been late, never once called out sick without finding coverage, and never once broken a workplace rule. Store Four-Twenty-One wasn't just a retail paycheck to my autistic brain; it was the one place outside Grandpa Walter's house where people respected how my literal mind worked, where Ray Halstead trusted me alone behind the Home Theater wall, where Mallory Walsh saved me the quiet corner chair in the breakroom every single shift, and where every biweekly Friday direct deposit was supposed to keep a safe roof over Gwen's head once Grandpa Walter's heart gave out.
-
-Watching that eastbound *RICHMOND / NORFOLK* coach ease out of Bay Three, turn up the wet ramp toward Interstate 40 East, and vanish into grey sheets of Tennessee rain while our own coach rumbled north toward Kentucky, I locked a blank, silent mask across my face and pressed my knuckles hard against my lips so nobody in Row Six would hear my breathing hitch.
-
-Right at three o'clock Central on Highway 24 north of Paducah, my wristwatch beeped once on the hour. Four o'clock Eastern. Back home in Chesapeake, my Wednesday evening shift had officially started without me—and silence was the only sound left in my seat.
+Twenty feet inside the open glass bay doors stood a uniformed Nashville terminal security guard beside the baggage supervisor's desk, and thirty feet to my left idled that eastbound *RICHMOND | NORFOLK* coach with its luggage bay still open. Calling out right here on the Nashville apron—five full hours before my Wednesday shift started—would force the baggage clerk to pull my wheelchair off Gate Five on the spot, save my spotless two-year job at Store Four-Twenty-One, and put me on an eastbound bus heading home today.
 
 ***
 
-#### 5:15 PM — Loose Steel Above Row Seven Outside St. Louis Municipal Airport
+#### Story Crossroads — Rainy Nashville & Bay Three to Norfolk: Speak Up to Security or Climb Back On? {#crossroads-nashville-terminal-2001}
 
-Late afternoon brought another gritty bus change inside the cavernous Downtown St. Louis Pathfinder Terminal under the shadow of the riverfront arch—where Tammy shadowed my crutches within arm's reach all the way from Gate Six to Gate Eleven so I couldn't get within twenty feet of the payphone wall—and once again, rather than give up an inch of floor space by her chunky white platform sneakers on the freshly boarded Kansas City cruiser, Tammy stood up on her tiptoes and shoved both of my heavy, unbagged steel-and-plastic swing-away wheelchair legrests straight onto the smooth, shallow overhead parcel rack directly above her own head.
+*After Tammy clamps onto Nolan's sleeve five paces from the Nashville payphones, an eastbound RICHMOND | NORFOLK cruiser idles right across the wet apron in Bay Three—five full hours before Nolan's 4:00 PM EDT Wednesday shift—while a uniformed Nashville security guard stands twenty feet away.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Call Out to Nashville Security, Phone Ray Ahead of 4:00 PM & Board Bay Three**](#crossroads-path-nashville-payphone-escape) — Alert terminal security and the baggage supervisor so your wheelchair comes off Gate Five immediately, call Ray Halstead five hours before your shift to protect your job, and ride Bay Three east toward Norfolk.
+2. [**Climb Back Onto Gate Five & Watch the Norfolk Bus Pull Away**](#crossroads-path-continue-past-nashville) — Paralyzed three hundred and fifty miles across the Appalachians with four quarters in your pocket, let Tammy march you back aboard as your first missed shift ticks closer.
+
+***
+
+# Story Path: Call Out to Nashville Security, Phone Ray Ahead of 4:00 PM & Board Bay Three {#crossroads-path-nashville-payphone-escape}
+
+*Alert terminal security and the baggage supervisor so your wheelchair comes off Gate Five immediately, call Ray Halstead five hours before your shift to protect your job, and ride Bay Three east toward Norfolk.*
+
+*[← Return to the Story Crossroads](#crossroads-nashville-terminal-2001)*
+
+# Nashville Escape: Speaking Up by the Payphones and Boarding Bay Three
+
+## Chapter 1B: Calling Store Four-Twenty-One Ahead of Shift and Riding East
+
+### Speaking Up on the Nashville Apron and Boarding Bay Three Home
+
+**Date:** 2001-08-22 at 10:05 America/Chicago
+
+#### 10:05 AM — One Clear Sentence to Security and Five Hours Ahead of Four O'Clock
+
+Standing on rain-slick Nashville concrete between Gate Five and that spotless eastbound cruiser glowing <led>RICHMOND | NORFOLK</led> in Bay Three—five full hours before my Wednesday shift started back in Chesapeake—Tammy's threat to pull her baggage stub off my wheelchair hit a wall inside my chest that refused to budge another inch.
+
+If she was willing to mock my seven-dollar-an-hour job and hold my manual wheelchair hostage in Tennessee just to keep me from dialing a payphone, staying quiet was never going to bring me home.
+
+Pivoting squarely on my matte-silver single-tube Lofstrand forearm crutches toward the open glass concourse doorway twenty feet away, I called out loud and clear to the uniformed Nashville terminal security officer standing beside the baggage supervisor's desk:
+
+"Officer! Excuse me, sir—she has the baggage stub for my manual wheelchair locked under Gate Five, and she won't let me use the payphone or take my wheelchair off the bus!"
+
+Tammy's hand dropped off my olive jacket sleeve as if my coat had turned red-hot.
+
+Within five seconds flat, both the Nashville security guard and the gray-haired baggage supervisor walked briskly out under the concrete bay canopy, holding Gate Five's driver with one raised palm.
+
+"Nobody holds a passenger's wheelchair against their will in my terminal, ma'am," the baggage supervisor told Tammy firmly, opening the side compartment himself to lift out my folded black manual wheelchair and olive duffel while the Gate Five driver retrieved my two loose chromed-steel footrests from the overhead rack above Row Seven. "Either hand over his claim check peacefully and re-board your St. Louis coach right now, or Metro Nashville Police step over here to take a report."
+
+Burning scarlet from collar to hairline in front of two buses full of passengers, Tammy flung my crumpled white baggage tag onto the concrete—"Fine, go run back to your pathetic nerd store and your sister, Nolan—we're finished!"—and stomped straight up the steps of the departing St. Louis cruiser alone.
+
+Sitting down onto my own wheelchair seat on dry concourse terrazzo felt like breathing pure oxygen again. Rolling straight over to the gleaming chrome wall payphones Tammy had blocked ten minutes earlier, I called Store Four-Twenty-One first at eleven-twelve Eastern—nearly five full hours ahead of my four-o'clock shift!
+
+"Thank God you called ahead of four, Nolan!" Ray Halstead told me warmly over the Home Theater desk line, immediately marking my Wednesday and Thursday shifts as excused emergency travel days so corporate's computer couldn't log a single No-Call No-Show against my spotless two-year file. Two minutes later I called Grandpa Walter and Gwen off Eden Way North, used Grandpa's Tidewater Maritime Credit Union card at the Nashville counter to book a seat right across the driveway on the afternoon eastbound *RICHMOND | NORFOLK* express—fitted with a reserved hydraulic lift coach from Knoxville onward—rolled into Gwen's fierce greeting hug on Grandpa's Chesapeake porch Thursday afternoon, cleared Pinecrest Court under sheriff civil standby Friday morning with my ninety-day lease notice filed, and clocked proudly into my Friday two-thirty shift without losing my Blue Tech job.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-nashville-terminal-2001)*
+
+# Story Path: Climb Back Onto Gate Five & Watch the Norfolk Bus Pull Away {#crossroads-path-continue-past-nashville}
+
+*Paralyzed three hundred and fifty miles across the Appalachians with four quarters in your pocket, let Tammy march you back aboard as your first missed shift ticks closer.*
+
+*[← Return to the Story Crossroads](#crossroads-nashville-terminal-2001)*
+
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
+
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
+
+### Part 8: Four O'Clock Silence and Falling Steel at St. Louis Airport
+
+**Date:** 2001-08-22 at 15:00 America/Chicago
+
+#### 3:00 PM — First Missed Shift in Two Spotless Years
+
+Watching that eastbound *RICHMOND | NORFOLK* cruiser ease out of Bay Three in Nashville, turn up the wet ramp toward Interstate 40 East, and vanish into gray sheets of Tennessee rain while our own coach rumbled northwest toward Kentucky had cracked something quiet and foundational inside my chest.
+
+In nearly two full years at the Emerald Creek Blue Tech, I had never once been late, never once called out sick without finding coverage, and never once broken a workplace rule. Store Four-Twenty-One wasn't just a retail paycheck to my autistic brain; it was the one place outside Grandpa Walter's house where people respected how my literal mind worked, where Ray Halstead trusted me alone behind the Home Theater wall, where Mallory Walsh saved me the quiet corner chair in the breakroom every single shift, and where every biweekly Friday direct deposit was supposed to keep a safe roof over Gwen's head once Grandpa Walter's heart gave out.
+
+Right at three o'clock Central on Interstate 24 north of Paducah, my wristwatch gave its tiny hourly chime.
+
+Four o'clock Eastern. Back home in Chesapeake, my Wednesday evening Computers shift had officially started without a phone call—marking the very first unexcused absence of my entire working life while I pressed my knuckles hard against my lips in Row Seven so nobody in Row Six would hear my breathing hitch.
+
+***
+
+#### 5:15 PM — Loose Wheelchair Steel on the Terminal One Loop
+
+Late afternoon brought another gritty bus swap inside the cavernous Downtown St. Louis Pathfinder Terminal under the shadow of the riverfront arch—where Tammy shadowed my crutches within arm's reach all the way from Gate Six to Gate Eleven so I couldn't get within twenty feet of the payphone wall—and once again, rather than give up an inch of floor space beside her chunky white platform sneakers on the freshly boarded Kansas City cruiser, Tammy stood up on her tiptoes and shoved both of my heavy, unbagged steel-and-plastic swing-away wheelchair legrests straight onto the smooth, shallow overhead parcel rack directly above her own head.
 
 "Tammy, seriously, this coach's rack slopes toward the aisle," I pleaded tiredly as we merged onto Interstate 70 westbound out of downtown St. Louis, every vibration of the diesel engine making the chromed steel heel-loops rattle faintly overhead. "Let me hold them across my lap at least—"
 
@@ -1110,156 +1685,94 @@ A sickening dull *clack* rang out above the hiss of the air brakes, followed hal
 
 Next to me by the window, Tammy sat hunched double with both palms clamped tight over the crown of her jet-black hair, sobbing loudly and furiously from the shock and sharp sting of six pounds of solid wheelchair steel dropping straight onto her scalp.
 
-"Ma'am, let me take a look—those metal footrests never should've been up in an open coat rack!" the driver said urgently, crouching in the aisle beside my crutches and opening a cold compress pack. "Is the skin split? Airport paramedics are two hundred yards right behind us at Terminal One—I can wave 'em over right now and pull your bags off the belly if you two need to stop here!"
+"Ma'am, let me take a look—those metal footrests never should've been up in an open coat rack!" the driver said urgently, crouching in the aisle beside my crutches and opening a cold compress pack. "Is the skin split? Airport paramedics are two hundred yards right behind us at Terminal One—I can wave 'em over right now and pull your wheelchair and bags off the belly if you two need to stop here!"
 
 "Tammy, let him call the paramedics," I urged immediately, leaning over with my heart pounding as the driver checked her parting—thankfully finding an angry red goose-egg swelling under her hair rather than an open cut, though tears of sheer pain and shock were streaming down both of Tammy's blotchy cheeks. "We can get off right here at the airport, get your head checked out, and figure out how to get home—"
 
-Hearing the word *home*—and seeing forty irritated passengers craning their necks over vinyl seatbacks watching her cry after shoving my wheelchair parts overhead herself—flipped Tammy's bruised pride into rigid, furious concrete in half a breath.
+Hearing the word *home* in front of forty craning passengers turned Tammy's bruised pride into rigid, furious stone.
 
-"No! Nobody's calling an ambulance and nobody's pulling our bags off!" Tammy sobbed angrily, snatching the cold compress out of the driver's hand to press it against the top of her head while glaring daggers sideways at me as if gravity were somehow my fault. "I'm fine! Put those stupid metal things on the floor under the seat and keep driving—we paid all the way to Seattle and we're going to Seattle!"
+"No! Nobody's calling an ambulance and nobody's pulling our bags off!" Tammy sobbed angrily, snatching the cold compress out of the driver's hand to press it against her head while glaring sideways at me as if gravity were my fault. "I'm fine! Put those stupid metal things under the seat and keep driving!"
 
-Shaking his head darkly, the driver wedged both of my steel legrests flat underneath the steel seat frame ahead of Tammy's feet where they belonged, double-checked that she could track his finger cleanly without dizziness, and walked heavily back to the driver's cab. As the coach merged back onto westbound Interstate 70 toward Kansas City into a blazing orange Missouri sunset—and eight o'clock Eastern closed out my missed shift fifteen hundred miles behind us in Chesapeake—I stared down at my bruised knuckles and wondered if anyone back home had noticed yet that I was gone.
-
-### Part 3: Eight-Oh-Five at the Timeclock and Two Unspoken Guardrails
-
-**Date:** 2001-08-22 at 20:05 America/New_York
-
-![Inside the fluorescent-lit Emerald Creek Blue Tech employee breakroom at 8:05 PM on Wednesday night, twenty-three-year-old Computers Shift Supervisor Mallory Walsh (5-foot-5, copper-auburn ponytail with a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, freckles, royal-blue polo with silver collar pin, khaki slacks, and belt key-reel) stands beside the gray wall timeclock reading 8:05 holding her brass car key in one hand while reading a printed attendance audit strip with deep concern in front of Nolan's empty corner breakroom table.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg)
-
-#### 8:05 PM — One Blank Line on Week A
-
-At five minutes past eight on Wednesday night inside the fluorescent hum of the Emerald Creek Blue Tech employee breakroom, the dot-matrix shift audit tape finished printing beside the gray wall timeclock with one glaring blank row right across the middle of the Computers and Software column.
-
-*LENNOX, NOLAN W. — SCHED 16:00–20:00 — PUNCH IN: NONE — PUNCH OUT: NONE — STATUS: NCNS #1.*
-
-Standing alone beside our usual small square corner laminate table with my blue ballpoint pen pulled from behind my right ear, I stared down at those four block letters—*NCNS #1*—for ten solid seconds because my brain refused to accept the syntax.
-
-Nolan Lennox did not do No-Call No-Shows.
-
-Since transferring up from Store Four-Twenty on Independence Boulevard back in March to take over as Computers Shift Supervisor here at Store Four-Twenty-One, my own autistic pattern-recognition brain had cataloged every quirk of our forty-person roster down to the minute. Half our high-school cashiers treated rainy Wednesdays as optional suggestions; two warehouse guys called out with mysterious flat tires every Friday after payday. Nolan was the exact opposite: for twenty-two straight months on Store Four-Twenty-One's four-week rotation, through winter sleet, broken CVTA wheelchair lifts, his seventy-eight-year-old grandfather's congestive-heart-failure hospitalization back in January, and three miserable weeks in May when his volatile girlfriend Tammy threw him out of her trailer off Route 13, Nolan had clocked in five to seven minutes early for every single shift without exception. Even if a bus broke down in the middle of Military Highway, Nolan would have hauled himself to the nearest corner payphone to call Ray Halstead or me thirty minutes before four o'clock.
-
-Four-fifteen had passed without a phone call. Then five-thirty. At six o'clock, on my fifteen-minute break, I had quietly dialed the ten-digit landline number Nolan listed as his primary residence at Pinecrest Court; the line had rung twelve hollow times in an empty trailer with no answering machine.
-
-And nobody in this building needed a diagnostic manual to explain why my pulse was hammering twice its normal rate behind my royal-blue supervisor polo.
-
-I wasn't worried about register coverage, and I wasn't worried merely as a coworker who enjoyed trading protected-memory Quantum OS 2000 kernel jokes over peanut-butter sandwiches at lunch. Somewhere between May's quiet breakroom afternoons—telling Nolan plainly that the bug wasn't in his hardware when Tammy screamed at him over a glass of water—and watching how fiercely, selflessly he arranged every Sunday and every dollar around his seventeen-year-old sister Gwen and his dying grandfather Walter, I had fallen completely, quietly in love with Nolan Lennox.
-
-Never once had I let a single hint of those feelings cross my lips.
-
-In my head, two ironclad ethical guardrails governed that silence with zero exceptions. First, however cruelly Tammy treated him behind closed aluminum walls, Nolan was spoken for—and loyal, literal-minded Nolan took commitment seriously. Second, I wore a brushed-silver Shift Supervisor pin on my left collar; my retractable belt key-reel signed off on his register overrides, break windows, and performance reviews, and crossing that supervisor line while he reported to my department violated every rule I lived by.
-
-Walking briskly into the quiet manager's office while Ray Halstead locked the evening cash tills into the drop safe, I flipped open the black plastic emergency-contact binder to the *L* tab.
-
-Right underneath Tammy's unanswered trailer phone sat Nolan's secondary next-of-kin block, printed in Nolan's neat, square block handwriting from October nineteen-ninety-nine: *WALTER LENNOX (GRANDFATHER) — EDEN WAY NORTH CORRIDOR, CHESAPEAKE — PLUS SISTER GWENDOLYN LENNOX.*
-
-"Still zero word from Nolan?" Ray Halstead asked quietly, glancing over my shoulder with a deep crease between his dark eyebrows. "That's completely unlike him."
-
-"Completely," I said honestly, tapping my pen cap against the binder ring. "Trailer number off Route 13 just rings and rings. His grandfather's house off Eden Way North is literally four blocks east of our side parking lot, Ray."
-
-Ray rubbed the back of his neck, glancing up at the laminated corporate human-resources policy poster pinned beside the safe. "I hear you, Mal—and my gut doesn't like it either. Just keep in mind what corporate HR drilled into us at last month's district audit: after that mess up in Richmond last spring, store supervisors aren't supposed to show up uninvited at an hourly associate's family home over a single missed evening shift. Standard corporate protocol says we wait until Friday afternoon's third consecutive unexcused no-show before initiating formal welfare and termination contact—especially if he's just caught up in relationship drama with his girlfriend."
-
-Ten minutes later, at twelve past eight, I stepped out the side employee exit into the warm, cicada-loud August twilight and stopped beside the driver's door of my silver four-door compact.
-
-To my right lay Emerald Creek Parkway and the twenty-minute highway drive home to Virginia Beach—following every word of Blue Tech corporate HR protocol, respecting that Nolan was a grown man in a relationship with Tammy, and waiting properly until Friday afternoon's third missed shift on Week A before picking up the phone.
-
-Four flat blocks straight ahead down the streetlight-lit sidewalk of Eden Way North—past the brick corner of Emerald Creek Station—sat seventy-nine-year-old Walter Lennox's two-story house, where seventeen-year-old Gwen might have zero idea her brother hadn't shown up for work tonight.
-
-Holding my brass car key tight between my thumb and index finger under the parking-lot floodlight, both halves of my rule-bound heart pulled in opposite directions at once.
+Crouched right beside my silver forearm crutches in the aisle, the veteran Pathfinder driver paused and looked straight from Tammy's furious face to mine—two hundred flat yards from the automatic sliding glass doors of St. Louis Municipal Airport's Terminal One, where airport police, telephones, and Gateway Airlines ticket counters to Norfolk via Chicago Midway sat waiting, with two full shifts still left before Friday evening's three-strike corporate cutoff back at Store Four-Twenty-One.
 
 ***
 
-#### Story Crossroads — Missed Shift Number One: Does Mallory Check on Nolan Tonight or Wait Until Friday? {#crossroads-blue-tech-missed-shift-alarm-2001}
+#### Story Crossroads — Falling Wheelchair Steel by Terminal One: Step Off at the Airport or Keep Rolling? {#crossroads-st-louis-airport-2001}
 
-*Eight-oh-five clicks onto the Emerald Creek Blue Tech breakroom timeclock—marking the first No-Call No-Show of Nolan Lennox's spotless two-year career. Quietly in love with Nolan yet bound both by respect for his relationship and by corporate HR's rule to wait until Friday's third missed shift before calling an emergency contact, Computers Shift Supervisor Mallory Walsh stands beside her car four blocks from Grandpa Walter's house off Eden Way North.*
+*Hard braking on the St. Louis Municipal Airport loop sends both three-pound steel wheelchair legrests crashing off the shallow overhead rack onto Tammy's head. Parked two hundred yards from Terminal One, the shaken driver offers to pull Nolan's wheelchair and bags out of the bay right now.*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Drive Down Eden Way North Tonight**](#crossroads-path-pasco-early-intercept) — Trust your gut over corporate HR's three-day waiting rule—driving four blocks down Eden Way North right after closing tonight to check on Nolan with Gwen and Grandpa Walter before another day slips away.
-2. [**Respect Corporate Protocol & Wait Until Friday's Third No-Show**](#crossroads-path-seattle-full-exodus-rescue) — Honor corporate HR rules and off-the-clock boundaries—holding back until Friday evening's third missed shift gives you official reason to call Grandpa Walter's landline.
+1. [**Accept the Driver's Offer, Roll Into Terminal One & Fly Gateway Home**](#crossroads-path-st-louis-airport-escape) — Have the driver unload your wheelchair right on the Terminal One shoulder, call Grandpa Walter and Store #421 before Wednesday closing to save your Blue Tech job, and fly Gateway via Midway back to Norfolk.
+2. [**Let Tammy Wave Off Help & Merge Back Onto I-70 West**](#crossroads-path-continue-past-st-louis) — Stay quiet in Row Seven as Tammy refuses paramedics, shoves the metal footrests under the seat, and orders the driver to keep rolling into the Missouri sunset.
 
 ***
 
-# Story Path: Drive Down Eden Way North Tonight {#crossroads-path-pasco-early-intercept}
+# Story Path: Accept the Driver's Offer, Roll Into Terminal One & Fly Gateway Home {#crossroads-path-st-louis-airport-escape}
 
-*Trust your gut over corporate HR's three-day waiting rule—driving four blocks down Eden Way North right after closing tonight to check on Nolan with Gwen and Grandpa Walter before another day slips away.*
+*Have the driver unload your wheelchair right on the Terminal One shoulder, call Grandpa Walter and Store #421 before Wednesday closing to save your Blue Tech job, and fly Gateway via Midway back to Norfolk.*
 
-*[← Return to the Story Crossroads](#crossroads-blue-tech-missed-shift-alarm-2001)*
+*[← Return to the Story Crossroads](#crossroads-st-louis-airport-2001)*
 
-# Pasco Rescue Route: Intercept Before the Restroom
+# St. Louis Airport Escape: Stepping Off at Terminal One
 
-## Chapter 1B: Eden Way North, US-287, and Five Minutes to Spare in Pasco
+## Chapter 1B: Falling Steel, Terminal One, and Flying Gateway Home
 
-### Part 1: Eden Way North at Eight-Eighteen and Two Pre-Dawn Tickets West
+### Accepting the Driver's Offer at Terminal One and Flying Gateway Home
 
-**Date:** 2001-08-22 at 20:18 America/New_York
+**Date:** 2001-08-22 at 17:20 America/Chicago
 
-![Around the sunlit oak-and-laminate kitchen table of Grandpa Walter's Chesapeake home in August 2001, seventy-nine-year-old retired Navy machinist Walter Lennox (in wire-rimmed glasses and a beige cardigan over a blue shirt) slides his blue-and-gold credit union card firmly across the tabletop while seventeen-year-old Gwen Lennox (6-foot-1, burgundy top, with her matte-charcoal single-tube Lofstrand forearm crutches leaning behind her chair) points out the Pasco arrival window on a printed coast-to-coast bus schedule alongside off-duty Mallory Walsh.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p001_walter_kitchen_timetable.jpg)
+#### 5:20 PM — Two Hundred Yards From Terminal One and Refusing Another Mile
 
-#### 8:18 PM — Breaking Protocol Four Blocks Down Eden Way North
+Looking down at my two heavy chromed-steel wheelchair legrests lying on the rubber aisle floor after crashing straight off that sloped overhead shelf onto Tammy's head—right after I had warned her twice in Norfolk and St. Louis that physics was going to throw them forward—something calm and unshakeable clicked into place inside my head.
 
-Instead of turning right onto Emerald Creek Parkway toward Virginia Beach, I turned left out of the Marketcenter apron and drove straight east down Eden Way North past the dark brick storefront of Emerald Creek Station.
+Our forty-five-foot Pathfinder coach wasn't stranded on a dark desert highway. We were parked with four-way hazard flashers blinking right on the paved arrivals shoulder of St. Louis Municipal Airport, two hundred flat yards from Terminal One—and the driver himself was crouching beside my knees offering to pull my wheelchair out of the belly bay.
 
-Corporate human-resources manuals were written for ordinary flake-outs, not for a verbal autistic twenty-three-year-old who had clocked into Store Four-Twenty-One five minutes early for twenty-two straight months and suddenly vanished off the face of the Earth. If Ray Halstead wrote me up tomorrow morning for checking on an associate's family after one missed evening shift, I would sign the coaching form without blinking.
+"Actually, sir—*I* need to stop right here," I told the Pathfinder driver clearly over Tammy's angry sniffling, gripping my matte-silver single-tube Lofstrand forearm crutches steady. "Please pull my manual wheelchair and my olive duffel bag out of the luggage compartment right now. I'm getting off at the airport."
 
-Three minutes later, I parked beside the curb in front of a quiet, maple-shaded two-story brick-and-siding home with an attached two-car garage, unclipped my royal-blue Blue Tech lanyard so I wouldn't look like somebody serving papers, and climbed the three wooden front porch steps.
+Tammy jerked her cold compress half an inch off her crown, staring at me in furious disbelief. "Are you crazy, Nolan?! Get back in your seat—we're going to Kansas City!"
 
-Before my knuckles finished the second knock, the porch light clicked on and a tall, curvy seventeen-year-old girl—easily six-foot-one even leaning gracefully on a pair of tall matte-charcoal single-tube Lofstrand forearm crutches, with honey-brown wavy hair and sharp green-hazel eyes—pulled the inner door open behind the glass storm screen.
+"No, Tammy—thirty hours without a wheelchair cushion is tearing my back apart, my footrests just fell off the coat rack onto your head, and we're breaking up right here," I answered evenly, picking up both steel legrests myself and easing carefully down the four stairwell steps onto the sunlit airport shoulder while the relieved driver gladly popped the luggage bay to unfold my manual wheelchair on the wide concrete walkway.
 
-"Hi—sorry to bother you after eight," I said plainly, keeping my hands visible and my voice calm. "Are you Gwen Lennox? My name's Mallory Walsh. I'm Nolan's Computers supervisor four blocks over at Blue Tech."
+Refusing to step off a paid Seattle bus empty-handed in Missouri after forty passengers had just watched six pounds of wheelchair steel bounce off her skull, Tammy hissed *"Don't ever call me again!"* through the tinted glass as the coach merged back toward Interstate 70 without me.
 
-Every bit of casual evening color vanished from Gwen's face in half a heartbeat.
+Pushing two hundred smooth, curb-cut yards along the arrivals sidewalk straight through the automatic sliding doors of Terminal One—where an airport Travelers Aid volunteer immediately offered me a quiet desk telephone and a cup of cold water—I dialed Grandpa Walter's Chesapeake landline first, then called Store Four-Twenty-One right at six-forty Eastern!
 
-"Nolan?" Gwen's fingers tightened hard around the storm-door latch as seventy-nine-year-old Walter Lennox rose slowly out of his brown leather recliner inside the family room behind her. "Wait—Nolan worked four to eight tonight. Did something happen to his wheelchair crossing the Parkway?!"
+Mallory Walsh answered the Computers counter phone on the very first ring, letting out an audible breath of pure relief beside Ray Halstead when she heard my voice from St. Louis Airport less than an hour before closing: because I had reached management directly on Wednesday evening with a documented out-of-state stranding, Ray overrode Wednesday's missed punch into an excused emergency absence and swapped my Thursday shift so my spotless Blue Tech job stayed one hundred percent safe!
 
-"He never clocked in at four, and he never called," I answered directly, refusing to waste ten seconds on soft corporate hedging. "I tried the trailer landline at Pinecrest Court at six and again at eight—nobody picks up. Has either of you heard from him since Monday?"
+Using Grandpa Walter's Tidewater Maritime Credit Union card for a clean airport motel room overnight so my bruised tailbone could rest flat on a real mattress, I boarded my very first airplane Thursday morning—flying Gateway Airlines straight from St. Louis through flat, sunlit Chicago Midway into Norfolk International Airport, hugging Gwen and Grandpa tight in our driveway by Thursday evening, clearing my furniture out of Pinecrest Court under sheriff standby Friday morning with my ninety-day lease non-renewal filed, and clocking cleanly into my Friday two-thirty shift right on schedule.
 
-"Not a word since Sunday supper," Walter Lennox said, stepping steadily into the foyer in his pressed flannel shirt despite the thin, weathered lines around his mouth from his winter heart hospitalization. Opening the storm door wide so I could step inside, the retired Navy machinist traded one long, grim look with his granddaughter. "That boy hasn't missed a shift or a phone call in his life, Miss Walsh."
+***
 
-"Tammy," Gwen said immediately, jaw setting like iron. "Back in May she threw him out for three weeks until June lot rent came due. Lately she's been picking fights with him every single morning over calling us."
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-st-louis-airport-2001)*
 
-We didn't wait for Friday. At seven-thirty Thursday morning—two hours before Nolan's scheduled nine-to-three-thirty Thursday shift, with Ray Halstead covering my morning department counter after hearing Nolan's family hadn't heard from him either—Gwen rode beside me in my silver compact out to the rutted gravel lanes of Pinecrest Court off Route 13.
+# Story Path: Let Tammy Wave Off Help & Merge Back Onto I-70 West {#crossroads-path-continue-past-st-louis}
 
-Tammy's rusty single-wide sat padlocked behind Mr. Pruitt's sagging plywood ramp, curtains drawn tight. Next door, however, an older retired shipyard pipefitter watering tomato pots in flip-flops took one look at Gwen's charcoal crutches and spilled everything before I finished asking.
+*Stay quiet in Row Seven as Tammy refuses paramedics, shoves the metal footrests under the seat, and orders the driver to keep rolling into the Missouri sunset.*
 
-"Oh, your brother?" the neighbor called over his chain-link fence. "Watched her march him down that wobbly wood ramp in his wheelchair around eight-forty Tuesday morning with two bags! Bragging loud enough for half the court to hear that she was taking cash down to the Norfolk Pathfinder terminal to buy ninety-nine-dollar walk-up tickets clear out to Seattle to see her kin!"
+*[← Return to the Story Crossroads](#crossroads-st-louis-airport-2001)*
 
-Gwen stared at me across the hood of my car, eyes wide with horror. "Seattle?! Four days on a bus without calling Pathfinder forty-eight hours ahead for a wheelchair lift?!"
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
 
-Back around Walter's kitchen table twenty minutes later with Pathfinder's printed coast-to-coast timetable spread open beside my spiral notebook, my pattern-matching brain locked onto the math fast. A Tuesday late-morning departure out of Norfolk ran Richmond, Marion, Knoxville, Nashville, and St. Louis by Wednesday evening, crossed Kansas into Denver and Salt Lake City Thursday into Friday, and pulled into the Pasco Intermodal Terminal in eastern Washington early Saturday morning for a scheduled rest stop before crossing the mountains into Seattle.
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
 
-"If we wait until he reaches Seattle on Saturday afternoon, Tammy vanishes with him into a city of half a million people where we don't know a single street address," Gwen said fiercely, pointing her index finger straight at *PASCO, WA — ARR 07:40 AM SAT*. "Pasco's one single intermodal building! If we fly out tomorrow afternoon, we beat that bus right to the Pasco platform!"
-
-Across the laminate table, Walter Lennox reached into his wallet without a second's hesitation and slid his blue-and-gold Tidewater Maritime Credit Union Visa card squarely between Gwen's notebook and mine.
-
-"Book two seats into Pasco on Meridian Airlines for Friday afternoon—plus a rental car, a clean hotel room for Saturday night so that boy can sleep flat before flying, and three return seats coming home Sunday with wheelchair bulkhead assistance for Nolan," Walter ordered quietly, his gray Navy eyes flint-steady despite the tremor in his thin knuckles. "I'll sign a notarized guardian travel letter at the credit union branch before noon so Gwen clears the gate with her high-school ID, and I'm holding down this house until you bring my grandson through that front door."
-
-Only one gut-punch hit us before we drove to Norfolk International Airport on Friday afternoon.
-
-At quarter past three on Friday—right after Nolan's two-thirty Friday shift window ticked into his third consecutive unexcused absence on Week A—I stopped by Store Four-Twenty-One's back office while Ray Halstead hung up a long, tense call with Blue Tech District Human Resources.
-
-Ray set the receiver down slowly and shook his head with genuine regret in his tired eyes.
-
-"I tried everything I had, Mal," fifty-two-year-old Ray told me quietly, sliding both a signed letter on crisp Blue Tech letterhead and a business card with his personal home and cell numbers handwritten on the back across the desk into my folder. Because Ray's five-year-old granddaughter was autistic, Ray understood how both my brain and Nolan's worked better than any manager in our district. "I know for a fact Nolan didn't walk off his job—when his girlfriend cornered him in that bus station Tuesday morning, a literal guy like Nolan never connected the dots that stepping onto that Pathfinder bus meant getting fired here. He figured he'd just call us from the first rest stop, not knowing she'd block him from every payphone. I explained every bit of that to District HR, plus twenty-two months of spotless attendance. Corporate's automated PeopleSoft attendance engine up at headquarters still won't budge—three consecutive missed shifts without a pre-approved medical leave packet triggers automatic involuntary termination at eight o'clock tonight with a corporate rehire freeze. Store managers can't overrule Corporate's computer."
-
-My chest squeezed hard, knowing Nolan's rule-loving heart better than anyone in that building. Losing Store Four-Twenty-One wasn't going to feel like losing a seven-dollar-an-hour register badge to Nolan; it was going to feel like the floor of his whole orderly world giving way beneath his feet.
-
-"Tell Nolan not to list corporate's eight-hundred verification line on a single job application—tell him to put down my personal number right there on that card," Ray added firmly. "Corporate can lock me out of putting him back on our payroll; they can't stop me from picking up my own phone off the clock and giving him a glowing professional reference to anyone in Hampton Roads who calls. Now go get him home safe."
-
-### Part 2: Bitter Wind in Colby, US-287, and Breaking Skin in Salt Lake
+### Part 9: Bitter Prairie Wind at Two-Forty in Colby, Kansas
 
 **Date:** 2001-08-24 at 02:40 America/Chicago
 
 ![At 2:40 AM outside a lonely, windswept highway travel plaza in Colby, Kansas under green-lit diesel canopies and pitch-black prairie sky, weary twenty-three-year-old Nolan Lennox (5-foot-7, olive jacket over navy tee and jeans) leans quietly on his two matte-silver single-tube Lofstrand forearm crutches beside a diner walkway pillar looking across at petite five-foot-tall Tammy sitting hunched and regretful on the concrete curb while their unbranded silver-and-blue highway coach refuels in the background.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p001_colby_kansas_truckstop.jpg)
 
-#### 2:40 AM — Facing East Outside the Colby Travel Plaza
+#### 2:40 AM — Facing East on the High Plains and One Warm Diner Door
 
 At twenty minutes to three on Friday morning outside a desolate, wind-scoured highway travel plaza in Colby, Kansas, nothing existed in any direction except flickering green fluorescent diesel canopies, flat black prairie stretching into infinity, and the hot, throbbing ache radiating upward from my compressed tailbone.
 
-After rolling through Kansas City and Topeka in a blur of stale sweat and diesel fumes—while my wristwatch ticked silently past my missed Thursday morning shift back home in Chesapeake without me knowing Mallory Walsh and Gwen were already poring over Pathfinder timetables around Grandpa Walter's kitchen table—our driver had ordered everyone off the coach for fifteen minutes to fuel the tanks. Leaning heavily on both matte-silver single-tube Lofstrand forearm crutches beside a concrete walkway pillar out of the relentless prairie wind, I watched Tammy walk slowly away from the boarding line toward the outer edge of the gravel lot.
+After letting Tammy bully that St. Louis driver into driving on Wednesday evening—and then rolling across Kansas City, Lawrence, Topeka, and Salina in a blur of stale sweat and diesel fumes while my wristwatch ticked silently past my missed Thursday nine-to-three-thirty shift back home in Chesapeake—our relief driver had ordered every passenger off the coach for fifteen minutes while he pumped diesel at the truck-island canopy.
+
+Leaning heavily on both matte-silver single-tube Lofstrand forearm crutches beside a concrete walkway pillar out of the relentless prairie wind, I watched Tammy walk slowly away from the boarding line toward the outer edge of the gravel lot.
 
 She stopped alone beside the low concrete curb, facing straight east—back down dark Interstate 70 toward Missouri, Kentucky, Tennessee, and Virginia.
 
-Under the harsh, humming amber glare of the yard floodlight, Tammy didn't know anyone was watching her. Her straight black hair hung limp and unbrushed around her round face, a tender bruise under her parting from my falling steel wheelchair legrests outside St. Louis Municipal Airport still made her wince whenever the wind caught her hood, her chunky white platform sneakers were coated gray with rest-stop dust, and her cash envelope was down to thin twenties. Watching eighteen-wheelers thunder eastbound toward home across the flat Kansas dark, her shoulders slumped two full inches inside her pastel-blue fleece cardigan.
+Under the harsh, humming amber glare of the yard floodlight, Tammy didn't realize anyone was looking at her. Her straight black hair hung limp and unbrushed around her round face, the tender swelling under her parting from my falling steel wheelchair legrests outside St. Louis Municipal Airport still made her wince whenever the wind caught her hood, her chunky white platform sneakers were coated gray with rest-stop dust, and her cash envelope was down to thin twenties. Watching a pair of eastbound eighteen-wheelers thunder past toward home across the flat Kansas dark, her shoulders slumped two full inches inside her pastel-blue fleece cardigan.
 
 For ten fleeting, unguarded seconds out on the Great Plains, pure exhaustion stripped every ounce of bravado clean off Tammy's face. I could see plain as daylight that she was having real second thoughts—that the four-day cramped reality of what she had impulsively started in Norfolk was sinking in, and part of her wished desperately she were back inside her Chesapeake trailer right now.
 
@@ -1273,31 +1786,403 @@ Her spine stiffened straight up, every trace of doubt vanished behind a hard, fl
 
 "Shut up and get back in line, Nolan," Tammy bit out, marching straight past my crutches toward the open aluminum coach stairwell. "Nobody's turning around."
 
+Twenty feet behind my shoulder through the glowing plate-glass window of the twenty-four-hour travel-plaza diner, a uniformed Kansas Highway Patrol trooper sat on a red vinyl counter stool pouring coffee beside the night cashier, ten paces from a working chrome wall payphone. Even out here on the western Kansas plains, my watch read three-forty-four Friday morning back in Virginia—meaning eleven hours still remained before my Friday afternoon two-thirty shift at Store Four-Twenty-One, and sixteen hours remained before corporate's automated eight-o'clock third-strike termination computer could fire me. One step through that warm diner door toward that state trooper's badge would pull my wheelchair off the fueling island, get Ray Halstead on the phone at sunrise to freeze my attendance count, and save both my skin and my job.
+
 ***
 
-#### 1:15 PM — Thin Air in Denver, US-287, and Midnight Fire in Salt Lake
+#### Story Crossroads — Prairie Wind at Two-Forty AM: Step Inside to the State Trooper or Re-Board? {#crossroads-colby-kansas-plaza-2001}
 
-By midday Friday inside the glaring concrete bays of Denver, Colorado—one full mile above the sea-level Tidewater air my lungs had breathed my whole life—every climb up and down those four steep coach steps left my chest tight and dizzy.
+*Out on the windswept Kansas plains after two missed shifts, Tammy stares east toward Virginia in silent regret before her pride snaps shut. Twenty feet behind Nolan inside the warm twenty-four-hour diner sits a uniformed Kansas Highway Patrol trooper beside a working wall payphone—sixteen hours before corporate's Friday-night three-strike cutoff.*
 
-My stomach cramped hollow from twenty hours on half a pack of vending crackers and lukewarm water, and a deeper, sharper heat had begun whispering underneath my left hip every time our coach bounced over expansion joints. Yet whenever I glanced sideways at Tammy's tight jaw and angry sighs during our rushed Denver transfer, I bit the inside of my cheek and kept quiet, terrified that asking for food or twenty extra minutes near a clinic would trigger another loud explosion in front of strangers.
+*Select a Story Path below to jump directly to your chosen continuation:*
 
-An hour north up Interstate 25 past Fort Collins, our relief driver's voice crackled over the overhead PA speaker:
+1. [**Turn Into the 24-Hour Colby Diner & Ask the State Trooper for Help**](#crossroads-path-colby-prairie-escape) — Walk inside to the Kansas Highway Patrol trooper so your wheelchair comes off the fueling coach, call Ray Halstead at Friday sunrise to stop Strike Three, and fly home before your skin ever breaks.
+2. [**Obey Tammy's Snap & Climb Back Aboard Toward Colorado**](#crossroads-path-continue-past-colby) — Swallow that flicker of hope in the bitter prairie wind and haul yourself back up the four aluminum steps toward Denver.
 
-<pa>Folks, for those asking why we didn't head straight west out of Denver on Seventy—our forty-five-foot commercial coaches skip the steep grades up the Continental Divide Tunnel and run northwest up two-lane Highway Two-Eighty-Seven into Laramie to pick up Eighty across Wyoming.</pa>
+***
 
-Cutting diagonally across the high-altitude wind tunnels of northern Colorado and southern Wyoming may have spared the transmission steep mountain grades, yet five straight hours of rough two-lane ranchland frost-heaves along US Highway 287 hammered directly upward through the unpadded commercial bus vinyl into my unshifted sitting bones.
+# Story Path: Turn Into the 24-Hour Colby Diner & Ask the State Trooper for Help {#crossroads-path-colby-prairie-escape}
 
-By the time our coach limped down out of the Wasatch mountains for a midnight bus change inside the Salt Lake City terminal—more than eighty hours into constant motion, and four hours after my third missed Week A shift at Blue Tech had quietly triggered corporate's automated eight-o'clock termination computer back in Virginia—my body hit a terrifying physical wall.
+*Walk inside to the Kansas Highway Patrol trooper so your wheelchair comes off the fueling coach, call Ray Halstead at Friday sunrise to stop Strike Three, and fly home before your skin ever breaks.*
 
-Under federal accessibility rules, the Salt Lake driver would gladly have held the Boise coach five extra minutes while a passenger on forearm crutches used the terminal restroom, since the narrow lavatory wedged at the rear of the highway cruiser couldn't fit crutches through its folding door. Tammy didn't even let me ask the driver—snapping under the fluorescent sign that the coach was pulling out any second and I was going to get us stranded in Utah if I took too long.
+*[← Return to the Story Crossroads](#crossroads-colby-kansas-plaza-2001)*
+
+# Colby Escape: Stepping Inside the Prairie Diner at Two-Forty
+
+## Chapter 1B: One Kansas Highway Patrol Badge and Saving Friday's Clock
+
+### One Kansas Highway Patrol Badge and Saving Friday's Clock
+
+**Date:** 2001-08-24 at 02:44 America/Chicago
+
+#### 2:44 AM — Turning Into the Warm Diner Instead of Climbing the Steps
+
+Watching Tammy stiffen her spine in the cold western Kansas wind and snap *Shut up and get back in line*—right after ten unguarded seconds where even she wished she were back home in Virginia—burned away the very last illusion keeping me tethered to Row Seven.
+
+Ahead of me stood four steep aluminum steps leading into the Rocky Mountains with my tailbone already burning hot like a stove element. Twenty feet behind me glowed the warm plate-glass doorway of the twenty-four-hour Colby travel-plaza diner, where a uniformed Kansas Highway Patrol trooper sat sipping coffee beside the night cashier.
+
+I didn't get back in line. Pivoting cleanly on my matte-silver single-tube Lofstrand forearm crutches, I swung straight away from the fueling bus canopy, pushed open the warm diner door into the smell of fresh coffee and pancakes, and stopped respectfully beside the state trooper's counter stool.
+
+"Excuse me, Trooper," I said quietly, my voice hoarse from sixty-five hours on the road yet completely clear. "My girlfriend tricked me onto that westbound Pathfinder bus out of Virginia without reserving a wheelchair lift. My black manual wheelchair and olive duffel bag are locked underneath the bus under her ticket stub, she's blocked me from calling my family or my job for three days, and I want off right here."
+
+Setting his ceramic mug down onto its saucer without spilling a drop, the tall Kansas trooper slid his campaign hat onto his head and gave me a calm, reassuring nod.
+
+"Sit right down in that first booth off your wrists, son," the trooper said evenly. "Let's go fetch your wheels."
+
+Walking unhurriedly out under the green fluorescent diesel canopy with the fueling driver, the trooper had my folded manual wheelchair, pinched foam pad, two chromed-steel legrests, and olive duffel carried safely inside the warm diner in three minutes flat. When Tammy came storming down the coach steps demanding to know what was taking so long—and found herself staring straight at a gold Kansas Highway Patrol badge asking politely whether she wanted to keep riding west peacefully by herself—she went chalk-white, mumbled *"We're broken up anyway,"* and climbed straight back into Row Seven alone as the cruiser pulled onto dark Interstate 70 West.
+
+Wrapped in a warm booth with hot scrambled eggs from the kind night cashier, I dialed Grandpa Walter's Chesapeake landline at six-thirty Eastern Friday morning—catching Grandpa and Gwen right at breakfast—and right at eight-fifteen Eastern, when Ray Halstead unlocked Store Four-Twenty-One's back office door six hours *before* my Friday two-thirty shift, I reached Ray directly on the phone!
+
+Hearing a Kansas state trooper confirm over the receiver that I had just gotten off an out-of-state bus without a lift, fifty-two-year-old Ray immediately entered a manager-approved emergency hold across my Week A card—stopping corporate's Friday-night three-strike computer cold before it could fire me! Riding a local morning shuttle two hours west to Denver International Airport on Grandpa's Tidewater Maritime Credit Union card, I flew Meridian Airlines smoothly through Washington Dulles—skipping Chicago O'Hare's flashing neon tunnel completely—landed safe in Norfolk before midnight Friday with my sitting-bone skin unbroken, hugged Gwen tight on Grandpa's porch, cleared Pinecrest Court under sheriff standby Monday morning with my ninety-day written notice filed, and returned proudly to my spotless Blue Tech job.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-colby-kansas-plaza-2001)*
+
+# Story Path: Obey Tammy's Snap & Climb Back Aboard Toward Colorado {#crossroads-path-continue-past-colby}
+
+*Swallow that flicker of hope in the bitter prairie wind and haul yourself back up the four aluminum steps toward Denver.*
+
+*[← Return to the Story Crossroads](#crossroads-colby-kansas-plaza-2001)*
+
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
+
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
+
+### Part 10: Mile-High Air in Denver and Calling Laramie at Gate Eight
+
+**Date:** 2001-08-24 at 11:30 America/Denver
+
+#### 11:30 AM — Thin Air at Five Thousand Feet and Sixty Minutes Before Shift Three
+
+By half past eleven Friday morning inside the glaring concrete bays of downtown Denver, Colorado—one full mile above the sea-level Tidewater air my lungs had breathed for twenty-three years—every climb up and down those four steep aluminum coach steps left my chest tight, lightheaded, and gasping.
+
+My stomach cramped hollow from twenty hours on half a pack of vending crackers and lukewarm tap water, and a deeper, sharper heat had begun whispering underneath my left sitting bone every time our coach bounced over interstate expansion joints across eastern Colorado. Worse, whenever I glanced sideways at Tammy's tight jaw and angry sighs during our rushed transfer from Arrival Bay Four toward Departure Gate Eight, old conditioned fear bit the inside of my cheek—terrified that asking for food or twenty minutes near a clinic would set off another loud explosion in front of strangers.
+
+Up at the head of the Gate Eight boarding lane, a fresh relief Pathfinder driver in a crisp gray shirt stepped out beside the open stairwell door, checked his printed manifest clipboard, and called the scheduled stops clearly into the bay microphone:
+
+<pa>Gate Eight now boarding service for Fort Collins, Laramie, Rawlins, Rock Springs, and Salt Lake City! All passengers for northern Colorado, Wyoming, and Utah have your seat checks ready!</pa>
+
+Hearing *Fort Collins* and *Laramie* read off the manifest made my map-reading brain trace the highway line immediately on the painted wall map behind the glass: instead of running straight west across the Rockies on Interstate 70, our scheduled Pathfinder route served Fort Collins up Interstate 25 and cut northwest across sixty-five miles of two-lane US Highway 287 into Laramie to join Interstate 80 across southern Wyoming.
+
+Down on my left wrist, my digital watch—still keeping Chesapeake time two hours ahead of Mountain Time—flashed *1:30 PM*.
+
+One single hour remained before my two-thirty Friday afternoon shift started back at the Emerald Creek Blue Tech—and six and a half hours remained before eight o'clock tonight, when missing a third consecutive Week A shift without contacting management would trigger corporate headquarters' automated job-abandonment termination and lock my employee file forever.
+
+Thirty feet across the bright Denver concourse sat the glass-enclosed Pathfinder customer-service counter with two uniformed agents and a row of accessible seated telephones—and twenty-five minutes east of downtown sat Denver International Airport, where Meridian Airlines flew straight through Washington Dulles into Norfolk without ever touching Chicago. Speaking up right here at Gate Eight was my absolute final chance on Earth to save my job at Store Four-Twenty-One before corporate's Friday-night computer erased two spotless years of work—and before five hours of rough two-lane Wyoming highway tore the burning skin beneath my left hip wide open.
+
+***
+
+#### Story Crossroads — Mile-High Gate Eight: Last Chance Before Strike Three or Board for Laramie? {#crossroads-denver-terminal-2001}
+
+*As the Gate Eight relief driver calls scheduled stops for Fort Collins, Laramie, Rawlins, Rock Springs, and Salt Lake City, Nolan's watch reads 1:30 PM EDT—one hour before his Friday shift starts and six and a half hours before corporate's automated 8:00 PM three-strike termination wipes out his Blue Tech career.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Step to the Denver Counter, Call Store #421 Before 2:30 PM & Fly Dulles Home**](#crossroads-path-denver-mile-high-escape) — Pull out of the Gate Eight line to reclaim your wheelchair, phone Ray Halstead ahead of your third shift to save your Blue Tech job, spare your hip rough US-287, and fly Meridian via Dulles home.
+2. [**Bite Your Tongue & Board Gate Eight Up US-287 Toward Laramie**](#crossroads-path-continue-past-denver) — Afraid of triggering another loud scene in front of strangers, climb aboard for five rough hours up two-lane Highway 287 into Wyoming as Friday's clock runs out.
+
+***
+
+# Story Path: Step to the Denver Counter, Call Store #421 Before 2:30 PM & Fly Dulles Home {#crossroads-path-denver-mile-high-escape}
+
+*Pull out of the Gate Eight line to reclaim your wheelchair, phone Ray Halstead ahead of your third shift to save your Blue Tech job, spare your hip rough US-287, and fly Meridian via Dulles home.*
+
+*[← Return to the Story Crossroads](#crossroads-denver-terminal-2001)*
+
+# Denver Escape: Calling Before Shift Three and Skipping O'Hare
+
+## Chapter 1B: Fifty-Five Minutes Before Strike Three at Gate Eight
+
+### Fifty-Five Minutes Before Shift Three and Flying Meridian Home
+
+**Date:** 2001-08-24 at 11:35 America/Denver
+
+#### 11:35 AM — Stopping at the Denver Desk Before Laramie and Strike Three
+
+Listening to that Gate Eight driver call *Fort Collins, Laramie, Rawlins, Rock Springs, and Salt Lake City* into the mile-high Denver bay while my wristwatch flashed *1:35 PM* Chesapeake time—fifty-five minutes before my Friday afternoon shift started and six hours before corporate's automated eight-o'clock termination computer wiped out two spotless years at Store Four-Twenty-One—flipped a hard, literal breaker inside my head.
+
+Five hours of two-lane ranchland highway up into Wyoming was going to tear the burning skin under my left hip wide open, and staying silent one more afternoon was going to cost me the job I loved.
+
+"I'm not boarding Gate Eight, Tammy," I said out loud, stepping sideways out of the queue on my matte-silver single-tube Lofstrand forearm crutches and swinging straight across thirty feet of bright terrazzo to the glass-fronted Pathfinder customer-service desk. "Ma'am! Please hold the luggage bay on Gate Eight—my manual wheelchair and olive duffel are tagged under her ticket folder, and I need them pulled off right here in Denver!"
+
+Tammy marched three paces behind me, her jaw clenched white. "Nolan, quit making a scene—Gate Eight is leaving right now!"
+
+"Let it leave without me—we're breaking up for good, Tammy," I answered clearly in front of both uniformed Denver counter agents, who immediately radioed the Gate Eight baggage handler to roll my unfolded manual wheelchair, two chromed-steel footrests, and battered olive duffel right inside the concourse. Refusing to forfeit the rest of her non-refundable Seattle ticket or argue with two airline-style counter clerks and a terminal guard, Tammy shot me one last furious glare, turned on her chunky platform heels, and boarded the Laramie and Salt Lake coach alone.
+
+Sitting safely back on my own wheelchair frame beside the accessible seated counter phone at one-forty-four Eastern—forty-six minutes *before* my Friday two-thirty shift even began—I dialed Store Four-Twenty-One's direct department desk!
+
+Mallory Walsh picked up on the first ring and nearly dropped her clipboard calling Ray Halstead over to the phone. Because I had called in person ahead of my third shift window from a verified out-of-state bus terminal, fifty-two-year-old Ray immediately coded an emergency personal leave hold onto my Friday and Saturday shifts—stopping corporate's automated eight-o'clock termination script cold and saving my Blue Tech badge completely intact!
+
+Ten minutes later, after reaching Grandpa Walter and Gwen off Eden Way North, Grandpa's Tidewater Maritime Credit Union card booked me an accessible airport shuttle out to Denver International Airport, a quiet Friday-night airport hotel room with a thick foam cushion from a local pharmacy so my sore hip cooled cleanly down before the skin ever broke, and a Saturday morning Meridian Airlines flight straight through daylight-bright Washington Dulles—completely avoiding Chicago O'Hare's flashing neon Prismatic Corridor—setting me safely down in Norfolk before Saturday supper to hug Gwen on Grandpa's porch, clear my furniture out of Pinecrest Court under sheriff standby with my ninety-day written notice filed, and report back to Store Four-Twenty-One without a single blemish on my career.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-denver-terminal-2001)*
+
+# Story Path: Bite Your Tongue & Board Gate Eight Up US-287 Toward Laramie {#crossroads-path-continue-past-denver}
+
+*Afraid of triggering another loud scene in front of strangers, climb aboard for five rough hours up two-lane Highway 287 into Wyoming as Friday's clock runs out.*
+
+*[← Return to the Story Crossroads](#crossroads-denver-terminal-2001)*
+
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
+
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
+
+### Part 11: Rough Two-Lane 287 Through Laramie and Broken Skin in Salt Lake
+
+**Date:** 2001-08-24 at 23:50 America/Denver
+
+#### 11:50 PM — Past Eight O'Clock Eastern and Tearing Open Under Fluorescent Tile
+
+Five straight hours of rough two-lane ranchland frost-heaves along US Highway 287 between Fort Collins and our scheduled Wyoming stop in Laramie—followed by three hundred wind-battered miles west across Interstate 80 through Rawlins and Rock Springs—hammered directly upward through the unpadded commercial bus vinyl into my unshifted sitting bones like a carpenter's mallet.
+
+Halfway between Rawlins and Rock Springs at six o'clock Mountain Time, my wristwatch had chimed quietly in the dark cabin.
+
+Eight o'clock Eastern on Friday night. Back in Virginia, my third consecutive missed shift on Week A had officially closed without a word—meaning corporate's automated payroll computer had already terminated my two-year career at Store Four-Twenty-One while I sat trapped in Wyoming staring at my knees in numb, silent heartbreak.
+
+By the time our coach limped down out of the Wasatch mountains for a midnight bus change inside the Salt Lake City terminal—more than eighty hours into constant upright motion—my body hit an unmistakable physical wall.
+
+Under federal accessibility rules, the Salt Lake driver would gladly have held our connecting Boise and Pasco coach five extra minutes while a passenger on forearm crutches used the terminal restroom, since the narrow lavatory wedged at the rear of the highway cruiser couldn't fit crutches through its folding door. Tammy didn't even let me ask the driver—snapping under the fluorescent sign that Gate Nine was pulling out any second and I was going to get us stranded in Utah if I took too long.
 
 Bracing one trembling forearm against the cold tile stall wall inside the Salt Lake men's room to check why my left hip felt like an open stove burner instead of dull numbness, my breath caught sharp in my throat.
 
 Sitting wedged upright for more than three days without my contoured foam wheelchair cushion underneath me—unable to do proper thirty-minute weight-shift push-ups jammed beside Tammy in a moving aisle—had broken down the skin over my left sitting bone into an angry, hot, deep-crimson stage-two pressure sore.
 
-Panic turned my palms ice-cold. Every wheelchair user on Earth knew an untreated pressure ulcer could turn infected fast and put you flat in a surgical ward for months. Yet when I crutched back out toward Gate Nine pale and shaking to show Tammy my hands were trembling and tell her my skin was tearing open, she rolled her eyes with a heavy, disgusted sigh, grabbed my jacket wrist, and pulled me straight up the steps of the overnight Idaho and Washington coach before the pneumatic door hissed shut—neither of us having the faintest idea that two Meridian Airlines boarding passes bearing Gwen's name and Mallory Walsh's name were already descending toward eastern Washington ahead of us.
+Panic turned my palms ice-cold. Every wheelchair and crutch user on Earth knew an untreated pressure ulcer could turn infected fast and put you flat in a hospital ward on intravenous lines.
 
-### Part 3: Five Minutes Before the Restroom Door and Crying Into Four Safe Arms in Pasco
+Crutching pale and shaking back out into the bright Salt Lake concourse toward Gate Nine—where the overnight cruiser signed for Boise, Nampa, and Pasco idled with its luggage door still open—I held up my trembling hands to Tammy.
+
+"Tammy, stop—my left sitting bone just broke open in there," I pleaded hoarsely, sweat stinging my forehead. "We have to stop here in Salt Lake and find a clinic before this gets infected—"
+
+Tammy rolled her eyes with a heavy, disgusted sigh and reached straight for my olive jacket wrist. "Oh, quit being dramatic over a sore butt from sitting on a bus, Nolan! Get on Gate Nine right now before he shuts the door!"
+
+Fifteen feet behind Tammy's shoulder inside the glass-fronted Salt Lake night ticket booth, a gray-haired station agent looked up sharply from his counter log at the sound of Tammy's voice. My job back at Blue Tech was already lost to Friday night's clock—yet pulling my arm back right here in Salt Lake City meant getting my open sore cleaned and bandaged tonight before infection set in, calling Grandpa Walter and Gwen from a safe desk, and never setting foot on that overnight bus to Pasco and Seattle.
+
+***
+
+#### Story Crossroads — Midnight Broken Skin in Salt Lake: Stop Eight Hours Before Pasco or Board Gate Nine? {#crossroads-salt-lake-midnight-2001}
+
+*Four hours after corporate's Friday-night three-strike computer terminated his Blue Tech badge back in Virginia, Nolan discovers inside the Salt Lake restroom that his left sitting-bone skin has broken open into a burning stage-two pressure sore. Tammy rolls her eyes and tugs his wrist toward Gate Nine fifteen feet from the night ticket booth.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Pull Back From Gate Nine & Ask the Salt Lake Night Agent for Medical Help**](#crossroads-path-salt-lake-ulcer-escape) — Even with your Blue Tech job already lost to Friday's clock, stop eight hours short of Pasco—getting your open sore dressed cleanly in Utah, speaking with Ray Halstead by phone for his home reference number, and flying safely home Sunday.
+2. [**Let Tammy Pull You Onto Gate Nine Overnight Toward Pasco**](#crossroads-path-continue-past-salt-lake) — Exhausted past eighty hours without sleep, stumble up the steps of the overnight Idaho and eastern Washington coach—where what happens Saturday morning depends on Thursday morning back in Chesapeake.
+
+***
+
+# Story Path: Pull Back From Gate Nine & Ask the Salt Lake Night Agent for Medical Help {#crossroads-path-salt-lake-ulcer-escape}
+
+*Even with your Blue Tech job already lost to Friday's clock, stop eight hours short of Pasco—getting your open sore dressed cleanly in Utah, speaking with Ray Halstead by phone for his home reference number, and flying safely home Sunday.*
+
+*[← Return to the Story Crossroads](#crossroads-salt-lake-midnight-2001)*
+
+# Salt Lake Escape: Stopping Eight Hours Before Pasco
+
+## Chapter 1B: Urgent Care in Utah, Ray's Home Line, and Safe Home
+
+### Part 1: Pulling Back From Gate Nine, Urgent Care in Utah, and Ray's Home Line
+
+**Date:** 2001-08-24 at 23:55 America/Denver
+
+#### 11:55 PM — Refusing Gate Nine Eight Hours Before Pasco
+
+When Tammy rolled her eyes at my shaking hands and reached for my olive jacket wrist to drag me onto Gate Nine for Boise and Pasco—right after I told her the skin over my left sitting bone had just broken open inside the Salt Lake restroom—self-preservation finally spoke louder than two years of conditioning.
+
+Corporate's eight-o'clock Eastern computer back in Virginia had already cost me my Blue Tech job four hours ago while we crossed Wyoming. Nothing on Earth was going to make me climb onto another unpadded bus overnight into Idaho and Washington to let an open pressure sore turn into blood poisoning.
+
+Pulling my wrist cleanly back out of Tammy's reach, I pivoted on my matte-silver single-tube Lofstrand forearm crutches straight toward the lighted Salt Lake night ticket booth fifteen feet away.
+
+"Sir—help me, please!" I called out hoarsely to the gray-haired night station agent behind the glass. "My skin just tore open from three days without a wheelchair lift, I need a doctor, and my black manual wheelchair is underneath Gate Nine!"
+
+Stepping immediately out through the staff door with a uniformed Salt Lake security guard beside him, the night agent held Gate Nine with one wave of his flashlight while the baggage handler lifted my folded manual wheelchair, two chromed-steel footrests, and olive duffel off the coach onto the Salt Lake concourse.
+
+"You're really ditching me in Utah at midnight over a blister?!" Tammy hissed furiously as the driver called final boarding for Boise and Pasco.
+
+"It's a pressure ulcer, Tammy, and we're broken up for good," I told her, easing gingerly onto the right edge of my unfolded wheelchair seat with my crutches stowed behind my backrest. Spotting the security guard's hand resting near his radio—and unwilling to lose the last leg of her paid ticket—Tammy snatched up her rolling suitcase handle and marched up the steps of Gate Nine alone, riding off into the Utah dark eight hours short of ever reaching Pasco with me.
+
+Inside the quiet ticket office at two-ten Saturday morning Eastern time, the kind Salt Lake agent let me dial Grandpa Walter's Chesapeake landline collect.
+
+Seventeen-year-old Gwen answered on the very first ring—wide awake beside Grandpa Walter because Store Four-Twenty-One had telephoned their house just hours earlier on Friday evening after my third missed shift, leaving Gwen, Grandpa, and Mallory Walsh frantic with worry! Hearing my voice safe inside the Salt Lake City ticket office brought happy, fierce tears straight down the line.
+
+With Grandpa Walter's Tidewater Maritime Credit Union card read directly to a twenty-four-hour Salt Lake medical clinic and an accessible airport hotel ten minutes away, a night physician cleaned and dressed my fresh stage-two sitting-bone sore with sterile hydrocolloid pads before infection could ever set in, fitted me with a four-inch medical foam cushion, and sent me to a quiet hotel king bed to sleep flat on my good right side for twenty-four uninterrupted hours.
+
+Right at ten o'clock Saturday morning Mountain Time, the hotel room bedside telephone rang: Mallory Walsh had stopped by Grandpa Walter's house in Chesapeake to help arrange my Sunday flight home, and fifty-two-year-old Ray Halstead was right on the line with her!
+
+Hearing that corporate's automated three-strike computer had terminated my Blue Tech badge broke me into hot, heartbroken tears against the hotel pillow—until Ray's steady, fatherly retired-Navy baritone calmed my breathing down step by step. Understanding my literal autistic mind because of his five-year-old autistic granddaughter, Ray promised me my career wasn't ruined, gave me his direct home telephone number to write into my notebook, and cautioned me firmly NEVER to give any future employer Blue Tech's eight-hundred employee-verification number because corporate's database marked my file ineligible for rehire—promising he would answer his own home phone off the clock and give me a glowing professional review himself.
+
+Well-rested and fever-free on Sunday morning, August twenty-sixth, I flew home in roomy Row One bulkhead seats on Meridian Airlines—Salt Lake City to Denver, Denver to Washington Dulles, and Dulles down to Norfolk, deliberately booked by Mallory around Chicago O'Hare so I never had to cross The Prismatic Corridor's flashing neon lights—rolling straight into Gwen's long, aching greeting hug and Grandpa Walter's open arms off Eden Way North before dark on Sunday night.
+
+### Part 2: Resting Off the Clock on Eden Way North When the Sky Went Silent
+
+**Date:** 2001-09-11 at 09:03 America/New_York
+
+#### 9:03 AM — Grandpa's Silver-Tan Sedan and Safe Under One Roof
+
+Two weeks after flying home from Salt Lake City—resting flat on my right side across Grandpa Walter's unfolded downstairs family-room sofa bed just like the Utah clinic doctor had instructed so my shallow sitting-bone dressing could finish closing cleanly without infection—waking up without a royal-blue Blue Tech polo to button still stung quietly every morning.
+
+Then a cloudless, brilliant blue Tuesday morning arrived over Tidewater, and being home off the clock beside seventy-nine-year-old Grandpa Walter turned into a mercy none of us had seen coming.
+
+Instead of standing four blocks over surrounded by fifty store televisions when live CSN bulletins cut into the morning broadcast at three minutes past nine—first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of Chesapeake, and then federal air-traffic control ordering every commercial passenger airliner in America onto the ground at once—I was right there in Grandpa's family room when every landline circuit across Hampton Roads slammed into a rapid fast-busy tone.
+
+Grandpa Walter didn't waste five minutes waiting on jammed phone lines. Slipping his faded dark-blue Navy cap onto his head, he backed his silver-tan four-door sedan straight down our driveway and drove over to Emerald Creek High School himself—standing steady in the crowded attendance office after second-block Latin III to sign frightened seventeen-year-old Gwen out in person and bring her straight back through our front door.
+
+With the front deadbolt turned and all four of our matte-silver and matte-charcoal Lofstrand forearm crutches lined up neatly beside the sofa bed while distant military fighter patrols rumbled high above an empty Virginia sky, Gwen climbed straight under Grandpa's dark-green and navy-blue plaid wool blanket beside me, and the three of us held tight to one another under one safe roof until evening fell.
+
+### Part 3: Eighteen Candles, Ray's Direct Home Number, and Studio 205
+
+**Date:** 2001-12-01 at 15:30 America/New_York
+
+![On the quiet second-floor terrazzo stairwell landing outside white apartment door 205 at Harborview Towers in Norfolk in December 2001, twenty-three-year-old Nolan Lennox (5-foot-7, heather-navy Henley and jeans) stands beaming on his two matte-silver single-tube Lofstrand forearm crutches while off-duty Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green zip cardigan over cream tee, canvas tote) rests one warm hand gently over his wrist and smiles up into his eyes.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg)
+
+#### 3:30 PM — Eighteen Candles, CCHR via Ray's Living-Room Phone, and Door 205
+
+Pulling my wrist back from Gate Nine in Salt Lake City eight hours before Pasco had spared my body every scar of Washington—and carried me home into a quiet Chesapeake autumn beside Grandpa Walter and Gwen where every piece of our next chapter came together step by step.
+
+Right after landing home that August Monday morning, Danny from Blue Tech's warehouse and a Chesapeake sheriff's deputy stood ten minutes of civil standby outside Pinecrest Court to haul my full-sized bed, oak dresser, nineteen-inch television, silver VCR and DVD combo, and laptop safely into Grandpa's garage while I filed my ninety-day written lot non-renewal notice so my name would clear Mr. Pruitt's lease automatically at midnight on November thirtieth.
+
+On Friday evening, October nineteenth, seventy-nine-year-old Grandpa Walter kept his sailor's promise to see Gwen blow out all eighteen candles on her homemade chocolate cake—where Gwen threw both arms around my neck shouting *A million times yes!* when I asked if she wanted to move with me into a tiny Norfolk studio come December—before Grandpa slipped peacefully away in his sleep before six o'clock the next morning. Side by side without retail shifts rushing us, Gwen and I worked cleanly through Chesapeake Circuit Court probate, ten raised-seal death certificates, and selling our childhood two-story house to pay off Grandpa's winter medical home-equity loan.
+
+In early November, Gwen spotted a staff opening downtown at the Community College of Hampton Roads Norfolk Campus inside the Martin Building for a twenty-eight-hour-a-week seated Part-Time Campus Computer Lab and Helpdesk Technician. Remembering Ray Halstead's exact warning over that Salt Lake hotel telephone, I left Blue Tech's corporate eight-hundred employee-verification line completely off my CCHR application so corporate's automated ineligible-for-rehire flag couldn't disqualify me, and wrote Ray's direct home phone number into the supervisor reference box instead.
+
+When CCHR's campus IT director dialed Ray's living-room landline after my four-minute TCP/IP practical interview, fifty-two-year-old Ray spent fifteen full minutes praising two spotless years of diagnostics—explaining plainly with a grandfather's understanding of autism how I had been tricked onto an out-of-state bus without connecting stepping aboard to losing my retail badge—landing me the seated campus workbench job in mid-November at two dollars more an hour than Blue Tech ever paid!
+
+Now, at half past three on Saturday afternoon, December first, Mallory Walsh—who had checked in on Gwen and me off the clock all autumn long—drove up to Harborview Towers overlooking The Hague inlet off West Brambleton Avenue in Norfolk to help carry our rolling microwave-cart pantry inside tiny eleven-by-eighteen-foot Studio 205. Taking one look at our single corner full-sized bed draped in Grandpa Walter's plaid blanket, Mallory surprised both Gwen and me by saying plainly that brother and sister sharing the one bed that fit so Gwen wasn't out on the street was smart engineering—before walking back out onto the second-floor stairwell landing where zero supervisor pin had stood between us since August twenty-fourth.
+
+Adjusting her thin silver wire-rimmed glasses with warm pink dusting her freckles, Mallory confessed plainly that she had been quietly in love with me ever since Store Four-Twenty-One, shared our warm, massively earned first two-armed hug right outside Door 205 while Gwen beamed inside with wholehearted sisterly approval, and asked me out on our first official Friday-night date up in Ghent—giving us ten peaceful, happy months together before a rainy October Friday night at nine-fifteen when Regional Mobility Supply put Gwen and me on hold for forty-seven minutes.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p001) • [← Return to the Story Crossroads](#crossroads-salt-lake-midnight-2001)*
+
+# Story Path: Let Tammy Pull You Onto Gate Nine Overnight Toward Pasco {#crossroads-path-continue-past-salt-lake}
+
+*Exhausted past eighty hours without sleep, stumble up the steps of the overnight Idaho and eastern Washington coach—where what happens Saturday morning depends on Thursday morning back in Chesapeake.*
+
+*[← Return to the Story Crossroads](#crossroads-salt-lake-midnight-2001)*
+
+# Pathfinder Westbound Corridor: Across Nine States Toward Washington
+
+## Chapter 1A: Westbound on Pathfinder Across Virginia, Heartland, and Rockies
+
+### Part 12: Thursday Morning on Eden Way North and Four Quiet Days Too Long
+
+**Date:** 2001-08-23 at 09:12 America/New_York
+
+#### 9:12 AM — Two Pencils, One Refrigerator Schedule, and the Kitchen Wall Phone
+
+Two thousand miles behind the western highways—forty hours earlier on a muggy Thursday morning in Chesapeake—I stood leaning on one matte-charcoal single-tube Lofstrand forearm crutch beside Grandpa Walter's sunny kitchen wall telephone, staring hard at the yellow highlighter grid taped under a Navy ship magnet on our refrigerator door.
+
+Every single Thursday afternoon for twenty-two straight months, my twenty-three-year-old brother Nolan had copied his four-week Store Four-Twenty-One rotation onto two identical ruled index cards in neat block ink: one card for his own wallet, and one card for Grandpa's fridge so seventy-nine-year-old Grandpa Walter and I always knew down to the minute when Nolan was behind a Blue Tech counter.
+
+Across the oak-and-laminate breakfast table, Grandpa Walter rinsed two oatmeal bowls slowly at the sink, moving with the careful, measured pace he had used ever since January's hospital stay for congestive heart failure. Down by my elbow on the table lay my Emerald Creek High School junior-year supply checklist—three-ring Latin III binder, graphing paper, spiral notebooks—with eleven days left until classes opened after Labor Day.
+
+"Still zero word from your brother since Sunday supper?" Grandpa Walter asked quietly over his shoulder, drying his veined machinist hands on a dish towel.
+
+"Not one call," I frowned, tapping the eraser of my number-two pencil against the edge of the counter.
+
+Normally, Nolan called our kitchen line every Tuesday morning on his Week A day off just to ask how Grandpa's blood pressure looked and check whether my clunky gray laptop had blue-screened on Quantum OS 98 again. Yesterday—Wednesday—had come and gone in complete silence too.
+
+Part of my seventeen-year-old brain knew the simplest, uglier explanation without needing a crystal ball: Tammy. Back in May, Tammy had blown up over nothing and thrown Nolan out of her Pinecrest Court trailer off Route 13 for three straight weeks until June first lot rent came due, and all August long Nolan had let slip on Sundays that Tammy was picking loud morning fights with him whenever he spent ten minutes on the phone with us. When Nolan went quiet for three or four days, it almost always meant Tammy was sulking in that aluminum single-wide and making him walk on eggshells around the landline.
+
+Yet when I glanced up at the round kitchen wall clock—*9:12 AM*—and compared it against Nolan's neat block handwriting on the refrigerator card, a cold little prickle ran down the back of my neck.
+
+*WEEK A — WED AUG 22: 4:00 PM – 8:00 PM. THU AUG 23: 9:00 AM – 3:30 PM.*
+
+Right beneath the schedule grid sat Store Four-Twenty-One's main front-desk telephone number alongside the extension for Nolan's department supervisors, Ray Halstead in Home Theater and Mallory Walsh in Computers.
+
+If Tammy had just unplugged her trailer phone in another petty snit, Nolan was standing four flat blocks down Eden Way North inside the Emerald Creek Blue Tech right this minute, twelve minutes into his Thursday morning shift—and calling his workplace front desk to ask if my twenty-three-year-old brother showed up for work might embarrass Nolan in front of his supervisors over ordinary girlfriend drama.
+
+On the other hand, if I dialed Store Four-Twenty-One right now and asked his supervisor whether Nolan clocked in last night or this morning, we would know the truth in thirty seconds flat—more than thirty-six hours before Friday night could cost Nolan his job or carry him any farther out of reach.
+
+Lifting the beige corded handset halfway off its wall hook with my right hand, I paused with my thumb hovering above the first button.
+
+***
+
+#### Story Crossroads — Four Quiet Days Since Sunday: Does Gwen Call Store #421 Now or Hold Back? {#crossroads-chesapeake-thursday-phone-check-2001}
+
+*Forty hours before Nolan's overnight coach reaches eastern Washington, seventeen-year-old Gwen stands beside Grandpa Walter's kitchen wall phone staring at Nolan's Week A schedule on the refrigerator. Nolan hasn't called since Sunday supper. Does Gwen dial Blue Tech right now to check whether Nolan worked last night, or hang up assuming Tammy is just picking another stubborn May-style silent-treatment fight?*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Dial Store #421 Right Now to Ask If Nolan Worked Last Night**](#crossroads-path-pasco-early-intercept) — Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.
+2. [**Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight**](#crossroads-path-seattle-full-exodus-rescue) — Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night after his third missed shift.
+
+***
+
+# Story Path: Dial Store #421 Right Now to Ask If Nolan Worked Last Night {#crossroads-path-pasco-early-intercept}
+
+*Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.*
+
+*[← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
+
+# Pasco Rescue Route: Intercept Before the Restroom
+
+## Chapter 1B: Eden Way North, US-287, and Five Minutes to Spare in Pasco
+
+### Part 1: Dialing Store Four-Twenty-One and Two Tickets to Pasco
+
+**Date:** 2001-08-23 at 09:14 America/New_York
+
+![Inside the fluorescent-lit Emerald Creek Blue Tech employee breakroom at 8:05 PM on Wednesday night, twenty-three-year-old Computers Shift Supervisor Mallory Walsh (5-foot-5, copper-auburn ponytail with a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, freckles, royal-blue polo with silver collar pin, khaki slacks, and belt key-reel) stands beside the gray wall timeclock reading 8:05 holding her brass car key in one hand while reading a printed attendance audit strip with deep concern in front of Nolan's empty corner breakroom table.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg)
+
+#### 9:14 AM — Calling Computers and Four Minutes to Our Front Porch
+
+Trusting the knot in my stomach over polite silence, I pressed all seven digits of Store Four-Twenty-One's direct department line into our beige wall phone.
+
+Two rings later, a crisp, focused young woman's voice picked up over the faint background hum of printer displays: "Blue Tech Emerald Creek, Computers and Software—this is Mallory."
+
+"Hi—is this Mallory Walsh, Nolan's supervisor?" I asked quickly, gripping my matte-charcoal Lofstrand crutch handle tight with my left hand while Grandpa Walter stopped drying his oatmeal bowl at the sink and turned straight toward me. "My name's Gwen Lennox—I'm Nolan's little sister over off Eden Way North. Sorry to bother you at the counter, I just haven't heard from Nolan since Sunday supper and wanted to make sure everything's okay with him on shift this morning."
+
+Dead, stunned silence held the phone line for two full seconds.
+
+"Gwen," Mallory Walsh said—every ounce of retail formality dropping clean out of her voice into plain, urgent clarity—"Nolan isn't here this morning. And he never clocked in or called for his four-to-eight shift last night either."
+
+All the warmth drained straight out of my fingers. Across the kitchen, seventy-nine-year-old Grandpa Walter set his dish towel flat on the counter, his weathered Navy posture stiffening at once.
+
+"Wait—Nolan missed work without calling?!" I breathed, my pulse jumping into my throat. "Nolan hasn't missed a shift or a phone call in his entire life!"
+
+"I know—in twenty-two straight months on our rotation he's clocked in five minutes early every single shift," Mallory answered immediately. "Last night at eight-oh-five when the breakroom timeclock printed *NCNS #1* beside his name, I dialed his Pinecrest Court trailer landline twice and got twelve rings with no answer. Corporate HR rules told my manager Ray Halstead and me we weren't allowed to bother an employee's family until Friday evening's third missed shift in case it was just girlfriend drama, so I stood by my car after closing last night hating that rule. Stay right by your front door, Gwen—Ray Halstead's stepping onto my counter right now, and I'm driving down Eden Way North to your house in three minutes."
+
+Four minutes later, a clean silver four-door compact pulled up behind Grandpa Walter's sedan. Unclipping her royal-blue store lanyard before climbing our three wooden porch steps, twenty-three-year-old Mallory Walsh—five-foot-five with a copper-auburn ponytail, thin silver wire-rimmed glasses, freckles, and a blue ballpoint pen tucked neatly behind her right ear—didn't waste ten seconds on corporate small talk.
+
+By quarter to ten, with Grandpa Walter holding down our kitchen landline in case Nolan found a payphone, I rode in the passenger seat of Mallory's silver compact out to the rutted gravel lanes of Pinecrest Court off Route 13.
+
+Tammy's rusty single-wide sat padlocked behind Mr. Pruitt's wobbly cinder-block plywood ramp, curtains drawn tight. Next door, however, an older retired shipyard pipefitter watering tomato pots in flip-flops took one look at my charcoal forearm crutches through the open car window and spilled the whole story before Mallory finished her first question.
+
+"Oh, your brother?" the neighbor called across his chain-link fence. "Watched her march him down that wobbly wood ramp in his wheelchair around eight-forty Tuesday morning with two bags! Bragging loud enough for half the court to hear that she was taking cash down to the Norfolk Pathfinder terminal to buy ninety-nine-dollar walk-up tickets clear out to Seattle to see her kin!"
+
+I stared across the center console at Mallory, cold horror washing down my spine. "Seattle?! Four days on a highway bus without calling Pathfinder forty-eight hours ahead for a wheelchair lift?!"
+
+***
+
+#### 10:35 AM — Grandpa's Credit Union Card, Pasco on the Map, and Ray's Card
+
+Back around Grandpa Walter's sunny kitchen table twenty minutes later with Pathfinder's printed coast-to-coast timetable spread open beside Mallory's pocket spiral notebook, Mallory traced the westbound columns with her blue pen like a precision diagnostic chart.
+
+![Around the sunlit oak-and-laminate kitchen table of Grandpa Walter's Chesapeake home in August 2001, seventy-nine-year-old retired Navy machinist Walter Lennox slides his blue-and-gold credit union card firmly across the tabletop while seventeen-year-old Gwen Lennox points out the Pasco arrival window on a printed coast-to-coast bus schedule alongside off-duty Mallory Walsh]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p001_walter_kitchen_timetable.jpg#fullwidth)
+
+A Tuesday late-morning departure out of Norfolk ran through Richmond, Roanoke, Bristol, Nashville, and St. Louis by Wednesday evening, crossed Kansas into Denver, Laramie, and Salt Lake City Thursday into Friday night, and pulled into the Pasco Intermodal Terminal in eastern Washington early Saturday morning for a twenty-minute rest stop before crossing the Cascade Mountains into Seattle.
+
+"If we wait until Nolan's bus reaches Seattle on Saturday afternoon, Tammy disappears with him into a city of half a million people where we don't know a single street address," I said fiercely, planting my index finger squarely on *PASCO, WA — ARR 07:40 AM SAT*. "Pasco's one single intermodal building! If someone flies out tomorrow afternoon, we beat that bus right to the Pasco platform!"
+
+Grandpa Walter's seventy-nine-year-old heart couldn't survive six cross-country flights, and at seventeen years old I couldn't rent a car or check into a Washington hotel room by myself. Before I could even ask how on Earth we were going to pull it off, Mallory Walsh looked straight across the laminate table at Grandpa Walter with calm, rock-solid resolve.
+
+"Ray Halstead already cleared my Friday and weekend shifts if you trust me to escort Gwen, Mr. Lennox," Mallory said plainly, zero hesitation in her voice. "Nolan's one of the best people on our team, and no coworker of mine is getting dragged three thousand miles without his wheelchair lift."
+
+Grandpa Walter reached into his pocket for his leather wallet and slid his blue-and-gold Tidewater Maritime Credit Union Visa card squarely between Mallory's notebook and mine.
+
+"Book two seats into Pasco on Meridian Airlines for Friday afternoon—plus a rental car, a clean ground-floor hotel room for Saturday night so that boy can sleep flat off his back before flying, and three return seats coming home Sunday with wheelchair bulkhead assistance for Nolan," Grandpa ordered quietly, his gray Navy eyes flint-steady despite the thin tremor in his knuckles. "I'll sign a notarized guardian travel letter at the credit union branch before noon so Gwen clears every gate with her high-school ID, and I'm holding down this house until you two bring my grandson through that front door."
+
+Only one gut-punch hit us before Mallory and I drove to Norfolk International Airport on Friday afternoon.
+
+At quarter past three on Friday—forty-five minutes after Nolan's two-thirty Friday shift window ticked into his third consecutive unexcused absence on Week A—Mallory stopped inside Store Four-Twenty-One's back office while fifty-two-year-old Ray Halstead hung up a long, tense call with Blue Tech District Human Resources and walked out to the car with a signed reference letter on crisp store letterhead plus his business card with his personal home telephone number handwritten across the back.
+
+"I fought 'em tooth and nail, girls," Ray told Mallory and me quietly beside her open window—speaking with the steady warmth of a grandfather whose own five-year-old granddaughter was autistic. "I told District HR plain as day Nolan didn't walk off his job—when his girlfriend cornered him in Norfolk Tuesday morning, a literal guy like Nolan never connected stepping onto that bus to getting fired here, figuring he'd just call us from the first stop. Corporate's automated attendance computer up at headquarters still won't budge: three missed shifts without pre-approved medical leave triggers automatic termination at eight o'clock tonight with an ineligible-for-rehire flag. Make sure Nolan lists my personal home number instead of corporate's eight-hundred verification line on every application when he gets back—and go bring him home safe."
+
+### Part 2: Five Minutes Before the Restroom Door and Crying Into Four Safe Arms in Pasco
 
 **Date:** 2001-08-25 at 07:42 America/Los_Angeles
 
@@ -1305,7 +2190,7 @@ Panic turned my palms ice-cold. Every wheelchair user on Earth knew an untreated
 
 #### 7:42 AM — Five Minutes Before the Restroom Door
 
-Bleary, harsh Pacific Northwest morning sunlight slanted through the dusty high windows of the Pasco Intermodal Terminal in eastern Washington when our coach groaned into Bay Two after a sleepless overnight haul across Boise, Nampa, and the empty high desert.
+Bleary, harsh Pacific Northwest morning sunlight slanted through the dusty high windows of the Pasco Intermodal Terminal in eastern Washington when our coach groaned into Bay Two after a sleepless overnight haul from Salt Lake City across Boise, Nampa, and the empty high desert.
 
 <pa>Pasco station—twenty-minute rest stop before Yakima, Ellensburg, and Seattle!</pa>
 
@@ -1349,7 +2234,7 @@ Right as Gwen shifted half an inch to keep one arm anchored warm around my back 
 
 Kneeling right down on both knees on the terrazzo in front of my bench so her honest eyes met mine on the level without a trace of flinching or false promises, Mallory covered both of my shaking hands with hers.
 
-"Nolan, listen to me—Ray Halstead and I both called District HR on your behalf and told them you hadn't abandoned your post," Mallory said softly, her voice catching slightly with genuine sorrow on my behalf. "Corporate's automated payroll computer up at headquarters still processed Friday evening's third unexcused absence as an automatic termination with a corporate rehire freeze. Neither Ray nor I had override permissions in the system to stop it. I am so, so sorry, Nolan."
+"Nolan, listen to me—Ray Halstead and I both called District HR on your behalf once Gwen telephoned the store Thursday morning and told them you hadn't abandoned your post," Mallory said softly, her voice catching slightly with genuine sorrow on my behalf. "Corporate's automated payroll computer up at headquarters still processed Friday evening's third unexcused absence as an automatic termination with a corporate rehire freeze. Neither Ray nor I had override permissions in the system to stop it. I am so, so sorry, Nolan."
 
 Hearing those literal words out loud hit my chest ten times harder than Tammy's palm ever could.
 
@@ -1383,11 +2268,11 @@ Hot tears of pure, dizzying relief spilled down my cheeks as the knot crushing m
 
 "Get some rest tonight and let those two bring you home safe, Nolan," Ray said warmly before Mallory took the phone back to thank him and clicked the flip cover shut.
 
-"And losing Store Four-Twenty-One yesterday evening," Mallory added softly, tucking her cell phone back into her tote and meeting my eyes six inches away behind her thin silver wire-rimmed glasses, "also means there isn't a Shift Supervisor pin standing between you and me anymore."
+"And I'm not standing here with a supervisor pin between us anymore, Nolan," Mallory added softly, tucking her cell phone back into her tote and meeting my eyes six inches away behind her thin silver wire-rimmed glasses. "I'm just Mallory, and I'm right in your corner."
 
 Wiping my wet cheeks on my sleeve, my literal brain stared from that white business card up to Mallory's freckled, tear-bright face six inches from mine.
 
-For five straight months back in Chesapeake, Mallory had saved me the quiet corner chair in the breakroom, listened to me talk about protected-memory kernels, told me the bug wasn't in my hardware when Tammy screamed at me, and honored every single boundary in the book—and then the very night I vanished off the Week A schedule, she had broken corporate HR protocol, driven to Grandpa's porch, and flown three thousand miles across the country beside my teenage sister to save me.
+For five straight months back in Chesapeake, Mallory had saved me the quiet corner chair in the breakroom, listened to me talk about protected-memory kernels, and told me the bug wasn't in my hardware when Tammy screamed at me—and then the very morning Gwen called the store, she had dropped everything, driven to Grandpa's porch, and flown three thousand miles across the country beside my teenage sister to save me.
 
 "Mallory," I whispered hoarsely, looking straight into her eyes, "can I hug you right now—just you and me?"
 
@@ -1401,7 +2286,7 @@ Turning squarely toward her on the wooden bench while Gwen happily eased her arm
 
 "Come on, you two," Gwen smiled warmly when Mallory and I finally eased half an inch apart with Mallory's fingers still laced tight through mine. "Mallory's got a rental car parked right outside the curb, an urgent-care clinic down the road to bandage your hip, and a quiet hotel room booked for tonight so you can get a real night's sleep before we fly you home tomorrow."
 
-### Part 4: One Safe King Bed in Pasco, Skipping the Prismatic Corridor, and Three Hops Home
+### Part 3: One Safe King Bed in Pasco, Skipping the Prismatic Corridor, and Three Hops Home
 
 **Date:** 2001-08-25 at 20:15 America/Los_Angeles
 
@@ -1465,7 +2350,7 @@ Every single mile of those three flights felt like watching four days of misery 
 
 When our final evening commuter hop touched down smoothly on the runway of Norfolk International Airport just before eight o'clock Sunday night, humid coastal Virginia pine air greeted us outside the baggage-claim doors like an old friend. Loading my wheelchair into the trunk of Mallory's own familiar silver compact waiting in long-term parking, we rolled down Interstate 64 into Chesapeake and turned up Grandpa Walter's quiet maple-lined street off Eden Way North at eight-thirty—where the porch light blazed golden and seventy-nine-year-old Grandpa Walter stood waiting inside the open front doorway to pull all three of us straight into his arms.
 
-### Part 5: Resting Off the Clock on Eden Way North When the Sky Went Silent
+### Part 4: Resting Off the Clock on Eden Way North When the Sky Went Silent
 
 **Date:** 2001-09-11 at 09:03 America/New_York
 
@@ -1477,11 +2362,11 @@ Then Tuesday morning arrived under a cloudless, brilliant blue Tidewater sky, an
 
 Instead of standing four blocks away surrounded by fifty store televisions when live CSN bulletins cut into the morning broadcast at nine-oh-three—first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of our street, and then federal air-traffic control ordering every commercial passenger plane in the country onto the ground at once—I was right there in Grandpa's family room when every landline circuit across Chesapeake slammed into a rapid fast-busy tone.
 
-Grandpa Walter didn't waste five minutes waiting on dead telephone lines. Slipping his faded dark-blue Navy cap onto his head despite the thin, weathered lines around his mouth from his winter heart stay, he backed his silver-tan four-door sedan straight down the driveway and drove over to Emerald Creek High School himself—standing steady in the crowded attendance office after second-block Latin III to sign frightened seventeen-year-old Gwen out in person and bring her straight back through our front door.
+Grandpa Walter didn't waste five minutes waiting on dead telephone lines. Slipping his faded dark-blue Navy cap onto his head despite the thin, weathered lines around his mouth from his winter heart hospitalization, he backed his silver-tan four-door sedan straight down the driveway and drove over to Emerald Creek High School himself—standing steady in the crowded attendance office after second-block Latin III to sign frightened seventeen-year-old Gwen out in person and bring her straight back through our front door.
 
 With the front deadbolt turned and all four of our matte-silver and matte-charcoal Lofstrand forearm crutches lined up neatly against the living-room wall while distant military fighter patrols rumbled high above an empty Virginia sky, Gwen climbed right onto the family-room sofa bed beside me beneath Grandpa's dark-green and navy-blue plaid wool blanket, and the three of us held tight to one another under one safe roof until evening fell.
 
-### Part 6: Empty Work Polos, Ray's Personal Number, and Home in Studio 205
+### Part 5: Empty Work Polos, Ray's Personal Number, and Home in Studio 205
 
 **Date:** 2001-12-01 at 15:30 America/New_York
 
@@ -1507,59 +2392,23 @@ Those state-college paystubs easily cleared Studio 205 on the second floor of Ha
 
 Now, at half past three on Saturday afternoon, December first, Mallory Walsh drove up to Norfolk off the clock to help us carry our rolling microwave-cart pantry inside tiny eleven-by-eighteen-foot Studio 205. Taking one look at our single corner full-sized bed draped in Grandpa Walter's plaid blanket, Mallory surprised both Gwen and me by saying without a trace of weirdness that brother and sister sharing the one bed that fit so Gwen wasn't out on the street was smart engineering—before walking back out with me onto the second-floor stairwell landing where zero supervisor pin had stood between us since August twenty-fourth.
 
-Adjusting her thin silver wire-rimmed glasses with warm pink dusting her freckles, Mallory told me in crystal-clear syntax that she had been quietly in love with me since Store Four-Twenty-One, and asked me out on our first official Friday-night date up in Ghent—giving us ten peaceful, happy months together before a rainy October Friday night at nine-fifteen when Regional Mobility Supply put Gwen and me on hold for forty-seven minutes.
+Adjusting her thin silver wire-rimmed glasses with warm pink dusting her freckles, Mallory finally told me a secret I had never once guessed back in August: she had been quietly in love with me ever since Store Four-Twenty-One, and asked me out on our first official Friday-night date up in Ghent—giving us ten peaceful, happy months together before a rainy October Friday night at nine-fifteen when Regional Mobility Supply put Gwen and me on hold for forty-seven minutes.
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p001) • [← Return to the Story Crossroads](#crossroads-blue-tech-missed-shift-alarm-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p001) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
-# Story Path: Respect Corporate Protocol & Wait Until Friday's Third No-Show {#crossroads-path-seattle-full-exodus-rescue}
+# Story Path: Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight {#crossroads-path-seattle-full-exodus-rescue}
 
-*Honor corporate HR rules and off-the-clock boundaries—holding back until Friday evening's third missed shift gives you official reason to call Grandpa Walter's landline.*
+*Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night after his third missed shift.*
 
-*[← Return to the Story Crossroads](#crossroads-blue-tech-missed-shift-alarm-2001)*
+*[← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
 # Seattle Rescue Route: Puget Sound General and Coming Home
 
 ## Chapter 1B: Pasco, Puget Sound General, and Grandpa Walter's Promise
 
-### Part 1: Bitter Wind in Colby, US-287, and Breaking Skin in Salt Lake
-
-**Date:** 2001-08-24 at 02:40 America/Chicago
-
-![At 2:40 AM outside a lonely, windswept highway travel plaza in Colby, Kansas under green-lit diesel canopies and pitch-black prairie sky, weary twenty-three-year-old Nolan Lennox (5-foot-7, olive jacket over navy tee and jeans) leans quietly on his two matte-silver single-tube Lofstrand forearm crutches beside a diner walkway pillar looking across at petite five-foot-tall Tammy sitting hunched and regretful on the concrete curb while their unbranded silver-and-blue highway coach refuels in the background.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p001_colby_kansas_truckstop.jpg)
-
-#### 2:40 AM — Facing East Outside the Colby Travel Plaza
-
-Back in Virginia on Wednesday night, Mallory Walsh had slipped her car key into her ignition, respected corporate human-resources protocol and the boundary around a spoken-for employee, and driven home to wait properly until Friday evening's third unexcused absence before telephoning Grandpa Walter's house off Eden Way North—meaning nobody in Chesapeake even knew Tammy had taken me out of Tidewater while our fourth Pathfinder cruiser pushed deep into the Great Plains.
-
-Out under the flickering green diesel canopy of a windswept highway travel plaza in Colby, Kansas at twenty minutes to three on Friday morning, nothing existed in any direction except flat black prairie, cold grease traps, and the hot, grinding pain radiating up from the base of my spine.
-
-Leaning heavily on both matte-silver single-tube Lofstrand forearm crutches beside a concrete diner pillar while our tanks fueled after Kansas City and Topeka, I watched Tammy walk slowly away from the bus line toward the far edge of the asphalt lot.
-
-She stopped alone beside the low concrete curb, facing straight east—back down dark Interstate 70 toward Missouri, Tennessee, and Virginia.
-
-Under the harsh sodium floodlight, Tammy didn't realize anyone was looking at her. Her straight black hair hung limp and unbrushed over the tender swelling left by my falling steel wheelchair legrests outside St. Louis Municipal Airport, her chunky white platform sneakers were gray with road grit, and as a pair of eastbound eighteen-wheelers thundered past toward home, her posture slumped inside her pastel-blue fleece cardigan.
-
-For ten silent, unguarded seconds in the Kansas wind, sheer exhaustion stripped the mask clean off Tammy's eyes: even Tammy was having second thoughts, realizing the magnitude of this ninety-six-hour nightmare and wishing she were back inside her Chesapeake trailer.
-
-Adjusting my grip on my silver crutch handles, I swung quietly halfway across the concrete toward her. "Tammy," I rasped softly, testing that single crack of doubt. "There's an eastbound schedule board right inside the diner. If we turn around here with what's left of your cash—"
-
-Hearing me say it out loud snapped her pride shut like a steel trap. Straightening her shoulders, Tammy turned her back squarely on the East without another glance at the interstate.
-
-"Shut up and get back in line, Nolan," she snapped, marching straight back toward the aluminum stairwell. "Nobody's turning around."
-
-***
-
-#### 1:20 PM — Thin Air in Denver, US-287, and Midnight Fire in Salt Lake
-
-Midday in Denver brought thin, dizzying mile-high air that left my chest tight every time I hauled myself up and down four steep coach steps on swollen wrists, while hunger twisted my empty stomach and a sharp, secret fire began burning steadily underneath my left sitting bone. Afraid that asking for food or medical help would only set Tammy screaming in another crowded station, I bit my tongue and endured the transfer in silence.
-
-North of Fort Collins up Interstate 25, our driver announced over the PA mic that forty-five-foot commercial Pathfinder coaches bypassed steep Interstate 70 and the high-altitude grades of the Continental Divide Tunnel—cutting northwest up two-lane US Highway 287 across the high windswept basin into Wyoming to rejoin Interstate 80 at Laramie. Five straight hours of rough two-lane ranchland vibration hammered straight through the unpadded vinyl bench into my hips.
-
-By midnight inside the Salt Lake City terminal restroom—more than eighty hours wedged upright without my contoured foam wheelchair cushion or room to shift my weight, while Tammy snapped outside the door that the driver wouldn't wait—my trembling fingers brushed hot, swollen, broken skin over my left sitting bone. A severe pressure ulcer had already torn open beneath my jeans, spiking a low, shivering fever behind my eyes. When I crutched out to Gate Nine pale and begging for an emergency room, Tammy answered with a disgusted roll of her eyes, grabbed my wrist, and pulled me straight onto the overnight Boise and Washington coach.
-
-### Part 2: Fog in Pasco, Across the Cascades, and Abandoned in Seattle
+### Part 1: Fog in Pasco, Across the Cascades, and Abandoned in Seattle
 
 **Date:** 2001-08-25 at 07:45 America/Los_Angeles
 
@@ -1567,7 +2416,9 @@ By midnight inside the Salt Lake City terminal restroom—more than eighty hours
 
 #### 7:45 AM — Fog Behind a Locked Restroom Door in Pasco
 
-By quarter to eight Saturday morning at the Pasco Intermodal Terminal in eastern Washington—after grinding across the Idaho line through Boise, Nampa, and the bleak predawn high desert with nobody from Virginia standing on the platform to stop us—ninety hours without real sleep and the deep, throbbing burn under my broken left sitting-bone skin had turned the bright tiled concourse into swimming, cotton-stuffed tunnel vision where I could barely string four words together.
+Back in Chesapeake on Thursday morning, Gwen had set the beige kitchen handset gently back onto its wall hook—deciding not to embarrass me at my register over what looked like another stubborn three-week Tammy silent treatment—meaning nobody in Virginia learned I was missing until Store Four-Twenty-One telephoned Grandpa Walter's house after Friday evening's third unexcused absence, far too late for any airplane to beat our bus into eastern Washington.
+
+By quarter to eight Saturday morning at the Pasco Intermodal Terminal—after grinding across the Idaho line through Boise, Nampa, and the bleak predawn high desert with nobody from home standing on the platform to stop us—ninety hours without real sleep and the deep, throbbing burn under my broken left sitting-bone skin had turned the bright tiled concourse into swimming, cotton-stuffed tunnel vision where I could barely string four words together.
 
 Walking right beside my dragging silver forearm crutches toward the quiet rear restroom corridor while the other passengers queued for coffee up front, Tammy didn't yell or shove me at all. Out of nowhere after four days of snapping and cold shoulders, she slipped her arm softly through mine and dropped straight back into that warm, sugary Week-One voice that my exhausted, literal brain had been conditioned for two years to obey whenever my defenses were gone.
 
@@ -1669,7 +2520,7 @@ Behind the glass, the ticket agent didn't question me, belittle me, or ask a sin
 
 Snapping my steel wheel locks down with shaking fingers, I sat crying quietly beside the lowered counter while he spoke clearly and urgently into the black telephone receiver—asking dispatch for an emergency aid car and an officer at the Downtown Pathfinder ticket counter right away—before hurrying out through the staff side door with a cup of cool water to stand guard beside my shoulder until flashing red paramedic lights painted the rain-streaked glass blue and crimson.
 
-### Part 3: IV-to-Oral Step-Down, Seattle Police, and Ms. Rivera's Plain Truth
+### Part 2: IV-to-Oral Step-Down, Seattle Police, and Ms. Rivera's Plain Truth
 
 **Date:** 2001-08-28 at 14:15 America/Los_Angeles
 
@@ -1703,7 +2554,7 @@ Checking the receding border marked in surgical pen around my sterile hydrocollo
 
 Five minutes later, Ms. Rivera was already dialing Chesapeake at the nurses' desk—where neither seventeen-year-old Gwen, four days shy of starting junior year after Labor Day, nor Mallory Walsh back at Store Four-Twenty-One intended to make me wait one single extra hour.
 
-### Part 4: Labor Day Weekend Reunion in Seattle and Wide Awake by Sea-Tac
+### Part 3: Labor Day Weekend Reunion in Seattle and Wide Awake by Sea-Tac
 
 **Date:** 2001-08-31 at 13:15 America/Los_Angeles
 
@@ -1725,11 +2576,11 @@ Propping both charcoal crutches cleanly against the discharge counter, Gwen bent
 
 All week while the IV drip brought my fever down, Gwen and Grandpa Walter had carefully avoided talking about Store Four-Twenty-One over the hospital phone—telling me only to focus one hundred percent on breaking my infection so the doctor would clear me before Labor Day. The instant Gwen eased half a step back beside my right wheel with one hand still resting warm on my shoulder and I looked straight up into Mallory Walsh's unmistakable blue-gray eyes three thousand miles from Emerald Creek Parkway, that single unanswered question burst straight out of my chest.
 
-"Mallory—you came all the way out here!" My voice cracked wide open with sudden, desperate hope as both of my hands caught hers. "Did Mr. Halstead put me on medical leave once you called Grandpa's house last Friday?! Please tell me—is there *any* way I can get my job at Blue Tech back?!"
+"Mallory—you came all the way out here!" My voice cracked wide open with sudden, desperate hope as both of my hands caught hers. "Did Mr. Halstead put me on medical leave once the store called Grandpa's house last Friday?! Please tell me—is there *any* way I can get my job at Blue Tech back?!"
 
 Mallory didn't stand above my wheelchair or feed me a gentle lie to save for Virginia. Dropping cleanly onto both knees right on the hospital linoleum beside my front footrests so her eyes met mine dead on the level behind her wire-rimmed glasses, she held both of my hands steady and warm in hers.
 
-"Nolan, I promised myself I would always tell you the exact truth," Mallory said softly, her own voice thick with emotion. "Because I waited until last Friday evening's third missed shift on August twenty-fourth to call your grandfather's house, corporate's automated payroll computer up at headquarters had already processed an automatic job-abandonment termination with a corporate rehire freeze before Monday morning. Ray Halstead appealed straight to District HR with your hospital admission fax—and corporate still refused to unlock your employee number. I am so sorry I waited until Friday, Nolan."
+"Nolan, I promised myself I would always tell you the exact truth," Mallory said softly, her own voice thick with emotion. "Because corporate HR rules kept the store from calling your grandfather's house until last Friday evening's third missed shift on August twenty-fourth, corporate's automated payroll computer up at headquarters had already processed an automatic job-abandonment termination with a corporate rehire freeze before Monday morning. Ray Halstead appealed straight to District HR with your hospital admission fax—and corporate still refused to unlock your employee number. I am so, so sorry, Nolan."
 
 Even after ten days of highway misery, Pasco, and hospital needles, hearing out loud that I had permanently lost my Blue Tech job stung so brutally hard that all the breath went clean out of my lungs.
 
@@ -1767,7 +2618,7 @@ Tears of overwhelming relief spilled hot down my cheeks as the terror crushing m
 
 "Get home safe before Labor Day, sailor," Ray said warmly before Mallory thanked him, clicked her flip phone shut, and rested her warm hand back over mine.
 
-"Every single mile of the way," Mallory murmured softly, meeting my eyes behind her thin silver wire-rimmed glasses. "And losing Blue Tech last Friday also means there isn't a Shift Supervisor pin standing between you and me anymore."
+"Every single mile of the way," Mallory murmured softly, meeting my eyes behind her thin silver wire-rimmed glasses. "And there isn't a Shift Supervisor pin standing between us anymore, Nolan—I'm just Mallory, and I'm right beside you and Gwen."
 
 Wiping my wet cheeks on my wrist, I looked straight across two inches of air into Mallory's honest, freckled face—letting the whole picture sink into my literal brain at once.
 
@@ -1813,7 +2664,7 @@ All night long, neither woman loosened her hold around me once—even after midn
 
 ![Inside a dimly lit ground-floor accessible airport hotel room near Sea-Tac on Friday night, August 31, 2001, twenty-three-year-old Nolan Lennox lies wide awake and tensely hypervigilant in the middle of the wide king-sized bed staring toward the shadowed deadbolted hallway door while seventeen-year-old sister Gwen Lennox on one side and twenty-three-year-old Mallory Walsh on his other side cuddle tightly and protectively around him, with Nolan's manual wheelchair by the blackout curtains and all four shorter matte-silver and taller matte-charcoal single-tube Lofstrand forearm crutches lined up beside the nightstand]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p004_hotel_king_bed_wide_awake.jpg#fullwidth)
 
-### Part 5: Skipping the Prismatic Corridor via Midway and Home Before Junior Year
+### Part 4: Skipping the Prismatic Corridor via Midway and Home Before Junior Year
 
 **Date:** 2001-09-01 at 07:20 America/Los_Angeles
 
@@ -1857,7 +2708,7 @@ That Labor Day Monday—after Danny from Blue Tech's warehouse and a Chesapeake 
 
 Only nights on Grandpa's unfolded downstairs family-room sofa bed—where Puget Sound General's physician had ordered me to keep resting flat off my healing left sitting bone while finishing my oral antibiotics—betrayed what Pasco had left behind inside my nervous system: even under my own childhood ceiling with Gwen checking on me before bed, every creak of the floorboards or passing car headlight outside the curtains snapped my eyes wide open in the dark, sleeping with one ear open as if Tammy might somehow step out of the shadows again.
 
-### Part 6: Resting Off My Hip on Eden Way North When the Sky Went Silent
+### Part 5: Resting Off My Hip on Eden Way North When the Sky Went Silent
 
 **Date:** 2001-09-11 at 09:03 America/New_York
 
@@ -1873,7 +2724,7 @@ Refusing to wait five minutes on dead landline circuits, Grandpa backed his silv
 
 With the front deadbolt turned and all four of our matte-silver and matte-charcoal Lofstrand forearm crutches lined up neatly beside the sofa bed, Gwen climbed straight under Grandpa's dark-green and navy-blue plaid wool blanket beside me and locked both arms tightly around my shoulders—quieting the tremor in my hands the way only my sister could while the three of us held onto each other under one safe Chesapeake roof until dark.
 
-### Part 7: Eighteen Candles Around Grandpa's Table, Ray's Home Line, and Studio 205
+### Part 6: Eighteen Candles Around Grandpa's Table, Ray's Home Line, and Studio 205
 
 **Date:** 2001-10-19 at 18:30 America/New_York
 
@@ -1895,13 +2746,13 @@ Without retail shifts pulling me away through late October, Gwen and I navigated
 
 Following Ray Halstead's exact warning over Mallory's cell phone back in Seattle, I left Blue Tech's corporate eight-hundred employee-verification number completely off my CCHR application so corporate's automated ineligible-for-rehire flag couldn't disqualify me, and wrote Ray's direct home phone number right into the supervisor box instead. When CCHR's campus IT director dialed Ray's house after my four-minute TCP/IP practical interview, fifty-two-year-old Ray picked up on the second ring and gave me a glowing fifteen-minute professional review—explaining plainly that I had been stranded out of state in a medical emergency after twenty-two spotless months and calling me the sharpest Quantum OS 2000 technician he had ever supervised—landing me the seated campus workbench job two weeks before moving day at two dollars more an hour than retail ever paid.
 
-On Saturday afternoon, December first, Gwen and I unlocked Studio 205 on the second floor of Harborview Towers—a twenty-story nineteen-sixty-five brick-and-concrete high-rise overlooking The Hague inlet off West Brambleton Avenue in Norfolk, six blocks from Ghent High School where Gwen transferred Monday morning to finish eleventh grade, and one six-minute ride down CVTA Route 2 or Route 11 from my CCHR lab bench. When Mallory Walsh carried our rolling microwave-cart pantry inside, took one look at our single corner full-sized bed draped in Grandpa Walter's plaid blanket, and surprised both Gwen and me by saying plainly that sharing the one bed that fit so Gwen wasn't out on the street made complete engineering sense—before walking out onto the second-floor stairwell landing to confess she had been in love with me since Store Four-Twenty-One and becoming my girlfriend—every outward piece of our life clicked whole.
+On Saturday afternoon, December first, Gwen and I unlocked Studio 205 on the second floor of Harborview Towers—a twenty-story nineteen-sixty-five brick-and-concrete high-rise overlooking The Hague inlet off West Brambleton Avenue in Norfolk, six blocks from Ghent High School where Gwen transferred Monday morning to finish eleventh grade, and one six-minute ride down CVTA Route 2 or Route 11 from my CCHR lab bench. When Mallory Walsh carried our rolling microwave-cart pantry inside, took one look at our single corner full-sized bed draped in Grandpa Walter's plaid blanket, and surprised both Gwen and me by saying plainly that sharing the one bed that fit so Gwen wasn't out on the street made complete engineering sense—before walking out onto the second-floor stairwell landing to confess a secret I had never once suspected back in Seattle: that she had been quietly in love with me ever since Store Four-Twenty-One, and becoming my girlfriend—every outward piece of our life clicked whole.
 
 Only deep in the middle of the night inside Studio 205—curled close beside Gwen under Grandpa's plaid blanket whenever a radiator pipe clanked or footsteps echoed past Door 205—did my chest still jolt awake in cold terror remembering Pasco's deadbolt, carrying one quiet scar across ten otherwise happy months until a rainy October Friday night at nine-fifteen when Regional Mobility Supply's hold music warbled past forty-seven minutes and the air beside our dresser shimmered warm amber.
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p001) • [← Return to the Story Crossroads](#crossroads-blue-tech-missed-shift-alarm-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p001) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
 ***
 
@@ -2055,7 +2906,16 @@ Even better, when I worked up the nerve at our quiet breakroom corner table the 
 
 Every blister pack of seventy-five-ohm coaxial splitters in Aisle Four hung flush with the front plastic lip of its peg hook under half-lit metal-halide ceiling lamps, ninety minutes into a quiet Tuesday morning that smelled like cardboard freight and floor buffer wax.
 
+*[On other Story Paths:]*
+
 Three weeks of sleeping back upstairs in my childhood full-sized bed under Grandpa Walter's roof—after breaking free of Tammy at the Norfolk bus station in late August—had finally begun settling my nervous system back into one piece. Because my calves felt tight from helping Grandpa rake early pine needles off the driveway yesterday evening, I had rolled the four flat blocks over to Blue Tech in my manual wheelchair with both of my matte-silver Lofstrand forearm crutches strapped upright in the holder tubes behind my backrest, clocked in right at eight-thirty for my five-hour opening shift, and rolled back to Home Theater while the front glass doors stayed locked until ten.
+
+* * *
+
+*[If continuing from Story Path: Seattle Pathfinder Exodus:]*
+
+Three weeks of sleeping back upstairs in my childhood full-sized bed under Grandpa Walter's roof—after breaking free of Tammy's westbound bus trip in late August—had finally begun settling my nervous system back into one piece. Because my calves felt tight from helping Grandpa rake early pine needles off the driveway yesterday evening, I had rolled the four flat blocks over to Blue Tech in my manual wheelchair with both of my matte-silver Lofstrand forearm crutches strapped upright in the holder tubes behind my backrest, clocked in right at eight-thirty for my five-hour opening shift, and rolled back to Home Theater while the front glass doors stayed locked until ten.
+
 
 Along the darkened back feature wall, all fifty display televisions—curved twenty-seven-inch and thirty-six-inch cathode-ray tubes, hulking rear-projection cabinets, and two brand-new flat plasma screens bolted above the center rack—sat completely black and silent, waiting for nine-thirty when we normally flipped on the muted corporate movie-trailer loop.
 
@@ -2253,9 +3113,9 @@ My palms felt damp where I wiped them against my jeans knees. Because Tammy had 
 
 * * *
 
-*[If continuing from Story Path: Ticket Snap Refuse Boarding:]*
+*[If continuing from Story Path: Norfolk Ticket Counter:]*
 
-My palms felt damp where I wiped them against my jeans knees. Because Tammy had boarded that Richmond coach alone back in August without ever signing a roommate release, my written non-renewal notice at Mr. Pruitt's office wouldn't clear my name off her Pinecrest Court trailer lease until midnight on November thirtieth, meaning I couldn't sign a new apartment lease until December first. Worse, spending the past month calling every modern apartment complex around Emerald Creek had taught me a cold math lesson: every suburban one- and two-bedroom near Blue Tech demanded paystubs showing three times monthly rent—over seven hundred and fifty dollars a month—leaving zero chance of qualifying on part-time retail hours. The one place in Hampton Roads where my paystubs actually cleared was right across the river in Norfolk: Studio 205, a three-hundred-ninety-five-dollar utilities-included second-floor efficiency inside Harborview Towers, a twenty-story nineteen-sixty-five high-rise overlooking The Hague inlet off West Brambleton Avenue right on CVTA Routes 2 and 11 and six blocks from Ghent High School. All afternoon a quiet knot of nervousness had sat under my ribs—wondering if six-foot-one Gwen would hear *rectangular one-person Norfolk studio with one bed and transferring schools mid-junior year* and wish she could go find roommates instead.
+My palms felt damp where I wiped them against my jeans knees. Because Tammy had kept riding west on Pathfinder alone back in August without ever signing a roommate release, my written non-renewal notice at Mr. Pruitt's office wouldn't clear my name off her Pinecrest Court trailer lease until midnight on November thirtieth, meaning I couldn't sign a new apartment lease until December first. Worse, spending the past month calling every modern apartment complex around Emerald Creek had taught me a cold math lesson: every suburban one- and two-bedroom near Blue Tech demanded paystubs showing three times monthly rent—over seven hundred and fifty dollars a month—leaving zero chance of qualifying on part-time retail hours. The one place in Hampton Roads where my paystubs actually cleared was right across the river in Norfolk: Studio 205, a three-hundred-ninety-five-dollar utilities-included second-floor efficiency inside Harborview Towers, a twenty-story nineteen-sixty-five high-rise overlooking The Hague inlet off West Brambleton Avenue right on CVTA Routes 2 and 11 and six blocks from Ghent High School. All afternoon a quiet knot of nervousness had sat under my ribs—wondering if six-foot-one Gwen would hear *rectangular one-person Norfolk studio with one bed and transferring schools mid-junior year* and wish she could go find roommates instead.
 
 
 "Hey, Gwenny... my written notice at Pinecrest doesn't clear until the end of November, so I can't sign a lease on my own place until December first," I said, rubbing the back of my neck. "Every apartment around Emerald Creek wanted way more income than Blue Tech pays part-timers, so the one place I qualified for is across the river in Norfolk—Studio 205 on the second floor of Harborview Towers off West Brambleton Avenue, right on the two and eleven buses and six blocks from Ghent High School. It's tiny—literally an eleven-by-eighteen-foot box built for one person, only big enough for my one full-sized bed in the corner and a dorm fridge under the counter. Still, come December first... do you want to come live with me?"
@@ -2326,9 +3186,9 @@ At midnight on November thirtieth—after more than three straight months withou
 
 * * *
 
-*[If continuing from Story Path: Ticket Snap Refuse Boarding:]*
+*[If continuing from Story Path: Norfolk Ticket Counter:]*
 
-At midnight on November thirtieth—more than three full months after Tammy boarded that westbound Pathfinder coach in Norfolk without signing an early roommate release, leaving Mr. Pruitt's office unable to take Nolan off the Pinecrest Court paperwork a day sooner—my brother's written non-renewal notice expired right on schedule and severed his name off Tammy's lease forever without Nolan dialing her number once.
+At midnight on November thirtieth—more than three full months after Tammy rode west on Pathfinder alone back in August without signing an early roommate release, leaving Mr. Pruitt's office unable to take Nolan off the Pinecrest Court paperwork a day sooner—my brother's written non-renewal notice expired right on schedule and severed his name off Tammy's lease forever without Nolan dialing her number once.
 
 
 By quarter past four on Saturday afternoon, December first, with the estate realtor's fresh *UNDER CONTRACT* rider hanging out on Grandpa Walter's front lawn in Chesapeake and zero lease conflicts left anywhere in Virginia, we walked out of the ground-floor leasing office of Harborview Towers—a twenty-story nineteen-sixty-five brick-and-concrete high-rise overlooking The Hague inlet off West Brambleton Avenue in Norfolk, right on CVTA Routes 2 and 11 and six blocks from Ghent High School where I was starting Monday morning to finish eleventh grade—holding two brand-new brass keys, unloaded Nolan's furniture out of a borrowed pickup from the second bay of Grandpa's garage, and unlocked Studio 205 together—where I took one look inside our tiny rectangular apartment, burst out laughing with pure happiness, and hugged my brother right in the centered entry doorway.
@@ -2585,13 +3445,13 @@ Standing right beside the brass planter rail in chunky white platform sneakers, 
 
 *[On other Story Paths:]*
 
-I hadn't laid eyes on her in more than nine months—not since two security guards escorted her out of the Norfolk Pathfinder terminal after she slapped me across the face in front of thirty witnesses, and not once through all ninety days my name stayed stuck on Mr. Pruitt's trailer lease until November thirtieth without her ever signing an early roommate release.
+I hadn't laid eyes on her in more than nine months—not since Tammy slapped me across the face in front of witnesses at the Norfolk Pathfinder terminal back in August when I refused to go to Seattle with her, and not once through all ninety days my name stayed stuck on Mr. Pruitt's trailer lease until November thirtieth without her ever signing an early roommate release.
 
 * * *
 
-*[If continuing from Story Path: Ticket Snap Refuse Boarding:]*
+*[If continuing from Story Path: Seattle Pathfinder Exodus:]*
 
-I hadn't laid eyes on her in more than nine months—not since I refused the steep Gate Four steps at the Norfolk Pathfinder terminal and two security guards ordered her onto the departing Richmond coach alone after she slapped me across the face in front of forty witnesses, and not once through all ninety days my name stayed stuck on Mr. Pruitt's trailer lease until November thirtieth because she had ridden west without ever signing an early roommate release.
+I hadn't laid eyes on her in more than nine months—not since I broke free of her westbound Pathfinder bus trip back in August and left her to ride on toward Seattle alone, and not once through all ninety days my name stayed stuck on Mr. Pruitt's trailer lease until November thirtieth without her ever signing an early roommate release.
 
 
 Riding up from the second-floor concourse, Tammy had spotted me from the escalator landing—and for two seconds her doe-brown eyes darted in sheer, jarring disbelief from my clean collared shirt, to Gwen sitting tall and calm in her wheelchair across the table, and straight down to Mallory Walsh's fingers laced unmistakably through mine on the tabletop.
@@ -2638,13 +3498,13 @@ Right across the table, Gwen clicked both wheelchair wheel locks tight, reached 
 
 *[On other Story Paths:]*
 
-"And look right over by the glass elevator bank, Tammy," Gwen said coolly, nodding her chin toward two uniformed Admiral Center security officers strolling steadily along the third-floor skylight walkway forty feet away. "Last August when you lost your temper in Norfolk, security walked you out of the Pathfinder station. Keep standing by our table trying to start a scene, and they can walk you down to the thirteen bus stop too."
+"And look right over by the glass elevator bank, Tammy," Gwen said coolly, nodding her chin toward two uniformed Admiral Center security officers strolling steadily along the third-floor skylight walkway forty feet away. "Last August when you lost your temper in Norfolk, Pathfinder security stepped right in before calling Norfolk PD. Keep standing by our table trying to start a scene, and mall security can walk you down to the thirteen bus stop too."
 
 * * *
 
-*[If continuing from Story Path: Ticket Snap Refuse Boarding:]*
+*[If continuing from Story Path: Seattle Pathfinder Exodus:]*
 
-"And look right over by the glass elevator bank, Tammy," Gwen said coolly, nodding her chin toward two uniformed Admiral Center security officers strolling steadily along the third-floor skylight walkway forty feet away. "Last August when you lost your temper in Norfolk, Pathfinder security gave you ten seconds to get on your bus alone before calling Norfolk PD. Keep standing by our table trying to start a scene, and mall security can walk you down to the thirteen bus stop too."
+"And look right over by the glass elevator bank, Tammy," Gwen said coolly, nodding her chin toward two uniformed Admiral Center security officers strolling steadily along the third-floor skylight walkway forty feet away. "Last August when Nolan walked away from your Seattle trip, terminal staff made sure his wheelchair came right off that bus so he could come home. Keep standing by our table trying to start a scene, and mall security can walk you down to the thirteen bus stop."
 
 
 For four ragged seconds Tammy stared from Gwen towering calm and immovable across the table, to Mallory sitting unshakeably beside me with her fingers laced through mine, to the two approaching mall security uniforms—realizing with visible, suffocating fury that her biggest piece of ammunition had exploded harmlessly into thin air. She couldn't make Mallory flinch, she couldn't turn Mallory against Gwen, and she couldn't make me crawl back.
@@ -2681,13 +3541,13 @@ Gwen reached toward the kitchen end of our small rectangle, popped open the tiny
 
 *[On other Story Paths:]*
 
-For just a second, the word *dark* snagged on an ugly memory I hated—that suffocating single-wide trailer off Route 13 in Chesapeake, and sitting humiliated in tears in my wheelchair in the middle of the Norfolk Pathfinder terminal a year ago after Tammy smacked me across the face before she even reached the ticket counter. Even after watching Mallory and Gwen shut Tammy down cold at The Admiral Center back in June so she never dared approach our table again, my jaw tightened half a millimeter before I realized my expression had shifted.
+For just a second, the word *dark* snagged on an ugly memory I hated—that suffocating single-wide trailer off Route 13 in Chesapeake, and sitting humiliated in tears in my wheelchair in the middle of the Norfolk Pathfinder terminal a year ago after Tammy smacked me across the face when I refused to go to Seattle with her. Even after watching Mallory and Gwen shut Tammy down cold at The Admiral Center back in June so she never dared approach our table again, my jaw tightened half a millimeter before I realized my expression had shifted.
 
 * * *
 
-*[If continuing from Story Path: Ticket Snap Refuse Boarding:]*
+*[If continuing from Story Path: Seattle Pathfinder Exodus:]*
 
-For just a second, the word *dark* snagged on an ugly memory I hated—that suffocating single-wide trailer off Route 13 in Chesapeake, and sitting humiliated in tears in my wheelchair in the middle of the Norfolk Pathfinder terminal a year ago after I refused those steep Gate Four bus steps and Tammy smacked me across the face before boarding for Richmond alone. Even after watching Mallory and Gwen shut Tammy down cold at The Admiral Center back in June so she never dared approach our table again, my jaw tightened half a millimeter before I realized my expression had shifted.
+For just a second, the word *dark* snagged on an ugly memory I hated—that suffocating single-wide trailer off Route 13 in Chesapeake, and sitting trapped on a westbound Pathfinder bus seat with my folded wheelchair locked underneath the floor before I finally spoke up and came home. Even after watching Mallory and Gwen shut Tammy down cold at The Admiral Center back in June so she never dared approach our table again, my jaw tightened half a millimeter before I realized my expression had shifted.
 
 
 Gwen spotted it instantly. She always did.
