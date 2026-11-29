@@ -6,7 +6,63 @@ title: "The Uncharted Waystation"
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 1: Aisle Four, Cutback Transfers, and Ready for Everything
+### Part 1: Polished Crutch Tips, Cinnamon Oatmeal, and Four Flat Blocks to Work
+
+**Date:** 1999-10-23 at 07:50 America/New_York
+
+![On the sunlit gray wooden covered front porch landing of Grandpa Walter Lennox's red-brick and cream-siding Chesapeake home on a golden late-October 1999 Saturday morning at the top of the sturdy 1:12 wooden wheelchair ramp, six-foot-one sixteen-year-old sister Gwen Lennox (burgundy plaid flannel shirt and jeans) wraps both arms warmly around her shorter five-foot-seven twenty-one-year-old brother Nolan Lennox (royal-blue work polo shirt with white laminated badge, backpack, and jeans) in an unhurried goodbye hug before his morning shift, beside Nolan's black manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright behind the backrest and Gwen's two taller matte-charcoal single-tube Lofstrand forearm crutches leaning neatly against the brick wall by the open front door.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_morning_shift_goodbye_hug.jpg)
+
+#### 7:50 AM — Polished Crutch Tips and a Square Badge Clip
+
+Turning both of my matte-silver Lofstrand forearm crutches upside down across the edge of my made-up full-sized bed, I ran my thumb over the concentric rubber treads on each gray bottom tip to verify neither ferrule had worn smooth along the outer heel.
+
+Both treads bit clean and sharp against my skin—zero trapped driveway grit, zero uneven slant, both spring-loaded height pins locked tight in the fourth hole up from the ankle, and both gray open forearm cuffs pivoting smoothly on their side hinges without a squeak. Grandpa Walter had taught my kid sister Gwen and me to inspect our crutch tips every Saturday morning back in elementary school the exact same way a retired Navy machinist checked micrometer jaws before turning a shaft, and thirteen years later my twenty-one-year-old brain still liked starting the weekend with hardware I had verified with my own two hands.
+
+Standing up beside my oak dresser in crisp dark-blue jeans, I buttoned a freshly ironed royal-blue Blue Tech polo shirt up to the second placket button, smoothed the collar flat in the mirror without bothering to look myself directly in the eyes, and clipped my laminated associate name badge onto the upper left chest of my shirt until the white plastic rectangle hung dead level with the floor.
+
+My digital wristwatch chimed softly once on the dresser top: seven-fifty-five.
+
+Right on the dot. Five minutes down the stairs and down the hall for breakfast, sixteen minutes at the kitchen table for oatmeal and Gwen's geometry check, four minutes to rinse my bowl and strap my crutches behind my wheelchair backrest, and an easy eight-minute roll down four flat blocks of Eden Way North put me rolling through the automatic sliding glass doors of the Emerald Creek Blue Tech at eight-twenty-two—eight calm minutes ahead of my eight-thirty Saturday morning punch-in.
+
+Sliding my forearms into the gray hinged cuffs and slinging my canvas work backpack over one shoulder, I stepped out into our quiet upstairs hallway and took the carpeted oak stairs down one steady, unhurried riser at a time—left palm gliding down the smooth oak wall rail Grandpa had lag-bolted into every stud, both silver crutches held paired in my right hand—while the warm downstairs smell of percolator coffee, toasted oats, and cinnamon floated up to meet me.
+
+***
+
+#### 8:02 AM — Tangent Tables, Percolator Coffee, and Hugging Gwen Goodbye
+
+Sunlight slanted gold through the maple trees outside our eat-in kitchen bay window, lighting the pencil height ticks Grandpa had marked up the white doorframe trim over the years and warming the linoleum where sixteen-year-old Gwen already had two spiral Honors binders and a graphing calculator spread across half the oak table.
+
+"Morning, clockwork," Gwen grinned over her mug of hot cocoa, her wavy light-brown hair still damp at the ends from our downstairs roll-in shower and her tall matte-charcoal Lofstrand forearm crutches leaned neatly against the oak wainscoting beside her chair. Even sitting down in a burgundy plaid flannel shirt over a plain tee, my freshman little sister sat nearly shoulder-to-shoulder with me standing up—having blown straight past my five-foot-seven mark back in middle school on her way to six-foot-one. "Bet you fifty cents your name badge is level within half a degree."
+
+"Zero reason to wear a crooked rectangle when a straight clip takes two seconds," I answered reasonably, clicking across the linoleum to take my chair beside her while seventy-seven-year-old Grandpa Walter turned from the stove in his pressed plaid shirt and set a steaming stoneware bowl of cinnamon oatmeal squarely on my placemat before refilling his own Navy coffee mug.
+
+"Morning, Nolan," Grandpa said warmly, folding the Saturday Tidewater newspaper back to the hardware circular as he sat down at the head of the table. "You working Home Theater until twelve-thirty today?"
+
+"Eight-thirty to twelve-thirty in Aisle Four, sir," I nodded, lining my spoon parallel to my napkin before taking my first bite. "Restocking the seventy-five-ohm RG-six coaxial pegs and covering Register Three before noon rush. Should be rolling back up our ramp right at twelve-forty-five, forty-five minutes ahead of your one-thirty pills."
+
+"No rush on my account, boy—your sister and I aren't going anywhere except raking maple leaves off the driveway apron," Grandpa chuckled.
+
+Between spoonfuls of oatmeal, Gwen angled three sheets of neat graph-paper ellipse equations toward my elbow—not turning the binder upside down, just tilting it right into my line of sight the way we had worked together our whole lives—so I could verify her cosine signs on an orbital-period problem set she was working ahead on for astronomy club. Checking numbers at our sunlit table while the refrigerator hummed low and Grandpa read hardware prices aloud felt like letting every gear inside my head mesh in clean oil: nobody at this table ever dropped unannounced riddles, spoke in sarcasm I had to decode backward, or minded that I liked knowing what every fifteen-minute block of my Saturday looked like before I stepped out the door.
+
+At eight-sixteen on the kitchen wall clock, I carried my empty stoneware bowl to the sink, rinsed every trace of oatmeal clean under warm tap water, set it neatly in the drying rack, and clicked down our widened thirty-six-inch hallway toward the front foyer where both of our black manual wheelchairs sat parked side by side—mine set lower for a five-foot-seven frame, Gwen's set tall with extended footrest hangers. Crutches were fine for bedrooms, stairs, and six paces between stove and table; anytime either of us went past the front porch—whether four blocks to work or riding CVTA Route 15 across town—wheels beat bruising your palms against concrete by a mile.
+
+Behind me, tall rubber crutch tips clicked briskly down the hallway as Gwen followed me out onto the covered front porch landing to see me off.
+
+Stepping out through the open front door into crisp fifty-eight-degree late-October sunshine, I slotted both of my shorter matte-silver single-tube Lofstrand forearm crutches upright into the vertical canvas-and-steel holder tubes behind my wheelchair backrest—ready in two seconds for top-row antenna pegs or narrow stockroom aisles—while Gwen leaned her two taller matte-charcoal crutches neatly against the red brick beside the doorframe.
+
+Before I eased down onto my contoured foam wheelchair cushion, my six-foot-one little sister stepped right in front of me on the level gray porch decking and opened both arms wide.
+
+I didn't hesitate half a heartbeat. Stepping straight in, I wrapped both arms snugly around Gwen's waist and flannel back, tucking my chin comfortably into its familiar spot right beneath her collarbone while Gwen folded both long arms warmly around my shoulders and rested her cheek atop my tousled brown hair in our unhurried morning goodbye hug.
+
+"Have a good shift, big brother," Gwen murmured warmly, giving my shoulders one fond, steady squeeze before letting go. "Try not to reorganize the entire coaxial cable wall by jacket thickness before ten o'clock."
+
+"Only sorting by length and connector gauge today," I grinned back, easing smoothly down into my manual wheelchair, clicking my canvas backpack strap tidy behind the push-handles, and releasing both steel wheel locks. "Save that second astronomy sheet for quarter to one. Bye, Gwenny!"
+
+"See you at lunch, Nolan!" Gwen called cheerfully from the top landing, reaching back for her charcoal crutches as I rolled effortlessly down the gentle, zero-flex slope of Grandpa Walter's gray wooden one-in-twelve porch ramp onto our concrete driveway.
+
+Past the gleaming bumper of Grandpa's silver-tan sedan, crisp golden maple leaves skittered lightly across the sidewalk apron along quiet Eden Way North. Turning my front casters west toward the back corner of Emerald Creek Mall and the low blue-and-gray facade of Store Four-Twenty-One four flat blocks ahead, I settled into a smooth, steady two-hand push rhythm under the clear autumn sky—right on schedule, badge straight, and eight peaceful minutes ahead of the timeclock.
+
+### Part 2: Aisle Four, Cutback Transfers, and Ready for Everything
 
 **Date:** 1999-10-23 at 12:15 America/New_York
 
@@ -185,7 +241,7 @@ To my rule-loving twenty-three-year-old mind, an honest ethical boundary stated 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-emerald-creek-food-court-1999)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-emerald-creek-food-court-1999)*
 
 # Story Path: Miss the Hint Completely — Think She Means Wheelchair Lifts & Take Her Number {#crossroads-path-miss-food-court-hint-mainline}
 
@@ -197,7 +253,7 @@ To my rule-loving twenty-three-year-old mind, an honest ethical boundary stated 
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 2: Missing Every Hint, Four Wooden Steps, and Your Older Sister?
+### Part 3: Missing Every Hint, Four Wooden Steps, and Your Older Sister?
 
 **Date:** 1999-10-23 at 12:58 America/New_York
 
@@ -303,7 +359,7 @@ In the glow of a passing streetlight, sixteen-year-old Gwen met my eyes and brok
 
 Turning back toward the windshield as Grandpa steered us up toward Military Highway and home to Emerald Creek, my chest felt lighter than air. Grandpa Walter approved, Gwen approved, and nobody had yelled, rushed, or expected me to read minds all evening long.
 
-### Part 3: Booth Fries, Blank Sunday Timetables, and Clinic Paperwork Under the Lamp
+### Part 4: Booth Fries, Blank Sunday Timetables, and Clinic Paperwork Under the Lamp
 
 **Date:** 1999-10-30 at 13:45 America/New_York
 
@@ -472,7 +528,7 @@ Hearing an ethical boundary spoken with total honesty and warmth made my whole c
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-pinecrest-clinic-papers-1999)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-pinecrest-clinic-papers-1999)*
 
 # Story Path: Let the Printed Clinic Papers Calm Your Nerves & Stay the Night {#crossroads-path-stay-first-night-mainline}
 
@@ -484,7 +540,7 @@ Hearing an ethical boundary spoken with total honesty and warmth made my whole c
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 4: Connecting Day One, Grandpa's Sunday Pickup, and Straight-A Homework
+### Part 5: Connecting Day One, Grandpa's Sunday Pickup, and Straight-A Homework
 
 **Date:** 1999-10-30 at 21:36 America/New_York
 
@@ -645,7 +701,7 @@ In my literal rulebook, an honest ethical guardrail stated warmly in plain Engli
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-sunday-morning-after-1999)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-sunday-morning-after-1999)*
 
 # Story Path: Stay Together Through November Toward Tammy's Lease Talk {#crossroads-path-keep-dating-toward-november}
 
@@ -657,7 +713,7 @@ In my literal rulebook, an honest ethical guardrail stated warmly in plain Engli
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 5: Yellow Legal Pads, Blank Sunday Columns, and House Versus Trailer
+### Part 6: Yellow Legal Pads, Blank Sunday Columns, and House Versus Trailer
 
 **Date:** 1999-11-18 at 18:45 America/New_York
 
@@ -784,7 +840,7 @@ Hearing a clear, honest boundary spoken without a single riddle made my shoulder
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-pinecrest-trailer-downgrade-1999)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-pinecrest-trailer-downgrade-1999)*
 
 # Story Path: Agree to Split Lot Rent & Meet Mr. Pruitt on Saturday Morning {#crossroads-path-sign-pinecrest-lease-mainline}
 
@@ -796,7 +852,7 @@ Hearing a clear, honest boundary spoken without a single riddle made my shoulder
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 6: Two Direct-Deposit Stubs, One Wobbly Wooden Ramp, and Moving Off Route 13
+### Part 7: Two Direct-Deposit Stubs, One Wobbly Wooden Ramp, and Moving Off Route 13
 
 **Date:** 1999-11-20 at 10:15 America/New_York
 
@@ -902,7 +958,7 @@ Watching Grandpa's red taillights blink once at the gate and disappear behind th
 
 Then Tammy slipped her warm small fingers around my wrist, leaned her cheek briefly against my upper arm with a quiet sigh, and tugged gently toward the four steps and the wobbly unpainted wooden ramp waiting beside them. At twenty-one, with a brass key of my own in my pocket and someone gentle smiling up at me in the cool November dusk, two buses each way and a ramp that *sort of* worked felt like the luckiest bargain in Chesapeake.
 
-### Part 7: Two-Digit Clocks, Floppy-Disk Backups, and Turning Everything Off Before Midnight
+### Part 8: Two-Digit Clocks, Floppy-Disk Backups, and Turning Everything Off Before Midnight
 
 **Date:** 1999-12-31 at 23:35 America/New_York
 
@@ -956,7 +1012,7 @@ Tucking both socked feet underneath her cushion, Tammy handed me my warm cocoa m
 
 Ten, nine, eight ticked down across the nineteen-inch glass; confetti burst white across Times Square; Tammy tilted her chin up with a bright, gentle smile to kiss my cheek; and out past our frosted living-room window and nine-dollar rabbit ears, the amber sodium streetlight out by the Pinecrest Court gate kept right on shining into the year two thousand without flickering once. At twenty-one years old, holding a warm mug beside someone sweet with my family safe across town and every floppy backup verified, I figured grown-up life didn't get much steadier than this.
 
-### Part 8: Unspoken Rules, Four Nights Back Upstairs, and Clean Work Polos
+### Part 9: Unspoken Rules, Four Nights Back Upstairs, and Clean Work Polos
 
 **Date:** 2000-09-23 at 13:20 America/New_York
 
@@ -1026,7 +1082,7 @@ Even sixteen-year-old Gwen, when Grandpa passed her the phone for ten seconds, k
 
 Folding my empty canvas gym bag flat and sliding it back onto the bottom shelf of my oak dresser down the narrow hallway, every muscle in my shoulders finally unclenched. In my literal rulebook, one fight in ten whole months was practically a ninety-nine-percent reliability rating—and now that I knew *I'm fine* secretly meant *come straight home*, I figured all I had to do was try a little harder and everything would stay wonderful forever.
 
-### Part 9: Protected Memory, Store Four-Twenty, and Someone Safe in the Breakroom
+### Part 10: Protected Memory, Store Four-Twenty, and Someone Safe in the Breakroom
 
 **Date:** 2001-05-15 at 12:30 America/New_York
 
@@ -1108,7 +1164,7 @@ My throat went unexpectedly warm as I picked up the compatibility sheet.
 
 Even after moving back into Tammy's trailer for June and July, Tammy's old trick had permanently lost half its power—because five days a week at that quiet corner breakroom table, alongside Sunday afternoons at Grandpa Walter's kitchen table with Gwen, my brain now had hard, undeniable proof of what real kindness actually sounded like. The next time Tammy's temper turned ugly, there wasn't going to be a third trip back.
 
-### Part 10: Route 13, Forty-Eight Hours' Notice, and the Locker Alcove on Monticello
+### Part 11: Route 13, Forty-Eight Hours' Notice, and the Locker Alcove on Monticello
 
 **Date:** 2001-08-21 at 08:30 America/New_York
 
@@ -1366,7 +1422,7 @@ With a Chesapeake sheriff's deputy standing civil standby outside Pinecrest Cour
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-norfolk-bay-four-boarding-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-norfolk-bay-four-boarding-2001)*
 
 # Story Path: Tammy Keeps Her Sweet Week-One Voice — Let Them Load Your Chair & Board {#crossroads-path-seattle-pathfinder-exodus}
 
@@ -1493,7 +1549,7 @@ Swiping my thirty-day CVTA pass without spending a cent beyond my quarter phone 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-hampton-transit-center-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-hampton-transit-center-2001)*
 
 # Story Path: Believe Tammy's Richmond Promise & Stay on the Coach {#crossroads-path-continue-past-hampton}
 
@@ -1588,7 +1644,7 @@ Stringing the Peninsula spine smoothly together from memory—Route 116 south do
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-newport-news-ft-eustis-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-newport-news-ft-eustis-2001)*
 
 # Story Path: Stay in Row Seven Until Tammy Returns & Roll Toward Williamsburg {#crossroads-path-continue-past-newport-news}
 
@@ -1675,7 +1731,7 @@ Swiping my CVTA thirty-day pass with a reassuring beep as the operator logged *"
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-williamsburg-station-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-williamsburg-station-2001)*
 
 # Story Path: Leave Tidewater Transit Behind & Continue Up I-64 to Richmond {#crossroads-path-continue-past-williamsburg}
 
@@ -1768,7 +1824,7 @@ Ninety-five minutes later, seventy-nine-year-old Grandpa Walter pulled his silve
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-richmond-terminal-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-richmond-terminal-2001)*
 
 # Story Path: Freeze at Tammy's Baggage Threat & Board Gate Two West {#crossroads-path-continue-past-richmond}
 
@@ -1857,7 +1913,7 @@ Rolling off into Monticello Avenue in Downtown Norfolk at twelve minutes past on
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-roanoke-blue-ridge-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-roanoke-blue-ridge-2001)*
 
 # Story Path: Stay Silent Beside Tammy & Roll Down Dark Interstate 81 {#crossroads-path-continue-past-roanoke}
 
@@ -1942,7 +1998,7 @@ Inside the warm brick Bristol office, the kind night clerk brewed a fresh pot of
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-bristol-state-line-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-bristol-state-line-2001)*
 
 # Story Path: Stay in Row Seven as the Coach Crosses Into Tennessee {#crossroads-path-continue-past-bristol}
 
@@ -2061,7 +2117,7 @@ Sitting down onto my own wheelchair seat on dry concourse terrazzo felt like bre
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-nashville-terminal-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-nashville-terminal-2001)*
 
 # Story Path: Climb Back Onto Gate Five & Watch the Norfolk Bus Pull Away {#crossroads-path-continue-past-nashville}
 
@@ -2172,7 +2228,7 @@ Using Grandpa Walter's Tidewater Maritime Credit Union card for a clean airport 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-st-louis-airport-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-st-louis-airport-2001)*
 
 # Story Path: Let Tammy Wave Off Help & Merge Back Onto I-70 West {#crossroads-path-continue-past-st-louis}
 
@@ -2265,7 +2321,7 @@ Hearing a Kansas state trooper confirm over the receiver that I had just gotten 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-colby-kansas-plaza-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-colby-kansas-plaza-2001)*
 
 # Story Path: Obey Tammy's Snap & Climb Back Aboard Toward Colorado {#crossroads-path-continue-past-colby}
 
@@ -2346,7 +2402,7 @@ Ten minutes later, after reaching Grandpa Walter and Gwen off Eden Way North, Gr
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-denver-terminal-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-denver-terminal-2001)*
 
 # Story Path: Bite Your Tongue & Board Gate Eight Up US-287 Toward Laramie {#crossroads-path-continue-past-denver}
 
@@ -2481,7 +2537,7 @@ Adjusting her thin silver wire-rimmed glasses with warm pink dusting her freckle
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p018) • [← Return to the Story Crossroads](#crossroads-salt-lake-midnight-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p019) • [← Return to the Story Crossroads](#crossroads-salt-lake-midnight-2001)*
 
 # Story Path: Let Tammy Pull You Onto Gate Nine Overnight Toward Pasco {#crossroads-path-continue-past-salt-lake}
 
@@ -2818,7 +2874,7 @@ Adjusting her thin silver wire-rimmed glasses with warm pink dusting her freckle
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p018) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p019) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
 # Story Path: Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight {#crossroads-path-seattle-full-exodus-rescue}
 
@@ -3462,7 +3518,7 @@ Without a word needed, nineteen-almost-birthday Gwen unlocked her chair to lean 
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 11: Rolling Out Past the Lockers, Denise's Turned-Off Meter, and Safe Home to Emerald Creek
+### Part 12: Rolling Out Past the Lockers, Denise's Turned-Off Meter, and Safe Home to Emerald Creek
 
 **Date:** 2001-08-21 at 09:51 America/New_York
 
@@ -3580,7 +3636,7 @@ Even better, when I worked up the nerve at our quiet breakroom corner table the 
 
 ***
 
-#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e001-c001-p012}
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e001-c001-p013}
 
 ***
 
@@ -3588,7 +3644,7 @@ Even better, when I worked up the nerve at our quiet breakroom corner table the 
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 12: Seventy-Five Ohms, Fast-Busy Lines, and Eden Way North
+### Part 13: Seventy-Five Ohms, Fast-Busy Lines, and Eden Way North
 
 **Date:** 2001-09-11 at 08:48 America/New_York
 
@@ -3683,7 +3739,7 @@ Right as my front casters dipped into the concrete curb cut at Merchants Way, ti
 
 Looking sideways through blurred eyes, I stared straight at the front fender of Grandpa Walter's silver-tan four-door sedan—with Gwen already throwing the rear passenger door wide open before the wheels had barely stopped rolling.
 
-### Part 13: Second-Block Latin, the German Classroom, and Holding On at Home
+### Part 14: Second-Block Latin, the German Classroom, and Holding On at Home
 
 **Date:** 2001-09-11 at 08:55 America/New_York
 
@@ -3781,7 +3837,7 @@ Across the carpet in his worn brown leather recliner, Grandpa Walter lowered him
 
 Six feet away on the family-room sofa bed—the exact cushions we had shared since we were little kids visiting from our parents' one-story house, and on every tired-leg night even after Grandpa adapted the downstairs for us—twenty-three-year-old Nolan and I sat tucked tight beneath Grandpa's dark-green and navy-blue plaid wool blanket, clinging to each other without an inch of daylight between our shoulders. Every time another pair of military jets rumbled faintly over Chesapeake and a tremor tried to start up again in Nolan's fingers, I tightened both arms around my brother, rested my cheek firmly on top of his tousled hair, and stayed right there with him while the three of us watched the afternoon fade together.
 
-### Part 14: Eighteen Candles, Always There for Big Brother, and Ten Raised Seals
+### Part 15: Eighteen Candles, Always There for Big Brother, and Ten Raised Seals
 
 **Date:** 2001-10-19 at 18:30 America/New_York
 
@@ -3910,7 +3966,7 @@ Gwen pulled back just enough to cup both sides of my face in her palms, her own 
 
 True to her word, Gwen booted up her clunky gray laptop running Quantum OS 98 right there on an upturned packing crate beside me, drafted a neat checklist of final meter-read dates while leaning warm against my shoulder, and refused to go to sleep until every single envelope was stacked, stamped, and conquered together.
 
-### Part 15: Moving Into Studio 205 and Quantum OS 2000
+### Part 16: Moving Into Studio 205 and Quantum OS 2000
 
 **Date:** 2001-12-01 at 16:15 America/New_York
 
@@ -4008,7 +4064,7 @@ Nolan grinned from ear to ear, reached down to his zippered CD wallet beside his
 
 While blue setup bars marched steadily across my screen and Nolan—happily back in his element of clean technical routines—lined all four of our forearm crutches in exact height order beside the footboard before fine-tuning the V-shaped rabbit ears atop our swiveled television until snowy local broadcast cleared into a late-night nineteen-eighties fantasy movie, I curled right up against my big brother's side under Grandpa Walter's plaid wool blanket. Being neurotypical while growing up five years behind a verbal autistic big brother meant I had known my whole life how deeply Nolan thrived on plain truth, zero yelling, and quiet, predictable affection. Exhausted from weeks of funeral and house-sale chaos, broke as church mice, and crammed into a rectangular one-person box where nobody would ever play mind games with my brother, I felt completely at peace having Nolan safe beside me.
 
-### Part 16: Clocking Out Together, One Car Ride Home, and Crimson Red Outside the Lobby
+### Part 17: Clocking Out Together, One Car Ride Home, and Crimson Red Outside the Lobby
 
 **Date:** 2002-02-12 at 19:45 America/New_York
 
@@ -4127,7 +4183,7 @@ Even through a fresh wave of warm pink climbing my cheeks, I didn't hesitate for
 
 "Yeah," I beamed. "Tomorrow afternoon sounds great."
 
-### Part 17: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin
+### Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin
 
 **Date:** 2002-03-02 at 14:20 America/New_York
 
@@ -4219,7 +4275,7 @@ Three feet away through the half-open white doorway of Studio 205, eighteen-year
 
 ***
 
-#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e001-c001-p018}
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e001-c001-p019}
 
 ***
 
@@ -4227,7 +4283,7 @@ Three feet away through the half-open white doorway of Studio 205, eighteen-year
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 18: Third-Floor Food Court, Laced Fingers, and Nothing Left to Weaponize
+### Part 19: Third-Floor Food Court, Laced Fingers, and Nothing Left to Weaponize
 
 **Date:** 2002-06-01 at 12:15 America/New_York
 
@@ -4364,7 +4420,7 @@ I looked down at our laced fingers on the tabletop, then across at Gwen easing c
 
 "Steady," I smiled, squeezing Mallory's hand right back. "Steadiest I've ever been."
 
-### Part 19: Eighty-Nine Degrees and One Rattling Fan
+### Part 20: Eighty-Nine Degrees and One Rattling Fan
 
 **Date:** 2002-08-17 at 15:10 America/New_York
 
