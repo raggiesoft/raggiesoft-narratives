@@ -2406,7 +2406,7 @@ Lifting the beige corded handset halfway off its wall hook with my right hand, I
 *Select a Story Path below to jump directly to your chosen continuation:*
 
 1. [**Dial Store #421 Right Now to Ask If Nolan Worked Last Night**](#crossroads-path-pasco-early-intercept) — Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.
-2. [**Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight**](#crossroads-path-seattle-full-exodus-rescue) — Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night after his third missed shift.
+2. [**Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight**](#crossroads-path-seattle-full-exodus-rescue) — Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, Norfolk Police's fugitive arrest, and Tammy's Pasco felony trial and 20-year sentencing.
 
 ***
 
@@ -2694,13 +2694,13 @@ Adjusting her thin silver wire-rimmed glasses with warm pink dusting her freckle
 
 # Story Path: Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight {#crossroads-path-seattle-full-exodus-rescue}
 
-*Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night after his third missed shift.*
+*Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, Norfolk Police's fugitive arrest, and Tammy's Pasco felony trial and 20-year sentencing.*
 
 *[← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
 # Seattle Rescue Route: Puget Sound General and Coming Home
 
-## Chapter 1B: Pasco, Puget Sound General, and Grandpa Walter's Promise
+## Chapter 1B: Pasco, Puget Sound General, and Two Hundred and Forty Months
 
 ### Part 1: Fog in Pasco, Across the Cascades, and Abandoned in Seattle
 
@@ -3042,9 +3042,279 @@ On Saturday afternoon, December first—forty-two days after Grandpa's passing, 
 
 Only deep in the middle of the night inside Studio 205—curled close beside Gwen under Grandpa's plaid blanket whenever a radiator pipe clanked or footsteps echoed past Door 205—did my chest still jolt awake in cold terror remembering Pasco's deadbolt, wondering whatever had become of the police report Seattle officers had forwarded across the mountains to Pasco while winter melted quietly into late spring.
 
+### Part 7: The Admiral Center, Handcuffs on Monticello Avenue, and Pleading Not Guilty
+
+**Date:** 2002-06-01 at 12:15 America/New_York
+
+![Beneath the bright vaulted glass skylights of the third-floor food court at The Admiral Center in Downtown Norfolk in June 2002, twenty-four-year-old Nolan Lennox (5-foot-7, navy collared shirt, seated in his black manual wheelchair with his matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest) and Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, sage-green top) sit side by side at a food-court table with Mallory's fingers laced firmly and protectively over Nolan's hand on the tabletop across from eighteen-year-old Gwen Lennox (6-foot-1, burgundy tee) seated calmly in her manual wheelchair with her matte-charcoal single-tube Lofstrand forearm crutches stowed behind her backrest, while petite five-foot-tall Tammy stands three feet back in stunned jealousy, completely unaware an active Washington felony warrant is out for her arrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p016_admiral_center_food_court_tammy.jpg)
+
+#### 12:15 PM — Oblivious Under the Skylights and Strategic Silence at the Table
+
+Sunlight poured down through the vaulted third-floor glass skylights of The Admiral Center in Downtown Norfolk while Gwen tapped a crispy french fry against mine in a celebratory toast over our food-court trays.
+
+"Last eleventh-grade Latin exam conquered, zero Chesapeake attendance-board nonsense, and officially a rising senior at Ghent High as of Monday afternoon," eighteen-year-old Gwen grinned from her manual wheelchair pulled cleanly up to the accessible corner table, her tall matte-charcoal Lofstrand forearm crutches stowed upright in the black canvas pocket behind her backrest.
+
+"Here's to straight A's across two cities," Mallory Walsh smiled warmly right beside me, bumping her plain white fountain cup lightly against Gwen's before lacing the fingers of her left hand right back through my right hand on top of the clean laminate tabletop.
+
+Six full months had passed since that December moving afternoon when Mallory carried our rolling microwave-cart pantry inside Studio 205 and walked out onto the second-floor stairwell landing to ask me out—and every daytime routine of my life had finally settled onto steady rails. Twenty minutes ago I had locked up the third-floor Saturday open computer lab two blocks away at the CCHR Norfolk Campus after a calm morning imaging summer-term workstations, rolled two smooth downtown blocks in my manual wheelchair—with my matte-silver Lofstrand forearm crutches stowed upright behind my backrest—to The Admiral Center elevators, and met my sister and my girlfriend upstairs under the skylights for burgers.
+
+Until a sharp, sugary-nasal voice cut straight across the murmur of the sunlit atrium three feet to the left of our table.
+
+"Well, look who finally crawled out of Chesapeake."
+
+Every muscle down my spine locked solid at once.
+
+Standing right beside the brass planter rail in chunky white platform sneakers, flared jeans, and that exact pastel baby-blue zip cardigan worn open over a white ribbed camisole was Tammy.
+
+I hadn't laid eyes on her in more than nine months—not since she screamed in my face beside the payphones of the Downtown Seattle Pathfinder Terminal and left me burning up with a hundred-and-two-point-eight fever beside my folded wheelchair to go move in with her cousin Travis down in Kent.
+
+Even colder than the shock of seeing her standing in Virginia was what hit my pattern-matching eyes half a heartbeat later as Tammy planted one platform sneaker beside the brass planter without sparing a single nervous glance toward the two uniformed mall security guards strolling forty feet away: she had no idea police were looking for her. Because she had vanished into her cousin's place near Seattle hours before hospital officers recorded my courtesy statement for Pasco detectives across the Cascades—never holding a driver's license, riding buses for cash, and keeping zero lease or utility bill in her own name—Tammy genuinely assumed quiet, literal Nolan had been too scared to ever breathe a word to law enforcement, strolling straight into Downtown Norfolk on a summer visit without the faintest clue an active felony warrant was waiting on her name.
+
+For two seconds her doe-brown eyes darted in sheer disbelief from my clean collared shirt, to Gwen sitting tall and calm in her wheelchair across the table, and straight down to Mallory Walsh's fingers laced unmistakably through mine on the tabletop.
+
+"Please keep walking, Tammy," I said quietly, proud my voice didn't shake even with my heart hammering hard against my ribs. "We're eating lunch."
+
+Tammy ignored me—pivoting straight toward Mallory with a theatrical, pitying smirk aimed right at Mallory's thin silver wire-rimmed glasses.
+
+"Oh, sweetie—you work over at Blue Tech, don't you?" Tammy purred, folding her arms across her ribs while craning her neck five inches up toward Mallory's seated eye level. "Let me guess: he sat around looking helpless until you felt sorry enough to play charity girlfriend? Hate to break it to you, honey, I wasted two years trying to teach Nolan how normal grown-ups act, and his brain's wired so backward you end up babysitting a brick wall."
+
+Mallory didn't let my fingers budge a millimeter. Tightening her warm grip steadily around my knuckles, she studied Tammy behind her wire-rimmed lenses as calmly as if she were reading a corrupted diagnostic log.
+
+"I'm Mallory," my girlfriend said evenly, not raising her voice half a decibel above food-court conversation. "And nobody here is playing charity anything. Nolan's the easiest, smartest guy I've ever dated. Was there something you needed, or are you done?"
+
+Tammy's fake-sweet smile snapped clean off her face.
+
+"Oh, *dated*?" Tammy let out a shrill, ugly laugh that made two shoppers at the next table glance over. "Has Mr. Perfect Big Brother even let you inside whatever dump he's renting yet, *Mallory*? Because after his grandpa's house got sold for the bank, I checked property records after November—he couldn't even afford a real apartment in Chesapeake! Ask your twenty-four-year-old boyfriend if he told you he's crammed into one tiny Norfolk room sleeping in the *exact same bed* every single night with his teenage sister because neither one of them can cut the apron strings! Still think that's normal?!"
+
+Nobody at our table gasped. Across the tray, eighteen-year-old Gwen didn't even blink—trading one lightning-quick, silent glance with Mallory. Both of them understood the exact tactical math I did: unarmed mall security officers didn't carry NCIC police radios, and breathing one word about Pasco detectives at this table would send Tammy bolting out a side stairwell before real Norfolk officers could ever find her.
+
+"You mean Studio 205?" Mallory asked with ice-clear precision. "With the green-and-navy plaid blanket in the corner, the rolling microwave pantry cart, and the nineteen-inch rabbit-ear TV swiveled toward the pillows? Yeah—I helped carry that microwave cart inside on moving day back in December, and we watched *Ad Astra* DVDs on that bed last night. After their grandfather's hospital bills forced the sale of their house, Nolan worked every winter week in Norfolk so his eighteen-year-old sister could finish high school under a safe roof instead of sleeping on the street. Only somebody completely rotten hears a brother keeping his sister off the street and tries to twist it into something ugly."
+
+Color drained straight out of Tammy's cheeks, replaced a second later by furious blotchy red. "You don't know a damn thing about—"
+
+"I know plenty," Mallory cut in smoothly, still never raising her voice once while keeping her fingers locked tight through mine. "I watched Nolan sit across from me in the breakroom last May too stressed to unwrap a peanut-butter sandwich because you screamed in his face for drinking a glass of water and checking on his grandfather's heart pills. There was never anything wrong with Nolan's brain, Tammy, and Gwen was never your problem. You lost Nolan because you treated a good man like dirt."
+
+Right across the table, Gwen clicked both wheelchair wheel locks tight, reached behind her backrest for her matte-charcoal forearm crutches, and rose smoothly to her full six-foot-one height—towering thirteen inches above five-foot-nothing Tammy without breathing a syllable about warrants.
+
+"And look right over by the glass elevator bank, Tammy," Gwen said coolly, nodding toward two uniformed Admiral Center security officers strolling forty feet away. "Keep standing by our table trying to start another scene, and mall security can walk you right back down to the thirteen bus stop."
+
+"Whatever—all three of you freaks deserve each other!" Tammy hissed under her breath, spinning sharply on her chunky platform heels and stalking fast toward the down escalators before the security guards reached the burger counter.
+
+The split second the crown of Tammy's glossy black hair sank out of sight down the escalator glass toward Granby Street, Mallory turned right toward me, squeezed my hand once—"Pulse check?"—and flipped her small silver cell phone open on the tabletop as soon as I answered *Steady*, while I pulled the white Pasco Police business card Ms. Rivera had tucked into my hospital discharge envelope straight out of my wallet.
+
+Dialing Norfolk Police's fugitive warrants desk on East Virginia Beach Boulevard first and Detective Sergeant Harlan's direct desk out in Franklin County, Washington two minutes later, I gave law enforcement every literal transit routine Tammy never dreamed my autistic brain filed automatically: she was visiting Tidewater right now in a pastel baby-blue cardigan, she had zero car and zero driver's license, she rode CVTA Route 13 along Military Highway, and whenever she traveled back toward her cousin Travis in Washington state, she boarded exclusively out of the nineteen-sixty-one Monticello Avenue Pathfinder terminal two blocks north of this mall.
+
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p018) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
+#### June 10 & June 28 — Handcuffs on Monticello Avenue and Pleading Not Guilty in Pasco
+
+Nine evenings later—just past six-fifteen on Monday, June tenth inside Studio 205 while Gwen debugged a solar-tide script on her laptop and Mallory rinsed strawberries at our tiny kitchen sink—the corded telephone on our milk-crate nightstand rang with Detective Sergeant Harlan calling directly from Pasco.
+
+At four-twenty Eastern time that afternoon, acting directly off my June first transit tip, two plainclothes Norfolk Police fugitive detectives had waited quietly beside the vending bank inside the Monticello Avenue Pathfinder terminal right as an unsuspecting Tammy wheeled her suitcase up to the ticket window to catch an east-to-west coach back to Washington state. When they asked for her Virginia ID card and keyed her name and date of birth over their shoulder radio, Franklin County Superior Court's active no-bail felony extradition warrant—entered into NCIC over the winter once Seattle hospital forensics crossed the Cascades through post-September-eleventh court backlogs—lit up the dispatcher's terminal red. Steel handcuffs clicked shut behind Tammy's wrists right across the speckled terrazzo floor where last August's nightmare had begun, leaving her sputtering in stunned, wide-eyed shock as Norfolk detectives booked her into Norfolk City Jail on a governor's extradition hold.
+
+Eighteen days after that, at quarter to five on Friday afternoon, June twenty-eighth, our corded speakerphone rang again on the milk crate between our corner bed and oak dresser—this time with Deputy Prosecuting Attorney Claire Bennett calling from the Franklin County Courthouse in Pasco twenty minutes after Tammy's formal arraignment.
+
+"Interstate transport deputies booked her into the Franklin County Jail across the breezeway on Wednesday night, Nolan, and Judge Catherine Vance just wrapped up arraignment in Department Two," Ms. Bennett reported in crisp, plain sentences while Gwen and Mallory sat pressed close against my right and left shoulders on Grandpa Walter's plaid wool blanket. "I filed a three-count Felony Information: Count One, Rape in the Second Degree with a Domestic Violence special allegation under Revised Code of Washington Section 9A.44.050, which is a Class A felony; Count Two, Unlawful Imprisonment with Domestic Violence under Section 9A.40.040 for taking your forearm crutches out of your hands and deadbolting that restroom door; and Count Three, Abandonment of a Dependent Person in the Second Degree under Section 9A.42.070 for leaving you burning up with a hundred-and-two-point-eight septic cellulitis fever beside a disassembled wheelchair in Seattle."
+
+My pulse thudded hard and clear in my ears—hearing every awful piece of August twenty-fifth named in black-and-white law. "How did she plead, ma'am?"
+
+"Not guilty on all three counts—and she rolled her eyes right in front of Judge Vance when her public defender asked to set over for plea negotiations," Ms. Bennett said dryly. "Standing there in orange jail scrubs and waist chains, she flatly refused to discuss any plea offer and demanded her sixty-day in-custody speedy trial under Criminal Rule 3.3, convinced twelve neurotypical jurors are going to buy a sweet voice claiming a boyfriend can't be assaulted. Judge Vance denied bail completely as an interstate flight risk and set jury selection for Monday morning, August twenty-sixth."
+
+Ms. Bennett paused gently on the speakerphone line.
+
+"Nolan, our Crime Victim Witness unit covers round-trip airfare and accessible lodging to bring you and your support family out to Pasco for trial," the prosecutor continued carefully. "Before I lock in the witness list, though, I want to be completely honest with you: defense counsel is going to cross-examine you in open court. If walking back into Pasco is too much, my office can explore pretrial stipulations—or if you want to testify and fly right back to Norfolk before verdict and sentencing so you don't have to sit across a room from her twice—"
+
+I didn't let her finish the sentence. Leaning three inches closer to the speakerphone grille with Gwen's hand steady on my knee and Mallory's fingers laced tight through mine, my literal voice came out calmer and firmer than it had ever sounded in my twenty-four-year-old life.
+
+"Put me on the plane, Ms. Bennett—with my sister Gwen and my girlfriend Mallory right beside me," I said plainly. "Tammy dragged me out to Pasco counting on me being too quiet and overloaded to ever speak up. I want to sit in that courtroom in person, look right at all twelve jurors to tell them the exact truth, stay in my chair until the jury finds her guilty on all counts, and come back for sentencing so I can watch the judge throw the book at her."
+
+Three thousand miles away in eastern Washington, you could practically hear Deputy Prosecutor Claire Bennett smile down the copper wire.
+
+"Loud and clear, Nolan Lennox," Ms. Bennett answered warmly. "Book your time off at the college—I'll have our victim-witness coordinator route all three of your tickets straight around Chicago O'Hare through Midway."
+
+### Part 8: Eighty-Nine Degrees, One Rattling Fan, and Subpoena Tickets West
+
+**Date:** 2002-08-17 at 15:10 America/New_York
+
+#### 3:10 PM — Dorm-Fridge Ice Pops, Bare Skin, and Three Tickets on the Dresser
+
+By the third week of August, the small beige window air-conditioner wedged above the corner of my full-sized bed sounded like a tin can rattling loose bolts and barely cooled Studio 205 two degrees below the shimmering Norfolk asphalt outside.
+
+Eight and a half months of building our permanent life side by side since moving into Harborview Towers on December first—splitting one rectangular one-person apartment with zero intention of ever living apart, stretching modest checks after every bank in Tidewater rejected our three-week fight to keep Grandpa Walter's adapted house, Gwen translating the outside neurotypical world's fine print the way Grandpa used to while I kept our computers and transit schedules running like clockwork, sharing our corner bed, cuddling every night, and getting dressed together without an ounce of awkwardness—had turned our tiny second-floor room into an unbreakable lifeboat. Down in the nineteen-sixty-five lobby, the brass-gated hydraulic elevator creaked and groaned like an iron freight barge yet never quit on our wheelchairs once, carrying me up every afternoon with grocery sacks balanced across my knees after riding six minutes home on CVTA Route 2 from my weekday workbench shifts at the CCHR Norfolk Campus computer lab—while propped upright against Grandpa Walter's silver-framed photograph on my oak dresser sat a crisp manila Franklin County Prosecuting Attorney envelope holding three confirmed Gateway Airlines round-trip ticket folders for next Sunday's flight out to Pasco.
+
+Both CCHR's campus IT director and fifty-two-year-old Ray Halstead down at Store Four-Twenty-One had signed off on our subpoenaed trial week in thirty seconds flat—Ray personally penciling himself onto Mallory's Computers supervisor shifts so Mallory wouldn't burn a single unpaid hour flying west beside Gwen and me.
+
+At three o'clock on Saturday afternoon, the thermometer beside our swiveled silver VCR and DVD combo deck read eighty-nine degrees even with the blinds shut tight and a square plastic box fan oscillating full-speed between the dresser and the foot of our shared full-sized bed.
+
+Cotton shirts and denim felt like wet wool blankets in that kind of trapped Tidewater humidity. With me newly twenty-four and Gwen two months shy of turning nineteen—nearly nine months past moving day when she taught me never to hunch my shoulders toward the plaster wall—both of us had stripped down to nothing but our bare skin on top of a cool white sheet stretched across the fifty-four-inch mattress, cold damp washcloths draped over the backs of our necks while the box fan swept back and forth from bare ankles to shoulders.
+
+Gwen reached toward the kitchen end of our small rectangle, popped open the tiny freezer compartment inside our unobstructed under-counter dorm fridge, and tossed me an orange freeze pop before settling back down right beside me on the corner bed with a grape one of her own.
+
+"Look at the simulation window now, Nolan," Gwen said happily, angling the warm LCD screen of her Quantum OS 2000 Professional laptop toward my eyes on the bed between us. All afternoon, without a single crash or freeze, her orbital plotter had been tracing two glowing spheres—one large pale circle, one smaller amber companion—locked in a gentle, unbreakable loop. "Even when an outside drift tugs at the outer ring, two moons locked in resonance pull each other right back into balance. Neither one lets the other drift into the dark."
+
+For just a second, glancing from the glowing twin moons over to that manila Franklin County subpoena envelope beside Grandpa's photo, the word *dark* snagged on knowing that nine mornings from now I would have to roll into a courtroom two miles from Pasco Intermodal Terminal and describe that locked restroom door out loud in front of twelve strangers while Tammy sat twenty feet away. My jaw tightened half a millimeter before I realized my expression had shifted.
+
+Gwen spotted it instantly. She always did.
+
+Setting her freeze pop wrapper on the milk crate, my little sister closed her laptop lid halfway, rolled straight across the warm cotton sheet of our full-sized bed, and wrapped both of her bare arms firmly around my shoulders—tucking my head right against her collarbone while the oscillating fan hummed cool air across our backs.
+
+"Hey," Gwen murmured gently against my hair, never raising her voice above the steady hum of the fan as she held me with the quiet, predictable warmth my autistic mind trusted more than anything on Earth. "Last August you went into Pasco exhausted, feverish, and all alone. Next Monday you're rolling into that courthouse well-rested in a pressed shirt with Mallory on your left, me on your right, and the truth on paper. Stay right here in Studio 205 with me today, shortstop—nobody is ever splitting us up, not in Pasco and not while I'm breathing."
+
+My throat went warm. I wrapped both arms around my sister's waist and held on just as tight, listening to the gentle click of the box fan, the quiet hum of our dorm fridge under the counter, and the steady beat of Gwen's heart against my ear.
+
+Outside our rectangular room, the world kept treating two crutch-and-wheelchair siblings like broken parts on backorder. Inside on that single shared full-sized bed, we had already built half a sanctuary—ready to go finish the job out west together before coming home.
+
+### Part 9: Department Two in Pasco, Plain Literal Truth, and Guilty on All Three Counts
+
+**Date:** 2002-08-26 at 09:00 America/Los_Angeles
+
+![Inside wood-paneled Department Two of the Franklin County Superior Courthouse in Pasco, Washington on Wednesday afternoon, August 28, 2002, twenty-four-year-old Nolan Lennox sits calm and upright in his black manual wheelchair (wearing a crisp navy button-down dress shirt, with his two shorter matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest) at the front accessible gallery cutout, flanked closely on his right by six-foot-one sister Gwen Lennox in her black manual wheelchair (burgundy knit sweater, matte-charcoal single-tube Lofstrand crutches stowed behind her backrest) and on his left by girlfriend Mallory Walsh lacing her fingers warmly through his hand, watching across the wooden courtroom bar as petite Tammy stands pale and stunned beside her public defender in a borrowed cream blouse and tan cardigan while the standing jury foreperson reads Guilty verdicts on all three felony counts before silver-haired Judge Catherine Vance.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p009_pasco_guilty_verdict.jpg)
+
+#### 9:00 AM, Monday, August 26 — Borrowed Cardigans and Rolling Beside the Witness Box
+
+Bright eastern Washington sunshine poured across the pale concrete steps and wide ADA ramp of the Franklin County Courthouse on North Fourth Avenue in Pasco—less than two miles from the intermodal bus station I had only ever seen through ninety hours of sleepless tunnel vision—as Gwen and I rolled side by side in our black manual wheelchairs through the double oak doors of Department Two with Mallory walking steady at my left elbow.
+
+At the oak defense counsel table twenty feet ahead sat Tammy.
+
+Gone were the orange county-jail scrubs she had worn in custody since June. Out of the public defender's trial closet, someone had dressed her five-foot-nothing frame in a high-collared cream blouse, a soft tan knit cardigan buttoned modestly to the throat, and zero platform heels—her glossy black hair brushed flat behind her ears to make a twenty-five-year-old woman look like a harmless sixteen-year-old honors student who couldn't possibly lock a grown man behind a steel door.
+
+The instant the bailiff called *State of Washington versus Tammy Lynn Mercer* and silver-haired Judge Catherine Vance took the elevated oak bench, Deputy Prosecuting Attorney Claire Bennett laid out our entire timeline to the twelve jurors in crisp, unhurried building blocks.
+
+All morning Monday, objective strangers who didn't owe me a favor on Earth took the witness stand one after another and locked the steel frame of the truth into place: Downtown Seattle Pathfinder ticket agent Arthur Kowalski reading his timestamped incident log and describing my shaking, burning-hot face when I rolled up to his lowered grille sobbing that my girlfriend had locked us inside the Pasco restroom after I told her I hurt too badly; Puget Sound General emergency physician Dr. Sanjay Patel placing admission charts on the overhead projector documenting a hundred-and-two-point-eight-degree septic cellulitis fever, dehydrated tachycardia, and a raw stage-two sitting-bone pressure ulcer that made consent or physical resistance medically impossible; and licensed clinical social worker Ms. Elena Rivera explaining in calm, plain clinical English how extreme sleep deprivation and systemic infection trigger involuntary neurological freeze—before identifying Tammy's own handwriting on a short triage visitor log before Tammy vanished from Seattle.
+
+At quarter past two Monday afternoon, Ms. Bennett called my name.
+
+Unlocking my wheelchair brakes at the front gallery cutout—after Gwen gave my right shoulder one firm, unhurried squeeze from her own wheelchair and Mallory pressed my left knuckles warmly against hers—I rolled smoothly through the wooden gate up to the lowered accessible witness space beside the oak box, raised my right hand, and swore to tell the truth.
+
+Tammy's public defender, a gray-suited veteran named Mr. Hollis, had clearly banked his whole cross-examination on rattling an autistic witness with rapid-fire double negatives and embarrassed euphemisms.
+
+"Mr. Lennox, you and my client lived together romantically for nearly two years in Virginia, shared a bedroom dozens of times, and walked into that single-occupancy Pasco restroom without screaming to a single passenger in the coffee line, isn't that right?" Mr. Hollis pressed briskly. "Isn't the plain truth that you only felt regret five hours later in Seattle once she told you at the payphones that the relationship was over?"
+
+Sitting upright on my four-inch cushion with Gwen and Mallory dead center in my line of sight behind the prosecutor's shoulder, my literal brain didn't get tangled in his phrasing—because unlike vague social small talk, courtroom testimony has one exact rule: answer the literal truth down to the minute.
+
+"No, sir, that isn't what happened," I answered evenly into the microphone without looking away from the jury box once. "Living together in Chesapeake didn't mean my body stopped belonging to me. At seven-forty-five that morning in Pasco, I hadn't slept in four days, my left sitting bone had torn open into a bloodstream infection, and the tile floor was tilting sideways when Tammy guided my arm inside, took both of my silver forearm crutches out of my hands to prop them against the wall out of reach, and threw the steel deadbolt. Before she unbuckled my belt, I told her out loud: *Tammy, please, my head's spinning, my hip hurts too bad—I don't want to right now.* She told me *shh, stop overthinking,* and kept going until final boarding called while my body froze solid. I didn't start crying in Seattle because she broke up with me, sir. I cried silently for all five hours from Pasco across Ellensburg and Snoqualmie Pass because I already knew what she had done to me."
+
+Not a single juror coughed or shifted in the oak box. Even Judge Vance's pen paused completely still on her legal pad.
+
+***
+
+#### Tuesday Afternoon & Wednesday, August 28 — Twelve Minutes on Cross and Three Words of Verdict
+
+Against Mr. Hollis's visible, tight-jawed dread on Tuesday afternoon, Tammy insisted on taking the witness stand herself.
+
+For twenty rehearsed minutes on direct examination, Tammy dabbed dry eyelashes with a folded tissue and used that soft, melodic Week-One voice that had fooled me in nineteen-ninety-nine—claiming I had *asked* to cuddle inside the warm Pasco restroom, that my hip had looked like "just a tiny red chafe mark," and that when she walked out of the Seattle terminal into the rain leaving my folded wheelchair and detached footrests on the terrazzo floor, she had actually been rushing outside "to fetch my cousin Travis's car so we could drive Nolan straight to a doctor."
+
+Then Claire Bennett stood up with two manila folders in her hand and dismantled Tammy's entire performance in twelve surgical minutes.
+
+First, Ms. Bennett placed cousin Travis's subpoenaed King County deposition transcript and Metro Transit pass receipt onto the witness ledge: Travis hadn't even owned a working car in August two thousand and one, Tammy had ridden a city bus south to Kent alone, and Travis testified under oath that Tammy had never once mentioned bringing a boyfriend to Washington—matching my verbatim recollection of her purring *I'm home for good now, tell me which bus I catch* into the Seattle payphone before screaming at me that she was done hauling *dead weight*.
+
+Second, Ms. Bennett slid the Norfolk Fugitive Apprehension arrest report and our June first Admiral Center incident statement in front of Tammy's tissue.
+
+"If you left Mr. Lennox on that floor only to fetch medical help, Ms. Mercer," Ms. Bennett asked coolly, "why didn't you call Puget Sound General once in nine months—and why, when you spotted him healthy beside his new girlfriend in a Norfolk mall food court on June first, did you march up to their table shouting that his brain was wired backward and call him and his sister freaks?"
+
+Under twelve pairs of silent Washington eyes, two years of entitled temper snapped right through Tammy's borrowed cardigan.
+
+"Because he was acting all smug with some four-eyed store supervisor after making me drag his slow, sniffling, clunky-crutch self across nine states!" Tammy flared sharply into the live courtroom microphone—before catching the horrified wince on Mr. Hollis's face and clamping her lips shut two seconds too late as four jurors wrote hard across their steno pads.
+
+"No further questions, Your Honor," Ms. Bennett said quietly.
+
+Closing arguments wrapped up at eleven-forty Wednesday morning. Gwen, Mallory, and I didn't leave the courthouse building for lunch; we rolled down to the quiet ground-floor cafeteria with sandwiches, sitting three-across at a sunlit corner table with Mallory's left hand in mine and Gwen's knee pressed reassuringly against my right footrest until the Victim-Witness pager buzzed after barely two hours and eight minutes of deliberation.
+
+Back upstairs inside hushed Department Two at two-twenty Wednesday afternoon, my heart beat slow, deep, and steady under my navy collar as the twelve jurors filed back into the oak box.
+
+At the defense table, Tammy stood rigid beside Mr. Hollis, her small chin still tilted half an inch upward as if daring twelve strangers to take a handicapped clerk's word over hers.
+
+"Madam Foreperson, has the jury reached a unanimous verdict on all counts?" Judge Catherine Vance asked from the bench.
+
+"We have, Your Honor," a retired high-school math teacher in the front row answered clearly, handing three crisp white forms to the bailiff. After Judge Vance reviewed the signatures silently and handed them back to the clerk, Judge Vance instructed the defendant to face the jury.
+
+Right beside me at the front gallery cutout, six-foot-one Gwen locked her wheelchair wheel flush against mine and held my right forearm firmly with both hands while Mallory laced all five fingers tightly through my left hand. I didn't blink or look at the floor once.
+
+"In the Superior Court of the State of Washington for Franklin County," the clerk read clearly into the silent room, "as to Count One, Rape in the Second Degree, Domestic Violence: we, the jury, find the defendant *Guilty*. Special Verdict Form A, Domestic Violence household member: *Yes*.
+
+"As to Count Two, Unlawful Imprisonment, Domestic Violence: we, the jury, find the defendant *Guilty*. Special Verdict Form B, Domestic Violence household member: *Yes*.
+
+"As to Count Three, Abandonment of a Dependent Person in the Second Degree: we, the jury, find the defendant *Guilty*."
+
+Across the wooden bar, Tammy let out a sharp, audible gasp as every trace of color drained out of her round cheeks at once—her knees sagging two inches against the edge of the oak defense table as Mr. Hollis caught her elbow to keep her standing.
+
+Judge Vance polled all twelve jurors one by one—twelve calm, unwavering *Yes, Your Honor* answers ringing down the oak paneling—before striking her gavel once.
+
+"The verdicts are received and ordered filed," Judge Vance ruled flatly. "Given the Class A felony conviction on Count One, the defendant is remanded immediately without bond to the custody of the Franklin County Sheriff pending formal sentencing on Friday, September twenty-seventh at nine-thirty in the morning, following preparation of the pre-sentence investigation and the State's notice of exceptional-sentence aggravating factors."
+
+Two uniformed Franklin County sheriff's deputies stepped smoothly behind the defense table, drew Tammy's wrists behind her tan borrowed cardigan, and clicked steel handcuffs shut twice in the dead-quiet courtroom before escorting her stunned, speechless frame straight out the side oak custody door.
+
+Turning my head from that closing custody door to Gwen's tear-bright smile on my right and Mallory's shining eyes behind her silver glasses on my left, a deep, clean breath filled my lungs all the way to the bottom—half the weight gone already, and one final trip left in thirty days to watch Judge Vance finish the ledger.
+
+### Part 10: Two Hundred and Forty Months at Purdy: Watching the Judge Throw the Book at Her
+
+**Date:** 2002-09-27 at 09:30 America/Los_Angeles
+
+![Inside wood-paneled Department Two of the Franklin County Superior Courthouse in Pasco, Washington on Friday morning, September 27, 2002, stern silver-haired Judge Catherine Vance leans forward in black judicial robes behind the elevated oak bench beneath a carved wooden scales-of-justice emblem as she pronounces a 240-month (20-year) Exceptional Sentence upon petite Tammy standing pale and stunned in modest orange county-jail scrubs with wrist cuffs clasped at her waist beside her somber defense attorney, while twenty-four-year-old Nolan Lennox sits calm and whole in his black manual wheelchair (matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest) at the front accessible gallery rail between tall sister Gwen Lennox in her manual wheelchair (matte-charcoal single-tube Lofstrand crutches behind her backrest) and girlfriend Mallory Walsh holding his hand.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p010_pasco_twenty_year_sentencing.jpg)
+
+#### 9:30 AM — My Own Voice at the Lectern and Zero Remorse in Orange Scrubs
+
+Thirty days after the verdict—on a crisp, cloudless Friday morning in late September with autumn cottonwoods turning gold along the Columbia River—Gwen, Mallory, and I rolled back through the oak doors of Department Two one final time because nothing on Earth could have talked me into listening to Tammy's sentencing over a speakerphone three thousand miles away.
+
+Thirty days behind concrete walls across the courthouse breezeway had stripped away every scrap of the public defender's borrowed wardrobe. Brought through the side custody door in modest bright-orange Franklin County Jail scrubs, canvas slip-on shoes, and a steel waist chain holding her cuffed wrists at her belt, Tammy looked smaller and sharper-edged than I had ever seen her—dark circles beneath her eyes from finding out thirty consecutive days of incarceration had already suspended her federal SSI check and Medicaid card automatically.
+
+When Judge Catherine Vance invited victim impact statements under Washington's Crime Victims' Rights statute, I unlocked my wheelchair brakes, rolled quietly through the wooden bar gate to the lowered courtroom microphone by myself while Gwen and Mallory watched proudly six feet behind me, and read the single typed page I had printed at CCHR's lab printer before leaving Norfolk.
+
+I didn't shout, call names, or use dramatic metaphors my brain didn't own. Speaking calmly and clearly toward the bench, I told Judge Vance about Grandpa Walter building ramps onto our Chesapeake porch so Gwen and I never had to feel helpless; how hard I had worked for nearly two spotless years in my royal-blue Blue Tech shirt just to prove an autistic guy on crutches could keep a safe roof over his teenage sister when our grandfather died; how Tammy had promised me zero yelling and a Richmond phone call only to lock my wheelchair underneath a cross-country bus, strip my crutches out of my hands behind a steel deadbolt while infection burned me up, and scream that I was dead weight on a Seattle floor; and how for ten straight months inside Studio 205, every hallway footstep at two in the morning had jolted me wide awake in cold sweat until Gwen and Mallory steadied my breathing.
+
+"I came all the way back to Pasco twice, Your Honor," I finished evenly, folding my single sheet neatly back into my jacket pocket, "so the last memory inside my head of Pasco, Washington wouldn't be freezing behind a locked bathroom door. It would be watching the law work in broad daylight."
+
+Judge Vance nodded once with quiet, unmistakable respect as I rolled smoothly back between Gwen's wheelchair and Mallory's chair.
+
+Given her statutory right of allocution at the defense microphone two minutes later, Tammy could have apologized—could have said even two honest sentences taking ownership before the court weighed Deputy Prosecutor Claire Bennett's motion for an exceptional sentence above Washington's ninety-five-to-one-hundred-and-twenty-five-month standard grid range.
+
+Instead, staring down at her orange cuffs with tight, bitter resentment, Tammy complained in a flat, aggrieved voice that spending even eight years in state prison over "fifteen minutes in a bathroom with a guy who lived in my trailer for two years" was cruel and unfair, asking Judge Vance for the ninety-five-month bottom of the standard range so she could get back to her family.
+
+Up on the elevated oak bench, Judge Catherine Vance took off her half-frame reading glasses, set them deliberately beside her leather-bound Revised Code of Washington volume, and looked straight down at Tammy in complete courtroom silence.
+
+***
+
+#### 10:05 AM — Two Hundred and Forty Months: Throwing the Entire Statute Book at Her
+
+"Ms. Mercer," Judge Vance began, every measured syllable ringing crystal-clear off the oak walls, "in twelve years on this Superior Court bench, I have rarely heard a defendant stand convicted of three separate felonies by a unanimous jury and still speak of the victim as an inconvenience she had to carry."
+
+At the defense table, Tammy's head snapped upward, her breath catching visibly in her throat.
+
+"Let us put the exact statutory record on the table," Judge Vance continued evenly. "Because these offenses were committed on August twenty-fifth, two thousand and one—six days prior to the September first effective date of Washington's indeterminate sex-offender statute—your sentence is governed by the determinate grid of the Sentencing Reform Act, Chapter 9.94A. Scoring your current domestic-violence convictions on Counts Two and Three alongside Count One places your standard range for Rape in the Second Degree, Seriousness Level Eleven, at ninety-five to one hundred and twenty-five months—roughly eight to ten and a half years in prison.
+
+"That standard grid, however, was written by the Legislature for an ordinary offense of its class. What you executed across four days between Norfolk, Virginia and Seattle, Washington bears zero resemblance to an ordinary offense."
+
+Holding up twelve pages of signed, appeal-proof Findings of Fact and Conclusions of Law, Judge Vance read each aggravating ground cleanly into the court reporter's stenotype machine.
+
+"First, under Revised Code of Washington Section 9.94A.535, this Court formally enters the statutory aggravating factor of *Particularly Vulnerable Victim*. Knowing full well from two years of cohabitation how Mr. Lennox's autism and physical mobility disability functioned, you engineered his vulnerability step by step—separating him from his manual wheelchair across nine states without lift reservations until a hundred-and-two-point-eight-degree systemic infection left him physically helpless, then physically removing both of his forearm crutches from his hands and throwing a steel deadbolt so he could neither stand nor escape when he explicitly told you no.
+
+"Second, this Court enters the statutory aggravating factor of *Abuse of Domestic Trust*, compounded by your callous abandonment of a mobility-dependent partner in acute medical crisis three thousand miles from his dying grandfather so you could catch a city bus to another household—followed by zero remorse before this jury or this bench today.
+
+"When a standard range of eight to ten years fails utterly to reflect deliberate cruelty against a vulnerable adult," Judge Vance ruled, her voice dropping like forged steel, "Washington law empowers this Court to impose an Exceptional Sentence Above the Standard Range—and this Court intends to use that authority in full."
+
+Right beside me, Gwen's fingers tightened fiercely around my right hand while Mallory's grip anchored my left.
+
+"On Count One, Rape in the Second Degree, Domestic Violence—a Class A felony carrying a statutory maximum of life—this Court sentences you, Tammy Lynn Mercer, to an exceptional determinate term of *two hundred and forty months*—*twenty full years*—in the custody of the Washington State Department of Corrections, to be served at the Washington Corrections Center for Women at Purdy, running concurrently with top-of-the-range sentences of twelve months on Count Two and twelve months on Count Three."
+
+A choked, strangled sound broke out of Tammy's throat at the defense table. Her knees buckled hard enough that Mr. Hollis had to grip both of her orange sleeves to hold her upright, her eyes wide with sheer horror as the math hit her all at once: twenty years—nearly double the top of the standard grid, locking a twenty-five-year-old woman behind razor wire in Gig Harbor until her mid-forties.
+
+Judge Vance wasn't finished—turning the next page to stack every single mandatory provision of the Washington statute book cleanly onto the judgment and sentence.
+
+"Take careful note of every collateral order attached to this judgment, Ms. Mercer," Judge Vance continued without softening half a syllable. "First: because Count One is a Class A felony sex offense, under Section 9.94A.728 any earned early-release credit at Purdy is strictly capped by statute at no more than ten percent—meaning you will serve a minimum of eighteen calendar years inside prison walls before ever seeing a release gate. Second: upon eventual release in your forties, you shall serve thirty-six months of mandatory Department of Corrections Community Custody. Third: because this conviction is a Class A sex offense under Section 9A.44.130, you are ordered to register as a convicted sex offender *for life*, with zero ten-year relief window. Fourth: judgment is entered for full mandatory restitution reimbursing Washington's Crime Victims' Compensation Program and the Estate of Walter Lennox for every cent of emergency medical care and interstate rescue travel. And fifth: I am signing right now a *permanent, lifetime Sexual Assault and Domestic Violence No-Contact and Protection Order* carrying full faith and credit across all fifty states—barring you for the remainder of your natural life from coming within one thousand feet of Nolan Lennox, Gwendolyn Lennox, or Mallory Walsh, or contacting any of the three of them by phone, mail, internet, or third party under penalty of immediate felony prosecution."
+
+Judge Vance struck her oak gavel once—sharp, final, and irreversible.
+
+"Remand the prisoner to the Sheriff for transport to the Washington Corrections Center for Women at Purdy. Court is adjourned."
+
+Tammy couldn't even turn around to glare at our row. Pale as chalk, staring straight ahead in shattered, silent shock as two deputies took her elbows and led her shuffling in waist chains through the heavy oak custody door for the last time, she vanished out of our lives forever—headed not back to Virginia, and not to cousin Travis's couch, just twenty years behind the perimeter fence at Purdy.
+
+Ten minutes later, rolling side by side out down the sunlit courthouse ramp onto North Fourth Avenue—where crisp September wind smelled of clean river water and dry sagebrush instead of bus diesel—I snapped both wheel brakes gentle on the wide sidewalk, tilted my face up into the bright blue Washington sky, and let out a breath that felt twenty years lighter.
+
+Without a word needed, nineteen-almost-birthday Gwen unlocked her chair to lean across our armrests on my right while Mallory stepped straight in on my left, wrapping me inside four warm, steady, unhurried arms right in the middle of sunny Pasco before we headed to the airport to fly home to Studio 205—where four rainy Friday weeks later, a forty-seven-minute speakerphone hold queue and three pairs of bare feet were waiting to open a whole new world.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p001) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
 ***
 
@@ -3849,7 +4119,7 @@ Three full months had passed since that rainy March weekend when Mallory drove m
 
 * * *
 
-*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept, Seattle Full Exodus Rescue:]*
+*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept:]*
 
 Six full months had passed since that December moving afternoon when Mallory helped us carry our microwave pantry cart inside Studio 205 and walked out onto the second-floor landing to ask me out—and if somebody had told me last August that adult life could feel this peaceful, I wouldn't have believed a word of it. Twenty minutes ago I had locked up the third-floor Saturday open computer lab two blocks away at the CCHR Norfolk Campus after a calm morning imaging summer-term workstations, rolled two smooth downtown blocks in my manual wheelchair—with my matte-silver Lofstrand forearm crutches stowed upright behind my backrest—to The Admiral Center elevators, and met my sister and my girlfriend upstairs under the skylights for burgers.
 
@@ -3875,16 +4145,7 @@ I hadn't laid eyes on her in more than nine months—not since last August when 
 I hadn't laid eyes on her in more than two and a half years—not since I walked away from her back in the autumn of nineteen-ninety-nine, long before word drifted past Blue Tech last August that she had vacated her Pinecrest Court trailer and boarded a Pathfinder bus out to Washington state to live with her cousin.
 
 
-*[On all other Earth routes:]*
-
 Whatever local errand had brought her back through Tidewater on a summer visit from her cousin's place out west, riding up from the second-floor concourse had put our corner table directly in her line of sight from the escalator landing.
-
-* * *
-
-*[If continuing from the Full Seattle Pathfinder Route:]*
-
-Even colder than the shock of seeing her back in Virginia was what hit me in the very next heartbeat as Tammy planted one chunky platform sneaker beside the planter without sparing a single nervous glance toward the uniformed mall guards forty feet away: she had no idea police were looking for her. Because she had vanished into her cousin's place near Seattle hours before hospital officers recorded my courtesy statement for Pasco detectives across the Cascades—never holding a driver's license, riding buses for cash, and keeping zero lease or utility bill in her own name while Franklin County prosecutors worked through the post-September-eleventh court backlog to enter a nationwide felony warrant under Revised Code of Washington Section 9A.44.050—Tammy genuinely assumed quiet, conflict-averse Nolan had never breathed a word to law enforcement, strolling straight into Downtown Norfolk on a summer visit without the faintest clue an active extradition warrant was waiting on her name.
-
 
 For two seconds her doe-brown eyes darted in sheer, jarring disbelief from my clean collared shirt, to Gwen sitting tall and calm in her wheelchair across the table, and straight down to Mallory Walsh's fingers laced unmistakably through mine on the tabletop.
 
@@ -3931,7 +4192,7 @@ Beside me, Mallory pushed her silver wire-rimmed glasses a quarter-inch up her f
 
 * * *
 
-*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept, Seattle Full Exodus Rescue:]*
+*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept:]*
 
 "You mean Studio 205?" Mallory asked calmly. "With the green-and-navy plaid blanket in the corner, the rolling microwave pantry cart, and the nineteen-inch rabbit-ear TV swiveled toward the pillows? Yeah—I helped carry that microwave cart inside on moving day back in December, and we watched *Ad Astra* DVDs on that bed last night."
 
@@ -3965,8 +4226,6 @@ For four ragged seconds Tammy stared from Gwen towering calm and immovable acros
 
 "Whatever—all three of you freaks deserve each other!" Tammy hissed under her breath, spinning sharply on her chunky platform heels and stalking fast toward the down escalators before the security guards even reached the burger counter.
 
-*[On all other Earth routes:]*
-
 As the top of Tammy's glossy black hair vanished down the escalator glass toward the street level, I let out a breath that felt like setting down a fifty-pound cinder block I had carried since nineteen-ninety-nine.
 
 Mallory turned right back toward me, her sharp exterior melting instantly into the warm, perceptive smile behind her wire-rimmed glasses that belonged strictly to us.
@@ -3976,48 +4235,6 @@ Mallory turned right back toward me, her sharp exterior melting instantly into t
 I looked down at our laced fingers on the tabletop, then across at Gwen easing comfortably back into her manual wheelchair with a proud, fierce grin on her face—and realized my hands weren't even shaking.
 
 "Steady," I smiled, squeezing Mallory's hand right back. "Steadiest I've ever been."
-
-* * *
-
-*[If continuing from the Full Seattle Pathfinder Route:]*
-
-Neither Mallory, Gwen, nor I had breathed a single syllable at the table about Pasco Police or Washington warrants—because all three of us knew mall security guards didn't carry NCIC police radios, and spooking Tammy into bolting down a back stairwell was the last thing on Earth we wanted.
-
-The exact second the crown of Tammy's glossy black hair sank out of sight down the escalator glass toward Granby Street, Mallory turned right toward me, her calm composure warming instantly behind her wire-rimmed lenses as she squeezed my hand first.
-
-"Pulse check?" Mallory asked softly.
-
-"Steady," I breathed, surprised to feel my own fingers holding hers firm without trembling—before reaching with my free hand into my wallet behind my CCHR staff ID to pull out the white business card Ms. Rivera had tucked into my discharge envelope at Puget Sound General Hospital alongside the direct desk number for Detective Sergeant Harlan at the Pasco Police Department.
-
-Mallory already had her small silver cell phone flipped open on the laminate tabletop while Gwen eased smoothly back into her wheelchair and leaned forward across the tray to shield the numbers. Dialing Norfolk Police's fugitive warrants desk on East Virginia Beach Boulevard first and leaving a detailed timestamped voice message on Detective Sergeant Harlan's Washington desk two minutes later, I gave law enforcement every concrete, literal transit pattern Tammy had never realized my autistic mind cataloged automatically: she was visiting Tidewater right now wearing a pastel baby-blue cardigan and white platform sneakers, she didn't own a car or hold a driver's license, she rode CVTA Route 13 along Military Highway, and whenever she traveled back toward her cousin's place in Washington state, she boarded exclusively out of the nineteen-sixty-one Monticello Avenue Pathfinder terminal two blocks north of this mall.
-
-***
-
-#### Nine Days Later, June 10 — The NCIC Hit on Monticello Avenue
-
-Nine evenings later—just past six-fifteen on a warm Monday inside Studio 205 while Gwen debugged a solar-tide script on her laptop across our plaid-covered corner bed and Mallory rinsed fresh strawberries at our tiny kitchen sink—the beige corded telephone on our milk-crate nightstand rang twice.
-
-Thinking it was the CCHR helpdesk asking to swap a Wednesday lab shift, I picked up the receiver from my wheelchair.
-
-"Nolan Lennox? Good evening, son—this is Detective Sergeant Harlan calling from the Pasco Police Department out in Franklin County, Washington."
-
-Every sound inside our eleven-by-eighteen-foot room stopped at once. Gwen muted her laptop keys instantly; Mallory shut off the tap, dried her hands on a dish towel, and walked straight over to rest one steady palm on my left shoulder while Gwen rolled quietly up beside my right wheel so both of my safe people stood touching me before the detective finished his next sentence.
-
-"Wanted you to hear this directly from me before the interstate paperwork hits the mail," Detective Harlan said in a calm, unhurried voice. "At four-twenty Eastern time this afternoon, two plainclothes detectives from Norfolk Police's fugitive unit picked Tammy up inside the Monticello Avenue bus station. She's in custody right now down at Norfolk City Jail."
-
-All the air left my lungs in one long, silent rush while Gwen's fingers tightened fiercely around my forearm.
-
-Step by literal step—speaking with the exact clarity Ms. Rivera had noted in my file back in August—Detective Harlan filled in what I couldn't have known nine days ago at The Admiral Center. Because Seattle hospital officers had to transfer our August report and medical kit across the Cascades to Franklin County where Pasco Intermodal Terminal sat, and post-September-eleventh court dockets had backed up felony filings all autumn, the Superior Court judge's nationwide extradition warrant under Revised Code of Washington Section 9A.44.050 hadn't posted to NCIC until winter—by which time Tammy was living off cash under her cousin's roof in Kent with zero driver's license, zero lease, and zero utility account in her name. Convinced I was too timid to ever pick up a telephone for police, she had walked straight up to the Norfolk ticket counter on Monticello Avenue this afternoon dragging her rolling suitcase to catch a westbound coach back to Washington state.
-
-Waiting quietly beside the vending machines off my June first tip, two Norfolk fugitive detectives had stepped up behind her suitcase, asked for her state identification card, and keyed her name and date of birth over their shoulder radio. Ten seconds later, Franklin County's no-bail felony warrant lit up the dispatcher's screen—and steel handcuffs clicked shut behind Tammy's wrists right across the speckled terrazzo floor where last August's nightmare had begun, leaving her sputtering in stunned, wide-eyed shock that police had been looking for her all along.
-
-"Virginia's holding her without bond on our governor's extradition warrant until our transport deputies bring her back to Franklin County," Detective Harlan told me plainly. "Between your Seattle hospital triage charts, her own signed emergency-room intake timestamp, and the terminal records, our deputy prosecutor says the paper trail is ironclad—her public defender is already asking about a felony plea, so nobody's going to drag you back across the country unless you choose to read a statement over our courtroom speakerphone at sentencing. Go enjoy your summer, Nolan. She isn't sneaking up on your table ever again."
-
-"Thank you, sir," I managed quietly, my throat thick and warm as I set the beige receiver carefully back onto its plastic cradle.
-
-For three heartbeats I just stared at the green *6:19* digits glowing on my VCR clock across our tiny, peaceful room—processing the verified, black-and-white fact that the long arm of the law had finally caught up with Tammy, and that every bus stop in Norfolk belonged completely to us again.
-
-Then Gwen locked her wheelchair brakes, leaned right across our armrests to pull me into our deep, rib-steadying greeting hug on my right while Mallory knelt beside my left wheel and wrapped both warm arms firmly around us both—and for the first time in nearly ten months, I didn't glance once toward the deadbolt on Door 205.
 
 ### Part 19: Eighty-Nine Degrees and One Rattling Fan
 
@@ -4060,20 +4277,17 @@ Setting her freeze pop wrapper on the milk crate, my little sister closed her la
 "Hey," Gwen murmured gently against my hair, never raising her voice above the steady hum of the fan as she held me with the quiet, predictable warmth my autistic mind trusted more than anything on Earth. "Stay right here in Studio 205 with me, Nolan. Grandpa's proud of us, Mallory's right in our corner, and nobody is ever splitting us up. Not while I'm breathing."
 
 
-*[On all other Earth routes:]*
-
 With Tammy long gone back out west after Mallory and Gwen left her speechless under The Admiral Center skylights in June, not a single shadow from Chesapeake had any power inside our four walls.
-
-* * *
-
-*[If continuing from the Full Seattle Pathfinder Route:]*
-
-Even better, knowing Tammy had been sitting two thousand miles away inside the Franklin County jail out in Pasco ever since Norfolk Police handcuffed her at the Monticello Avenue terminal back in June meant no footsteps outside our second-floor hallway could ever belong to her again.
-
 
 My throat went warm. I wrapped both arms around my sister's waist and held on just as tight, listening to the gentle click of the box fan, the quiet hum of our dorm fridge under the counter, and the steady beat of Gwen's heart against my ear.
 
 Outside our rectangular room, the world kept treating two crutch-and-wheelchair siblings like broken parts on backorder. Inside on that single shared full-sized bed, we had already built half a sanctuary—only waiting for a world wide enough to match how fiercely we loved each other.
+
+***
+
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e002-c001-p001}
+
+***
 
 # Book Two: Vaeloria — Beyond the Studio Rift
 
@@ -4107,7 +4321,7 @@ Listening to October rain patter over The Hague inlet while the two people I tru
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Out in the second-floor hallway beyond door *205*, a heavy fire door thudded shut, and my spine still gave that brief, involuntary flinch I hadn't been able to shake since Pasco and Seattle last autumn—my eyes flicking automatically to verify the brass deadbolt was turned horizontal before Mallory's warm thumb rubbed a slow, steady circle across my knuckles and Gwen rested her cheek firmly against the crown of my head until the static in my chest quieted down.
+Out in the second-floor hallway beyond door *205*, a heavy fire door thudded shut, and my whole spine jolted rigid before my conscious brain even registered the sound. Even though Judge Vance had remanded Tammy straight into a Washington state prison cell after August's jury verdicts and September's sentencing out in Pasco, testifying in open court barely two months ago—forcing myself to sit twenty feet away from her and speak out loud about that locked Pasco Intermodal Terminal restroom where she took my crutches out of my hands and raped me while I was burning up with fever—had left every nerve in my body raw to the bone. Night after night in Norfolk I still slept in shallow, exhausted scraps with one eye on our brass deadbolt, half-convinced the lock was about to turn until Mallory's warm thumb rubbed slow, steady circles across my knuckles and Gwen rested her cheek firmly against the crown of my head.
 
 
 "Honestly, you two?" Gwen murmured, keeping her cheek against my hair while glancing from her glowing twin-moon screen to the fan-fold stack of insurance denial letters beside the corded phone. "After a whole year of yellow tape on the lobby elevator, bus drivers stopping in Mall Ring Road traffic because nobody poured a curb cut, and begging strangers on speakerphone for thirty-dollar wheelchair parts... if there were a doorway in this studio that took the three of us somewhere built for our pace—no landlords, no broken curb cuts, nobody ever hurting Nolan—I wouldn't even stop to grab shoes."
@@ -4152,9 +4366,13 @@ Seeing my chest rise fast with missed-shift panic, Gwen immediately turned on th
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-And underneath the practical rent math sat a colder, older spike of body-memory terror I hated admitting even to myself. Even knowing Tammy had been locked inside a Franklin County jail cell out in Washington since Norfolk Police handcuffed her in June, being stranded far from home in the dark without my wheelchair made my nervous system prickle with the exact trapped helplessness of that four-day Pathfinder coach—half-convinced in some irrational corner of my brainstem that any second her sharp voice was going to snap out of the tree shadows where I couldn't roll away fast enough.
+And crashing straight up underneath the practical rent math came a wave of sheer, suffocating post-Pasco terror so violent my vision narrowed to a tunnel.
 
-Gwen felt my shoulders lock solid before I even said a word. Without waiting half a second, my six-foot-one little sister turned straight toward me on the soft moss and pulled me into a deep, tight, unhurried sibling hug, tucking my forehead right beneath her collarbone while Mallory pressed close against my left shoulder and covered my shaking knuckles firmly with both warm hands until the phantom bus-station panic loosened its grip on my lungs.
+My wheelchair was gone behind a solid wall of dark air. Both of my hands clamped white-knuckled onto the aluminum shafts of my matte-silver crutches across my lap—terrified to set them down on the grass for even half a second because the last time I had been separated from my wheelchair in a strange place at the mercy of someone else's plan, Tammy had guided me behind a steel door in Pasco, propped those exact silver crutches out of reach against tile, and raped me while my body froze solid. Even after sitting right in the front row in Pasco four weeks ago with Gwen and Mallory beside me watching Judge Vance sentence Tammy to twenty years behind bars at Purdy, my traumatized brainstem didn't care about geography or prison walls in the dark: every whisper of wind in the unfamiliar trees sounded like footsteps closing in while I couldn't roll away, and my breath began tearing shallow and ragged out of my throat as my whole chest shook uncontrollably.
+
+"Nolan—hey, Nolan, breathe with me, nobody's touching you!" Gwen gasped, feeling how violently my ribs were trembling against her arm. Dropping everything else on the spot, my six-foot-one little sister turned straight toward me on the soft moss and wrapped both long arms around my shoulders in our deep, tight, unhurried sibling embrace, tucking my forehead beneath her collarbone to shield me with her own frame while Mallory pressed warm against my left side, covering my shaking knuckles over my crutch grips without ever trying to pry my fingers off the aluminum.
+
+"Your crutches are locked right in your own hands, Nolan—nobody is taking them from you," Mallory said in low, steady, literal sentences right beside my ear, holding my left arm gently until air finally made it past the vise around my windpipe. "Zero walls, zero locked doors, and nobody out here except Gwen and me."
 
 
 "Okay—nobody's hurt, and all four crutches made the jump," I breathed once my voice worked cleanly again, checking all four single-tube Lofstrand forearm crutches across our laps—my two shorter matte-silver shafts and Gwen's two taller matte-charcoal shafts, rubber ferrules and open cuffs completely undamaged. "Both wheelchairs stayed behind by the dorm fridge, and Mallory doesn't even have her sneakers—"
@@ -4219,31 +4437,33 @@ Mallory's freckled cheeks turned bright, happy pink while Nolan grinned from ear
 
 ![In pre-dawn indigo-and-rose twilight inside a sheltered mossy rose-quartz bridge alcove in Vaeloria, barefoot twenty-four-year-old Nolan Lennox sits jolted awake and frightened in the middle of a soft emerald moss bed under Grandpa Walter's plaid wool blanket while his taller nineteen-year-old sister Gwen Lennox (6-foot-1) holds his shoulders in a steady, protective hug on one side and girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green cardigan) gently holds his hand and comforts him on his other side beside their four matte-silver and matte-charcoal Lofstrand forearm crutches.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/e002_c001_p002_causeway_night_comfort_trauma.jpg)
 
-An hour before sunrise—while the orchard outside still shimmered deep violet under the setting twin moons—I felt my twenty-four-year-old brother jolt rigid right between Mallory and me.
+All through that first long night beneath Vaeloria's unfamiliar twin moons, my brother barely slept forty minutes total—and watching how scared out of his mind Nolan still was nearly broke my heart in half.
 
-Ever since we flew him home from Puget Sound General Hospital after what Tammy did to him in that locked Pasco bus-station restroom, Nolan had slept with one ear and one eye half-open whenever unfamiliar shadows fell across a room. Even beneath another sky, a soft rustle of wind through the orchard leaves had yanked him straight out of a shallow doze with his breath catching sharp in his throat, hazel eyes wide and terrified in the pre-dawn dimness as his hands groped instinctively for wheelchair push-rims that weren't there—convinced for three awful seconds that Tammy had somehow tracked him into the dark while he couldn't roll away.
+Ever since we brought him home from Puget Sound General Hospital after Tammy raped him inside that locked Pasco Intermodal Terminal restroom—and especially since August's trial forced him to relive every minute of it under oath—being caught anywhere unfamiliar without his wheelchair left Nolan's nervous system trapped in survival terror. Even tucked right in the middle between Mallory and me on soft moss, having an open archway facing an unknown dark world kept one hazel eye strained open toward the shadows for hours. Every time sheer exhaustion finally dragged his eyelids shut for fifteen minutes, his shoulders would jerk hard and he would bolt upright between us drenched in cold sweat, a strangled, silent gasp catching in his throat as his hands lunged blindly across the moss to make sure nobody had taken his matte-silver crutches out of reach while he slept.
 
-Neither Mallory nor I told him to hush or brushed his fear aside for half a heartbeat.
+On the third nightmare jolt—an hour before sunrise, while the orchard outside still shimmered deep violet—Nolan sat shaking from collarbone to wrist, staring wide-eyed into the dimness as if half-convinced the moss walls were about to turn back into white bus-station tile.
 
-Before a second ragged breath could tear out of his chest, I shifted straight inward on Nolan's right and wrapped both of my arms firmly, unhurriedly around my brother's broad shoulders, letting him press his damp forehead right beneath my collarbone the exact way we had greeted each other and weathered every storm since we were little kids. At the exact same moment on Nolan's left, Mallory slipped her thin silver wire-rimmed glasses onto her nose, scooted close under Grandpa Walter's plaid blanket, and covered Nolan's clenched left hand with both of her warm, steady palms without crowding his air.
+Neither Mallory nor I told him to hush or brushed his terror aside for half a heartbeat.
 
-"You're in the rose-quartz arch with Gwen and me, Nolan," Mallory whispered in calm, crystal-clear literal sentences against his left shoulder. "Zero Pathfinder coaches. Zero locked doors. Tammy is back in Tidewater with zero way to reach this sky, your matte-silver crutches are twelve inches from my hand, and Gwen and I have both sides of you."
+Before another ragged breath could tear out of his chest, I shifted straight inward on Nolan's right and wrapped both of my arms firmly, unhurriedly around my brother's trembling shoulders, letting him bury his damp forehead right beneath my collarbone the exact way we had weathered every storm since we were little kids. At the exact same moment on Nolan's left, Mallory slipped her thin silver wire-rimmed glasses onto her nose, scooted close under Grandpa Walter's plaid blanket, and gently guided Nolan's shaking left hand until his palm rested directly against the cool aluminum tube of his own silver crutch right beside her knee—proving by touch that nobody had moved them an inch—before covering his hand warmly with both of hers.
 
-"Right here, shortstop—take all the time your lungs want," I murmured softly into his tousled brown hair, holding our deep sibling embrace steady without loosening my arms an inch until the violent tremor down Nolan's spine slowly, measurably melted back into quiet breathing between the two of us.
+"Feel the silver tube right under your palm, Nolan," Mallory whispered in calm, crystal-clear literal sentences against his left shoulder. "You're in the rose-quartz arch with Gwen and me. Zero locked restroom doors. Zero Pathfinder coaches. Tammy cannot reach this sky, your crutches stay right against your hand, and Gwen and I are wide awake on both sides of you."
 
-Watching Nolan's shoulders drop two full inches the second his chin settled beneath my collarbone, Mallory's blue-gray eyes softened behind her lenses with quiet, fellow-autistic recognition.
+"I've got you, shortstop—you don't have to force yourself back to sleep," I murmured softly into his tousled brown hair, holding our deep sibling embrace steady while his heart hammered fast against my ribs, staying right there with Mallory through the remaining hour of darkness until Nolan's violent shivers finally subsided into exhausted, quiet breaths as rose-gold dawn touched our bare feet.
 
-"You know there's an actual phrase for what just happened, right?" Mallory whispered gently once rose-gold dawn began warming our six bare feet at the edge of the blanket.
+Watching Nolan's rigid shoulders drop two full inches only while his chin stayed tucked beneath my collarbone, Mallory's blue-gray eyes softened behind her lenses with quiet, fellow-autistic recognition.
 
-Nolan blinked tiredly up from beneath my chin, still holding Mallory's fingers tight on his other side. "For hugging Gwenny?"
+"You know there's an actual phrase for what just happened, right?" Mallory whispered gently once warm morning light spilled across the mossy arch and proved the road outside was empty and peaceful.
 
-"On an autistic bulletin board I read at night on dial-up, people call that your *safe person*," Mallory explained warmly, her blue pen glinting faintly behind her ear as morning light touched the stone arch. "Most strangers drain your battery or spike your static because your brain has to translate fifty unspoken rules a minute. A safe person is the one human being whose voice, rhythm, and hug require zero translation—so holding onto them resets your nervous system straight back to baseline when the world gets terrifying. Gwen's been your safe person your whole life, Nolan."
+Nolan blinked raw, hollowed-out hazel eyes up from beneath my chin, his fingers still curled tightly around Mallory's hand on his left. "For hugging Gwenny when I'm losing it?"
 
-My throat went suddenly, wonderfully thick, and I saw Nolan's hazel eyes shine bright as the plain two-word name clicked twenty-four years of wordless instinct into focus at once.
+"You weren't losing anything—your nervous system was trying to keep you alive after someone hurt you terribly," Mallory corrected him gently, her blue pen glinting faintly behind her ear. "On an autistic bulletin board I read at night on dial-up, people call what Gwen is to you your *safe person*. Most places spike your static because your brain has to stay on guard every second. A safe person is the human being whose voice, rhythm, and hug require zero translation—so holding onto them tells a terrified body it isn't trapped alone anymore. Gwen's been your safe person your whole life, Nolan."
 
-"Safe person," Nolan repeated softly, hugging my waist once more in quiet gratitude before turning his head to squeeze Mallory's hand just as tightly. "Then I've definitely got my safe person on my right—and a pretty amazing second one holding my left."
+My throat went suddenly, fiercely thick, and even through his exhaustion I saw a quiet tear catch on Nolan's lashes as those two plain words named the lifeline that had kept him breathing since Pasco.
 
-Mallory flushed warm pink across her freckles, and I beamed over the top of my brother's head so wide my cheeks hurt—grateful down to my bones that Nolan finally had four fierce, loving arms guarding his sleep instead of carrying Pasco in the dark alone.
+"Safe person," Nolan whispered hoarsely, hugging my waist once more before squeezing Mallory's fingers just as tightly. "Both of you kept me together all night... I've got two safe people, even if my head still won't let me sleep."
+
+Mallory kissed his knuckles gently, and I pressed my cheek hard against my brother's hair—silently praying that wherever this rose-quartz road led, Vaeloria held a real home gentle enough to finally let Nolan rest.
 
 
 Ten paces up a gentle grassy bank ran an ancient causeway twelve feet wide, paved from verge to verge in huge hexagonal slabs of pale rose quartz fitted so tightly together a knife blade couldn't slip between the seams. Centuries of rain and wind had polished every stone to a warm, velvety satin—smooth enough that all six of our bare soles glided over it without a single nick or pebble, yet textured just enough that the rubber ferrules of our four forearm crutches gripped solid on every swing-through step.
@@ -4302,7 +4522,9 @@ Sitting barefoot in soft clover between my sister and my girlfriend with hot cin
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Out of habit forged in crowded terminals, my eyes did one quick, cautious sweep back across the empty rose-quartz bridge behind us to make sure nobody else had followed up the valley—and relaxed immediately as Gwen gave my shoulder a quiet safe-person squeeze and Mallory bumped her warm cider mug gently against mine.
+Even in warm afternoon light, spotting an unfamiliar adult standing ahead on the road while I was exhausted on forty minutes of broken sleep and had no wheelchair beneath me sent an icy jolt of post-Pasco dread straight down my spine. Ten paces from the cart, my forearms locked involuntary and rigid inside my silver cuffs—every raw survival instinct screaming never again to let anyone coax me off my feet or reach for my crutches.
+
+Bramwell caught my sudden halt instantly—and instead of stepping closer or crowding our space, the old tinker respectfully took two unhurried paces *backward* beside his kettle, keeping both palms openly around his own earthenware mug while leaving ten clear feet of open clover around the bench. Only once Gwen squeezed my right elbow in quiet reassurance, Mallory nodded calmly beside my left shoulder, and I made sure my matte-silver crutches stayed tucked directly against my own outer knee where nobody on Earth or Vaeloria could touch them did the racing pound in my ears slow enough for me to accept the warm cider mug.
 
 
 Bramwell squinted first in pure craftsman's admiration at the brushed matte-silver aluminum of my single-tube forearm crutches—then caught sight of the ancient bronze way-lantern at the bridgehead behind us burning clear, steady sapphire blue with all three of its collar rings glowing bright. His bushy white eyebrows shot nearly to the brim of his wool cap.
@@ -4425,13 +4647,13 @@ Watching our favorite guy breathe deep and peaceful between us under Grandpa Wal
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Once the cabin lantern dimmed to a tiny sapphire ember and mild canal water lapped softly against the cedar hull planks—sounding for one treacherous second in the dark like rain slapping the wheel-well of an interstate coach outside Pasco Intermodal Terminal—I felt Nolan's breath hitch sharp right between us, his spine stiffening as one eye snapped wide open toward the sliding cabin hatch.
+Yet the moment Maren slid the woven reed cabin screen half-closed against the night dew and the sapphire lamp dimmed to a tiny ember, enclosing the three of us inside a small, shadowed wooden cabin while dark water slapped softly against the hull—sounding horribly in the quiet like rain drumming outside a locked Pasco Intermodal Terminal restroom—raw, suffocating terror seized my brother all over again.
 
-Before fear could spiral half an inch further, I pulled my brother straight into a deep, tight, unhurried safe-person hug on his right, tucking his forehead beneath my collarbone while Mallory rested her warm palm gently over his chest and laced her other hand through his fingers on his left.
+Nolan didn't even make it ten minutes with his eyes closed. Right between Mallory and me, his whole frame went rigid as wire, his chest hitching in silent, panicked gasps as cold sweat broke across his brow and both hands clutched Grandpa Walter's plaid wool blanket like a drowning man—still scared out of his mind from what Tammy had done to him when he was exhausted and trapped inside four small walls.
 
-"Cedar boat, smooth water, zero locked terminal doors, Nolan," Mallory whispered softly in the quiet sapphire glow. "Maren's asleep aft, your crutches are right beside my elbow, and Tammy can't touch a single plank of this river."
+"Open the reed screen—let me pull it wide open so you can see the whole sky, shortstop," I whispered immediately, reaching past our pillows to slide the woven hatch all the way back until open silver starlight and cool night air flooded the berth, then wrapping both arms tightly around Nolan's shaking shoulders in our deep safe-person embrace while Mallory laid his matte-silver crutches right across the edge of the mattress under his left palm and held his trembling fingers in hers.
 
-"Both sides covered, shortstop," I murmured against his hair, holding him close until the tight knot in his shoulders melted away and his breathing finally slowed between Mallory's steady hand and my arms.
+"Open sky right in front of your eyes, Nolan—zero locks on that hatch, and neither Gwen nor I is letting anyone near this berth," Mallory murmured steadily beside his ear through the small hours of the night. Even held tight between both of us, Nolan's bruised nervous system could only manage thin, startled twenty-minute snatches of half-sleep with one eye open toward the canal—leaving both Mallory and me aching to reach Keepers' Hall tomorrow night and give him a true home where the terror could finally let go.
 
 ## Chapter 4: Keepers’ Hall and the Clock at Nine-Fifteen
 
@@ -4495,7 +4717,13 @@ My chest felt fuller than I thought human ribs could hold—standing barefoot in
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Looking at that wide, sunlit-warm cedar alcove with zero narrow hallway blindspots and both of my safe people holding onto me, something tight behind my ribs eased deeper than it had since before Pasco and Puget Sound General Hospital.
+Then something happened inside my own chest that made me go completely still on my silver crutches.
+
+Beneath my bare soles, rising gently up through the geothermal rose-quartz flagstones and singing faintly through the honeyed cedar beams overhead, flowed a warm, sub-audible three-to-two hum—the awakened Three-Ring Astrolabe resonating continuously through Keepers' Hall's living bedrock at the exact unhurried resting pulse Gwen, Mallory, and I had just turned into its bronze wheels. Standing at a courteous distance out on the courtyard threshold, Archivist Thorne noticed the dark, sleepless hollows under my eyes and inclined his silver head with quiet gentleness.
+
+"You feel the Hearth-Chord beneath your feet, Keeper Nolan," the old scholar said softly. "The Slow-Footed Founders wove resonant rose-quartz and deep star-moss beneath Keepers' Hall for travelers arriving bruised by cruel roads. It touches neither memory nor free will—only lets a heart that has kept terrified watch in the dark feel through its own soles that no uninvited step can ever cross the Star-Court, and no lock can ever trap you here."
+
+For the first time since Tammy locked that restroom door in Pasco—after two straight nights in Vaeloria's borderlands where sheer terror had barely let me close my eyes—the suffocating iron band behind my sternum softened by half, as if the warm stone room itself were holding watch alongside Gwen and Mallory.
 
 
 Only one practical tug pulled my eyes back through the Glowing Hearth-Archway toward the sixteenth outer portal across the Star-Court, where a faint amber shimmer now showed the scuffed oak floorboards of Studio 205 back in Norfolk.
@@ -4564,7 +4792,7 @@ Nolan stared from the wide rose-quartz ramps of Keepers' Hall to Mallory on his 
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Even softer, I heard the unspoken relief underneath my brother's voice: infinite unhurried time in a world Tammy didn't even know existed, where his nervous system could heal at its own gentle pace without an Earth calendar rushing him.
+Even deeper than the schedule relief, I watched my brother rest both palms back onto the familiar push-rims of his own manual wheelchair while Keepers' Hall's warm, gentle Hearth-Chord hummed steadily through the rose-quartz flagstones beneath our tires—an entire uncrossable sanctuary keyed solely to our three hearts where nobody from Pasco could ever reach him, and where his exhausted body could finally stop standing guard.
 
 
 Within ten minutes, a cheerful Waystation ironsmith named Master Doran knelt beside my chair on the warm courtyard flagstones with a small brass truing wrench and straightened my bent front caster fork dead-level in four smooth, silent turns—no forty-seven-minute speakerphone flute loops, no six-week insurance denial letter, and zero charge beyond three shared mugs of hot spiced cider.
@@ -4633,13 +4861,13 @@ Listening to the ninety-eight-degree spring purl softly outside the pilgrim shel
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Around midnight, when an owl shook a branch overhead and a stray shadow crossed the open stone arch of the pilgrim shelter, my pulse spiked cold before my brain was even half awake—one eye snapping open in the amber brazier light as that old post-Pasco reflex whispered that Tammy was standing out in the dark waiting to corner me without my wheelchair.
+Yet the moment the cedar brazier burned low and three stone walls closed in dim shadows around my bare feet without my wheelchair anywhere in reach, all the gentle warmth of the mineral spring couldn't stop the terror of Pasco from clawing straight back up my throat.
 
-Right away—before my breathing could even turn ragged—Gwen drew me close on my right in our deep, unhurried safe-person embrace while Mallory rested her warm, steady palm gently across my left forearm and spoke in quiet, unmistakable truth.
+Every time exhaustion pulled my eyelids down for ten minutes, my body flashed violently back to that locked Pasco Intermodal Terminal restroom—the dizzy spin of four sleepless days, my silver crutches taken out of my hands, Tammy's voice telling me *shh* while my limbs froze solid and couldn't fight back. Before midnight I bolted half-upright between Gwen and Mallory with my heart slamming so hard against my ribs I couldn't draw air, shaking uncontrollably in cold sweat and staring in sheer panic at the stone doorway as an owl's shadow swept the moss outside.
 
-"Open forest arch, clear bioluminescent trail, zero bus-station locks, Nolan," Mallory murmured softly beside my ear. "Tammy is three worlds and a whole ocean of stars away, your crutches are right beside Gwen's, and both of us are awake with you as long as you need."
+Right away—without a trace of frustration even on our second straight sleepless night—Gwen pulled me tight against her collarbone on my right in our deep, unhurried safe-person embrace, while Mallory slipped her glasses on, laid my matte-silver crutches directly beside my left hip where my fingers could hold the cool aluminum cuff, and covered my trembling hand firmly with both of hers.
 
-Tucked safe between Gwen's collarbone and Mallory's warm hand while blue and gold blossoms shimmered high in the rowan branches outside, the phantom dread slowly loosened its teeth until my eyelids grew heavy again in the middle of the four safest arms anywhere.
+"Your crutches are right in your hand, Nolan, the stone arch has zero door to lock you in, and Gwen and I have watch," Mallory whispered softly beside my temple, staying awake with Gwen as they held both sides of me through the small hours while my exhausted, terrified body still kept one eye open until dawn—holding onto the hope that Keepers' Hall ahead might finally bring peace.
 
 ## Chapter 4: Keepers’ Hall and the Clock at Nine-Fifteen
 
@@ -4701,7 +4929,13 @@ My chest felt fuller than I thought human ribs could hold—standing barefoot in
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Looking at that wide, sunlit-warm cedar alcove with zero narrow hallway blindspots and both of my safe people holding onto me, something tight behind my ribs eased deeper than it had since before Pasco and Puget Sound General Hospital.
+Then something happened inside my own chest that made me go completely still on my silver crutches.
+
+Beneath my bare soles, rising gently up through the geothermal rose-quartz flagstones and singing faintly through the honeyed cedar beams overhead, flowed a warm, sub-audible three-to-two hum—the awakened Three-Ring Astrolabe resonating continuously through Keepers' Hall's living bedrock at the exact unhurried resting pulse Gwen, Mallory, and I had just turned into its bronze wheels. Standing at a courteous distance out on the courtyard threshold, Archivist Thorne noticed the dark, sleepless hollows under my eyes and inclined his silver head with quiet gentleness.
+
+"You feel the Hearth-Chord beneath your feet, Keeper Nolan," the old scholar said softly. "The Slow-Footed Founders wove resonant rose-quartz and deep star-moss beneath Keepers' Hall for travelers arriving bruised by cruel roads. It touches neither memory nor free will—only lets a heart that has kept terrified watch in the dark feel through its own soles that no uninvited step can ever cross the Star-Court, and no lock can ever trap you here."
+
+For the first time since Tammy locked that restroom door in Pasco—after two straight nights in Vaeloria's borderlands where sheer terror had barely let me close my eyes—the suffocating iron band behind my sternum softened by half, as if the warm stone room itself were holding watch alongside Gwen and Mallory.
 
 
 Only one practical tug pulled my eyes back through the Glowing Hearth-Archway toward the sixteenth outer portal across the Star-Court, where a faint amber shimmer now showed the scuffed oak floorboards of Studio 205 back in Norfolk.
@@ -4770,7 +5004,7 @@ Nolan stared from the wide rose-quartz ramps of Keepers' Hall to Mallory on his 
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Even softer, I heard the unspoken relief underneath my brother's voice: infinite unhurried time in a world Tammy didn't even know existed, where his nervous system could heal at its own gentle pace without an Earth calendar rushing him.
+Even deeper than the schedule relief, I watched my brother rest both palms back onto the familiar push-rims of his own manual wheelchair while Keepers' Hall's warm, gentle Hearth-Chord hummed steadily through the rose-quartz flagstones beneath our tires—an entire uncrossable sanctuary keyed solely to our three hearts where nobody from Pasco could ever reach him, and where his exhausted body could finally stop standing guard.
 
 
 Within ten minutes, a cheerful Waystation ironsmith named Master Doran knelt beside my chair on the warm courtyard flagstones with a small brass truing wrench and straightened my bent front caster fork dead-level in four smooth, silent turns—no forty-seven-minute speakerphone flute loops, no six-week insurance denial letter, and zero charge beyond three shared mugs of hot spiced cider.
@@ -4839,13 +5073,13 @@ Listening to the cliffside wind-harps hum soft major chords across the violet cl
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Late in the night, when a high gust set the cliffside wind-harps humming a sudden low fifth that echoed vaguely like air-brakes sighing outside Pasco Intermodal Terminal, I felt Nolan flinch awake beside me—one eye wide and haunted in the amber flue-light as his pulse raced against my palm, terrified even up in the clouds that Tammy might somehow step out of the dark.
+Yet once the observatory lamps dimmed and a midnight gust set the cliffside wind-harps humming a sudden low chord that sounded wrenchingly like air-brakes sighing outside Pasco Intermodal Terminal, I felt Nolan jolt violently awake beside me—shaking hard from neck to wrists in sheer, gutted post-traumatic terror.
 
-Without missing half a beat, Gwen wrapped both arms around Nolan's shoulders on his right in their deep, unhurried safe-person embrace while I slipped my glasses on and laced my fingers gently, firmly through his left hand.
+Even inside Sister Caelia's round stone guest-alcove, waking up in a strange room without his wheelchair after barely sleeping the night before dragged Nolan straight back into the nightmare of being raped behind that locked Pasco door while his body was too exhausted and feverish to break free. His breathing came shallow and ragged in the dim amber flue-light, one wide, haunted hazel eye fixed on the arched doorway as his cold fingers gripped my wrist like a lifeline.
 
-"High mountain stone, water-balanced gondola latched shut at the cliff landing, zero roads Tammy could ever climb or find, Nolan," I whispered softly, rubbing my thumb in slow, predictable rhythms across his knuckles while Gwen held him steady against her collarbone. "You're right in the middle between Gwen and me, and nobody is ever locking a door on you again."
+Without missing half a beat, Gwen wrapped both arms tightly around Nolan's shoulders on his right in their deep, unhurried safe-person embrace, while I slipped my glasses on, drew Nolan's matte-silver crutches right up beside the mattress edge so his fingers could touch his own aluminum grip whenever he needed, and held his shaking left hand warmly between both of my palms.
 
-Inch by inch, the terrified rigidity drained out of Nolan's shoulders until his breathing smoothed back into quiet cadence between both of us.
+"No one is coming through that arch, Nolan, nobody is taking your crutches out of reach, and the gondola landing is water-locked till morning," I whispered steadily beside his ear, rubbing slow, predictable circles across his knuckles while Gwen rocked him gently against her collarbone—both of us staying right beside him as our exhausted guy fought through the remaining dark hours with one eye half-open, counting the hours until we reached our own true home at Keepers' Hall.
 
 ## Chapter 4: Keepers’ Hall and the Clock at Nine-Fifteen
 
@@ -4909,7 +5143,13 @@ My chest felt fuller than I thought human ribs could hold—standing barefoot in
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Looking at that wide, sunlit-warm cedar alcove with zero narrow hallway blindspots and both of my safe people holding onto me, something tight behind my ribs eased deeper than it had since before Pasco and Puget Sound General Hospital.
+Then something happened inside my own chest that made me go completely still on my silver crutches.
+
+Beneath my bare soles, rising gently up through the geothermal rose-quartz flagstones and singing faintly through the honeyed cedar beams overhead, flowed a warm, sub-audible three-to-two hum—the awakened Three-Ring Astrolabe resonating continuously through Keepers' Hall's living bedrock at the exact unhurried resting pulse Gwen, Mallory, and I had just turned into its bronze wheels. Standing at a courteous distance out on the courtyard threshold, Archivist Thorne noticed the dark, sleepless hollows under my eyes and inclined his silver head with quiet gentleness.
+
+"You feel the Hearth-Chord beneath your feet, Keeper Nolan," the old scholar said softly. "The Slow-Footed Founders wove resonant rose-quartz and deep star-moss beneath Keepers' Hall for travelers arriving bruised by cruel roads. It touches neither memory nor free will—only lets a heart that has kept terrified watch in the dark feel through its own soles that no uninvited step can ever cross the Star-Court, and no lock can ever trap you here."
+
+For the first time since Tammy locked that restroom door in Pasco—after two straight nights in Vaeloria's borderlands where sheer terror had barely let me close my eyes—the suffocating iron band behind my sternum softened by half, as if the warm stone room itself were holding watch alongside Gwen and Mallory.
 
 
 Only one practical tug pulled my eyes back through the Glowing Hearth-Archway toward the sixteenth outer portal across the Star-Court, where a faint amber shimmer now showed the scuffed oak floorboards of Studio 205 back in Norfolk.
@@ -4978,7 +5218,7 @@ Nolan stared from the wide rose-quartz ramps of Keepers' Hall to Mallory on his 
 
 *[If continuing from the Full Seattle Pathfinder Route:]*
 
-Even softer, I heard the unspoken relief underneath my brother's voice: infinite unhurried time in a world Tammy didn't even know existed, where his nervous system could heal at its own gentle pace without an Earth calendar rushing him.
+Even deeper than the schedule relief, I watched my brother rest both palms back onto the familiar push-rims of his own manual wheelchair while Keepers' Hall's warm, gentle Hearth-Chord hummed steadily through the rose-quartz flagstones beneath our tires—an entire uncrossable sanctuary keyed solely to our three hearts where nobody from Pasco could ever reach him, and where his exhausted body could finally stop standing guard.
 
 
 Within ten minutes, a cheerful Waystation ironsmith named Master Doran knelt beside my chair on the warm courtyard flagstones with a small brass truing wrench and straightened my bent front caster fork dead-level in four smooth, silent turns—no forty-seven-minute speakerphone flute loops, no six-week insurance denial letter, and zero charge beyond three shared mugs of hot spiced cider.
