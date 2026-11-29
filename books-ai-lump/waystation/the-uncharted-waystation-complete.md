@@ -80,66 +80,108 @@ Locking her big, warm doe-brown eyes straight onto mine across our red plastic t
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Catch the Day-One Proposition, Panic & Politely Walk Away**](#crossroads-path-food-court-hint-panic) — Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago—politely declining her number, rolling home up Grandpa Walter's porch ramp, keeping every Blue Tech paycheck, and befriending Mallory Walsh in 2001.
+1. [**Catch the Day-One Proposition, Panic & Politely Walk Away**](#crossroads-path-food-court-hint-panic) — Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago—unlocking your wheelchair brakes, politely declining her number, rolling home up Grandpa Walter's porch ramp, and keeping every Blue Tech paycheck intact.
 2. [**Miss the Hint Completely — Think She Means Wheelchair Lifts & Take Her Number**](#crossroads-path-miss-food-court-hint-mainline) — Assume "ready for everything" means waiting thirty seconds on CVTA wheelchair lifts, sliding mall chairs out of the way, and accepting Gwen and Grandpa Walter—grinning earnestly and taking Tammy's phone number on a paper napkin.
 
 ***
 
 # Story Path: Catch the Day-One Proposition, Panic & Politely Walk Away {#crossroads-path-food-court-hint-panic}
 
-*Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago—politely declining her number, rolling home up Grandpa Walter's porch ramp, keeping every Blue Tech paycheck, and befriending Mallory Walsh in 2001.*
+*Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago—unlocking your wheelchair brakes, politely declining her number, rolling home up Grandpa Walter's porch ramp, and keeping every Blue Tech paycheck intact.*
 
 *[← Return to the Story Crossroads](#crossroads-emerald-creek-food-court-1999)*
 
-# Era 1
+# Emerald Creek Escape: Locking My Own Brakes First
 
-## Chapter 1
+## Chapter 1B: Four Flat Blocks Home and Store Four-Twenty-One
 
-### Catching the Hint Under the Skylights, Saving Every Check, and Mallory's Corner Table
+### Part 1: Catching the Subtext Under the Skylights and Four Flat Blocks Home
 
 **Date:** 1999-10-23 at 12:59 America/New_York
 
-![Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+![Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg)
 
 #### 12:59 PM — Catching the Subtext and Locking My Own Brakes First
 
-Most days of my twenty-one-year-old life, unspoken neurotypical body language flew six feet above my head without leaving a blip on my radar.
+Across the narrow wood-grain laminate table under the white peaked skylight canopy of the Emerald Creek Mall food court, four physical variables executed in deliberate sequence right in front of my red plastic tray: glossy black hair swept clean behind Tammy's shoulders, her pastel baby-blue cardigan unzipped wide open off her arms, both small palms planted behind her jeans hips to arch her spine and push her fitted white ribbed camisole straight across the edge of the table, and doe-brown eyes locked dead onto mine thirty-five minutes after asking me about a nine-dollar television antenna to say, *Just so you know, Nolan... I'm ready for everything.*
 
-Sitting across that narrow wood-grain food-court table under the bright October skylights of Emerald Creek Mall, however, even my literal, pattern-matching eyes couldn't miss four physical variables executing in deliberate sequence at once: sweeping all of her glossy black hair behind her shoulders, unzipping her pastel baby-blue cardigan wide open off her arms, planting her palms behind her hips to arch her spine and push her fitted white ribbed camisole straight across the edge of our trays, and locking her eyes onto mine thirty-five minutes after asking me about a nine-dollar television antenna to say, *Just so you know, Nolan... I'm ready for everything.*
+Most days of my twenty-one-year-old life, unspoken neurotypical body language flew six feet above my head without leaving a blip on my radar. Even my literal, pattern-matching brain knew she wasn't talking about waiting thirty seconds on CVTA wheelchair lifts.
 
-She wasn't talking about waiting thirty seconds on CVTA wheelchair lifts.
+Every circuit inside my chest slammed into reverse at the exact same instant. Heat rushed straight up my neck to the tips of my ears, my stomach knotted tight around my half-eaten French fry, and pure, honest panic rang louder than an aisle security sensor. I had never even held a girl's hand before, didn't know a single thing about this customer past her first name and which bus stop she used down on Robert Hall Boulevard, and having a near-stranger try to fast-forward from seventy-five-ohm coaxial splitters straight into bed over mall fries felt like rolling off a curb in front of a delivery truck.
 
-Every circuit inside my chest slammed into reverse at the exact same instant. Heat rushed straight up my neck to the tips of my ears, my stomach knotted tight around my half-eaten French fry, and pure, honest twenty-one-year-old panic rang louder than a store security sensor. I had never even held a girl's hand before, didn't know a single thing about this customer past her first name and which bus stop she used on Robert Hall Boulevard, and having a complete stranger try to fast-forward from Aisle Four coaxial splitters straight into bed over mall french fries felt like stepping off a curb in front of a speeding truck.
+Setting my fry carefully back onto its paper wrapper and keeping my gaze strictly at polite forehead height so my senses wouldn't overload any worse, I reached down with both hands and clicked the steel wheel locks open on my manual wheelchair.
 
-Setting my fry carefully back onto the paper wrapper and keeping my gaze strictly at polite forehead height so my brain wouldn't overload any worse, I reached down with both hands and unlocked the steel wheel brakes on my manual wheelchair.
+"Um—thank you very much for buying the fries, Tammy," I managed politely, my voice tight around the edges as I backed my wheels smoothly clear of the square tabletop and gathered my crumpled napkin onto my red tray. "I actually need to get right home before one-thirty for my grandpa's afternoon heart medication, and—honestly, I'm really not looking to jump into anything fast like that. Hope the nine-dollar antenna pulls in channel thirteen clean for you."
 
-"Um—thank you very much for buying the fries, Tammy," I managed politely, even with my voice tight around the edges as I backed my wheels smoothly clear of the table and tucked my trash onto my red tray. "I actually need to get right home before one-thirty for my grandpa's afternoon heart medication, and—honestly, I'm really not looking to jump into anything fast like that. Hope the nine-dollar antenna pulls in channel thirteen clean for you."
+Tammy blinked twice—her arched shoulders stiffening in sheer, startled disbelief that a quiet twenty-one-year-old clerk in a manual wheelchair had actually caught her move *and* turned it down flat in broad daylight before she even got her ballpoint pen out of her purse.
 
-Across the table, Tammy blinked twice—her arched shoulders stiffening in sheer, startled disbelief that a quiet twenty-one-year-old clerk in a wheelchair had actually caught her move *and* turned it down flat in broad daylight before she even got her ballpoint pen out of her purse.
-
-"Oh—suit yourself," Tammy muttered, her warm Week-One smile vanishing into a flat, pinched line as she pulled her baby-blue cardigan closed across her ribs and looked away toward the mezzanine railing.
-
-Tipping my tray cleanly into the trash chute beside the cream-and-brass scenic glass elevator, I rode down to the ground concourse and pushed the four flat blocks home behind Emerald Creek Mall with cool October air finally slowing my racing pulse back toward normal. The minute my tires rolled smoothly up the sturdy, zero-flex wooden one-in-twelve ramp Grandpa Walter had built under our covered porch roof toward the concrete driveway, every muscle across my shoulders unclenched. Inside our sunlit eat-in kitchen, sixteen-year-old Gwen glanced up from her astronomy binder as I transferred onto my matte-silver forearm crutches in the foyer, saw my flushed ears, listened to my completely literal three-sentence summary, and burst out laughing before pulling me into a relieved bear hug.
-
-"Good instincts, big brother!" Gwen grinned against my hair. "Anybody trying to speed-run past 'hello' over Crown Burger fries in thirty minutes is bad news on wheels!"
+"Oh—suit yourself," Tammy muttered, her warm, patient smile vanishing into a flat, pinched line as she tugged her baby-blue cardigan shut across her ribs and looked away toward the brass mezzanine railing.
 
 ***
 
-#### Spring & Summer 2001 — Two Spotless Years, Grandpa's Hospital Winter, and One Saved Corner Chair
+#### 1:18 PM — Up Grandpa's Porch Ramp and Gwen's Kitchen-Table Laugh
 
-Looking back across the next twenty-two months under Grandpa Walter's roof, turning down that napkin number turned out to be the smartest four-block roll of my life.
+Cool late-October air carried the crisp scent of fallen maple leaves down Eden Way North as I pushed the four flat, familiar blocks behind Emerald Creek Mall, every steady stroke on my steel push-rims slowing my racing pulse another notch toward normal.
 
-Never setting foot down off Route 13 meant zero ninety-minute two-bus cutback commutes, zero yelling under thin aluminum ceilings, and zero half-rent draining out of my checking account every first of the month. Week after week through all of two thousand, I rolled eight minutes down Eden Way North to every scheduled shift at the Emerald Creek Blue Tech, drilled Gwen through straight A's across freshman and sophomore years at our oak kitchen table every Sunday afternoon, and tucked nearly every biweekly direct deposit neatly into savings.
+Turning smoothly up Grandpa Walter's concrete driveway past his parked silver-tan sedan and rolling effortlessly up the sturdy, zero-flex gray wooden one-in-twelve ramp he had permitted and built under our covered front porch roof, every tense muscle across my shoulders finally unclenched. Inside our wide front foyer, I locked both wheelchair brakes beside the coat closet, unstrapped my two matte-silver single-tube Lofstrand forearm crutches from the rear backrest pocket, and clicked nine steady paces down the hallway into our sunlit eat-in kitchen.
 
-When seventy-eight-year-old Grandpa Walter caught winter pneumonia in January two thousand and one and spent eleven terrifying days in cardiac intensive care with congestive heart failure—forcing him to sign a six-figure home-equity medical loan on our two-story house to cover what Medicare wouldn't—having two years of untouched Blue Tech savings sitting in my credit-union account meant Gwen and I covered every single pharmacy copay, electric bill, and bag of groceries all spring without Grandpa worrying over household cash for ten seconds, while the curbless roll-in downstairs shower and stainless grab bars Grandpa had built for us in the eighties took steady care of him every morning.
+At the oak table, sixteen-year-old Gwen glanced up from her freshman Honors geometry and orbital-astronomy binder beside her tall matte-charcoal forearm crutches, took one look at my bright pink ears, and raised both eyebrows.
 
-Better still, two months later in March two thousand and one, corporate promoted twenty-three-year-old Mallory Walsh over from Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as our new Computers and Software Shift Supervisor.
+"Whoa—you're twelve minutes behind twelve-forty-five schedule, Nolan, and your ears match a fire engine," Gwen grinned. "Did Register Three catch fire?"
 
-From the very first afternoon Mallory showed me how she sorted motherboard RAM sticks in ascending bus-speed order inside the locked cage—copper-auburn ponytail, thin silver wire-rimmed glasses, freckled nose, and a blue ballpoint pen tucked behind her right ear—our two brains clicked together like matched coaxial connectors. Neither of us ever needed small talk or hidden riddles. Within a week, Mallory was saving the quiet back-corner Formica table twelve feet clear of the loud breakroom microwave for my wheelchair every single lunch punch, trading thirty-minute deep dives on *Quantum OS 2000 Professional*'s ring-protected thirty-two-bit NT kernel, CVTA transfer headways, and how to stop Gwen's ninety-eight laptop from blue-screening mid-orbit.
+"No, ma'am," I admitted earnestly, setting my keys on the counter to fill seventy-seven-year-old Grandpa Walter's afternoon water glass ahead of his one-thirty pills before giving Gwen my completely literal three-sentence summary of the food court.
 
-When I worked up the nerve over peanut-butter sandwiches in late May to ask plainly whether Mallory might want to grab Friday dinner off the clock sometime—since she was the easiest, smartest person my own age I had ever talked to—Mallory didn't play a single guessing game. Adjusting her wire-rimmed glasses with warm pink dusting her freckles and unmistakable kindness in her blue-gray eyes, she tapped the small silver Shift Supervisor pin on her royal-blue collar and stated her ethical guardrail in crystal-clear English: as long as we both worked under Store Four-Twenty-One's roof and her override key-reel signed off on department schedules, she never dated anyone in the store so personal feelings could never touch a business decision—while promising that quiet corner breakroom table stayed mine every shift we worked.
+Halfway through sentence three, my little sister clapped both hands over her mouth, burst out laughing, and stood smoothly onto her charcoal crutches to wrap both long arms around my shoulders in a fierce, relieved bear hug—resting her chin happily atop my brown hair.
 
-To my rule-loving brain, an honest boundary spoken plainly was worth its weight in gold. Even when a regular customer from Pinecrest Court mentioned across my Home Theater register in late August two thousand and one that the dark-haired girl in Trailer Fourteen had packed her suitcase and hopped a westbound bus out to Washington state to live with her cousin, the news barely registered past quiet gratitude that I had rolled home from the food court two years earlier. All summer long through August two thousand and one, life ran in peaceful, unbroken harmony between Grandpa Walter's porch ramp, Gwen's junior-year Latin books, and Mallory's daily breakroom smile—right up until a cloudless Tuesday morning in the second week of September.
+"Good instincts, big brother!" Gwen laughed against my temple. "Anybody trying to speed-run past 'hello' over Crown Burger fries in thirty-five minutes is bad news on wheels!"
+
+"Evening shift's clear until Tuesday, my biweekly paycheck's staying right in the credit union, and nobody's making me guess riddles at our own kitchen table," I smiled back, pulling out the oak chair beside her open astronomy notebook as Grandpa Walter strolled in whistling from the garage. Opening Gwen's scratch paper to double-check her tangent angles in the quiet Saturday sunlight, I knew without a single doubt I had unlocked my brakes at the exact right minute.
+
+### Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin
+
+**Date:** 2001-05-15 at 12:30 America/New_York
+
+![Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+
+#### 12:30 PM — Promoted From Store Four-Twenty and Ring-Protected Memory
+
+In the back corner of the Emerald Creek Blue Tech employee breakroom—the one quiet gray Formica table twelve feet clear of the buzzing vending bank and the burnt-popcorn smell of the countertop microwave—a chrome retractable key-reel gave a soft, familiar clink as Mallory Walsh slid onto the molded plastic chair directly opposite my manual wheelchair.
+
+"Saved the quiet corner before Appliances took over the middle tables, Nolan," Mallory said plainly, tapping the blue ballpoint pen tucked behind her right ear before pulling a gleaming silver retail CD-ROM jewel case out of her canvas tote and sliding it halfway across the Formica toward my peanut-butter sandwich: *Quantum OS 2000 Professional*. "Remember Friday when you mentioned Gwen's ninety-eight laptop threw another blue fatal-exception screen halfway through her twin-moon orbital plot?"
+
+"Right on floating-point rollover," I nodded happily, locking both wheel brakes snug against the table edge with my two matte-silver Lofstrand forearm crutches stowed upright in the black canvas pocket behind my backrest as I angled the jewel case toward my eyes.
+
+Two months earlier, in March two thousand and one, corporate had promoted twenty-three-year-old Mallory Walsh over from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as Store Four-Twenty-One's new Computers and Software Shift Supervisor. That promotion had arrived right as our Chesapeake household was catching its breath from a frightening winter: back in January, seventy-eight-year-old Grandpa Walter had caught severe winter pneumonia and spent eleven days in cardiac intensive care with congestive heart failure, forcing him to sign a six-figure home-equity medical loan on our two-story house to cover what Medicare left behind. Because I had stayed home under Grandpa's roof since nineteen-ninety-nine—rolling four flat blocks down Eden Way North to every shift and banking nearly two solid years of untouched Blue Tech direct deposits—Gwen and I had covered every single pharmacy copay, electric bill, and grocery bag all spring without Grandpa worrying over household cash for ten seconds, while our downstairs roll-in shower and stainless grab bars took steady care of him every morning.
+
+Walking into Store Four-Twenty-One that March with zero outside turmoil weighing down my shoulders had made meeting Mallory Walsh feel effortless from afternoon one. The very first day she unlocked the RAM cage behind her thin silver wire-rimmed glasses and copper-auburn ponytail to show me how she sorted memory modules in ascending bus-speed order, our two brains had clicked together like matched seventy-five-ohm connectors. Neither of us ever wasted breath on noisy retail small talk or hidden riddles. Within a week, Mallory was sliding the spare plastic chair clear of that quiet back-corner table so my wheelchair had clean clearance every lunch punch we shared.
+
+"Back at Store Four-Twenty on Independence, half our service-desk returns were customers convinced their hard drives were dying when it was really Version four-ten-nineteen-ninety-eight's hybrid sixteen-bit kernel letting one leaky driver overwrite system memory," Mallory explained, her blue-gray eyes lighting up behind her lenses with pure craft pride. "Two-Thousand Professional runs on the clean thirty-two-bit NT kernel—strict ring-protected memory spaces, hardware abstraction layer, zero random crashes. Keep an eye on the employee-discount binder before winter; Gwen's math deserves an operating system that stays upright."
+
+***
+
+#### 12:48 PM — Plain Syntax Over Peanut-Butter Sandwiches and the Silver Collar Pin
+
+For fifteen effortless minutes we traded NTFS journaling specs, IRQ assignments, and CVTA Route 15 transfer headways while I finished half my sandwich—until the breakroom wall clock clicked to twelve-forty-eight, twelve minutes ahead of my one-o'clock Home Theater punch-in, and I decided there was zero reason to keep a straightforward question bottled up inside my chest.
+
+Setting my sandwich crust neatly on its wax paper, I looked across the Formica at Mallory's freckled nose and wire-rimmed glasses.
+
+"Mallory, can I ask you a plain question with zero subtext?" I asked earnestly.
+
+"Always my favorite kind, Nolan," Mallory smiled, setting her water bottle down.
+
+"You're the easiest, smartest person my own age I've ever talked to," I said honestly, feeling a warm flush climb my neck while keeping my voice steady. "Would you maybe want to grab Friday supper off the clock sometime?"
+
+Mallory didn't flinch, laugh, or play a single guessing game. Faint, unmistakable pink dusted the freckles across the bridge of her nose while genuine warmth softened her blue-gray eyes behind her silver frames; then she reached up with two fingers, tapped the small silver *Shift Supervisor* pin fastened to her royal-blue Store Four-Twenty-One collar right above her retractable override key-reel, and spoke in crystal-clear English.
+
+"Thank you for asking me plainly, Nolan—and I want to give you an equally plain answer so you never think you misread anything," Mallory said gently. "As long as we both work under Store Four-Twenty-One's roof and my override key-reel signs off on floor registers and department schedules, I have a strict ethical rule: I never date anyone in the store, so personal feelings can never touch a single business decision."
+
+She nudged the *Quantum OS 2000 Professional* spec card half an inch closer to my knuckles with a warm, steady smile that left zero sting in the room.
+
+"At the same time," Mallory added clearly, "this quiet corner table stays reserved for you every single lunch shift we work. Deal?"
+
+To my rule-loving twenty-three-year-old mind, an honest ethical boundary stated in plain English was worth ten times its weight in gold. Every bit of nervous tension vanished clean out of my shoulders.
+
+"Deal," I grinned back, unlocking my wheel brakes right as five-minute warning chimed softly by the lockers. "See you at lunch punch Thursday, Supervisor Walsh."
 
 ***
 
@@ -352,15 +394,15 @@ Tammy didn't tease me, didn't sigh, and didn't look surprised for even half a he
 
 *[← Return to the Story Crossroads](#crossroads-pinecrest-clinic-papers-1999)*
 
-# Era 1
+# Pinecrest Escape: Calling Grandpa From the Kitchen Wall
 
-## Chapter 1
+## Chapter 1B: Ten-PM Headlights and Store Four-Twenty-One
 
-### Spooked by the Top Drawer, Grandpa's Ten-PM Headlights, and Mallory's Corner Table
+### Part 1: Spooked by the Top Drawer and Grandpa's Ten-PM Headlights
 
 **Date:** 1999-10-30 at 21:36 America/New_York
 
-![Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+![Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg)
 
 #### 9:36 PM — Pre-Folded Clinic Papers and Calling Home From the Kitchen Wall
 
@@ -370,7 +412,7 @@ Those papers hadn't been buried at the bottom of a file box. They had been sitti
 
 All afternoon at Crown Burger, when Tammy had suggested I stay over so seventy-seven-year-old Grandpa Walter wouldn't have to drive down Military Highway after dark—knowing full well CVTA Route 15 ran zero Sunday buses into Emerald Creek Mall—my literal brain had genuinely pictured an extra blanket on the floral living-room sofa after our VHS tape. Staring down at clinical birth-control and STI lab sheets on only my second visit, seven days after ringing up a nine-dollar television antenna, made the whole picture snap into focus so fast my palms went ice-cold on my gray crutch grips: Tammy had planned this entire Saturday sleepover expecting sex tonight, and I barely even knew her middle name.
 
-I took one steady step backward on my matte-silver Lofstrand forearm crutches into the thirty-two-inch hallway doorway so I had breathing room.
+I took one steady step backward on my matte-silver single-tube Lofstrand forearm crutches into the thirty-two-inch hallway doorway so I had breathing room.
 
 "Tammy—I'm really sorry," I said honestly, my heart hammering against my royal-blue Blue Tech polo collar while I kept my voice polite and plain. "Thank you for showing me your clinic papers, truly, I just—when you invited me to watch a movie and stay over so Grandpa wouldn't have to drive at night, I didn't realize you were planning on this tonight. One week is way too fast for me, and I really want to go home to my own bed."
 
@@ -382,21 +424,51 @@ Hearing how fast her gentle voice turned sharp the very first time I said a poli
 
 Grandpa Walter didn't lecture, sigh, or complain for half a millisecond about putting his windbreaker back on after dark. *Stay right by the porch light, Nolan—pulling out of the garage right now, son. Be there in eighteen minutes.*
 
-By ten o'clock, Grandpa's clean silver-tan four-door sedan rolled quietly into Pinecrest Court. Carrying my folded manual wheelchair down Tammy's four steep wooden steps himself without saying an unkind word, Grandpa tucked it into the trunk, laid my silver crutches across the back floorboard, and drove me peacefully back up Military Highway with low big-band radio humming on the dash. Before going upstairs to my familiar bedroom—after rolling smoothly up our dry interior garage ramp into the mudroom and getting a fierce, no-questions-asked goodnight hug from sixteen-year-old Gwen in the hallway—I knew with total certainty I wasn't going back to Pinecrest Court, calling Tammy politely Sunday afternoon to wish her well and end things cleanly after eight days.
+***
+
+#### 10:18 PM — Back Up Our Interior Garage Ramp and Gwen's Hallway Hug
+
+High beams swept smoothly down the gravel lane of Pinecrest Court right at two minutes before ten as Grandpa Walter's clean silver-tan four-door sedan eased up beside Tammy's four wooden steps.
+
+Grandpa didn't say an unkind word—carrying my folded manual wheelchair down the steep wooden risers himself, tucking it flat into the trunk, laying my two matte-silver forearm crutches neatly across the rear floorboard once I eased onto the passenger seat, and steering peacefully north up Military Highway with low big-band horn music humming on the dashboard radio. Eighteen minutes later, when the automatic garage door rolled up at home and I transferred smoothly up our dry interior garage ramp through the widened thirty-six-inch mudroom lever doorway, sixteen-year-old Gwen stepped straight out of the kitchen in her flannel pajama bottoms on her tall matte-charcoal crutches and pulled me into a fierce, no-questions-asked goodnight hug.
+
+"Glad you called, big brother," Gwen whispered warmly against my shoulder. "Nobody ever gets to rush you on my watch."
+
+"Calling her politely after lunch tomorrow to wish her well and end things cleanly," I promised, feeling my breathing settle all the way down to normal under our familiar hallway ceiling. Climbing upstairs to my own quiet full-sized bed with Monday's Blue Tech shift polo hanging crisp in my closet, I slept nine dreamless hours straight through dawn.
+
+### Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin
+
+**Date:** 2001-05-15 at 12:30 America/New_York
+
+![Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+
+#### 12:30 PM — Promoted From Store Four-Twenty and Ring-Protected Memory
+
+In the back corner of the Emerald Creek Blue Tech employee breakroom—twelve feet clear of the loud countertop microwave and buzzing soda machines—a chrome retractable key-reel clinked softly as Mallory Walsh slid onto the plastic chair across from my manual wheelchair and set a gleaming silver *Quantum OS 2000 Professional* CD-ROM jewel case beside my brown paper lunch sack.
+
+"Brought the kernel sheet we talked about Friday for your sister's laptop, Nolan," Mallory said plainly, adjusting the blue ballpoint pen tucked behind her right ear above her copper-auburn ponytail. "Thirty-two-bit NT protected memory spaces—zero sixteen-bit driver leaks crashing Gwen's orbital plots."
+
+"Protected ring-zero memory," I smiled, locking both wheel brakes snug against the gray Formica with my two matte-silver single-tube Lofstrand forearm crutches stowed upright behind my backrest.
+
+Two months earlier, in March two thousand and one, corporate had promoted twenty-three-year-old Mallory Walsh over from Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as Store Four-Twenty-One's new Computers and Software Shift Supervisor. Stepping away from Route 13 back in October nineteen-ninety-nine had kept our household on rock-steady ground right when seventy-eight-year-old Grandpa Walter needed it most: after winter pneumonia put Grandpa in cardiac intensive care for eleven days in January with congestive heart failure and forced a six-figure home-equity medical loan onto our two-story house, nearly two years of untouched Blue Tech paychecks in my credit-union account had covered every household utility bill and heart prescription without stress while our adapted downstairs roll-in shower cared for Grandpa every morning.
+
+Unburdened by ninety-minute bus transfers or trailer-park arguments, Mallory and I had struck up an effortless daily friendship across Store Four-Twenty-One's quiet corner breakroom table from her very first March week on the floor. Behind her thin silver wire-rimmed glasses and freckled nose, Mallory spoke my exact literal, unambiguous language—never dropping hints, never minding if my hazel eyes tracked slightly past her shoulder while listening, and keeping that corner spot clear for my wheelchair every shift we worked.
 
 ***
 
-#### Spring & Summer 2001 — Saving Every Paycheck and Meeting Mallory Walsh
+#### 12:48 PM — Asking Plainly Over Lunch Punch and the Silver Supervisor Pin
 
-Walking away from Route 13 before November ever started spared my life two years of turbulence I didn't even know I had dodged.
+Twelve minutes before my one-o'clock Home Theater shift punch, after trading motherboard jumper settings and CVTA transfer schedules over peanut-butter sandwiches, I set my napkin down neat and looked straight across at Mallory.
 
-All through two thousand, I rolled smoothly down Grandpa Walter's permitted driveway-facing porch ramp and four flat blocks to every scheduled shift at Store Four-Twenty-One, drilled Gwen on every Honors math and Latin flash card around our sunlit oak kitchen table on Sundays, and banked nearly two solid years of Blue Tech paychecks instead of splitting trailer lot rent. When seventy-eight-year-old Grandpa Walter survived winter pneumonia and eleven days in cardiac ICU with congestive heart failure in January two thousand and one—leaving a six-figure medical home-equity loan on our two-story house—those untouched savings paid every household utility bill and heart prescription without stress while our adapted first-floor roll-in shower and stainless grab bars supported Grandpa every day.
+"Mallory, since neither of us talks in riddles," I asked honestly, feeling my ears warm slightly above my royal-blue collar, "would you ever want to go out on a Friday supper date off the clock sometime?"
 
-Then, in March two thousand and one, twenty-three-year-old Mallory Walsh transferred over from Store Four-Twenty on Independence Boulevard in Virginia Beach as our new Computers and Software Shift Supervisor.
+Warm pink dusted the freckles across Mallory's nose behind her silver wire-rimmed lenses, and her blue-gray eyes softened with unmistakable kindness as she tapped the small silver *Shift Supervisor* pin on her Store Four-Twenty-One collar right above her override key-reel.
 
-Unburdened by breakup stress or ninety-minute bus transfers, Mallory and I struck up an effortless daily friendship across the quiet back-corner breakroom table from week one. Behind her thin silver wire-rimmed glasses, copper-auburn ponytail, and the blue ballpoint pen tucked behind her right ear, Mallory spoke my exact literal, unambiguous language—trading joyful half-hour deep dives on *Quantum OS 2000 Professional*'s protected thirty-two-bit memory spaces, motherboard jumpers, and Gwen's twin-moon orbital plots. When I cheerfully asked her at lunch in May whether she ever wanted to go out on a Friday dinner date off the clock, Mallory blushed faintly across her freckles, smiled warmly, and tapped her silver Shift Supervisor collar pin to explain her strict ethical guardrail: never dating anyone in the store while she supervised schedules and register overrides, while keeping the corner chair opposite hers reserved for my wheelchair every single shift.
+"Thank you for asking me straight out, Nolan—here's the exact rule in plain English," Mallory answered gently. "While we both work inside Store Four-Twenty-One and my override keys sign off on schedules and registers, I never date anyone in the store so personal feelings can never touch a business decision. And right alongside that rule, this corner table stays yours every single lunch punch we share."
 
-With zero games, zero pressure, and complete mutual respect, that fast breakroom friendship carried us brightly through the whole summer of two thousand and one—even when a regular battery customer from Pinecrest Court casually mentioned in late August that Tammy had given up her Chesapeake trailer and boarded a westbound bus out to Washington state to move in with her cousin, leaving me quietly grateful I had called Grandpa from her kitchen wall phone two autumns ago—right up until a crystal-clear Tuesday morning on September eleventh.
+Hearing an ethical boundary spoken with total honesty and warmth made my whole chest relax into an easy grin.
+
+"Clear syntax," I smiled back as five-minute warning chimed over by the staff lockers. "See you at lunch Thursday, Mallory."
 
 ***
 
@@ -497,23 +569,23 @@ Yet at quarter to four, once Gwen snapped her backpack shut with straight A's lo
 
 *[← Return to the Story Crossroads](#crossroads-sunday-morning-after-1999)*
 
-# Era 1
+# Chesapeake Choice: Honest Second Thoughts Around Our Kitchen Table
 
-## Chapter 1
+## Chapter 1B: Sunday Second Thoughts and Store Four-Twenty-One
 
-### Second Thoughts Around Our Kitchen Table, Ending It Cleanly, and Mallory's Corner Chair
+### Part 1: Second Thoughts Around Our Kitchen Table and Ending Things Cleanly
 
 **Date:** 1999-10-31 at 16:10 America/New_York
 
-![Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+![Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg)
 
 #### 4:10 PM — When the Morning Glow Wears Off
 
-By ten minutes past four—with sixteen-year-old Gwen's trig worksheet and Biology flash cards packed neat inside her backpack and two steaming mugs of hot chocolate resting on our sunlit oak kitchen table—that dizzy, ten-feet-tall Sunday-morning glow from stepping out of Grandpa's sedan had quietly evaporated, leaving honest day-after second thoughts sitting heavy behind my breastbone.
+Two steaming ceramic mugs of hot chocolate cooled on our sunlit oak kitchen table beside sixteen-year-old Gwen's freshly checked trigonometry worksheet and freshman Biology flash cards—and that dizzy, ten-feet-tall Sunday-morning glow from stepping out of Grandpa Walter's sedan had quietly evaporated, leaving honest day-after second thoughts sitting heavy behind my breastbone.
 
-Sitting back inside a house built around calm, unhurried truth—looking through our widened thirty-six-inch mudroom lever doorway at our two parked manual wheelchairs beside Grandpa's dry interior garage ramp—my literal twenty-one-year-old brain finally processed last night without dim amber lamplight or adrenaline clouding the math.
+Sitting back inside a house built around calm, unhurried truth—looking through our widened thirty-six-inch mudroom lever doorway at our two parked manual wheelchairs beside Grandpa's dry interior garage ramp while my matte-silver single-tube Lofstrand forearm crutches rested against the oak chair—my literal twenty-one-year-old brain finally processed last night without dim amber lamplight or adrenaline clouding the math.
 
-First, Tammy had laughed against my shoulder in the dark and told me flat-out she had tried to bring me back to her trailer and sleep with me thirty-five minutes after meeting me in Aisle Four. Second, I hadn't slept well under those water-stained ceiling tiles at all—lying wide awake in an eighty-degree un-air-conditioned back room listening to eighteen-wheelers gear down on Route 13, stranded two miles south of Military Highway on a Sunday morning where CVTA Route 15 ran zero buses to Emerald Creek Mall until Grandpa Walter and Gwen drove down to rescue me. Most important of all, now that I knew what sex actually was, a quiet, unmistakable truth settled clear as crystal inside my chest: I didn't need a fast-moving sexual relationship down off Robert Hall Boulevard to feel whole. What made me happy was peaceful routine, plain spoken English, and unhurried warmth under a quiet roof.
+First, Tammy had laughed against my shoulder in the dark and told me flat-out she had tried to bring me back to her trailer and sleep with me thirty-five minutes after meeting me in Aisle Four. Second, I hadn't slept well under those water-stained ceiling tiles at all—lying wide awake in an eighty-degree un-air-conditioned back room listening to eighteen-wheelers gear down on Route 13, stranded two miles south of Military Highway on a Sunday morning where CVTA Route 15 ran zero buses to Emerald Creek Mall until Grandpa Walter and Gwen drove down to pick me up. Most important of all, now that I knew what sex actually was, a quiet, unmistakable truth settled clear as crystal inside my chest: I didn't need a fast-moving sexual relationship down off Robert Hall Boulevard to feel whole. What made me happy was peaceful routine, plain spoken English, and unhurried warmth under a quiet roof.
 
 Across the table, Gwen lowered her cocoa mug and tilted her head at me with immediate sisterly perception.
 
@@ -525,23 +597,51 @@ Gwen reached straight across the table and covered my hand firmly with hers.
 
 "Never, Nolan," my sixteen-year-old sister said clearly. "Realizing something isn't right for you and saying so honestly right away is the kindest, most grown-up thing on Earth. Don't let anybody talk you into staying somewhere that makes your chest feel tight."
 
-At six-thirty that Sunday evening, standing beside our kitchen wall phone after supper, I dialed Tammy's number and told her the plain, respectful truth without an ounce of blame: thank you for dinner and for being nice to me, yet last night moved much faster than how I'm wired, and I realized today I'm not ready for a relationship and need to step back cleanly.
+***
 
-Tammy's sweet voice went ice-cold in three seconds flat—snapping that I had wasted her Saturday pizza before slamming the receiver down in my ear hard enough to make the bell chime—and hanging up our wall phone felt like taking off a lead vest.
+#### 6:30 PM — Hanging Up the Kitchen Wall Phone in Peace
+
+Outside the kitchen window, Halloween porch lanterns glowed warm orange down our maple-lined street while Grandpa Walter ladled beef stew into three stoneware bowls at the stove.
+
+Bracing steadily on my matte-silver forearm crutches beside our beige corded kitchen wall phone, I dialed Tammy's seven digits and spoke the plain, respectful truth without an ounce of blame: thank you for dinner and for being kind to me, yet last night moved much faster than how I'm wired, and I realized today I'm not ready for a relationship and need to step back cleanly.
+
+Tammy's sweet voice went ice-cold in three seconds flat—snapping that I had wasted her Saturday pizza before slamming her receiver down in my ear hard enough to make the brass bell inside our wall phone chime.
+
+Setting our receiver gently back onto its cradle felt like unstrapping a fifty-pound lead vest off my ribs. Turning back to our warm oak table where Gwen already had my buttered roll waiting beside my stew bowl and Grandpa gave my shoulder one quiet, approving squeeze, every circuit in my chest settled back into peaceful, unbroken Chesapeake routine.
+
+### Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin
+
+**Date:** 2001-05-15 at 12:30 America/New_York
+
+![Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+
+#### 12:30 PM — Promoted From Store Four-Twenty and Ring-Protected Memory
+
+In the quiet back corner of Store Four-Twenty-One's employee breakroom—twelve feet clear of the buzzing vending bank and countertop microwave—Mallory Walsh set her insulated lunch bag down across from my manual wheelchair and slid a gleaming silver *Quantum OS 2000 Professional* CD-ROM jewel case halfway across the gray Formica toward my elbow.
+
+"Here's the clean thirty-two-bit NT kernel we talked about Friday for Gwen's orbital-math laptop, Nolan," Mallory said plainly, tapping the blue ballpoint pen tucked behind her right ear above her copper-auburn ponytail. "Strict ring-protected memory spaces—one leaky driver can't bring down the whole machine anymore."
+
+"Zero mid-orbit blue screens," I grinned, locking both wheel brakes snug against the table edge with my two matte-silver single-tube Lofstrand forearm crutches stowed upright in the rear backrest pocket.
+
+Two months earlier, in March two thousand and one, corporate had promoted twenty-three-year-old Mallory Walsh over from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as Store Four-Twenty-One's new Computers and Software Shift Supervisor. Listening to those Sunday-afternoon second thoughts back in October nineteen-ninety-nine had kept our Emerald Creek home steady right when seventy-eight-year-old Grandpa Walter needed every ounce of our strength: when winter pneumonia landed Grandpa in cardiac intensive care for eleven days in January with congestive heart failure—leaving a six-figure home-equity medical loan on our two-story house—nearly two solid years of untouched retail paychecks in my credit-union savings paid every pharmacy copay, electric bill, and grocery run without stress while our adapted downstairs roll-in shower cared for Grandpa every morning.
+
+From her very first March week unlocking the motherboard RAM cage at Store Four-Twenty-One, Mallory and I had clicked into an effortless daily breakroom friendship. Behind her thin silver wire-rimmed glasses and freckled nose, Mallory spoke my exact literal language—trading joyful thirty-minute lunch deep dives on memory bus speeds, NTFS file tables, and CVTA transfer schedules while keeping that quiet corner spot clear for my wheelchair every shift.
 
 ***
 
-#### Spring & Summer 2001 — Unbroken Routine and Mallory Walsh's Ethical Pin
+#### 12:48 PM — Asking Plainly Over Sandwiches and the Silver Supervisor Pin
 
-Listening to those Sunday-afternoon second thoughts saved me two full years of eggshells and ninety-minute bus transfers.
+Twelve minutes before my one-o'clock Home Theater punch-in, setting my sandwich wrapper neat beside my water cup, I met Mallory's perceptive blue-gray eyes across the Formica and asked a plain question with zero subtext attached.
 
-Through all of two thousand, I rolled smoothly down Grandpa Walter's permitted driveway-facing porch ramp and four flat blocks to every scheduled shift at the Emerald Creek Blue Tech, protected Gwen's straight-A freshman and sophomore transcripts every Sunday afternoon, and tucked my biweekly direct deposits cleanly into savings. When seventy-eight-year-old Grandpa Walter caught winter pneumonia in January two thousand and one and survived eleven days in cardiac ICU with congestive heart failure—leaving a six-figure home-equity medical loan on our two-story house—having two years of untouched retail savings meant Gwen and I paid every household grocery run, electric bill, and prescription copay without stress while our adapted first-floor roll-in shower and stainless grab bars took gentle care of Grandpa every morning.
+"Mallory, since talking with you is my favorite half-hour of the workday," I asked earnestly, feeling warm pink climb my neck, "would you ever want to grab Friday dinner off the clock sometime?"
 
-Then, in March two thousand and one, corporate promoted twenty-three-year-old Mallory Walsh from Store Four-Twenty up on Independence Boulevard to serve as our new Computers and Software Shift Supervisor.
+Faint pink warmed the freckles across Mallory's nose behind her silver wire-rimmed lenses, and her smile stayed genuinely kind as she tapped the small silver *Shift Supervisor* pin on her royal-blue Store Four-Twenty-One collar right above her retractable override key-reel.
 
-From week one, Mallory and I struck up a fast, effortless daily friendship at the quiet back-corner Formica breakroom table twelve feet clear of the microwave. Behind her thin silver wire-rimmed glasses, freckled nose, and the blue ballpoint pen tucked behind her copper-auburn ponytail, Mallory spoke my exact literal language—trading joyful lunch-break deep dives on *Quantum OS 2000 Professional*'s ring-protected thirty-two-bit kernel, motherboard bus speeds, and Gwen's orbital-mechanics plots. And when I worked up the courage in May to ask plainly if she ever wanted to grab Friday dinner off the clock, Mallory smiled with unmistakable warmth behind her lenses, tapped her silver Shift Supervisor collar pin, and stated her ethical guardrail in clean English: never dating anyone in the store while her override key-reel signed off on schedules, while promising that quiet corner chair stayed mine every single shift.
+"Thank you for asking me plainly, Nolan—and here's my exact rule in clean English so you never have to guess," Mallory said gently. "While we both work under Store Four-Twenty-One's roof and my key-reel signs off on department schedules and register overrides, I never date anyone in the store so personal feelings can never touch a business decision. And right beside that rule, this quiet corner chair stays yours every single shift we work."
 
-With zero riddles, zero temper, and complete peace at home—even hearing in passing from a Pinecrest Court regular in late August that Tammy had packed up her trailer and caught a cross-country bus out to Washington state to live with her cousin—summer rolled smoothly into early September, right up to a bright, cloudless Tuesday morning on September eleventh.
+In my literal rulebook, an honest ethical guardrail stated warmly in plain English was ten times better than any guessing game.
+
+"Deal," I smiled easily, unlocking my wheelchair brakes as five-minute warning chimed beside the lockers. "See you Thursday at lunch punch, Mallory."
 
 ***
 
@@ -608,15 +708,15 @@ Tammy squeezed my fingers gently with both small hands, tilting her round face u
 
 *[← Return to the Story Crossroads](#crossroads-pinecrest-trailer-downgrade-1999)*
 
-# Era 1
+# Chesapeake Choice: Turning Down the Trailer Lease Downgrade
 
-## Chapter 1
+## Chapter 1B: Plain Math Across the Dinette and Store Four-Twenty-One
 
-### Turning Down the Trailer Downgrade, Seeing the Mask Crack Early, and Mallory's Corner Chair
+### Part 1: Turning Down the Trailer Downgrade and Seeing the Mask Crack Early
 
 **Date:** 1999-11-18 at 18:52 America/New_York
 
-![Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+![Under golden November 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg)
 
 #### 6:52 PM — Plain Math Across the Dinette Table and Hearing Her Real Voice Two Years Early
 
@@ -636,23 +736,51 @@ For three stunned heartbeats, my overloaded ears rang in the sudden quiet after 
 
 Then, clearer than any coaxial signal I had ever tested in Aisle Four, one plain realization clicked home: if saying a polite *no* to a terrible lease deal turned Tammy into a screaming stranger in four weeks, moving my bed and dresser under this roof would have trapped me inside a cage.
 
-"Okay, Tammy," I said quietly, reaching smoothly for my matte-silver Lofstrand forearm crutches beside the stove without raising my voice a single inch. "Thank you for showing me that before Saturday. Please don't call Grandpa's house."
-
-Lifting my folded manual wheelchair out onto the top landing myself, setting it down on the gravel beside the four wooden steps, and dialing Grandpa Walter from the corner payphone out on Robert Hall Boulevard ten minutes later felt like stepping out of a smoke-filled room into crisp November pine air. When Grandpa Walter and sixteen-year-old Gwen pulled up in the silver-tan sedan fifteen minutes later and heard Tammy had screamed at me for refusing to give up our adapted house and Sunday homework routine, Grandpa's jaw set in quiet relief while Gwen hugged me fierce and proud across the seatback—both of us mighty glad my name had never touched Mr. Pruitt's carbon paper.
+"Okay, Tammy," I said quietly, reaching smoothly for my matte-silver single-tube Lofstrand forearm crutches beside the stove without raising my voice a single inch. "Thank you for showing me that before Saturday. Please don't call Grandpa's house."
 
 ***
 
-#### Spring & Summer 2001 — Unbroken Routine and Mallory Walsh's Ethical Pin
+#### 7:20 PM — Crisp Pine Air by the Corner Payphone and Grandpa's Sedan
 
-Dodging that November lease addendum kept every single piece of my Chesapeake life whole, debt-free, and calm.
+Lifting my folded manual wheelchair out onto the top wooden landing myself, setting it cleanly onto the gravel beside the four steep steps, and rolling up to the lit corner payphone along Robert Hall Boulevard ten minutes later felt like stepping out of a smoke-filled room into crisp November pine air.
 
-All through two thousand, I rolled smoothly down Grandpa Walter's sturdy driveway-facing porch ramp and four flat blocks to every scheduled shift at Store Four-Twenty-One, drilled Gwen on every sophomore Honors worksheet around our sunlit oak kitchen table on Sundays, and banked nearly two solid years of untouched Blue Tech paychecks. When seventy-eight-year-old Grandpa Walter caught winter pneumonia in January two thousand and one and survived eleven days in cardiac ICU with congestive heart failure—forcing him to sign a six-figure home-equity medical loan on our two-story house—having my full retail savings intact paid every household grocery run, utility bill, and prescription copay without stress while our adapted first-floor roll-in shower and stainless grab bars cared for Grandpa every morning.
+Fifteen minutes after my quarter clinked down the payphone slot, Grandpa Walter's clean silver-tan four-door sedan turned smoothly off Route 13 with sixteen-year-old Gwen riding shotgun. Hearing that Tammy had screamed at me for refusing to trade our adapted house and Sunday homework routine for an un-cooled twelve-foot trailer, Grandpa set his jaw in quiet Navy relief as he lifted my folded wheelchair into the trunk, while Gwen twisted clear around over the front bench seatback to wrap both arms fiercely and proudly around my shoulders.
 
-Then, in March two thousand and one, corporate promoted twenty-three-year-old Mallory Walsh over from Store Four-Twenty up on Independence Boulevard in Virginia Beach as our new Computers and Software Shift Supervisor.
+"Proud of you, big brother," Gwen beamed as Grandpa merged north onto Military Highway toward Emerald Creek. "Your name never touched Mr. Pruitt's carbon paper, and your room upstairs is waiting right where you left it."
 
-With zero trailer-park shouting matches draining my battery, Mallory and I struck up an immediate, joyful daily friendship at the quiet back-corner Formica breakroom table twelve feet clear of the microwave. Behind her thin silver wire-rimmed glasses, freckled nose, and the blue ballpoint pen tucked behind her copper-auburn ponytail, Mallory spoke my exact literal language—trading thirty-minute lunch deep dives on *Quantum OS 2000 Professional*'s protected thirty-two-bit memory spaces, CVTA bus headways, and Gwen's twin-moon orbital simulations. When I worked up the nerve in May to ask plainly whether she might ever want to go out for Friday supper off the clock, Mallory smiled warmly with faint pink across her freckles, tapped the small silver Shift Supervisor pin on her collar, and stated her ethical guardrail in crystal-clear English: never dating anyone in the store while her key-reel signed off on schedules and overrides, while promising that quiet corner chair stayed mine every single shift.
+### Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin
 
-With zero riddles, zero yelling, and complete peace under Grandpa Walter's roof—even hearing in passing at the register in late August that Tammy had finally vacated her Pinecrest Court lot and boarded a cross-country bus out to Washington state to stay with her cousin—summer carried us smoothly into early September, right up until a cloudless Tuesday morning on September eleventh.
+**Date:** 2001-05-15 at 12:30 America/New_York
+
+![Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+
+#### 12:30 PM — Promoted From Store Four-Twenty and Ring-Protected Memory
+
+In the quiet back corner of Store Four-Twenty-One's employee breakroom—twelve feet clear of the loud countertop microwave and vending machines—a chrome retractable key-reel gave a soft clink as Mallory Walsh slid onto the molded chair across from my manual wheelchair and set a silver *Quantum OS 2000 Professional* CD-ROM jewel case beside my lunch sack.
+
+"Pulled the retail spec sheet we talked about Friday for Gwen's laptop, Nolan," Mallory said plainly, adjusting the blue ballpoint pen tucked behind her right ear above her copper-auburn ponytail. "Clean thirty-two-bit NT kernel with ring-protected memory spaces—zero random crashes mid-orbit."
+
+"Rock-solid uptime," I smiled, locking both wheel brakes snug against the Formica edge with my two matte-silver single-tube Lofstrand forearm crutches stowed upright in the rear backrest pocket.
+
+Two months earlier, in March two thousand and one, corporate had promoted twenty-three-year-old Mallory Walsh over from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as Store Four-Twenty-One's new Computers and Software Shift Supervisor. Dodging Mr. Pruitt's November lease addendum back in nineteen-ninety-nine had kept every piece of my Chesapeake life whole right when seventy-eight-year-old Grandpa Walter needed us most: when winter pneumonia put Grandpa in cardiac intensive care for eleven days in January with congestive heart failure—forcing him to sign a six-figure home-equity medical loan on our two-story house—having nearly two years of untouched Blue Tech paychecks in my credit-union account paid every grocery bag, electric bill, and prescription copay without stress while our adapted downstairs roll-in shower cared for Grandpa every morning.
+
+With zero trailer-park shouting matches draining my battery, Mallory and I had struck up an immediate, joyful daily friendship at that back-corner breakroom table from her very first March week in Store Four-Twenty-One. Behind her thin silver wire-rimmed glasses and freckled nose, Mallory spoke my exact literal language—trading thirty-minute lunch deep dives on motherboard bus speeds, NTFS journaling, and CVTA headways while keeping that quiet corner spot clear for my wheelchair every shift.
+
+***
+
+#### 12:48 PM — Asking Plainly Over Lunch Punch and the Silver Supervisor Pin
+
+Twelve minutes ahead of my one-o'clock Home Theater punch-in, folding my wax sandwich wrapper neatly beside my water cup, I looked straight across the gray Formica at Mallory.
+
+"Mallory, can I ask you a plain question off the clock?" I asked honestly, feeling warm pink climb my collar. "Would you maybe want to go out for Friday supper sometime?"
+
+Faint pink warmed the freckles across Mallory's nose behind her silver wire-rimmed glasses, and unmistakable kindness lit her blue-gray eyes as she tapped the small silver *Shift Supervisor* pin on her Store Four-Twenty-One collar right above her override key-reel.
+
+"Thank you for asking me plainly, Nolan—here's the exact rule in crystal-clear English," Mallory answered gently. "While we both work inside Store Four-Twenty-One and my key-reel signs off on schedules and register overrides, I never date anyone in the store so personal feelings can never touch a business decision. And right alongside that rule, this quiet corner chair stays yours every single shift we work."
+
+Hearing a clear, honest boundary spoken without a single riddle made my shoulders drop into an easy, genuine grin.
+
+"Crystal clear," I smiled back as five-minute warning chimed beside the gray lockers. "See you Thursday at lunch, Supervisor Walsh."
 
 ***
 
