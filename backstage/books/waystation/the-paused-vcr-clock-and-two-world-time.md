@@ -47,7 +47,7 @@ Because they didn't pack for a trip and lost sight of both manual wheelchairs an
 
 While Nolan worries at first about missing Saturday morning shifts, **nothing bad happens to Studio 205 or Mallory's parked car in Norfolk—because zero seconds pass there.**
 
-Once Nolan, Gwen, and Mallory reach the high crags at the end of Chapter 4, turn all three rings of the Bronze Astrolabe together to heal **The Great Drift**, and step through the **Glowing Hearth-Archway** into **Keepers' Hall** (complete with its eight-foot carved cedar **Twin-Moon Canopy Bed** where Nolan sleeps right in the middle between Gwen and Mallory), the awakened Astrolabe grants them **permanent two-way passage** between Vaeloria and Earth anytime they wish.
+Once Nolan, Gwen, and Mallory reach the high crags at the end of Chapter 4, turn all three rings of the Bronze Astrolabe together to heal **The Great Drift**, and step through the **Glowing Hearth-Archway** into **the Heart Suite of Keepers' Hall**—their cozy `~2,880 sq ft` private sanctuary nest (complete with its eight-and-a-half-foot carved cedar **Twin-Moon Canopy Bed** where Nolan always sleeps in the middle between Gwen and Mallory), nestled at the center of the **`~18,600 sq ft` step-free Keepers' Hall Mansion** whose Star-Archive Library, Glass Winter Orchard, Mobility & Runic Workshop, twin water-balanced lifts, and four guest suites warm open forty-eight hours later—the awakened Astrolabe grants them **permanent two-way passage** between Vaeloria and Earth anytime they wish.
 
 Bracing themselves for weekend voicemail lights, all three step back into Studio 205—and stop dead in their eleven-by-eighteen-foot studio:
 
