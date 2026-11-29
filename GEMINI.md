@@ -1,6 +1,6 @@
 # Ocean View Archives & RaggieSoft Narratives Rules (`raggiesoft-narratives/GEMINI.md`)
 
-> **Knowledge Base Reference**: Before writing or editing any chapter, lore file, or illustration in `raggiesoft-narratives/`, consult `/Users/michael/Developer/llms/llms-book-writing-rules.txt`, `/Users/michael/Developer/llms/llms-copyright-names.txt`, and `/Users/michael/Developer/llms/llms-stardust-engine-and-ad-astra.txt`.
+> **Knowledge Base Reference**: Before writing or editing any chapter, lore file, or illustration in `raggiesoft-narratives/`, consult `/Users/michael/Developer/llms/llms-book-writing-rules.txt`, `/Users/michael/Developer/llms/llms-story-crossroads-slugs.txt` (mandatory read & update whenever editing any Story Crossroads novel or adding a split/slug; enforced by `paige.php`), `/Users/michael/Developer/llms/llms-copyright-names.txt`, and `/Users/michael/Developer/llms/llms-stardust-engine-and-ad-astra.txt`.
 
 ## 1. Literary Novel Prose Standard for `/raggiesoft-narratives/books/` (NEVER Write Like a "Dear Diary" or Lore Wiki)
 - **First-Person Novel POV vs. Third-Person Limited Novel POV**:
