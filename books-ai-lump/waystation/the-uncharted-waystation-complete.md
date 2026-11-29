@@ -40,7 +40,7 @@ She let out a delighted, musical laugh that crinkled the corners of her round ch
 
 "I roll four blocks in my wheelchair from my grandpa's house right behind Emerald Creek Mall," I explained happily, settling back onto my contoured foam cushion, clicking my silver forearm crutches upright into the rear backrest tubes, and rolling smoothly up the center racetrack toward Register Three beside her platform sneakers, "and anytime my sister Gwen and I head anywhere past the neighborhood—like Glenrock Mall or Norfolk—we take our wheelchairs on the fifteen constantly, since crutches are really just for inside the house. I'm Nolan, by the way."
 
-"I'm Tammy," she said warmly, setting the antenna box and twelve-foot coaxial coil gently onto my lowered accessible checkout belt as my twelve-thirty relief cashier stepped up beside the register drawer to take over my lane. Ringing up her thirteen-dollar total and slipping the receipt neatly inside her plastic bag, I glanced down at my digital wristwatch: twelve-twenty-nine. Right on schedule. Four blocks home put me at the foot of Grandpa Walter's porch steps by twelve-forty-five, though Gwen was working through astronomy problem sets at the kitchen table until two and Grandpa didn't take his afternoon heart pills until one-thirty.
+"I'm Tammy," she said warmly, setting the antenna box and twelve-foot coaxial coil gently onto my lowered accessible checkout belt as my twelve-thirty relief cashier stepped up beside the register drawer to take over my lane. Ringing up her thirteen-dollar total and slipping the receipt neatly inside her plastic bag, I glanced down at my digital wristwatch: twelve-twenty-nine. Right on schedule. Four blocks home put me rolling up Grandpa Walter's covered front-porch ramp from the driveway by twelve-forty-five, though Gwen was working through astronomy problem sets at the kitchen table until two and Grandpa didn't take his afternoon heart pills until one-thirty.
 
 Tammy didn't turn toward the automatic exit doors when I handed her the bag. Shifting the plastic handles into her left hand, she tilted her chin up with the most polite, inviting smile I had ever had aimed at me in twenty-one years.
 
@@ -50,7 +50,7 @@ Tammy didn't turn toward the automatic exit doors when I handed her the bag. Shi
 
 "Would you maybe want to grab lunch with me upstairs at the Emerald Creek Mall food court on your way home?" Tammy asked softly, cheeks pinking in a way that looked almost shy. "You just saved me twenty-seven dollars on my antenna—let me at least buy you some fries."
 
-For two full seconds my brain stalled flat between gears while I ran the math. Nobody outside Grandpa Walter or Gwen had ever invited me to eat lunch with them—not in high school, and definitely not a pretty girl with warm brown eyes and polite manners. Checking my mental clock twice—forty-five minutes across Old Emerald Creek Road still got me back to Grandpa's front steps by quarter past one, fifteen minutes ahead of Grandpa's medicine routine—I nodded with a slightly crooked, genuine grin.
+For two full seconds my brain stalled flat between gears while I ran the math. Nobody outside Grandpa Walter or Gwen had ever invited me to eat lunch with them—not in high school, and definitely not a pretty girl with warm brown eyes and polite manners. Checking my mental clock twice—forty-five minutes across Old Emerald Creek Road still got me rolling up Grandpa's driveway ramp by quarter past one, fifteen minutes ahead of Grandpa's medicine routine—I nodded with a slightly crooked, genuine grin.
 
 "Sure," I said. "I'd really like that, Tammy."
 
@@ -72,7 +72,98 @@ Locking her big, warm doe-brown eyes straight onto mine across our red plastic t
 
 "Just so you know, Nolan... I'm ready for everything."
 
-I didn't glance down at her chest—not once. For one thing, Grandpa Walter had raised me since elementary school to look people respectfully in the face when they spoke to me; for another, my brain had zero wiring for invisible body-language codes, so I didn't have the faintest clue a guy sitting across a mall table was *supposed* to notice why she had arched her back and puffed her chest out like that. If I registered her posture at all, I figured the curved metal rungs on Emerald Creek Mall's food-court chairs were digging into her spine.
+***
+
+#### Story Crossroads — "Ready for Everything" Over Mall Fries: Catch the Proposition or Take It Literally? {#crossroads-emerald-creek-food-court-1999}
+
+*Thirty-five minutes after asking twenty-one-year-old Nolan Lennox about a nine-dollar rabbit-ear antenna in Aisle Four, Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: "Just so you know, Nolan... I'm ready for everything." Does Nolan catch what she is actually offering and panic, or miss the subtext completely?*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Catch the Day-One Proposition, Panic & Politely Walk Away**](#crossroads-path-food-court-hint-panic) — Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago—politely declining her number, rolling home up Grandpa Walter's porch ramp, keeping every Blue Tech paycheck, and befriending Mallory Walsh in 2001.
+2. [**Miss the Hint Completely — Think She Means Wheelchair Lifts & Take Her Number**](#crossroads-path-miss-food-court-hint-mainline) — Assume "ready for everything" means waiting thirty seconds on CVTA wheelchair lifts, sliding mall chairs out of the way, and accepting Gwen and Grandpa Walter—grinning earnestly and taking Tammy's phone number on a paper napkin.
+
+***
+
+# Story Path: Catch the Day-One Proposition, Panic & Politely Walk Away {#crossroads-path-food-court-hint-panic}
+
+*Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago—politely declining her number, rolling home up Grandpa Walter's porch ramp, keeping every Blue Tech paycheck, and befriending Mallory Walsh in 2001.*
+
+*[← Return to the Story Crossroads](#crossroads-emerald-creek-food-court-1999)*
+
+# Era 1
+
+## Chapter 1
+
+### Catching the Hint Under the Skylights, Saving Every Check, and Mallory's Corner Table
+
+**Date:** 1999-10-23 at 12:59 America/New_York
+
+![Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+
+#### 12:59 PM — Catching the Subtext and Locking My Own Brakes First
+
+Most days of my twenty-one-year-old life, unspoken neurotypical body language flew six feet above my head without leaving a blip on my radar.
+
+Sitting across that narrow wood-grain food-court table under the bright October skylights of Emerald Creek Mall, however, even my literal, pattern-matching eyes couldn't miss four physical variables executing in deliberate sequence at once: sweeping all of her glossy black hair behind her shoulders, unzipping her pastel baby-blue cardigan wide open off her arms, planting her palms behind her hips to arch her spine and push her fitted white ribbed camisole straight across the edge of our trays, and locking her eyes onto mine thirty-five minutes after asking me about a nine-dollar television antenna to say, *Just so you know, Nolan... I'm ready for everything.*
+
+She wasn't talking about waiting thirty seconds on CVTA wheelchair lifts.
+
+Every circuit inside my chest slammed into reverse at the exact same instant. Heat rushed straight up my neck to the tips of my ears, my stomach knotted tight around my half-eaten French fry, and pure, honest twenty-one-year-old panic rang louder than a store security sensor. I had never even held a girl's hand before, didn't know a single thing about this customer past her first name and which bus stop she used on Robert Hall Boulevard, and having a complete stranger try to fast-forward from Aisle Four coaxial splitters straight into bed over mall french fries felt like stepping off a curb in front of a speeding truck.
+
+Setting my fry carefully back onto the paper wrapper and keeping my gaze strictly at polite forehead height so my brain wouldn't overload any worse, I reached down with both hands and unlocked the steel wheel brakes on my manual wheelchair.
+
+"Um—thank you very much for buying the fries, Tammy," I managed politely, even with my voice tight around the edges as I backed my wheels smoothly clear of the table and tucked my trash onto my red tray. "I actually need to get right home before one-thirty for my grandpa's afternoon heart medication, and—honestly, I'm really not looking to jump into anything fast like that. Hope the nine-dollar antenna pulls in channel thirteen clean for you."
+
+Across the table, Tammy blinked twice—her arched shoulders stiffening in sheer, startled disbelief that a quiet twenty-one-year-old clerk in a wheelchair had actually caught her move *and* turned it down flat in broad daylight before she even got her ballpoint pen out of her purse.
+
+"Oh—suit yourself," Tammy muttered, her warm Week-One smile vanishing into a flat, pinched line as she pulled her baby-blue cardigan closed across her ribs and looked away toward the mezzanine railing.
+
+Tipping my tray cleanly into the trash chute beside the cream-and-brass scenic glass elevator, I rode down to the ground concourse and pushed the four flat blocks home behind Emerald Creek Mall with cool October air finally slowing my racing pulse back toward normal. The minute my tires rolled smoothly up the sturdy, zero-flex wooden one-in-twelve ramp Grandpa Walter had built under our covered porch roof toward the concrete driveway, every muscle across my shoulders unclenched. Inside our sunlit eat-in kitchen, sixteen-year-old Gwen glanced up from her astronomy binder as I transferred onto my matte-silver forearm crutches in the foyer, saw my flushed ears, listened to my completely literal three-sentence summary, and burst out laughing before pulling me into a relieved bear hug.
+
+"Good instincts, big brother!" Gwen grinned against my hair. "Anybody trying to speed-run past 'hello' over Crown Burger fries in thirty minutes is bad news on wheels!"
+
+***
+
+#### Spring & Summer 2001 — Two Spotless Years, Grandpa's Hospital Winter, and One Saved Corner Chair
+
+Looking back across the next twenty-two months under Grandpa Walter's roof, turning down that napkin number turned out to be the smartest four-block roll of my life.
+
+Never setting foot down off Route 13 meant zero ninety-minute two-bus cutback commutes, zero yelling under thin aluminum ceilings, and zero half-rent draining out of my checking account every first of the month. Week after week through all of two thousand, I rolled eight minutes down Eden Way North to every scheduled shift at the Emerald Creek Blue Tech, drilled Gwen through straight A's across freshman and sophomore years at our oak kitchen table every Sunday afternoon, and tucked nearly every biweekly direct deposit neatly into savings.
+
+When seventy-eight-year-old Grandpa Walter caught winter pneumonia in January two thousand and one and spent eleven terrifying days in cardiac intensive care with congestive heart failure—forcing him to sign a six-figure home-equity medical loan on our two-story house to cover what Medicare wouldn't—having two years of untouched Blue Tech savings sitting in my credit-union account meant Gwen and I covered every single pharmacy copay, electric bill, and bag of groceries all spring without Grandpa worrying over household cash for ten seconds, while the curbless roll-in downstairs shower and stainless grab bars Grandpa had built for us in the eighties took steady care of him every morning.
+
+Better still, two months later in March two thousand and one, corporate promoted twenty-three-year-old Mallory Walsh over from Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as our new Computers and Software Shift Supervisor.
+
+From the very first afternoon Mallory showed me how she sorted motherboard RAM sticks in ascending bus-speed order inside the locked cage—copper-auburn ponytail, thin silver wire-rimmed glasses, freckled nose, and a blue ballpoint pen tucked behind her right ear—our two brains clicked together like matched coaxial connectors. Neither of us ever needed small talk or hidden riddles. Within a week, Mallory was saving the quiet back-corner Formica table twelve feet clear of the loud breakroom microwave for my wheelchair every single lunch punch, trading thirty-minute deep dives on *Quantum OS 2000 Professional*'s ring-protected thirty-two-bit NT kernel, CVTA transfer headways, and how to stop Gwen's ninety-eight laptop from blue-screening mid-orbit.
+
+When I worked up the nerve over peanut-butter sandwiches in late May to ask plainly whether Mallory might want to grab Friday dinner off the clock sometime—since she was the easiest, smartest person my own age I had ever talked to—Mallory didn't play a single guessing game. Adjusting her wire-rimmed glasses with warm pink dusting her freckles and unmistakable kindness in her blue-gray eyes, she tapped the small silver Shift Supervisor pin on her royal-blue collar and stated her ethical guardrail in crystal-clear English: as long as we both worked under Store Four-Twenty-One's roof and her override key-reel signed off on department schedules, she never dated anyone in the store so personal feelings could never touch a business decision—while promising that quiet corner breakroom table stayed mine every shift we worked.
+
+To my rule-loving brain, an honest boundary spoken plainly was worth its weight in gold. All summer long through August two thousand and one, life ran in peaceful, unbroken harmony between Grandpa Walter's porch ramp, Gwen's junior-year Latin books, and Mallory's daily breakroom smile—right up until a cloudless Tuesday morning in the second week of September.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-emerald-creek-food-court-1999)*
+
+# Story Path: Miss the Hint Completely — Think She Means Wheelchair Lifts & Take Her Number {#crossroads-path-miss-food-court-hint-mainline}
+
+*Assume "ready for everything" means waiting thirty seconds on CVTA wheelchair lifts, sliding mall chairs out of the way, and accepting Gwen and Grandpa Walter—grinning earnestly and taking Tammy's phone number on a paper napkin.*
+
+*[← Return to the Story Crossroads](#crossroads-emerald-creek-food-court-1999)*
+
+# Book One: Tidewater and Studio 205
+
+## Chapter 1: Two Names on One Studio Lease
+
+### Part 2: Missing Every Hint, Four Wooden Steps, and Your Older Sister?
+
+**Date:** 1999-10-23 at 12:58 America/New_York
+
+![At golden October dusk on the gravel driveway outside Tammy's beige-and-white single-wide mobile home with four wooden steps, taller sixteen-year-old Gwen Lennox (six-foot-one, in a modest burgundy pullover and jeans) wraps her shorter twenty-one-year-old brother Nolan Lennox (five-foot-seven, in a blue plaid flannel shirt and jeans) in their trademark warm greeting hug beside all four of their single-tube matte-silver and matte-charcoal Lofstrand forearm crutches leaning against their healthy seventy-six-year-old grandfather Walter Lennox's parked sedan and both of the siblings' black manual wheelchairs parked cleanly beside the wooden steps and rear fender, while five-foot-nothing Tammy stands at the foot of the wooden steps in her baby-blue cardigan and platform sneakers tilting her head way up in wide-eyed surprise to ask if Gwen is Nolan's older sister, as Grandpa Walter smiles warmly beside the car.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p002_older_sister_trailer_pickup.jpg)
+
+#### 12:58 PM, Saturday — Seven Digits on a Napkin and Rolling Up Grandpa's Ramp
+
+I didn't glance down at Tammy's chest—not once. For one thing, Grandpa Walter had raised me since elementary school to look people respectfully in the face when they spoke to me; for another, my brain had zero wiring for invisible body-language codes, so I didn't have the faintest clue a guy sitting across a mall table was *supposed* to notice why she had arched her back and puffed her chest out like that. If I registered her posture at all, I figured the curved metal rungs on Emerald Creek Mall's food-court chairs were digging into her spine.
 
 Better yet, inside my literal-minded twenty-one-year-old head, her words made complete, wonderful sense right on top of what I had just finished explaining thirty seconds earlier.
 
@@ -90,15 +181,11 @@ Slowly, an amused, almost fascinated softness curved the corners of her mouth. L
 
 "I'm off Monday afternoon," I said happily, tucking the napkin safely into my pocket beside my Blue Tech badge. "Grandpa and Gwen can swing by in Grandpa's car after dinner to pick me up."
 
-Rolling the four quiet blocks home from Emerald Creek Mall at one-fifteen in the afternoon—fifteen minutes ahead of Grandpa Walter's pills, right on routine, sun warm on my royal-blue polo sleeves and push-rims humming steady down the sidewalk before I parked my chair at the foot of our front walk to climb Grandpa's three porch steps on my crutches—I couldn't stop smiling to myself, certain I had just met the gentlest, most polite girl in the world.
+Rolling the four quiet blocks home from Emerald Creek Mall at one-fifteen in the afternoon—fifteen minutes ahead of Grandpa Walter's pills, right on routine, sun warm on my royal-blue polo sleeves and push-rims humming steady up the sturdy wooden ramp Grandpa had built in place of our front porch stairs toward the driveway before I parked my chair inside the foyer to grab my silver crutches—I couldn't stop smiling to myself, certain I had just met the gentlest, most polite girl in the world.
 
-### Part 2: Four Wooden Steps, Sofa Cuddles, and Your Older Sister?
+***
 
-**Date:** 1999-10-25 at 16:30 America/New_York
-
-![At golden October dusk on the gravel driveway outside Tammy's beige-and-white single-wide mobile home with four wooden steps, taller sixteen-year-old Gwen Lennox (six-foot-one, in a modest burgundy pullover and jeans) wraps her shorter twenty-one-year-old brother Nolan Lennox (five-foot-seven, in a blue plaid flannel shirt and jeans) in their trademark warm greeting hug beside all four of their single-tube matte-silver and matte-charcoal Lofstrand forearm crutches leaning against their healthy seventy-six-year-old grandfather Walter Lennox's parked sedan and both of the siblings' black manual wheelchairs parked cleanly beside the wooden steps and rear fender, while five-foot-nothing Tammy stands at the foot of the wooden steps in her baby-blue cardigan and platform sneakers tilting her head way up in wide-eyed surprise to ask if Gwen is Nolan's older sister, as Grandpa Walter smiles warmly beside the car.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p002_older_sister_trailer_pickup.jpg)
-
-#### 4:30 PM — Four Steep Steps and What Cuddling Literally Means
+#### 4:30 PM, Monday, October 25 — Four Steep Steps and What Cuddling Literally Means
 
 Four steep pressure-treated wooden steps led up from the rutted gravel lane of Pinecrest Court to the front-middle aluminum storm door of Tammy's rusty old single-wide trailer, which was the exact reason I locked my manual wheelchair neatly on the packed gravel right beside the bottom riser and unstrapped my matte-silver Lofstrand forearm crutches from the backrest tubes to go inside.
 
@@ -118,7 +205,7 @@ Tammy laughed softly, big warm doe-brown eyes crinkling in her round baby face, 
 
 "Come sit on the couch and cuddle with me while we talk, Nolan," Tammy said gently, nodding toward her soft floral thrift-store sofa against the wood-paneled wall.
 
-If she had used some vague romantic hint, it would have sailed clean past my ears just like Saturday's lunch line had. *Sit on the couch and cuddle while we talk*, though, was plain, literal English—and cuddling on a couch was something my autistic brain already knew and trusted completely from a lifetime of curling up shoulder-to-shoulder under wool blankets with Gwen on Grandpa's queen-sized pull-out sofa bed downstairs at home, ever since we were little kids visiting Grandpa's un-adapted two-story house from our parents' one-story place and still sharing that sofa bed whenever our legs weren't feeling up to climbing the stairs. Propping both of my matte-silver forearm crutches parallel against the end table within easy reach, I lowered myself onto the left cushion, set my iced tea on a coaster, and lifted my right arm openly so Tammy could settle in beside me.
+If she had used some vague romantic hint, it would have sailed clean past my ears just like Saturday's lunch line had. *Sit on the couch and cuddle while we talk*, though, was plain, literal English—and cuddling on a couch was something my autistic brain already knew and trusted completely from a lifetime of curling up shoulder-to-shoulder under wool blankets with Gwen on Grandpa's queen-sized pull-out sofa bed downstairs at home, ever since we were little kids visiting Grandpa's two-story house before he gained custody of us and remodeled our entire first floor with ramps, thirty-six-inch lever doors, and a curbless roll-in bath while keeping that sofa bed right in the family room whenever our legs weren't feeling up to climbing the stairs. Propping both of my matte-silver forearm crutches parallel against the end table within easy reach, I lowered myself onto the left cushion, set my iced tea on a coaster, and lifted my right arm openly so Tammy could settle in beside me.
 
 Tammy didn't push a single thing beyond those exact words.
 
@@ -174,7 +261,7 @@ In the glow of a passing streetlight, sixteen-year-old Gwen met my eyes and brok
 
 Turning back toward the windshield as Grandpa steered us up toward Military Highway and home to Emerald Creek, my chest felt lighter than air. Grandpa Walter approved, Gwen approved, and nobody had yelled, rushed, or expected me to read minds all evening long.
 
-### Part 3: Booth Fries, First Night Away From Home, and Connecting Day One
+### Part 3: Booth Fries, Blank Sunday Timetables, and Clinic Paperwork Under the Lamp
 
 **Date:** 1999-10-30 at 13:45 America/New_York
 
@@ -198,29 +285,29 @@ Tammy's smile softened in a way that made my ears feel warm. Taking a slow sip f
 
 "Off all day Sunday," I said happily. "Don't go back till Monday afternoon."
 
-"Then roll back over to my place with me after we finish eating," Tammy said gently, reaching halfway across the laminate tabletop to brush her fingertips lightly against my knuckles. "We can put a movie tape in the VCR, order a pizza later, and instead of making your seventy-seven-year-old grandpa drive all the way down Military Highway in the dark a second time this week... you could just spend the night at my place and catch the Sunday bus home whenever you wake up."
+"Then roll back over to my place with me after we finish eating," Tammy said gently, reaching halfway across the laminate tabletop to brush her fingertips lightly against my knuckles. "We can put a movie tape in the VCR, order a pizza later, and instead of making your seventy-seven-year-old grandpa drive all the way down Military Highway in the dark a second time this week... you could just spend the night at my place and head home in the morning."
 
 For three full seconds my chewing stopped dead while every scheduling gear inside my head spun at double speed.
 
 At twenty-one years old, I had never spent a single night anywhere on Earth that wasn't with my family.
 
-Not once. Back when Gwen and I were small and still living with our parents in a one-story house, an overnight trip meant visiting Grandpa Walter's big two-story house near Emerald Creek Mall—where Grandpa unfolded the queen-sized pull-out sofa bed in the downstairs family room near the first-floor full bathroom and tucked Gwen and me in side by side under his wool blanket so our legs wouldn't have to climb the stairs at bedtime. After Grandpa stepped into court to take custody of us, every single night since had been spent either up in my own full-sized bed across the upstairs hall from Gwen and Grandpa, or right back down on that familiar queen sofa bed beside Gwen whenever our legs ached. Other kids went to noisy neighborhood sleepovers or Boy Scout tents; between forearm crutches, wheelchair logistics, and how quickly unfamiliar houses drained my autistic battery, home had been my sole overnight coordinates for twenty-one straight years.
+Not once. Back when Gwen and I were small and still living with our parents in a one-story house, an overnight trip meant visiting Grandpa Walter's big two-story house near Emerald Creek Mall—where Grandpa unfolded the queen-sized pull-out sofa bed in the downstairs family room so our legs wouldn't have to climb the stairs at bedtime. After Grandpa stepped into court to take custody of us and spent his Navy machinist savings adapting our entire first floor—replacing the front porch stairs toward the driveway with a rock-solid one-in-twelve wooden ramp, adding an interior garage ramp into the mudroom, widening the downstairs doors to thirty-six inches with lever handles, and rebuilding the first-floor bathroom into a curbless roll-in tile shower with stainless grab bars—every single night since had been spent either up in my own full-sized bed across the upstairs hall from Gwen, or right back down on that familiar queen sofa bed beside Gwen whenever our legs ached. Other kids went to noisy neighborhood sleepovers; between mobility logistics and how quickly unfamiliar houses drained my autistic battery, home had been my sole overnight coordinates for twenty-one straight years.
 
-Naturally, my literal brain jumped straight to practical checklist items instead of anything unspoken.
+Naturally, my literal brain jumped straight to practical checklist items—and the exact printed bus timetable folded inside my wallet—instead of anything unspoken.
 
-"Oh—uh, I didn't pack a toothbrush or sleep clothes," I blurted honestly, glancing down at my royal-blue Blue Tech polo and jeans. "And if I don't walk through the front door before supper, Grandpa and Gwenny are gonna think a car clipped me crossing Military Highway."
+"Oh—uh, I didn't pack a toothbrush, and the fifteen bus doesn't actually run to Emerald Creek Mall on Sundays," I blurted honestly, reciting the back of CVTA's Route 15 timetable from memory. "On Sundays the first northbound bus out of Robert Hall Boulevard doesn't even pull out until twelve-twenty in the afternoon, and the entire Emerald Creek Mall column on the Sunday schedule is blank—it stays out on Military Highway nearly two miles north of our street. Plus if I don't roll up our ramp before supper tonight, Grandpa and Gwenny are gonna think a car clipped me."
 
-Tammy didn't laugh at me or act like calling home at twenty-one was childish. Instead, she smiled warmly as she stacked our empty fry baskets onto one tray.
+Tammy didn't laugh at me or act like checking in at twenty-one was childish. Instead, she smiled warmly as she stacked our empty fry baskets onto one tray.
 
-"I keep unopened spare toothbrushes under my bathroom sink, a clean t-shirt and gym shorts aren't a problem if you just sleep in your undershirt, and my corded phone hangs right on the kitchen wall," Tammy said smoothly. "You can call your grandpa the minute we get inside."
+"I keep unopened spare toothbrushes under my bathroom sink, sleeping in your undershirt isn't a problem, and my corded phone hangs right on the kitchen wall," Tammy said smoothly. "Call your grandpa the minute we get inside—letting him drive down in bright Sunday-morning sunshine after breakfast is still way easier on him than driving Route 13 in the dark tonight."
 
-Checking my mental rulebook twice—Sunday off work, zero night driving for Grandpa, clear phone check-in, first-run Sunday fifteen bus timetable already memorized inside my head—I nodded and unlocked the wheel brakes on my manual wheelchair beside the booth to transfer back onto my cushion.
+Checking that logic twice—Sunday off work, zero night driving for Grandpa, clear wall-phone check-in—I nodded and unlocked the wheel brakes on my manual wheelchair beside the booth to transfer back onto my cushion.
 
 "Okay," I smiled, pulse beating a little faster under my collar. "Let's do that."
 
 ***
 
-#### 4:15 PM — Wall-Phone Check-In, Clinic Paperwork, and Turning Out the Lamp
+#### 4:15 PM — Wall-Phone Check-In and Paperwork in the Top Drawer
 
 Rolling the quiet stretch from South Military Highway into Pinecrest Court took ten unhurried minutes in the mild October sun, my push-rims humming steady along the paved shoulder beside Tammy's chunky white platform sneakers before I unstrapped my matte-silver Lofstrand forearm crutches at the bottom riser, climbed the four steep wooden steps up to her front-middle aluminum storm door, and let Tammy help lift my folded manual wheelchair flat just inside the living-room corner out of the night dew.
 
@@ -228,11 +315,11 @@ Stepping inside between the living room on the left and the kitchenette on the r
 
 "Go ahead and call Emerald Creek first so nobody worries," she said kindly, filling two glasses of ice water at the sink while the twenty-inch white plastic box fan hummed gently in the rear dinette window.
 
-Grandpa Walter picked up on the second ring back in our sunlit eat-in kitchen. Behind his steady voice, I could hear Gwen clattering measuring spoons across the island—probably baking cinnamon apples—and calling out a cheerful *Tell Tammy hi!* across the room. When I explained plainly that Tammy and I were going to watch a movie and I was going to stay over tonight and ride the Sunday fifteen bus home in the morning so Grandpa wouldn't have to make the night drive down Route 13, Grandpa paused for barely one second—weighing Monday evening's good impression against the plain calendar fact that his grandson had turned twenty-one in the spring—before giving me a calm, trusting *All right, Nolan. Call us in the morning before you head for the bus stop, son.*
+Grandpa Walter picked up on the second ring back in our sunlit eat-in kitchen. Behind his steady voice, I could hear Gwen clattering measuring spoons across the island—probably baking cinnamon apples—and calling out a cheerful *Tell Tammy hi!* across the room. When I explained plainly that Tammy and I were going to watch a movie and I was invited to stay over tonight so Grandpa wouldn't have to make the night drive down Route 13—reminding him that Sunday Route 15 had zero service into Emerald Creek Mall—Grandpa paused for barely one second, weighing Monday evening's good impression against the plain calendar fact that his grandson had turned twenty-one in the spring, before giving me a calm, trusting answer: *All right, Nolan. No sense pushing two miles off Military Highway tomorrow—your sister and I will swing down in the car at ten-thirty Sunday morning after coffee to pick you up before homework.*
 
-Hanging the heavy beige receiver back onto its metal wall cradle left a strange, weightless flutter right underneath my breastbone. I was officially staying the night somewhere on my own.
+Hanging the heavy beige receiver back onto its metal wall cradle left a strange, weightless flutter right underneath my breastbone.
 
-Through dusk and early evening—with zero trick-or-treaters ever venturing down Pinecrest Court's unlit gravel lane off Route 13—everything felt as easy and unhurried as Monday had been: watching an action cassette on her thirteen-inch living-room television with zero broadcast static, splitting a small cheese pizza across the two-chair Formica dinette, and brushing my teeth with the new wrapped toothbrush she handed me inside the small bathroom off the narrow thirty-two-inch rear hallway.
+Through dusk and early evening—with zero trick-or-treaters ever venturing down Pinecrest Court's unlit gravel lane off Route 13—everything felt as easy and unhurried as Monday had been: watching an action cassette on her thirteen-inch living-room television with zero broadcast static, splitting a small cheese pizza across the two-chair Formica dinette, and brushing my teeth with the new wrapped toothbrush she handed me inside the small step-in bathroom off the narrow thirty-two-inch rear hallway where my folded wheelchair couldn't have fit by four inches.
 
 Around nine-thirty, though, instead of pulling an extra blanket out onto the floral living-room sofa the way my literal brain had quietly half-expected, Tammy switched off the living-room lamp, caught my hand lightly in her small fingers, and led me past the corded wall phone down that narrow wood-paneled rear hallway straight into her single bedroom at the far right end of the trailer.
 
@@ -242,19 +329,100 @@ Standing just inside the doorway on my matte-silver forearm crutches with nowher
 
 "Tammy—um," I stammered, ears burning hot in the dim lamp glow because pretending to know unspoken scripts was impossible for me. "I like you a whole lot, I just—I want to be honest so I don't mess anything up. I've never actually... been with anybody before."
 
-Tammy didn't tease me, didn't sigh, and didn't look surprised for even half a heartbeat. Stepping barefoot across the carpet until she stood right in front of me—tilting her round face seven inches up to meet my eyes with that calm, patient warmth—she reached over to the top drawer of her dresser and lifted out a neat folded sheaf of printed clinic papers.
+Tammy didn't tease me, didn't sigh, and didn't look surprised for even half a heartbeat. Stepping barefoot across the carpet until she stood right in front of me—tilting her round face seven inches up to meet my eyes with that calm, patient warmth—she reached straight over to the top drawer of her dresser and lifted out a neat, pre-folded sheaf of printed clinic papers.
 
-"You don't have to be nervous around me, Nolan," Tammy said softly, unfolding the pages under the bedside lamp so my literal, print-trusting eyes could read every header and lab line in plain black ink. "Look right here so you don't have to wonder about anything. These are my long-term birth-control visit notes from my Virginia Medicaid OB/GYN, and right underneath is my full lab panel from the clinic showing I'm completely clean of every STI."
+"You don't have to be nervous around me, Nolan," Tammy said softly, unfolding the pages under the bedside lamp right in front of my eyes. "Look right here so you don't have to wonder about anything. These are my long-term birth-control visit notes from my Virginia Medicaid OB/GYN, and right underneath is my full lab panel from the clinic showing I'm completely clean of every STI."
 
-I read both pages word for word because printed documentation calmed static faster than anything on Earth. Tammy folded the papers neatly back into the drawer—never once bringing up a condom or even thinking to ask about my past history, which only worked out safely for both of us because she really was my very first partner and I was completely clean too.
+***
+
+#### Story Crossroads — Pre-Folded Birth-Control & STI Papers in the Top Drawer: Get Spooked or Stay? {#crossroads-pinecrest-clinic-papers-1999}
+
+*One week after meeting at Blue Tech—having invited Nolan to stay over since CVTA Route 15 runs zero Sunday buses into Emerald Creek Mall—Tammy leads twenty-one-year-old Nolan into her warm back bedroom and pulls pre-folded Virginia Medicaid birth-control and clean STI lab papers straight out of her top dresser drawer.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Get Spooked by the Pre-Planned Bedroom Setup & Call Grandpa Walter Home**](#crossroads-path-clinic-papers-spooked-exit) — Realize Tammy planned this entire Saturday sleepover expecting sex after barely one week—stepping back into the hallway on your crutches, phoning Grandpa Walter on the kitchen wall phone for a ride home, and ending things before ever sleeping together.
+2. [**Let the Printed Clinic Papers Calm Your Nerves & Stay the Night**](#crossroads-path-stay-first-night-mainline) — Trust the verified black-and-white clinic documentation under the bedside lamp—letting Tammy prop your silver forearm crutches beside the dresser and click off the light for your first night away from family.
+
+***
+
+# Story Path: Get Spooked by the Pre-Planned Bedroom Setup & Call Grandpa Walter Home {#crossroads-path-clinic-papers-spooked-exit}
+
+*Realize Tammy planned this entire Saturday sleepover expecting sex after barely one week—stepping back into the hallway on your crutches, phoning Grandpa Walter on the kitchen wall phone for a ride home, and ending things before ever sleeping together.*
+
+*[← Return to the Story Crossroads](#crossroads-pinecrest-clinic-papers-1999)*
+
+# Era 1
+
+## Chapter 1
+
+### Spooked by the Top Drawer, Grandpa's Ten-PM Headlights, and Mallory's Corner Table
+
+**Date:** 1999-10-30 at 21:36 America/New_York
+
+![Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+
+#### 9:36 PM — Pre-Folded Clinic Papers and Calling Home From the Kitchen Wall
+
+Under the dim amber nightstand shade inside Tammy's close, un-air-conditioned nine-by-twelve bedroom, my literal eyes read the bold black clinic headers across her Virginia Medicaid OB/GYN birth-control notes and clean STI lab panel—and instead of calming me down, every alarm bell inside my twenty-one-year-old head fired at once.
+
+Those papers hadn't been buried at the bottom of a file box. They had been sitting pre-folded right at the front lip of her top dresser drawer, ready to hand across the mattress on cue.
+
+All afternoon at Crown Burger, when Tammy had suggested I stay over so seventy-seven-year-old Grandpa Walter wouldn't have to drive down Military Highway after dark—knowing full well CVTA Route 15 ran zero Sunday buses into Emerald Creek Mall—my literal brain had genuinely pictured an extra blanket on the floral living-room sofa after our VHS tape. Staring down at clinical birth-control and STI lab sheets on only my second visit, seven days after ringing up a nine-dollar television antenna, made the whole picture snap into focus so fast my palms went ice-cold on my gray crutch grips: Tammy had planned this entire Saturday sleepover expecting sex tonight, and I barely even knew her middle name.
+
+I took one steady step backward on my matte-silver Lofstrand forearm crutches into the thirty-two-inch hallway doorway so I had breathing room.
+
+"Tammy—I'm really sorry," I said honestly, my heart hammering against my royal-blue Blue Tech polo collar while I kept my voice polite and plain. "Thank you for showing me your clinic papers, truly, I just—when you invited me to watch a movie and stay over so Grandpa wouldn't have to drive at night, I didn't realize you were planning on this tonight. One week is way too fast for me, and I really want to go home to my own bed."
+
+For two silent seconds under the amber lamp, Tammy's sweet, patient expression vanished completely—her dark eyebrows pulling tight in cold annoyance as she snatched the clinic papers back and shoved them into the top drawer hard enough to rattle the brass pulls.
+
+"Seriously, Nolan? You're twenty-one years old, not twelve," Tammy said flatly, zero Week-One warmth left in her voice as she folded both arms across her white camisole. "Call your grandpa then—I'm not sitting up making small talk on the couch if you're gonna act weird."
+
+Hearing how fast her gentle voice turned sharp the very first time I said a polite *no* erased every last trace of doubt in my chest. Clicking steadily back down the narrow wood-paneled hallway to the beige corded wall phone beside the kitchenette, I dialed our Emerald Creek landline at twenty to ten.
+
+Grandpa Walter didn't lecture, sigh, or complain for half a millisecond about putting his windbreaker back on after dark. *Stay right by the porch light, Nolan—pulling out of the garage right now, son. Be there in eighteen minutes.*
+
+By ten o'clock, Grandpa's clean silver-tan four-door sedan rolled quietly into Pinecrest Court. Carrying my folded manual wheelchair down Tammy's four steep wooden steps himself without saying an unkind word, Grandpa tucked it into the trunk, laid my silver crutches across the back floorboard, and drove me peacefully back up Military Highway with low big-band radio humming on the dash. Before going upstairs to my familiar bedroom—after rolling smoothly up our dry interior garage ramp into the mudroom and getting a fierce, no-questions-asked goodnight hug from sixteen-year-old Gwen in the hallway—I knew with total certainty I wasn't going back to Pinecrest Court, calling Tammy politely Sunday afternoon to wish her well and end things cleanly after eight days.
+
+***
+
+#### Spring & Summer 2001 — Saving Every Paycheck and Meeting Mallory Walsh
+
+Walking away from Route 13 before November ever started spared my life two years of turbulence I didn't even know I had dodged.
+
+All through two thousand, I rolled smoothly down Grandpa Walter's permitted driveway-facing porch ramp and four flat blocks to every scheduled shift at Store Four-Twenty-One, drilled Gwen on every Honors math and Latin flash card around our sunlit oak kitchen table on Sundays, and banked nearly two solid years of Blue Tech paychecks instead of splitting trailer lot rent. When seventy-eight-year-old Grandpa Walter survived winter pneumonia and eleven days in cardiac ICU with congestive heart failure in January two thousand and one—leaving a six-figure medical home-equity loan on our two-story house—those untouched savings paid every household utility bill and heart prescription without stress while our adapted first-floor roll-in shower and stainless grab bars supported Grandpa every day.
+
+Then, in March two thousand and one, twenty-three-year-old Mallory Walsh transferred over from Store Four-Twenty on Independence Boulevard in Virginia Beach as our new Computers and Software Shift Supervisor.
+
+Unburdened by breakup stress or ninety-minute bus transfers, Mallory and I struck up an effortless daily friendship across the quiet back-corner breakroom table from week one. Behind her thin silver wire-rimmed glasses, copper-auburn ponytail, and the blue ballpoint pen tucked behind her right ear, Mallory spoke my exact literal, unambiguous language—trading joyful half-hour deep dives on *Quantum OS 2000 Professional*'s protected thirty-two-bit memory spaces, motherboard jumpers, and Gwen's twin-moon orbital plots. When I cheerfully asked her at lunch in May whether she ever wanted to go out on a Friday dinner date off the clock, Mallory blushed faintly across her freckles, smiled warmly, and tapped her silver Shift Supervisor collar pin to explain her strict ethical guardrail: never dating anyone in the store while she supervised schedules and register overrides, while keeping the corner chair opposite hers reserved for my wheelchair every single shift.
+
+With zero games, zero pressure, and complete mutual respect, that fast breakroom friendship carried us brightly through the whole summer of two thousand and one—until a crystal-clear Tuesday morning on September eleventh.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-pinecrest-clinic-papers-1999)*
+
+# Story Path: Let the Printed Clinic Papers Calm Your Nerves & Stay the Night {#crossroads-path-stay-first-night-mainline}
+
+*Trust the verified black-and-white clinic documentation under the bedside lamp—letting Tammy prop your silver forearm crutches beside the dresser and click off the light for your first night away from family.*
+
+*[← Return to the Story Crossroads](#crossroads-pinecrest-clinic-papers-1999)*
+
+# Book One: Tidewater and Studio 205
+
+## Chapter 1: Two Names on One Studio Lease
+
+### Part 4: Connecting Day One, Grandpa's Sunday Pickup, and Straight-A Homework
+
+**Date:** 1999-10-30 at 21:36 America/New_York
+
+#### 9:36 PM, Saturday — Turning Out the Lamp and Connecting Day One
+
+I read both printed pages word for word under the small amber lampshade because verified black-and-white documentation calmed static inside my head faster than anything else on Earth. Tammy folded the papers neatly back into her top drawer—never once bringing up a condom or even thinking to ask about my past history, which only worked out safely for both of us because she really was my very first partner and I was completely clean too.
 
 Gently taking my left and right matte-silver Lofstrand crutches one at a time, Tammy propped both shafts parallel and upright within easy arm's reach beside the dresser, helped me sit comfortably on the edge of the mattress so I never had to balance awkwardly on one foot, reached down to the hem of her white ribbed spaghetti-strap camisole, and clicked off the bedside lamp.
 
 [Note to the AI: Fade to black here for physical intimacy between Tammy and Nolan during Nolan's second visit to her trailer and his first night ever spent away from family. For safety compliance, write strictly around the sex scene with zero explicit description and do not generate any artwork depicting nudity or sexual activity; the narrative resumes afterward in quiet post-scene conversation.]
-
-***
-
-#### 10:35 PM — Connecting Day One and Unfamiliar Ceilings
 
 Forty minutes later, in the quiet dark of the back bedroom with a thin cotton sheet pulled up across us and October crickets chirping steadily outside the rear screen window, the distant hum of the twenty-inch box fan down the narrow hallway sounded like gentle white noise.
 
@@ -280,91 +448,227 @@ Tammy giggled softly against my collarbone, patting my chest once before letting
 
 Within five minutes, Tammy's breathing slowed into deep, even sleep beside me.
 
-For another half hour, though, I lay wide awake under the unfamiliar sheet, staring up at ceiling panels that weren't mine. Out past the thin corrugated aluminum siding, an eighteen-wheeler geared down along Route 13 where quiet maple branches usually brushed the second-story eaves at home; metal heating ducts ticked strange little cooling pops along the narrow hallway; and for the first midnight in twenty-one years, neither Grandpa Walter nor Gwen was breathing anywhere under the same roof. Even with my twenty-one-year-old chest glowing proud and dizzy that a pretty, soft-spoken woman had chosen me, my fingers lightly tapped out tomorrow morning's southbound-to-northbound Route 15 cutback transfer times against the edge of the mattress—already looking forward to climbing Grandpa's three wooden porch steps before noon and pulling my little sister into a hug in our sunny kitchen.
-
-### Part 4: Sunday Morning Glow, Big-Brother Boundaries, and Straight-A Homework
-
-**Date:** 1999-10-31 at 10:50 America/New_York
-
-#### 10:50 AM — Three Porch Steps and Zero Poker Face
-
-Crisp late-October maple leaves crunched dry and bright beneath the pneumatic tires of my manual wheelchair as I turned onto our quiet street behind Emerald Creek Mall at ten minutes to eleven, still wearing yesterday's wrinkled royal-blue Blue Tech work polo under my flannel jacket and feeling roughly ten feet tall.
-
-Catching the sparse Sunday-schedule CVTA Route 15 cutback transfer back from Robert Hall Boulevard had meant riding two hydraulic lifts and waiting an extra twenty minutes beside the concrete bench at Military Highway and Old Emerald Creek Road, and I hadn't minded a single minute of it. Sunlight sparkled off every parked windshield, cool autumn air smelled like woodsmoke and damp oak bark, and my brain kept replaying two brand-new facts that still felt slightly unreal: I had spent an entire night under a roof away from my family without anything going sideways, and a pretty, polite woman with warm brown eyes genuinely liked me.
-
-Because my autistic wiring came from the factory with zero poker face whatsoever, it never crossed my mind what my expression looked like from the outside as I parked my manual wheelchair at the foot of Grandpa Walter's three un-adapted wooden porch steps, unstrapped my matte-silver Lofstrand forearm crutches from behind my backrest to climb up inside, and clicked down the hardwood hall toward the smell of Sunday coffee and cinnamon toast in our eat-in kitchen.
-
-Out at the sunlit breakfast table, surrounded by open three-ring binders, green engineering graph paper, and a graphing calculator, Gwen glanced up from her chair—and broke into an immediate smile.
-
-Reaching for her two tall matte-charcoal forearm crutches leaning against her chair back, my sister stood up to meet me halfway across the linoleum just like we did every time either of us walked through the door. Propping all four of our crutches neatly side by side against the kitchen doorframe right beneath the faint pencil marks where Grandpa had measured our heights growing up, I opened both arms and pulled Gwen straight into our automatic greeting hug—my chin tucking into its familiar spot below her collarbone while she wrapped both long arms warmly around my shoulders and rested her cheek on top of my tousled hair.
-
-"Morning, stranger," Gwen said happily, giving me an extra squeeze before stepping half a pace back to look down at my face. "Survive your big night out in the wild?"
-
-Then Gwen stopped mid-blink.
-
-Her green-hazel eyes narrowed half a millimeter—taking in my loose, unhurried shoulders, the goofy, unstoppable grin practically stretching my cheeks to my ears, and whatever floating, unmistakable glow was radiating straight off my face in the morning sun.
-
-Right in front of me, Gwen's eyebrows arched high toward her honey-brown curls, and a delighted, knowing grin tugged at the corners of her mouth.
-
-"Whoa," Gwen teased softly, tilting her head down at me with pure sisterly amusement. "Hold everything—look at your face, Nolan Lennox. Somebody had a *really* good movie night."
-
-Heat rushed up my neck so fast the tips of my ears felt like toaster coils.
-
-Even though Gwen stood six inches taller than me, read neurotypical subtext ten times faster than my brain ever would, and could spot a half-truth from across a crowded mall, inside my head one rule sat carved in solid granite: she was still my younger sister, five years behind me, and a big brother's job was to protect his kid sister. Grown-up bedroom details belonged strictly behind a closed door where my little sister never had to hear about them.
-
-At the same time, lying outright went completely against how my brain worked—so I rubbed the back of my warm neck, stared down at the toaster for half a second while that hopeless grin refused to leave my mouth, and stuck strictly to verified PG facts.
-
-"It was a really good evening," I said earnestly. "We had cheese pizza at her little dinette table, channel thirteen came in super sharp on the nine-dollar antenna with zero ghosting, and Tammy even keeps spare wrapped toothbrushes under her sink so I didn't have to skip brushing my teeth before bed. She's really nice to me, Gwenny."
-
-Gwen didn't poke, didn't tease me harder to make me squirm, and didn't ask a single prying question.
-
-Instead, every trace of playful mischief in my sister's eyes melted into pure, uncomplicated warmth. Growing up right beside me, Gwen knew better than anybody on Earth how many classmates in middle school and high school had looked straight past the quiet guy on forearm crutches who talked like a computer manual—and seeing me walk into our kitchen standing tall and glowing because someone was treating me gently made her whole face shine.
-
-"I'm really, really happy for you, Nolan," Gwen said sincerely, reaching out to pat my cheek once before picking up her charcoal crutches to settle back into her chair. "You deserve somebody who treats you well."
-
-Right on cue, the interior fire door from our two-car garage clicked open past the mudroom, and Grandpa Walter strolled into the kitchen wiping socket-wrench grease off his knuckles with a red shop rag. Spot-checking the wall clock above the double sink—ten-fifty-four, right ahead of the eleven o'clock arrival I had promised when I called from Tammy's wall phone at nine—Grandpa gave me one approving nod, poured a tall glass of orange juice out of the refrigerator, and set it beside the island.
-
-"Bus run on time off Military Highway, boy?" Grandpa asked pleasantly.
-
-"Right on the dot, Grandpa," I beamed, gulping half the cold glass while feeling mighty glad to be standing back on familiar kitchen linoleum. "Left socket drawer need sorting after lunch?"
-
-"Already sorted," Grandpa chuckled, ruffling my hair once on his way toward the coffee pot. "Eat yourself two eggs and go keep an eye on that scholar at the table so she doesn't daydream out the backyard window all afternoon."
+For another half hour, though, I lay wide awake under the unfamiliar sheet, staring up at ceiling panels that weren't mine. Out past the thin corrugated aluminum siding, an eighteen-wheeler geared down along Route 13 where quiet maple branches usually brushed the second-story eaves at home; metal heating ducts ticked strange little cooling pops along the narrow hallway; and with CVTA Route 15 running zero Sunday service into Emerald Creek Mall, there wasn't even a morning bus home until Grandpa Walter and Gwen pulled into the gravel lane at ten-thirty. Counting the quiet dark hours until morning, I couldn't wait to roll back up Grandpa's sturdy wooden ramp and pull my little sister into a hug in our sunny kitchen.
 
 ***
 
-#### 1:15 PM — Protecting Every Straight A at the Kitchen Table
+#### 10:50 AM, Sunday, October 31 — Zero Poker Face and Straight-A Homework
 
-By quarter past one—after I ran upstairs to shower in our hallway bath, changed out of yesterday's wrinkled work polo into a clean navy cotton t-shirt, and downed scrambled eggs and toast while Grandpa settled into his leather recliner in the family room with the Sunday Tidewater newspaper—it was time for my non-negotiable Sunday afternoon job.
+Right at ten-thirty Sunday morning, Grandpa Walter's clean silver-tan four-door sedan crunched smoothly into Pinecrest Court, folded my manual wheelchair into the trunk alongside Gwen's, and brought me back across Chesapeake to our quiet maple-lined street behind Emerald Creek Mall by ten minutes to eleven.
 
-Pulling out the oak kitchen chair directly beside Gwen's elbow, I propped my matte-silver crutches next to hers, slid her assignment planner square in front of me, and uncapped a blue pen.
+Because my autistic wiring came from the factory with zero poker face whatsoever, it never crossed my mind what my expression looked like from the outside—still wearing yesterday's wrinkled royal-blue Blue Tech work polo under my flannel jacket—as I rolled smoothly up the sturdy interior wooden ramp Grandpa had built inside Bay One of our two-car garage through the widened thirty-six-inch mudroom lever door, parked my wheelchair beside Gwen's, and clicked into our sunlit eat-in kitchen on my matte-silver forearm crutches.
 
-On paper, anybody looking at Gwen's report card would have laughed at the idea that she needed her older brother sitting beside her homework stack. Even though the Chesapeake school district had stubbornly held Gwen back a grade in early elementary school over hospital-cast attendance days after a childhood leg surgery—an administrative decision she still despised the district for with every bone in her body—she was already taking upper-level math a year ahead of her class and pulling straight A's across every single period on her freshman schedule at Emerald Creek High: Honors Algebra II and Trigonometry, Honors Biology, World History, and Freshman Honors English. Half the time, once she finished her actual math worksheet, she filled the margins of her green engineering pad with orbital-mechanics equations that already went clean over my head.
+Surrounded by open three-ring binders, green engineering graph paper, and a graphing calculator at the breakfast table, sixteen-year-old Gwen glanced up—and smiled immediately as we propped all four of our crutches against the kitchen doorframe beneath our childhood pencil height marks and shared our automatic greeting hug.
 
-Knowing my little sister's brain, though, meant knowing the exact trap waiting inside classes she resented having to sit through a year older than her classmates: whenever routine busywork felt insultingly slow for her—twenty-five repetitive World History vocabulary definitions or writing out four lines of intermediate algebra steps when she could already see the final sine ratio in her head—she got tempted to skip steps or leave the dull worksheet for Monday morning.
+"Morning, stranger," Gwen said happily, stepping half a pace back to look down at my face—before stopping mid-blink.
 
-And in my rulebook, girlfriend or no girlfriend, nothing in Chesapeake came ahead of making sure that school district never got another excuse to mark Gwen down—making sure her straight A's stayed straight A's.
+Her green-hazel eyes narrowed half a millimeter, taking in my loose shoulders and whatever goofy, unmistakable glow was radiating straight off my cheeks in the morning sun. Right in front of me, Gwen's eyebrows arched high toward her honey-brown curls.
 
-Working hourly cash registers and cable aisles over at Blue Tech was an honest living that suited my routine-loving brain fine, yet I knew down to my bones that Gwen's mind belonged inside university lecture halls and astronomy labs—places where scholarships didn't forgive sloppy homework shortcuts and where the outside world already looked twice at anyone rolling in with a manual wheelchair or forearm crutches before reading their transcript.
+"Whoa," Gwen teased softly, tilting her head down at me with pure sisterly amusement. "Hold everything—look at your face, Nolan Lennox. Somebody had a *really* good movie night."
 
-"Let's see the trig sheet first," I said, running my index finger down numbers one through twenty-four against her textbook page. "Wait—hold up, Gwenny. On fourteen, seventeen, and nineteen you jumped straight from the secant identity to the final fraction without writing the common-denominator line in the middle."
+Heat rushed up my neck so fast the tips of my ears felt like toaster coils. Inside my head, Gwen was my sixteen-year-old kid sister five years behind me, meaning grown-up bedroom details belonged strictly behind a closed door—yet lying outright went completely against how my brain worked, so I stared at the toaster and stuck strictly to verified PG facts about cheese pizza, zero static on channel thirteen, and Tammy keeping spare wrapped toothbrushes under her sink.
 
-Gwen let out a theatrical groan across the tabletop, flopping her chin onto her palm. "Nolan, it's literally just multiplying top and bottom by cosine! Anybody with eyeballs knows how I got there!"
+Gwen didn't pry by a single word. Instead, every trace of playful mischief in my sister's eyes melted into pure warmth.
 
-"Mr. Callahan docks two points per problem if every intermediate substitution isn't written in pencil," I reminded her calmly, sliding the worksheet and her mechanical pencil right back across the wood grain. "Six points turns a hundred into a ninety-four, and two ninety-fours in a grading period puts a ninety-three A-minus in the gradebook if you catch one hard quiz. Write the middle lines out cleanly while I pull your Biology flash cards."
+"I'm really, really happy for you, Nolan," Gwen said sincerely, patting my cheek before settling back into her chair. "You deserve somebody who treats you well."
 
-Rolling her eyes toward the ceiling, Gwen couldn't even hide the fond smile tugging at her mouth as she picked her pencil back up and neatly wrote out all three missing middle steps.
+After washing up in our adapted first-floor bathroom—stepping across the flush tile floor under the warm handheld sprayer beside the stainless grab bars and fold-down teak bench Grandpa had installed for us in the eighties—changing into a clean navy cotton t-shirt, and eating scrambled eggs while Grandpa settled into his leather recliner with the Sunday Tidewater newspaper, I pulled out the oak kitchen chair beside Gwen's elbow at quarter past one for my non-negotiable Sunday afternoon job.
 
-For the next two and a half hours, afternoon sunlight crept slowly across the kitchen island while we worked through every single folder side by side. Once her trig sheet was ironclad, I held up her stack of white index cards one by one—quizzing her aloud on cellular respiration stages, mitosis phases, and sixteenth-century trade routes, setting any card she hesitated two seconds on into a repeat pile until she rattled the whole deck off without a single stumble, and double-checking the back side of her English essay rubric so no hidden prompt got missed.
+Even though the Chesapeake school district had stubbornly held Gwen back a grade in early elementary school over hospital-cast attendance days after childhood leg surgery, she was pulling straight A's across Honors Algebra II and Trigonometry, Honors Biology, World History, and Freshman Honors English at Emerald Creek High—and nothing on Earth came ahead of making sure she wrote out every intermediate trig step for Mr. Callahan and nailed every Biology flash card so nobody at that school ever got an excuse to mark my sister down.
 
-At quarter to four, when the very last World History definition was underlined neat and dry and every binder ring snapped shut inside her backpack for Monday morning, Gwen stretched both long arms high overhead, let them drop down, and leaned her shoulder warmly against mine right there at the kitchen table.
+Yet at quarter to four, once Gwen snapped her backpack shut with straight A's locked down across the board and rolled our kettle onto the burner for hot chocolate, I sat quietly at our wide, sunlit oak table looking through the thirty-six-inch mudroom doorway at our two parked wheelchairs—turning last night's fast, unfamiliar ceiling tiles over and over inside my head.
 
-"Thanks, slave driver," Gwen murmured affectionately, bumping my arm with hers.
+***
 
-"Hey—straight A's across the board," I said proudly, tapping her closed backpack. "Nobody at that school gets an excuse to mark my sister down."
+#### Story Crossroads — The Day After Nolan's First Time: Have Honest Second Thoughts or Keep Dating Tammy? {#crossroads-sunday-morning-after-1999}
 
-Gwen looked sideways at me for a quiet second—noticing how, even on the Sunday after my very first night away from home with a brand-new girlfriend, I hadn't spent the afternoon hovering by the kitchen wall phone or rushing back out the door to Route 15. I was right here at our table where I always was. Smiling softly to herself, my little sister rested her head briefly against the top of my hair before rolling her chair toward the counter to put the kettle on for hot chocolate, both of us completely content in our quiet Sunday routine.
+*After Grandpa Walter and Gwen drive down Route 13 Sunday morning to pick Nolan up—and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework—Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.*
 
-### Part 5: Two Direct-Deposit Stubs, One Wobbly Wooden Ramp, and Moving Off Route 13
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Have Second Thoughts the Day After & End Things Cleanly Tonight**](#crossroads-path-morning-after-second-thoughts) — Realize back on familiar kitchen linoleum that one week moved way too fast and peace at home matters more than bedroom rush—phoning Tammy politely after Sunday supper to step back cleanly and never moving out of Grandpa's house.
+2. [**Stay Together Through November Toward Tammy's Lease Talk**](#crossroads-path-keep-dating-toward-november) — Feel proud and flattered that a soft-spoken woman chose you—continuing to ride the weekday Route 15 cutback down to Pinecrest Court after shifts until Tammy pulls out a yellow legal pad three weeks later.
+
+***
+
+# Story Path: Have Second Thoughts the Day After & End Things Cleanly Tonight {#crossroads-path-morning-after-second-thoughts}
+
+*Realize back on familiar kitchen linoleum that one week moved way too fast and peace at home matters more than bedroom rush—phoning Tammy politely after Sunday supper to step back cleanly and never moving out of Grandpa's house.*
+
+*[← Return to the Story Crossroads](#crossroads-sunday-morning-after-1999)*
+
+# Era 1
+
+## Chapter 1
+
+### Second Thoughts Around Our Kitchen Table, Ending It Cleanly, and Mallory's Corner Chair
+
+**Date:** 1999-10-31 at 16:10 America/New_York
+
+![Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+
+#### 4:10 PM — When the Morning Glow Wears Off
+
+By ten minutes past four—with sixteen-year-old Gwen's trig worksheet and Biology flash cards packed neat inside her backpack and two steaming mugs of hot chocolate resting on our sunlit oak kitchen table—that dizzy, ten-feet-tall Sunday-morning glow from stepping out of Grandpa's sedan had quietly evaporated, leaving honest day-after second thoughts sitting heavy behind my breastbone.
+
+Sitting back inside a house built around calm, unhurried truth—looking through our widened thirty-six-inch mudroom lever doorway at our two parked manual wheelchairs beside Grandpa's dry interior garage ramp—my literal twenty-one-year-old brain finally processed last night without dim amber lamplight or adrenaline clouding the math.
+
+First, Tammy had laughed against my shoulder in the dark and told me flat-out she had tried to bring me back to her trailer and sleep with me thirty-five minutes after meeting me in Aisle Four. Second, I hadn't slept well under those water-stained ceiling tiles at all—lying wide awake in an eighty-degree un-air-conditioned back room listening to eighteen-wheelers gear down on Route 13, stranded two miles south of Military Highway on a Sunday morning where CVTA Route 15 ran zero buses to Emerald Creek Mall until Grandpa Walter and Gwen drove down to rescue me. Most important of all, now that I knew what sex actually was, a quiet, unmistakable truth settled clear as crystal inside my chest: I didn't need a fast-moving sexual relationship down off Robert Hall Boulevard to feel whole. What made me happy was peaceful routine, plain spoken English, and unhurried warmth under a quiet roof.
+
+Across the table, Gwen lowered her cocoa mug and tilted her head at me with immediate sisterly perception.
+
+"Hey," Gwen asked gently. "That big movie-night grin disappeared an hour ago, Nolan. Everything okay?"
+
+"Honestly, Gwenny... I think one week moved way too fast for me," I admitted quietly, tracing the oak wood grain with my thumb. "Tammy's been polite, I just—staring at that trailer ceiling last night, I realized she wanted to jump straight to grown-up bedroom stuff the very day we met, and with zero Sunday buses back here, my whole chest feels tight thinking about doing that every weekend. Is it breaking a rule if you realize the day after your first time that you don't actually want to keep dating somebody?"
+
+Gwen reached straight across the table and covered my hand firmly with hers.
+
+"Never, Nolan," my sixteen-year-old sister said clearly. "Realizing something isn't right for you and saying so honestly right away is the kindest, most grown-up thing on Earth. Don't let anybody talk you into staying somewhere that makes your chest feel tight."
+
+At six-thirty that Sunday evening, standing beside our kitchen wall phone after supper, I dialed Tammy's number and told her the plain, respectful truth without an ounce of blame: thank you for dinner and for being nice to me, yet last night moved much faster than how I'm wired, and I realized today I'm not ready for a relationship and need to step back cleanly.
+
+Tammy's sweet voice went ice-cold in three seconds flat—snapping that I had wasted her Saturday pizza before slamming the receiver down in my ear hard enough to make the bell chime—and hanging up our wall phone felt like taking off a lead vest.
+
+***
+
+#### Spring & Summer 2001 — Unbroken Routine and Mallory Walsh's Ethical Pin
+
+Listening to those Sunday-afternoon second thoughts saved me two full years of eggshells and ninety-minute bus transfers.
+
+Through all of two thousand, I rolled smoothly down Grandpa Walter's permitted driveway-facing porch ramp and four flat blocks to every scheduled shift at the Emerald Creek Blue Tech, protected Gwen's straight-A freshman and sophomore transcripts every Sunday afternoon, and tucked my biweekly direct deposits cleanly into savings. When seventy-eight-year-old Grandpa Walter caught winter pneumonia in January two thousand and one and survived eleven days in cardiac ICU with congestive heart failure—leaving a six-figure home-equity medical loan on our two-story house—having two years of untouched retail savings meant Gwen and I paid every household grocery run, electric bill, and prescription copay without stress while our adapted first-floor roll-in shower and stainless grab bars took gentle care of Grandpa every morning.
+
+Then, in March two thousand and one, corporate promoted twenty-three-year-old Mallory Walsh from Store Four-Twenty up on Independence Boulevard to serve as our new Computers and Software Shift Supervisor.
+
+From week one, Mallory and I struck up a fast, effortless daily friendship at the quiet back-corner Formica breakroom table twelve feet clear of the microwave. Behind her thin silver wire-rimmed glasses, freckled nose, and the blue ballpoint pen tucked behind her copper-auburn ponytail, Mallory spoke my exact literal language—trading joyful lunch-break deep dives on *Quantum OS 2000 Professional*'s ring-protected thirty-two-bit kernel, motherboard bus speeds, and Gwen's orbital-mechanics plots. And when I worked up the courage in May to ask plainly if she ever wanted to grab Friday dinner off the clock, Mallory smiled with unmistakable warmth behind her lenses, tapped her silver Shift Supervisor collar pin, and stated her ethical guardrail in clean English: never dating anyone in the store while her override key-reel signed off on schedules, while promising that quiet corner chair stayed mine every single shift.
+
+With zero riddles, zero temper, and complete peace at home, summer rolled smoothly into early September—right up to a bright, cloudless Tuesday morning on September eleventh.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-sunday-morning-after-1999)*
+
+# Story Path: Stay Together Through November Toward Tammy's Lease Talk {#crossroads-path-keep-dating-toward-november}
+
+*Feel proud and flattered that a soft-spoken woman chose you—continuing to ride the weekday Route 15 cutback down to Pinecrest Court after shifts until Tammy pulls out a yellow legal pad three weeks later.*
+
+*[← Return to the Story Crossroads](#crossroads-sunday-morning-after-1999)*
+
+# Book One: Tidewater and Studio 205
+
+## Chapter 1: Two Names on One Studio Lease
+
+### Part 5: Yellow Legal Pads, Blank Sunday Columns, and House Versus Trailer
+
+**Date:** 1999-11-18 at 18:45 America/New_York
+
+![Crisp late-1990s autumn morning exterior view of Grandpa Walter Lennox's spacious ~2,888-square-foot two-story brick-and-cream-siding Chesapeake Colonial home with its attached two-car garage and silver-tan four-door sedan in the driveway, showcasing how retired Navy machinist Walter removed the old front porch stairs toward the driveway and cut a sturdy, city-permitted gray-painted wooden 1:12 wheelchair ramp on poured concrete piers right under the covered porch roof sloping cleanly down to the concrete driveway apron.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg)
+
+#### 6:45 PM — Two Pages of Lease Math and One Blank Sunday Column
+
+Three Thursdays after Halloween, with a twenty-inch box fan humming low against the rear screen window and empty spaghetti plates stacked beside the sink, Tammy set a fresh yellow legal pad squarely between us on her tiny two-chair Formica dinette table and tapped two columns of handwritten numbers with her ballpoint pen.
+
+"Mr. Pruitt stopped by the mailbox while you were at Blue Tech today, baby," Tammy said in her softest, most reasonable Week-One voice, resting her small warm hand over my wrist across the narrow tabletop. "He wasn't mad at all, just polite—reminding me page two of the Pinecrest Court lot agreement has a strict fourteen-day guest rule. Anybody staying over more than twice a week has to bring two paystubs over to his office trailer on Saturday morning and sign onto the lease as a co-tenant."
+
+Sitting on the narrow dinette chair with my matte-silver Lofstrand forearm crutches propped beside the stove—while my folded manual wheelchair sat wedged upright inside the front door because Tammy's thirty-two-inch rear hallway was too narrow for my wheels to turn—my literal, rule-respecting brain read every line on her yellow legal pad from top to bottom.
+
+Right underneath *14-Day Park Rule*, Tammy had written out the monthly budget: because she lived carefully on SSI, Food Stamps, and Virginia Medicaid—where clocking too many retail payroll hours would push her over the income cliff and cost her medical card—splitting her modest trailer and lot rent fifty-fifty with my biweekly Blue Tech direct deposits kept both of us inside every rule on paper.
+
+Right beside her yellow legal pad, however, lay my own folded paper pocket schedule for CVTA Route 15—the Naval Station Norfolk to Robert Hall Boulevard and Emerald Creek Mall timetable I carried everywhere in my wallet.
+
+Without meaning to be rude for half a second, my pattern-matching mind laid our two homes side by side on the table in plain, unvarnished reality.
+
+Back behind Emerald Creek Mall off Eden Way North sat Grandpa Walter's nearly three-thousand-square-foot, central-air-conditioned two-story house—where, the very summer seventy-seven-year-old Grandpa gained custody of Gwen and me in the eighties, he had pulled an official Chesapeake building permit, torn out the three wooden front porch stairs facing our concrete driveway, and sacrificed the right half of our covered porch to build a rock-solid, zero-flex wooden one-in-twelve wheelchair ramp under the roof on poured concrete piers. Inside Bay One of our two-car garage sat a second dry wooden ramp leading straight through widened thirty-six-inch lever-handle doorways to our kitchen pull-out drawers, our downstairs family-room sofa bed, and a curbless roll-in tile shower lined with stainless-steel grab bars. Getting to my shifts at Store Four-Twenty-One took an eight-minute roll down four flat neighborhood blocks, Gwen sat right across the hall every evening, and Grandpa refused to take a dime of rent so I could save my paychecks.
+
+Out here off Route 13 sat a rusted, landlord-patched twelve-by-forty-six-foot single-wide trailer with zero air-conditioning, faint ghosts of a previous tenant's cigarette smoke in the thin paneling, four steep wooden front steps that Mr. Pruitt promised to bypass by knocking together whatever leftover scrap plywood he had stacked behind the maintenance shed, and ninety minutes of two-bus Military Highway cutback transfers each way just to reach a four-hour shift at Blue Tech.
+
+Worse still, flipping my folded CVTA Route 15 pocket schedule onto its back page put the Sunday problem in black ink right under my thumb: under the *SUNDAY* heading, every single row in Timepoint Column Eleven for *Emerald Creek Mall* sat completely blank. Northbound Sunday buses out of *Robert Hall Boulevard* didn't even start running until twelve-twenty in the afternoon, and every one of them stayed out on eight-lane Military Highway nearly two miles north of our neighborhood—meaning if I moved out here full-time, I couldn't even catch a Sunday morning bus home to check sixteen-year-old Gwen's homework unless seventy-seven-year-old Grandpa Walter drove all the way down Route 13 and back twice every Sunday.
+
+"Tammy," I murmured slowly, resting one finger on that blank Sunday schedule column while looking up into her big, expectant doe-brown eyes, "moving out here means ninety minutes on two buses every workday, Mr. Pruitt doesn't use blueprints for ramps, and Route 15 doesn't run a single bus to Emerald Creek Mall all day Sunday."
+
+Tammy squeezed my fingers gently with both small hands, tilting her round face up with that disarming, soft-spoken smile that made saying no feel like kicking a puppy.
+
+"Mr. Pruitt told me he's building that wooden ramp just for you before ten o'clock Saturday morning at zero extra charge, Nolan," Tammy murmured warmly. "Your grandpa loves driving out here on Sundays, and having our own front-door key together like real grown-ups beats living like a kid in your grandpa's spare room forever, doesn't it? Come sign with me Saturday morning?"
+
+***
+
+#### Story Crossroads — Adapted Two-Story House vs. Un-Cooled Trailer & Blank Sunday Buses: Refuse or Sign? {#crossroads-pinecrest-trailer-downgrade-1999}
+
+*Across her tiny Formica dinette, Tammy asks Nolan to move out of Grandpa Walter's nearly 3,000-square-foot adapted home—with its permitted 1:12 driveway ramp, curbless roll-in bath, and 8-minute roll to Blue Tech—to co-sign onto an un-air-conditioned 12-by-46-foot trailer with 90-minute weekday bus transfers and a completely blank Sunday Emerald Creek Mall schedule on CVTA Route 15.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Turn Down the Massive Trailer Downgrade & Keep Living at Grandpa's**](#crossroads-path-refuse-trailer-downgrade) — Point honestly to Grandpa's adapted ramps, four-block work commute, and Route 15's blank Sunday mall column—causing Tammy's sweet mask to crack two years early over losing half her December rent so you walk away free before Saturday.
+2. [**Agree to Split Lot Rent & Meet Mr. Pruitt on Saturday Morning**](#crossroads-path-sign-pinecrest-lease-mainline) — Convince yourself that helping split Tammy's modest rent inside the park's fourteen-day guest rule is what grown-up boyfriends do—bringing two Blue Tech paystubs to Mr. Pruitt's office beside his scrap-plywood ramp.
+
+***
+
+# Story Path: Turn Down the Massive Trailer Downgrade & Keep Living at Grandpa's {#crossroads-path-refuse-trailer-downgrade}
+
+*Point honestly to Grandpa's adapted ramps, four-block work commute, and Route 15's blank Sunday mall column—causing Tammy's sweet mask to crack two years early over losing half her December rent so you walk away free before Saturday.*
+
+*[← Return to the Story Crossroads](#crossroads-pinecrest-trailer-downgrade-1999)*
+
+# Era 1
+
+## Chapter 1
+
+### Turning Down the Trailer Downgrade, Seeing the Mask Crack Early, and Mallory's Corner Chair
+
+**Date:** 1999-11-18 at 18:52 America/New_York
+
+![Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
+
+#### 6:52 PM — Plain Math Across the Dinette Table and Hearing Her Real Voice Two Years Early
+
+Looking down at Tammy's yellow legal pad beside the completely blank *Emerald Creek Mall* Sunday column on my folded CVTA Route 15 pocket schedule, my literal brain refused to pretend bad engineering was an upgrade just to sound agreeable.
+
+"I can't sign onto your lease Saturday morning, Tammy," I said gently and plainly across the tiny Formica table. "Back at Grandpa Walter's house, Grandpa permitted and built a solid one-in-twelve ramp onto our driveway, widened our downstairs doors to thirty-six inches, put stainless grab bars in a roll-in shower, and I roll four flat blocks to Blue Tech in eight minutes. Moving into a twelve-foot-wide trailer where my wheelchair can't fit down the hallway, riding ninety minutes of cutback transfers every shift, and having zero Sunday bus service back to Emerald Creek Mall for Gwen's homework doesn't make any practical sense. We can still see each other once or twice a week inside the fourteen-day guest rule while I keep living at Grandpa's."
+
+For four weeks, Tammy had spoken to me exclusively in that soft, patient, melodic voice that had made me think she was the gentlest person in Chesapeake.
+
+The split second she realized half of my biweekly Blue Tech direct deposit wasn't landing in Mr. Pruitt's rent box on December first, that soft voice evaporated off the face of the Earth.
+
+Tammy yanked both small hands back off my wrist as if my sleeve had burned her, her round baby face flushing ugly blotchy red as she shoved her yellow legal pad violently across the Formica into my water glass.
+
+"Are you kidding me right now, Nolan?!" Tammy snapped, her voice rising ten decibels inside the thin aluminum walls and making me flinch hard against the back of my chair. "I cook you dinner for a month, put up with your slow bus stories and those clunky metal crutches, and the second I ask you to act like a real grown man instead of hiding behind your grandpa and your freakishly tall teenage sister, I'm not good enough for you?! If you aren't bringing paystubs to Mr. Pruitt's office Saturday morning, don't bother riding the fifteen bus back down here at all—get out!"
+
+For three stunned heartbeats, my overloaded ears rang in the sudden quiet after her shouting.
+
+Then, clearer than any coaxial signal I had ever tested in Aisle Four, one plain realization clicked home: if saying a polite *no* to a terrible lease deal turned Tammy into a screaming stranger in four weeks, moving my bed and dresser under this roof would have trapped me inside a cage.
+
+"Okay, Tammy," I said quietly, reaching smoothly for my matte-silver Lofstrand forearm crutches beside the stove without raising my voice a single inch. "Thank you for showing me that before Saturday. Please don't call Grandpa's house."
+
+Lifting my folded manual wheelchair out onto the top landing myself, setting it down on the gravel beside the four wooden steps, and dialing Grandpa Walter from the corner payphone out on Robert Hall Boulevard ten minutes later felt like stepping out of a smoke-filled room into crisp November pine air. When Grandpa Walter and sixteen-year-old Gwen pulled up in the silver-tan sedan fifteen minutes later and heard Tammy had screamed at me for refusing to give up our adapted house and Sunday homework routine, Grandpa's jaw set in quiet relief while Gwen hugged me fierce and proud across the seatback—both of us mighty glad my name had never touched Mr. Pruitt's carbon paper.
+
+***
+
+#### Spring & Summer 2001 — Unbroken Routine and Mallory Walsh's Ethical Pin
+
+Dodging that November lease addendum kept every single piece of my Chesapeake life whole, debt-free, and calm.
+
+All through two thousand, I rolled smoothly down Grandpa Walter's sturdy driveway-facing porch ramp and four flat blocks to every scheduled shift at Store Four-Twenty-One, drilled Gwen on every sophomore Honors worksheet around our sunlit oak kitchen table on Sundays, and banked nearly two solid years of untouched Blue Tech paychecks. When seventy-eight-year-old Grandpa Walter caught winter pneumonia in January two thousand and one and survived eleven days in cardiac ICU with congestive heart failure—forcing him to sign a six-figure home-equity medical loan on our two-story house—having my full retail savings intact paid every household grocery run, utility bill, and prescription copay without stress while our adapted first-floor roll-in shower and stainless grab bars cared for Grandpa every morning.
+
+Then, in March two thousand and one, corporate promoted twenty-three-year-old Mallory Walsh over from Store Four-Twenty up on Independence Boulevard in Virginia Beach as our new Computers and Software Shift Supervisor.
+
+With zero trailer-park shouting matches draining my battery, Mallory and I struck up an immediate, joyful daily friendship at the quiet back-corner Formica breakroom table twelve feet clear of the microwave. Behind her thin silver wire-rimmed glasses, freckled nose, and the blue ballpoint pen tucked behind her copper-auburn ponytail, Mallory spoke my exact literal language—trading thirty-minute lunch deep dives on *Quantum OS 2000 Professional*'s protected thirty-two-bit memory spaces, CVTA bus headways, and Gwen's twin-moon orbital simulations. When I worked up the nerve in May to ask plainly whether she might ever want to go out for Friday supper off the clock, Mallory smiled warmly with faint pink across her freckles, tapped the small silver Shift Supervisor pin on her collar, and stated her ethical guardrail in crystal-clear English: never dating anyone in the store while her key-reel signed off on schedules and overrides, while promising that quiet corner chair stayed mine every single shift.
+
+With zero riddles, zero yelling, and complete peace under Grandpa Walter's roof, summer carried us smoothly into early September—right up until a cloudless Tuesday morning on September eleventh.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-pinecrest-trailer-downgrade-1999)*
+
+# Story Path: Agree to Split Lot Rent & Meet Mr. Pruitt on Saturday Morning {#crossroads-path-sign-pinecrest-lease-mainline}
+
+*Convince yourself that helping split Tammy's modest rent inside the park's fourteen-day guest rule is what grown-up boyfriends do—bringing two Blue Tech paystubs to Mr. Pruitt's office beside his scrap-plywood ramp.*
+
+*[← Return to the Story Crossroads](#crossroads-pinecrest-trailer-downgrade-1999)*
+
+# Book One: Tidewater and Studio 205
+
+## Chapter 1: Two Names on One Studio Lease
+
+### Part 6: Two Direct-Deposit Stubs, One Wobbly Wooden Ramp, and Moving Off Route 13
 
 **Date:** 1999-11-20 at 10:15 America/New_York
 
@@ -376,11 +680,7 @@ Burnt black coffee steamed out of a chipped ceramic mug beside a dented metal ca
 
 Inside the cramped wood-paneled office trailer near the front gate off Route 13, an electric baseboard heater ticked dry and hot against the scuffed linoleum while a ring of labeled brass master keys jangled from a pegboard behind his desk. Standing right beside my manual wheelchair in her chunky white platform sneakers, flared jeans, and pastel baby-blue fleece cardigan, Tammy rested one warm hand lightly on my shoulder—giving me an encouraging squeeze every time Mr. Pruitt's ballpoint pen hovered over another line of my gross year-to-date earnings.
 
-Over the three weeks since Halloween weekend, everything between Tammy and me had settled into a steady, comforting rhythm that made twenty-one feel like real adulthood. Whenever I wrapped up an afternoon cash-register shift at Blue Tech or finished my Sunday homework check at Grandpa Walter's kitchen table with Gwen, I had ridden the CVTA Route 15 cutback transfer down here to eat supper at Tammy's little two-chair dinette and watch broadcast movies on channel thirteen. Then, earlier this week, Tammy had sat down across from me with a yellow legal pad and walked my literal, rule-following brain through two plain pieces of math.
-
-First, Pinecrest Court enforced a strict fourteen-day guest rule printed right on page two of every lot agreement: any adult staying overnight more than twice a week had to pass an income check and sign onto the lease as an approved occupant, or risk getting the tenant written up. Second, Tammy lived carefully on her monthly SSI check, Food Stamps, and Virginia Medicaid, and working regular retail payroll hours risked knocking her over the income cliff and costing her medical coverage—whereas splitting her modest trailer and lot rent straight down the middle with my steady Blue Tech direct deposits meant both of us came out ahead without breaking a single rule.
-
-To my twenty-one-year-old mind, following the printed park rulebook while helping out a girlfriend who treated me gently made total, airtight sense.
+Saying yes across Tammy's tiny Formica dinette on Thursday evening had brought the two of us straight to Mr. Pruitt's office door forty hours later. Splitting Tammy's modest trailer and lot rent straight down the middle with my biweekly Blue Tech direct deposits satisfied the park's printed fourteen-day guest rule while keeping Tammy safely below her Virginia Medicaid income cliff—and even knowing weekday commutes would jump to ninety minutes and Sundays had zero Route 15 service into Emerald Creek Mall, my twenty-one-year-old mind figured helping out a girlfriend who treated me gently was what grown-up partners did.
 
 "Retail electronics up by Emerald Creek Mall, huh?" Mr. Pruitt muttered, tapping the top paystub against my laminated Virginia identification card before sliding both back across the counter. "Steady hours. Beats chasing folks down on the fifth of the month."
 
@@ -414,7 +714,7 @@ Grandpa Walter reached out two calloused fingers and nudged the nearest upright 
 
 Stepping forward, Grandpa planted one heavy leather work boot dead center on the unpainted plywood span and pressed half his weight down. Beneath his sole, the thin half-inch plywood bowed visibly inward with a hollow, echoing *creak-pop*, while a dry trickle of crushed limestone shifted underneath the middle cinder block.
 
-Grandpa Walter let out a long, low whistle through his teeth, squinting down the crooked lumber line with the practiced eye of a man who kept every wrench in his two-car garage sorted to the sixteenth of an inch.
+Grandpa Walter let out a long, low whistle through his teeth, squinting down the crooked lumber line with the practiced eye of a retired Navy machinist who had pulled an official Chesapeake building permit, poured solid concrete piers, and sacrificed half his own front porch fifteen years ago so Gwen and I had a zero-flex ramp onto our driveway.
 
 "Good Lord Almighty," Grandpa murmured dryly, careful to keep his voice pleasant with Tammy standing right beside my chair. "If a Chesapeake city building inspector ever turned down this lane with a clipboard, he'd run clean out of red ink before noon."
 
@@ -460,7 +760,7 @@ My little sister didn't hesitate half a heartbeat. Balancing one hand on the sed
 
 "Don't you dare forget tomorrow afternoon, big brother," Gwen murmured warmly into my hair, squeezing me once more before letting go just enough to look down into my eyes. "Mr. Callahan assigned twenty-eight inverse-trig identities over Thanksgiving week, and if nobody sits at the kitchen table making me write out every middle step, my brain's gonna rebel."
 
-"Every Sunday right after lunch, Gwenny," I promised immediately, patting her burgundy sleeve with total certainty. "Route 15 cutback gets me to Old Emerald Creek Road by ten-forty-five. Straight A's stay straight A's."
+"Every Sunday morning, Gwenny," I promised immediately, patting her burgundy sleeve with total certainty. "Since Route 15 doesn't run to Emerald Creek Mall on Sundays, I'll be waiting right at the bottom of the ramp at ten-thirty when you and Grandpa swing down to get me. Straight A's stay straight A's."
 
 Grandpa Walter stepped around the trunk, clapped one broad, steady hand onto my shoulder, and tucked a crisp folded twenty-dollar bill straight into my flannel shirt pocket before I could protest.
 
@@ -474,7 +774,7 @@ Watching Grandpa's red taillights blink once at the gate and disappear behind th
 
 Then Tammy slipped her warm small fingers around my wrist, leaned her cheek briefly against my upper arm with a quiet sigh, and tugged gently toward the four steps and the wobbly unpainted wooden ramp waiting beside them. At twenty-one, with a brass key of my own in my pocket and someone gentle smiling up at me in the cool November dusk, two buses each way and a ramp that *sort of* worked felt like the luckiest bargain in Chesapeake.
 
-### Part 6: Two-Digit Clocks, Floppy-Disk Backups, and Turning Everything Off Before Midnight
+### Part 7: Two-Digit Clocks, Floppy-Disk Backups, and Turning Everything Off Before Midnight
 
 **Date:** 1999-12-31 at 23:35 America/New_York
 
@@ -514,7 +814,7 @@ Through the receiver I heard my little sister let out a fond, dramatic sigh—fo
 
 "Shutting down right now, Chief Engineer," Gwen murmured affectionately. "Wait—did you turn your own tower off back in Tammy's bedroom?"
 
-"Shut it down and unplugged the surge strip at eleven-fifteen," I reported proudly. "Happy New Year, Gwenny. Tell Grandpa I'll be home by quarter to eleven Sunday morning to check your biology packet."
+"Shut it down and unplugged the surge strip at eleven-fifteen," I reported proudly. "Happy New Year, Gwenny. Tell Grandpa I'll have my wheelchair ready on the ramp at ten-thirty Sunday morning when you two swing down to pick me up for your biology packet."
 
 "Happy New Year, big brother. Give Tammy a hug for us."
 
@@ -528,7 +828,7 @@ Tucking both socked feet underneath her cushion, Tammy handed me my warm cocoa m
 
 Ten, nine, eight ticked down across the nineteen-inch glass; confetti burst white across Times Square; Tammy tilted her chin up with a bright, gentle smile to kiss my cheek; and out past our frosted living-room window and nine-dollar rabbit ears, the amber sodium streetlight out by the Pinecrest Court gate kept right on shining into the year two thousand without flickering once. At twenty-one years old, holding a warm mug beside someone sweet with my family safe across town and every floppy backup verified, I figured grown-up life didn't get much steadier than this.
 
-### Part 7: Unspoken Rules, Four Nights Back Upstairs, and Clean Work Polos
+### Part 8: Unspoken Rules, Four Nights Back Upstairs, and Clean Work Polos
 
 **Date:** 2000-09-23 at 13:20 America/New_York
 
@@ -598,7 +898,7 @@ Even sixteen-year-old Gwen, when Grandpa passed her the phone for ten seconds, k
 
 Folding my empty canvas gym bag flat and sliding it back onto the bottom shelf of my oak dresser down the narrow hallway, every muscle in my shoulders finally unclenched. In my literal rulebook, one fight in ten whole months was practically a ninety-nine-percent reliability rating—and now that I knew *I'm fine* secretly meant *come straight home*, I figured all I had to do was try a little harder and everything would stay wonderful forever.
 
-### Part 8: Protected Memory, Store Four-Twenty, and Someone Safe in the Breakroom
+### Part 9: Protected Memory, Store Four-Twenty, and Someone Safe in the Breakroom
 
 **Date:** 2001-05-15 at 12:30 America/New_York
 
@@ -680,7 +980,7 @@ My throat went unexpectedly warm as I picked up the compatibility sheet.
 
 Even after moving back into Tammy's trailer for June and July, Tammy's old trick had permanently lost half its power—because five days a week at that quiet corner breakroom table, alongside Sunday afternoons at Grandpa Walter's kitchen table with Gwen, my brain now had hard, undeniable proof of what real kindness actually sounded like. The next time Tammy's temper turned ugly, there wasn't going to be a third trip back.
 
-### Part 9: Route 13, Forty-Eight Hours' Notice, and the Locker Alcove on Monticello
+### Part 10: Route 13, Forty-Eight Hours' Notice, and the Locker Alcove on Monticello
 
 **Date:** 2001-08-21 at 08:30 America/New_York
 
@@ -918,17 +1218,17 @@ Seconds later the storm door clicked open, and seventeen-year-old Gwen stepped o
 
 "Why on earth is a cab pulling into our driveway?" Grandpa Walter wondered aloud, right before Denise popped her trunk and I climbed out the back door onto my silver forearm crutches. Gwen gasped loud enough to carry down the lawn. "Wait—is that Nolan?! *Nolan!* What happened—are you okay?!"
 
-"Nolan, son, what happened?!" Grandpa called out in sudden alarm, holding the porch railing to hurry carefully down all three wooden steps as he spotted my blotchy, tear-stained face and my olive duffel bag coming out of Denise's trunk. "Are you hurt?!"
+"Nolan, son, what happened?!" Grandpa called out in sudden alarm, holding the wooden handrail to hurry steadily down our covered porch ramp onto the driveway as he spotted my blotchy, tear-stained face and my olive duffel bag coming out of Denise's trunk. "Are you hurt?!"
 
-"I'm okay, Grandpa—I'm okay, Gwenny!" I answered quickly, my chest loosening for the first time all morning as Denise unfolded my manual wheelchair smoothly at the bottom of the walk. "Tammy bought walk-up bus tickets to Seattle and started yelling at me at Gate Four when they didn't have a wheelchair lift, so I refused to get on, broke up with her for good inside the station, and Miss Carter brought me straight home after Tammy smacked me and got on the bus by herself."
+"I'm okay, Grandpa—I'm okay, Gwenny!" I answered quickly, my chest loosening for the first time all morning as Denise unfolded my manual wheelchair smoothly at the bottom of the porch ramp. "Tammy bought walk-up bus tickets to Seattle and started yelling at me at Gate Four when they didn't have a wheelchair lift, so I refused to get on, broke up with her for good inside the station, and Miss Carter brought me straight home after Tammy smacked me and got on the bus by herself."
 
 Grandpa Walter's eyes flashed Navy steel for half a second at Tammy's name, then filled with deep emotion as he reached straight into his pocket for his leather wallet and tried desperately to press a folded twenty and ten into Denise's hand.
 
-"Ma'am, please—let me pay your fare and your gas back to Norfolk," Grandpa insisted earnestly, trying twice to fold the bills into her palm. "Bringing my boy safe to my front steps is worth twice whatever that meter would have read—please take it!"
+"Ma'am, please—let me pay your fare and your gas back to Norfolk," Grandpa insisted earnestly, trying twice to fold the bills into her palm. "Bringing my boy safe to my front ramp is worth twice whatever that meter would have read—please take it!"
 
 "Keep your money right in your pocket, sir—that meter stayed off the whole way from Monticello Avenue," Denise smiled warmly, folding Grandpa's fingers gently back over his bills and shaking his hand with both of hers. "Nolan told me his sister's turning eighteen in October. Put that toward your granddaughter's birthday instead—you raised a mighty good grandson, and I'm glad I was standing by the coffee pot today."
 
-The second Denise's yellow cab backed smoothly down the street with a wave, Gwen propped both charcoal crutches beside my silver pair against the wooden porch railing and pulled me straight into our tight, aching greeting hug—my chin tucking beneath my six-foot-one sister's collarbone while happy tears spilled down her cheeks onto my hair.
+The second Denise's yellow cab backed smoothly down the street with a wave, I rolled straight up Grandpa's sturdy wooden porch ramp onto the level landing, propped my silver crutches beside Gwen's charcoal pair, and pulled my sister straight into our tight, aching greeting hug—my chin tucking beneath my six-foot-one sister's collarbone while happy tears spilled down her cheeks onto my hair.
 
 "You turned around at the door—you didn't get on!" Gwen gasped, squeezing my shoulders with all her strength. "Oh, Nolan, thank God you're home!"
 
@@ -938,7 +1238,7 @@ With a Chesapeake sheriff's deputy standing civil standby outside Pinecrest Cour
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-norfolk-bay-four-boarding-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-norfolk-bay-four-boarding-2001)*
 
 # Story Path: Tammy Keeps Her Sweet Week-One Voice — Let Them Load Your Chair & Board {#crossroads-path-seattle-pathfinder-exodus}
 
@@ -1065,7 +1365,7 @@ Swiping my thirty-day CVTA pass without spending a cent beyond my quarter phone 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-hampton-transit-center-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-hampton-transit-center-2001)*
 
 # Story Path: Believe Tammy's Richmond Promise & Stay on the Coach {#crossroads-path-continue-past-hampton}
 
@@ -1160,7 +1460,7 @@ Stringing the Peninsula spine smoothly together from memory—Route 116 south do
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-newport-news-ft-eustis-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-newport-news-ft-eustis-2001)*
 
 # Story Path: Stay in Row Seven Until Tammy Returns & Roll Toward Williamsburg {#crossroads-path-continue-past-newport-news}
 
@@ -1247,7 +1547,7 @@ Swiping my CVTA thirty-day pass with a reassuring beep as the operator logged *"
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-williamsburg-station-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-williamsburg-station-2001)*
 
 # Story Path: Leave Tidewater Transit Behind & Continue Up I-64 to Richmond {#crossroads-path-continue-past-williamsburg}
 
@@ -1336,11 +1636,11 @@ Rolling straight over to the chrome wall payphone Tammy had just tried to block,
 
 "Nolan?!" seventeen-year-old Gwen's voice lit up on the very first ring—turning to fierce, protective steel five seconds later when I told her Tammy had tricked me up to the Richmond bus terminal and ridden west without me. "Lock your brakes right inside that waiting room where the supervisor can see you, big brother! Grandpa's already grabbing his Navy cap and his car keys—we're heading straight up Interstate Sixty-Four right now!"
 
-Ninety-five minutes later, seventy-nine-year-old Grandpa Walter pulled his silver-tan four-door sedan smoothly up to the Richmond passenger pickup curb with Gwen already throwing the rear door open on her charcoal forearm crutches to pull me into our tight, overdue greeting hug right on the sidewalk. Rolling back down Interstate 64 into Chesapeake before dinner—with Danny from Blue Tech's warehouse helping clear my furniture out of Pinecrest Court under sheriff civil standby the very next morning, my ninety-day written non-renewal notice filed at Mr. Pruitt's office, and my four-to-eight Wednesday Computers shift clocked in five minutes early—Tammy vanished west out of our lives without costing me a single shift at Store Four-Twenty-One.
+Ninety-five minutes later, seventy-nine-year-old Grandpa Walter pulled his silver-tan four-door sedan smoothly up to the Richmond passenger pickup curb with Gwen already throwing the rear door open on her charcoal forearm crutches to pull me into our tight, overdue greeting hug right on the sidewalk while Grandpa folded my manual wheelchair into his spacious trunk right beside Gwen's. Rolling back down Interstate 64 into Chesapeake before dinner—with Danny from Blue Tech's warehouse helping clear my furniture out of Pinecrest Court under sheriff civil standby the very next morning, my ninety-day written non-renewal notice filed at Mr. Pruitt's office, and my four-to-eight Wednesday Computers shift clocked in five minutes early—Tammy vanished west out of our lives without costing me a single shift at Store Four-Twenty-One.
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-richmond-terminal-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-richmond-terminal-2001)*
 
 # Story Path: Freeze at Tammy's Baggage Threat & Board Gate Two West {#crossroads-path-continue-past-richmond}
 
@@ -1429,7 +1729,7 @@ Rolling off into Monticello Avenue in Downtown Norfolk at twelve minutes past on
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-roanoke-blue-ridge-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-roanoke-blue-ridge-2001)*
 
 # Story Path: Stay Silent Beside Tammy & Roll Down Dark Interstate 81 {#crossroads-path-continue-past-roanoke}
 
@@ -1514,7 +1814,7 @@ Inside the warm brick Bristol office, the kind night clerk brewed a fresh pot of
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-bristol-state-line-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-bristol-state-line-2001)*
 
 # Story Path: Stay in Row Seven as the Coach Crosses Into Tennessee {#crossroads-path-continue-past-bristol}
 
@@ -1633,7 +1933,7 @@ Sitting down onto my own wheelchair seat on dry concourse terrazzo felt like bre
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-nashville-terminal-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-nashville-terminal-2001)*
 
 # Story Path: Climb Back Onto Gate Five & Watch the Norfolk Bus Pull Away {#crossroads-path-continue-past-nashville}
 
@@ -1744,7 +2044,7 @@ Using Grandpa Walter's Tidewater Maritime Credit Union card for a clean airport 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-st-louis-airport-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-st-louis-airport-2001)*
 
 # Story Path: Let Tammy Wave Off Help & Merge Back Onto I-70 West {#crossroads-path-continue-past-st-louis}
 
@@ -1837,7 +2137,7 @@ Hearing a Kansas state trooper confirm over the receiver that I had just gotten 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-colby-kansas-plaza-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-colby-kansas-plaza-2001)*
 
 # Story Path: Obey Tammy's Snap & Climb Back Aboard Toward Colorado {#crossroads-path-continue-past-colby}
 
@@ -1918,7 +2218,7 @@ Ten minutes later, after reaching Grandpa Walter and Gwen off Eden Way North, Gr
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p011) • [← Return to the Story Crossroads](#crossroads-denver-terminal-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p012) • [← Return to the Story Crossroads](#crossroads-denver-terminal-2001)*
 
 # Story Path: Bite Your Tongue & Board Gate Eight Up US-287 Toward Laramie {#crossroads-path-continue-past-denver}
 
@@ -2146,9 +2446,9 @@ All the warmth drained straight out of my fingers. Across the kitchen, seventy-n
 
 "I know—in twenty-two straight months on our rotation he's clocked in five minutes early every single shift," Mallory answered immediately. "Last night at eight-oh-five when the breakroom timeclock printed *NCNS #1* beside his name, I dialed his Pinecrest Court trailer landline twice and got twelve rings with no answer. Corporate HR rules told my manager Ray Halstead and me we weren't allowed to bother an employee's family until Friday evening's third missed shift in case it was just girlfriend drama, so I stood by my car after closing last night hating that rule. Stay right by your front door, Gwen—Ray Halstead's stepping onto my counter right now, and I'm driving down Eden Way North to your house in three minutes."
 
-Four minutes later, a clean silver four-door compact pulled up behind Grandpa Walter's sedan. Unclipping her royal-blue store lanyard before climbing our three wooden porch steps, twenty-three-year-old Mallory Walsh—five-foot-five with a copper-auburn ponytail, thin silver wire-rimmed glasses, freckles, and a blue ballpoint pen tucked neatly behind her right ear—didn't waste ten seconds on corporate small talk.
+Four minutes later, a clean silver four-door compact pulled up behind Grandpa Walter's sedan. Unclipping her royal-blue store lanyard before walking briskly up our covered front-porch ramp from the driveway, twenty-three-year-old Mallory Walsh—five-foot-five with a copper-auburn ponytail, thin silver wire-rimmed glasses, freckles, and a blue ballpoint pen tucked neatly behind her right ear—didn't waste ten seconds on corporate small talk.
 
-By quarter to ten, with Grandpa Walter holding down our kitchen landline in case Nolan found a payphone, I rode in the passenger seat of Mallory's silver compact out to the rutted gravel lanes of Pinecrest Court off Route 13.
+By quarter to ten, with Grandpa Walter holding down our kitchen landline in case Nolan found a payphone and my folded manual wheelchair tucked into Mallory's trunk alongside my charcoal crutches, I rode in the passenger seat of Mallory's silver compact out to the rutted gravel lanes of Pinecrest Court off Route 13.
 
 Tammy's rusty single-wide sat padlocked behind Mr. Pruitt's wobbly cinder-block plywood ramp, curtains drawn tight. Next door, however, an older retired shipyard pipefitter watering tomato pots in flip-flops took one look at my charcoal forearm crutches through the open car window and spilled the whole story before Mallory finished her first question.
 
@@ -2174,7 +2474,7 @@ Grandpa Walter's seventy-nine-year-old heart couldn't survive six cross-country 
 
 Grandpa Walter reached into his pocket for his leather wallet and slid his blue-and-gold Tidewater Maritime Credit Union Visa card squarely between Mallory's notebook and mine.
 
-"Book two seats into Pasco on Meridian Airlines for Friday afternoon—plus a rental car, a clean ground-floor hotel room for Saturday night so that boy can sleep flat off his back before flying, and three return seats coming home Sunday with wheelchair bulkhead assistance for Nolan," Grandpa ordered quietly, his gray Navy eyes flint-steady despite the thin tremor in his knuckles. "I'll sign a notarized guardian travel letter at the credit union branch before noon so Gwen clears every gate with her high-school ID, and I'm holding down this house until you two bring my grandson through that front door."
+"Book two seats into Pasco on Meridian Airlines for Friday afternoon—plus a full-size rental sedan with trunk space for two wheelchairs, a clean ground-floor hotel room for Saturday night so that boy can sleep flat off his back before flying, and three return seats coming home Sunday with gate-checked wheelchair bulkhead assistance for both Gwen and Nolan," Grandpa ordered quietly, his gray Navy eyes flint-steady despite the thin tremor in his knuckles. "I'll sign a notarized guardian travel letter at the credit union branch before noon so Gwen clears every gate with her high-school ID, and I'm holding down this house until you two bring my grandson up that front ramp."
 
 Only one gut-punch hit us before Mallory and I drove to Norfolk International Airport on Friday afternoon.
 
@@ -2186,7 +2486,7 @@ At quarter past three on Friday—forty-five minutes after Nolan's two-thirty Fr
 
 **Date:** 2001-08-25 at 07:42 America/Los_Angeles
 
-![Inside the sunlit concourse of the Pasco Intermodal Terminal on Saturday morning, August 25, 2001, tall seventeen-year-old sister Gwen Lennox (6-foot-1, burgundy hoodie) wraps both arms fiercely around her twenty-three-year-old brother Nolan Lennox (5-foot-7, olive jacket over navy tee) as Nolan tucks his forehead beneath her collarbone in their overdue sibling greeting embrace FIRST, while Mallory Walsh watches warmly beside Nolan's rescued manual wheelchair holding Ray Halstead's folded reference letter and all four matte-silver and matte-charcoal single-tube Lofstrand forearm crutches lean neatly against the wooden bench arm.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_gwen_first_greeting_hug.jpg)
+![Inside the sunlit concourse of the Pasco Intermodal Terminal on Saturday morning, August 25, 2001, tall seventeen-year-old sister Gwen Lennox (6-foot-1, burgundy hoodie) steps from her parked manual wheelchair to wrap both arms fiercely around her twenty-three-year-old brother Nolan Lennox (5-foot-7, olive jacket over navy tee) as Nolan tucks his forehead beneath her collarbone in their overdue sibling greeting embrace FIRST, while Mallory Walsh watches warmly beside Nolan's rescued manual wheelchair and olive duffel holding Ray Halstead's folded reference letter and all four matte-silver and matte-charcoal single-tube Lofstrand forearm crutches lean neatly against the oak bench.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_gwen_first_greeting_hug.jpg)
 
 #### 7:42 AM — Five Minutes Before the Restroom Door
 
@@ -2208,11 +2508,11 @@ Thirty feet behind us, the heavy automatic glass entrance doors from the curbsid
 
 Every nerve left in my body jolted wide awake.
 
-Clicking swiftly across the terrazzo on two tall matte-charcoal Lofstrand forearm crutches—six-foot-one in a wrinkled travel hoodie and jeans, flanked shoulder-to-shoulder by a five-foot-five young woman with a copper-auburn ponytail, thin silver wire-rimmed glasses, and a forest-green zip cardigan—was my seventeen-year-old sister Gwen, with Mallory Walsh striding right beside her and a uniformed Pasco transit security officer three paces off their heels.
+Rolling swiftly across the terrazzo in her black manual wheelchair—six-foot-one in a wrinkled burgundy travel hoodie and jeans with her two tall matte-charcoal Lofstrand forearm crutches stowed upright behind her backrest, flanked shoulder-to-shoulder by a five-foot-five young woman with a copper-auburn ponytail, thin silver wire-rimmed glasses, and a forest-green zip cardigan—was my seventeen-year-old sister Gwen, with Mallory Walsh striding right beside her wheel and a uniformed Pasco transit security officer three paces off their heels.
 
 Tammy froze dead in her chunky platform sneakers outside the restroom hallway, her jaw dropping open as if two ghosts had materialized out of the Washington sagebrush. "What the—how the hell did *you* get out here?!"
 
-"Airplane, Tammy—invented in nineteen-oh-three, and it comes with wheelchair assistance," Gwen snapped coldly, planting herself like a six-foot-one lighthouse squarely between Tammy and my crutches while the transit security officer stepped up with one hand resting calmly on his radio mic.
+"Airplane, Tammy—invented in nineteen-oh-three, and Meridian gate-checks wheelchairs to the jetbridge door," Gwen snapped coldly, locking her brakes squarely between Tammy and my crutches before unstrapping her charcoal crutches to rise to her full six-foot-one height like a lighthouse while the transit security officer stepped up with one hand resting calmly on his radio mic.
 
 "Everything alright here, folks?" the officer asked, looking straight from my pale, shaking face to Tammy's hand dropping fast off my sleeve. "These two ladies just showed ticketed ID at the desk looking for Mr. Nolan Lennox—he's free to walk right out that front door with his family."
 
@@ -2246,7 +2546,7 @@ Gwen pulled me immediately against her right shoulder while right on my left, wi
 
 "I'm fired—nobody's ever going to hire me now," I choked out in sheer terror against Gwen's sleeve, my whole ribcage shaking as ninety hours without sleep collided with losing the one steady paycheck I had counted on. "Every job application asks why you got fired!"
 
-![On a sunlit wooden concourse bench inside the Pasco Intermodal Terminal in Washington on Saturday morning, August 25, 2001, exhausted twenty-three-year-old Nolan Lennox cries openly in heartbreak over losing his Blue Tech job and relief at being rescued as tall seventeen-year-old sister Gwen Lennox wraps both arms protectively around him from his right and Mallory Walsh holds him warmly from his left with Ray Halstead's folded reference letter in hand, beside Nolan's rescued manual wheelchair and all four single-tube matte-silver and matte-charcoal Lofstrand forearm crutches]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p002_four_safe_arms_pasco_bench.jpg#fullwidth)
+![On a sunlit oak concourse bench inside the Pasco Intermodal Terminal in Washington on Saturday morning, August 25, 2001, exhausted twenty-three-year-old Nolan Lennox cries openly in heartbreak over losing his Blue Tech job and relief at being rescued as tall seventeen-year-old sister Gwen Lennox wraps both arms protectively around him from one side and Mallory Walsh holds him warmly from the other with Ray Halstead's folded reference letter in hand, flanked by both Gwen's and Nolan's black manual wheelchairs and all four single-tube matte-silver and matte-charcoal Lofstrand forearm crutches]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p002_four_safe_arms_pasco_bench.jpg#fullwidth)
 
 "Hey—breathe with me for ten seconds, Nolan, because somebody back in Chesapeake made me promise to call him the minute we had you safe," Mallory said gently beside my left ear. Placing a folded letter on crisp Blue Tech letterhead and a white business card into my palm, she reached into her canvas tote, flipped open her small silver cell phone, and pressed speed-dial.
 
@@ -2280,9 +2580,9 @@ Mallory's breath caught in the warmest, brightest smile I had ever seen behind h
 
 "More than anything, Nolan," she whispered, opening both arms wide.
 
-Turning squarely toward her on the wooden bench while Gwen happily eased her arm back to give us room, I wrapped both of my arms all the way around Mallory Walsh's waist and shoulders, and Mallory locked both of her arms tightly around my neck—burying her face against my olive jacket shoulder as I held her close against my chest in a long, deep, massively earned hug that felt five months and three thousand miles in the making. Right beside my shoulder on the bench, seventeen-year-old Gwen leaned back against her hands beaming from ear to ear with unmistakable, wholehearted sisterly approval.
+Turning squarely toward her on the wooden bench after Gwen happily transferred back into her own black manual wheelchair on the right—stowing her charcoal crutches upright behind her backrest to give us room—I wrapped both of my arms all the way around Mallory Walsh's waist and shoulders, and Mallory locked both of her arms tightly around my neck, burying her face against my olive jacket shoulder as I held her close against my chest in a long, deep, massively earned hug that felt five months and three thousand miles in the making. Right beside the bench in her wheelchair, seventeen-year-old Gwen beamed from ear to ear with unmistakable, wholehearted sisterly approval.
 
-![On the sunlit wooden concourse bench of the Pasco Intermodal Terminal beside Nolan's rescued manual wheelchair and olive duffel bag, twenty-three-year-old Nolan Lennox and Mallory Walsh share a deeply emotional, massively earned two-armed hug while tall seventeen-year-old sister Gwen Lennox sits right beside them beaming with proud, wholehearted sisterly approval, with Nolan's shorter matte-silver and Gwen's taller matte-charcoal single-tube Lofstrand forearm crutches leaning neatly against the bench arm]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_mallory_earned_hug_gwen_approving.jpg#fullwidth)
+![On the sunlit oak concourse bench of the Pasco Intermodal Terminal flanked by Nolan's rescued manual wheelchair with his olive duffel on the left, twenty-three-year-old Nolan Lennox and Mallory Walsh share a deeply emotional, massively earned two-armed hug beside Nolan's two matte-silver single-tube Lofstrand forearm crutches leaning against the bench, while tall seventeen-year-old sister Gwen Lennox sits happily in her own black manual wheelchair on the right beaming with proud, wholehearted sisterly approval]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_mallory_earned_hug_gwen_approving.jpg#fullwidth)
 
 "Come on, you two," Gwen smiled warmly when Mallory and I finally eased half an inch apart with Mallory's fingers still laced tight through mine. "Mallory's got a rental car parked right outside the curb, an urgent-care clinic down the road to bandage your hip, and a quiet hotel room booked for tonight so you can get a real night's sleep before we fly you home tomorrow."
 
@@ -2290,13 +2590,13 @@ Turning squarely toward her on the wooden bench while Gwen happily eased her arm
 
 **Date:** 2001-08-25 at 20:15 America/Los_Angeles
 
-![Inside a warm, dimly lit ground-floor accessible hotel room near Pasco Regional Airport on Saturday night, August 25, 2001, twenty-three-year-old Nolan Lennox lies fast asleep soundly and peacefully in the middle of the wide king-sized bed under a crisp white quilt while seventeen-year-old sister Gwen Lennox cuddles warmly along one side and twenty-three-year-old Mallory Walsh (with her thin silver wire-rimmed glasses folded neatly on the nightstand) sleeps peacefully along his other side, flanked by Nolan's parked manual wheelchair and all four shorter matte-silver and taller matte-charcoal single-tube Lofstrand forearm crutches.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg)
+![Inside a warm, dimly lit ground-floor accessible hotel room near Pasco Regional Airport on Saturday night, August 25, 2001, twenty-three-year-old Nolan Lennox lies fast asleep soundly and peacefully in the middle of the wide king-sized bed under a crisp white quilt while seventeen-year-old sister Gwen Lennox cuddles warmly along one side and twenty-three-year-old Mallory Walsh (with her thin silver wire-rimmed glasses folded neatly on the nightstand) sleeps peacefully along his other side, flanked by both Nolan's and Gwen's black manual wheelchairs parked near the curtains on the left and all four shorter matte-silver and taller matte-charcoal single-tube Lofstrand forearm crutches beside the nightstand.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg)
 
 #### 8:15 PM — Four Crutches by the Nightstand and Ten Solid Hours of Peace
 
 By quarter past eight that Saturday evening inside a quiet ground-floor accessible room at a two-story brick airport hotel five minutes from Pasco Regional Airport, every sore muscle in my body felt as if somebody had finally cut the power to a screaming fire alarm.
 
-Right after loading my rescued manual wheelchair, detached steel footrests, and olive duffel into the trunk of Mallory's rented silver four-door Vanguard Fleet Services sedan outside the bus station that morning, Mallory had driven us straight to a Saturday walk-in urgent-care clinic up Road 68. Catching my left sitting bone five minutes before Tammy's restroom corridor had saved my skin by hours: the clinic doctor had cleaned and dressed the shallow stage-two pressure sore with sterile hydrocolloid pads before bacteria could ever take root, handed me a thick contoured medical foam cushion for tomorrow's flights, and told Gwen and Mallory plainly that the best medicine on Earth before putting me on three airplanes was hot food and twelve flat hours off my hip.
+Right after folding both Gwen's manual wheelchair and my rescued manual wheelchair—alongside my detached steel footrests and olive duffel—into the cavernous trunk of Mallory's rented full-size silver four-door Vanguard Fleet Services sedan outside the bus station that morning, Mallory had driven us straight to a Saturday walk-in urgent-care clinic up Road 68. Catching my left sitting bone five minutes before Tammy's restroom corridor had saved my skin by hours: the clinic doctor had cleaned and dressed the shallow stage-two pressure sore with sterile hydrocolloid pads before bacteria could ever take root, handed me a thick contoured medical foam cushion for tomorrow's flights, and told Gwen and Mallory plainly that the best medicine on Earth before putting me on three airplanes was hot food and twelve flat hours off my hip.
 
 After twenty minutes under a steaming roll-in hotel shower washing four states of diesel exhaust and rest-stop dust out of my hair—dressed in a clean heather-gray cotton t-shirt and soft drawstring lounge pants from my duffel—I eased carefully onto the center of the wide hotel king mattress on my good right side.
 
@@ -2310,7 +2610,7 @@ Without a trace of awkwardness or hesitation, both women cuddled tightly against
 
 On my right, Gwen draped her long, steady arm snugly across my waist and tucked her forehead warm against the back of my shoulder the exact way we had slept through childhood thunderstorms on Grandpa Walter's pull-out sofa bed; on my left, facing me across the pillow, Mallory rested one warm arm gently across my ribs and laced her fingers loosely through mine atop the sheet.
 
-"Nobody's yelling, your wheelchair's safe inside our room, and neither one of us is letting go all night," Mallory murmured softly in the dim amber glow of the bathroom nightlight. "Go to sleep, Nolan."
+"Nobody's yelling, both wheelchairs are parked right inside our room, and neither one of us is letting go all night," Mallory murmured softly in the dim amber glow of the bathroom nightlight. "Go to sleep, Nolan."
 
 "Got your six, big brother," Gwen whispered sleepily behind my shoulder, giving me one gentle, grounding squeeze.
 
@@ -2320,9 +2620,9 @@ Ninety hours of highway vibration, payphone blocks, and clenched teeth melted cl
 
 #### 7:25 AM, Sunday, August 26 — Skipping O'Hare's Prismatic Corridor and Touching Down in Norfolk
 
-Bright eastern Washington sunshine was warming the windshield when Mallory pulled our rented Vanguard Fleet Services sedan into the return lane at Pasco Regional Airport on Sunday morning, popped the trunk to unfold my manual wheelchair with that new contoured medical foam pad resting squarely atop the seat canvas, and wheeled my olive duffel inside the calm, single-story regional terminal beside Gwen and me.
+Bright eastern Washington sunshine was warming the windshield when Mallory pulled our rented full-size Vanguard Fleet Services sedan into the return lane at Pasco Regional Airport on Sunday morning, popped the trunk to unfold Gwen's manual wheelchair and mine—setting that new contoured medical foam pad squarely atop my seat canvas—and rolled my olive duffel inside the calm, single-story regional terminal beside Gwen and me.
 
-Waiting in the short Sunday-morning check-in queue while a cheerful Meridian Airlines gate agent tagged my manual wheelchair for jetbridge delivery—promising ground crews would bring my own chair right up to the aircraft cabin door at every connection—my schedule-memorizing eyes scanned the three stiff paper boarding passes Mallory handed me:
+Waiting in the short Sunday-morning check-in queue while a cheerful Meridian Airlines gate agent tagged both Gwen's manual wheelchair and mine for jetbridge delivery—promising ground crews would bring both chairs right up to the aircraft cabin door at every connection—my schedule-memorizing eyes scanned the three stiff paper boarding passes Mallory handed me:
 
 Pasco to Denver. Denver to Washington Dulles. Washington Dulles down to Norfolk.
 
@@ -2346,9 +2646,9 @@ Not once in two years had Tammy ever thought forty-eight hours ahead to call for
 
 "Anytime, Lennox," Mallory smiled, her freckles warming pink as she sat down right on my left while Gwen settled happily into the seat on my right.
 
-Every single mile of those three flights felt like watching four days of misery run backward at five hundred miles an hour. Seated three-across in roomy Row One bulkhead seats on each aircraft—me cushioned comfortably in the middle shifting my weight off my bandaged hip every half hour, Gwen pointing out snow-dusted Rocky Mountain peaks and curving Midwest rivers out the oval window on my right, and Mallory sharing pretzel bags and talking Quantum OS memory architecture with me on my left—ground crews met us right at the jetbridge door in Denver and again at Washington Dulles with my unfolded manual wheelchair intact and waiting.
+Every single mile of those three flights felt like watching four days of misery run backward at five hundred miles an hour. Seated three-across in roomy Row One bulkhead seats on each aircraft—me cushioned comfortably in the middle shifting my weight off my bandaged hip every half hour, Gwen pointing out snow-dusted Rocky Mountain peaks and curving Midwest rivers out the oval window on my right, and Mallory sharing pretzel bags and talking Quantum OS memory architecture with me on my left—ground crews met us right at the jetbridge door in Denver and again at Washington Dulles with both of our unfolded manual wheelchairs intact and waiting.
 
-When our final evening commuter hop touched down smoothly on the runway of Norfolk International Airport just before eight o'clock Sunday night, humid coastal Virginia pine air greeted us outside the baggage-claim doors like an old friend. Loading my wheelchair into the trunk of Mallory's own familiar silver compact waiting in long-term parking, we rolled down Interstate 64 into Chesapeake and turned up Grandpa Walter's quiet maple-lined street off Eden Way North at eight-thirty—where the porch light blazed golden and seventy-nine-year-old Grandpa Walter stood waiting inside the open front doorway to pull all three of us straight into his arms.
+When our final evening commuter hop touched down smoothly on the runway of Norfolk International Airport just before eight o'clock Sunday night, humid coastal Virginia pine air greeted us outside the baggage-claim doors like an old friend. Folding both wheelchairs snugly into the trunk and back cargo space of Mallory's familiar silver car waiting in long-term parking, we rolled down Interstate 64 into Chesapeake and turned up Grandpa Walter's quiet maple-lined street off Eden Way North at eight-thirty—where the porch light blazed golden above the sturdy wooden ramp Grandpa had built toward the driveway and seventy-nine-year-old Grandpa Walter stood waiting inside the open front doorway to pull all three of us straight into his arms.
 
 ### Part 4: Resting Off the Clock on Eden Way North When the Sky Went Silent
 
@@ -2558,7 +2858,7 @@ Five minutes later, Ms. Rivera was already dialing Chesapeake at the nurses' des
 
 **Date:** 2001-08-31 at 13:15 America/Los_Angeles
 
-![Inside the rainy sixth-floor Discharge Lounge of Puget Sound General Hospital in Seattle on Friday afternoon at the start of Labor Day weekend in 2001, tall seventeen-year-old sister Gwen Lennox (6-foot-1, burgundy sweater) bends warmly over twenty-three-year-old Nolan Lennox's manual wheelchair to lock him in their tearful sibling greeting hug FIRST while Nolan presses his forehead beneath her collarbone, with Gwen's matte-charcoal and Nolan's matte-silver single-tube Lofstrand forearm crutches nearby and Mallory Walsh watching with misty-eyed warmth holding a folded navy fleece blanket.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p004_gwen_first_greeting_hug.jpg)
+![Inside the rainy sixth-floor Discharge Lounge of Puget Sound General Hospital in Seattle on Friday afternoon at the start of Labor Day weekend in 2001, tall seventeen-year-old sister Gwen Lennox (6-foot-1, burgundy sweater) steps briefly from her own black manual wheelchair (with her matte-charcoal single-tube Lofstrand forearm crutches stowed upright behind her backrest) to bend warmly over twenty-three-year-old Nolan Lennox's manual wheelchair (matte-silver single-tube Lofstrand forearm crutches behind his backrest) and lock him in their tearful sibling greeting hug FIRST while Nolan presses his forehead beneath her collarbone, as Mallory Walsh watches with misty-eyed warmth holding a folded navy fleece blanket.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p004_gwen_first_greeting_hug.jpg)
 
 #### 1:15 PM — Ten Brutal Days Without Our Greeting Hug, Ray's Voice, and One Massively Earned Embrace
 
@@ -2566,11 +2866,11 @@ Four days before Chesapeake public schools opened for junior year after Labor Da
 
 Sitting dressed in clean jeans and my heather-navy t-shirt atop a brand-new four-inch medical gel wheelchair cushion inside my rescued manual wheelchair, a ten-day bottle of oral antibiotic capsules tucked safely in my olive jacket pocket, my breath stopped dead in my throat.
 
-Clicking swiftly across the polished hospital linoleum on her tall matte-charcoal Lofstrand forearm crutches—six-foot-one, eyes shining bright with fierce sisterly joy—came seventeen-year-old Gwen, with five-foot-five Mallory Walsh walking right beside her in a cozy forest-green zip cardigan and thin silver wire-rimmed glasses, carrying a folded fleece travel blanket over one arm.
+Rolling swiftly across the polished hospital linoleum in her black manual wheelchair—six-foot-one with her tall matte-charcoal Lofstrand forearm crutches stowed upright behind her backrest, eyes shining bright with fierce sisterly joy—came seventeen-year-old Gwen, with five-foot-five Mallory Walsh walking right beside her in a cozy forest-green zip cardigan and thin silver wire-rimmed glasses, carrying a folded fleece travel blanket over one arm.
 
 Neither Gwen nor I said a word before our arms met.
 
-Propping both charcoal crutches cleanly against the discharge counter, Gwen bent straight down over my wheelchair armrests and opened her arms wide, and I locked both of mine around my little sister's waist and shoulders in the deepest, longest, most aching greeting hug of our entire lives. Ever since we were children, hugging Gwen tightly every single time we greeted each other or said goodbye had been woven straight into my autism like breathing. I didn't have any clinical phrase or fancy vocabulary word for why I needed her arms like that—I only knew in my bones that ten brutal days without pressing my forehead beneath Gwen's collarbone—across nine states of highway diesel, Pasco's locked door, screaming rain, and hospital IV poles—had left every circuit in my chest starving for the one steady anchor on Earth that quieted the noise inside my head.
+Clicking her wheelchair brakes right beside mine and rising one steady step off her footrests, Gwen bent straight down over my wheelchair armrests and opened her arms wide, and I locked both of mine around my little sister's waist and shoulders in the deepest, longest, most aching greeting hug of our entire lives. Ever since we were children, hugging Gwen tightly every single time we greeted each other or said goodbye had been woven straight into my autism like breathing. I didn't have any clinical phrase or fancy vocabulary word for why I needed her arms like that—I only knew in my bones that ten brutal days without pressing my forehead beneath Gwen's collarbone—across nine states of highway diesel, Pasco's locked door, screaming rain, and hospital IV poles—had left every circuit in my chest starving for the one steady anchor on Earth that quieted the noise inside my head.
 
 "Gotcha, shortstop," Gwen whispered thickly into my hair, holding me tight against her burgundy sweater for a full, unhurried minute without letting go until my whole trembling ribcage finally settled into hers. "Never letting you out of reach again."
 
@@ -2590,13 +2890,13 @@ My chin crumpled, a raw, ragged sob tore straight out of my throat, and right th
 
 Neither Gwen nor Mallory let me cry alone for half a heartbeat.
 
-Right on my right side, Gwen dropped onto the cushioned visitor chair flush against my wheel and pulled me hard against her shoulder; right on my left, Mallory rose off her knees onto the edge of the bench, wrapped both arms tightly around my neck and shoulders, and held my shaking head close against her green cardigan collar while her own tears dampened my hair. Caught safe inside four fierce, unhurried arms—zero yelling, zero shame, zero workplace wall left anywhere between Mallory and me—I sobbed in sheer, chest-crushing terror as Pasco, six days of hospital IVs, and losing the one job I knew how to do crashed down on me at once.
+Right on my right side, Gwen settled back into her own manual wheelchair pulled flush against my wheel and wrapped both arms hard around my shoulder across our armrests; right on my left, Mallory knelt close beside my chair, wrapped both arms tightly around my neck and shoulders, and held my shaking head close against her green cardigan collar while her own tears dampened my hair. Caught safe inside four fierce, unhurried arms—zero yelling, zero shame, zero workplace wall left anywhere between Mallory and me—I sobbed in sheer, chest-crushing terror as Pasco, six days of hospital IVs, and losing the one job I knew how to do crashed down on me at once.
 
 "Let the brave mask go, Nolan—just lean on the two of us," Gwen whispered fiercely against my temple, rocking my shoulders gently while cool Puget Sound rain drummed against the sixth-floor hospital glass three thousand miles from Virginia. "What Tammy did to you in Pasco wasn't your fault, and losing that blue shirt wasn't your fault either. Mallory and I are holding the line right beside you from here on out."
 
 "I got fired, Gwenny—nobody's ever going to hire me with a termination on my record!" I gasped out in raw terror, my hands shaking uncontrollably against my jeans knees. "Grandpa's sick and I don't even have a job to keep a roof over us!"
 
-![Inside the sixth-floor Discharge Lounge of Puget Sound General Hospital in Seattle on a rainy Friday afternoon at the start of Labor Day weekend in 2001, fully dressed twenty-three-year-old Nolan Lennox sits in his manual wheelchair crying openly inside the warm embrace of seventeen-year-old sister Gwen Lennox and Mallory Walsh as Mallory places Ray Halstead's folded reference letter and personal phone card into Nolan's hand]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p003_puget_sound_discharge_reunion.jpg#fullwidth)
+![Inside the sixth-floor Discharge Lounge of Puget Sound General Hospital in Seattle on a rainy Friday afternoon at the start of Labor Day weekend in 2001, fully dressed twenty-three-year-old Nolan Lennox sits in his manual wheelchair crying openly inside the warm embrace of seventeen-year-old sister Gwen Lennox seated beside him in her manual wheelchair and Mallory Walsh kneeling beside him as Mallory places Ray Halstead's folded reference letter and personal phone card into Nolan's hand]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p003_puget_sound_discharge_reunion.jpg#fullwidth)
 
 "Hold right there, Nolan—somebody back home in Chesapeake made me promise to call him the minute I stood beside your wheelchair," Mallory said gently. Pressing a folded reference letter on crisp Blue Tech letterhead and a white business card into my palm, she reached into her cardigan pocket, flipped open her small silver cell phone, and dialed Virginia where it was just past four on Friday afternoon.
 
@@ -2628,19 +2928,19 @@ The very minute Puget Sound General cleared me to travel, Mallory hadn't hesitat
 
 Tears shone bright behind Mallory's silver wire-rimmed glasses as the warmest, most relieved smile broke across her face.
 
-"Come here, Nolan," Mallory whispered, leaning right down over my left armrest to wrap both arms all the way around my shoulders while I locked both of mine tightly around her waist and back—burying my cheek against the soft wool of her collar in a long, quiet, massively earned hug that neither of us rushed by a single second. Right beside my right wheel, seventeen-year-old Gwen leaned back in the visitor chair watching the two of us with shining green-hazel eyes and the happiest, most wholeheartedly approving grin on Earth.
+"Come here, Nolan," Mallory whispered, kneeling right beside my left armrest to wrap both arms all the way around my shoulders while I locked both of mine tightly around her waist and back—burying my cheek against the soft wool of her collar in a long, quiet, massively earned hug that neither of us rushed by a single second. Right beside my wheel, seventeen-year-old Gwen sat tall in her own black manual wheelchair watching the two of us with shining green-hazel eyes and the happiest, most wholeheartedly approving grin on Earth.
 
-![Inside the rainy sixth-floor Discharge Lounge of Puget Sound General Hospital in Seattle, fully dressed twenty-three-year-old Nolan Lennox sits in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest, locked in a deeply emotional, massively earned two-armed hug with Mallory Walsh kneeling warmly beside him while seventeen-year-old sister Gwen Lennox sits right beside Nolan's wheel with her matte-charcoal single-tube Lofstrand forearm crutches leaning beside her chair, beaming with proud, wholehearted sisterly approval]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p004_mallory_earned_hug_gwen_approving.jpg#fullwidth)
+![Inside the rainy sixth-floor Discharge Lounge of Puget Sound General Hospital in Seattle, fully dressed twenty-three-year-old Nolan Lennox sits in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest, locked in a deeply emotional, massively earned two-armed hug with Mallory Walsh kneeling warmly beside him while seventeen-year-old sister Gwen Lennox sits right beside Nolan's wheel in her own black manual wheelchair with her matte-charcoal single-tube Lofstrand forearm crutches stowed behind her backrest, beaming with proud, wholehearted sisterly approval]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p004_mallory_earned_hug_gwen_approving.jpg#fullwidth)
 
-"Okay, you two," Gwen smiled gently when Mallory finally eased back just enough to lace her fingers warmly over my hand on my wheelchair armrest. "Your doctor cleared you to fly tomorrow morning as long as we rest your hip flat at the airport hotel tonight first—so let's sign Nolan's discharge papers, load Mallory's rental car downstairs, and get my brother out of this hospital."
+"Okay, you two," Gwen smiled gently when Mallory finally eased back just enough to lace her fingers warmly over my hand on my wheelchair armrest. "Your doctor cleared you to fly tomorrow morning as long as we rest your hip flat at the airport hotel tonight first—so let's sign Nolan's discharge papers, fold both chairs into Mallory's rental car downstairs, and get my brother out of this hospital."
 
 ***
 
 #### 9:40 PM — Four Crutches by the Nightstand and Wide Awake Inside Four Safe Arms
 
-Rolling out through Puget Sound General's automatic glass doors into crisp, rain-washed late-August Seattle air for the first time since Saturday afternoon felt almost unreal—watching streetlights blur past the passenger window of Mallory's rented four-door Vanguard Fleet Services sedan for twenty quiet minutes down Interstate 5 until she pulled beneath the portico of a low-rise brick airport hotel just outside Seattle-Tacoma International Airport.
+Rolling out through Puget Sound General's automatic glass doors into crisp, rain-washed late-August Seattle air for the first time since Saturday afternoon felt almost unreal—watching streetlights blur past the passenger window of Mallory's rented full-size four-door Vanguard Fleet Services sedan for twenty quiet minutes down Interstate 5 until she pulled beneath the portico of a low-rise brick airport hotel just outside Seattle-Tacoma International Airport.
 
-Inside our ground-floor accessible room, everything should have felt a hundred percent safe. My rescued manual wheelchair and brand-new four-inch medical gel seat cushion sat parked right inside the entry alcove, all four of our single-tube Lofstrand forearm crutches stood lined up neatly by height against the nightstand—my shorter matte-silver pair beside Gwen's taller matte-charcoal pair—and after a warm shower, my evening antibiotic capsule, and hot chicken noodle soup, I lay stretched out in a clean cotton t-shirt and soft drawstring lounge pants right in the middle of the wide king-sized bed on my good right side.
+Inside our ground-floor accessible room, everything should have felt a hundred percent safe. Both Gwen's manual wheelchair and my rescued manual wheelchair—topped with my brand-new four-inch medical gel seat cushion—sat parked side by side near the blackout curtains, all four of our single-tube Lofstrand forearm crutches stood lined up neatly by height against the nightstand—my shorter matte-silver pair beside Gwen's taller matte-charcoal pair—and after a warm shower, my evening antibiotic capsule, and hot chicken noodle soup, I lay stretched out in a clean cotton t-shirt and soft drawstring lounge pants right in the middle of the wide king-sized bed on my good right side.
 
 Neither Gwen nor Mallory dreamed of leaving me on that mattress by myself.
 
@@ -2662,19 +2962,19 @@ Feeling my whole frame stiffen rigid between them, neither Gwen nor Mallory let 
 
 All night long, neither woman loosened her hold around me once—even after midnight, when Gwen's breathing slowed into deep sleep against my right shoulder blade and Mallory drifted in and out beside my left arm, instinctively tightening her fingers around mine every time I flinched at a hallway ice machine or passing headlights outside the blackout curtains. Held tight and warm inside the safest embrace I had ever known, yet far too scared out of my mind to close my eyes in the dark, I lay wide awake staring at the thin silver seam of parking-lot light along the carpet without getting a single minute of sleep until pale gray Saturday dawn finally washed across the ceiling.
 
-![Inside a dimly lit ground-floor accessible airport hotel room near Sea-Tac on Friday night, August 31, 2001, twenty-three-year-old Nolan Lennox lies wide awake and tensely hypervigilant in the middle of the wide king-sized bed staring toward the shadowed deadbolted hallway door while seventeen-year-old sister Gwen Lennox on one side and twenty-three-year-old Mallory Walsh on his other side cuddle tightly and protectively around him, with Nolan's manual wheelchair by the blackout curtains and all four shorter matte-silver and taller matte-charcoal single-tube Lofstrand forearm crutches lined up beside the nightstand]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p004_hotel_king_bed_wide_awake.jpg#fullwidth)
+![Inside a dimly lit ground-floor accessible airport hotel room near Sea-Tac on Friday night, August 31, 2001, twenty-three-year-old Nolan Lennox lies wide awake and tensely hypervigilant in the middle of the wide king-sized bed staring toward the shadowed deadbolted hallway door while seventeen-year-old sister Gwen Lennox on one side and twenty-three-year-old Mallory Walsh on his other side cuddle tightly and protectively around him, with both Nolan's and Gwen's black manual wheelchairs by the blackout curtains and all four shorter matte-silver and taller matte-charcoal single-tube Lofstrand forearm crutches lined up beside the nightstand]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p004_hotel_king_bed_wide_awake.jpg#fullwidth)
 
 ### Part 4: Skipping the Prismatic Corridor via Midway and Home Before Junior Year
 
 **Date:** 2001-09-01 at 07:20 America/Los_Angeles
 
-![Moving calmly down a sunlit, flat carpeted concourse under a plain GATE B14 sign at Chicago Midway Airport on Saturday, September 1, 2001—with zero flashing neon tubes anywhere in sight—twenty-three-year-old Nolan Lennox rides in his black manual wheelchair atop a four-inch medical gel cushion with his olive duffel on his lap and his two matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest, flanked warmly by tall seventeen-year-old sister Gwen Lennox walking on her two matte-charcoal single-tube Lofstrand forearm crutches on his right and Mallory Walsh smiling beside his left wheel.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p005_midway_concourse_flight_home.jpg)
+![Moving calmly down a sunlit, flat carpeted concourse under a plain GATE B14 sign at Chicago Midway Airport on Saturday, September 1, 2001—with zero flashing neon tubes anywhere in sight—twenty-three-year-old Nolan Lennox and his tall seventeen-year-old sister Gwen Lennox roll side by side in their two black manual wheelchairs (Nolan atop a four-inch medical gel cushion with his olive duffel on his lap and his two matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest; Gwen on his right in her burgundy sweater with her two matte-charcoal single-tube Lofstrand forearm crutches stowed upright behind her backrest), while Mallory Walsh walks warmly beside Nolan's left wheel.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p005_midway_concourse_flight_home.jpg)
 
 #### 7:20 AM — Returning the Rental Car at Sea-Tac and Why Mallory Booked Midway Over O'Hare
 
-Pale, rain-washed Saturday morning light filtered across the concrete columns of the rental-car return garage at Seattle-Tacoma International Airport when Mallory backed our rented Vanguard Fleet Services sedan into its numbered stall, lifted my manual wheelchair and four-inch medical gel seat cushion out of the trunk, and helped me settle aboard with zero rush despite the dark, hollow exhaustion rings beneath my sleepless eyes.
+Pale, rain-washed Saturday morning light filtered across the concrete columns of the rental-car return garage at Seattle-Tacoma International Airport when Mallory backed our rented full-size Vanguard Fleet Services sedan into its numbered stall, lifted both Gwen's manual wheelchair and mine—with my four-inch medical gel seat cushion—out of the cavernous trunk, and helped me settle aboard with zero rush despite the dark, hollow exhaustion rings beneath my sleepless eyes.
 
-Even over busy Labor Day weekend travel crowds inside my very first airport terminal, Mallory kept everything calm, literal, and one step at a time: seventeen-year-old Gwen handed the ticket agent her Emerald Creek High student ID alongside Grandpa Walter's notarized guardian travel letter while Mallory collected bright gate-check tags so ground crews would bring my own manual wheelchair right up to the jetbridge door at Chicago Midway and again in Norfolk, and a polite checkpoint screener helped us walk our four single-tube Lofstrand forearm crutches smoothly past the metal detector without a single delay.
+Even over busy Labor Day weekend travel crowds inside my very first airport terminal, Mallory kept everything calm, literal, and one step at a time: seventeen-year-old Gwen handed the ticket agent her Emerald Creek High student ID alongside Grandpa Walter's notarized guardian travel letter while Mallory collected bright gate-check tags so ground crews would bring both Gwen's manual wheelchair and mine right up to the jetbridge door at Chicago Midway and again in Norfolk, and a polite checkpoint screener cleared both wheelchairs and all four single-tube Lofstrand forearm crutches smoothly past security without a single delay.
 
 Ten minutes later, rolling down the concourse to our Gateway Airlines departure gate, my tired eyes scanned the overhead flight monitors—and spotted our two hops home:
 
@@ -2690,21 +2990,21 @@ Adjusting her thin silver wire-rimmed glasses, Mallory gave my hand a warm, stea
 
 Even through a sleepless fog, hearing that made tears prick hot behind my eyelids—not scared tears this time, just quiet awe that a woman existed on this planet whose brain worked like mine and who guarded my blind spots before I even knew they were there.
 
-Every mile across the sky proved Mallory right. Seated three-across in Row One bulkhead seats on both Gateway Airlines jets—me resting on my four-inch medical gel cushion right in the middle shifting weight off my bandaged left hip every half hour, Gwen keeping one warm arm tucked through mine on my right, and Mallory holding my left hand steady during takeoff and landing—Chicago Midway turned out to be exactly as calm and straightforward as she had promised: ground crew met us right at the open aircraft door with my manual wheelchair, and our connecting Norfolk gate sat four flat gates down the exact same carpeted pier without a single flashing neon tube in sight.
+Every mile across the sky proved Mallory right. Seated three-across in Row One bulkhead seats on both Gateway Airlines jets—me resting on my four-inch medical gel cushion right in the middle shifting weight off my bandaged left hip every half hour, Gwen keeping one warm arm tucked through mine on my right, and Mallory holding my left hand steady during takeoff and landing—Chicago Midway turned out to be exactly as calm and straightforward as she had promised: ground crew met us right at the open aircraft door with both of our manual wheelchairs, and Gwen and I rolled side by side four flat gates down the exact same carpeted pier without a single flashing neon tube in sight.
 
 ***
 
 #### 8:10 PM EDT — Grandpa Walter's Porch Light and Home Before the First School Bell
 
-Touching down just after dark at Norfolk International Airport—where humid Tidewater pine air greeted us outside baggage claim and Mallory loaded my wheelchair and all four crutches into the trunk of her own familiar silver compact waiting in long-term parking—we rolled down Interstate 64 into Chesapeake and turned up our maple-lined street off Eden Way North at ten minutes past eight on Saturday night.
+Touching down just after dark at Norfolk International Airport—where humid Tidewater pine air greeted us outside baggage claim and Mallory folded both wheelchairs and all four crutches neatly into her familiar silver car waiting in long-term parking—we rolled down Interstate 64 into Chesapeake and turned up our maple-lined street off Eden Way North at ten minutes past eight on Saturday night.
 
-Before Mallory even pulled the handbrake, the yellow porch lamp clicked bright and seventy-nine-year-old Grandpa Walter stepped steadily out onto the top landing in his pressed flannel shirt—no supplemental oxygen tubing yet, just thin, weathered Navy shoulders squaring upright with overwhelming relief the instant Mallory unfolded my manual wheelchair at the bottom of the walk and helped me up the three wooden steps on my silver crutches.
+Before Mallory even pulled the handbrake, the yellow porch lamp clicked bright and seventy-nine-year-old Grandpa Walter stepped steadily out onto the level front-door porch landing in his pressed flannel shirt—no supplemental oxygen tubing yet, just thin, weathered Navy shoulders squaring upright with overwhelming relief the instant Mallory unfolded both manual wheelchairs onto the concrete driveway apron and Gwen and I rolled smoothly side by side up the sturdy wooden ramp Grandpa had built into the porch fifteen years earlier.
 
 Wrapping both veined machinist arms tightly around my shoulders right inside the foyer while Gwen hugged us both from the side, Grandpa held on hard for ten quiet seconds.
 
 "Home before Labor Day, boy," Grandpa Walter whispered thickly against my temple, patting the back of my neck. "Got my whole crew back under one roof."
 
-That Labor Day Monday—after Danny from Blue Tech's warehouse and a Chesapeake sheriff's deputy had already cleared my full-sized bed, oak dresser, nineteen-inch television, silver VCR and DVD combo, and laptop out of Tammy's Pinecrest Court trailer into Grandpa's garage the previous week, and Grandpa had mailed my certified ninety-day lot non-renewal notice so my name would drop off Mr. Pruitt's lease automatically at midnight on November thirtieth—Mallory reported cleanly back to Store Four-Twenty-One on schedule, and bright and early Tuesday morning, September fourth, seventeen-year-old Gwen clicked out our front door on her charcoal crutches without missing a single minute of her first day of junior year at Emerald Creek High School.
+That Labor Day Monday—after Danny from Blue Tech's warehouse and a Chesapeake sheriff's deputy had already cleared my full-sized bed, oak dresser, nineteen-inch television, silver VCR and DVD combo, and laptop out of Tammy's Pinecrest Court trailer into Grandpa's garage the previous week, and Grandpa had mailed my certified ninety-day lot non-renewal notice so my name would drop off Mr. Pruitt's lease automatically at midnight on November thirtieth—Mallory reported cleanly back to Store Four-Twenty-One on schedule, and bright and early Tuesday morning, September fourth, seventeen-year-old Gwen rolled smoothly down our driveway ramp in her manual wheelchair to board her accessible school bus without missing a single minute of her first day of junior year at Emerald Creek High School.
 
 Only nights on Grandpa's unfolded downstairs family-room sofa bed—where Puget Sound General's physician had ordered me to keep resting flat off my healing left sitting bone while finishing my oral antibiotics—betrayed what Pasco had left behind inside my nervous system: even under my own childhood ceiling with Gwen checking on me before bed, every creak of the floorboards or passing car headlight outside the curtains snapped my eyes wide open in the dark, sleeping with one ear open as if Tammy might somehow step out of the shadows again.
 
@@ -2772,11 +3072,11 @@ Only deep in the middle of the night inside Studio 205—curled close beside Gwe
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 10: Rolling Out Past the Lockers, Denise's Turned-Off Meter, and Safe Home to Emerald Creek
+### Part 11: Rolling Out Past the Lockers, Denise's Turned-Off Meter, and Safe Home to Emerald Creek
 
 **Date:** 2001-08-21 at 09:51 America/New_York
 
-![On the cozy covered front porch of Grandpa Walter's two-story brick-and-siding home near Emerald Creek Mall in Chesapeake on an overcast late-summer morning, taller seventeen-year-old Gwen Lennox (6-foot-1, in a modest burgundy plaid flannel shirt and jeans) wraps both arms joyfully and protectively around her shorter twenty-three-year-old brother Nolan Lennox (5-foot-7, in a navy tee and olive jacket with his battered duffel bag at his feet) after a kind Norfolk cab driver brings him straight home from the bus station at zero charge, while all four of their matte-silver and matte-charcoal single-tube Lofstrand forearm crutches lean cleanly against the wooden porch railing beside them and Nolan's unfolded black manual wheelchair stands parked on the concrete walkway at the foot of the three wooden porch steps.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_safe_home_emerald_creek_porch.jpg)
+![On the enclosed gray wooden covered front porch of Grandpa Walter's adapted two-story brick-and-siding home near Emerald Creek Mall in Chesapeake on an overcast late-summer morning—where Walter replaced the old porch stairs with a sturdy gray-painted wooden 1:12 wheelchair ramp sloping cleanly down under the porch roof onto the concrete driveway—taller seventeen-year-old Gwen Lennox (6-foot-1, in a modest burgundy plaid flannel shirt and jeans) wraps both arms joyfully and protectively around her shorter twenty-three-year-old brother Nolan Lennox (5-foot-7, in an olive jacket over a navy tee with his battered duffel bag beside the door) after a kind Norfolk cab driver brings him straight home from the bus station at zero charge, while Nolan's unfolded black manual wheelchair—with Gwen's own wheelchair parked inside the house since she stepped out the front door on her crutches—and all four matte-silver and matte-charcoal single-tube Lofstrand forearm crutches rest cleanly beside them.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_safe_home_emerald_creek_porch.jpg)
 
 #### 9:51 AM — Out From Behind the Lockers Into Plain Sight
 
@@ -2856,13 +3156,13 @@ True to every word she spoke, the red LED digits on her dashboard taximeter stay
 
 Through the front living-room curtains, movement flickered almost immediately.
 
-Half a second later the front storm door swung open, and seventeen-year-old Gwen stepped out onto the porch on her tall matte-charcoal Lofstrand forearm crutches with seventy-nine-year-old Grandpa Walter right behind her shoulder—both of them squinting down the driveway in complete Tuesday-morning confusion at the strange Norfolk taxicab idling behind Grandpa's sedan.
+Half a second later the front storm door swung open, and seventeen-year-old Gwen—leaving her own manual wheelchair parked inside the house since the front porch was only a few short indoor paces on her tall matte-charcoal Lofstrand forearm crutches—stepped out onto the landing with seventy-nine-year-old Grandpa Walter right behind her shoulder, both of them squinting down the driveway in complete Tuesday-morning confusion at the strange Norfolk taxicab idling behind Grandpa's sedan.
 
 "Grandpa, why is a Norfolk cab pulling into our—" Gwen started, before Denise popped the trunk lid open and I eased out the right-rear passenger door onto my silver forearm crutches in the sunlight. Gwen's voice jumped a full octave in shock. "Wait—is that Nolan?! *Nolan?!* What happened—are you okay?!"
 
-"Nolan, boy, what's wrong?!" Grandpa Walter called out, gripping the wooden porch rail to hurry carefully down all three front steps in alarm as he took in my tear-reddened eyes, my battered olive duffel coming out of the cab trunk, and the faint pink mark still fading along my left cheekbone. "Are you hurt?!"
+"Nolan, boy, what's wrong?!" Grandpa Walter called out, gripping the wooden handrail to hurry steadily down our covered porch ramp onto the driveway in alarm as he took in my tear-reddened eyes, my battered olive duffel coming out of the cab trunk, and the faint pink mark still fading along my left cheekbone. "Are you hurt?!"
 
-"I'm okay—I promise I'm okay, Grandpa!" I called back quickly, my throat thickening all over again with pure relief at the sight of both of their faces as Denise unfolded my black manual wheelchair cleanly at the foot of the walkway. "Tammy tried to put me on a walk-up bus to Seattle in Norfolk, and when I rolled out into the waiting room and broke up with her for good, she smacked me and walked out—and Miss Carter drove me all the way home from Monticello Avenue."
+"I'm okay—I promise I'm okay, Grandpa!" I called back quickly, my throat thickening all over again with pure relief at the sight of both of their faces as Denise unfolded my black manual wheelchair cleanly at the bottom of the porch ramp. "Tammy tried to put me on a walk-up bus to Seattle in Norfolk, and when I rolled out into the waiting room and broke up with her for good, she smacked me and walked out—and Miss Carter drove me all the way home from Monticello Avenue."
 
 Grandpa Walter's jaw set hard for one Navy heartbeat at hearing Tammy had laid a hand on me, then softened into fierce gratitude as he turned straight to Denise—reaching immediately into his slacks pocket for his worn leather billfold and pulling out a crisp twenty and a ten.
 
@@ -2870,7 +3170,7 @@ Grandpa Walter's jaw set hard for one Navy heartbeat at hearing Tammy had laid a
 
 "Put your wallet right back in your pocket, sir—my meter never came on, and I won't take a cent," Denise answered warmly, gently closing Grandpa's weathered machinist fingers right back around his cash and shaking his hand with both of hers. "Your grandson already told me his little sister turns eighteen in October. Use that money for your granddaughter's birthday cake instead—I'm just mighty glad I stopped inside for coffee this morning."
 
-The second Cab Forty-Seven backed smoothly out onto our quiet street with a friendly wave through the open driver's window, I climbed the three porch steps on my silver crutches, propped them beside Gwen's charcoal pair against the wooden railing, and pulled my six-foot-one little sister straight into our deep, automatic greeting hug—tucking my chin right beneath her collarbone while Gwen wrapped both long arms fiercely around my neck and laughed through happy tears against my hair.
+The second Cab Forty-Seven backed smoothly out onto our quiet street with a friendly wave through the open driver's window, I rolled straight up Grandpa's sturdy wooden porch ramp onto the level front-door landing, stood two paces onto my silver crutches to prop them beside Gwen's charcoal pair, and pulled my six-foot-one little sister straight into our deep, automatic greeting hug—tucking my chin right beneath her collarbone while Gwen wrapped both long arms fiercely around my neck and laughed through happy tears against my hair.
 
 "You dumped her—you actually dumped her!" Gwen gasped, hugging me with all her strength. "Oh, Nolan, I missed you so much! You're home before junior year even starts!"
 
@@ -2890,7 +3190,7 @@ Even better, when I worked up the nerve at our quiet breakroom corner table the 
 
 ***
 
-#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e001-c001-p011}
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e001-c001-p012}
 
 ***
 
@@ -2898,7 +3198,7 @@ Even better, when I worked up the nerve at our quiet breakroom corner table the 
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 11: Seventy-Five Ohms, Fast-Busy Lines, and Eden Way North
+### Part 12: Seventy-Five Ohms, Fast-Busy Lines, and Eden Way North
 
 **Date:** 2001-09-11 at 08:48 America/New_York
 
@@ -2908,13 +3208,13 @@ Every blister pack of seventy-five-ohm coaxial splitters in Aisle Four hung flus
 
 *[On other Story Paths:]*
 
-Three weeks of sleeping back upstairs in my childhood full-sized bed under Grandpa Walter's roof—after breaking free of Tammy at the Norfolk bus station in late August—had finally begun settling my nervous system back into one piece. Right on my morning schedule, I had rolled smoothly down Grandpa Walter's sturdy front-porch ramp and pushed the four flat blocks over to Blue Tech in my manual wheelchair with both of my matte-silver Lofstrand forearm crutches strapped upright in the holder tubes behind my backrest, clocked in right at eight-thirty for my five-hour opening shift, and rolled back to Home Theater while the front glass doors stayed locked until ten.
+Three weeks of sleeping back upstairs in my childhood full-sized bed under Grandpa Walter's roof—after breaking free of Tammy's Seattle bus trip in late August—had finally begun settling my nervous system back into one piece. Right on my morning schedule, I had rolled smoothly down Grandpa Walter's sturdy front-porch ramp and pushed the four flat blocks over to Blue Tech in my manual wheelchair with both of my matte-silver Lofstrand forearm crutches strapped upright in the holder tubes behind my backrest, clocked in right at eight-thirty for my five-hour opening shift, and rolled back to Home Theater while the front glass doors stayed locked until ten.
 
 * * *
 
-*[If continuing from Story Path: Seattle Pathfinder Exodus:]*
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
 
-Three weeks of sleeping back upstairs in my childhood full-sized bed under Grandpa Walter's roof—after breaking free of Tammy's westbound bus trip in late August—had finally begun settling my nervous system back into one piece. Right on my morning schedule, I had rolled smoothly down Grandpa Walter's sturdy front-porch ramp and pushed the four flat blocks over to Blue Tech in my manual wheelchair with both of my matte-silver Lofstrand forearm crutches strapped upright in the holder tubes behind my backrest, clocked in right at eight-thirty for my five-hour opening shift, and rolled back to Home Theater while the front glass doors stayed locked until ten.
+Nearly two uninterrupted, peaceful years of waking up under Grandpa Walter's roof—after walking away from Tammy back in the autumn of nineteen-ninety-nine—kept every morning of my life running on steady rails. Right on schedule, I had rolled smoothly down Grandpa Walter's sturdy front-porch ramp and pushed the four flat blocks over to Blue Tech in my manual wheelchair with both of my matte-silver Lofstrand forearm crutches strapped upright in the holder tubes behind my backrest, clocked in right at eight-thirty for my five-hour opening shift, and rolled back to Home Theater while the front glass doors stayed locked until ten.
 
 
 Along the darkened back feature wall, all fifty display televisions—curved twenty-seven-inch and thirty-six-inch cathode-ray tubes, hulking rear-projection cabinets, and two brand-new flat plasma screens bolted above the center rack—sat completely black and silent, waiting for nine-thirty when we normally flipped on the muted corporate movie-trailer loop.
@@ -2993,7 +3293,7 @@ Right as my front casters dipped into the concrete curb cut at Merchants Way, ti
 
 Looking sideways through blurred eyes, I stared straight at the front fender of Grandpa Walter's silver-tan four-door sedan—with Gwen already throwing the rear passenger door wide open before the wheels had barely stopped rolling.
 
-### Part 12: Second-Block Latin, the German Classroom, and Holding On at Home
+### Part 13: Second-Block Latin, the German Classroom, and Holding On at Home
 
 **Date:** 2001-09-11 at 08:55 America/New_York
 
@@ -3091,7 +3391,7 @@ Across the carpet in his worn brown leather recliner, Grandpa Walter lowered him
 
 Six feet away on the family-room sofa bed—the exact cushions we had shared since we were little kids visiting from our parents' one-story house, and on every tired-leg night even after Grandpa adapted the downstairs for us—twenty-three-year-old Nolan and I sat tucked tight beneath Grandpa's dark-green and navy-blue plaid wool blanket, clinging to each other without an inch of daylight between our shoulders. Every time another pair of military jets rumbled faintly over Chesapeake and a tremor tried to start up again in Nolan's fingers, I tightened both arms around my brother, rested my cheek firmly on top of his tousled hair, and stayed right there with him while the three of us watched the afternoon fade together.
 
-### Part 13: Eighteen Candles, Always There for Big Brother, and Ten Raised Seals
+### Part 14: Eighteen Candles, Always There for Big Brother, and Ten Raised Seals
 
 **Date:** 2001-10-19 at 18:30 America/New_York
 
@@ -3103,20 +3403,13 @@ Yellow wax dripped down eighteen crooked birthday candles stuck into a homemade 
 
 Grandpa Walter had kept his word. Even after his tired heart finally slipped onto home supplemental oxygen in late September—a few hard weeks after the three of us sat together watching the world change on September eleventh—he sat right at the head of the table in his pressed flannel shirt with his dark-green and navy-blue plaid wool blanket tucked over his knees and his nasal oxygen tubing tucked neatly behind his ears, clapping slowly along as I finished singing off-key across the laminate tabletop. Gwen—officially eighteen years old since breakfast, six-foot-one even seated tall in her manual wheelchair—blew all eighteen flames out in a single gust before reaching sideways to pull me into a rib-crushing one-armed hug.
 
+*[On other Story Paths:]*
+
 "Best birthday since I was ten," Gwen declared, eyes shining as she cut Grandpa the corner piece with extra frosting first. "Grandpa's at the table, my big brother's free of that trailer park off Route 13 for good, and nobody from city social services can ever put my name on a minor ward list."
 
 Across the table, Grandpa Walter gave me one small, unmistakable nod.
 
-*[On other Story Paths:]*
-
-My palms felt damp where I wiped them against my jeans knees. Because Tammy had never signed an early roommate release—leaving me assuming she was still over at Pinecrest Court stubbornly holding out convinced I would come crawling back—my written non-renewal notice wouldn't clear my name off Mr. Pruitt's trailer lease until midnight on November thirtieth, meaning I couldn't sign a new apartment lease until December first. Worse, spending the past month calling every modern apartment complex around Emerald Creek had taught me a cold math lesson: every suburban one- and two-bedroom near Blue Tech demanded paystubs showing three times monthly rent—over seven hundred and fifty dollars a month—leaving zero chance of qualifying on part-time retail hours. The one place in Hampton Roads where my paystubs actually cleared was right across the river in Norfolk: Studio 205, a three-hundred-ninety-five-dollar utilities-included second-floor efficiency inside Harborview Towers, a twenty-story nineteen-sixty-five high-rise overlooking The Hague inlet off West Brambleton Avenue right on CVTA Routes 2 and 11 and six blocks from Ghent High School. All afternoon a quiet knot of nervousness had sat under my ribs—wondering if six-foot-one Gwen would hear *rectangular one-person Norfolk studio with one bed and transferring schools mid-junior year* and wish she could go find roommates instead.
-
-* * *
-
-*[If continuing from Story Path: Norfolk Ticket Counter:]*
-
-My palms felt damp where I wiped them against my jeans knees. Because Tammy had kept riding west on Pathfinder alone back in August without ever signing a roommate release, my written non-renewal notice at Mr. Pruitt's office wouldn't clear my name off her Pinecrest Court trailer lease until midnight on November thirtieth, meaning I couldn't sign a new apartment lease until December first. Worse, spending the past month calling every modern apartment complex around Emerald Creek had taught me a cold math lesson: every suburban one- and two-bedroom near Blue Tech demanded paystubs showing three times monthly rent—over seven hundred and fifty dollars a month—leaving zero chance of qualifying on part-time retail hours. The one place in Hampton Roads where my paystubs actually cleared was right across the river in Norfolk: Studio 205, a three-hundred-ninety-five-dollar utilities-included second-floor efficiency inside Harborview Towers, a twenty-story nineteen-sixty-five high-rise overlooking The Hague inlet off West Brambleton Avenue right on CVTA Routes 2 and 11 and six blocks from Ghent High School. All afternoon a quiet knot of nervousness had sat under my ribs—wondering if six-foot-one Gwen would hear *rectangular one-person Norfolk studio with one bed and transferring schools mid-junior year* and wish she could go find roommates instead.
-
+My palms felt damp where I wiped them against my jeans knees. Because my ninety-day written non-renewal notice at Mr. Pruitt's office wouldn't clear my name off Tammy's Pinecrest Court trailer lease until midnight on November thirtieth, I couldn't sign a new apartment lease until December first. Worse, spending the past month calling every modern apartment complex around Emerald Creek had taught me a cold math lesson: every suburban one- and two-bedroom near Blue Tech demanded paystubs showing three times monthly rent—over seven hundred and fifty dollars a month—leaving zero chance of qualifying on part-time retail hours. The one place in Hampton Roads where my paystubs actually cleared was right across the river in Norfolk: Studio 205, a three-hundred-ninety-five-dollar utilities-included second-floor efficiency inside Harborview Towers, a twenty-story nineteen-sixty-five high-rise overlooking The Hague inlet off West Brambleton Avenue right on CVTA Routes 2 and 11 and six blocks from Ghent High School. All afternoon a quiet knot of nervousness had sat under my ribs—wondering if six-foot-one Gwen would hear *rectangular one-person Norfolk studio with one bed and transferring schools mid-junior year* and wish she could go find roommates instead.
 
 "Hey, Gwenny... my written notice at Pinecrest doesn't clear until the end of November, so I can't sign a lease on my own place until December first," I said, rubbing the back of my neck. "Every apartment around Emerald Creek wanted way more income than Blue Tech pays part-timers, so the one place I qualified for is across the river in Norfolk—Studio 205 on the second floor of Harborview Towers off West Brambleton Avenue, right on the two and eleven buses and six blocks from Ghent High School. It's tiny—literally an eleven-by-eighteen-foot box built for one person, only big enough for my one full-sized bed in the corner and a dorm fridge under the counter. Still, come December first... do you want to come live with me?"
 
@@ -3125,6 +3418,25 @@ Gwen stared at me across the frosted cake for half a second—and then let out a
 Without hesitating for a split second about waiting six weeks, switching out of the Chesapeake school district she had hated ever since elementary school, or squeezing into a tiny room, my newly eighteen-year-old sister unlocked her wheelchair brakes, rolled two feet around the table corner, and threw both arms around my neck so exuberantly she nearly tipped me backward off my kitchen chair.
 
 "Are you serious?! Yes! A million times yes!" Gwen laughed, kissing the top of my head and hugging me with all her might, practically bouncing with excitement. "First you finally dump Tammy, and now you're asking me to live with you?! Nolan, I don't care if it's the size of a shoebox—we're living together, and I promise I'm always going to be there for my big brother!"
+
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+"Best birthday since I was ten," Gwen declared, eyes shining as she cut Grandpa the corner piece with extra frosting first. "Grandpa's at the table, my big brother's right here at home where he belongs, and nobody from city social services can ever put my name on a minor ward list."
+
+Across the table, Grandpa Walter gave me one small, unmistakable nod.
+
+My palms felt damp where I wiped them against my jeans knees. Even with two years of careful Blue Tech savings in my credit-union account—because I had walked away from Tammy back in nineteen-ninety-nine without ever signing onto a trailer lease—spending the past month calling every modern apartment complex around Emerald Creek ahead of whenever Grandpa's medical home-equity loan forced the sale of our house had taught me a cold math lesson: every suburban one- and two-bedroom near Blue Tech demanded paystubs showing three times monthly rent, over seven hundred and fifty dollars a month, leaving zero chance of qualifying on part-time retail hours. The one place in Hampton Roads where my paystubs actually cleared for a December first move-in was right across the river in Norfolk: Studio 205, a three-hundred-ninety-five-dollar utilities-included second-floor efficiency inside Harborview Towers, a twenty-story nineteen-sixty-five high-rise overlooking The Hague inlet off West Brambleton Avenue right on CVTA Routes 2 and 11 and six blocks from Ghent High School. All afternoon a quiet knot of nervousness had sat under my ribs—wondering if six-foot-one Gwen would hear *rectangular one-person Norfolk studio with one bed and transferring schools mid-junior year* and wish she could go find roommates instead.
+
+"Hey, Gwenny... whenever the time comes that we have to list the house for Grandpa's medical loan and move at the start of December," I said, rubbing the back of my neck, "every apartment around Emerald Creek wanted way more income than Blue Tech pays part-timers, so the one place I qualified for is across the river in Norfolk—Studio 205 on the second floor of Harborview Towers off West Brambleton Avenue, right on the two and eleven buses and six blocks from Ghent High School. It's tiny—literally an eleven-by-eighteen-foot box built for one person, only big enough for my one full-sized bed in the corner and a dorm fridge under the counter. Still, come December first... do you want to come live with me?"
+
+Gwen stared at me across the frosted cake for half a second—and then let out a joyous gasp that made the forks jump on the placemats.
+
+Without hesitating for a split second about switching out of the Chesapeake school district she had hated ever since elementary school or squeezing into a tiny room, my newly eighteen-year-old sister unlocked her wheelchair brakes, rolled two feet around the table corner, and threw both arms around my neck so exuberantly she nearly tipped me backward off my kitchen chair.
+
+"Are you serious?! Yes! A million times yes!" Gwen laughed, kissing the top of my head and hugging me with all her might, practically bouncing with excitement. "Nolan, I don't care if it's the size of a shoebox—we're living together, and I promise I'm always going to be there for my big brother!"
+
 
 At the head of the table, Grandpa Walter reached both thin hands across the tablecloth to cover Gwen's clasped hand and mine. Every ounce of worry that had etched deep lines around his mouth for months seemed to smooth completely away in the warm kitchen light.
 
@@ -3146,7 +3458,16 @@ By two o'clock that afternoon—burning the first of the measly three paid berea
 
 "Nurse warned me," I murmured tiredly, rubbing my forehead. "Nobody—not the bank, not the court, not the electric company—lets you close a single account without a raised seal."
 
+*[On other Story Paths:]*
+
 She wasn't exaggerating. Over the next six weeks through Thanksgiving—while grieving Grandpa every night, rushing back onto the Blue Tech computer aisles in my royal-blue polo to save up December's security deposit and first month's rent, and waiting out the final weeks until my written notice cleared Mr. Pruitt's trailer lease without Tammy's signature—every free daylight hour turned into a mountain of clipboards, long hold queues, and brick courthouse counters.
+
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+She wasn't exaggerating. Over the next six weeks through Thanksgiving—while grieving Grandpa every night and rushing back onto the Blue Tech computer aisles in my royal-blue polo—every free daylight hour turned into a mountain of clipboards, long hold queues, and brick courthouse counters.
+
 
 Down at the Chesapeake Circuit Court clerk's office, after rolling through the courthouse metal detector in my manual wheelchair, I had to unstrap my silver crutches just to stand high enough at a chest-level marble probate window with Grandpa's original will, swear a formal executor's oath, and open an estate checking account so I could pay bills legally. When I called the Social Security office with a death certificate number, a flat voice informed me that because Grandpa had died on the twentieth rather than living through the entire calendar month, the Treasury would automatically claw back his final direct-deposit check straight out of the bank—wiping out seven hundred dollars I had counted on to pay the final electric and natural-gas bills. Then came returning the leased medical oxygen concentrator before another monthly rental fee hit, canceling landline telephone and city water deadlines, filing final medical claim forms, and sitting across Grandpa's worn kitchen table with an estate real-estate agent as she laid out the payoff sheet on Grandpa's home-equity medical loan.
 
@@ -3157,6 +3478,8 @@ Just like Grandpa had warned me, the bank's ninety-day payoff clock was already 
 #### 10:40 PM, Mid-November — Not Carrying It Alone
 
 Three weeks after the funeral, surrounded by taped cardboard boxes and bare picture-hook nails on Grandpa's living-room carpet while we counted down the final two weeks until December first, I finally hit a wall.
+
+*[On other Story Paths:]*
 
 My shoulders and wrists throbbed from six hours of rolling across Blue Tech's sales floor and reaching upper peg hooks followed by four hours of trying to decode vague realtor seller disclosures and overlapping utility shutoff rules on the floor. Being neurotypical like Grandpa Walter had been, Gwen could hear what polite strangers on the phone actually meant between the lines; for me, juggling ten unfamiliar agencies with zero written checklist felt like static roaring louder and louder inside my skull. Staring at a final hospital billing envelope beside Grandpa's empty recliner spot, my vision blurred hot and sudden. I buried my face in both palms, shoulders hunching tight as that ugly voice from Tammy's trailer whispered in the back of my head that I wasn't built to handle real adult life.
 
@@ -3170,9 +3493,26 @@ Gwen pulled back just enough to cup both sides of my face in her palms, looking 
 
 "Listen to me, Nolan Lennox," my eighteen-year-old sister said gently. "All two years while Tammy had you stuck over in that awful trailer off Route 13, I used to lie awake in my bedroom upstairs terrified because I know how your brain works—you take people at their word, you see the world honestly, and out in a neurotypical world full of double-talk and users, Grandpa Walter was always the one helping translate things for you. The morning Grandpa passed away, I made up my mind that job belongs to me now. Selling brick and drywall doesn't scare me one bit—I get my brother back, nobody is ever going to yell at you under our roof, and just like I promised you on my birthday, I'm always going to be there for my big brother. You and I are staying together for the rest of our lives. Now hand me the utility stack and open my laptop; I'll translate the phone scripts and put every single date in one clean list so we knock them out side by side."
 
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+My shoulders and wrists throbbed from six hours of rolling across Blue Tech's sales floor and reaching upper peg hooks followed by four hours of trying to decode vague realtor seller disclosures and overlapping utility shutoff rules on the floor. Being neurotypical like Grandpa Walter had been, Gwen could hear what polite strangers on the phone actually meant between the lines; for me, juggling ten unfamiliar agencies with zero written checklist felt like static roaring louder and louder inside my skull. Staring at a final hospital billing envelope beside Grandpa's empty recliner spot, my vision blurred hot and sudden. I buried my face in both palms, shoulders hunching tight as exhaustion whispered in the back of my head that I wasn't built to handle real adult probate paperwork.
+
+"Hey—none of that," Gwen's warm, calm voice said instantly—never loud, never sharp, always steady.
+
+Before I could even pretend I was just rubbing my eyes, six-foot-one Gwen lowered herself onto the carpet right beside me, wrapped Grandpa Walter's green-and-navy plaid wool blanket firmly across both of our shoulders with the exact gentle deep-pressure squeeze she knew quieted the static in my chest, and pulled me sideways against her in a fierce, steady two-armed hug.
+
+"It's just too many moving pieces at once, Gwenny," I admitted thickly against her collarbone, ashamed my voice cracked at all. "Selling Grandpa's house out from under you, shutting off his phone number, packing your whole childhood down to four boxes for a tiny studio—you deserved way better than this for turning eighteen."
+
+Gwen pulled back just enough to cup both sides of my face in her palms, looking straight into my eyes with clear, literal honesty and unmistakable joy shining right underneath our shared grief.
+
+"Listen to me, Nolan Lennox," my eighteen-year-old sister said gently. "My whole life I've watched how your brain works—you take people at their word, you see the world honestly, and out in a neurotypical world full of fine print and double-talk, Grandpa Walter was always the one helping translate things for you. The morning Grandpa passed away, I made up my mind that job belongs to me now. Selling brick and drywall doesn't scare me one bit—nobody is ever going to yell at you under our roof, and just like I promised you on my birthday, I'm always going to be there for my big brother. You and I are staying together for the rest of our lives. Now hand me the utility stack and open my laptop; I'll translate the phone scripts and put every single date in one clean list so we knock them out side by side."
+
+
 True to her word, Gwen booted up her clunky gray laptop running Quantum OS 98 right there on an upturned packing crate beside me, drafted a neat checklist of final meter-read dates while leaning warm against my shoulder, and refused to go to sleep until every single envelope was stacked, stamped, and conquered together.
 
-### Part 14: Moving Into Studio 205 and Quantum OS 2000
+### Part 15: Moving Into Studio 205 and Quantum OS 2000
 
 **Date:** 2001-12-01 at 16:15 America/New_York
 
@@ -3182,20 +3522,22 @@ True to her word, Gwen booted up her clunky gray laptop running Quantum OS 98 ri
 
 *[On other Story Paths:]*
 
-At midnight on November thirtieth—after more than three straight months without an early roommate release signature, during which Nolan and I had assumed Tammy was holding out over at Pinecrest Court convinced that burying Grandpa Walter and selling our house would send a lonely Nolan running back to her trailer—my brother's written non-renewal notice expired right on schedule and severed his name off Tammy's lease forever without Nolan dialing her number once.
+At midnight on November thirtieth—more than three full months after Nolan broke free of Tammy's Seattle bus trip back in August without her ever signing an early roommate release, leaving Mr. Pruitt's office unable to take Nolan off the Pinecrest Court paperwork a day sooner—my brother's written non-renewal notice expired right on schedule and severed his name off Tammy's lease forever without Nolan dialing her number once.
+
+By quarter past four on Saturday afternoon, December first, with the estate realtor's fresh *UNDER CONTRACT* rider hanging out on Grandpa Walter's front lawn in Chesapeake and zero lease conflicts left anywhere in Virginia, we rolled out of the ground-floor leasing office of Harborview Towers—a twenty-story nineteen-sixty-five brick-and-concrete high-rise overlooking The Hague inlet off West Brambleton Avenue in Norfolk, right on CVTA Routes 2 and 11 and six blocks from Ghent High School where I was starting Monday morning to finish eleventh grade—holding two brand-new brass keys, unloaded Nolan's furniture out of a borrowed pickup from the second bay of Grandpa's garage, and unlocked Studio 205 together—where I took one look inside our tiny rectangular apartment, burst out laughing with pure happiness, and hugged my brother right in the centered entry doorway.
 
 * * *
 
-*[If continuing from Story Path: Norfolk Ticket Counter:]*
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
 
-At midnight on November thirtieth—more than three full months after Tammy rode west on Pathfinder alone back in August without signing an early roommate release, leaving Mr. Pruitt's office unable to take Nolan off the Pinecrest Court paperwork a day sooner—my brother's written non-renewal notice expired right on schedule and severed his name off Tammy's lease forever without Nolan dialing her number once.
+By quarter past four on Saturday afternoon, December first—forty-two days after Grandpa Walter passed away peacefully in his sleep, with the estate realtor's fresh *UNDER CONTRACT* rider hanging out on Grandpa's front lawn in Chesapeake so closing would pay off his winter medical home-equity loan in full—we rolled out of the ground-floor leasing office of Harborview Towers, a twenty-story nineteen-sixty-five brick-and-concrete high-rise overlooking The Hague inlet off West Brambleton Avenue in Norfolk, right on CVTA Routes 2 and 11 and six blocks from Ghent High School where I was starting Monday morning to finish eleventh grade. Holding two brand-new brass keys, we unloaded Nolan's furniture out of Danny's borrowed pickup truck and unlocked Studio 205 together—where I took one look inside our tiny rectangular apartment, burst out laughing with pure happiness, and hugged my brother right in the centered entry doorway.
 
-
-By quarter past four on Saturday afternoon, December first, with the estate realtor's fresh *UNDER CONTRACT* rider hanging out on Grandpa Walter's front lawn in Chesapeake and zero lease conflicts left anywhere in Virginia, we walked out of the ground-floor leasing office of Harborview Towers—a twenty-story nineteen-sixty-five brick-and-concrete high-rise overlooking The Hague inlet off West Brambleton Avenue in Norfolk, right on CVTA Routes 2 and 11 and six blocks from Ghent High School where I was starting Monday morning to finish eleventh grade—holding two brand-new brass keys, unloaded Nolan's furniture out of a borrowed pickup from the second bay of Grandpa's garage, and unlocked Studio 205 together—where I took one look inside our tiny rectangular apartment, burst out laughing with pure happiness, and hugged my brother right in the centered entry doorway.
 
 Nolan hadn't exaggerated by half an inch: Studio 205 was an eleven-by-eighteen-foot rectangular shoebox designed strictly for one solitary tenant who didn't own two manual wheelchairs.
 
 Once we rode Harborview Towers' slow, groaning nineteen-sixty-five brass-gated lobby elevator up to the second floor—an ancient hydraulic cab that creaked, shuddered, and took forever from the upper stories yet faithfully carried both of our wheelchairs up and down every single day—and stepped past the short left-hand entry closet return into our room, you could see our entire new life in a single sweep. Flush in the far left corner against two perpendicular walls beneath a small beige window air-conditioner sat Nolan's fifty-four-inch full-sized bed, draped immediately in Grandpa Walter's dark-green and navy-blue plaid wool blanket to double as our bed by night and our only couch by day. Along the stepped-in front-right wall right inside the doorway stood Nolan's scuffed oak dresser—now split evenly, top two drawers mine, bottom two drawers his—topped by a chunky nineteen-inch television with V-shaped metal rabbit ears and a brushed-silver dual-deck VCR and DVD combo unit swiveled cleanly toward the corner bed so Nolan and I could watch movies together propped against the pillows or seated in our wheelchairs. Just past the dresser, where the right wall recessed two feet outward, both of our manual wheelchairs parked neatly beside a narrow three-foot pine bathroom door, while along the unobstructed back-right wall ran the tiniest functional kitchen in Virginia: a dorm-style mini-fridge tucked underneath the counter with clear floor space to swing the door wide, a narrow single sink, a compact natural-gas oven, and Nolan's white microwave perched on a rolling wire cart whose lower wire shelves doubled as our entire pantry of canned soup, rolled oats, peanut butter, and macaroni boxes.
+
+*[On other Story Paths:]*
 
 "Okay, it's TINY," Nolan winced sheepishly on his matte-silver forearm crutches, glancing from the rolling microwave pantry cart to the single corner bed as old reflexes from Tammy's put-downs tried to hunch his shoulders inward. "I know you're six-foot-one, Gwenny, and squeezing down from Grandpa's two-story house and having your own full-sized bed upstairs to sharing one full bed and two dresser drawers is—"
 
@@ -3203,9 +3545,31 @@ I didn't even let him finish the apology. Stepping across the narrow strip of fl
 
 "Nolan, stop," I smiled, giving him a tight squeeze. "First off, you and I have been sharing Grandpa's queen pull-out sofa bed downstairs since we were little kids visiting from Mom and Dad's one-story house—and every single night our legs weren't feeling the stairs! Tammy isn't here anymore, Grandpa's mortgage bank is paid off once closing clears, and I'm living with my favorite person in the universe! Show me where the lease addendum is so I can put my name next to yours right now!"
 
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+"Okay, it's TINY," Nolan winced sheepishly on his matte-silver forearm crutches, glancing from the rolling microwave pantry cart to the single corner bed as he worried about moving me out of our big childhood house. "I know you're six-foot-one, Gwenny, and squeezing down from Grandpa's two-story house and having your own full-sized bed upstairs to sharing one full bed and two dresser drawers is—"
+
+I didn't even let him finish the apology. Stepping across the narrow strip of floor on my matte-charcoal crutches, I wrapped both arms around my five-foot-seven brother and rested my chin happily on top of his tousled brown head.
+
+"Nolan, stop," I smiled, giving him a tight squeeze. "First off, you and I have been sharing Grandpa's queen pull-out sofa bed downstairs since we were little kids visiting from Mom and Dad's one-story house—and every single night our legs weren't feeling the stairs! Grandpa's mortgage bank is paid off once closing clears, and I'm living with my favorite person in the universe! Show me where the lease addendum is so I can put my name next to yours right now!"
+
+
 Two minutes later, sitting cross-legged side by side on top of Grandpa Walter's plaid blanket on the corner full-sized bed, Nolan handed me a blue ballpoint pen off the microwave cart and watched proudly as I printed *Gwendolyn M. Lennox* in the co-tenant box right beside *Nolan W. Lennox*.
 
-Nolan still thought I was doing him a favor by squeezing my six-foot-one frame into a one-room studio instead of hunting for college roommates my own age. What my sweet, literal-minded brother didn't realize yet was that staying right beside him was the biggest reason I had counted down the days to turning eighteen in the first place. Growing up neurotypical five years behind a verbal autistic big brother, I had watched Grandpa Walter spend our whole childhood quietly translating a loud, sharp-edged neurotypical world for Nolan—decoding hidden sales pitches, unspoken social traps, and people whose smiles didn't match their motives—and I had watched in heartbreak for two long years what happened when a woman like Tammy pulled Nolan out beyond Grandpa's reach. Standing beside Grandpa Walter's quiet bed the morning after my eighteenth birthday, I had decided in the deepest part of my heart that the task of helping Nolan navigate the world had passed from Grandpa's hands straight down into mine. This eleven-by-eighteen-foot room wasn't a temporary stopgap until one of us moved on. Nolan and I were staying together for the rest of our lives—sharing one roof, sharing one bed, cuddling through every storm, and never letting anyone come between us again.
+Nolan still thought I was doing him a favor by squeezing my six-foot-one frame into a one-room studio instead of hunting for college roommates my own age. What my sweet, literal-minded brother didn't realize yet was that staying right beside him was the biggest reason I had counted down the days to turning eighteen in the first place.
+
+*[On other Story Paths:]*
+
+Growing up neurotypical five years behind a verbal autistic big brother, I had watched Grandpa Walter spend our whole childhood quietly translating a loud, sharp-edged neurotypical world for Nolan—decoding hidden sales pitches, unspoken social traps, and people whose smiles didn't match their motives—and I had watched in heartbreak for two long years what happened when a woman like Tammy pulled Nolan out beyond Grandpa's reach. Standing beside Grandpa Walter's quiet bed the morning after my eighteenth birthday, I had decided in the deepest part of my heart that the task of helping Nolan navigate the world had passed from Grandpa's hands straight down into mine. This eleven-by-eighteen-foot room wasn't a temporary stopgap until one of us moved on. Nolan and I were staying together for the rest of our lives—sharing one roof, sharing one bed, cuddling through every storm, and never letting anyone come between us again.
+
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+Growing up neurotypical five years behind a verbal autistic big brother, I had watched Grandpa Walter spend our whole childhood quietly translating a loud, sharp-edged neurotypical world for Nolan—decoding hidden sales pitches, unspoken social traps, and people whose smiles didn't match their motives, just like that woman Tammy who had tried to rush him back in nineteen-ninety-nine. Standing beside Grandpa Walter's quiet bed the morning after my eighteenth birthday, I had decided in the deepest part of my heart that the task of helping Nolan navigate the world had passed from Grandpa's hands straight down into mine. This eleven-by-eighteen-foot room wasn't a temporary stopgap until one of us moved on. Nolan and I were staying together for the rest of our lives—sharing one roof, sharing one bed, cuddling through every storm, and never letting anyone come between us.
+
 
 ***
 
@@ -3219,7 +3583,16 @@ The first puzzle announced itself right after supper when I carried my sleep shi
 
 "Didn't fall," I laughed, opening the narrow door after pulling my lounge pants up seated. "Just confirmed nobody over five feet tall can balance on one foot inside that closet without breaking a collarbone. We're both adults now, Nolan, and if we hang a divider curtain across this tiny room neither wheelchair will ever turn. We're just going to have to get changed out here."
 
+*[On other Story Paths:]*
+
 Nolan agreed quietly—yet ten minutes later, when he unbuttoned his royal-blue Blue Tech work polo beside his oak dresser under the swiveled rabbit-ear television, my heart pinched hard. Instantly my brother pulled his shoulders inward and angled his stocky five-foot-seven chest hurriedly toward the plaster wall, bracing himself as if waiting for Tammy's cruel voice from that trailer off Route 13 to sneer at his soft waist or the old childhood brace marks above his ankles.
+
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+Nolan agreed quietly—yet ten minutes later, when he unbuttoned his royal-blue Blue Tech work polo beside his oak dresser under the swiveled rabbit-ear television, he instinctively turned his stocky five-foot-seven shoulders shyly toward the plaster wall out of old school-locker-room habit around childhood brace marks above his ankles.
+
 
 Making a sad fuss would have made him feel stared at all over again. Instead, sitting comfortably on the corner bed unclipping my charcoal cuffs and reaching for my own sleep tee with zero rush or awkwardness, I kept my gaze warm, matter-of-fact, and completely unbothered on my brother's face.
 
@@ -3235,9 +3608,9 @@ Nolan grinned from ear to ear, reached down to his zippered CD wallet beside his
 
 "Scoot that dinosaur over here, astronomer," Nolan said happily, backing up my star-chart math onto a blank CD first before popping the *Quantum OS 2000 Professional* upgrade disc into my spinning drive. "Protected memory, rock-solid kernel, and zero nine-eight crashes all winter."
 
-While blue setup bars marched steadily across my screen and Nolan—happily back in his element of clean technical routines—lined all four of our forearm crutches in exact height order beside the footboard before fine-tuning the V-shaped rabbit ears atop our swiveled television until snowy local broadcast cleared into a late-night nineteen-eighties fantasy movie, I curled right up against my big brother's side under Grandpa Walter's plaid wool blanket. Being neurotypical while growing up five years behind a verbal autistic big brother meant I had known my whole life how deeply Nolan thrived on plain truth, zero yelling, and quiet, predictable affection—and even Grandpa Walter and I had genuinely approved of polite, soft-spoken Tammy that first evening we drove out to pick Nolan up from her trailer when I was sixteen, long before her temper began to turn. Exhausted from weeks of funeral and house-sale chaos, broke as church mice, and crammed into a rectangular one-person box where nobody would ever play mind games with my brother again, I felt happier than I had been in two whole years just having Nolan safe beside me.
+While blue setup bars marched steadily across my screen and Nolan—happily back in his element of clean technical routines—lined all four of our forearm crutches in exact height order beside the footboard before fine-tuning the V-shaped rabbit ears atop our swiveled television until snowy local broadcast cleared into a late-night nineteen-eighties fantasy movie, I curled right up against my big brother's side under Grandpa Walter's plaid wool blanket. Being neurotypical while growing up five years behind a verbal autistic big brother meant I had known my whole life how deeply Nolan thrived on plain truth, zero yelling, and quiet, predictable affection. Exhausted from weeks of funeral and house-sale chaos, broke as church mice, and crammed into a rectangular one-person box where nobody would ever play mind games with my brother, I felt completely at peace having Nolan safe beside me.
 
-### Part 15: Clocking Out Together, One Car Ride Home, and Crimson Red Outside the Lobby
+### Part 16: Clocking Out Together, One Car Ride Home, and Crimson Red Outside the Lobby
 
 **Date:** 2002-02-12 at 19:45 America/New_York
 
@@ -3305,7 +3678,16 @@ Glancing idly out through the front lobby glass toward West Brambleton Avenue, m
 
 Instead of rolling down the sidewalk from the Route 2 and Route 11 bus stop on the corner, I was sitting in the front passenger seat of an unfamiliar silver compact car pulled up right to our curb—and a five-foot-five young woman with a copper-auburn ponytail and wire-rimmed glasses had just popped the trunk, lifted my wheelchair onto the brick walkway, and locked both rear wheel brakes steady so I could transfer smoothly out of the passenger door into my seat.
 
+*[On other Story Paths:]*
+
 Remembering Tammy all too vividly, Gwen didn't wait half a second for the elevator. Unlocking her wheelchair brakes, my six-foot-one little sister spun straight around from the elevator alcove, pushed through the automatic lobby doors, and rolled briskly out onto the front walkway to investigate who on Earth had driven her brother home.
+
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+Protective big-little-sister instincts firing immediately, Gwen didn't wait half a second for the elevator. Unlocking her wheelchair brakes, my six-foot-one little sister spun straight around from the elevator alcove, pushed through the automatic lobby doors, and rolled briskly out onto the front walkway to investigate who on Earth had driven her brother home.
+
 
 "Nolan?" Gwen called out, green-hazel eyes scanning from the silver car to Mallory's hands steadying my armrest before landing squarely on my face.
 
@@ -3347,7 +3729,7 @@ Even through a fresh wave of warm pink climbing my cheeks, I didn't hesitate for
 
 "Yeah," I beamed. "Tomorrow afternoon sounds great."
 
-### Part 16: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin
+### Part 17: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin
 
 **Date:** 2002-03-02 at 14:20 America/New_York
 
@@ -3391,7 +3773,16 @@ Out in the quiet hallway with door *205* pulled half-shut behind us, Mallory tur
 
 My pulse gave a quick, hopeful jump under my heather-navy t-shirt. "Plainly is definitely my best language."
 
+*[On other Story Paths:]*
+
 "Remember back in August after you left Tammy, when you asked me in the breakroom why I never went on dates with anybody at the store, and I told you I had a strict rule because I was a Shift Supervisor and refused to let feelings touch a single business decision?" Mallory asked.
+
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+"Remember back in May when you asked me in the breakroom if I ever went on Friday dinner dates off the clock, and I told you I had a strict rule because I was a Shift Supervisor and refused to let feelings touch a single business decision?" Mallory asked.
+
 
 "Yeah," I nodded, remembering every word.
 
@@ -3413,11 +3804,22 @@ Behind her thin silver wire-rimmed glasses, Mallory's eyes shone bright and unmi
 
 "Come here, Nolan," Mallory whispered, stepping straight inside my reach to wrap both arms warmly around my neck and shoulders while I locked both of mine securely around her waist and forest-green cardigan—resting my cheek gently against her copper-auburn hair in a long, quiet, massively earned first hug that neither of us rushed by half a second.
 
+*[On other Story Paths:]*
+
+Holding Mallory close in the quiet hallway—zero rushing, zero hidden tests, just clean, patient honesty—every ounce of static in my chest settled into calm certainty.
+
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit:]*
+
+Holding Mallory close in the quiet hallway—zero rushing, zero unspoken pressure, just clean, patient honesty—one quiet realization warmed my chest deeper than anything else: walking away from Tammy back in October nineteen-ninety-nine before ever sleeping with someone I barely knew meant that whenever Mallory and I unhurriedly decided down the road that we were ready for that step together, the woman who spoke my exact language and guarded my boundaries as carefully as her own would be my very first partner.
+
+
 Three feet away through the half-open white doorway of Studio 205, eighteen-year-old Gwen sat motionless in her manual wheelchair with her cocoa mug forgotten in both hands—beaming out at the two of us with shining green-hazel eyes and the proudest, most wholeheartedly approving sisterly grin on Earth.
 
 ![On the warm-lit second-floor terrazzo corridor landing outside half-open white apartment door 205 at Harborview Towers in Norfolk in March 2002, twenty-three-year-old Nolan Lennox and twenty-four-year-old Mallory Walsh share their warm, massively earned first two-armed hug beside Nolan's two matte-silver single-tube Lofstrand forearm crutches leaning neatly against the wall while eighteen-year-old sister Gwen Lennox sits in her manual wheelchair holding a mug of hot cocoa just inside the doorway, beaming with proud, wholehearted sisterly approval]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p016_mallory_first_hug_landing.jpg#fullwidth)
 
-### Part 17: Third-Floor Food Court, Laced Fingers, and Nothing Left to Weaponize
+### Part 18: Third-Floor Food Court, Laced Fingers, and Nothing Left to Weaponize
 
 **Date:** 2002-06-01 at 12:15 America/New_York
 
@@ -3431,7 +3833,16 @@ Sunlight poured down through the vaulted third-floor glass skylights of The Admi
 
 "Here's to straight A's across two cities," Mallory Walsh smiled warmly right beside me, bumping her plain white fountain cup lightly against Gwen's before lacing the fingers of her left hand right back through my right hand on top of the clean laminate tabletop.
 
+*[On other Story Paths:]*
+
 Three full months had passed since that rainy March weekend when Mallory drove me home from my final shift at Blue Tech and came right back to Studio 205 the next afternoon—and if somebody had told me a year ago in Pinecrest Court that adult life could feel this peaceful, I wouldn't have believed a word of it. Twenty minutes ago I had locked up the third-floor Saturday open computer lab two blocks away at the CCHR Norfolk Campus after a calm morning imaging summer-term workstations, rolled two smooth downtown blocks in my manual wheelchair—with my matte-silver Lofstrand forearm crutches stowed upright behind my backrest—to The Admiral Center elevators, and met my sister and my girlfriend upstairs under the skylights for burgers.
+
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+Three full months had passed since that rainy March weekend when Mallory drove me home from my final shift at Blue Tech and came right back to Studio 205 the next afternoon—and adult life felt steadier than I had ever dreamed possible. Twenty minutes ago I had locked up the third-floor Saturday open computer lab two blocks away at the CCHR Norfolk Campus after a calm morning imaging summer-term workstations, rolled two smooth downtown blocks in my manual wheelchair—with my matte-silver Lofstrand forearm crutches stowed upright behind my backrest—to The Admiral Center elevators, and met my sister and my girlfriend upstairs under the skylights for burgers.
+
 
 With Mallory, there were zero hidden tests, zero exploding tempers over dropped spoons, and zero tug-of-war between her and Gwen. Half our Friday nights ended with Mallory kicking her sneakers off inside Studio 205 while the three of us watched nineteen-eighties sci-fi DVDs swiveled toward our shared corner bed; on Saturdays when Mallory didn't close Store Four-Twenty-One, she drove up to Ghent just to stroll The Hague seawall at my unhurried wheelchair pace. Even my shoulders had forgotten how to flinch.
 
@@ -3445,13 +3856,13 @@ Standing right beside the brass planter rail in chunky white platform sneakers, 
 
 *[On other Story Paths:]*
 
-I hadn't laid eyes on her in more than nine months—not since Tammy slapped me across the face in front of witnesses at the Norfolk Pathfinder terminal back in August when I refused to go to Seattle with her, and not once through all ninety days my name stayed stuck on Mr. Pruitt's trailer lease until November thirtieth without her ever signing an early roommate release.
+I hadn't laid eyes on her in more than nine months—not since I broke free of her Seattle bus trip back in August, and not once through all ninety days my name stayed stuck on Mr. Pruitt's trailer lease until November thirtieth without her ever signing an early roommate release.
 
 * * *
 
-*[If continuing from Story Path: Seattle Pathfinder Exodus:]*
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
 
-I hadn't laid eyes on her in more than nine months—not since I broke free of her westbound Pathfinder bus trip back in August and left her to ride on toward Seattle alone, and not once through all ninety days my name stayed stuck on Mr. Pruitt's trailer lease until November thirtieth without her ever signing an early roommate release.
+I hadn't laid eyes on her in more than two and a half years—not since I walked away from her back in the autumn of nineteen-ninety-nine after realizing how fast she wanted to pull me off my routine.
 
 
 Riding up from the second-floor concourse, Tammy had spotted me from the escalator landing—and for two seconds her doe-brown eyes darted in sheer, jarring disbelief from my clean collared shirt, to Gwen sitting tall and calm in her wheelchair across the table, and straight down to Mallory Walsh's fingers laced unmistakably through mine on the tabletop.
@@ -3462,7 +3873,16 @@ Watching Tammy realize in real time that I hadn't fallen apart without her—tha
 
 Tammy ignored me as if I hadn't spoken—pivoting straight toward Mallory with a theatrical, pitying little smirk aimed right at Mallory's thin silver wire-rimmed glasses.
 
+*[On other Story Paths:]*
+
 "Oh, sweetie—you work over at Blue Tech, don't you?" Tammy purred, folding her arms across her ribs to push her chest up out of sheer habit while craning her neck five inches up toward Mallory's seated eye level. "Let me guess: he sat around looking helpless on those crutches until you felt sorry enough to play charity girlfriend? Hate to break it to you, honey, I wasted two years trying to teach Nolan how normal grown-ups act, and his brain's wired so backward you end up babysitting a brick wall."
+
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+"Oh, sweetie—you work over at Blue Tech, don't you?" Tammy purred, folding her arms across her ribs to push her chest up out of sheer habit while craning her neck five inches up toward Mallory's seated eye level. "Let me guess: he sat around looking helpless in that chair until you felt sorry enough to play charity girlfriend? Hate to break it to you, honey, I tried giving Nolan a chance back in ninety-nine, and his brain's wired so backward you end up babysitting a brick wall."
+
 
 Old shame tried to yank my hand backward off the table.
 
@@ -3492,19 +3912,23 @@ Tammy's triumphant smirk froze dead in its tracks. Her mouth opened slightly wit
 
 Color drained straight out of Tammy's cheeks, replaced a second later by furious blotchy red. "You don't know a damn thing about—"
 
+*[On other Story Paths:]*
+
 "I know plenty," Mallory cut in smoothly, still never raising her voice once while keeping her fingers locked tight through mine. "I watched Nolan sit across from me in the breakroom last May too stressed to unwrap a peanut-butter sandwich because you screamed in his face for drinking a glass of water and checking on his grandfather's heart pills. There was never anything wrong with Nolan's brain, Tammy, and Gwen was never your problem. You lost Nolan because you treated a good man like dirt, and you can't stand seeing him happy with someone who actually respects him *and* his sister."
 
 Right across the table, Gwen clicked both wheelchair wheel locks tight, reached behind her backrest for her matte-charcoal forearm crutches, and rose smoothly to her full six-foot-one height—towering a full thirteen inches above five-foot-nothing Tammy without stepping an inch closer or raising her voice.
 
-*[On other Story Paths:]*
-
-"And look right over by the glass elevator bank, Tammy," Gwen said coolly, nodding her chin toward two uniformed Admiral Center security officers strolling steadily along the third-floor skylight walkway forty feet away. "Last August when you lost your temper in Norfolk, Pathfinder security stepped right in before calling Norfolk PD. Keep standing by our table trying to start a scene, and mall security can walk you down to the thirteen bus stop too."
+"And look right over by the glass elevator bank, Tammy," Gwen said coolly, nodding her chin toward two uniformed Admiral Center security officers strolling steadily along the third-floor skylight walkway forty feet away. "Last August when Nolan refused your Seattle trip, terminal staff stepped right in so he could come home safe. Keep standing by our table trying to start a scene, and mall security can walk you down to the thirteen bus stop."
 
 * * *
 
-*[If continuing from Story Path: Seattle Pathfinder Exodus:]*
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
 
-"And look right over by the glass elevator bank, Tammy," Gwen said coolly, nodding her chin toward two uniformed Admiral Center security officers strolling steadily along the third-floor skylight walkway forty feet away. "Last August when Nolan walked away from your Seattle trip, terminal staff made sure his wheelchair came right off that bus so he could come home. Keep standing by our table trying to start a scene, and mall security can walk you down to the thirteen bus stop."
+"I know plenty," Mallory cut in smoothly, still never raising her voice once while keeping her fingers locked tight through mine. "Nolan told me how fast you lost your temper back in ninety-nine the first time he had boundaries of his own. There was never anything wrong with Nolan's brain, Tammy, and Gwen was never a problem. You lost your shot at Nolan because you can't stand a good man who won't let you push him around—or seeing him happy with someone who actually respects him *and* his sister."
+
+Right across the table, Gwen clicked both wheelchair wheel locks tight, reached behind her backrest for her matte-charcoal forearm crutches, and rose smoothly to her full six-foot-one height—towering a full thirteen inches above five-foot-nothing Tammy without stepping an inch closer or raising her voice.
+
+"And look right over by the glass elevator bank, Tammy," Gwen said coolly, nodding her chin toward two uniformed Admiral Center security officers strolling steadily along the third-floor skylight walkway forty feet away. "Keep standing by our table trying to start a scene with somebody who told you goodbye in nineteen-ninety-nine, and mall security can walk you right back down to the street."
 
 
 For four ragged seconds Tammy stared from Gwen towering calm and immovable across the table, to Mallory sitting unshakeably beside me with her fingers laced through mine, to the two approaching mall security uniforms—realizing with visible, suffocating fury that her biggest piece of ammunition had exploded harmlessly into thin air. She couldn't make Mallory flinch, she couldn't turn Mallory against Gwen, and she couldn't make me crawl back.
@@ -3521,7 +3945,7 @@ I looked down at our laced fingers on the tabletop, then across at Gwen easing c
 
 "Steady," I smiled, squeezing Mallory's hand right back. "Steadiest I've ever been."
 
-### Part 18: Eighty-Nine Degrees and One Rattling Fan
+### Part 19: Eighty-Nine Degrees and One Rattling Fan
 
 **Date:** 2002-08-17 at 15:10 America/New_York
 
@@ -3541,20 +3965,26 @@ Gwen reached toward the kitchen end of our small rectangle, popped open the tiny
 
 *[On other Story Paths:]*
 
-For just a second, the word *dark* snagged on an ugly memory I hated—that suffocating single-wide trailer off Route 13 in Chesapeake, and sitting humiliated in tears in my wheelchair in the middle of the Norfolk Pathfinder terminal a year ago after Tammy smacked me across the face when I refused to go to Seattle with her. Even after watching Mallory and Gwen shut Tammy down cold at The Admiral Center back in June so she never dared approach our table again, my jaw tightened half a millimeter before I realized my expression had shifted.
-
-* * *
-
-*[If continuing from Story Path: Seattle Pathfinder Exodus:]*
-
-For just a second, the word *dark* snagged on an ugly memory I hated—that suffocating single-wide trailer off Route 13 in Chesapeake, and sitting trapped on a westbound Pathfinder bus seat with my folded wheelchair locked underneath the floor before I finally spoke up and came home. Even after watching Mallory and Gwen shut Tammy down cold at The Admiral Center back in June so she never dared approach our table again, my jaw tightened half a millimeter before I realized my expression had shifted.
-
+For just a second, the word *dark* snagged on an ugly memory I hated—that suffocating single-wide trailer off Route 13 in Chesapeake, and Tammy trying to drag me onto a cross-country Pathfinder bus to Seattle a year ago before I came home to my family. Even after watching Mallory and Gwen shut Tammy down cold at The Admiral Center back in June so she never dared approach our table again, my jaw tightened half a millimeter before I realized my expression had shifted.
 
 Gwen spotted it instantly. She always did.
 
 Setting her freeze pop wrapper on the milk crate, my little sister closed her laptop lid halfway, rolled straight across the warm cotton sheet of our full-sized bed, and wrapped both of her bare arms firmly around my shoulders—tucking my head right against her collarbone while the oscillating fan hummed cool air across our backs.
 
 "Hey," Gwen murmured gently against my hair, never raising her voice above the steady hum of the fan as she held me with the quiet, predictable warmth my autistic mind trusted more than anything on Earth. "Stay right here in Studio 205 with me, Nolan. You're never going back to that trailer park or that bus station ever again. Not while I'm breathing."
+
+* * *
+
+*[If continuing from Story Path: Food Court Hint Panic, Clinic Papers Spooked Exit, Morning After Second Thoughts, Refuse Trailer Downgrade:]*
+
+For just a second, the word *dark* snagged on the coldness of losing Grandpa Walter last October and selling our big adapted childhood house off Eden Way North—plus watching bitter Tammy try to sneer at our one-room studio up at The Admiral Center in June before Mallory and Gwen shut her down in thirty seconds flat. My jaw tightened half a millimeter before I realized my expression had shifted.
+
+Gwen spotted it instantly. She always did.
+
+Setting her freeze pop wrapper on the milk crate, my little sister closed her laptop lid halfway, rolled straight across the warm cotton sheet of our full-sized bed, and wrapped both of her bare arms firmly around my shoulders—tucking my head right against her collarbone while the oscillating fan hummed cool air across our backs.
+
+"Hey," Gwen murmured gently against my hair, never raising her voice above the steady hum of the fan as she held me with the quiet, predictable warmth my autistic mind trusted more than anything on Earth. "Stay right here in Studio 205 with me, Nolan. Grandpa's proud of us, Mallory's right in our corner, and nobody is ever splitting us up. Not while I'm breathing."
+
 
 My throat went warm. I wrapped both arms around my sister's waist and held on just as tight, listening to the gentle click of the box fan, the quiet hum of our dorm fridge under the counter, and the steady beat of Gwen's heart against my ear.
 
