@@ -5633,3 +5633,580 @@ Test-spinning a whisper-smooth circle on the rose-quartz floor beside Nolan's ch
 
 *Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c005-p001) • [← Return to the Story Crossroads](#crossroads-borderland-three-roads)*
 
+***
+
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e002-c005-p001}
+
+***
+
+# Book Two: Vaeloria — Beyond the Studio Rift
+
+## Chapter 5: First Night Beneath the Twin-Moon Skylight
+
+### Nolan in the Middle and the Cedar Canopy Bed
+
+**Harmonic Cycle:** Third Night of the Twin Moons, Keepers' Hall • **Chronometer:** 22:30
+
+![Beneath a crystal twin-moon skylight inside honeyed-cedar Keepers' Hall, twenty-four-year-old Nolan Lennox (5-foot-7, navy tee) sleeps deeply and peacefully right in the middle of a wide nine-foot carved cedar canopy bed between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee) curled warmly on one side and his girlfriend Mallory Walsh (5-foot-5, copper-auburn braid, cream tee, silver glasses resting on the cedar shelf beside Grandpa Walter's back-angled framed photo) curled affectionately on his other side under cloud-wool quilts and Grandpa Walter's green-and-navy plaid wool blanket, with their two manual wheelchairs and four Lofstrand forearm crutches resting by the warm hearth.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/waystation_keepers_bed_peaceful_sleep.jpg)
+
+#### 10:30 PM — Seated Copper Counters and Ninety-Six Inches of Cedar
+
+Back in Virginia Beach, my own efficiency apartment had a galley counter thirty-six inches high designed exclusively for standing cooks, and Studio 205 in Norfolk squeezed Nolan's four-burner gas stove so tight against the bathroom wall that neither Nolan nor Gwen could turn a wheelchair beside a boiling pot.
+
+Cooking our first real late supper together inside the cozy Heart Suite of Keepers' Hall—while the two wide amber-and-cedar arches leading out to the mansion's slumbering east and west wings warmed softly along the outer stone walls—felt like stepping into a home designed by someone who had actually watched real human bodies live through a Tuesday evening.
+
+Every flagstone counter around the copper hearth curved outward with smooth, open knee-clearance underneath at exact wheelchair height. Gwen rolled her freshly trued manual chair right under the herb-chopping block without bumping a shin, slicing golden orchard pears and mild cave-aged cheese effortlessly while Nolan rolled beside the low simmer-grate to ladle warm root-and-barley broth into earthenware bowls—zero wrist strain on forearm crutches, zero shifting weight from tired hip to tired hip. Sitting on a cushioned cedar stool right on Nolan's left so all three of our shoulders brushed whenever we passed the bread basket, I buttered thick slices of warm hearth-loaf and marveled at how quiet my own head felt when nobody in the room was exhausted from fighting their own floorplan.
+
+After washing our three bowls in warm mountain spring water that flowed straight from a polished bronze spout at seated reach, Nolan wheeled over to the wide sleeping alcove beneath the crystal twin-moon skylight. First, he lifted Grandpa Walter's silver-framed photograph carefully out of his padded laptop sleeve and set it on the recessed cedar headboard shelf—angling the silver frame slightly inward toward the pillows where our eyes would rest rather than facing out into the room. Next, he and Gwen parked both of their manual wheelchairs side by side near the glowing hearthstones and slotted all four single-tube Lofstrand forearm crutches—his matte-silver pair and Gwen's matte-charcoal pair—into the felt-lined cedar notches carved straight into the bedpost within twelve inches of reach.
+
+Then the three of us stood and sat together at the edge of the Twin-Moon Canopy Bed and just looked at the sheer, glorious width of it.
+
+Where Studio 205's corner mattress measured fifty-four cramped inches across, the Keepers' bed spanned nearly eight full feet of seasoned mountain cedar, topped with a supportive wool-and-down mattress at exact wheelchair-transfer height and heaped with cloud-soft cream quilts. Together we spread Grandpa Walter's dark-green and navy-blue plaid wool blanket right across the center third—and without even needing to discuss the geometry, all three of us knew the exact permanent layout.
+
+Nolan eased onto the mattress first and scooted right into the middle. Gwen transferred smoothly onto his right side, stretching all six feet and one inch of her frame out with a blissful groan because her ankles finally had six spare inches of mattress to spare instead of dangling into empty air. Slipping out of my forest-green cardigan down to my soft cream t-shirt and setting my thin silver wire-rimmed glasses and blue ballpoint pen neatly on the left-hand cedar shelf, I climbed in along Nolan's left side and pulled Grandpa Walter's plaid wool blanket warm across all three sets of shoulders.
+
+"Zero elbows over the edge," Nolan murmured in quiet awe, turning to share his deep, unhurried ten-second goodnight hug with Gwen first—resting his chin beneath his sister's collarbone while Gwen squeezed his shoulders tight—before turning back to lace his left fingers through mine and rest his forehead gently against my temple. "Both safe people within zero inches. How is this actually real?"
+
+"Verified across three independent observers," I whispered back, kissing his cheek as Gwen beamed warmly at both of us across the pillow in the silver-and-rose moonlight.
+
+*[On all other Earth routes:]*
+
+***
+
+#### 11:45 PM — Zero Rattling Compressors and Eight Feet of Peace
+
+For twenty minutes after the hearth-coals banked down to a soft rose glow, none of the three of us wanted to close our eyes yet—not out of worry, simply because lying stretched out side by side with zero cramped knees and zero rattling refrigerator compressors felt too good to rush through.
+
+Overhead through the crystal facets of the Moon-Glass skylight, the pale Ivory Moon and smaller Rose-Amber Moon drifted in serene, crystal-clear three-to-two harmony across a velvet field of stars, casting soft silver light over Grandpa Walter's framed smile on the cedar shelf above us.
+
+"Think about it," Gwen whispered contentedly from Nolan's right side, her fingers loosely resting over her brother's forearm atop Grandpa's plaid blanket. "Right now back in Norfolk, that raindrop on our air-conditioner hasn't moved a hair past nine-fifteen. Nobody's counting sick days, nobody's yelling through thin drywall, and tomorrow morning we get to roll straight out that glowing front door in two smoothly working wheelchairs and explore an entire world."
+
+"And I brought three blank eighty-sheet spiral pads," I murmured happily on Nolan's left, resting my head comfortably near his shoulder without my glasses pinching my nose. "Sixteen outward archways plus a whole valley town down below the cliffs means months of clean field notes before Saturday morning even starts on Earth."
+
+Right in the middle between us, Nolan let out the longest, deepest, most unguarded sigh I had ever heard leave his chest since the afternoon we met in the Store Four-Twenty-One breakroom—every ounce of survival armor melting clean out of his shoulders into the cloud-wool mattress.
+
+"Best fifty-four-inch upgrade in history," Nolan mumbled sleepily, his voice already warm and heavy at the edges as his right hand stayed tucked in Gwen's and his left stayed laced in mine.
+
+Within three minutes, his breathing slowed into deep, rhythmic peace right between us. Across the soft rise and fall of Nolan's chest in the moonlight, Gwen caught my eye and smiled with pure sisterly warmth—and curling closer under Grandpa Walter's blanket on Nolan's other side, I closed my eyes knowing all three of us were finally home.
+
+* * *
+
+*[If continuing from the Full Seattle Pathfinder Route:]*
+
+***
+
+#### 11:05 PM — Afraid to Close Both Eyes, and the Hearth-Chord of Keepers' Hall
+
+![Beneath double moonlight filtering through the crystal skylight of Keepers' Hall, twenty-four-year-old Nolan Lennox sits upright and anxious in the wide carved cedar canopy bed under cloud-wool quilts and Grandpa Walter's plaid wool blanket while his taller nineteen-year-old sister Gwen Lennox wraps both arms around his shoulders in a steady safe-person hug on one side and girlfriend Mallory Walsh sits close beside him holding both of his hands calmly on his other side beside Grandpa Walter's back-angled silver photo frame and their resting wheelchairs and forearm crutches.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/waystation_keepers_bed_night_comfort_trauma.jpg#fullwidth)
+
+Yet the instant the copper hearth-coals banked down to a soft amber glow and nighttime quiet settled over the wide cedar alcove, fourteen months of post-Pasco conditioning—and two raw, terrified nights out on Vaeloria's borderland trail—caught up with Nolan all at once.
+
+Instead of sinking into the pillows, I felt the mattress go taut beside my right ribcage. Reaching immediately for my thin silver wire-rimmed glasses on the cedar shelf, I slipped them back onto my nose and looked inward.
+
+Right between Gwen and me, Nolan had pushed himself upright against the carved headboard, his hands twisted white-knuckled in Grandpa Walter's plaid wool blanket while his chest rose quick and shallow in the double moonlight. Even after sitting together in Pasco four weeks ago watching the jury convict Tammy on all three felony counts and Judge Vance sentence her to twenty years at the Washington Corrections Center for Women in Purdy, two-AM body memory didn't read prison commitment orders—he was still scared out of his mind from being raped behind that locked Pasco Intermodal Terminal door, dreading the exact nightmare jolt that had torn him out of every dark room for over a year.
+
+"Nolan?" Gwen rose straight onto her elbow on his right, wrapping both of her long, warm arms securely around her brother's trembling shoulders in their steady safe-person embrace. "Hey, shortstop—talk to us. What's your head doing?"
+
+"I want to go to sleep so bad, Gwenny," Nolan whispered hoarsely, his voice cracking with sheer exhaustion as he leaned into her collarbone while staring out toward the golden starlight curtain of the Glowing Hearth-Archway. "Every time I closed both eyes out on the trail—and every night back in Norfolk—my body thinks that steel door in Pasco just clicked shut again while my crutches are propped out of reach. Even in here... part of my head keeps waiting to wake up choking in the dark, or terrified someone could somehow step through Doorway Sixteen from Studio 205 while we're asleep."
+
+My heart ached at how honest and exhausted he sounded. Scooting close on his left beneath Grandpa Walter's blanket, I gently uncurled Nolan's cold fingers and held both of his hands warmly between my palms.
+
+"Check the engineering with me first, Nolan—then feel the stone underneath us," I said softly, keeping my voice low, calm, and literal. "One: Studio 205 is paused solid at nine-fifteen PM on Friday night, and Archivist Thorne showed me the charter inscription on the pedestal rim—Doorway Sixteen is harmonically keyed exclusively to your pulse, Gwen's, and mine. Nobody on Earth or Vaeloria can see or touch that archway. Two: your matte-silver crutches are slotted twelve inches from your hand in the bedpost, and both of your wheelchairs are sitting unlocked right by the hearth. Nobody will ever take them out of your reach again."
+
+Nolan swallowed hard, blinking damp hazel eyes toward my glasses as a little of the panic left his wrists. "And the third thing?"
+
+"Put your palm flat against the mattress beside mine and listen with your ribs instead of your ears," Gwen murmured gently against his hair, guiding us as all three of us eased slowly back down onto the pillows together—Nolan right in the middle, Gwen curled warm along his right side, and me curled close along his left after setting my glasses back on the shelf.
+
+In the hush beneath the crystal Moon-Glass skylight, Keepers' Hall answered him.
+
+Up through the geothermal rose-quartz bedrock, through the carved mountain-cedar posts of the wide canopy bed, and straight through the thick, fragrant core of silver-blue Vaelorian star-moss woven beneath our cloud-wool mattress flowed the Hearth-Chord Archivist Thorne had spoken of—a gentle, sub-audible velvet hum from the Three-Ring Bronze Astrolabe, pulsing in slow, unwavering three-to-two harmony with the pale Ivory Moon and warm Rose-Amber Moon shining serenely overhead. It wasn't a potion and didn't fog a single thought inside our heads; it felt like floating weightless in ninety-eight-degree spring water while the stone mountain itself stood steady, unbreakable watch around all four walls.
+
+Underneath my laced fingers, something extraordinary happened.
+
+The iron survival flinch that had lived in Nolan's shoulders, jaw, and sternum every night since Pasco didn't just ease a notch—it *let go completely*, melting clean down into the warm star-moss and cedar as if Vaeloria itself were whispering to every bruised nerve in his body that the lock was broken forever and he was finally, truly home.
+
+"Mal... Gwenny..." Nolan breathed in hushed, sleepy wonder between us, his voice dropping an octave softer than I had ever heard it in my life. "The static in my chest... it just stopped."
+
+"Keepers' Hall has watch, shortstop, and we've got both sides of you," Gwen whispered tenderly, kissing his temple while I held his hand steady against my heart. "Let both eyes close."
+
+For the first time since before August of last year, Nolan didn't keep one eye open. Both of his eyelids drifted all the way shut, a deep, slow, completely unguarded breath filled his ribs, and within sixty quiet seconds our favorite guy sank into deep, dreamless, unbroken sleep right in the middle between us.
+
+***
+
+#### 8:15 AM — Nine Unbroken Hours Beneath Golden Sky
+
+Warm apricot and rose-gold morning sunlight was pouring down through the crystal skylight onto Grandpa Walter's plaid wool blanket when Nolan stirred between Gwen and me.
+
+He didn't bolt upright. He didn't gasp, flinch, or grope blindly for a missing wheelchair rim.
+
+Instead, Nolan blinked slowly into the bright morning cedar light, looked from Gwen's warm, sleepy smile on his right to mine on his left, and then stared up at the high sunbeam slanting across the hearthstones as the time of day slowly registered in his head.
+
+His breath caught—soft and wondrous—and a single clear tear of pure, unbelieving relief slipped from the corner of his hazel eye into his pillow.
+
+"That's morning sun," Nolan whispered, his voice thick with awe as Gwen immediately wrapped both arms around him in a deep, tight good-morning hug and I slipped my glasses on to squeeze his left hand with both of mine. "I didn't wake up once. Nine whole hours... I actually slept the whole night through."
+
+"Like a stone, Keeper," I smiled warmly through a sudden blur behind my own lenses, kissing his knuckles while Gwen beamed over his shoulder with shining eyes. "Welcome home to Vaeloria, Nolan."
+
+## Chapter 6: Rolling Down to Cloudbrook Hollow
+
+### Part 1: Zero Curb Cuts Missing in Cloudbrook Market
+
+**Harmonic Cycle:** Fourth Morning of the Twin Moons, Cloudbrook Hollow • **Chronometer:** 10:15
+
+![On a bright 1980s fantasy morning in Vaeloria's sunlit mountain-valley village of Cloudbrook Hollow, twenty-four-year-old Nolan Lennox (5-foot-7, navy tee and jeans) and his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee and jeans) roll side by side in their two manual wheelchairs—with their matte-silver and matte-charcoal Lofstrand forearm crutches stowed neatly upright in their rear backrest pockets—along satin-smooth rose-quartz flagstones beside girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail with blue pen behind her right ear, thin silver wire-rimmed glasses, forest-green cardigan over cream tee, canvas sneakers) past warm timber bakeries, blown-glass lantern stalls, and smiling townsfolk.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/e002_c006_p001_cloudbrook_market_wheelchairs.jpg)
+
+#### 10:15 AM — Two Smooth Wheelchairs and One Pair of Canvas Sneakers
+
+There is no word in English big enough for the feeling of pushing both palms forward on your manual wheelchair's push-rims and discovering an entire town where nobody forgot to pour the curb cuts.
+
+At ten-fifteen on our fourth morning under Vaeloria's sun—after an unhurried breakfast of warm honey-oat porridge at Keepers' Hall's seated copper counter—Gwen and I rolled side by side across the Star-Court with all four of our single-tube Lofstrand forearm crutches tucked neatly upright inside our rear backrest pockets, while Mallory laced up the dry canvas sneakers she had retrieved from Studio 205 and slung her canvas notebook bag across her forest-green cardigan.
+
+"Listen to that front right fork, shortstop," Gwen beamed beside me, giving her push-rims one light flick so her chair glided twenty feet across the satin-smooth rose-quartz flagstones in dead-straight, whisper-silent perfection thanks to Master Doran's brass truing wrench. "Zero wobble, zero pull to the right, and nobody put us on hold for forty-seven minutes!"
+
+At the western arch of the Waystation terrace, Archivist Thorne showed the three of us onto the Valley Descent Platform—a broad, twelve-by-twelve-foot stone-and-bronze water-balanced lift sheltered beneath a carved cedar roof that descended the inner side of the mountain into Vaeloria's heartland. Unlike Earth's cramped hospital elevators where two wheelchairs forced everybody to back out awkwardly over steel door tracks, all three of us fit side by side behind a waist-high brass rail overlooking a breathtaking panorama of terraced orchards, waterfalls, silver-bridged streams, and golden-roofed cottages nestled across a lush green valley bowl: Cloudbrook Hollow, first market town of the Slow-Footed Order.
+
+When the platform settled flush to the millimeter against the valley promenade at the bottom, Gwen and I rolled straight forward without even lifting our front casters.
+
+Every lane through Cloudbrook Hollow was paved in the same tightly fitted hexagonal rose-quartz slabs as the borderland causeway, graded gentler than one inch in twenty where stone bridges arched over clear trout brooks. Better still, as townsfolk in woven russet tunics, indigo aprons, and soft leather boots opened timber shutters along the morning market square, we noticed something that made Gwen stop her chair outright in delighted shock.
+
+Every bakery window ledge, fruit-seller's table, brass-smith's counter, and public drinking-fountain basin along the square was built at thirty-two inches off the flagstones—with open knee-space recessed underneath and wide cedar benches set right alongside so seated riders, crutch-users, elders with walking staves, and standing shoppers all met eye-to-eye at one shared level!
+
+"Nolan—Mal—look at the bakery counter!" Gwen whispered, her green-hazel eyes shining bright as a smiling baker in a flour-dusted apron slid a warm tray of cinnamon-glazed seed rolls onto the low oak ledge directly at our seated chest height without either of us craning our necks upward like little kids at a bank teller window.
+
+"Universal design baked straight into seventh-century masonry," Mallory said with quiet, glowing satisfaction behind her thin silver wire-rimmed glasses, pulling her blue ballpoint pen from behind her right ear to sketch the recessed counter geometry into her spiral pad. "When the founders of a civilization walk with staves and carts themselves, accessibility isn't an afterthought bolted onto the back alley—it's the front door."
+
+*[On all other Earth routes:]*
+
+***
+
+#### 11:05 AM — Warm Seed Rolls and Zero Stares
+
+Rolling three abreast down Weaver's Lane with warm cinnamon seed rolls wrapped in linen napkins on our laps, I kept waiting out of twenty-four years of Earth conditioning for the catch—for a delivery cart to block the ramp, a shopkeeper to talk over my head to Mallory because she was standing, or a cobblestone rut to rattle my footrests loose.
+
+It never happened once.
+
+When we paused beside a glassblower's open workshop hung with sapphire and rose-gold marsh-lanterns, the master artisan addressed me directly at eye level to ask how the upper Astrolabe rings felt under our hands, thanking all three of us earnestly for clearing the silver Drift-haze off the valley stars the night before. Every curb sloped like silk; every doorway opened four feet wide without a brass threshold lip; and whenever Mallory spotted an intriguing runic sundial or water-clock mechanism along a guildhall wall, Gwen and I parked effortlessly in dappled orchard shade right beside her while she sketched every gear ratio in blue ballpoint ink.
+
+Looking across at Gwen spinning happily to inspect a rack of burgundy woven shawls while Mallory held half her cinnamon roll out for me to take a bite, my chest felt lighter than mountain air.
+
+* * *
+
+*[If continuing from the Full Seattle Pathfinder Route:]*
+
+***
+
+#### 11:05 AM — Nine Hours of Real Sleep and Sunlight Without Fear
+
+Rolling three abreast down Weaver's Lane with warm cinnamon seed rolls wrapped in linen napkins on our laps, I marveled at how impossibly light my own shoulders and ribs felt after sleeping nine uninterrupted, dreamless hours inside Keepers' Hall.
+
+Halfway past a weaver's timber archway, a brisk young courier stepped out of a side court wearing a pale baby-blue wool cloak and laughing sharply over her shoulder—the exact flash of color and sudden echo that, back in Norfolk or even two days ago on Vaeloria's borderland trail when I was running on forty terrified minutes of sleep, would have slammed my heart into full-blown Pasco panic.
+
+My hands paused lightly on my push-rims for half a second. Immediately on my right, Gwen touched her rear tire gently against mine, and on my left Mallory rested two warm fingers atop my wrist—yet before either of them even had to pull me out of a spiral, I felt that steady, lingering calm of Keepers' Hall's Hearth-Chord still sitting quiet and warm behind my sternum. Looking straight ahead down the wide, sunlit, unlocked lane with my own wheelchair underneath me and both of my safe people flanking my wheels, my lungs drew one deep, effortless breath and let the memory pass right on by without a single tremor.
+
+"Didn't even spike my pulse," I whispered in quiet amazement, squeezing Mallory's hand and trading a bright, incredulous grin with Gwen. "Nine hours of real sleep actually changed the wiring."
+
+"Keepers' Hall suits you, shortstop," Gwen beamed proudly, bumping my knuckle with hers as we glided smoothly forward together.
+
+
+Ahead at the sunny southern bend of the brook, tiered stone arbors draped in golden pear blossoms stepped gently down beside a murmuring waterwheel—linked from terrace to terrace by wide, curving rose-quartz wheelchair ramps where round cedar tea-tables waited with open spaces already left between the benches for wheeled chairs.
+
+"Look down by the waterwheel, you two," Gwen called eagerly, pointing past the pear blossoms where Master Doran the ironsmith was waving a friendly hand beside a kettle of spiced orchard tea. "Lunch with zero stairs—race you down the ramp at two miles an hour!"
+
+### Part 2: Star-Vellum, Runic Slates, and Unhurried Seasons
+
+**Harmonic Cycle:** Fourth Afternoon of the Twin Moons, Cloudbrook Orchard Terrace • **Chronometer:** 13:45
+
+![In warm golden afternoon sunlight on a blossom-draped rose-quartz stone terrace beside a gentle wooden waterwheel in Vaeloria, twenty-four-year-old Nolan Lennox (5-foot-7, navy tee) and his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee) sit in their newly cushioned manual wheelchairs across a low round cedar tea-table beside Mallory Walsh (5-foot-5, copper-auburn ponytail with blue pen behind her ear, thin silver wire-rimmed glasses, forest-green cardigan over cream tee), examining rolled twin-moon star-vellum charts and carved runic slates over steaming earthenware teacups while their four silver and charcoal Lofstrand forearm crutches rest neatly in their wheelchair backrest pockets.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/e002_c006_p002_vaeloria_tea_terrace_three_keepers.jpg)
+
+#### 1:45 PM — Cloud-Wool Armrests and Silent Wheel Bearings
+
+If Regional Mobility Supply back in Tidewater ever saw what Cloudbrook Hollow's craftspeople did to our two Earth wheelchairs over one pot of spiced pear tea, their entire billing department would dissolve into dust.
+
+While Nolan, Mallory, and I ate warm savory leek hand-pies beside the turning cedar waterwheel, Master Doran knelt cheerfully beside Nolan's wheelchair with a tiny copper oilcan of refined mountain pine-seed lubricant and two hand-stitched wraps of thick, slate-blue Vaelorian cloud-wool brought over by his wife Tamsin from the weavers' guild. Within six minutes—without asking for a single coin or insurance code—Tamsin laced a plush cloud-wool cover cleanly over the cracked, black-taped vinyl armrest pad Nolan had endured for two years on Earth, while Doran oiled all eight wheel hubs until spinning a rear tire felt like floating on air.
+
+"Fine moonsilver-light alloy your smiths used on those frames," Master Doran praised admiringly, wiping his hands on a linen cloth as he admired the matte-silver aluminum of Nolan's crutches tucked in his backrest pocket beside my matte-charcoal pair. "Shame they starved the bearings of oil and wrapped your elbows in split oilcloth! Those cloud-wool pads breathe cool in summer and warm in frost—come down the lift whenever a spoke wants tuning."
+
+"Thank you, Master Doran—genuinely," Nolan said, running his left forearm over the soft, seam-free wool pad where rough electrical tape had chafed his elbow every day in Norfolk, before reaching his right hand across to squeeze mine and his left to hold Mallory's.
+
+Even better were the two wrapped parcels waiting for Mallory and me from the village stationer's guild—sent down at Archivist Thorne's word to welcome the new Keepers. Untying mine across the cedar table revealed a leather tube of creamy, tear-proof star-vellum charts mapping three centuries of Vaeloria's northern and southern skies, complete with brass vernier protractors for plotting the seasonal tides of the Ivory and Rose-Amber moons. Untying Mallory's revealed six smooth dark-slate tablets inlaid with sliding brass ternary beads—reusable mechanical logic boards the Slow-Footed Order's engineers used to test portal state-tables before etching permanent runestones!
+
+Mallory went utterly silent for ten seconds behind her thin silver wire-rimmed glasses, sliding three brass beads across a slate groove with a crisp tactile *click* that made her whole freckled face light up brighter than Christmas morning.
+
+"Tactile non-volatile ternary memory," Mallory whispered in pure autistic bliss, looking up at Nolan and me with shining blue-gray eyes. "Zero battery drain, zero electromagnetic interference, and it clicks like an IBM mechanical keyboard."
+
+Nolan burst out laughing so warmly that two crested orchard finches hopped closer along the stone rail, and I grinned so wide my cheeks ached.
+
+***
+
+#### 3:10 PM — All the Unhurried Time Earth Doesn't Know About
+
+As golden afternoon light slanted through the pear blossoms onto the murmuring brook, the three of us lingered around the cedar table with fresh mugs of warm honey-mint tea, spreading my new star-vellum map flat across the wood.
+
+All across Vaeloria's painted parchment stretched places none of us had laid eyes on yet: the Mirror-Salt Flats to the south where twin-moon reflections doubled the night sky underfoot, the Singing Reed Towns along the eastern inland sea, the High Glass Libraries of Northwatch—all linked by the Slow-Footed Order's step-free causeways, canal barges, and water-balanced sky-lifts.
+
+"You realize what Archivist Thorne's paused-clock law actually means for the three of us, right?" I said softly, tracing a smooth finger from Cloudbrook Hollow down toward the southern inland sea while looking from my brother to Mallory. "Back in Norfolk, it is still nine-fifteen on Friday night. We don't have to cram Vaeloria into two rushed days and sprint back to punch a timeclock."
+
+Mallory rested her chin lightly on her knuckles, following the exact math with a quiet, fond smile. "We can spend weeks—or whole months—living in Keepers' Hall, mapping the sixteen archways, exploring every valley town on this chart at two hundred paces at a time, and sleeping every night in a bed that actually fits all three of us... and whenever we feel ready to step back into Studio 205 for Nolan's Saturday morning lab at CCHR and my opening shift at Four-Twenty-One, zero minutes will have passed on Earth and we'll still be twenty-four and nineteen."
+
+*[On all other Earth routes:]*
+
+Nolan grinned slowly between the two of us, a playful spark lighting his hazel eyes as a sudden realization hit him.
+
+* * *
+
+*[If continuing from the Full Seattle Pathfinder Route:]*
+
+Nolan looked down at his new cloud-wool armrest, then up toward Keepers' Hall crowning the sunlit cliffs where he had just slept nine unbroken, peaceful hours for the first time since Tammy hurt him in Pasco, and I saw a quiet, luminous gratitude settle deep into my brother's hazel eyes.
+
+"Months of real sleep every single night," Nolan murmured softly, lacing his left fingers through Mallory's and resting his right hand warm over mine, "in a home that actually lets my head let go."
+
+
+"Wait a second," Nolan chuckled, looking from Mallory's linked hand to mine. "Think what's going to happen whenever we *do* eventually step back to Norfolk after living together in Keepers' Hall for six months of Vaeloria time. One week back in Studio 205's fifty-four-inch bed and we're going to want a bigger apartment on Earth where Mallory lives with us too—and everybody at CCHR and Store Four-Twenty-One is going to think Mal and I are rushing into moving in together after barely half a year of dating!"
+
+Mallory let out a genuine, delighted laugh that crinkled the freckles across the bridge of her nose, while I nearly snorted honey-mint tea across my star-vellum chart.
+
+"Let Earth's calendar think whatever it wants," Mallory said plainly, squeezing Nolan's hand tighter with unmistakable devotion. "We'll know the actual runtime."
+
+"Best inside secret in two worlds," I beamed, unlocking my smooth wheel brakes beside Nolan's chair as Mallory rolled my star-vellum tube carefully back into its leather case. "Come on, Keepers—Archivist Thorne promised to show us how the sixteen outer portals talk to the Moon-Glass Observatory before sunset!"
+
+## Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall
+
+### Part 1: Two Brass Arches and the Grand Star-Archive Library
+
+**Harmonic Cycle:** Fifth Morning of the Twin Moons, Keepers' Hall Mansion • **Chronometer:** 09:45
+
+![Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg)
+
+#### 9:45 AM — When Your Cozy Living Room Turns Out to Have Wings
+
+On our fifth morning under Vaeloria's sun, a soft, musical *chime* echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated copper counter.
+
+All three of us turned at once—me and Gwen pivoting smoothly in our newly oiled manual wheelchairs with our matte-silver and matte-charcoal Lofstrand forearm crutches tucked upright behind our backrests, and Mallory glancing over her thin silver wire-rimmed glasses with a slice of buttered orchard toast halfway to her mouth.
+
+For the past two nights, we had assumed our roomy, step-free stone-and-cedar sanctuary right behind the Glowing Hearth-Archway—roughly the footprint of Grandpa Walter's beloved two-story house back in Chesapeake, except laid out cleanly without a single stair—*was* the entirety of Keepers' Hall. Honestly, compared to sharing a hundred and ninety-eight square feet behind twenty-two terrazzo stairs in Studio 205, nearly three thousand square feet of warm rose-quartz flagstones, a seated copper kitchen, a curbless ninety-eight-degree soaking bath, and an eight-and-a-half-foot cedar canopy bed already felt like winning the lottery twice.
+
+*[On all other Earth routes:]*
+
+Two full nights of stretching out three-across without a single rattling dorm-fridge compressor or cramped knee had already left Gwen, Mallory, and me grinning like kids on summer break before breakfast was even done.
+
+* * *
+
+*[If continuing from the Full Seattle Pathfinder Route:]*
+
+Better still, waking up between Gwen and Mallory an hour ago after my *second* straight nine-hour night of deep, dreamless, unbroken sleep—knowing down in my bones that Keepers' Hall's cozy, open-sightline Heart Suite had zero dark hallways or locked doors where Pasco nightmares could hide—had left my chest feeling lighter and steadier than I had dared dream possible all year.
+
+
+Now, along both the west wall past our crackling fireplace and the east wall beside our observatory ramp, the two eight-foot-wide double arches of carved mountain cedar whose amber-and-sapphire inlay crystals had slumbered dark gray since Night Three were glowing warm, clear gold.
+
+Out on the sunlit threshold of the Glowing Hearth-Archway, Archivist Thorne tapped his polished cedar walking staff politely once against the stone frame, his weathered face crinkling into a delighted smile.
+
+"Good morrow, Keepers," the old scholar called warmly, bowing as Gwen waved him inside. "I heard the boundary chimes sing from across the Star-Court! Forty-eight hours of your awakened Hearth-Chord have finished traveling through every geothermal rose-quartz vein of the summit. If your morning tea is poured, the rest of Keepers' Hall is seventy-two degrees and ready to meet its masters."
+
+Gwen blinked across her cider mug, green-hazel eyes widening fast. "Wait a second, Archivist Thorne... what do you mean *the rest* of Keepers' Hall?"
+
+Mallory set her toast crust neatly onto her plate, pulled her blue ballpoint pen from behind her right ear, and squinted past our hearth toward the newly lit eight-foot cedar arch in the western cliff wall. "When we rolled down the Valley Descent Platform yesterday morning, Nolan, remember how wide the carved rose-quartz colonnades looked stretching three hundred feet along both shoulders of the peak? Our Heart Suite only occupies the center sixty feet behind the Astrolabe."
+
+Archivist Thorne chuckled with pure, gentle fondness. "Sharp as a vernier pin, Keeper Mallory. What the three of you have lived inside these past two nights is the *Heart Suite*—the cozy inner nest our Slow-Footed Founders placed at the center of the manor so three newly arrived Keepers could eat, bathe, and sleep within ten easy crutch-steps of one another without ever feeling swallowed by vast halls in the dark. During three generations of the Great Drift, my predecessors sealed the grand outer wings behind harmonic frost-arches to spare the woodwork from mountain chill. Touch the western brass ring together whenever you wish—every stone beyond belongs to the three of you."
+
+Trading one stunned, electric grin—Gwen's jaw practically in her lap, Mallory's eyes shining behind her silver lenses, and my own heart thumping with pure boyhood adventure—Gwen and I pushed forward side by side on our smooth wheelchair rims with Mallory right at my left elbow.
+
+Together we rested three hands against the warm brass ring set at seated chest height beside the western arch.
+
+Without a creak, scrape, or threshold lip underfoot, the twin carved cedar panels glided silently into recessed stone pockets—opening straight onto a sunlit ten-foot-wide promenade of satin-honed rose quartz that made all three of us gasp out loud.
+
+***
+
+#### 10:20 AM — No Ladders Required in the Grand Star-Archive
+
+Rolling three abreast out of our cozy Heart Suite felt like discovering a whole nineteen-eighties fantasy palace tucked secretly behind Grandpa Walter's living room wall.
+
+Before our wheels stretched the West Promenade Wing of Keepers' Hall Mansion: a soaring, cathedral-bright two-story library and map rotunda spanning more than four thousand square feet of honeyed mountain cedar and warm rose-gold limestone. Continuous crystal clerestory windows high beneath the vaulted timber ribs poured golden morning mountain light across every alcove—leaving zero gloomy corners or narrow, claustrophobic hallways anywhere in sight. At the center of the floor gleamed a twenty-foot circular mosaic of inlaid tarnish-free brass and lapis stone mapping every river, canal lock, inland sea, and island chain across Vaeloria.
+
+Even cooler was how the Slow-Footed Order had solved tall bookshelves.
+
+Back in Virginia, every grand old library room Gwen and I had ever rolled into kept two-thirds of its collection eight feet overhead on rolling wooden ladders—forcing wheelchair users and crutch walkers to track down a clerk every time we wanted a single volume off an upper tier. Here in Keepers' Hall's Star-Archive, not a single ladder existed anywhere in the wing. First, a six-foot-wide sweeping rose-quartz ramp graded at an effortless one-in-twenty slope curved gracefully around the perimeter up to the sunlit second-level balcony. Second, built beside every tall cedar bookcase bay at thirty-four-inch seated wheelchair height sat a small, polished brass hand-wheel geared to silent bronze counterweights.
+
+"No way," Gwen whispered, rolling straight up to a towering case of leather-bound astronomical folios and giving the waist-high brass wheel two light turns with one hand.
+
+Smooth as silk on braided bronze ribbons, the entire upper cradle of star-folios glided straight down an inlaid track—pausing dead-level across a padded cedar reading ledge right over Gwen's knees without disturbing a single upright spine!
+
+"Counterweighted parallel-link shelf cradles!" Mallory marveled, dropping onto one knee briefly to inspect the silent bronze bevel-gears before standing right back up beside my left armrest with bright pink excitement across her freckles. "Zero pinch points, balanced to less than two pounds of rim torque, and every shelf returns cleanly to its dust-canopy when you spin the wheel clockwise. Whoever designed this mansion actually loved engineers."
+
+"And people on wheels," I breathed, rolling out across the gleaming brass floor-map beside Gwen while running my left palm over my soft cloud-wool armrest pad. In Studio 205, Gwen and I couldn't even pass each other between the corner bed and the microwave cart without one of us backing into the bathroom doorway; here inside our own home, Gwen spun two joyful, full-speed wheelchair circles around Vaeloria's southern sea without coming within eight feet of a bookcase!
+
+And beyond a sunlit crystal archway at the far northwestern bend of the library promenade drifted the warm, unmistakable scent of blooming lemon blossoms, ripe honey-plums, and cascading mineral water.
+
+### Part 2: Glass Winter Orchards, Water-Balanced Lifts, and Still Choosing One Bed
+
+**Harmonic Cycle:** Fifth Afternoon of the Twin Moons, Keepers' Hall Mansion • **Chronometer:** 14:15
+
+![Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg)
+
+#### 2:15 PM — Lemons in Snowseason and Two Lifts Without Yellow Tape
+
+By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known existed at breakfast.
+
+Past the northwestern arch of the Star-Archive Library opened a thirty-foot-high crystal-vaulted conservatory warmed year-round by geothermal rose-quartz flues beneath the garden beds: the Glass Winter Orchard. Even high on a mountain peak where crisp autumn clouds brushed the outer ridges, dwarf Meyer-sweet lemon trees, golden honey-plums, cinnamon-pears, and climbing white jasmine arched over six-foot-wide wheelchair promenades—every fruit branch pruned intentionally along low stone espaliers at seated reach so Nolan and Gwen plucked sun-warmed plums right from their chairs without straining a shoulder.
+
+At the heart of the conservatory murmured a mossy rose-limestone waterfall feeding a forty-foot oval lagoon of crystal-clear, ninety-four-degree mineral spring water. Zero vertical pool ladders blocked the edge; instead, a broad, gently textured rose-quartz ramp sloped into the warm turquoise shallows at a gradual one-in-sixteen grade between twin tarnish-free brass handrails, right beside heated travertine transfer benches.
+
+"Okay, officially calling it," Gwen announced, leaning sideways in her wheelchair to trail her fingertips through the silky warm ripples while Nolan grinned ear to ear beside her. "When January snow hits the crags, nobody is getting the three of us out of this room."
+
+"And zero chlorine fumes burning anybody's sinuses," I noted happily, tucking my blue ballpoint pen behind my right ear before lacing my fingers back through Nolan's warm left hand as Archivist Thorne guided us back through the cozy central Heart Suite and across to the East Artisan and Hospitality Wings.
+
+If the West Wing fed our curiosity, the East Wing answered every practical headache we had ever fought back in Tidewater.
+
+First came the Keepers' Mobility and Runic Workshop: a skylit maker-hall lined with thirty-one-inch roll-under oak-and-brass workbenches where Master Doran had already set up a gleaming brass wheel-truing stand, drawers of spare bearings and soft rubber crutch ferrules, rolls of breathable Vaelorian cloud-wool fleece, a dedicated snowmelt hydro-dynamo charging bus for Nolan's and Gwen's Quantum OS 2000 Professional laptops, and a twelve-slate ternary logic testbed that made my knees go weak with pure engineering joy. Right next door opened a cedar-paneled Bronze Reed-Chime Music Salon, where seated-height phosphor-bronze key-consoles channeled gentle mountain air-flues into warm, sustaining major chords that sounded astonishingly like Nolan's favorite nineteen-eighties analog synth records.
+
+Then Archivist Thorne showed us the mansion's East Water-Balanced Lift—one of two identical eight-by-eight-foot polished oak-and-brass interior elevators serving the East and West wings alongside the mansion's sweeping one-in-twenty ramps.
+
+Nolan and Gwen rolled both of their manual wheelchairs straight inside side by side with two feet of elbow room to spare around me—zero backing in, zero bumping footrests over steel door tracks. Thorne pulled a smooth wooden snowmelt ballast lever, and the entire cabin glided effortlessly up to the Upper Sunset Sky-Loggia without a motor whine, cable jerk, or hydraulic groan, docking dead-flush with the upper rose-quartz floor.
+
+Nolan stared down at the zero-millimeter seam under his front casters, then looked at Gwen and me with dry, deadpan perfection. "Think Harborview Towers' management company takes notes by carrier pigeon?"
+
+Gwen laughed so hard across the sunlit loggia that her shoulders shook, and I couldn't stop grinning behind my glasses.
+
+***
+
+#### 4:40 PM — Eighteen Thousand Square Feet, and One Shared Heart Suite Forever
+
+Our grand loop finished in the Northeast Hospitality Wing, where a panoramic cedar dining loggia with a thirty-two-inch knee-clearance banquet table overlooked Cloudbrook Valley—paired down a sunlit garden gallery with four spacious, wheelchair-accessible Lantern Guest Suites, each built with wide sliding cedar privacy screens, zero trapping exterior locks, and soft cloud-wool beds of its own.
+
+"Four separate bedrooms," Archivist Thorne explained kindly, resting both hands atop his cedar staff, "for whenever Tinker Bramwell, Master Doran and Tamsin, or friends from the Three Marches come up the mountain to sup with you—or should any of the three of you ever wish a whole quiet wing to yourself."
+
+After Archivist Thorne bowed good-evening and strolled back out across the Star-Court toward his scholar's cottage, the three of us paused together inside the doorway of Guest Suite One—looking at a gorgeous, sunlit bedroom bigger than my entire Virginia Beach apartment, with three more identical suites waiting right down the rose-quartz gallery.
+
+Silence hung for three seconds between our two wheelchairs and my canvas sneakers.
+
+Gwen looked sideways at Nolan. Nolan looked sideways at me. I pushed my silver wire-rimmed glasses a quarter-inch up my nose and looked right back at both of them.
+
+"So," Gwen said lightly, tapping her fingers on her smooth push-rims, "eighteen thousand, six hundred square feet of step-free fantasy mansion, five total bedrooms... anybody here actually planning on sleeping three hundred feet down a hallway by themselves tonight?"
+
+*[On all other Earth routes:]*
+
+"Zero chance," Nolan answered immediately, holding Gwen's hand on his right and squeezing my fingers warmly on his left as he glanced fondly back toward the warm firelight of our central Heart Suite. "Those four rooms have Bramwell's, Doran's, and Tamsin's names on them whenever company visits. After Studio 205, rolling around a giant mansion all day is awesome—as long as all three of us still pile back into our Heart Suite together at night."
+
+* * *
+
+*[If continuing from the Full Seattle Pathfinder Route:]*
+
+Nolan didn't even pretend to think about it for half a second. Reaching his right hand across to hold Gwen's wrist and tightening his left fingers warmly around mine, he looked back through the open cedar gallery toward the warm amber glow of our central Heart Suite—where the soothing Hearth-Chord hummed strongest beneath the eight-and-a-half-foot Twin-Moon Canopy Bed that had just given him the only two unbroken nights of sleep he had known since Pasco.
+
+"Not a chance in either world," Nolan said quietly and fiercely. "Bramwell, Doran, Tamsin, and our road friends can have all four guest suites whenever they visit. The mansion is awesome for rolling around in the daytime—at night, I'm staying right in the middle of our Heart Suite with my two safe people."
+
+
+"Unanimously ratified," I smiled warmly, leaning down to kiss Nolan's cheek while Gwen beamed with wholehearted sisterly joy on his other side. "Grand mansion outside for our wheels, cozy Heart Suite in the middle for our crutches and Grandpa Walter's plaid blanket."
+
+Turning both manual wheelchairs in one effortless arc across the wide rose-quartz promenade with me walking step-for-step beside Nolan's left wheel, all three of us glided happily back through the golden cedar arch into our warm Heart Suite to put supper on the hearth.
+
+## Chapter 8: Sixteen Glowing Archways and the Open Horizon
+
+### Three Keepers on the Moon-Glass Parapet
+
+**Harmonic Cycle:** Twenty-First Sunset of the Twin Moons, The Uncharted Waystation • **Chronometer:** 18:50
+
+![At a luminous copper-and-violet 1980s fantasy sunset high on the rose-quartz Star-Court parapet of the Uncharted Waystation beneath two crystal-clear moons, nineteen-year-old Gwen Lennox (6-foot-1, burgundy tee, raising a brass star-sight spyglass) and her twenty-four-year-old brother Nolan Lennox (5-foot-7, navy tee and jeans) sit side by side in their two black manual wheelchairs cushioned with cream cloud-wool fleece—with their taller matte-charcoal and shorter matte-silver single-tube Lofstrand forearm crutches stowed upright behind their backrests—while Nolan's girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green cardigan over cream tee, holding a leather-bound Star-Ledger) stands warmly beside Nolan with her hand resting on his shoulder, looking out toward vast unexplored river valleys and shimmering seas of Vaeloria.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_moon_glass_observatory_horizon.jpg)
+
+#### 6:50 PM — Three Weeks of Twin-Moon Rhythm
+
+Three weeks of Vaeloria sunrises had turned both our cozy Heart Suite and the sunlit outer wings of Keepers' Hall Mansion from an astonishing miracle into the warmest, most natural daily routine the three of us had ever known.
+
+Every morning still began at our own unhurried pace inside the Heart Suite beneath the crystal skylight of the Twin-Moon Canopy Bed—me waking right in the middle between Gwen on my right and Mallory on my left under Grandpa Walter's green-and-navy plaid wool blanket, starting the day with Gwen's and my deep, unhurried safe-person hug before padding ten easy crutch-steps into our seated copper hearth kitchen for toasted orchard bread and fresh honey-plums plucked straight from the mansion's Glass Winter Orchard next door. By midday, Gwen and I would transfer into our smoothly oiled manual wheelchairs and roll three abreast with Mallory through the wide cedar arches into the Grand Star-Archive Library or the East Mobility and Runic Workshop—before always returning home into our cozy central nest once twilight lit the twin moons.
+
+*[On all other Earth routes:]*
+
+Three uninterrupted weeks without a single groaning nineteen-sixty-five elevator wait, six-lane crosswalk sprint, or cramped mattress—rolling freely across eighteen thousand square feet of sunlit rose-quartz galleries by day and curling back into one shared Heart Suite bed by night—had smoothed every pinched line around Gwen's eyes and mine, leaving all three of us brimming with quiet energy from morning till starlight.
+
+* * *
+
+*[If continuing from the Full Seattle Pathfinder Route:]*
+
+Most miraculous of all to me—after fourteen grueling months on Earth of sleeping with one eye open and those first two terrified nights out on Vaeloria's borderland trail when every rustle dragged me back to Pasco—was what happened every single night once the three of us tucked back into our Heart Suite. Wrapped between Gwen on my right and Mallory on my left while the warm, sub-audible Hearth-Chord of the rose-quartz stone and star-moss mattress hummed in quiet three-to-two harmony beneath us, I had slept deeply, dreamlessly, and unbroken through all twenty-one nights in our new home. For the first time since before August of last year, my shoulders no longer lived an inch below my ears, and darkness felt like rest instead of a trap.
+
+
+Up inside the crystal-domed Moon-Glass Observatory at the top of the Heart Suite's sweeping interior rose-quartz ramp, each of us had claimed a corner of the wide semicircular cedar workbench that fit our minds like custom gloves. On the right, Gwen's upgraded Quantum OS 2000 Professional laptop—charged cleanly off the brass snowmelt water-wheel dynamo Mallory and Master Doran had wired into our workshop conduit!—ran side by side with her unfurled star-vellum charts as she mapped the subtle ninety-day nodal tide of the Ivory and Rose-Amber moons across Vaeloria's southern seas. On the left, Mallory sat cross-legged on a cushioned bench with her blue ballpoint pen moving briskly between her spiral notebook and Archivist Thorne's brass-beaded ternary slates, cataloging the exact harmonic signatures of all sixteen outward runestone archways encircling our courtyard below. And right in the middle, I maintained the bronze vernier linkages and inspected the Waystation's outward valley causeways—making sure every ramp slab, canal dock, and sky-lift landing stayed level and true for any traveler arriving through the rings.
+
+"Archway Seven just finished its full ternary handshake," Mallory announced with quiet excitement just before sunset, sliding the final brass bead home on her fourth slate tablet and pushing her thin silver wire-rimmed glasses up her freckled nose. "Listen to what the Star-Archive's oldest coastal folio says is on the other side of the inward Vaeloria road network, you two: three days south of Cloudbrook Hollow by cushioned barge and gentle coast-road lies Tidestone Harbor, where glass-bottomed boats glide out over sunken star-coral reefs at double moonrise."
+
+Gwen looked up immediately from her brass vernier dividers, green-hazel eyes lighting up like twin lanterns. "Wait—that's the exact latitude where the Rose-Amber Moon passes directly through zenith at the solstice! We could bring both wheelchairs, Grandpa's blanket, and Mal's slates right onto the harbor quay—and invite Bramwell and Doran and Tamsin up to stay in the East Guest Suites when we get back!"
+
+***
+
+#### 7:15 PM — Earth Waiting on Rain, Vaeloria Wide Open Ahead
+
+Rolling side by side in our two smoothly oiled, cloud-wool-cushioned manual wheelchairs—with our matte-charcoal and matte-silver single-tube Lofstrand forearm crutches stowed upright behind our backrests—Gwen and I pushed unhurriedly alongside Mallory out onto the step-free western rose-quartz parapet of the Star-Court as Vaeloria's twenty-first sunset blazed copper-gold and deep violet across fifty leagues of peaks and valleys.
+
+At the center of the courtyard behind us, the Three-Ring Bronze Astrolabe turned in silent, effortless harmony—Gwen's celestial ring, Mallory's middle runic vernier ring, and my ground-way ring humming one low, steady chord you could feel right through the warm rose-quartz flagstones beneath our tires. Around the wide circle shone all sixteen outward portals like jewelled stained-glass windows across the cosmos—and tucked peacefully in the sixteenth arch glimmered the soft amber reflection of Studio 205 back in Norfolk, holding Friday night's rain at *9:15 PM* in patient, unbreakable trust until whichever week or season we felt ready to step back for a Saturday morning shift and Ghent lunch.
+
+Seated tall in her wheelchair right beside my right push-rim, Gwen raised her brass spyglass to sight the glimmering river mouth before lowering it with a contented sigh to reach across and squeeze my forearm. Right on my left, holding her leather-bound Star-Ledger against her hip, Mallory rested her warm palm gently atop my left shoulder while the evening breeze carried up the distant chime of Cloudbrook Hollow's supper bells and the sweet scent of wild mountain thyme.
+
+"Zero rush to turn the page," Gwen murmured happily, looking out past the sunlit crags toward the winding step-free roads, shimmering canals, and distant southern coast waiting for our wheels. "We've got Tidestone Harbor to chart, fourteen more valley towns on that star-vellum map, and hot cinnamon-pear cider waiting back inside our Heart Suite tonight."
+
+"Plus sixteen active portals and two whole notebooks left to fill," Mallory smiled behind her silver lenses, giving my shoulder a warm, steady squeeze. "Where do we point the compass tomorrow morning, Nolan?"
+
+Sitting steady and unhurried right in the middle between my sister's wheelchair and my girlfriend under two rising moons—with a grand mountain mansion behind us, a cozy Heart Suite waiting at its center, and a whole step-free fantasy world stretching open to the horizon—I smiled out across the golden valley.
+
+"One smooth mile at a time," I said warmly, covering Mallory's hand on my shoulder and bumping knuckles with Gwen on my right. "Let's go explore all of it."
+
+## Chapter 9: Two Worlds in Lockstep and One King Bed in Ghent
+
+### Part 1: Overnight Eyebrows at Store Four-Twenty-One and Three Keys in Ghent
+
+**Date:** 2002-10-26 at 08:15 America/New_York
+
+![Inside the bright, sunny, step-free ground-floor living room and open accessible kitchen of Garden Apartment 1A in Ghent, Norfolk on moving afternoon, December 1, 2002, nineteen-year-old Gwen Lennox (burgundy knit sweater and jeans) and twenty-four-year-old Nolan Lennox (navy Henley shirt and jeans) sit happily side by side in their two black manual wheelchairs—with their matte-charcoal and matte-silver single-tube Lofstrand forearm crutches stowed upright behind their backrests—while twenty-four-year-old Mallory Walsh (copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green zip cardigan over cream tee, jeans) stands right beside Nolan holding his hand and raising a keyring with three gleaming brass apartment keys beside taped moving boxes.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/e002_c009_p001_ghent_one_bedroom_keys.jpg)
+
+#### 8:15 AM, Saturday, October 26 — Fourteen Hours on Earth, Three Weeks Under Twin Moons
+
+Pouring three mugs of black coffee inside Studio 205 on Saturday morning felt like trying to fold a cathedral map back inside a matchbox.
+
+Eleven Earth hours earlier—at *9:15 PM* on Friday night—Nolan, Gwen, and I had stepped three abreast out of Keepers' Hall's sixteenth archway right back onto Studio 205's scuffed honey-oak floorboards so Nolan wouldn't miss unlocking Saturday morning's open computer lab down at CCHR's Martin Building and I wouldn't miss opening Computers down at Store Four-Twenty-One. Behind our shoulders, all eighteen thousand six hundred square feet of Keepers' Hall Mansion, our simmering cinnamon-pear kettle, and Vaeloria's twenty-second twin-moon twilight had frozen cleanly mid-breath, ready and waiting for us to step right back across whenever Saturday's shifts ended.
+
+What none of the three of us had braced for was how wrong it felt five minutes after *9:15 PM* when I picked my brass car keys up off Nolan's wooden milk crate to drive back down Interstate 64 to my solitary Virginia Beach efficiency.
+
+For twenty-one consecutive days and nights in Vaeloria, the three of us had woken up every morning in one bed, cooked every meal elbow-to-elbow,charted star-tides side by side, and tucked in under Grandpa Walter's green-and-navy plaid wool blanket together without a single locked door or highway tunnel separating us. Standing by Door *205* with my wet sneakers in my hand while Nolan sat on his fifty-four-inch corner bed and Gwen paused in her wheelchair by the dorm fridge, all three of us had stared at my car keys in dead silence—right until Gwen spotted a canary-yellow Harborview Towers envelope pinned beneath a magnet on the mini-fridge door.
+
+*THIRTY-DAY LEASE RENEWAL NOTICE — UNIT 205. TERM EXPIRING NOVEMBER 30, 2002.*
+
+Running the real-world math at Nolan's oak dresser had taken less than four minutes. Alone on twenty-eight campus-lab hours a week, Nolan and Gwen could barely clear a hundred-and-ninety-eight-square-foot efficiency behind a stalling nineteen-sixty-five hydraulic elevator. Combining Nolan's steady CCHR checks with my full-time Shift Supervisor salary—and dropping two separate rents and two separate electric bills down to one shared household—meant we could easily afford a roomy, step-free ground-floor apartment right here in Ghent, six flat blocks from Gwen's senior-year classes at Ghent High and right on Nolan's six-minute CVTA Route 2 bus line. Still a one-bedroom so rent stayed sensible and nobody got walled off down a cold hallway—just wide enough in the bedroom to retire Nolan's cramped fifty-four-inch frame and put in a real seventy-six-inch king-sized bed so all three of us could sleep together on Earth whenever an early-morning shift or rainy weeknight kept us stateside.
+
+"Count my vote in ink right now," nineteen-year-old Gwen had beamed, pulling both Nolan and me into one huge three-way hug beside the microwave pantry cart before I even finished totalling the utility column. "Once you've had two safe people in one room for three weeks straight, nobody's going back to solo efficiencies."
+
+*[On all other Earth routes:]*
+
+After spending Friday night tangled like pretzels trying to fit three grown-ups onto fifty-four inches of mattress because none of us could stand the thought of me driving back to Kempsville alone, upgrading to a shared one-bedroom and a king-sized bed was the easiest engineering call of my life.
+
+* * *
+
+*[If continuing from the Full Seattle Pathfinder Route:]*
+
+Even more vital than rent math was what Gwen and I had both witnessed around eleven o'clock Friday night when we stayed Earth-side in Studio 205 so Nolan could catch an early seven-thirty bus to CCHR: without Keepers' Hall's warm rose-quartz Hearth-Chord humming beneath the mattress on Earth, Norfolk street sirens and hallway footsteps still made Nolan's traumatized body jolt rigid in the dark—forcing me to camp sideways across the foot of the fifty-four-inch mattress just so Nolan could keep one hand anchored in mine and his right shoulder tucked against Gwen's until dawn. Getting a real king bed where Nolan could sleep safely in the middle between both of us on Earth wasn't a luxury; it was non-negotiable.
+
+
+Explaining that decision to people whose calendars hadn't paused for three weeks on another planet, however, produced the funniest double-take I had ever seen in retail.
+
+At quarter past two Saturday afternoon inside the back office of Store Four-Twenty-One off Emerald Creek Parkway, fifty-two-year-old manager Ray Halstead took a sip from his chipped Navy coffee mug right as I mentioned I had dropped my thirty-day Kempsville non-renewal notice into the morning mail slot to move into a Ghent apartment with Nolan and Gwen on December first.
+
+Ray nearly choked on his dark roast, setting his mug down hard on the laminate desk to stare at me over his half-frame reading glasses.
+
+*[On other Story Paths:]*
+
+"Hold the phone a second, Walsh," Ray blinked, glancing up at the plastic wall clock like he was checking whether he had slept through a whole season. "I couldn't be happier for you and Nolan—best kid who ever worked a bench in this building. When you clocked out at five o'clock *yesterday afternoon*, though, you told me you were driving up to Ghent to help Gwen wait on hold for wheelchair parts! Seventeen hours later all three of you are signing a lease together?!"
+
+* * *
+
+*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept, Seattle Full Exodus Rescue:]*
+
+"Hold the phone a second, Walsh," Ray blinked, glancing up at the plastic wall clock like he was checking whether he had slept through Thanksgiving. "Now, I know you and Nolan have been steady as clockwork since December—couldn't be happier for two of my favorite people on Earth. When you clocked out at five o'clock *yesterday afternoon*, though, you told me you were driving up to Norfolk to eat pizza and sit on hold with a wheelchair-parts outfit! Seventeen hours later you've given thirty days' notice on your apartment?!"
+
+
+Warm pink climbed straight across the freckles on my nose, though I couldn't stop smiling behind my thin silver wire-rimmed glasses.
+
+"Sometimes one really long Friday evening clears up the whole equation, Ray," I said evenly, keeping every syllable 100 percent literally true. "Nolan and I know what makes us happy, Gwen's hundred-percent on board, and paying two separate rents in two cities when all three of us want to be under one roof anyway is terrible systems design."
+
+Ray studied my calm, unmistakable grin for three seconds, shook his head with a warm, fatherly chuckle, and reached straight for the December schedule binder. "Can't argue clean math with Mallory Walsh. Tell Danny in receiving which Sunday you need his pickup—and pencil yourself off December first on the house."
+
+***
+
+#### 4:10 PM, Sunday, December 1 — Zero Elevator Tape and Three Brass Keys
+
+Five Earth weeks—and nearly six bonus weeks of unhurried Vaelorian coastal voyages to Tidestone Harbor tucked seamlessly inside frozen Norfolk weeknights whenever we stepped back and forth across Doorway Sixteen—carried us straight to Sunday afternoon, December first.
+
+Four flat, maple-lined blocks west of Ghent High School and half a block off Nolan's CVTA Route 2 bus shelter stood *The Maples on Westover*: a sunlit nineteen-twenties red-brick courtyard building whose corner ground-floor unit, Apartment 1A, sat dead-level with the wide brick garden walk behind a smooth bluestone threshold ramp.
+
+No groaning nineteen-sixty-five hydraulic freight ram. No yellow *OUT OF SERVICE* tape stranding two wheelchair users behind twenty-two wet terrazzo stairs.
+
+When Danny and two CCHR student lab aides finished carrying our new seventy-six-by-eighty-inch oak king bedframe through the wide thirty-six-inch bedroom doorway and headed down the block to grab subs on Nolan's treat, Gwen and Nolan rolled side by side into the sunlit center of our new six-hundred-eighty-square-foot living room and open eat-in kitchen—matte-charcoal and matte-silver single-tube Lofstrand forearm crutches stowed upright behind their backrests—and test-spun two simultaneous three-hundred-sixty-degree wheelchair circles without a footrest coming within eighteen inches of the stove, refrigerator, or taped moving boxes.
+
+"Look at the kitchen clearance, Nolan!" nineteen-year-old Gwen marveled, rolling smoothly right up beside the low breakfast pass-through without bumping an elbow. "Full-sized fridge, real pantry closet, roll-in shower stall with a fold-down teak bench, and zero elevator relays between us and the sidewalk!"
+
+"Plus five hundred extra square feet on Earth and eighteen thousand more right through the bedroom wall," Nolan grinned from ear to ear, reaching his right hand up to lace his fingers warmly through mine as I held up the brass keyring with all three freshly cut *1A* keys gleaming in the late-autumn sun.
+
+One quick errand remained down on West Brambleton Avenue before nightfall: walking back into empty Studio 205 one final time so the three of us could bring Doorway Sixteen home with us.
+
+### Part 2: Moving Doorway Sixteen and Sleeping in the Middle on Earth
+
+**Date:** 2002-12-01 at 17:45 America/New_York
+
+![Inside the warm, lamp-lit bedroom of their step-free ground-floor Ghent one-bedroom apartment on rainy Sunday night, December 1, 2002—with Norfolk streetlamp rain outside a standard double-hung window, two parked black manual wheelchairs near the wide doorway, and their oak dresser holding the rabbit-ear CRT television, silver VCR/DVD combo, and Grandpa Walter's inward-angled portrait—twenty-four-year-old Nolan Lennox sleeps peacefully right in the middle of a wide seventy-six-inch solid-oak king-sized bed beneath cream quilts and Grandpa Walter's green-and-navy plaid wool blanket between taller nineteen-year-old sister Gwen Lennox curled warmly on his right side and twenty-four-year-old girlfriend Mallory Walsh curled affectionately on his left side holding his hand with her silver wire-rimmed glasses resting on the oak nightstand.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/e002_c009_p002_ghent_king_bed_peaceful_sleep.jpg)
+
+#### 5:45 PM — Unbinding Studio 205 and Bringing Both Worlds Under One Roof
+
+Empty of every milk crate, wire microwave shelf, and plaid blanket, eleven-by-eighteen-foot Studio 205 echoed softly around our wheels like a clean sea shell—exactly one calendar year to the afternoon since Gwen and I had first unlocked Door *205* after losing Grandpa Walter's house.
+
+"Hard to believe two wheelchairs, two laptops, and a fifty-four-inch bed lived in this shoebox for twelve whole months," Gwen murmured fondly from her manual wheelchair beside the bare bathroom doorframe, looking over at the square patch of cream plaster where our corner headboard had stood beneath the window air-conditioner.
+
+"Good lifeboat," I said quietly, rolling forward beside her while Mallory closed Door *205* behind us for two final minutes. "Saved both of us when nothing else in Tidewater would."
+
+Out of her canvas tote, Mallory lifted the palm-sized three-ring brass harmonic fork Archivist Thorne had taught her to calibrate up in Keepers' Hall's Runic Workshop. Because the Slow-Footed Founders had keyed Doorway Sixteen to our three living pulses rather than a Norfolk landlord's drywall, moving apartments on Earth didn't mean losing Vaeloria—or leaving an invisible portal behind for Harborview Towers' next bachelor tenant to stumble through.
+
+Positioning my wheelchair between Gwen's chair and Mallory's sneakers, all three of us rested our fingertips together on the warm brass fork against Studio 205's bare plaster wall. A soft, resonant triple chime hummed once into the bronze tines—lifting the faint amber shimmer cleanly off the wall into the warm brass ring in Mallory's palm, leaving nothing behind in Studio 205 except ordinary nineteen-sixty-five paint and lathe.
+
+Twenty minutes later—after dropping our old brass keys down the Harborview leasing slot and rolling four smooth, flat Ghent blocks home into Garden Apartment 1A without waiting on a single elevator—we touched the brass fork together to the wide interior wall of our new twelve-by-fourteen-foot bedroom, right between our four-drawer oak dresser and the wide thirty-six-inch doorway.
+
+With one warm, whisper-quiet triple chord, the golden-amber stained-glass shimmer of Doorway Sixteen settled seamlessly into our new home. Peeking across its threshold for ten joyful seconds, we saw Keepers' Hall's Star-Court waiting frozen on the exact rose-violet sunset breath where we had left it an hour ago—ready for us to roll back and forth anytime day or night, freezing Earth whenever we stepped into Vaeloria and freezing Vaeloria whenever Monday morning classes or work shifts called us back to Norfolk.
+
+***
+
+#### 10:20 PM — Seventy-Six Inches of Oak King Bed, and Why Only One Bedroom Ever Made Sense
+
+By twenty past ten that Sunday night, cold December rain had begun pattering steadily against the double-hung bedroom window of Apartment 1A, and every familiar piece of our life was tucked right where our hands knew how to find it.
+
+Along the right wall stood our scuffed oak dresser—topped by our nineteen-inch rabbit-ear television swiveled cleanly toward the pillows, my brushed-silver VCR and DVD combo deck glowing green at *10:20*, and Grandpa Walter's silver-framed portrait angled forty-five degrees inward so his machinist smile faced our pillows. Beside the wide doorway sat both of our black manual wheelchairs side by side with two full feet of unobstructed floor clearance to spare, while all four of our single-tube Lofstrand forearm crutches—my shorter matte-silver pair and Gwen's taller matte-charcoal pair—leaned neatly in height order against the solid-oak footboard.
+
+And occupying the center of our one shared bedroom stood our brand-new seventy-six-by-eighty-inch king-sized bed, heaped with soft cream quilts and draped across the middle in Grandpa Walter's dark-green and navy-blue plaid wool blanket.
+
+Climbing onto the center of that wide mattress in a clean navy t-shirt while Gwen stretched all six-foot-one of her frame out along my right side in her burgundy sleep tee and Mallory set her thin silver wire-rimmed glasses on the left oak nightstand before curling warm along my left side in her cream tee, twenty-two extra inches of Earth mattress felt like pure heaven compared to Studio 205.
+
+*[On all other Earth routes:]*
+
+"Okay, official engineering verdict," Mallory murmured happily on my left, lacing her warm fingers right through mine atop Grandpa Walter's plaid blanket while listening to December rain patter gently against our Ghent garden window. "Seventy-six inches on Earth ties Keepers' Hall for second-best bed in the known universe."
+
+"Zero elbows hanging off the edge, zero broken elevators before Monday's Latin bell, and nobody ever driving back to Virginia Beach alone again," nineteen-year-old Gwen sighed contentedly along my right shoulder, reaching across to give me our warm, unhurried ten-second goodnight hug first before settling into her pillow with six spare inches past her ankles.
+
+Lying warm and unhurried right in the middle between my sister and my girlfriend—with Monday morning's six-minute bus ride to CCHR waiting gently outside our step-free front door, and all of twin-moon Vaeloria shimmering patiently on our bedroom wall whenever Tuesday evening arrived—every piece of both worlds finally fit under one roof.
+
+Within five quiet minutes, listening to Norfolk rain and two steady breaths beside me, all three of us drifted peacefully off to sleep together.
+
+* * *
+
+*[If continuing from the Full Seattle Pathfinder Route:]*
+
+***
+
+#### 2:10 AM — No Rose-Quartz Hearth-Chord on Earth, and Safe Between Both Women
+
+![Inside the dim, rainy-night bedroom of their step-free Norfolk ground-floor one-bedroom apartment with green VCR digits glowing 2:10 on the oak dresser and streetlamp rain streaking a standard apartment window, twenty-four-year-old Nolan Lennox sits halfway up shaken and frightened right in the middle of their wide oak king-sized bed under Grandpa Walter's green-and-navy plaid wool blanket while tall nineteen-year-old sister Gwen Lennox wraps both warm safe-person arms protectively around his shoulders on his right side and twenty-four-year-old girlfriend Mallory Walsh—thin silver wire-rimmed glasses slipped back on—sits close on his left side holding both of his hands steady until his breathing calms.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e002/e002_c009_p002_ghent_king_bed_earth_night_comfort.jpg#fullwidth)
+
+At ten minutes past two on Monday morning—five hours before my alarm for CCHR's winter-term lab prep—an unfamiliar radiator valve hissed sharp in the baseboard at the exact instant an ambulance siren wailed past Hampton Boulevard in the rain.
+
+On Vaeloria, Keepers' Hall's geothermal rose-quartz bedrock and star-moss Hearth-Chord hummed straight through our canopy bed all night long, cradling my scarred nervous system in nine unbroken hours of deep, dreamless sleep.
+
+Here on Earth, there was no rose-quartz Hearth-Chord beneath our nineteen-twenties oak floorboards—only the cold, dark planet where Pasco's steel restroom deadbolt had clicked shut behind my back while my crutches sat out of reach.
+
+Before my conscious mind even remembered what city we were in, terror tore me straight upright in the middle of the new king bed—heart hammering violently against my ribs, palms slick with cold sweat, throat locked tight in the unfamiliar shadow geometry of a brand-new room as my eyes darted wildly in the dark.
+
+I didn't stay alone inside that panic for even two seconds.
+
+Because we hadn't leased a two-bedroom apartment that shut me behind drywall by myself—because both women who loved me knew my Earth nights still carried Pasco in my bones—help was already touching both sides of my ribs before my first ragged breath finished.
+
+Right on my right side, six-foot-one Gwen rose immediately onto her knees and wrapped both long, warm, familiar arms securely around my shaking shoulders and chest in our deep safe-person embrace, resting her cheek firmly against my hair without rushing me. Right on my left side, Mallory reached smoothly to the oak nightstand, slipped her thin silver wire-rimmed glasses onto her nose so I could see her steady blue-gray eyes clearly in the streetlamp glow, and folded both of my trembling hands warmly inside hers atop Grandpa Walter's plaid wool blanket.
+
+"Hey, Nolan—breathe with us, we've got both sides of you," Gwen whispered steadily against my temple, matching her slow ribcage rise to mine.
+
+"Check the room with me, Nolan," Mallory murmured in low, calm, literal sentences right beside my left ear, never pulling on my wrists, simply anchoring my knuckles warmly against her heart. "Green *2:10* on your VCR clock. Apartment 1A in Ghent, ground floor, deadbolted from the inside. Your matte-silver crutches are right at our footboard, both wheelchairs are unlocked by the door, Keepers' Hall is shimmering quiet on our wall six feet away, and Tammy is locked inside Purdy three thousand miles west for the next eighteen years."
+
+Feeling Gwen's steady arm across my right ribs and Mallory's warm fingers laced around my left—an unbreakable human fortress on both sides of me where nobody could ever reach me in the dark—the suffocating tunnel around my chest slowly let go. My shoulders dropped an inch, then two, as real air reached the bottom of my lungs again.
+
+"Sorry I woke both of you up on night one," I whispered shakily, leaning my forehead briefly against Gwen's shoulder while holding tight to Mallory's hands.
+
+"Don't you ever apologize for needing us, shortstop," Gwen said fiercely and tenderly at once, kissing the crown of my head. "Why do you think all three of us picked one bedroom and seventy-six inches of mattress?"
+
+"Every single night we sleep on Earth, Nolan, you stay right here in the middle between Gwen and me for as many years as it takes," Mallory said softly, kissing my knuckles before setting her glasses back on the nightstand as the three of us eased slowly back down onto the pillows together—Gwen curled warm and protective along my right side, Mallory tucked flush and steady along my left, and Grandpa Walter's plaid blanket pulled snug across all three of our shoulders.
+
+Listening to December rain patter softly outside our garden window while two steady heartbeats flanked me in the dark, the fear quieted down to a gentle ember—and right in the middle of my two safe women, I closed both eyes and drifted back to sleep on Earth.
+
+***
+
+*[← Return to the Story Crossroads](#crossroads-borderland-three-roads)*
+

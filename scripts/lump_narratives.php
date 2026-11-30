@@ -618,6 +618,7 @@ foreach ($narrativeDirs as $narrativeDir) {
 
             $out = '';
             $cursorStartAfter = $initialStartAfter;
+            $emittedRejoinAnchors = [];
 
             foreach ($cxs as $cx) {
                 $stopBound = $cx['_bounds'];
@@ -634,7 +635,7 @@ foreach ($narrativeDirs as $narrativeDir) {
                 if ($containerKey === '' && $cursorStartAfter !== null && !empty($rejoinBoundsByRel)) {
                     foreach ($rejoinBoundsByRel as $rjInfo) {
                         $rjb = $rjInfo['bounds'];
-                        if ($rjb > $cursorStartAfter && $rjb <= $stopBound) {
+                        if ($rjb > $cursorStartAfter && $rjb <= $stopBound && empty($emittedRejoinAnchors[$rjInfo['anchor']])) {
                             /* Inclusive upper bound right before `[rEra, rChap, rPart]`:
                              * if `rPart > 1`, stop at `[rEra, rChap, rPart - 1]`; else if `rChap > 1`,
                              * stop at `[rEra, rChap - 1, 999999]`; else `[rEra - 1, 999999, 999999]`. */
@@ -645,6 +646,7 @@ foreach ($narrativeDirs as $narrativeDir) {
                             $out .= "***\n\n";
                             $out .= "#### All Earlier Story Paths Converge Here {#" . $rjInfo['anchor'] . "}\n\n";
                             $out .= "***\n\n";
+                            $emittedRejoinAnchors[$rjInfo['anchor']] = true;
                             $cursorStartAfter = $preRjStop;
                         }
                     }
@@ -705,8 +707,12 @@ foreach ($narrativeDirs as $narrativeDir) {
                 }
 
                 /* If an option continues inline inside `$containerDir`, emit its `# Story Path:`
-                 * banner and advance `$cursorStartAfter = $stopBound`; otherwise set a sentinel
-                 * `[999999, 999999, 999999]` so no trailing chapters are emitted after pure `paths_dir` forks. */
+                 * banner and advance `$cursorStartAfter = $stopBound`.
+                 * Otherwise, if this is a pure `paths_dir` Diamond Split where branches converge back
+                 * onto a shared `"rejoin_part"` (such as `borderland-three-roads` rejoining `e002/c005/p001.md`),
+                 * emit the `{#crossroads-rejoin-...}` convergence banner and position `$cursorStartAfter`
+                 * immediately before that rejoined chapter so all post-convergence chapters compile into the eBook!
+                 * Only set `[999999, 999999, 999999]` when a pure `paths_dir` fork has zero `rejoin_part` (terminal endings). */
                 if ($inlineOpt !== null) {
                     $inlIdSlug = slugify((string)($inlineOpt['id'] ?? 'inline-path'));
                     $inlLabel = trim((string)($inlineOpt['label'] ?? 'Story Path'));
@@ -718,12 +724,59 @@ foreach ($narrativeDirs as $narrativeDir) {
                     $out .= "*[← Return to the Story Crossroads](#{$cxAnchor})*\n\n";
                     $cursorStartAfter = $stopBound;
                 } else {
-                    $cursorStartAfter = [999999, 999999, 999999];
+                    $diamondRjInfo = null;
+                    if ($containerKey === '') {
+                        foreach ($cxOptions as $dOpt) {
+                            $dRjRel = ltrim(str_replace('\\', '/', trim((string)($dOpt['rejoin_part'] ?? ''))), '/');
+                            if ($dRjRel !== '' && isset($rejoinBoundsByRel[$dRjRel])) {
+                                $candRj = $rejoinBoundsByRel[$dRjRel];
+                                if ($diamondRjInfo === null || $candRj['bounds'] < $diamondRjInfo['bounds']) {
+                                    $diamondRjInfo = $candRj;
+                                }
+                            }
+                        }
+                    }
+                    if ($diamondRjInfo !== null) {
+                        $drb = $diamondRjInfo['bounds'];
+                        $preDiamondStop = $drb[2] > 1
+                            ? [$drb[0], $drb[1], $drb[2] - 1]
+                            : ($drb[1] > 1 ? [$drb[0], $drb[1] - 1, 999999] : [$drb[0] - 1, 999999, 999999]);
+                        $out .= "***\n\n";
+                        $out .= "#### All Earlier Story Paths Converge Here {#" . $diamondRjInfo['anchor'] . "}\n\n";
+                        $out .= "***\n\n";
+                        $emittedRejoinAnchors[$diamondRjInfo['anchor']] = true;
+                        $cursorStartAfter = $preDiamondStop;
+                    } else {
+                        $cursorStartAfter = [999999, 999999, 999999];
+                    }
                 }
             }
 
-            /* 4. Emit any remaining `inline_continuation` chapters after the final Crossroads in this container. */
+            /* 4. Emit any remaining post-Crossroads / post-convergence chapters after the final Crossroads in this container. */
             if ($cursorStartAfter === null || $cursorStartAfter[0] < 999999) {
+                if ($containerKey === '' && $cursorStartAfter !== null && !empty($rejoinBoundsByRel)) {
+                    /* Sort convergence points chronologically so any trailing rejoin anchors land in exact chapter order. */
+                    $sortedTrailingRejoins = array_values($rejoinBoundsByRel);
+                    usort($sortedTrailingRejoins, static function ($a, $b) {
+                        return $a['bounds'] <=> $b['bounds'];
+                    });
+                    foreach ($sortedTrailingRejoins as $trRj) {
+                        $trb = $trRj['bounds'];
+                        if ($trb > $cursorStartAfter && empty($emittedRejoinAnchors[$trRj['anchor']])) {
+                            $preTrStop = $trb[2] > 1
+                                ? [$trb[0], $trb[1], $trb[2] - 1]
+                                : ($trb[1] > 1 ? [$trb[0], $trb[1] - 1, 999999] : [$trb[0] - 1, 999999, 999999]);
+                            if ($preTrStop > $cursorStartAfter) {
+                                $out .= renderEraDirectoryRange($containerDir, $baseDir, $preTrStop, $cursorStartAfter);
+                            }
+                            $out .= "***\n\n";
+                            $out .= "#### All Earlier Story Paths Converge Here {#" . $trRj['anchor'] . "}\n\n";
+                            $out .= "***\n\n";
+                            $emittedRejoinAnchors[$trRj['anchor']] = true;
+                            $cursorStartAfter = $preTrStop;
+                        }
+                    }
+                }
                 $lastCx = end($cxs);
                 $lastAnchor = 'crossroads-' . slugify((string)($lastCx['id'] ?? 'story-crossroads'));
                 $tail = renderEraDirectoryRange($containerDir, $baseDir, null, $cursorStartAfter);
