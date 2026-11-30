@@ -2569,6 +2569,8 @@ Now, at half past three on Saturday afternoon, December first—forty-two days a
 
 Adjusting her thin silver wire-rimmed glasses with warm pink dusting her freckles, Mallory confessed plainly that she had been quietly in love with me ever since Store Four-Twenty-One, shared our warm, massively earned first two-armed hug right outside Door 205 while Gwen beamed inside with wholehearted sisterly approval, and asked me out on our first official Friday-night date up in Ghent.
 
+That evening, after Gwen printed *Gwendolyn M. Lennox* right beside *Nolan W. Lennox* on our Studio 205 co-tenant addendum and bumped both elbows inside the narrow three-foot bathroom—laughing as we agreed two grown siblings sharing an eleven-foot room would get changed comfortably out in the main room, gently melting my old Pinecrest Court habit of hunching my shoulders shyly toward the plaster wall—I pulled a silver retail *Quantum OS 2000 Professional* disc out of my CD wallet and upgraded Gwen's crashing laptop so her twin-moon orbital simulation ran smooth and crash-free beside our corner bed all winter long.
+
 ***
 
 *Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p019) • [← Return to the Story Crossroads](#crossroads-salt-lake-midnight-2001)*
@@ -2624,7 +2626,7 @@ Lifting the beige corded handset halfway off its wall hook with my right hand, I
 *Select a Story Path below to jump directly to your chosen continuation:*
 
 1. [**Dial Store #421 Right Now to Ask If Nolan Worked Last Night**](#crossroads-path-pasco-early-intercept) — Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.
-2. [**Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight**](#crossroads-path-seattle-full-exodus-rescue) — Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, Norfolk Police's fugitive arrest, and Tammy's Pasco felony trial and 20-year sentencing.
+2. [**Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight**](#crossroads-path-seattle-full-exodus-rescue) — Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.
 
 ***
 
@@ -2906,13 +2908,15 @@ Now, at half past three on Saturday afternoon, December first—forty-two days a
 
 Adjusting her thin silver wire-rimmed glasses with warm pink dusting her freckles, Mallory finally told me a secret I had never once guessed back in August: she had been quietly in love with me ever since Store Four-Twenty-One, shared our warm, massively earned first hug right outside Door 205 while Gwen beamed inside with wholehearted sisterly approval, and asked me out on our first official Friday-night date up in Ghent.
 
+That evening, once Danny and Mallory headed home and Gwen printed *Gwendolyn M. Lennox* right beside *Nolan W. Lennox* on our Studio 205 co-tenant addendum, my six-foot-one sister bumped both elbows inside our three-foot bathroom trying to balance on one foot—laughing as we agreed two grown siblings sharing an eleven-foot room would simply get changed out in the main studio, gently melting my old Pinecrest Court habit of hunching my shoulders toward the plaster wall—before I pulled out a silver retail *Quantum OS 2000 Professional* disc from my CD wallet and upgraded Gwen's crashing laptop so her twin-moon orbital simulation hummed crash-free beside our corner bed all winter long.
+
 ***
 
 *Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p019) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
 # Story Path: Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight {#crossroads-path-seattle-full-exodus-rescue}
 
-*Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, Norfolk Police's fugitive arrest, and Tammy's Pasco felony trial and 20-year sentencing.*
+*Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.*
 
 *[← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
@@ -3236,7 +3240,7 @@ Refusing to wait five minutes on dead landline circuits, Grandpa backed his silv
 
 With the front deadbolt turned and all four of our matte-silver and matte-charcoal Lofstrand forearm crutches lined up neatly beside the sofa bed, Gwen climbed straight under Grandpa's dark-green and navy-blue plaid wool blanket beside me and locked both arms tightly around my shoulders—quieting the tremor in my hands the way only my sister could while the three of us held onto each other under one safe Chesapeake roof until dark.
 
-### Part 6: Eighteen Candles Around Grandpa's Table, Ray's Home Line, and Studio 205
+### Part 6: Eighteen Candles Around Grandpa's Table, Every Trick to Save the House, and Ray's Home Line
 
 **Date:** 2001-10-19 at 18:30 America/New_York
 
@@ -3246,21 +3250,161 @@ With the front deadbolt turned and all four of our matte-silver and matte-charco
 
 Sitting right across Grandpa Walter's warm kitchen table off Eden Way North on Friday evening, October nineteenth—watching yellow wax drip down eighteen crooked birthday candles on a homemade chocolate sheet cake instead of staring at a hospital wall three thousand miles away—made every ounce of fighting my way back from Washington worth it.
 
-Even after Grandpa's tired heart had quietly slipped onto home supplemental oxygen at the end of September, seventy-nine-year-old Walter Lennox sat beaming at the head of the table beneath his dark-green and navy-blue plaid wool blanket as I sang *Happy Birthday* across the laminate tabletop and newly eighteen-year-old Gwen blew all eighteen flames out in one gust. And when I rubbed my damp palms on my jeans and asked nervously whether my six-foot-one sister would really want to move with me into a tiny eleven-by-eighteen-foot Norfolk studio with one corner full-sized bed once my written notice dropped my name off Tammy's Pinecrest Court lease on November thirtieth—since Tammy had stayed out west without ever signing an early roommate release—Gwen rolled two feet around the table corner and threw both arms around my neck shouting *A million times yes!*
+Even after Grandpa's tired heart had quietly slipped onto home supplemental oxygen at the end of September, seventy-nine-year-old Walter Lennox sat beaming at the head of the table beneath his dark-green and navy-blue plaid wool blanket as I sang *Happy Birthday* across the laminate tabletop and newly eighteen-year-old Gwen blew all eighteen flames out in one gust. And when I rubbed my damp palms on my jeans and asked nervously whether my six-foot-one sister would really want to move with me into a tiny eleven-by-eighteen-foot Norfolk studio with one corner full-sized bed if we couldn't save the house once my written notice dropped my name off Tammy's Pinecrest Court lease on November thirtieth—since Tammy had stayed out west without ever signing an early roommate release—Gwen rolled two feet around the table corner and threw both arms around my neck shouting *A million times yes!*
 
 Reaching both thin machinist hands across the tablecloth to cover Gwen's hand and mine together, Grandpa Walter smiled the most peaceful smile I had ever seen.
 
-"Two grown Lennoxes under one roof come December," Grandpa whispered softly. "Look after each other now."
+"Two grown Lennoxes under one roof," Grandpa whispered softly. "Look after each other now."
 
 Sometime before six o'clock the next morning—with Gwen legally eighteen beyond any social-services claim and both of us safe beside him for the past seven weeks—Grandpa Walter slipped away peacefully in his sleep.
 
-Across the six aching weeks Gwen and I lived alone together in the house after Grandpa passed, we tried every single trick in the book to keep our adapted childhood home—above all Gwen, who fought three bank officers and two tax offices tooth and nail because she knew every ramp, thirty-six-inch lever doorway, and quiet maple-shaded room of Grandpa's house was my lifelong autistic safe place after everything Tammy had done to me. We carried Grandpa's probated will to the mortgage bank and Tidewater Maritime Credit Union begging for a federal family-heir loan assumption, checked city senior-tax carryovers and VA Navy survivor rules that expired or stopped short of grandchildren, asked for a school-year hardship forbearance on a callable ninety-day medical note, ran midnight graph-paper boarder math before Gwen realized putting three loud strangers upstairs would destroy the very quiet sanctuary my nervous system needed, and shut down Gwen's offer to drop out of junior year for overnight stocking shifts. Even after Gwen spotted a twenty-eight-hour-a-week seated Part-Time Campus Computer Lab and Helpdesk Technician opening downtown at the Community College of Hampton Roads Norfolk Campus inside the Martin Building in early November—where I left Blue Tech's corporate eight-hundred verification line off my application just as Ray Halstead had warned me in Seattle, wrote Ray's direct home phone number into the supervisor box so Ray could deliver a glowing fifteen-minute review, and started mid-November at two dollars more an hour than retail—twenty-eight part-time campus hours still couldn't refinance a six-figure medical home-equity lien on nearly three thousand square feet before January's foreclosure deadline, forcing us to list Grandpa's house and hold a mid-November estate sale.
+***
 
-On Saturday afternoon, December first—forty-two days after Grandpa's passing, with an *UNDER CONTRACT* rider on our Chesapeake lawn and Gwen hugging me fiercely in the doorway promising to turn eleven-by-eighteen-foot Studio 205 into my brand-new safe place—we unlocked our second-floor efficiency inside Harborview Towers overlooking The Hague inlet off West Brambleton Avenue in Norfolk, six blocks from Ghent High School where Gwen transferred Monday morning to finish eleventh grade, and one six-minute ride down CVTA Route 2 or Route 11 from my CCHR lab bench. When Mallory Walsh carried our rolling microwave-cart pantry inside, took one look at our single corner full-sized bed draped in Grandpa Walter's plaid blanket, and surprised both Gwen and me by saying plainly that sharing the one bed that fit so Gwen wasn't out on the street made complete engineering sense—before walking out onto the second-floor stairwell landing to confess a secret I had never once suspected back in Seattle: that she had been quietly in love with me ever since Store Four-Twenty-One, and becoming my girlfriend—every outward piece of our life clicked whole.
+#### November 2001 — Every Trick in the Book, Ray Halstead's Home Phone, and Two Keys for December First
 
-Only deep in the middle of the night inside Studio 205—curled close beside Gwen under Grandpa's plaid blanket whenever a radiator pipe clanked or footsteps echoed past Door 205—did my chest still jolt awake in cold terror remembering Pasco's deadbolt, wondering whatever had become of the police report Seattle officers had forwarded across the mountains to Pasco while winter melted quietly into late spring.
+Across the first three weeks of the six aching weeks Gwen and I lived alone together in the house after Grandpa passed, we tried every single trick in the book to keep our adapted childhood home—above all Gwen, who fought three bank officers and two tax offices tooth and nail because she knew every sturdy driveway ramp, thirty-six-inch lever doorway, roll-under vanity, and quiet maple-shaded room of Grandpa's house was my lifelong autistic safe place after everything Tammy had done to me.
 
-### Part 7: The Admiral Center, Handcuffs on Monticello Avenue, and Pleading Not Guilty
+Side by side in our manual wheelchairs, we carried Grandpa's probated will to the lienholder bank and Tidewater Maritime Credit Union begging for a federal family-heir loan assumption, only to learn that Grandpa's nineteen-ninety-eight coronary bypass and hospital oxygen line sat on a callable home-equity medical lien due within ninety days of death unless refinanced in full. We wheeled into Chesapeake's Real Estate Assessor office and phoned the Veterans Affairs regional desk hunting for senior tax deferrals or Navy widower exemptions that expired the morning Grandpa died or stopped short of grandchildren. We pleaded for a school-year hardship forbearance until Gwen finished high school, stayed up past midnight sketching upstairs-boarder math on graph paper before Gwen tore the sheet in half realizing three loud strangers upstairs would destroy the exact predictable quiet my traumatized nervous system needed, and shut down Gwen's fierce offer to drop out of junior year for overnight stocking shifts.
+
+Even after Gwen spotted a twenty-eight-hour-a-week seated Part-Time Campus Computer Lab and Helpdesk Technician opening downtown at the Community College of Hampton Roads Norfolk Campus inside the Martin Building in early November—where I left Blue Tech's corporate eight-hundred verification line off my application just as Ray Halstead had warned me in Seattle, wrote Ray's direct home phone number into the supervisor box so Ray could deliver a glowing fifteen-minute review of my Quantum OS 2000 diagnostics, and started mid-November at two dollars more an hour than retail—twenty-eight part-time campus hours still couldn't qualify to refinance a six-figure medical lien on nearly three thousand square feet before January's foreclosure cutoff.
+
+Out of miracles, Gwen and I stood holding each other on Grandpa's wide front porch ramp while an estate realtor tapped a white *FOR SALE* post into the November grass, tagged forty years of surplus household tools for a weekend estate sale so the mortgage bank couldn't swallow Grandpa's last dime in legal fees, and carried my fresh state-college paystubs across the Elizabeth River to sign our backup lifeboat lease for Saturday, December first: Studio 205 on the second floor of Harborview Towers off West Brambleton Avenue in Norfolk—six blocks from Ghent High School for Gwen, six minutes down CVTA Route 2 from my CCHR lab bench, and small enough for two Lennoxes to hold onto forever.
+
+### Part 7: Unlocking Studio 205, Smart Engineering, and Mallory Outside Door 205
+
+**Date:** 2001-12-01 at 14:30 America/New_York
+
+![Inside tiny rectangular Studio 205 on the second floor of Harborview Towers in Norfolk on moving afternoon, December 1, 2001, twenty-three-year-old Nolan Lennox (5-foot-7, heather-navy tee and jeans) and off-duty Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green zip cardigan over a cream tee, jeans, and sneakers) sit warmly side by side on the edge of the corner full-sized bed draped in Grandpa Walter's green-and-navy plaid wool blanket beside two wooden milk crates and both early-2000s laptops while eighteen-year-old Gwen Lennox (6-foot-1, heather-burgundy tee and jeans) smiles approvingly from her manual wheelchair with a mug of hot cocoa, all four single-tube Lofstrand forearm crutches leaning neatly against the footboard, the unobstructed dorm-fridge kitchen and rolling microwave pantry cart in the back, and the swiveled rabbit-ear CRT television and silver VCR/DVD combo on the oak dresser.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p015_mallory_visits_studio_205.jpg)
+
+#### 2:30 PM — Groaning Hydraulic Brass, Eleven by Eighteen Feet, and Smart Engineering
+
+Brass lattice gates clanked shut across the wood-paneled cab of Harborview Towers' nineteen-sixty-five lobby elevator, and the hydraulic ram groaned beneath our wheels like an iron river barge before lifting Gwen, Mallory Walsh, and me up toward the second floor with our rolling wire microwave-cart pantry wedged steady between our knees.
+
+"Built the year before Grandpa retired his machinist calipers," eighteen-year-old Gwen grinned from her manual wheelchair as the floor indicator clicked slowly from *L* to *2*, trying with everything in her six-foot-one frame to keep my shoulders from tightening after we had just watched an *UNDER CONTRACT* rider go up on Grandpa Walter's Chesapeake lawn that morning. "Takes forty seconds a story, zero modern chimes, and wide enough for two chairs plus half a kitchen."
+
+"Slow hydraulic relays outlast solid-state boards ten to one," Mallory agreed warmly, steadying my white microwave on top of the wire cart in her off-duty forest-green zip cardigan, cream t-shirt, jeans, and dry sneakers. Ever since corporate's automated three-strike computer had terminated my Store Four-Twenty-One badge back on August twenty-fourth while I was trapped westbound past Denver—and especially since flying all the way to Seattle beside Gwen over Labor Day weekend to bring me home from Puget Sound General—Mallory had checked in on Gwen and me nearly every week through Grandpa Walter's final autumn, insisting on driving up to West Brambleton Avenue off the clock today once Danny from Blue Tech's warehouse unloaded my heavy bedframe and oak dresser off his pickup.
+
+At midnight last night, November thirtieth—three full months after Tammy abandoned me in Seattle to ride a city bus south to her cousin Travis in Kent without ever signing an early roommate release—my ninety-day written non-renewal notice had finally expired on Mr. Pruitt's desk and severed my name off that Pinecrest Court trailer lease forever.
+
+Holding the fresh brass key the ground-floor leasing office had just handed us, I rolled six paces down the quiet second-floor terrazzo corridor, turned the deadbolt on white apartment door *205*, and pushed the centered door inward.
+
+Even after measuring the empty room twice with a steel tape in November, seeing all of our remaining earthly belongings inside Studio 205 at once made my breath catch.
+
+Designed in nineteen-sixty-five as an eleven-by-eighteen-foot efficiency for one solitary bachelor who didn't own two manual wheelchairs, our entire new home fit inside a single rectangular sweep past the short left-hand entry closet return. Tucked flush into the far left corner beneath a small beige window air-conditioner overlooking The Hague inlet sat my fifty-four-inch full-sized oak bed, already draped by Danny and Gwen in Grandpa Walter's dark-green and navy-blue plaid wool blanket to serve as our bed at night and our only couch by day. Along the stepped-in front-right wall stood my scuffed four-drawer oak dresser—top two drawers Gwen's, bottom two mine—topped by my chunky nineteen-inch television with V-shaped metal rabbit ears and my brushed-silver dual-deck VCR and DVD combo unit swiveled cleanly toward the corner pillows alongside Grandpa Walter's silver-framed photograph. Just past the dresser, where the right wall recessed two feet outward beside a narrow three-foot pine bathroom door, sat clear floor space to park both wheelchairs, while along the unobstructed back-right wall ran a miniature galley kitchen: an under-counter dorm mini-fridge with open swing clearance, a narrow single sink, a compact four-burner natural-gas oven, and—once Mallory rolled our wire cart neatly against the counter end—our microwave perched above three wire shelves of canned soup, rolled oats, peanut butter, and hot-cocoa packets.
+
+All at once, remembering how strangers in Tidewater stared whenever two grown siblings didn't fit a textbook floorplan, heat rushed straight up my collar toward my ears.
+
+"It's definitely a one-person nineteen-sixties box," Gwen spoke up smoothly in a clear, matter-of-fact voice before any awkward hush could settle, parking her wheelchair beside the oak dresser while gesturing lightly toward the plaid-covered mattress in the corner. "Eleven feet wide and two wheelchairs means zero room for a sofa or a twin frame without blocking the bathroom and kitchen, so Nolan and I share the full bed—same way we grew up sharing Grandpa Walter's pull-out sofa downstairs."
+
+"Yeah," I added honestly, transferring onto my matte-silver single-tube Lofstrand forearm crutches so my folded wheelchair tucked cleanly beside the bathroom jamb. "Didn't want to surprise you when there wasn't a bedroom hallway."
+
+Mallory stood right in the center of our scuffed honey-oak floorboards, glanced once from Grandpa Walter's framed photograph beside the green VCR clock to the two wooden milk crates holding our closed laptops by the footboard and the single plaid-covered corner bed—and didn't blink weirdly, flinch, or look uncomfortable for even half a second.
+
+Behind her thin silver wire-rimmed glasses, her clear blue-gray eyes ran the exact real-world math in one beat: Grandpa Walter's six-figure hospital lien forcing the sale of our childhood house, my brand-new twenty-eight-hour-a-week campus computer lab job six minutes down CVTA Route 2 at the CCHR Norfolk Campus barely clearing a three-hundred-ninety-five-dollar efficiency, and an eighteen-year-old sister starting eleventh grade Monday morning six blocks away at Ghent High School. Either brother and sister shared one bed under one safe roof, or Gwen was out on the street.
+
+"Makes complete sense to me," Mallory said simply, her tone so natural and unbothered that both Gwen and I blinked in pure relief. "If you hadn't shared the one bed that fit in here after your grandpa's house sold, Gwen wouldn't have had anywhere safe to live while finishing high school. Honestly, that's smart engineering—and your TV swivel angle to the pillows is spot-on."
+
+Gwen's face broke into the widest, brightest grin I had seen on my sister since October nineteenth, and two full inches of tension dropped straight out of my shoulders.
+
+"Plug that microwave in right now, Mallory Walsh—you officially get the first mug of cocoa in Studio 205!" Gwen laughed happily, tearing open a cardboard packet by the sink.
+
+For the next hour, while pale December clouds drifted over The Hague outside our window air-conditioner and table lamps warmed the cream plaster walls, the three of us Christened our tiny lifeboat over steaming ceramic mugs—me and Mallory sitting side by side on the edge of the plaid-covered full-sized bed with all four single-tube Lofstrand forearm crutches leaned in neat height order against the wooden footboard while Gwen smiled from her wheelchair with both hands wrapped around her mug, sketching out the three-to-two binary twin-moon orbital equations she was itching to test once we unpacked our power strips.
+
+***
+
+#### 4:05 PM — Zero Supervisor Pin and Plain Syntax Outside Door 205
+
+When four o'clock twilight began deepening across West Brambleton Avenue and Mallory stood up with her canvas tote to beat Saturday tunnel traffic back toward Kempsville, I slipped my forearms into my matte-silver crutches and walked two paces out onto the quiet second-floor terrazzo landing beside the stairwell to see her off.
+
+Pulling white apartment door *205* half-shut behind us so the draft wouldn't chill Gwen, Mallory stopped beside the black iron stair rail, tucked a loose strand of copper-auburn hair behind her right ear, and looked straight up into my hazel eyes with zero riddles or subtext between us.
+
+"Your new place already feels ten times warmer than any big house with loud people in it, Nolan," Mallory said softly. Then faint pink dusted the freckles across the bridge of her nose, though her voice stayed calm and crystal-clear. "Before I head down those twenty-two stairs, though, there's something I've been waiting more than three months to tell you in plain English—now that you're settled into your CCHR lab bench, your grandfather's move is behind you, and I haven't been your supervisor since August twenty-fourth."
+
+My pulse gave a sudden, astonished jump beneath my heather-navy shirt. "Plain English is always my best language."
+
+"Back in Seattle over Labor Day weekend, when you were climbing out of a hospital bed after everything Tammy did to you in Pasco, the absolute last thing you needed on Earth was somebody crowding you with feelings while you couldn't sleep," Mallory said honestly, resting one warm hand gently over my wrist just above my silver crutch grip. "That's why I kept every boundary strictly steady while we got you home and helped you through losing your grandfather. Now that you're safe under your own roof and working at the college, I don't want you ever having to guess: I've quietly been in love with you ever since our breakroom kernel talks at Store Four-Twenty-One, Nolan. Keeping it behind my supervisor collar pin while you worked in my department was my own ethical rule—never a lack of wanting to date you."
+
+Every word landed clean, literal, and unmistakable right in the center of my chest. Warmth rushed all the way to the tips of my ears—not anxious heat, just pure, stunned joy after two years of being told my literal brain was too broken for anyone steady to want.
+
+"You... really didn't care about our tiny room, or how jumpy I still get at loud doors?" I asked quietly, wanting to be one hundred percent sure I hadn't misread a single syllable.
+
+"Not one bit," Mallory smiled, her blue-gray eyes crinkling warmly behind her thin silver lenses. "We move at your exact pace, zero hidden tests, zero yelling, ever. So when I ask if I can drive back up to Ghent next Friday evening after your CCHR shift and take you out on our first official dinner date—is that clear enough syntax?"
+
+A huge, unhurried grin broke straight across my face.
+
+"Crystal clear," I answered happily. "Friday night after my CCHR shift—it's a date."
+
+For two quiet heartbeats neither of us moved toward the stairwell. Leaning both of my matte-silver single-tube Lofstrand forearm crutches neatly side by side against the painted corridor wall beside doorframe *205* while resting one steady hand briefly on the jamb, I asked the one question rising straight from my ribs.
+
+"Mallory... can I hug you right here?"
+
+Behind her wire-rimmed glasses, Mallory's eyes shone bright as she stepped gently inside my reach—never grabbing abruptly or pinning my arms, letting me wrap both hands securely around her forest-green cardigan at my own speed while her warm arms circled my shoulders in a long, quiet, deeply earned hug right outside Door 205.
+
+Three feet away through the half-open white doorway of Studio 205, eighteen-year-old Gwen sat motionless in her manual wheelchair with her cocoa mug forgotten in both hands—beaming out at the two of us with shining green-hazel eyes and the proudest, most wholeheartedly approving sisterly grin on Earth.
+
+![On the warm-lit second-floor terrazzo corridor landing outside half-open white apartment door 205 at Harborview Towers in Norfolk on December 1, 2001, twenty-three-year-old Nolan Lennox and twenty-four-year-old Mallory Walsh share their warm, massively earned first two-armed hug beside Nolan's two matte-silver single-tube Lofstrand forearm crutches leaning neatly against the wall while eighteen-year-old sister Gwen Lennox sits in her manual wheelchair holding a mug of hot cocoa just inside the doorway, beaming with proud, wholehearted sisterly approval]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p016_mallory_first_hug_landing.jpg#fullwidth)
+
+### Part 8: Two Names on the Studio Lease, Learning Not to Hide, and Quantum OS 2000
+
+**Date:** 2001-12-01 at 19:45 America/New_York
+
+![Inside tiny rectangular Studio 205 on the second floor of a 1965 Norfolk high-rise featuring Nolan's corner full-sized bed draped in Grandpa Walter's green-and-navy plaid blanket, a wooden dresser with a swiveled rabbit-ear CRT television and silver VCR/DVD combo aimed toward the bed, an unobstructed tiny kitchen with an under-counter dorm fridge, narrow natural-gas oven, and rolling microwave pantry cart, two early-2000s laptops, and two parked manual wheelchairs, barefoot twenty-three-year-old Nolan Lennox (5-foot-7) and his taller eighteen-year-old sister Gwen Lennox (6-foot-1) share a warm, joyful hug beside all four of their single-tube Lofstrand forearm crutches.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p002_two_names_studio_lease.jpg)
+
+#### 7:45 PM — Two Lennoxes on the Addendum and Grandpa's Baton
+
+"Okay, now that the cocoa dishes are dry and the cardboard's flattened, look around—it really is tiny," Nolan winced sheepishly on his matte-silver forearm crutches, glancing from our rolling wire microwave-cart pantry to the single fifty-four-inch bed tucked under the window air-conditioner as old habits from Tammy's put-downs tried to pull his shoulders inward. "I know you're six-foot-one, Gwenny, and dropping down from Grandpa's adapted house and your own bedroom upstairs to splitting one full bed and two dresser drawers is—"
+
+I didn't let my big brother finish apologizing for keeping a roof over my head. Stepping across the narrow strip of honey-oak floor on my tall matte-charcoal forearm crutches, I wrapped both long arms firmly around my five-foot-seven brother and rested my chin happily on top of his tousled brown hair.
+
+"Nolan, stop right there," I smiled, giving him one of our deep, unhurried squeezes until his breathing slowed against my collarbone. "First off, you and I have shared Grandpa's downstairs pull-out sofa bed every bad-leg night since we were little kids. Second, your girlfriend—yes, *your girlfriend*, Mallory Walsh!—literally just graded our apartment layout ten out of ten! Grandpa's bank lien clears at closing without touching us, Monday morning I walk six flat blocks to Ghent High without Chesapeake's attendance board breathing down my neck, and I'm living with my favorite person in the universe. Hand me that pen so I can put my name next to yours before we drop the envelope down the lobby chute!"
+
+Sitting cross-legged side by side in bare feet atop Grandpa Walter's dark-green and navy-blue plaid wool blanket on the corner full-sized bed two minutes later, Nolan beamed from ear to ear as he passed me a blue ballpoint pen off the milk-crate nightstand and watched me print *Gwendolyn M. Lennox* cleanly inside the co-tenant box right beside *Nolan W. Lennox*.
+
+Nolan still thought I was doing him a favor by folding my six-foot-one frame into an eleven-by-eighteen-foot rectangle instead of chasing dorm roommates after graduation. What my sweet, literal-minded brother didn't realize yet was that staying right beside him was the whole reason I had counted down every hour to turning eighteen in October.
+
+Growing up neurotypical five years behind a verbal autistic big brother, I had watched Grandpa Walter spend our whole childhood quietly translating a loud, sharp-edged neurotypical world for Nolan—decoding hidden sales pitches, unspoken social traps, and people whose smiles didn't match their motives—and I had seen firsthand in that Seattle hospital ward the unthinkable harm a cruel manipulator like Tammy had inflicted once she dragged Nolan beyond Grandpa's reach. Standing beside Grandpa Walter's peaceful bed the morning after my eighteenth birthday, I had promised him silently that the task of helping Nolan navigate the outside world had passed straight from Grandpa's machinist hands into mine. Even with Mallory stepping gently into Nolan's life at his exact pace, this eleven-by-eighteen-foot studio wasn't a temporary stopgap until brother and sister drifted apart. Nolan and I were staying together under one roof for the rest of our lives—sharing our home, sharing our bed whenever space demanded, and never letting anyone isolate him again.
+
+***
+
+#### 9:10 PM — Three-Foot Bathrooms, Unlearning the Wall Hunch, and Quantum OS 2000 Professional
+
+Spending our very first night together inside a one-room nineteen-sixties efficiency handed us three immediate tests before midnight—two practical, one straight out of Pasco.
+
+Test one announced itself ten minutes after nine when I carried my cotton sleep tee into the narrow three-foot bathroom to change out of my jeans. At six-foot-one on tall forearm crutches, my left elbow bumped the aluminum shower rod, my right cuff clipped the porcelain towel bar, and the rubber tip of my crutch wedged behind the cast-iron radiator riser—dropping me with a loud hollow thump onto the closed toilet lid.
+
+"Gwenny?! Are you hurt?" Nolan called instantly from beside the dorm fridge, careful never to touch a closed bathroom doorknob uninvited.
+
+"Zero bruises," I laughed, clicking the latch open after pulling my sleep pants up seated. "Just proved nobody over five feet tall can balance on one foot in that phone booth without cracking an elbow. Hanging a curtain across an eleven-foot room would trap both wheelchairs, Nolan, and we're both grown-ups—we're just getting changed out here."
+
+Nolan nodded quietly. Yet five minutes later, when he unbuttoned his flannel overshirt beside our shared oak dresser beneath the swiveled nineteen-inch rabbit-ear television, my chest pinched hard: faster than conscious thought, my brother pulled both shoulders tight toward his ears and angled his stocky five-foot-seven torso defensively toward the cream plaster wall—bracing himself in silent muscle memory against Tammy's sneers from Pinecrest Court and the violation of that locked Pasco restroom.
+
+Making a sad, pitying scene would have made Nolan feel exposed all over again. Instead, sitting cross-legged on Grandpa's plaid blanket unclipping my charcoal cuffs and pulling my burgundy sleep shirt over my head with zero rush or self-consciousness, I kept my voice warm, ordinary, and completely unbothered.
+
+"Hey, shortstop," I asked lightly, nodding toward our brushed-silver dual-deck VCR and DVD combo glowing green beneath the rabbit ears. "Did Danny pack our *Ad Astra* tapes in the top milk crate or the bottom one?"
+
+Halfway into his soft heather-navy t-shirt, Nolan blinked back over his shoulder—registering in real time that nobody in Studio 205 was staring, nobody was criticizing the faint childhood brace marks above his ankles, and nobody inside these four walls would ever touch him without permission or use his body to shame him. Slowly, visibly, two years of defensive armor melted out of my brother's spine as he turned calmly back toward the room without hunching at all.
+
+Right on cue came test number two: propped between us on the wooden milk crate beside the bed, my chunky gray laptop let out a harsh piezoelectric beep and froze solid on a bright-blue fatal-exception screen right in the middle of my twin-moon orbital plot.
+
+"Stupid Quantum OS 98," I groaned as the Version 4.10.1998 banner crawled back across the LCD. "Sixteen-bit memory leaks every twenty minutes."
+
+Nolan's whole face lit up. Reaching down into the zippered nylon CD wallet he had rescued from his Chesapeake desk drawer back in September, he pulled out a pristine silver retail disc he had bought on his employee discount back in spring before leaving Store Four-Twenty-One: *Quantum OS 2000 Professional*.
+
+"Slide that patient over here, astronomer," Nolan grinned, happiest on Earth whenever his hands had a clean technical problem to solve—backing up my orbital scripts onto a blank disc first before clicking the *Quantum OS 2000 Professional* upgrade CD into the drive tray. "True thirty-two-bit protected memory, rock-solid NT five kernel, and zero nine-eight blue screens all winter."
+
+By eleven-thirty, my freshly upgraded laptop hummed whisper-quiet on the crate without a single crash, tracing one large pale moon and one smaller amber companion holding each other steady across dark glass while Nolan lined all four of our forearm crutches neatly against the footboard and clicked off the table lamp.
+
+Test number three arrived at two-fourteen in the morning.
+
+Deep in the winter quiet of Harborview Towers, the cast-iron steam riser beside the bathroom clanked hard like a thrown steel deadbolt at the exact moment late-shift footsteps echoed past Door *205*.
+
+Beside me under Grandpa Walter's plaid wool blanket, Nolan bolted upright out of dead sleep with a strangled gasp—chest heaving, palms ice-cold, eyes wide open in the dark staring straight toward the brass lock as if August twenty-fifth were happening all over again.
+
+"Nolan—it's Gwenny, you're home in Studio 205, Door 205 is deadbolted from the inside," I whispered immediately, sitting up right beside him in the warm glow of my twin-moon laptop screen without grabbing his wrists suddenly, opening my arms wide so he could lean into me on his own count. "Look—green *2:14* on your VCR clock, Grandpa's photo on the dresser, all four crutches right against our footboard."
+
+Sucking in one ragged breath as his eyes verified the glowing green *2:14* digits and the brass chain latched cleanly on our white door, Nolan leaned straight into my arms and buried his forehead beneath my collarbone while I wrapped Grandpa's plaid wool blanket snug around both of our shoulders—holding my big brother steady through the quiet Norfolk night while winter rain pattered outside our brand-new safe place, wondering together when Seattle's forwarded police file would finally catch up with Tammy across the Cascades.
+
+### Part 9: The Admiral Center, Handcuffs on Monticello Avenue, and Pleading Not Guilty
 
 **Date:** 2002-06-01 at 12:15 America/New_York
 
@@ -3350,7 +3494,7 @@ Three thousand miles away in eastern Washington, you could practically hear Depu
 
 "Loud and clear, Nolan Lennox," Ms. Bennett answered warmly. "Book your time off at the college—I'll have our victim-witness coordinator route all three of your tickets straight around Chicago O'Hare through Midway."
 
-### Part 8: Eighty-Nine Degrees, One Rattling Fan, and Subpoena Tickets West
+### Part 10: Eighty-Nine Degrees, One Rattling Fan, and Subpoena Tickets West
 
 **Date:** 2002-08-17 at 15:10 America/New_York
 
@@ -3382,7 +3526,7 @@ My throat went warm. I wrapped both arms around my sister's waist and held on ju
 
 Outside our rectangular room, the world kept treating two crutch-and-wheelchair siblings like broken parts on backorder. Inside on that single shared full-sized bed, we had already built half a sanctuary—ready to go finish the job out west together before coming home.
 
-### Part 9: Department Two in Pasco, Plain Literal Truth, and Guilty on All Three Counts
+### Part 11: Department Two in Pasco, Plain Literal Truth, and Guilty on All Three Counts
 
 **Date:** 2002-08-26 at 09:00 America/Los_Angeles
 
@@ -3464,7 +3608,7 @@ Two uniformed Franklin County sheriff's deputies stepped smoothly behind the def
 
 Turning my head from that closing custody door to Gwen's tear-bright smile on my right and Mallory's shining eyes behind her silver glasses on my left, a deep, clean breath filled my lungs all the way to the bottom—half the weight gone already, and one final trip left in thirty days to watch Judge Vance finish the ledger.
 
-### Part 10: Two Hundred and Forty Months at Purdy: Watching the Judge Throw the Book at Her
+### Part 12: Two Hundred and Forty Months at Purdy: Watching the Judge Throw the Book at Her
 
 **Date:** 2002-09-27 at 09:30 America/Los_Angeles
 
@@ -3528,7 +3672,49 @@ Tammy couldn't even turn around to glare at our row. Pale as chalk, staring stra
 
 Ten minutes later, rolling side by side out down the sunlit courthouse ramp onto North Fourth Avenue—where crisp September wind smelled of clean river water and dry sagebrush instead of bus diesel—I snapped both wheel brakes gentle on the wide sidewalk, tilted my face up into the bright blue Washington sky, and let out a breath that felt twenty years lighter.
 
-Without a word needed, nineteen-almost-birthday Gwen unlocked her chair to lean across our armrests on my right while Mallory stepped straight in on my left, wrapping me inside four warm, steady, unhurried arms right in the middle of sunny Pasco before we headed to the airport to fly home to Studio 205—where four rainy Friday weeks later, a forty-seven-minute speakerphone hold queue and three pairs of bare feet were waiting to open a whole new world.
+Without a word needed, eighteen-almost-nineteen Gwen unlocked her chair to lean across our armrests on my right while Mallory stepped straight in on my left, wrapping me inside four warm, steady, unhurried arms right in the middle of sunny Pasco before we rolled toward the curb for our afternoon flight home to Norfolk and Studio 205.
+
+### Part 13: Home Safe in Studio 205, Filing the Protection Order Away, and Nineteen Candles on the Plaid Blanket
+
+**Date:** 2002-10-19 at 19:00 America/New_York
+
+![Inside warm, lamp-lit Studio 205 at Harborview Towers in Norfolk on rainy Saturday evening, October 19, 2002—twenty-two days after Tammy's twenty-year sentencing in Pasco—twenty-four-year-old Nolan Lennox (navy Henley shirt and jeans) sits safe in the center of the green-and-navy plaid-draped corner full-sized bed between newly nineteen-year-old sister Gwen Lennox (burgundy knit sweater and jeans) leaning happily against his right shoulder and twenty-four-year-old girlfriend Mallory Walsh (copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green zip cardigan over cream tee, jeans) holding his left hand beside wooden milk crates holding her open early-2000s laptop angled toward them and a white plate of homemade chocolate cupcakes glowing with warm birthday candles, with all four single-tube Lofstrand forearm crutches leaning neatly beside the bed, one parked black manual wheelchair near the bathroom door, and Grandpa Walter's silver-framed portrait angled on the oak dresser beside the swiveled rabbit-ear CRT television and silver VCR/DVD combo.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p013_october_home_studio_205_nineteen_candles.jpg)
+
+#### 7:00 PM — Raised Gold Seal in the Bottom Drawer and Five Weeks on a Bent Caster Fork
+
+Warm chocolate-cake steam from our compact four-burner natural-gas oven fogged the inside of Studio 205's rain-streaked windowpane while I knelt steady on one knee beside my scuffed oak dresser and slid Franklin County Superior Court's raised gold seal flat into Grandpa Walter's brown accordion folder.
+
+Twenty-two days had passed since Gwen, Mallory, and I stepped off our return flight at Norfolk International Airport, rode Harborview Towers' groaning nineteen-sixty-five hydraulic elevator back up to the second floor, and unlocked brass apartment door *205* knowing Tammy Lynn Mercer was locked inside the Washington Corrections Center for Women at Purdy serving two hundred and forty determinate months. Yesterday afternoon's mail down in the brass lobby boxes had delivered the final piece of paper Deputy Prosecutor Claire Bennett promised us in Pasco: our certified, gold-embossed copy of Judge Catherine Vance's permanent, lifetime fifty-state Sexual Assault and Domestic Violence Protection Order.
+
+Running my thumb once across Judge Vance's black-ink signature—zero legal motions left to file, zero cross-country subpoena flights hanging over our calendar, and eighteen minimum calendar years before Tammy could even walk near a prison gate—I tucked the folder cleanly beneath Grandpa Walter's birth certificate and Navy discharge papers in my bottom oak drawer and pushed the drawer shut with a solid wooden click.
+
+"Officially filed under closed business?" twenty-four-year-old Mallory Walsh smiled from beside our rolling wire microwave-cart pantry, spreading warm chocolate frosting across a white ceramic plate of homemade cupcakes with a butter knife while her blue ballpoint pen stayed tucked neatly behind her right ear against her copper-auburn ponytail.
+
+"Closed for good," I breathed, slipping my forearms smoothly into my shorter matte-silver single-tube Lofstrand crutches and turning around to take in all eleven by eighteen feet of our quiet Norfolk home.
+
+Ten and a half months after moving in last December, every square inch of Studio 205 fit the three of us like a well-tuned circuit board. Over by the narrow white pine bathroom door sat both of our black manual wheelchairs—mine ready for Monday morning's six-minute ride down CVTA Route 2 to my CCHR Norfolk Campus computer lab bench, and Gwen's listing half an inch to the right on a front caster fork she had bent five weeks ago when a sunken brick curb cut outside Ghent High School caught her wheel in the rain, leaving us five frustrating weeks deep into Regional Mobility Supply's backorder runaround for a thirty-dollar replacement fork. Atop my oak dresser, right next to Grandpa Walter's silver-framed machinist portrait, our brushed-silver dual-deck VCR and DVD combo glowed green beneath the nineteen-inch rabbit-ear television, stacked with the *Ad Astra* discs Mallory, Gwen, and I had been watching together on weekend nights.
+
+And stretched out atop Grandpa Walter's dark-green and navy-blue plaid wool blanket on our corner fifty-four-inch full-sized bed—wearing a cozy burgundy knit sweater and blue jeans with her tall matte-charcoal single-tube Lofstrand forearm crutches leaned neatly alongside the bedframe—sat my six-foot-one little sister on her nineteenth birthday.
+
+***
+
+#### 7:25 PM — Birthday Candles on the Milk Crate, Grandpa's Anniversary Eve, and Breathing Easy Indoors
+
+"All right, nineteen-year-old senior—close your eyes before wax hits the milk crate," Mallory laughed softly, carrying the white plate of frosted chocolate cupcakes across the scuffed honey-oak floorboards while warm birthday candles flickered golden beside the open screen of Gwen's Quantum OS 2000 Professional laptop angled toward the bed.
+
+Setting the plate carefully atop the wooden milk crate beside Gwen's smoothly orbiting twin-moon window, Mallory sat right down on the footboard side of the plaid-covered mattress while I settled onto the center of the bed between the two of them, leaning my matte-silver crutches right beside Gwen's matte-charcoal pair.
+
+For one quiet second before we sang, Gwen's green-hazel eyes glanced over my shoulder toward Grandpa Walter's framed photograph on the oak dresser—remembering, the exact same way I did, that one year ago tonight we had sung eighteen candles across Grandpa's Chesapeake kitchen table twelve hours before he slipped away peacefully in his sleep, and eleven months ago three Tidewater banks had broken our hearts by refusing every trick we tried to keep his adapted house.
+
+Feeling my throat tighten half a beat on that memory, Gwen didn't wait for cupcakes—wrapping her long right arm warmly around my shoulders first while Mallory laced all five fingers of her right hand gently through my left atop Grandpa's plaid wool blanket.
+
+"Look at the three of us tonight, shortstop," nineteen-year-old Gwen murmured against my temple, her voice warm and steady above the October rain pattering against the silent window air-conditioner overhead. "Grandpa asked us to get two grown Lennoxes under one safe roof and look after each other. We lost the Chesapeake walls, yeah—yet nobody's ever yelling in this room, you're thriving down at the college lab, Mallory's right here with us every weekend, and the person who hurt you can't touch a doorknob outside Gig Harbor until we're in our forties. Grandpa would love this studio."
+
+"Every single square foot of it," Mallory agreed softly behind her thin silver wire-rimmed glasses, squeezing my hand once with unmistakable warmth.
+
+I wouldn't pretend twenty-two days home from testifying in Pasco had magically erased every reflex inside my brainstem overnight. Whenever a heavy steel stairwell door slammed unexpectedly out in Harborview Towers' second-floor corridor after midnight, my spine still jolted awake for three racing seconds before my eyes found the green digits on my VCR clock and the inside brass deadbolt on Door *205*. Yet sitting here in warm lamp light between my sister and my girlfriend—singing *Happy Birthday* in two-part off-key harmony until Gwen laughed and blew every candle on the plate out in one clean gust—the daytime weight I had carried in my chest since August twenty-fifth of last year was genuinely gone.
+
+Nobody had to hurry anywhere tonight. Outside on West Brambleton Avenue, autumn rain washed over Norfolk's broken curb cuts and stalled elevator queues; inside Unit 205, cuddled three-across on Grandpa Walter's plaid blanket with chocolate frosting on three forks and two quiet moons orbiting across Gwen's laptop screen, we were finally all the way home.
 
 ***
 
