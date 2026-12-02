@@ -20268,7 +20268,7 @@ I looked over at Jessica.
 
 My sister was watching from her wheelchair at the edge of the living room. She didn't take the bait. She didn't snap, and she didn't argue. But even behind her tinted glasses, I could see the rigid, calculating set of her jaw. I didn't know exactly what she was thinking, but I knew my sister. She was a systems engineer. She wasn't just eating her pizza; she was silently observing the room, watching the sheer terror bleed through my forced compliance, and cataloging every single toxic data point.
 
-### Part 3: The Ascent & Stille Nacht
+### Part 3: The Ascent, The Air Mattress Barricade, & The Locked Bathroom
 
 **Date:** 2006-11-14 at 20:30 America/Los_Angeles
 
@@ -20348,7 +20348,7 @@ Weighed down with four bags, I turned around and faced the staircase. I kept my 
 
 ***
 
-#### 9:30 PM — The Air Mattress Barricade
+#### 9:15 PM — The Air Mattress Barricade
 
 Delores didn't say a word. She just turned her back, let out a light, breezy sigh as if she were simply shedding a long day of travel, and began aggressively taking her clothes off right in the middle of the room.
 
@@ -20360,7 +20360,7 @@ I felt my face flush hot with embarrassment. "What do you mean?"
 
 "Yeah, we both do at home," I muttered nervously. "But I figured she was going to remain dressed out of respect, since you’re my sister. I know I planned on remaining dressed. I remember that Thanksgiving..."
 
-My processor stalled, the memory of her Portsmouth apartment flashing through my mind. Before my sisters had arrived for that visit in 2004, Delores had paraded around the kitchen cooking a turkey in nothing but her skin, risking severe burns just to make a point. What Delores completely failed to calculate was that I had spent months acting as Jessica's primary physical caretaker. The human body wasn't a mesmerizing mystery to me; it was a clinical reality. Furthermore, my baseline for actual, physical intimacy had already been flawlessly mapped out during the Summer of the Sentinel with Ashley Raybourn, built on explicit communication and zero neurotypical mind games.
+My processor stalled, the memory of her Portsmouth apartment flashing through my mind. During my sisters' visit in 2004, Delores had paraded around the kitchen prepping a turkey in nothing but her skin, risking severe burns just to make a point. What Delores completely failed to calculate was that I had spent months acting as Jessica's primary physical caretaker. The human body wasn't a mesmerizing mystery to me; it was a clinical reality. Furthermore, my baseline for actual, physical intimacy had already been flawlessly mapped out during the Summer of the Sentinel with Ashley Raybourn, built on explicit communication and zero neurotypical mind games.
 
 Delores’s coercive nudity hadn't captivated me—it had just made me incredibly anxious. And now, she was doing it again.
 
@@ -20368,228 +20368,168 @@ Jessica’s expression softened with a deep, aching empathy. She understood exac
 
 Jessica looked around the cramped, glaringly bright room. She patted the small space next to her on the bare twin mattress, her brow furrowing.
 
-"Michael," she whispered, her pragmatic brain catching a massive logistical error. "When you brought the gear up earlier, we missed a piece of the payload. I left my fourth bag—the heavy canvas one—downstairs by my folded chair."
+"Michael," she whispered, her pragmatic brain catching a logistical oversight. "When you brought the gear up earlier, we missed my fourth canvas bag downstairs by my folded chair."
 
 I nodded, dreading the descent. "I'll go get it."
 
-I slipped out the bedroom door, bracing myself as I faced the steep, narrow staircase. I meticulously navigated my way down, keeping my eyes peeled for the cat feces I had actively dodged while carrying her up earlier. The living room was quiet; Aunt Lynne and Brandi were completely absorbed in the glowing television screen, ignoring my presence. I grabbed Jessica's fourth bag from the foyer, keeping my head down to avoid engaging with the hostile perimeter, and hauled the dead weight back up the miserable flight of stairs.
+I slipped out the bedroom door, navigated carefully back down past the cat feces, grabbed Jessica's fourth bag from the foyer while Aunt Lynne and Brandi stayed glued to the television, and hauled the weight back up into the bedroom at Jessica's feet.
 
-I carried the canvas bag into the bedroom and set it at Jessica's feet.
-
-Because ADA compliance in hotels and corporate housing was notoriously unreliable during her travels, Jessica never left her physical safety to chance. She unzipped the canvas, reaching past her folded change of clothes, and pulled out a compact, heavily folded Queen-sized air mattress and a mechanical pump—her ultimate, logistical fail-safe.
+Because accessibility in hotels and corporate housing was notoriously unreliable during her travels, Jessica never left her physical safety to chance. Unzipping the heavy bag, she pulled out the compact, folded Queen-sized air mattress and dual-power pump—her ultimate logistical fail-safe.
 
 "I don’t mind sharing with you, Michael," Jessica stated firmly, her voice raising just enough to ensure Delores heard her, officially establishing her protective shield over the dismal twin bed against the wall. "I don’t know how you two are able to share that tiny mattress."
 
-Jessica pulled the pump out, inspecting the small toggle switch on the side. It was a dual-power unit, specifically engineered to run off internal batteries or shore power. Scanning the squalid, cramped room, finding an available wall outlet looked like an unnecessary logistical hurdle, so she confidently flipped the switch to battery mode.
+Flipping the toggle switch on the pump to internal battery mode rather than hunting for a wall outlet in that squalid room, she let the pump whine to life until the mattress took shape.
 
-The pump whined to life, slowly inflating the plastic bed.
+As the air mattress inflated, Delores—still completely naked—walked over to me, ignoring Jessica's presence entirely. Leaning in with her breath hot against my ear, she whispered, "Let’s go into Brandi’s room."
 
-As the air mattress took shape, Delores, completely naked, walked over to me. She completely ignored Jessica's presence. She leaned in, her breath hot against my ear, and whispered, "Let’s go into Brandi’s room."
-
-My stomach violently dropped. It was a suffocating, coercive trap.
-
-I didn’t think she meant for Jessica to hear it, but over the high-pitched hum of the air pump, Jessica’s sharp ears caught every single word.
+My stomach violently dropped. Over the hum of the air pump, Jessica’s sharp ears caught every single word.
 
 The air pump clicked off. The silence in the room was deafening.
 
-"Tonight, I want some brother and sister time," Jessica announced. Her voice wasn't loud, but it possessed the terrifying, unyielding authority of an absolute shield. "You get to see him 24/7. But I haven’t seen him since Thanksgiving 2004."
+"Tonight, I want some brother and sister time," Jessica announced. Her voice wasn't loud, yet it carried the unyielding authority of an absolute shield. "You get to see him 24/7. But I haven’t seen him since Thanksgiving 2004."
 
-Jessica paused, letting her cold gaze lock directly onto Delores. "Besides, I would feel very uncomfortable with you having sex with my brother while I’m around."
+Jessica paused, locking her cold gaze directly onto Delores. "Besides, I would feel very uncomfortable with you having sex with my brother while I’m around."
 
-Delores’s face flushed a dark, furious red. The sweet facade was completely gone, replaced by a venomous glare. But she didn't argue. She turned and crawled into the squalid twin bed, pulling the mismatched covers violently over her head.
+Delores’s face flushed a dark, furious red. Turning sharply away, she crawled into the squalid twin bed and yanked the mismatched covers over her head.
 
-Jessica completely ignored her. She turned her attention entirely to me. "Let’s move this mattress to where there’s room."
+"Let’s move this mattress to where there’s room," Jessica told me calmly. Together we dragged the inflated Queen mattress to the far end of the room right up against the closet doors and spread her clean blankets and thick comforter across the top.
 
 ***
 
-#### 10:30 PM — Stille Nacht
+#### 9:50 PM — The Locked Bathroom
 
-With that, Jessica had me help her drag the inflated air mattress all the way to the opposite end of the room, putting as much physical distance between us and Delores as the walls would allow. We pushed it right up against the closet doors, firmly establishing our localized perimeter.
+Before either of us climbed onto those clean sheets after days of cross-border trains and cross-country buses, Jessica glanced down at her travel clothes and leaned close to me.
 
-Jessica reached into her canvas bag, pulling out a stack of clean blankets and a thick comforter, spreading them meticulously over the plastic.
+"I need to wash up before we turn in," Jessica whispered quietly, grab-checking her canvas toiletry bag and clean sleepwear.
 
-"I think it’s supposed to snow overnight and dip into the teens," I said, my voice trembling slightly as I looked down at the thin air mattress resting on the filthy carpet. "Do you think this will be enough?"
+Across the room on the cramped twin mattress, Delores pushed the covers down just far enough to glare at us with venomous disgust.
 
-"Yes," Jess replied smoothly, patting the comforter to smooth out a wrinkle. "Worked just fine during the snowstorm up in Vancouver."
+"You’re going to take a shower with your sister," Delores scoffed, her voice dripping with a sickening insinuation that made my stomach churn.
 
-I crawled under the blankets, remaining fully clothed in my heavy sweatpants and t-shirt, and lay down beside my sister.
+Jessica didn't dignify it with a word. Turning her head, she shot Delores a look of such lethal, arctic contempt that the room temperature seemed to plunge ten degrees.
 
-I felt violently torn. My processor was redlining, caught in a massive, agonizing tug-of-war. A part of my brain—the part that had been ruthlessly conditioned by months of psychological manipulation—was screaming that I was in terrible danger, and that Delores was going to severely punish me for this tomorrow. But the other part of my brain... the part that I had buried deep down under layers of fear... felt so much happier lying here, safely hugging my older sister instead of the woman across the room.
+"Let's go," Jessica commanded me softly.
 
-I rested there at Jessica’s side, though my skin was crawling with unease. I knew Delores was lying in her birthday suit just ten feet away, radiating a dark, venomous anger in the dark.
+Because her collapsible manual wheelchair was still trapped downstairs by the front door, I bent down, scooped my older sister into my arms, and carried her out into the narrow upstairs hall toward the bathroom.
 
-"You’re welcome to be with me for Christmas," Jess whispered softly, her arm wrapping protectively around my shoulders, offering an immediate escape hatch. "You don't have to stay here."
+The moment I nudged the bathroom door open with my boot, a foul, burning stench hit my nose. Looking down at the linoleum floor, I froze: scattered across the tiles around the bathmat were uncleaned piles of cat feces.
 
-As she spoke the words, the digital clock radio on the nightstand—which had been set with a low-volume sleep timer—transitioned to the next track. The soft, hauntingly isolated piano notes of *Stille Nacht* drifted into the freezing, tense room.
+"How are we going to do this?" I asked tightly, holding her high against my chest to keep her completely clear of the biohazard.
 
-It was an arrangement built to be a winter lullaby, a melody promising that all was calm, and begging for sleep in heavenly peace. But lying there, the tension vibrating in my jaw, peace was a completely fictional concept.
-
-And then, the arrangement on the radio shifted.
-
-The piano notes suddenly climbed into a higher, more delicate octave, carrying a fragile, mournful weight. I looked up, staring into the shadows of the ceiling. *This feels different,* my brain registered, the sudden shift in the audio frequency bypassing my exhausted defenses.
-
-A few seconds later, a massive, melancholic swell of synthesized strings rose up behind the piano, filling the quiet bedroom with a sweeping, cinematic ache.
-
-That was it. I mentally lost it.
-
-The dam I had been desperately holding back for months completely shattered. A hot, silent tear slipped down my cheek, followed immediately by a ragged, suppressed sob that shook my entire frame. I clamped my hand hard over my mouth, utterly terrified that Delores would hear me break.
-
-Jess instantly sensed the crash.
-
-She shifted her weight, rolling slightly so her back acted as a physical barricade, completely blocking my face from Delores's line of sight. Without missing a beat, my sister reached up and pulled our thick comforter completely over our heads, creating a dark, sound-dampening micro-perimeter under the heavy blankets.
-
-Across the room, Delores still had her own covers pulled violently over her head, stewing in her toxic anger, while the swelling strings of the radio acted as an ambient mask between us.
-
-Jessica pressed her lips directly against my ear, her voice barely a breath. "Hey. Don’t cry," she whispered, holding me tighter, her tone breaking with a fierce, desperate love. "It’s entirely up to you... but please, Michael. Please come with me to Renton. I’m so worried about you."
-
-"Can we sleep for now," I sobbed quietly, burying my face deep into her shoulder so the fabric of her shirt would muffle my breakdown. "Though to be honest, I’m not sure if I’m able to, since I’m so uneasy."
-
-Realizing the absolute depth of my terror, and knowing that words weren't enough to override my panic, my sister pulled me completely flush against her beneath the blankets.
-
-"I understand how you’re feeling," Jessica breathed, her voice a steady, unbreakable anchor trapped perfectly inside our localized perimeter. "I’m uneasy too. For now, let’s just hug and try to sleep."
-
-She held me tightly, her steady heartbeat providing the deep-pressure rhythm my autistic nervous system desperately needed to calm down.
-
-As the orchestral track neared its end, the music shifted one last time. Faintly, mixing into the final fading chords, the rhythmic, cheerful jingle of sleigh bells began to play.
-
-Wait.
-
-My tear-soaked brain processed the festive sound, the auditory data instantly linking to childhood memories of Santa Claus. In my mind's eye, I pictured the sleigh flying high above the freezing Washington sky. But the image wasn't joyful; it was devastating. I pictured Santa flying right over this squalid house, passing by completely without stopping, because I was trapped inside this toxic filth with Delores.
-
-*I'm going to spend Christmas with this absolute SLOB?*
-
-The thought flared hot and sudden in my chest, snapping the grief into a sharp, desperate panic. *I want Christmas with my sisters!*
-
-As the final notes of the song faded into the winter night, a profound, terrifying new calculation began to run in my processor. I started trying to figure out exactly how to get out of Delores's clutches.
-
-I clung to Jessica in the dark. She was holding me, completely unaware of the massive, structural shift taking place inside my head. Just like I couldn't read her mind, she couldn't read mine. She didn't know that my internal monologue was silently begging her to get me out of this mess and take me to her home. To her, I was just a terrified hostage needing comfort.
-
-The monster was sleeping on the other side of the room, but the gears of my escape were finally turning, and for tonight, my perimeter was secure.
-
-## The Escape Route
-
-### Part 1: The Locked Bathroom
-
-**Date:** 2006-11-15 at 08:00 America/Los_Angeles
-
-Morning arrived with the dull, gray light of the Pacific Northwest bleeding through the small upstairs bedroom window. I opened my eyes, the heavy comforter still wrapped tightly around me and my older sister on the inflated Queen air mattress.
-
-We had arrived in Washington State just the afternoon before, my legs still stiff as iron from the grueling cross-country Pathfinder bus ride all the way from Norfolk, Virginia. Huddling under that thick comforter beside Jessica while the haunting strings and fading sleigh bells of *Stille Nacht* drifted off the nightstand clock radio had been my first brief, desperate sanctuary in months.
-
-Across the room, sitting upright on the cramped twin mattress pushed directly against the floorboard wall, was Delores.
-
-She was glaring at us, her expression twisted into a mask of absolute, toxic disgust. She didn't see a brother and sister seeking basic warmth and grounding in a freezing room; she saw a direct threat to her control.
-
-"I need to wash up," Jessica whispered quietly to me, her pragmatic mind already cataloging the logistical hurdles of the morning.
-
-I nodded, throwing the blankets back and standing up in my sweatpants. I moved to Jessica's side, ready to help her transfer.
-
-"You’re going to take a shower with your sister," Delores scoffed, her voice dripping with a venomous, insinuating disgust that made my stomach churn.
-
-Jessica didn't say a word. She just turned her head and shot Delores a look of such absolute, lethal contempt that the room temperature seemed to drop another ten degrees.
-
-"Let's go," Jessica commanded me softly, ignoring Delores entirely.
-
-Because the two-story house was completely unequipped for her mobility needs, Jessica had been forced to leave her collapsible manual wheelchair downstairs by the front door the night before. I bent down, scooped my older sister up into my arms, and carried her out of the bedroom. I navigated carefully down the narrow upstairs hall toward the bathroom, her weight resting securely against my chest.
-
-The moment I nudged the bathroom door open with my foot, a foul, sharp odor hit my nose. I looked down. The linoleum floor was filthy, scattered with uncleaned piles of cat feces.
-
-"How are we going to do this?" I asked, my voice tight with frustration and secondhand embarrassment as I held her high to keep her clear of the mess.
-
-Jessica looked down at the floor from my arms and let out a quiet, defeated whimper. For a fraction of a second, the fierce, tactical shield she had worn since King Street Station cracked. Stripped of her mobility equipment inside a hostile, unsanitary house, she was completely reliant on me just to wash up.
+Looking down at the floor from my arms, Jessica let out a quiet, defeated whimper—her fierce executive shield cracking for a fraction of a second at being stripped of her chair inside such unsanitary squalor.
 
 "This will be much easier when I am back in my wheelchair-accessible apartment," my sister admitted, her voice trembling slightly.
 
 "I've got you," I promised firmly.
 
-Stepping meticulously over the filth on the linoleum, I set her down carefully on the closed toilet lid so her surgically pinned feet stayed safely elevated above the biohazard. Turning back to the hollow-core wooden door, I twisted the brass privacy lock until it clicked into place, sealing our two-person perimeter from the upstairs hallway.
-
-When I knelt beside the porcelain tub and reached for the chrome water valve, Jessica caught my forearm—her sharp, observant eyes behind her glasses darting once toward the thin locked door holding back the rest of that squalid house, then down to the overhead shower diverter, and finally straight into mine.
+Stepping meticulously over the filth on the linoleum, I set her down safely on the closed toilet lid so her surgically pinned feet stayed elevated above the floor. Turning back to the hollow-core door, I twisted the brass privacy lock until it clicked shut—sealing our two-person perimeter—and knelt beside the porcelain tub reaching for the chrome water valve, right as Jessica caught my wrist and looked urgently from the thin door to the overhead shower diverter and straight into my eyes.
 
 ***
 
-#### Story Crossroads — Inside the Locked Bathroom: Crank the Shower to Full Blast or Keep the Bathwater Gentle? {#crossroads-kent-bathroom-2006}
+#### Story Crossroads — Before Bed in the Locked Bathroom: Crank the Shower to Full Blast or Keep the Bathwater Gentle? {#crossroads-kent-bathroom-2006}
 
-*Behind the locked hollow-core door of a cat-feces-strewn Kent bathroom the morning after Stille Nacht, twenty-one-year-old Michael reaches for the tub valve to help Jessica wash up and dress for Redmond. Does Jessica tell him to crank the overhead shower on full blast the entire time so nobody outside can hear her ask point-blank if he's happy and map out a zero-cash transit extraction to Building 35, or keep it gentle with "Think about it"?*
+*Behind the locked hollow-core door of a cat-feces-strewn Kent bathroom before turning in for the night, twenty-one-year-old Michael reaches for the tub valve to help Jessica wash off days of travel. Does Jessica tell him to crank the overhead shower on full blast the entire time so nobody outside can hear her ask point-blank if he's happy and lay out a zero-cash morning transit extraction to Building 35 ahead of Stille Nacht, or keep it gentle with "Think about it"?*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Crank the Shower to Full Blast, Ask Point-Blank & Map the Exit**](#crossroads-path-bathroom-showerhead-plan) — Drown out the hallway with roaring water while washing up and dressing in Quantum armor, hear Michael confess that Stille Nacht made him want Christmas with his two sisters, and map a debit-card Seattle rail ticket that doubles as a three-zone 545 transfer.
-2. [**Keep It Gentle ("Think About It") & Hope He Chooses on His Own**](#crossroads-path-bathroom-gentle-canon) — Hold back from forcing an immediate ultimatum inside a hostile house—whispering "Please come with me to Renton... Think about it" before Aunt Lynne drops the three of you off at Kent Station.
+1. [**Crank the Shower to Full Blast, Ask Point-Blank & Map the Morning Exit**](#crossroads-path-bathroom-showerhead-plan) — Drown out the hallway with roaring water before bed, map out a debit-card Seattle rail ticket that doubles as a three-zone 545 transfer, let Stille Nacht seal Michael's yes, and get out of that squalid house to Kent Station ASAP at dawn.
+2. [**Keep It Gentle ("Think About It") & Hope He Chooses on His Own**](#crossroads-path-bathroom-gentle-canon) — Hold back from forcing an immediate ultimatum inside a hostile house—whispering "Please come with me to Renton... Think about it" before Stille Nacht and an early-morning exit to Kent Station.
 
 ***
 
-# Story Path: Crank the Shower to Full Blast, Ask Point-Blank & Map the Exit {#crossroads-path-bathroom-showerhead-plan}
+# Story Path: Crank the Shower to Full Blast, Ask Point-Blank & Map the Morning Exit {#crossroads-path-bathroom-showerhead-plan}
 
-*Drown out the hallway with roaring water while washing up and dressing in Quantum armor, hear Michael confess that Stille Nacht made him want Christmas with his two sisters, and map a debit-card Seattle rail ticket that doubles as a three-zone 545 transfer.*
+*Drown out the hallway with roaring water before bed, map out a debit-card Seattle rail ticket that doubles as a three-zone 545 transfer, let Stille Nacht seal Michael's yes, and get out of that squalid house to Kent Station ASAP at dawn.*
 
 *[← Return to the Story Crossroads](#crossroads-kent-bathroom-2006)*
 
 # The End of Hell
 
+## The Pasco Lock
+
+### Part 4: Full-Blast Water & Stille Nacht
+
+**Date:** 2006-11-14 at 21:52 America/Los_Angeles
+
+#### 9:52 PM — Full-Blast Water
+
+"Pull the shower diverter up and turn it on full blast," Jessica murmured from the closed toilet lid, pointing firmly at the chrome valve. "Leave it roaring the entire time we're in here so nobody outside this door hears a word."
+
+I didn't hesitate. Pulling the diverter pin up on the spout, I twisted the hot-and-cold valve all the way open. Water exploded out of the overhead showerhead at maximum pressure, hammering into the porcelain tub in a continuous, thundering curtain of steam and white noise that sealed our conversation tighter than lead shielding. Nobody creeping down that cat-feces-strewn upstairs hallway—not Delores, not Brandi, and not Aunt Lynne—could make out a single syllable through the roar.
+
+While I helped Jessica wash travel grime off safely from the closed lid and tub edge—making sure her surgically pinned feet never once touched that filthy linoleum—and stepped quickly under the hot spray myself to scrub seventy-two hours of Pathfinder diesel exhaust off my skin, Jessica kept her promise from the bedroom first. Speaking clearly beneath the rushing water, she explained that Delores stripping naked in front of visiting family wasn't intimacy or heat; it was coercive territorial dominance, identical to Thanksgiving 2004 in Portsmouth.
+
+Once we were both dried off and dressed in clean sleepwear from her canvas bag, with the overhead showerhead still roaring at full blast beside us, Jessica reached up from the closed lid, caught both of my wrists in a steady, grounding grip, and looked straight into my eyes.
+
+"No polite small talk, Michael," Jessica said clearly beneath the thunder of the water. "Tell me the truth right now. Are you happy with Delores?"
+
+Sheltered behind sixty pounds of roaring water pressure where I didn't have to whisper or brace for an immediate explosion, twenty-six months of swallowed misery snapped loose behind my sternum.
+
+"No, Jess," I choked out, my shoulders dropping an inch as the truth broke past my teeth. "I'm not happy with her anymore. Not even close."
+
+Jessica's grip tightened steadily around my wrists, anchoring me without rushing me.
+
+"Then listen carefully to my proposition," Jessica said, mapping every variable out in crisp systems-architect detail. "Come with me to Quantum first thing tomorrow morning. I am already disgusted enough by the filth in this house that I want out of here and dropped at Kent Station as early as humanly possible. Before we head downstairs, slip your laptop, your power brick, and your wallet into your backpack like ordinary bus-riding gear and leave those two old suitcases behind as decoys. You can spend the entire workday safe inside my corner office in Building 35 using the *QUANTUM_GUEST* wireless network on your laptop, we'll roll next door to the Quantum Employees Federal Credit Union for rolls of quarters for your bus fare, and tomorrow night you come home with me to my wheelchair-accessible apartment in Renton—and you will get to see Rachel too."
+
+My analytical brain immediately ran the Kent Station grid and flagged the fare problem. "From Kent Station, the direct buses to Overlake are the 564 or the 565."
+
+"Normally, yes," Jessica nodded instantly. "Except I spent my cash up in Canada and TAPS buses don't accept debit cards at the farebox. At Kent Station, I will use my debit card at the rail vending machine to buy you a one-way commuter train ticket to Seattle King Street Station. A one-way rail paper ticket automatically counts for two hours as a three-zone TAPS Express bus transfer—which covers the entire two-zone 545 ride from 4th Avenue across Lake Washington to NE 40th Freeway Station right by campus while my Quantum Blue Badge covers me."
+
+My pulse hammered against my ribs, torn between awe at the airtight transit math and conditioned terror at blowing up my entire life at dawn.
+
+"You don't even have to answer me this second," Jessica said gently, nodding toward the tub valve so I could twist the roaring showerhead off before the steam gave us away. "Let's get back to our air mattress and rest. Just tell me before morning."
+
+***
+
+#### 10:30 PM — Stille Nacht
+
+Unlocking the bathroom door, I carried Jessica back past the hallway minefield, lowered her onto our clean Queen air mattress beside the closet, and crawled fully clothed under her thick comforter while Delores lay radiating silent fury ten feet away on the twin bed.
+
+Minutes after we settled in, the digital clock radio on the nightstand—set on a low-volume sleep timer—transitioned to the isolated, crystalline piano notes of *Stille Nacht*.
+
+Halfway through the winter lullaby, the piano climbed into a fragile higher octave, followed seconds later by a sweeping, melancholic swell of synthesized strings that bypassed every defense I had left. Hot, silent tears spilled down my cheeks as Jessica rolled slightly to block me from the twin bed and pulled our thick comforter completely over both of our heads, sealing us inside a dark, sound-dampening sanctuary.
+
+Then, right as the orchestral track neared its close, faint, rhythmic sleigh bells began chiming into the fading chords.
+
+In my mind's eye, I pictured Santa's sleigh flying high across the freezing Washington sky—passing straight over Aunt Lynne's squalid, cat-feces-stained house without stopping because I was trapped inside it with Delores.
+
+*I'm going to spend Christmas with this absolute SLOB?* the realization flared hot and unmistakable in my chest. *I want Christmas with my sisters—the way I wanted back at Christmas 2004 when Jessica offered to fly me out and the trip never happened!*
+
+Underneath the heavy comforter, every trace of hesitation evaporated. Finding Jessica's hand in the dark, I squeezed her fingers hard and pressed my forehead close to her shoulder, whispering barely a breath into her ear.
+
+"Jess... hearing *Stille Nacht* and those sleigh bells just decided it," I whispered. "It made me wish with everything in me that I could spend Christmas with my two sisters. I'm in. Take me with you to Quantum in the morning."
+
+In the dark beneath the blankets, I felt a fierce, silent breath of pure relief leave my older sister's lungs as she locked both arms tightly around my shoulders—holding our perimeter secure until dawn.
+
 ## The Escape Route
 
-### Full-Blast Water, Three-Zone Math, & Delores's Pitch
+### Out of the House ASAP & Delores's Pitch
 
-**Date:** 2006-11-15 at 08:02 America/Los_Angeles
+**Date:** 2006-11-15 at 07:35 America/Los_Angeles
 
 ![Delores reacts in terror to Jessica's embroidered Senior Technical Program Manager title]({{CDN}}/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg)
 
-#### 8:02 AM — Full-Blast Water & Three-Zone Math
+#### 7:35 AM — Corporate Armor & Out of the House ASAP
 
-"Pull the shower diverter up and turn it on full blast," Jessica murmured, pointing firmly at the chrome valve. "Leave it roaring the entire time we wash up and get dressed."
+Morning arrived with dull gray light filtering through the small upstairs bedroom window—and the raw, burning smell of ammonia seeping under the door from the hallway.
 
-I didn't hesitate. Pulling the diverter pin up on the spout, I twisted the hot-and-cold valve all the way open. Water exploded out of the overhead showerhead at full pressure, hammering into the porcelain tub in a continuous, roaring curtain of steam and white noise that sealed our conversation tighter than lead shielding. Nobody creeping down the cat-feces-strewn hallway outside that hollow-core door—not Delores, not Brandi, and not Aunt Lynne—was going to hear a single syllable we spoke inside that bathroom.
+Beside me on the Queen air mattress, Jessica was already wide awake, her expression set in pure, undisguised revulsion. After enduring the cat feces scattered across both the hallway carpet and the bathroom linoleum the night before, my older sister refused to set foot near that bathroom again or touch a single crumb of food from Aunt Lynne's kitchen. She wanted out of that house and dropped at Kent Station immediately.
 
-While the steaming spray filled the air, I helped Jessica wash up safely from the closed toilet lid and tub edge, then stepped quickly under the roaring showerhead myself to scrub three days of cross-country Pathfinder diesel grime off my skin and out of my hair. Once I dried off and knelt on the clean towel to help my older sister get dressed for the day—guiding her into tailored business-casual slacks, leather shoes, and her crisp dark blue Quantum polo embroidered in metallic silver thread with *Jessica Ragsdale — Senior Technical Program Manager*—she handed me clean heavy sweatpants and a dark blue Quantum retreat t-shirt so I was wearing a matching piece of her armor too.
+The moment Delores stomped downstairs toward the first floor, Jessica and I moved with silent military precision right on the clean perimeter of our air mattress.
 
-With the showerhead still thundering at full blast right beside us, Jessica reached out from the closed lid, caught both of my wrists in a steady, grounding grip, and looked straight up into my eyes.
+First, I helped Jessica get dressed for Redmond—guiding her into sharp, tailored business-casual slacks, leather shoes, and her crisp dark blue polo shirt stitched on the left breast in metallic silver thread beneath the Quantum emblem: *Jessica Ragsdale — Senior Technical Program Manager*. Next, she handed me clean heavy sweatpants and a dark blue Quantum retreat t-shirt so I was wearing a matching piece of her corporate armor too. Finally, while packing up her deflated mattress and bedding, I unplugged my battered Apex Meridian 110L laptop, slid it with its power brick and my wallet into my nylon backpack, and zipped it shut—leaving my two worn suitcases propped untouched by the closet as decoys.
 
-"No polite small talk, Michael," Jessica said clearly beneath the roar of the water. "Tell me the truth right now. Are you happy with Delores?"
+Scooping Jessica into my arms, I carried her carefully down the steep carpeted stairs, lowered her into her collapsible manual wheelchair by the front door, and rolled into the living room with my backpack slung over one shoulder.
 
-Hearing the question asked point-blank—sheltered behind sixty pounds of roaring water pressure where I didn't have to whisper or brace for an explosion—snapped something loose behind my sternum.
+Delores was sitting on the sofa beside Aunt Lynne. The instant we entered, Delores's gaze locked onto Jessica's chest—and I watched Delores's processor stall cold.
 
-My throat constricted until it burned. For twenty-six months I had swallowed that answer because admitting it out loud meant blowing up my entire routine. Standing in front of my big sister in her borrowed Quantum shirt, I couldn't lie to her face.
+Her eyes darted from the Quantum emblem to the metallic silver thread stitched permanently into the dark blue fabric beneath it: *Senior Technical Program Manager*. In Delores's world of hourly retail counters and municipal shifts, titles like that didn't exist, yet she understood institutional power on sight. Realizing she wasn't bullying a helpless visitor anymore—she was staring at a senior manager from a multibillion-dollar tech giant—genuine fear flickered across Delores's face, and she shrank back into the cushions without a single snide word.
 
-"No, Jess," I choked out, my shoulders dropping an inch as the truth finally broke past my teeth. "I'm not happy with her anymore. Not even close."
-
-Jessica's grip tightened steadily around my wrists, giving me the physical anchor to keep talking without rushing me.
-
-"Last night, when *Stille Nacht* came on that clock radio," I admitted over the rush of the shower, "right at the end when those faint sleigh bells started playing... all I could picture was Santa's sleigh flying right past this filthy house without stopping because I was trapped inside it with her. It made me wish with everything in me that I could spend Christmas with my two sisters—the way I wanted to back at Christmas 2004 when you offered to fly me out and the trip never happened. I want to go, Jess. Please get me out of here."
-
-A fierce, incandescent wave of relief flashed behind Jessica's tinted glasses. Blinking once to clear the unshed tears from her lashes, her systems-architect processor engaged at full clock speed.
-
-"Okay. Listen to me carefully, because here is my proposition," Jessica said, mapping every variable out in crisp, unmistakable steps. "Come with me to Quantum today. Right when we step back into that bedroom, slip your laptop, your power brick, and your wallet into your backpack as if you're just packing day gear to ride buses. Leave those two suitcases of ruined clothes sitting by the wall—do not tip her off before we clear this house. I will replace every shirt and pair of jeans you own."
-
-My pulse hammered, equal parts terrified and electrified. "They'll let me spend the day on campus?"
-
-"You can spend the entire workday safe inside my private corner office in Building 35," Jessica promised. "There is an open *QUANTUM_GUEST* wireless network right inside the building that you can use on your laptop to entertain yourself while I clear my meetings. While we're on campus, we'll also roll next door to the Quantum Employees Federal Credit Union so I can pull rolls of quarters for your bus fare. Then tonight, you come home with me to my wheelchair-accessible apartment in Renton—and you will get to see Rachel too."
-
-My analytical brain immediately ran the Kent Station transit grid and threw a flag. "From Kent Station, the direct way to Overlake is waiting at the bus bay for whichever shows up first—the 564 or the 565."
-
-"Normally, yes," Jessica agreed instantly, already two moves ahead of the snag. "Except I spent my cash up in Canada and I don't have bills or quarters on me this morning—and TAPS buses don't accept debit cards at the farebox. So we pivot to rail. At Kent Station, I will buy you a one-way commuter train ticket to Seattle King Street Station at the platform vending machine using my debit card."
-
-"And how do I pay for the bus across the lake from Downtown Seattle?" I asked.
-
-"A one-way TAPS commuter rail paper ticket automatically counts as a three-zone TAPS Express bus transfer for two hours once we arrive at King Street Station," Jessica explained smoothly. "We'll take the station elevator up to 4th Avenue and board a 545 together out to the NE 40th Freeway Station right by campus. My Quantum Blue Badge counts as valid fare on both the train and the bus, and the 545 across Lake Washington is only a two-zone ride, so your three-zone train ticket covers your bus fare completely. Zero cash required until we hit the credit union."
-
-Every piece of the math locked into place without a single gap. I let out a shaky breath, nodded hard, and finally reached into the tub to twist the roaring shower valve shut. "Got it. Train to King Street, 4th Avenue to the 545, NE 40th to Quantum."
-
-Jessica gave my hand one last resolute squeeze. "Game face on until we hit the platform. Let's move."
+When Aunt Lynne offered to put coffee or breakfast on, Jessica shut it down crisply without a second's hesitation—announcing that she needed to be at Kent Station immediately to catch the morning commuter train into Seattle. Rattled by Jessica's executive authority, Aunt Lynne grabbed her keys at once, wedged the folded wheelchair into the tiny trunk of her compact sedan, drove the three of us through the gray mist to the Kent Train Station drop-off curb, waited just long enough for me to unfold Jessica's chair on the concrete, and sped away into morning traffic.
 
 ***
 
 #### 8:12 AM — The Ticket Kiosk & Delores's Pitch
-
-Back inside the bedroom, Delores had already stomped downstairs toward the kitchen. Moving quickly and quietly, I unplugged my battered Apex Meridian 110L laptop, slid it with its power brick and my wallet into my nylon backpack, and zipped it shut—leaving the two old suitcases propped untouched by the closet as decoys.
-
-Scooping Jessica into my arms, I carried her carefully down the steep carpeted stairs, lowered her into her collapsible manual wheelchair by the front door, and rolled with her into the living room while wearing my backpack over one shoulder.
-
-Delores was sitting on the sofa beside Aunt Lynne. The instant we entered, Delores's gaze locked onto Jessica's chest—and I watched Delores's processor stall cold.
-
-Her eyes darted from the Quantum emblem to the metallic silver thread stitched permanently into the dark blue fabric beneath it: *Jessica Ragsdale — Senior Technical Program Manager*. In Delores's world of hourly retail shifts and municipal counters, titles like that didn't exist, yet she understood institutional power on sight. Realizing she wasn't bullying a helpless visitor anymore—she was staring at a senior manager from a multibillion-dollar tech giant—genuine fear flickered across Delores's face. She shrank back into the cushions and didn't utter a single snide word through a tense, silent breakfast.
-
-Ten minutes later, Aunt Lynne wedged Jessica's folded wheelchair into the tiny trunk of her compact sedan, drove the three of us through the gray morning mist to the Kent Train Station drop-off curb, waited just long enough for me to unfold Jessica's chair on the concrete, and sped away into morning traffic.
 
 Cold wind swept across the damp concrete platform. Over by the bus shelter, the posted schedules for the 564 and 565 fluttered against their steel poles—while thirty feet ahead of us on the main rail track, a low diesel-electric rumble vibrated up through our soles as the bi-level silver-and-green TAPS Commuter Rail train glided toward the station beneath a bright <led>SEATTLE KING ST</led> sign.
 
@@ -20852,70 +20792,112 @@ With a heavy metallic thud, the silver-and-green doors sealed shut. Watching thr
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e015-c006-p003) • [← Return to the Story Crossroads](#crossroads-kent-station-delores-pitch-2006)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e015-c006-p002) • [← Return to the Story Crossroads](#crossroads-kent-station-delores-pitch-2006)*
 
 ***
 
-*End of Story Path: Crank the Shower to Full Blast, Ask Point-Blank & Map the Exit. [← Return to the Story Crossroads](#crossroads-kent-bathroom-2006)*
+*End of Story Path: Crank the Shower to Full Blast, Ask Point-Blank & Map the Morning Exit. [← Return to the Story Crossroads](#crossroads-kent-bathroom-2006)*
 
 # Story Path: Keep It Gentle ("Think About It") & Hope He Chooses on His Own {#crossroads-path-bathroom-gentle-canon}
 
-*Hold back from forcing an immediate ultimatum inside a hostile house—whispering "Please come with me to Renton... Think about it" before Aunt Lynne drops the three of you off at Kent Station.*
+*Hold back from forcing an immediate ultimatum inside a hostile house—whispering "Please come with me to Renton... Think about it" before Stille Nacht and an early-morning exit to Kent Station.*
 
 *[← Return to the Story Crossroads](#crossroads-kent-bathroom-2006)*
 
 # The End of Hell
 
-## The Escape Route
+## The Pasco Lock
 
-### Part 2: The Kent Station Transfer
+### Part 4: Gentle Bathwater & Stille Nacht
 
-**Date:** 2006-11-15 at 08:02 America/Los_Angeles
+**Date:** 2006-11-14 at 21:52 America/Los_Angeles
 
-![Delores reacts in terror to Jessica's embroidered Senior Technical Program Manager title]({{CDN}}/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg)
+#### 9:52 PM — Gentle Bathwater
 
-Turning the bath tap on to a steady warm flow to chase the freezing November chill out of the air, I waited while Jessica carefully got undressed on the closed toilet lid, then scooped her back into my arms and lowered her gently into the warm water.
+Turning the bath tap on to a steady warm flow to chase the November chill out of the room, I waited while Jessica carefully got undressed on the closed toilet lid, then scooped her into my arms and lowered her gently into the warm water.
 
-Running bathwater masked the ambient creaks of the house, though the thin hollow-core door still kept us speaking barely above a breath. As I knelt beside the tub, pouring warm cupfuls of water over her dark hair to wash it, the stoic mask completely fell away from Jessica's face.
+Running bathwater masked the ambient creaks of the house, though the thin hollow-core door still kept us speaking barely above a breath. As I knelt beside the tub pouring warm cupfuls of water over her dark hair, Jessica quietly kept her promise from the bedroom—explaining in a calm, clinical whisper that Delores stripping down in front of visiting family wasn't affection, it was a deliberate territorial power play meant to isolate me. Then the stoic mask fell completely away from my sister's face.
 
-Tears welled in her sharp, observant eyes, spilling over her eyelashes to mix with the bathwater.
+Tears welled in her sharp, observant eyes, spilling over her eyelashes into the bathwater.
 
 "I want to be honest with you," Jess started, her voice breaking as she looked straight into my eyes, pleading with me. "Please come with me to Renton. Maybe later we can discuss it, because I’m very worried about you."
 
 My chest seized. I froze, the bottle of shampoo heavy in my hand.
 
-The psychological conditioning of the last two years had wrapped around my brain like a thick layer of fog. Delores had systematically isolated me, punishing me for stepping out of line, demanding every scrap of my time and compliance. Sitting here looking at the genuine, terrified tears of the big sister who had always protected me, the fog began to thin—yet without a concrete plan in front of me, the terror of what Delores would do if I defied her locked my vocal cords.
+Two years of psychological conditioning had wrapped around my brain like thick fog. Delores had systematically isolated me, punishing me for stepping out of line and demanding every scrap of my compliance. Looking at the genuine tears of the sister who had always protected me, the fog thinned—yet without a concrete plan in front of me, the terror of what Delores would do if I defied her locked my vocal cords.
 
 "Jess," I started, my voice shaking as I looked down at the water. "I’m not sure how to respond. You’re my sister, and I love you sincerely, but I just don’t know how to respond."
 
-I felt completely trapped. If I left with Jessica on impulse, Delores would unleash hell. If I stayed, I was walking right back into the cage.
+"Think about it," Jessica suggested softly, leaning her head back as I gently shampooed her hair. "Please think about it. We’ll talk later—I would prefer when it’s just you and me."
 
-"Think about it," Jessica suggested softly, leaning her head back as I started gently shampooing her hair. "Please think about it."
+Once I helped her rinse off, dried her carefully, and lifted her back onto the closed toilet lid so her feet never touched that filthy linoleum, she rested her wet hands on my shoulders and kissed my cheek gently.
 
-Focusing entirely on the mechanical task, I washed her hair and helped her rinse off. After her 1999 fall, helping my big sister through transfers had demystified caretaking long ago, and right now the responsibility grounded me. Once I dried her off, I lifted her back onto the closed toilet lid so her feet never touched that filthy linoleum, then stepped briefly into the tub to rinse my face while she looked at me with a profoundly aching expression.
+"I love you," Jessica whispered. "You’re my little brother, and I need to be a protective big sister."
 
-"We’ll talk later," she promised quietly. "I would prefer when it’s just you and me."
+"I love you too, Jess," I murmured, swallowing hard. After helping her into clean sleepwear from her canvas bag while refusing to let my own bare feet touch that disgusting tub or floor for long, I unlocked the bathroom door, carried her carefully back past the hallway minefield, and set her down on our clean air mattress by the closet.
 
-Reaching up, she rested her hands on my shoulders and gently kissed me on the cheek. "I love you. You’re my little brother, and I need to be a protective big sister."
+***
 
-I swallowed hard, nodding. "I love you too, Jess."
+#### 10:30 PM — Stille Nacht
 
-Kneeling beside her on the bathmat, I helped Jessica get dressed right there in the bathroom. Once her undergarments were sorted, we moved on to her outer layers. She wasn't putting back on her casual travel clothes from the day before; she was gearing up for Redmond.
+"I think it’s supposed to snow overnight and dip into the teens," I whispered, looking down at the inflated Queen mattress resting above the cold floorboards. "Do you think these blankets will be enough?"
 
-I helped her pull on a pair of sharp, business-casual slacks, threading a dark leather belt through the loops, followed by clean socks and leather shoes. Finally, I helped her pull her crisp, dark blue polo shirt over her head.
+"Yes," Jess replied smoothly, smoothing out the thick comforter. "Worked just fine during the snowstorm up in Vancouver."
 
-Embroidered onto the left breast in bright metallic silver thread was the unmistakable sweeping emblem of the Quantum Corporation—and stitched permanently beneath it directly into the heavy cotton were two lines of text:
+Crawling fully clothed under the clean blankets in sweatpants and a t-shirt, I lay down beside my older sister while my processor tore itself in half—half of my conditioned brain screaming that Delores would punish me severely tomorrow for choosing this mattress, and the buried half feeling infinitely safer hugging my sister than lying beside the woman radiating dark fury ten feet away.
+
+"You’re welcome to be with me for Christmas," Jess whispered softly, wrapping her arm protectively around my shoulders. "You don't have to stay here."
+
+Right as she spoke, the digital clock radio on the nightstand—set on a low-volume sleep timer—transitioned to the next track. Soft, isolated piano notes of *Stille Nacht* drifted into the freezing bedroom.
+
+Halfway through, the piano climbed into a higher, fragile octave before a sweeping, melancholic swell of synthesized strings rose up behind it, filling the dark room with an unbearable ache.
+
+That was it. The dam I had held back for months shattered.
+
+A hot tear slipped down my cheek, followed by a ragged, suppressed sob that shook my entire frame as I clamped a hand hard over my mouth so Delores wouldn't hear me break. Instantly sensing the crash, Jessica rolled slightly so her back shielded me from the twin bed and pulled our thick comforter completely over both of our heads, sealing a dark, sound-dampening micro-perimeter around us.
+
+"Hey. Don’t cry," Jessica breathed right against my ear, pulling me flush against her ribs. "It’s entirely up to you... please come with me to Renton, Michael. I’m so worried about you."
+
+"Can we sleep for now," I sobbed into the cotton of her sleeve. "Though to be honest, I’m not sure if I’m able to, since I’m so uneasy."
+
+"I understand how you’re feeling," Jessica whispered steadily. "I’m uneasy too. For now, let’s just hug and try to sleep."
+
+As the orchestral arrangement neared its close, faint, rhythmic sleigh bells chimed softly into the fading chords.
+
+In my tear-soaked mind, I pictured Santa's sleigh flying high across the freezing Washington sky—passing right over this squalid house without stopping because I was trapped inside this filth with Delores.
+
+*I'm going to spend Christmas with this absolute SLOB?* the thought flared hot in my chest. *I want Christmas with my sisters!*
+
+Clinging to Jessica in the dark while she held me—neither of us able to read the other's mind, leaving her unaware that my internal processor had finally started searching desperately for a way out—I closed my eyes inside our small, warm fortress until exhaustion pulled me under.
+
+## The Escape Route
+
+### Part 1: The Kent Station Transfer
+
+**Date:** 2006-11-15 at 07:35 America/Los_Angeles
+
+![Delores reacts in terror to Jessica's embroidered Senior Technical Program Manager title]({{CDN}}/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg)
+
+Morning arrived with dull, gray Pacific Northwest light bleeding through the small upstairs bedroom window. Opening my eyes under the thick comforter on our Queen air mattress, the raw ammonia stench seeping under the bedroom door hit the back of my throat all over again.
+
+Beside me, Jessica was already wide awake—her jaw set in cold, unmistakable revulsion. After hauling herself backward up fourteen carpeted steps and seeing piles of uncleaned cat feces scattered across both the upstairs hallway and the bathroom linoleum the night before, my older sister was so thoroughly disgusted with Aunt Lynne's house that she refused to go back near that bathroom or stay under that roof a single minute longer than necessary.
+
+"Help me get dressed right here on the clean blanket," Jessica whispered briskly before Delores had barely stirred across the room. "I want out of this house and dropped at Kent Station as soon as humanly possible."
+
+Staying strictly inside the clean boundary of our air mattress, I helped Jessica trade her sleepwear for work mode—guiding her into sharp, business-casual slacks, threading a dark leather belt through the loops, and slipping on clean socks and leather shoes before helping her pull a crisp, dark blue polo shirt neatly over her shoulders.
+
+Embroidered onto the left breast in bright metallic silver thread was the sweeping emblem of the Quantum Corporation—and stitched permanently beneath it directly into the heavy cotton were two lines of text:
 
 *Jessica Ragsdale*
 *Senior Technical Program Manager*
 
-To me, it was simply the work shirt my big sister wore, familiar from cell-phone pictures she had sent over the years. Yet it wasn't a disposable plastic badge you unpinned at the end of a shift; the title was woven permanently into the fabric like literal corporate armor.
+To me, it was simply the work shirt my big sister wore, familiar from cell-phone pictures she had sent over the years. Yet inside that squalid bedroom, it wasn't a disposable plastic name tag you unpinned at the end of a shift; the title was woven permanently into the fabric like literal corporate armor.
 
-Reaching into her bag, she handed me a folded pair of heavy clean sweatpants and a thick dark blue Quantum t-shirt from a company retreat.
+Reaching into her canvas bag one more time, Jessica handed me clean heavy sweatpants and a thick dark blue Quantum t-shirt from a company retreat.
 
 "Put these on," she commanded softly.
 
-She watched me pull the dark blue Quantum shirt over my head, physically claiming me inside her protected unit. Fully dressed, I scooped my sister back up into my arms, carried her carefully down the steep carpeted stairs, and lowered her gently into her manual wheelchair parked near the front entrance. Together, we rolled into the living room.
+She watched me pull the Quantum shirt over my head, physically claiming me inside her protected unit. Once we had deflated and packed her bedding at top speed, I scooped my sister into my arms, carried her carefully down the steep stairs, and lowered her into her collapsible manual wheelchair by the front entrance. Together, we rolled into the living room.
 
 Delores was sitting on the sofa next to Aunt Lynne. The instant we entered, Delores’s eyes locked onto Jessica's shirt.
 
@@ -20925,11 +20907,11 @@ What Delores *did* understand was the permanence of the stitching and the instit
 
 For the first time since we had arrived in Washington, genuine fear flashed across Delores's face.
 
-She was suddenly acutely aware that she wasn't just dealing with a disabled older sister she could humiliate with a steep flight of stairs. She was looking at a senior manager from a multibillion-dollar tech empire whose financial and societal reach eclipsed hers completely. Delores shrank back into the sofa cushions, silenced by a dark blue polo shirt.
+She was suddenly acutely aware that she wasn't just dealing with a disabled older sister she could bully with a steep flight of stairs. She was looking at a senior manager from a multibillion-dollar tech empire whose financial and societal reach eclipsed hers completely. Delores shrank back into the sofa cushions, silenced by a dark blue polo shirt.
 
-We endured a tense, quiet breakfast. Delores didn't make a single snide remark, too intimidated to risk engaging Jessica while she was wearing the uniform. Once we finished, Aunt Lynne grabbed her car keys and drove the three of us to the Kent Train Station.
+When Aunt Lynne half-heartedly offered to make toast in the kitchen, Jessica politely shut the offer down flat—stating crisply that she refused to miss the early commuter rail window into Seattle and needed a ride to Kent Station immediately. Too intimidated by the uniform to argue, Aunt Lynne grabbed her car keys without a word and drove the three of us straight to the station.
 
-The damp morning wind whipped across the concrete platform as we waited near the metal benches.
+Damp morning wind whipped across the concrete platform as we waited near the metal benches.
 
 "I want to try and see if I can visit my little sister today," I figured out loud, scanning the regional transit maps posted on the station bulletin board. "I know Rachel is somewhere in the area. If not, at least Delores and I can explore the buses."
 
@@ -20961,7 +20943,7 @@ Shoving the notepad into the pocket of my borrowed Quantum sweatpants, I took a 
 
 ***
 
-#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e015-c006-p003}
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e015-c006-p002}
 
 ***
 
@@ -20969,7 +20951,7 @@ Shoving the notepad into the pocket of my borrowed Quantum sweatpants, I took a 
 
 ## The Escape Route
 
-### Part 3: Jessica's Train Ride
+### Part 2: Jessica's Train Ride
 
 **Date:** 2006-11-15 at 08:15 America/Los_Angeles
 
@@ -21199,7 +21181,7 @@ I grabbed a napkin and a pen from the table. My hands were shaking with pure, un
 
 It read: Please have lunch ready for my brother. Do not feed her! Make any excuse you need. I underlined *DO NOT FEED HER* three times in bold, black ink. I wanted it absolutely clear to my entire team just how deeply, viscerally I hated this woman for what she was doing to my baby brother.
 
-### Part 4: Off to Pierce County & Quantum Reunion
+### Part 3: Off to Pierce County & Quantum Reunion
 
 **Date:** 2006-11-15 at 08:15 America/Los_Angeles
 
@@ -21453,7 +21435,7 @@ My heart hammered against my ribs like a trapped bird. I backed up against the w
 
 As the oppressive, horrific reality of the room closed in on me, a single, devastating thought echoed in my mind: *Now I wish I had listened to my sister.*
 
-### Part 5: The Shattered Fog
+### Part 4: The Shattered Fog
 
 **Date:** 2006-11-15 at 23:45 America/Los_Angeles
 
@@ -21471,7 +21453,7 @@ So, I detached. I retreated so deep into the furthest, darkest corners of my own
 
 I stared blankly at a crack in the ceiling above me, the horrifying reality of what had just happened settling over me like a suffocating layer of ash.
 
-It wasn't just Delores. It was the entire house. The sickening realization hit me that Aunt Lynne hadn't just turned a blind eye to this; she had actively set the trap. She had cleared the upstairs, offered the bedroom, and explicitly given them permission to use me. The absolute moral rot of this family was staggering. It perfectly matched the physical squalor of the house. The literal cat feces I had been forced to tiptoe around in the bathroom earlier that morning wasn't an anomaly; it was a direct reflection of the toxic, filthy reality these people lived in.
+It wasn't just Delores. It was the entire house. The sickening realization hit me that Aunt Lynne hadn't just turned a blind eye to this; she had actively set the trap. She had cleared the upstairs, offered the bedroom, and explicitly given them permission to use me. The absolute moral rot of this family was staggering. It perfectly matched the physical squalor of the house. The literal cat feces I had been forced to tiptoe around in the bathroom the night before wasn't an anomaly; it was a direct reflection of the toxic, filthy reality these people lived in.
 
 I swallowed hard, silently fighting back a wave of nausea.
 
@@ -22103,7 +22085,7 @@ She paused, looking down at the RTM disc in my lap. "But after Delores threw you
 
 *[If continuing from Story Path: Board Train With Jessica 2006:]*
 
-She paused, looking down at the RTM disc in my lap. "And once you looked me in the eye under that roaring showerhead in Kent yesterday morning, left Delores standing on the platform, and stepped onto that train with me... the timeline moved up. You chose your sisters yourself, Michael. So you get your command center today."
+She paused, looking down at the RTM disc in my lap. "And once you looked me in the eye under that roaring showerhead in Kent on Tuesday night, whispered to me after *Stille Nacht*, and stepped onto that train with me... the timeline moved up. You chose your sisters yourself, Michael. So you get your command center today."
 
 
 "Jess, this is incredible," I breathed, completely overwhelmed by the magnitude of the gift, the meticulous logistics of her rescue plan, and the fierce, unconditional love behind it.
@@ -26624,7 +26606,7 @@ I took a deep, shuddering breath, the absolute truth of their words washing over
 
 *[If continuing from Story Path: Board Train With Jessica 2006:]*
 
-"Thank you," I whispered into the dark, my throat tightening with deep, quiet gratitude. "I was thinking about last Wednesday morning in Kent. When you turned that bathroom showerhead on full blast and asked me point-blank if I was happy. My brain was so bogged down in trying to figure out some slow, complicated way out—I don't know what would have happened that night if you hadn't mapped out that train ticket and the 545 transfer right there."
+"Thank you," I whispered into the dark, my throat tightening with deep, quiet gratitude. "I was thinking about last Tuesday night in Kent. When you had me crank that bathroom showerhead on full blast and asked me point-blank if I was happy. My brain was so bogged down in trying to figure out some slow, complicated way out—I don't know what would have happened the next night if you hadn't mapped out that train ticket and the 545 transfer right there."
 
 Jessica's expression softened in the ambient light filtering through the blinds. Reaching under the blanket, she found my hand and squeezed it tight.
 
@@ -28102,7 +28084,7 @@ I squeezed my eyes shut, the phantom smell of ammonia and squalor burning the ba
 
 *[On other Story Paths:]*
 
-"And then it culminated a few days ago," I sobbed, my entire body trembling against them. "When she [dragged me onto that cross-country Pathfinder bus](https://books.raggiesoft.com/rachel/the-end-of-hell/the-departure/the-deception-at-churchland-square-interstate-81). Kent was an absolute disaster. The house was filthy. There was cat feces everywhere on the floor. When we were [waiting at the train station on Wednesday morning](https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-2-the-kent-station-transfer), my gut instinct was literally screaming at me to ask you if I could just ride the train into Seattle with you."
+"And then it culminated a few days ago," I sobbed, my entire body trembling against them. "When she [dragged me onto that cross-country Pathfinder bus](https://books.raggiesoft.com/rachel/the-end-of-hell/the-departure/the-deception-at-churchland-square-interstate-81). Kent was an absolute disaster. The house was filthy. There was cat feces everywhere on the floor. When we were [waiting at the train station on Wednesday morning](https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer), my gut instinct was literally screaming at me to ask you if I could just ride the train into Seattle with you."
 
 Jessica let out a sharp, devastated gasp. Her hand tightened violently against my chest.
 
@@ -28110,7 +28092,7 @@ Jessica let out a sharp, devastated gasp. Her hand tightened violently against m
 
 Jessica buried her face against my neck, her own tears mixing with mine.
 
-"[I pulled out my Quantum Zephyr media player on the train](https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-3-jessica-s-train-ride) to try and drown out the guilt," Jessica explained, her voice thick and broken. "And a song by [The Stardust Engine](https://music.raggiesoft.com/the-stardust-engine) came on shuffle. It was called ['Before the Distance.'](https://music.raggiesoft.com/the-stardust-engine/2004-progress-street?track=1-08-before-the-distance)"
+"[I pulled out my Quantum Zephyr media player on the train](https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-2-jessica-s-train-ride) to try and drown out the guilt," Jessica explained, her voice thick and broken. "And a song by [The Stardust Engine](https://music.raggiesoft.com/the-stardust-engine) came on shuffle. It was called ['Before the Distance.'](https://music.raggiesoft.com/the-stardust-engine/2004-progress-street?track=1-08-before-the-distance)"
 
 I knew the track. It was from their 2004 album [*Progress Street*](https://music.raggiesoft.com/the-stardust-engine/2004-progress-street), a heavy, dramatic 1980s pop-rock anthem that we had loaded onto our hard drives years ago—along with the short story Ryan and Cassidy O'Connell had published in the album's liner booklet about [fraternal twins named John and Erin](https://books.raggiesoft.com/erin).
 
@@ -28178,7 +28160,7 @@ And as the afternoon sun faded behind the gray Washington clouds outside the apa
 
 Rachel went rigid against my right side, her jaw clenching hard behind her glasses. "Wait—she tried to pull you into her cousin's bedroom while Jessica was ten feet away?"
 
-"She did," Jessica confirmed, her voice dropping into cold iron as her hand tightened over my forearm. "And that was why I turned the bathroom showerhead on full blast the next morning and refused to leave Kent without him. When we rolled onto that commuter train together and I shared an earbud on my Quantum Zephyr, a song by [The Stardust Engine](https://music.raggiesoft.com/the-stardust-engine) came on—['Before the Distance'](https://music.raggiesoft.com/the-stardust-engine/2004-progress-street?track=1-08-before-the-distance) from [*Progress Street*](https://music.raggiesoft.com/the-stardust-engine/2004-progress-street)."
+"She did," Jessica confirmed, her voice dropping into cold iron as her hand tightened over my forearm. "And that was why I had Michael turn that bathroom showerhead on full blast right before bed and refused to leave Kent without him the next morning. When we rolled onto that commuter train together and I shared an earbud on my Quantum Zephyr, a song by [The Stardust Engine](https://music.raggiesoft.com/the-stardust-engine) came on—['Before the Distance'](https://music.raggiesoft.com/the-stardust-engine/2004-progress-street?track=1-08-before-the-distance) from [*Progress Street*](https://music.raggiesoft.com/the-stardust-engine/2004-progress-street)."
 
 I remembered every note from the accessible bay—along with the liner-booklet short story Ryan and Cassidy O'Connell had written about [fraternal twins named John and Erin](https://books.raggiesoft.com/erin), [where Erin met John in the Commonwealth Mall bus lineup, spotted the shadow on his face, and pulled him aboard right before the bus doors closed](https://books.raggiesoft.com/erin/before-the-distance-the-story-of-john-erin/before-the-distance/part-2-when-the-steel-doors-close).
 
@@ -28228,7 +28210,7 @@ Twelve months earlier, sitting on the edge of a threadbare motel mattress off We
 
 *[If continuing from Story Path: Board Train With Jessica 2006:]*
 
-Five weeks earlier, lying stiff with dread on an inflated air mattress in Kent while *Stille Nacht* faded into sleigh bells, I had been terrified that Christmas was going to pass right over my head inside a squalid, cat-feces-stained house. Instead, Jessica had told me to crank that bathroom showerhead to full blast while we dressed, handed me a three-zone commuter train ticket on a windswept platform, and walked me straight into Building 35 before Delores could lock another door behind me. For thirty-nine unbroken days I had slept in clean rooms, eaten real food, written code on my Extraction Rig, and never once braced for a screaming fit.
+Five weeks earlier, inside a squalid, cat-feces-stained house in Kent, Jessica had told me to crank a bathroom showerhead to full blast before bed, held me while *Stille Nacht* faded into sleigh bells, rushed us out of that house at dawn, and handed me a three-zone commuter train ticket on a windswept platform straight toward Building 35 before Delores could lock another door behind me. For thirty-nine unbroken days I had slept in clean rooms, eaten real food, written code on my Extraction Rig, and never once braced for a screaming fit.
 
 Five weeks earlier, I had been stumbling onto a dark TAPS bus in the freezing Kent rain at four in the morning after the worst night of my life—convinced my entire world had collapsed—before Jessica caught me at Bay Five in Renton and Rachel came charging north up Interstate 5 and Interstate 405 like cavalry to hold the pieces of me together. Every single morning since, my nervous system had been slowly relearning that nobody in my sisters' perimeter was ever going to scream at me over a carton of milk or lock a bedroom door behind me again.
 
@@ -30354,7 +30336,7 @@ My baseline had still spent twenty-six months under siege.
 
 Lying in the quiet dark of Jim Raybourn's house, the memory of Portsmouth and that freezing November night in Kent flashed behind my eyes. For more than two years after Ashley left for Shenandoah Valley University, Delores had turned intimacy into a coercive toll—punishing hesitation with hours of screaming accusations until compliance felt like the only way to keep a roof quiet. And when Delores stripped naked ten feet from Jessica in Kent and whispered in my ear to come into Brandi's room, my analytical brain hadn't fully grasped at the time what kind of multi-person ambush Aunt Lynne's household had been staging behind closed doors.
 
-Even though Jessica had told me to crank that bathroom showerhead on full blast the next morning and pulled me onto the commuter train before they could spring that trap, lying beside Ashley for the first time since Summer 2004 forced my processor to confront just how deeply two years of coercive control had rewired my reflexes—and how terrifyingly close I had come to being locked inside that Kent bedroom alone.
+Even though Jessica had told me to crank that bathroom showerhead on full blast before bed and pulled me onto the commuter train at dawn before they could spring that trap, lying beside Ashley for the first time since Summer 2004 forced my processor to confront just how deeply two years of coercive control had rewired my reflexes—and how terrifyingly close I had come to being locked inside that Kent bedroom alone.
 
 The delayed realization hit my nervous system like a freight train. Air vanished from my lungs, a cold sweat broke out across the back of my neck, and a silent panic attack clamped around my ribs. I couldn't move without waking Ashley.
 
