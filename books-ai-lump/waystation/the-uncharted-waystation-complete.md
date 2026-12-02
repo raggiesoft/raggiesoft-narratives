@@ -3653,14 +3653,14 @@ Lifting the beige corded handset halfway off its wall hook with my right hand, I
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Dial Store #421 Right Now to Ask If Nolan Worked Last Night**](#crossroads-path-pasco-early-intercept) — Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.
-2. [**Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight**](#crossroads-path-seattle-full-exodus-rescue) — Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.
+1. [**Dial Store #421 Right Now to Ask If Nolan Worked Last Night**](#crossroads-path-pasco-early-intercept) — Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and Mallory Walsh fly west Friday, hear Nolan's frantic screams down the Pasco restroom hallway, and summon security to stop Tammy cold.
+2. [**Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight**](#crossroads-path-pasco-unwarned-meal-stop) — Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Friday night, too late for Gwen and Mallory to reach Pasco before Saturday morning's forty-minute meal stop.
 
 ***
 
 # Story Path: Dial Store #421 Right Now to Ask If Nolan Worked Last Night {#crossroads-path-pasco-early-intercept}
 
-*Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.*
+*Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and Mallory Walsh fly west Friday, hear Nolan's frantic screams down the Pasco restroom hallway, and summon security to stop Tammy cold.*
 
 *[← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
@@ -3710,7 +3710,7 @@ Back around Grandpa Walter's sunny kitchen table twenty minutes later with Pathf
 
 ![Around the sunlit oak-and-laminate kitchen table of Grandpa Walter's Chesapeake home in August 2001, seventy-nine-year-old retired Navy machinist Walter Lennox slides his blue-and-gold credit union card firmly across the tabletop while seventeen-year-old Gwen Lennox points out the Pasco arrival window on a printed coast-to-coast bus schedule alongside off-duty Mallory Walsh]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p001_walter_kitchen_timetable.jpg#fullwidth)
 
-A Tuesday late-morning departure out of Norfolk ran through Richmond, Roanoke, Bristol, Nashville, and St. Louis by Wednesday evening, crossed Kansas into Denver, Laramie, and Salt Lake City Thursday into Friday night, and pulled into the Pasco Intermodal Terminal in eastern Washington early Saturday morning for a twenty-minute rest stop before crossing the Cascade Mountains into Seattle.
+A Tuesday late-morning departure out of Norfolk ran through Richmond, Roanoke, Bristol, Nashville, and St. Louis by Wednesday evening, crossed Kansas into Denver, Laramie, and Salt Lake City Thursday into Friday night, and pulled into the Pasco Intermodal Terminal in eastern Washington early Saturday morning for a forty-minute morning meal and rest stop before crossing the Cascade Mountains into Seattle.
 
 "If we wait until Nolan's bus reaches Seattle on Saturday afternoon, Tammy disappears with him into a city of half a million people where we don't know a single street address," I said fiercely, planting my index finger squarely on *PASCO, WA — ARR 07:40 AM SAT*. "Pasco's one single intermodal building! If someone flies out tomorrow afternoon, we beat that bus right to the Pasco platform!"
 
@@ -3738,31 +3738,35 @@ At quarter past three on Friday—forty-five minutes after Nolan's two-thirty Fr
 
 Bleary, harsh Pacific Northwest morning sunlight slanted through the dusty high windows of the Pasco Intermodal Terminal in eastern Washington when our coach groaned into Bay Two after a sleepless overnight haul from Salt Lake City across Boise, Nampa, and the empty high desert.
 
-<pa>Pasco station—twenty-minute rest stop before Yakima, Ellensburg, and Seattle!</pa>
+<pa>Pasco station—forty-minute morning meal and rest stop before Yakima, Ellensburg, and Seattle! Coach re-boards at eight-fifteen for an eight-twenty departure!</pa>
 
-Ninety hours without real sleep, running a low fever from the burning stage-two pressure sore under my jeans, my wrists swollen raw inside my silver Lofstrand cuffs, and my brain swimming through thick gray cotton fog, I barely managed to lower myself down the four aluminum coach steps onto the concrete platform and shuffle inside the quiet tiled concourse.
+Ninety hours without real sleep, running a low fever from the burning stage-two pressure sore under my jeans, my wrists swollen raw inside my silver Lofstrand cuffs, and my brain swimming through thick gray cotton fog, I barely managed to lower myself down the four aluminum coach steps onto the concrete platform and shuffle inside the tiled concourse while the rest of the passengers headed straight toward the bright front breakfast grill for coffee and eggs.
 
-Tammy walked right on my heels, her eyes dark, glassy, and wired tight after four days of bruised pride, dwindling cash, and watching me flinch every time her shoulder brushed mine. Spotting the quiet, isolated rear hallway leading back toward the terminal restrooms away from the ticket desk and the sparse Saturday-morning benches, Tammy abruptly stepped right in front of my crutches—dropping her voice into that eerie, syrupy Week-One velvet whisper that didn't match the hard grip of her fingers closing around my jacket sleeve.
+Tammy walked right on my heels, her eyes dark, glassy, and wired tight after four days of bruised pride, dwindling cash, and watching me flinch every time her shoulder brushed mine. Spotting a quiet, recessed rear corridor away from the breakfast line—and a heavy steel single-occupancy locking family restroom door at the end of it, with nearly forty unhurried minutes on the meal-stop clock—Tammy abruptly stepped in front of my crutches, closed both hands hard around my olive jacket sleeve, and dropped her voice into an eerie, syrupy Week-One whisper that didn't match the vise grip on my arm.
 
-"Come back here toward the restrooms with me for five minutes before everybody gets off the bus, baby," Tammy murmured, tugging steadily on my elbow while my exhausted, pain-fogged head struggled even to process whole sentences. "You've barely touched me this whole trip, Nolan, and you know how much I've missed being close to you like our first week—"
+"Come inside the family restroom with me while everybody's eating breakfast, baby," Tammy murmured, yanking steadily on my forearm to drag me down that empty hallway toward the open steel door. "We've got plenty of time before the bus leaves, Nolan, and you know how much I've missed being close to you like our first week—"
 
-"Tammy, wait, I hurt all over, I can't—" I mumbled dazedly, my rubber crutch tips dragging half a step across the waxed tile toward that empty restroom corridor because I didn't have the balance or strength left to pull my arm free.
+Every survival nerve left inside my exhausted body fired at once. Digging both rubber crutch tips hard against the waxed tile as she dragged me two stumbling steps toward that locking door, I tore my raw throat wide open and screamed at the top of my lungs.
 
-Thirty feet behind us, the heavy automatic glass entrance doors from the curbside taxi drop-off burst wide open.
+"NO! Let go of my arm—HELP! Somebody help me! I don't want to go in there!"
 
-"NOLAN!" a clear, fierce, unmistakable voice rang straight across the Pasco concourse like a brass bell cutting through fog. "Get your hands off my brother right now!"
+"Shut up and get inside before people look, Nolan!" Tammy hissed fiercely, yanking harder on my cuff—five feet from the open restroom doorframe—just as the heavy automatic glass entrance doors across the front concourse burst wide open and my frantic screams echoed straight across the high ceiling.
+
+"Officer—down that back hallway! That's my brother screaming!" Mallory Walsh's sharp, crystal-clear voice cut across the station, followed half a heartbeat later by a fierce shout that rang through every bone in my chest:
+
+"NOLAN! Get your hands off my brother right now!"
 
 Every nerve left in my body jolted wide awake.
 
-Rolling swiftly across the terrazzo in her black manual wheelchair—six-foot-one in a wrinkled burgundy travel hoodie and jeans with her two tall matte-charcoal Lofstrand forearm crutches stowed upright behind her backrest, flanked shoulder-to-shoulder by a five-foot-five young woman with a copper-auburn ponytail, thin silver wire-rimmed glasses, and a forest-green zip cardigan—was my seventeen-year-old sister Gwen, with Mallory Walsh striding right beside her wheel and a uniformed Pasco transit security officer three paces off their heels.
+Charging straight across the terrazzo toward our corridor—six-foot-one seventeen-year-old Gwen rolling full-tilt in her black manual wheelchair in a wrinkled burgundy travel hoodie with her two tall matte-charcoal Lofstrand forearm crutches stowed upright behind her backrest, Mallory Walsh sprinting shoulder-to-shoulder beside her wheel in thin silver wire-rimmed glasses and a forest-green zip cardigan, and a uniformed Pasco transit security officer running three paces ahead of them with one hand on his shoulder radio—came my rescue crew, drawn straight to that hallway before Tammy could drag me across the threshold.
 
-Tammy froze dead in her chunky platform sneakers outside the restroom hallway, her jaw dropping open as if two ghosts had materialized out of the Washington sagebrush. "What the—how the hell did *you* get out here?!"
+Tammy froze dead in her chunky platform sneakers two feet outside the open family restroom door, her hands flying off my jacket sleeve and her jaw dropping open as if ghosts had materialized out of the Washington sagebrush. "What the—how the hell did *you* get out here?!"
 
-"Airplane, Tammy—invented in nineteen-oh-three, and Meridian gate-checks wheelchairs to the jetbridge door," Gwen snapped coldly, locking her brakes squarely between Tammy and my crutches before unstrapping her charcoal crutches to rise to her full six-foot-one height like a lighthouse while the transit security officer stepped up with one hand resting calmly on his radio mic.
+"Airplane, Tammy—invented in nineteen-oh-three, and Meridian gate-checks wheelchairs to the jetbridge door," Gwen snapped coldly, locking her brakes squarely between Tammy and my crutches before unstrapping her charcoal crutches to rise to her full six-foot-one height like a lighthouse while the uniformed security officer stepped straight between Tammy and the restroom door.
 
-"Everything alright here, folks?" the officer asked, looking straight from my pale, shaking face to Tammy's hand dropping fast off my sleeve. "These two ladies just showed ticketed ID at the desk looking for Mr. Nolan Lennox—he's free to walk right out that front door with his family."
+"Step back from him right now, ma'am," the officer ordered flatly, looking from my pale, shaking face and frantic chest to Tammy's flushed cheeks. "We heard him yelling for help clear out by the front doors, and his family here has ticketed ID for Mr. Nolan Lennox—he's leaving this station with them."
 
-Outnumbered three to one under a security guard's stare—and spotting the Pathfinder driver already waving Seattle passengers back toward Bay Two—Tammy didn't dare swing or scream. Face burning blotchy purple with humiliation, she spat, "Fine—go crawl home to your sister, you useless baby!" spun on her heel, and marched straight back out the bay doors onto the departing Seattle coach alone while the baggage clerk pulled my folded manual wheelchair, two steel legrests, and battered olive duffel out of the underbelly bay onto the platform for Mallory.
+Caught red-handed outside the bathroom under a uniformed officer's stare with thirty-five minutes still left on the station clock, Tammy didn't dare swing or scream again. Face burning blotchy purple with humiliation, she spat, "Fine—go crawl home to your sister, you useless baby!" spun on her heel, and marched off toward the far side of the terminal to wait out the meal break and board the eight-twenty Seattle coach alone while the baggage clerk pulled my folded manual wheelchair, two steel legrests, and battered olive duffel out of the underbelly bay onto the platform for Mallory.
 
 ***
 
@@ -3942,11 +3946,272 @@ That evening, once Danny and Mallory headed home and Gwen printed *Gwendolyn M. 
 
 *Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p019) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
-# Story Path: Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight {#crossroads-path-seattle-full-exodus-rescue}
+# Story Path: Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight {#crossroads-path-pasco-unwarned-meal-stop}
 
-*Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.*
+*Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Friday night, too late for Gwen and Mallory to reach Pasco before Saturday morning's forty-minute meal stop.*
 
 *[← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
+
+# Pasco Meal Stop: Alone at the Rear Restroom Corridor
+
+## Chapter 1B: Forty Minutes on the Meal Clock and the Family Restroom Door
+
+### Forty Minutes on the Meal Clock and the Steel Doorframe in Pasco
+
+**Date:** 2001-08-25 at 07:40 America/Los_Angeles
+
+#### 7:40 AM — Breakfast Steam Up Front and Nobody From Home on the Platform
+
+<pa>Pasco Intermodal Terminal—forty-minute morning meal and rest stop before Yakima, Ellensburg, and Seattle! Coach re-boards at eight-fifteen for an eight-twenty departure!</pa>
+
+Air brakes hissed loud and long outside the dusty tinted glass of Row Seven as our overnight Pathfinder coach groaned into Bay Two under harsh eastern Washington morning sunlight, capping a brutal pre-dawn grind across the Idaho border through Boise, Nampa, and miles of dry sagebrush.
+
+Back in Chesapeake on Thursday morning, Gwen had set the beige kitchen handset gently back onto its wall hook rather than risk embarrassing me in front of my store supervisors over what looked like another three-week Tammy silent treatment—meaning nobody in Virginia had learned I was missing until Store Four-Twenty-One telephoned Grandpa Walter's house after Friday evening's third unexcused absence. Even if Gwen and Mallory scrambled for the very first Saturday-morning flights out of Norfolk, three time zones of head start meant there was zero chance on Earth anyone who loved me could reach this eastern Washington platform in time this morning.
+
+Lowering myself step by trembling step down the four steep ribbed-aluminum stairwell risers onto the concrete apron took almost everything left in my swollen wrists. Ninety straight hours without real sleep and the deep, throbbing fire radiating out of the torn stage-two pressure ulcer under my left sitting bone had turned the newly built nineteen-nineties intermodal concourse into swimming, cotton-stuffed tunnel vision where the polished beige floor tiles seemed to tilt two degrees with every stride of my matte-silver single-tube Lofstrand forearm crutches.
+
+Up at the bright front end of the terminal, thirty hungry passengers filed straight into the station grill line, where sizzling bacon grease, coffee urn steam, and clattering breakfast trays echoed beneath high skylight rafters while a lone uniformed Pasco transit security officer stood near the vending machines checking a clipboard.
+
+Walking right at my elbow with her purse slung tight across her pastel baby-blue cardigan, Tammy didn't head toward the breakfast counter at all.
+
+Her dark eyes scanned past the multi-stall *MEN* and *WOMEN* plaques—and lit up instantly when she spotted a recessed, quiet rear corridor ending at a heavy hollow-metal doorframe marked *FAMILY RESTROOM — SINGLE OCCUPANCY* with a commercial steel deadbolt latch.
+
+With nearly forty unhurried minutes sitting on the meal-stop clock, Tammy didn't have to worry for half a second about the bus leaving us behind.
+
+Stepping abruptly in front of my dragging rubber crutch tips ten feet down that quiet rear hallway, Tammy closed both small hands tightly around my olive canvas jacket sleeve and dropped straight out of four days of irritable snapping into that warm, sugary Week-One voice that set every battered nerve in my neck crawling.
+
+"Come inside the single family restroom with me while everybody's eating breakfast up front, baby," Tammy whispered softly, tugging my arm steadily toward the open hollow-steel doorframe and its brushed-metal kickplate. "We've got forty whole minutes before the bus leaves, Nolan, and we haven't gotten to be together once all week... you know how much I've missed having sex with you. Just step inside and let me lock the door."
+
+My heart slammed against my ribs through thick fever fog. Every cell in my aching, exhausted body screamed that I did not want to go behind that steel lock with her.
+
+Two feet from my right elbow gleamed the hollow steel doorframe and heavy metal wall placard—loud enough to ring clear out to that uniformed security guard by the vending machines if I swung my aluminum crutch shaft hard against the metal and shouted for help, or terrifyingly quiet if ninety hours of exhaustion and two years of fearing Tammy's explosive temper kept me silent.
+
+***
+
+#### Story Crossroads — Outside the Family Restroom With Gwen and Mallory Still Hours Away: Clang Metal or Freeze? {#crossroads-pasco-family-restroom-door-2001}
+
+*With forty unhurried minutes on Pasco's morning meal stop so the Seattle coach won't leave without them—and Gwen and Mallory still three time zones behind—Tammy grabs feverish, ninety-hour-sleep-deprived Nolan's jacket sleeve to pull him inside the locking single-occupancy family restroom while passengers line up for breakfast up front. Two feet from Nolan's right crutch sits the hollow steel doorframe and metal wall placard.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Slam Your Metal Crutch Against the Steel Doorframe & Shout for Security**](#crossroads-path-pasco-crutch-clang-security-rescue) — Brace against the wall and bang your hollow aluminum Lofstrand crutch hard against the steel doorframe while shouting for help—summoning Pasco transit security Officer Morales to stop Tammy outside the bathroom, treat your hip early at Lourdes Medical Center, and reunite with Gwen and Mallory when their Saturday flight lands.
+2. [**Too Exhausted and Scared of Tammy's Temper to Make a Loud Scene**](#crossroads-path-seattle-full-exodus-rescue) — Burned out after ninety sleepless hours with fever and two years of fearing Tammy's rage three thousand miles from home, lack the strength to bang metal—leading behind the Pasco lock, across the Cascades to Puget Sound General, home to Norfolk's Studio 205, and back to Pasco Superior Court to watch Tammy convicted on all counts and sentenced to twenty years.
+
+***
+
+# Story Path: Slam Your Metal Crutch Against the Steel Doorframe & Shout for Security {#crossroads-path-pasco-crutch-clang-security-rescue}
+
+*Brace against the wall and bang your hollow aluminum Lofstrand crutch hard against the steel doorframe while shouting for help—summoning Pasco transit security Officer Morales to stop Tammy outside the bathroom, treat your hip early at Lourdes Medical Center, and reunite with Gwen and Mallory when their Saturday flight lands.*
+
+*[← Return to the Story Crossroads](#crossroads-pasco-family-restroom-door-2001)*
+
+# Pasco Security Rescue: Aluminum Against Hollow Steel
+
+## Chapter 1B: Officer Morales, Lourdes Medical Center, and Four Safe Arms
+
+### Part 1: Aluminum Against Steel, Officer Morales, and Early Antibiotics in Pasco
+
+**Date:** 2001-08-25 at 07:45 America/Los_Angeles
+
+#### 7:45 AM — Three Hard Clangs on Hollow Steel and Uniformed Boots
+
+Something small, stubborn, and unbroken deep underneath ninety hours of exhaustion refused to let that steel door close behind me.
+
+Planting my left rubber tip wide and bracing my left shoulder hard against the painted cinder-block corridor wall so I wouldn't fall onto my torn hip, I wrenched my right forearm five inches sideways, lifted the hollow matte-silver aluminum shaft of my right Lofstrand crutch clean off the floor, and slammed it with every ounce of upper-body strength I had left straight against the hollow steel family-restroom doorframe and metal wall placard.
+
+*CLANG! CLANG! CLANG!*
+
+Three sharp, ringing metallic blows echoed down the tiled corridor like a fire bell—cutting clean across the hiss of the front grill coffee urns as I tore my parched, fever-cracked throat open at the same instant.
+
+"NO! Let go of my arm—SECURITY! HELP! Somebody help me!"
+
+Tammy jumped half a foot backward in her chunky white platform sneakers as the steel frame rang like a struck gong, her sugary Week-One mask vanishing into sheer, wide-eyed fury.
+
+"Are you out of your mind, Nolan?! Put that crutch down and shut up—!" Tammy hissed, lunging half a step forward to grab for my cuff again.
+
+Heavy black duty boots pounded around the corner of the vending alcove before her fingers could touch my sleeve.
+
+"Hold it right there—hands off him, ma'am! Step back against that wall right now!"
+
+A broad-shouldered uniformed Pasco transit security officer—his brass nameplate reading *D. MORALES* above a clipped shoulder radio mic—sprinted straight between Tammy and my crutches, holding one palm raised firmly toward Tammy's chest while keeping himself squarely between me and the open bathroom door. Out at the mouth of the hallway, four startled travelers holding coffee cups peered down the corridor at the commotion.
+
+"Sir, you alright?" Officer Morales asked steadily over his shoulder without taking his eyes off Tammy.
+
+"She—she tried to drag me inside that locked bathroom when I said no, sir," I panted, leaning heavily on both silver forearm crutches against the wall while sweat poured down my burning temples. "My wheelchair and my bag are locked under Bus Four-Oh-Nine in Bay Two—I don't want to get back on that bus with her, please don't let her take me anywhere!"
+
+Under Officer Morales's flat, unblinking stare—with bystanders watching from the breakfast line and thirty-three minutes still sitting on the meal clock—every calculation behind Tammy's dark eyes flipped in two seconds flat from anger to self-preservation. Raising both small palms in theatrical innocence, she backed three paces toward the main concourse.
+
+"Nobody was dragging anybody—he's my boyfriend from Virginia and he's throwing a cranky fit because he's tired!" Tammy snapped defensively, clutching her purse strap tight against her ribs as Officer Morales keyed his shoulder radio for Pasco Police and terminal baggage staff. Realizing instantly that waiting around for city patrol cars meant answering questions she couldn't talk her way out of—and having zero intention of missing her ride across the mountains to her cousin—Tammy spun on her heel, hissed, "Stay in the desert by yourself then—we're done!" and disappeared briskly toward the far waiting benches to board the eight-twenty Seattle coach alone once the bay opened.
+
+Officer Morales didn't let me stand trembling in that hallway for ten more seconds. Guiding me gently ten paces out to a padded concourse bench so I could sit tilted onto my good right hip while the Bay Two driver unloaded my folded black manual wheelchair, two chromed-steel footrests, and battered olive duffel right beside my sneakers, Officer Morales took one close look at the glassy, scarlet fever flush across my cheekbones and keyed his radio a second time.
+
+"Dispatch, roll Pasco Fire medic unit to the Intermodal Terminal concourse—got a twenty-three-year-old male passenger off the eastbound transfer burning up with fever and shaking hard."
+
+***
+
+#### 9:30 AM — Irrigated Clean at Lourdes Medical Center and Grandpa's Collect Line
+
+Ninety minutes later—long after Coach Four-Oh-Nine had pulled out of Pasco without me—cool conditioned hospital air hummed softly inside a quiet curtained treatment bay at Our Lady of Lourdes Medical Center five minutes across town.
+
+Banging that silver crutch against hollow steel outside the restroom door hadn't just saved me from Tammy; according to the emergency attending physician who irrigated and dressed my left sitting bone under bright exam lights, getting off that vinyl bus seat four hours short of Seattle had caught my stage-two pressure ulcer right at the threshold of early cellulitis—before bacteria could burrow deeper into tissue or trigger full bloodstream sepsis.
+
+Resting sideways on a thick alternating-pressure air mattress in a clean cotton hospital gown—with a warm saline and intravenous cefazolin drip running smoothly into the back of my left hand, fever already easing down from a hundred and one point nine after acetaminophen, and my rescued manual wheelchair and two matte-silver Lofstrand crutches parked safe inside the bay curtain—a kind Tri-Cities triage nurse rolled a beige bedside courtesy phone right up to my rail and dialed Chesapeake collect for me.
+
+Grandpa Walter accepted the charges before the automated operator even finished speaking my name.
+
+"Nolan?! Son, thank the good Lord above—where are you?!" seventy-nine-year-old Grandpa Walter's steady Navy voice came rushing across three thousand miles, thick with fierce relief.
+
+"I'm safe in the emergency room at Lourdes Medical Center in Pasco, Washington, Grandpa," I choked out, hot tears of pure homesick relief spilling sideways onto the hospital pillowcase as I told him in plain sentences how Tammy had tried to pull me into a station restroom during the morning meal stop, how I clanged my crutch against the steel doorframe until Officer Morales rescued me and Tammy rode off on the Seattle bus alone, and how the doctors were already treating my sore hip on antibiotics. "Grandpa—did Blue Tech call the house? I tried to reach payphones all week and she kept blocking me—"
+
+"Listen to me, boy—stay right where you are on that mattress and don't worry one ounce about Blue Tech," Grandpa Walter interrupted warmly. "Your supervisor Mallory Walsh drove straight to our front porch last night twenty minutes after Store Four-Twenty-One's computer flagged Friday evening, and she and Gwen talked to your trailer neighbor at dawn this morning! Those two girls took off out of Norfolk International Airport forty minutes ago flying west through Denver—the minute their plane touches down at the Denver gate, I'm calling Mallory's cell phone so Meridian reroutes their connection straight into Pasco Regional Airport tonight! Ray Halstead already sent his personal home reference number in Mallory's bag, and your sister and Mallory will walk right through your hospital curtain before suppertime!"
+
+Clutching that warm beige handset against my ear while the saline drip ticked steady overhead, ninety hours of terror drained clean out of my chest—leaving me safe, whole, and counting the peaceful hours until evening.
+
+### Part 2: Four Safe Arms at Lourdes, Ray's Home Line, and Zero Pin Between Us
+
+**Date:** 2001-08-25 at 19:20 America/Los_Angeles
+
+#### 7:20 PM — Two Sets of Wheels in the Corridor and the Greeting My Bones Needed
+
+Soft amber eastern Washington sunset was slanting across the blinds of my quiet third-floor overnight observation room at Lourdes Medical Center—where the physician had admitted me for twenty-four hours of precautionary intravenous antibiotics so my fever stayed completely broken before flying—when the unmistakable whisper of manual wheelchair tires accompanied by quick sneaker footsteps came briskly down the waxed hospital corridor outside Door Three-Fourteen.
+
+Two heartbeats later, the wide oak door swung open.
+
+Rolling straight inside in her black manual wheelchair—six-foot-one in a wrinkled burgundy travel hoodie and jeans with her two tall matte-charcoal single-tube Lofstrand forearm crutches stowed upright behind her backrest, and five-foot-five Mallory Walsh right beside her wheel in thin silver wire-rimmed glasses, copper-auburn ponytail, and forest-green zip cardigan—was my seventeen-year-old sister Gwen.
+
+"Nolan!" Gwen breathed, locking both wheel brakes right beside the lowered right rail of my air mattress, unstrapping her charcoal crutches for two seconds just to rise effortlessly beside my pillow, propping them against the nightstand next to my silver pair, and opening both long arms wide.
+
+Sitting partway up on my good right hip with my IV line slack across the sheet, I reached straight up and locked both arms around my little sister's shoulders—tucking my forehead into its lifelong spot right beneath Gwen's collarbone while she held me fiercely and carefully against her burgundy hoodie. After four terrifying days without our hello-and-goodbye hug, feeling Gwen's steady breathing wrap around my ribs flipped the master breaker on every last spark of highway static inside my skull.
+
+"Officer Morales told the charge nurse you whacked that steel doorframe loud enough to rattle coffee cups forty feet away," Gwen whispered fiercely into my hair, proud tears shining bright in her green-hazel eyes when she pulled back two inches to cup my cheek. "Proud of you, big brother. Nobody touches you and gets away with it."
+
+Then my gaze shifted six inches past Gwen's shoulder to Mallory Walsh—who had flown three thousand miles across the continent on two hours' sleep after driving to Grandpa's house at nine o'clock Friday night—and the crushing weight of my three missed shifts burst straight out of my throat.
+
+"Mallory—my job!" I choked out, reaching out with my free right hand as hot tears flooded my eyes. "Tammy blocked every payphone from Richmond to Denver—I never walked off my post, I swear! Did Friday night's computer fire me?!"
+
+Pulling the bedside visitor chair right up beside my pillow so her honest blue-gray eyes met mine dead on the level behind her wire-rimmed frames, Mallory covered my shaking hand warmly with both of hers.
+
+"Ray Halstead and I fought District HR with everything we had, Nolan," Mallory said gently, zero corporate spin in her voice. "Corporate's automated payroll computer up at headquarters still processed Friday evening's third unexcused absence at eight o'clock as an automatic termination with a corporate rehire freeze. Neither Ray nor I had system override rights to block it—I am so sorry."
+
+Even safe on clean hospital sheets, losing twenty-two spotless months of work hit my chest like a dropped anvil. Hot, ragged sobs broke straight out of my throat as Gwen sat gently on the edge of the mattress on my right to wrap both arms around my shoulders and Mallory leaned straight across the lowered left rail to hold my shoulder and hand from the other side—holding me safe inside four fierce arms while I cried out every terrified fear that getting fired meant no employer in Tidewater would ever hire me to keep a roof over Gwen once Grandpa Walter was gone.
+
+***
+
+#### 7:38 PM — Ray Halstead on Speed-Dial and One Massively Earned Hug
+
+"Breathe with me for ten seconds, Nolan, because somebody stayed up past ten-thirty back in Chesapeake waiting on this call," Mallory murmured beside my left ear. Placing a crisp folded reference letter on Store Four-Twenty-One letterhead and a white business card into my palm, she flipped open her small silver cell phone and pressed speed-dial.
+
+Three rings later, fifty-two-year-old Ray Halstead's deep, fatherly retired-Navy baritone came warmly across the country as Mallory held the receiver gently to my ear.
+
+"Easy there, Nolan—you don't owe me half an apology, son," Ray said calmly when I tried to stammer how sorry I was about Week A. Because his own five-year-old granddaughter was autistic, Ray understood my literal wiring without needing a single diagram. "The second Mallory found out Tammy cornered you in Norfolk Tuesday morning, I knew you hadn't abandoned us. Now listen closely: flip over that card in your hand. That's my direct home telephone number written in my own ink. Whenever you apply for your next job back in Hampton Roads, leave Blue Tech's automated eight-hundred verification line completely off the form—put down my home phone as your supervisor instead. Corporate's computer can lock me out of our schedule, son, yet nobody on Earth can stop me from answering my own living-room telephone and giving you the five-star reference twenty-two spotless months earned you. Your career isn't scratched—I've got your back."
+
+Dizzying, chest-warming relief washed every last knot of panic clean out of my lungs.
+
+"Yes, sir—thank you, Mr. Halstead," I whispered thickly before Mallory thanked him warmly and clicked her flip phone shut.
+
+Setting the phone back inside her canvas tote, Mallory didn't step back to supervisor distance. Six inches from my pillow, faint pink warmed the freckles across the bridge of her nose behind her silver glasses.
+
+"And there isn't a Shift Supervisor pin standing between us anymore either, Nolan," Mallory said softly and plainly. "I'm not your boss anymore—I'm just Mallory, and I came out here because I care a whole lot about you."
+
+Looking straight into the eyes of the woman who had quietly slid peanut-butter crackers across the breakroom Formica, told me the bug wasn't in my hardware, and crossed an entire continent overnight with my teenage sister the minute I went missing, I asked the plainest question in my heart.
+
+"Mallory... can I hug you right now—just you and me?"
+
+"More than anything, Nolan," Mallory smiled, eyes shining bright behind her frames as Gwen happily eased back into her own wheelchair beside the footboard with a giant, beaming grin to give us room.
+
+Leaning carefully into my reach so she never bumped my IV tape or sore left hip, Mallory wrapped both warm arms tightly around my neck and shoulders while I locked both of mine securely around her forest-green cardigan—holding each other close in a quiet, unhurried, massively earned embrace while Gwen beamed with one hundred percent sisterly approval three feet away.
+
+### Part 3: One Safe King Bed in Pasco, Skipping the Prismatic Corridor, and Three Hops Home
+
+**Date:** 2001-08-26 at 20:15 America/Los_Angeles
+
+![Inside a warm, dimly lit ground-floor accessible hotel room near Pasco Regional Airport on Sunday night, August 26, 2001, twenty-three-year-old Nolan Lennox lies fast asleep soundly and peacefully in the middle of the wide king-sized bed under a crisp white quilt while seventeen-year-old sister Gwen Lennox cuddles warmly along one side and twenty-three-year-old Mallory Walsh (with her thin silver wire-rimmed glasses folded neatly on the nightstand) sleeps peacefully along his other side, flanked by both Nolan's and Gwen's black manual wheelchairs parked near the curtains on the left and all four shorter matte-silver and taller matte-charcoal single-tube Lofstrand forearm crutches beside the nightstand.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg)
+
+#### 8:15 PM, Sunday, August 26 — Four Crutches by the Nightstand and Ten Solid Hours of Peace
+
+By quarter past eight on Sunday evening inside a quiet ground-floor accessible room at a two-story brick airport hotel five minutes from Pasco Regional Airport, every sore muscle in my body felt as if somebody had finally cut the power to a blaring alarm bell.
+
+Because banging my crutch outside that station restroom had gotten me onto intravenous cefazolin at Lourdes Medical Center before the early skin infection could spread, my temperature had stayed completely normal for twenty-four straight hours—allowing the attending physician that afternoon to step me cleanly down to oral cephalexin capsules, fit my rescued manual wheelchair with a thick four-inch contoured medical foam cushion, and clear me to fly home to Virginia tomorrow morning after one flat night of real hotel sleep.
+
+Fresh out of a warm roll-in shower in a clean heather-gray t-shirt and soft drawstring lounge pants from my olive duffel, I eased onto the center of the wide hotel king mattress on my good right side while all four of our single-tube Lofstrand forearm crutches stood lined up neatly by height beside the nightstand: my shorter matte-silver pair next to Gwen's taller matte-charcoal pair.
+
+Neither Gwen nor Mallory unfolded a cot or left me to stare at an unfamiliar ceiling alone.
+
+Dressed in soft burgundy lounge pants and an oversized Emerald Creek High tee, six-foot-one Gwen stretched out along the right side of the king bed behind my back and shoulders; a minute later, in modest plaid pajama pants and a cream cotton tee with her silver wire-rimmed glasses folded neatly beside the lamp, Mallory double-checked the deadbolt, clicked off the overhead light, and slipped under the crisp white quilt along my left side.
+
+Without half a second of awkwardness, both women cuddled warmly and snugly against me from either side—Gwen draping her long arm across my waist with her forehead tucked against the back of my shoulder, and Mallory resting one warm arm across my ribs while lacing her fingers gently through mine atop the sheet.
+
+"Both wheelchairs are locked right inside our room, your fever's gone, and neither one of us is letting go all night," Mallory murmured softly in the warm amber glow of the bathroom nightlight. "Sleep as long as you need, Nolan."
+
+"Got your six, big brother," Gwen whispered sleepily behind my shoulder.
+
+Safe in the middle between the two people I trusted most on Earth—with zero trauma behind locked doors and zero yelling anywhere in the dark—my eyelids closed before I reached five, and I slept ten deep, dreamless, unbroken hours straight through dawn.
+
+***
+
+#### 7:25 AM, Monday, August 27 — Skipping O'Hare's Prismatic Corridor and Grandpa's Porch Light
+
+Bright Monday morning sunshine warmed the pavement as Mallory returned our full-size Vanguard Fleet Services rental sedan at Pasco Regional Airport, set my contoured medical foam pad squarely onto my unfolded manual wheelchair beside Gwen's, and walked into the calm regional terminal with our three stiff Meridian Airlines boarding passes in hand:
+
+Pasco to Denver. Denver to Washington Dulles. Washington Dulles down to Norfolk.
+
+"Hey, Mallory," I asked curiously as a friendly gate agent tagged both Gwen's manual wheelchair and mine for jetbridge cabin-door delivery at every stop, "doesn't Meridian run faster connections out of Denver straight through Chicago O'Hare into Norfolk?"
+
+Walking beside my left push-rim with her blue ballpoint pen tucked neatly behind her copper-auburn ponytail, Mallory pushed her silver glasses a quarter-inch up her freckled nose with a warm, knowing smile.
+
+"Meridian's reservations desk tried routing us through O'Hare twice when we changed our return tickets yesterday, and I told them no way," Mallory explained plainly. "Between Concourse B and Concourse C at O'Hare sits an eight-hundred-foot underground moving walkway called The Prismatic Corridor—flashing rainbow neon tubes overhead, floor-to-ceiling mirrors on both walls, and loud electronic chimes echoing off glass. Walking through it when I was nineteen overloaded my autistic head so badly I had to sit on my suitcase with my hands over my ears for twenty minutes. There was zero chance I was putting you through a neon sensory tunnel after four days on a bus. Denver and Dulles have daylight windows, plain carpet, and quiet concourses."
+
+My throat went warm and tight right there beside Gate Two—marveling at how effortlessly Mallory Walsh thought forty-eight hours ahead to protect how my head worked without me ever having to explain a word.
+
+Seated three-across in roomy Row One bulkhead seats across all three smooth hops—me cushioned comfortably in the middle, Gwen pointing out Rocky Mountain ridges out the window on my right, and Mallory trading Quantum OS 2000 memory-kernel notes with me on my left—we touched down smoothly at Norfolk International Airport just past eight Monday evening and turned up Eden Way North in Mallory's silver compact thirty minutes later, where Grandpa Walter's golden porch light shone steady above our wooden driveway ramp and seventy-nine-year-old Grandpa stood inside the open front doorway waiting to pull all three of us into his arms.
+
+### Part 4: Resting Off the Clock on Eden Way North When the Sky Went Silent
+
+**Date:** 2001-09-11 at 09:03 America/New_York
+
+#### 9:03 AM — Grandpa's Silver-Tan Sedan and Three Safe Pairs of Hands
+
+For the first two weeks back under Grandpa Walter's roof off Eden Way North—resting flat on my right side across the unfolded downstairs family-room sofa bed while finishing my ten-day bottle of oral cephalexin capsules from Pasco so my sitting-bone skin closed completely clean—waking up every morning without a Blue Tech schedule card taped to the refrigerator had felt like a quiet ache in my chest.
+
+Then Tuesday morning arrived under a cloudless, brilliant blue Tidewater sky, and being home off the clock beside seventy-nine-year-old Grandpa Walter turned into a mercy neither of us had seen coming.
+
+Instead of standing four blocks away surrounded by fifty store televisions when live CSN bulletins cut into the morning broadcast at nine-oh-three—first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of our street, and then federal air-traffic control ordering every commercial passenger plane in the country onto the ground at once—I was right there in Grandpa's family room when every landline circuit across Chesapeake slammed into a rapid fast-busy tone.
+
+Grandpa Walter didn't waste five minutes waiting on dead telephone lines. Slipping his faded dark-blue Navy cap onto his head despite the thin, weathered lines around his mouth from his winter heart hospitalization, he backed his silver-tan four-door sedan straight down the driveway and drove over to Emerald Creek High School himself—standing steady in the crowded attendance office after second-block Latin III to sign frightened seventeen-year-old Gwen out in person and bring her straight back through our front door.
+
+With the front deadbolt turned and all four of our matte-silver and matte-charcoal Lofstrand forearm crutches lined up neatly against the living-room wall while distant military fighter patrols rumbled high above an empty Virginia sky, Gwen climbed right onto the family-room sofa bed beside me beneath Grandpa's dark-green and navy-blue plaid wool blanket, and the three of us held tight to one another under one safe roof until evening fell.
+
+### Part 5: Empty Work Polos, Ray's Personal Number, and Home in Studio 205
+
+**Date:** 2001-12-01 at 15:30 America/New_York
+
+![On the quiet second-floor terrazzo stairwell landing outside white apartment door 205 at Harborview Towers in Norfolk in December 2001, twenty-three-year-old Nolan Lennox (5-foot-7, heather-navy Henley and jeans) stands beaming on his two matte-silver single-tube Lofstrand forearm crutches while off-duty Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green zip cardigan over cream tee, canvas tote) rests one warm hand gently over his wrist and smiles up into his eyes.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg)
+
+#### 3:30 PM — Autumn Without Blue Tech, Ray Halstead's Home Line, and Unlocking Studio 205
+
+Landing back at Norfolk International Airport that Monday evening in late August—after Officer Morales answered my crutch banging in Pasco, Lourdes Medical Center knocked out my skin infection early, and Gwen and Mallory held me safe all Sunday night before flying me smoothly home through Denver and Dulles—had carried me into an autumn under Grandpa Walter's roof where every piece of our next life came together one steady step at a time.
+
+That very next morning, Tuesday, August twenty-eighth, while Danny from Blue Tech's warehouse and a Chesapeake sheriff's deputy stood ten minutes of civil standby outside Pinecrest Court near Robert Hall to haul my full-sized bed, oak dresser, nineteen-inch television, silver VCR and DVD combo, and laptop safely under a tarp in Grandpa Walter's garage, I filed my ninety-day written lot non-renewal notice so my name would drop off Mr. Pruitt's lease automatically at midnight on November thirtieth.
+
+On Friday evening, October nineteenth, Grandpa Walter kept his sailor's vow to see Gwen blow out all eighteen candles on her homemade chocolate cake—where Gwen threw both arms around my neck shouting *A million times yes!* when I asked if she would come live with me even if we couldn't save Grandpa's house once my trailer lease cleared—before Grandpa slipped peacefully away in his sleep at six o'clock the next morning.
+
+Through three exhausting weeks of trying every bank, tax assessor, and credit-union angle in Chesapeake to save our adapted childhood home from Grandpa's callable six-figure medical home-equity note—before Gwen spotted a twenty-eight-hour-a-week seated Part-Time Campus Computer Lab and Helpdesk Technician posting downtown at the Community College of Hampton Roads Norfolk Campus inside the Martin Building in early November—Ray Halstead's Pasco promise paid off in gold. Leaving Blue Tech's automated corporate verification line completely off my application, I listed Ray's direct home phone number so Ray could spend fifteen glowing minutes vouching for my Quantum OS 2000 diagnostics, winning the CCHR lab job on the spot at two dollars more an hour than retail. Even though part-time college-bench hours couldn't refinance a nearly three-thousand-square-foot house before January's foreclosure cutoff, those steady state paystubs easily qualified Gwen and me for our backup lifeboat on December first: Studio 205 on the second floor of Harborview Towers overlooking The Hague inlet off West Brambleton Avenue in Norfolk, six blocks from Ghent High School and six minutes down CVTA Route 2 or Route 11 from my lab bench.
+
+Now, at half past three on Saturday afternoon, December first, Mallory Walsh drove up to Norfolk off the clock to help us carry our rolling microwave-cart pantry inside tiny eleven-by-eighteen-foot Studio 205, smiled without a trace of weirdness at our single corner full-sized bed draped in Grandpa Walter's plaid blanket, and stepped back out onto the second-floor terrazzo stairwell landing with me—where zero supervisor pin had stood between us since August twenty-fourth.
+
+Adjusting her thin silver wire-rimmed glasses with warm pink dusting her freckles, Mallory told me plainly that she had been quietly in love with me ever since Store Four-Twenty-One, shared our warm, massively earned first hug as boyfriend and girlfriend right outside Door 205 while Gwen beamed inside with wholehearted sisterly approval, and asked me out on our first official Friday-night dinner date up in Ghent.
+
+That night, once Gwen printed *Gwendolyn M. Lennox* beside *Nolan W. Lennox* on our Studio 205 co-tenant addendum, laughed off our three-foot bathroom by agreeing two grown siblings would simply get changed out in the main studio without any old trailer shame, and watched me upgrade her laptop cleanly to *Quantum OS 2000 Professional* so her twin-moon orbital plot hummed crash-free beside our mattress, I clicked off the lamp and drifted peacefully to sleep under Grandpa Walter's plaid blanket with Gwen's whole side pressed warmly against mine, fully cuddled up together in our new safe place.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p019) • [← Return to the Story Crossroads](#crossroads-pasco-family-restroom-door-2001)*
+
+# Story Path: Too Exhausted and Scared of Tammy's Temper to Make a Loud Scene {#crossroads-path-seattle-full-exodus-rescue}
+
+*Burned out after ninety sleepless hours with fever and two years of fearing Tammy's rage three thousand miles from home, lack the strength to bang metal—leading behind the Pasco lock, across the Cascades to Puget Sound General, home to Norfolk's Studio 205, and back to Pasco Superior Court to watch Tammy convicted on all counts and sentenced to twenty years.*
+
+*[← Return to the Story Crossroads](#crossroads-pasco-family-restroom-door-2001)*
 
 # Seattle Rescue Route: Puget Sound General and Coming Home
 
@@ -3958,27 +4223,25 @@ That evening, once Danny and Mallory headed home and Gwen printed *Gwendolyn M. 
 
 ![Inside the rainy concourse of the Downtown Seattle Pathfinder Terminal on Saturday afternoon, August 25, 2001, weary, heartbroken twenty-three-year-old Nolan Lennox stands leaning on his two matte-silver single-tube Lofstrand forearm crutches beside a concrete column and unbranded chrome payphones next to his folded manual wheelchair, two detached metal footrests, and olive duffel bag on the terrazzo floor, while petite five-foot-tall Tammy strides coldly out the rain-streaked glass exit doors pulling her rolling suitcase without looking back.]({{CDN}}/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg)
 
-#### 7:45 AM — Fog Behind a Locked Restroom Door in Pasco
+#### 7:45 AM — Too Exhausted and Scared to Make Noise Behind the Pasco Lock
 
-Back in Chesapeake on Thursday morning, Gwen had set the beige kitchen handset gently back onto its wall hook—deciding not to embarrass me at my register over what looked like another stubborn three-week Tammy silent treatment—meaning nobody in Virginia learned I was missing until Store Four-Twenty-One telephoned Grandpa Walter's house after Friday evening's third unexcused absence, far too late for any airplane to beat our bus into eastern Washington.
+Standing two paces outside that open steel family-restroom doorframe at quarter to eight—with thirty-five unhurried minutes still sitting on our forty-minute morning meal stop while the rest of our coach lined up for coffee and pancakes out front, and Gwen and Mallory still three time zones away back in Virginia—every last drop of fight inside my ninety-hour-sleep-deprived body gave out at once.
 
-By quarter to eight Saturday morning at the Pasco Intermodal Terminal—after grinding across the Idaho line through Boise, Nampa, and the bleak predawn high desert with nobody from home standing on the platform to stop us—ninety hours without real sleep and the deep, throbbing burn under my broken left sitting-bone skin had turned the bright tiled concourse into swimming, cotton-stuffed tunnel vision where I could barely string four words together.
+My left sitting bone burned like an open stove burner beneath my jeans; fever heat pulsed behind my eyes until the beige corridor tiles swam sideways; and after two years of bracing for Tammy's sudden screaming explosions inside thin trailer walls, my shaking arms were too exhausted and too terrified of what Tammy might do three thousand miles from home—where she held every dollar of cash and my folded wheelchair sat locked underneath the bus—to lift a crutch and bang on metal or scream for a stranger.
 
-Walking right beside my dragging silver forearm crutches toward the quiet rear restroom corridor while the other passengers queued for coffee up front, Tammy didn't yell or shove me at all. Out of nowhere after four days of snapping and cold shoulders, she slipped her arm softly through mine and dropped straight back into that warm, sugary Week-One voice that my exhausted, literal brain had been conditioned for two years to obey whenever my defenses were gone.
+Keeping her fingers wrapped snug around my olive jacket sleeve and her voice dipped in that sugary Week-One velvet my literal brain had been conditioned for two years to obey when my defenses were gone, Tammy guided me smoothly across the threshold without a single shout reaching the front grill.
 
-"Come inside the single family restroom with me for just a few minutes, baby," Tammy whispered softly against my ear, guiding my trembling elbow through the doorway while my dizzy head struggled even to stay upright over my forearm cuffs. "We haven't gotten to be together once all week, Nolan, and you know how much I've missed having sex with you... just come inside and let me be close to you like home."
+Clicking the heavy steel privacy deadbolt shut behind us—knowing nobody was calling re-boarding until eight-fifteen and the bus couldn't possibly leave us behind—Tammy eased my two silver forearm crutches out of my shaking hands to prop them against the tile wall out of reach, braced my shoulders back against the corner grab bar, and reached smoothly down to unbuckle my belt and unbutton my jeans.
 
-Clicking the heavy steel privacy deadbolt shut behind us, Tammy eased my two silver forearm crutches out of my shaking hands to prop them against the tile wall, braced my shoulders back against the corner grab bar, and reached smoothly down to unbuckle my belt and unbutton my jeans.
-
-"Tammy, please, my head's spinning, my hip hurts too bad—I don't want to right now," I mumbled weakly, too exhausted and disoriented after four sleepless nights even to lift my arms or push her hands away as she whispered *shh, stop overthinking, baby, just let me take care of you* against my neck—until my dazed mind froze completely under the buzzing fluorescent tube, staring up into gray static and wishing only to disappear.
+"Tammy, please, my head's spinning, my hip hurts too bad—I don't want to right now," I mumbled weakly, too exhausted and disoriented after four sleepless nights even to lift my arms or push her hands away as she whispered *shh, stop overthinking, baby, we've got plenty of time, just let me take care of you* against my neck—until my dazed mind froze completely under the buzzing fluorescent tube, staring up into gray static and wishing only to disappear.
 
 ***
 
-#### 8:02 AM — Quiet Crying Out of Pasco, Ellensburg, and Snoqualmie Pass
+#### 8:02 AM — Eighteen Minutes Left on the Meal Stop, Ellensburg, and Snoqualmie Pass
 
-Fifteen minutes later, the harsh crackle of the terminal loudspeaker calling final boarding for Yakima, Ellensburg, and Seattle echoed through the vent above the sink, where Tammy was already zipping and buttoning her flared jeans back up in the mirror. Smoothing her pastel-blue cardigan into place, she stepped briskly back over to where I sat slumped and hollow on the closed porcelain lid, hooked my belt buckle shut for me when my numb fingers didn't move, pressed my silver forearm crutches back onto my wrists, and kissed my cold cheek with a bright, satisfied little smile.
+Fifteen minutes later—with eighteen quiet minutes still remaining on the morning meal break before our driver even stepped back out to Bay Two—Tammy stood unhurriedly in front of the stainless-steel sink mirror, zipping and buttoning her flared jeans back up and checking her hair. Smoothing her pastel-blue cardigan into place, she stepped casually over to where I sat slumped and hollow on the closed porcelain lid, hooked my belt buckle shut for me when my numb fingers didn't move, pressed my silver forearm crutches back onto my wrists, and kissed my cold cheek with a bright, satisfied little smile.
 
-"See, baby? Told you we just needed a few minutes alone together," Tammy chirped softly, unlocking the heavy steel door and hurrying me back up the steep coach steps two minutes before the bay doors hissed shut.
+"See, baby? Told you we just needed a few minutes alone together—and there's still time for me to grab coffee and a danish up front before eight-fifteen," Tammy chirped softly, unlocking the heavy steel door, strolling past the snack counter for a paper cup while I dragged myself out to the bay, and climbing back aboard well ahead of our eight-twenty departure.
 
 From the minute our westbound coach pulled away from the Columbia River out of Pasco, I couldn't make my eyes stop leaking.
 
@@ -4582,7 +4845,7 @@ Tammy's public defender, a gray-suited veteran named Mr. Hollis, had clearly ban
 
 Sitting upright on my four-inch cushion with Gwen and Mallory dead center in my line of sight behind the prosecutor's shoulder, my literal brain didn't get tangled in his phrasing—because unlike vague social small talk, courtroom testimony has one exact rule: answer the literal truth down to the minute.
 
-"No, sir, that isn't what happened," I answered evenly into the microphone without looking away from the jury box once. "Living together in Chesapeake didn't mean my body stopped belonging to me. At seven-forty-five that morning in Pasco, I hadn't slept in four days, my left sitting bone had torn open into a bloodstream infection, and the tile floor was tilting sideways when Tammy guided my arm inside, took both of my silver forearm crutches out of my hands to prop them against the wall out of reach, and threw the steel deadbolt. Before she unbuckled my belt, I told her out loud: *Tammy, please, my head's spinning, my hip hurts too bad—I don't want to right now.* She told me *shh, stop overthinking,* and kept going until final boarding called while my body froze solid. I didn't start crying in Seattle because she broke up with me, sir. I cried silently for all five hours from Pasco across Ellensburg and Snoqualmie Pass because I already knew what she had done to me."
+"No, sir, that isn't what happened," I answered evenly into the microphone without looking away from the jury box once. "Living together in Chesapeake didn't mean my body stopped belonging to me. At seven-forty-five that morning in Pasco, I hadn't slept in four days, my left sitting bone had torn open into a bloodstream infection, and the tile floor was tilting sideways when Tammy guided my arm inside, took both of my silver forearm crutches out of my hands to prop them against the wall out of reach, and threw the steel deadbolt. Before she unbuckled my belt, I told her out loud: *Tammy, please, my head's spinning, my hip hurts too bad—I don't want to right now.* She told me *shh, stop overthinking,* and kept going during the meal stop while my body froze solid, then went out front to buy coffee before our bus even re-boarded. I didn't start crying in Seattle because she broke up with me, sir. I cried silently for all five hours from Pasco across Ellensburg and Snoqualmie Pass because I already knew what she had done to me."
 
 Not a single juror coughed or shifted in the oak box. Even Judge Vance's pen paused completely still on her legal pad.
 
@@ -4746,7 +5009,11 @@ Nobody had to hurry anywhere tonight. Outside on West Brambleton Avenue, autumn 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p001) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p001) • [← Return to the Story Crossroads](#crossroads-pasco-family-restroom-door-2001)*
+
+***
+
+*End of Story Path: Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight. [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
 ***
 
@@ -5551,7 +5818,7 @@ Three full months had passed since that rainy March weekend when Mallory drove m
 
 * * *
 
-*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept:]*
+*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept, Pasco Crutch Clang Security Rescue:]*
 
 Six full months had passed since that December moving afternoon when Mallory helped us carry our microwave pantry cart inside Studio 205 and walked out onto the second-floor landing to ask me out—and if somebody had told me last August that adult life could feel this peaceful, I wouldn't have believed a word of it. Twenty minutes ago I had locked up the third-floor Saturday open computer lab two blocks away at the CCHR Norfolk Campus after a calm morning imaging summer-term workstations, rolled two smooth downtown blocks in my manual wheelchair—with my matte-silver Lofstrand forearm crutches stowed upright behind my backrest—to The Admiral Center elevators, and met my sister and my girlfriend upstairs under the skylights for burgers.
 
@@ -5624,7 +5891,7 @@ Beside me, Mallory pushed her silver wire-rimmed glasses a quarter-inch up her f
 
 * * *
 
-*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept:]*
+*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept, Pasco Crutch Clang Security Rescue:]*
 
 "You mean Studio 205?" Mallory asked calmly. "With the green-and-navy plaid blanket in the corner, the rolling microwave pantry cart, and the nineteen-inch rabbit-ear TV swiveled toward the pillows? Yeah—I helped carry that microwave cart inside on moving day back in December, and we watched *Ad Astra* DVDs on that bed last night."
 
@@ -5747,7 +6014,7 @@ Gwen caught sight of our linked hands atop Grandpa Walter's plaid wool blanket a
 
 * * *
 
-*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept, Seattle Full Exodus Rescue:]*
+*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept, Pasco Crutch Clang Security Rescue, Seattle Full Exodus Rescue:]*
 
 Gwen caught sight of our linked hands atop Grandpa Walter's plaid wool blanket and beamed with the exact wholehearted sisterly approval she had worn ever since December—leaning in first to give my shoulders one of our deep, unhurried, rib-steadying sibling squeezes before nudging Mallory's knee affectionately with her bare foot.
 
@@ -7132,7 +7399,7 @@ Ray nearly choked on his dark roast, setting his mug down hard on the laminate d
 
 * * *
 
-*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept, Seattle Full Exodus Rescue:]*
+*[If continuing from Story Path: Salt Lake Ulcer Escape, Pasco Early Intercept, Pasco Crutch Clang Security Rescue, Seattle Full Exodus Rescue:]*
 
 "Hold the phone a second, Walsh," Ray blinked, glancing up at the plastic wall clock like he was checking whether he had slept through Thanksgiving. "Now, I know you and Nolan have been steady as clockwork since December—couldn't be happier for two of my favorite people on Earth. When you clocked out at five o'clock *yesterday afternoon*, though, you told me you were driving up to Norfolk to eat pizza and sit on hold with a wheelchair-parts outfit! Seventeen hours later you've given thirty days' notice on your apartment?!"
 

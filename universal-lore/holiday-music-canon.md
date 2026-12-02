@@ -27,4 +27,9 @@ This is the definitive, canon holiday playlist that plays in households across t
 | **The Smashing Pumpkins** - *Christmastime* | **The Shattered Glass** - *Christmastime* |
 | **John Mellencamp** - *I Saw Mommy Kissing Santa Claus* | **Johnny Camp** - *I Saw Mommy Kissing Santa Claus* |
 | **Jewel** - *Winter Wonderland* | **Jade** - *Winter Wonderland* |
+| **David Seville & The Chipmunks** - *The Chipmunk Song (Christmas Don't Be Late)* | **Dave Saville & The Acorn Trio** - *The Acorn Trio Song (Christmas Don't Be Late)* |
+| **The Royal Guardsmen** - *Snoopy's Christmas* | **The Royal Squadron** - *The Red Baron's Christmas Truce* |
+| **The Moody Blues** - *December Snow* | **The Severn Symphony** - *December Snow* |
+| **John Lennon & Yoko Ono** - *Happy Xmas (War Is Over)* | **Julian Lane** - *Happy Holiday (The War Is Over)* |
+| **Greg Lake** - *I Believe in Father Christmas (Live)* | **Gregory Lake** - *Father Christmas (Live)* |
 
