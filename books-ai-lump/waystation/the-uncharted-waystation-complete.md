@@ -227,51 +227,283 @@ Sliding her oak chair smoothly back on the linoleum, six-foot-one Gwen slipped h
 
 "Thank you, Gwenny," I said quietly into her shoulder, hugging her back with every last knot of static gone clean out of my chest right as Grandpa Walter came whistling cheerfully through the mudroom door from the garage on cue for his one-thirty water glass. Settling back beside Gwen's open astronomy notebook in the quiet October sunlight, I knew without a single doubt I had unlocked my brakes at the exact right minute.
 
-### Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin
+### Part 2: Millennium Surge Strips, Write-Protected Floppies, and Midnight Around Our Oak Table
+
+**Date:** 1999-12-31 at 16:45 America/New_York
+
+#### 4:45 PM — Six-Outlet Surge Strips and Four Flat Blocks Through December Dusk
+
+"Level with me, young man—if I leave my tower plugged into the wall socket past eleven-fifty-nine tonight, is the electric company gonna fry my tax files when the calendar hits double zero?"
+
+Holding three beige six-outlet surge protectors and a shrink-wrapped Millennium Bug diagnostic floppy carton against his winter parka at Register Three, the retired shipyard pipefitter stared down at me like I was guarding launch codes at Norfolk Naval Base instead of ringing up fourteen-dollar power strips at the Emerald Creek Blue Tech.
+
+"No, sir—the Virginia power grid runs on analog sixty-hertz electromechanical relays that have no idea what year the calendar says," I answered plainly from my manual wheelchair, scanning only the single surge strip he actually needed and setting the two extra boxes politely aside by my impulse rack so he wouldn't waste twenty-eight dollars on panic. "And thirty-two-bit Quantum OS 98 already counts dates cleanly past the year twenty-thirty-eight. All you need to do tonight is save your tax folder onto one three-and-a-half-inch floppy disk for peace of mind, click Start and Shut Down before midnight, and turn the power strip off until tomorrow morning's coffee. You don't even need this nineteen-dollar diagnostic box unless your machine was built before nineteen-ninety-five."
+
+For two blinks the man stared at the nineteen dollars I had just talked him out of spending—then let out a booming laugh that carried halfway to Customer Service.
+
+"Well, I'll be," he grinned, counting out crisp tens from his billfold. "My brother-in-law over in Kempsville swore the toaster was gonna take off like a helicopter. Appreciate an honest answer, Nolan. Happy New Year, son."
+
+"Happy New Year, sir."
+
+Ten feet down the front racetrack behind the service podium, fifty-year-old floor manager Ray Halstead caught my eye while initialing a restock clipboard and gave me a warm, approving nod. All five hours of my Friday shift, panicked Tidewater shoppers had stripped the battery endcaps bare—hauling bricks of D-cells, hand-cranked weather radios, and surge strips up to the lanes—and having a calm, literal-minded clerk at Register Three who could recite real motherboard CMOS clock behavior without breaking a sweat had kept our checkout line moving smoother than grease on steel bearings.
+
+Right at five o'clock, my evening relief cashier stepped up to take over the drawer. Unclipping my laminated name badge and tucking it neatly into my flannel overshirt pocket under my navy windbreaker, I checked that both matte-silver single-tube Lofstrand forearm crutches sat snug inside the canvas holder tubes behind my backrest and rolled out through the automatic sliding glass entrance doors into crisp thirty-nine-degree Chesapeake twilight.
+
+Pale rose winter sunset lingered behind bare maple branches along Eden Way North as I pushed the four flat, familiar blocks home. Cold air smelled faintly of woodsmoke from neighborhood chimneys and damp pine needles along the sidewalk seams, every stroke on my steel push-rims warming my shoulders under my windbreaker until Grandpa Walter's two-story brick-and-siding house came into view—amber porch lamp glowing steady above our covered gray wooden one-in-twelve driveway ramp and warm golden kitchen light shining behind the frosted glass panes.
+
+Rolling smoothly up the zero-flex wooden incline and clicking my wheel brakes beside the front hallway coat closet, I caught the rich, unmistakable aroma of simmering beef pot roast, rosemary potatoes, and cinnamon apples before I even got my windbreaker hung on its peg.
+
+***
+
+#### 11:35 PM — Sliding the Write-Protect Tab Open and Three Mugs at Midnight
+
+"Okay, Chief Engineer, inspect away," Gwen announced proudly, sliding her gray portable computer twenty degrees across our scrubbed oak kitchen table toward my elbow so the passive-matrix screen angled straight toward my eyes. "Saved to the C-drive, copied to a brand-new formatted floppy in the A-drive, and zero sectors flagged bad."
+
+Propping my two matte-silver forearm crutches neatly beside Gwen's tall matte-charcoal pair against the oak table apron, I leaned forward in my chair under the warm brass kitchen pendant lamp to verify the directory readout myself.
+
+Ever since that October Saturday when I unlocked my wheelchair brakes in the Emerald Creek Mall food court, politely said no to a near-stranger trying to rush me over Crown Burger fries, and came home to Gwen's promise across this very oak table that she would always tell me the plain truth, nothing had disrupted the calm rails of our house. Sitting right here in flannel pajama bottoms with dry wool socks warming my ankles while Grandpa Walter stirred three heavy stoneware mugs of stovetop cocoa on the gas range felt ten times better than any noisy party on television.
+
+On Gwen's screen, forty-two kilobytes of orbital-period tables and freshman Honors geometry proofs sat dated December thirty-first, nineteen-ninety-nine at eleven-twenty-eight PM. Pressing the rectangular gray eject button beside the floppy slot, I lifted the black plastic three-and-a-half-inch disk into the palm of my hand, turned it over, and clicked the tiny square write-protect tab cleanly open with my thumbnail until daylight showed through the corner hole.
+
+"Now nothing can overwrite it even if your BIOS thinks tomorrow is January first, nineteen hundred," I said with deep satisfaction, slipping the disk into the clear vinyl pocket at the front of Gwen's blue three-ring astronomy binder. "Go ahead and take it all the way down."
+
+Gwen clicked Start, clicked Shut Down, and folded both long arms across her burgundy fleece sweatshirt with an affectionate grin while the hard drive spun down and the amber text appeared on black glass declaring it was safe to turn off the computer. Depressing the physical power button until it latched out, my sixteen-year-old sister leaned sideways from her oak chair, flipped the red illuminated rocker switch on the floor surge strip dark, and pulled the three-prong plug clean out of the baseboard receptacle for good measure.
+
+"Happy?" Gwen teased warmly, nudging my forearm with her elbow.
+
+"Very," I grinned. "Unverified backups aren't backups, and substation capacitor banks sometimes twitch when half a city flips porch lights on at midnight just to test the grid."
+
+"Speaking of testing the grid," Grandpa Walter chuckled, carrying two steaming cocoa mugs topped with melting white marshmallows over to our placemats before fetching his own mug and settling into his captain's chair at the head of the oak table, "the two of you reckon those three milk jugs of tap water I filled on the counter are gonna turn back into plain Chesapeake water at twelve-oh-one, or do I have to make coffee out of them?"
+
+Gwen burst out laughing, wrapping both hands around her hot ceramic mug while across the pass-through counter our small thirteen-inch kitchen television murmured softly with bundled-up crowds packed shoulder to shoulder under neon billboards up in Manhattan.
+
+Nobody in our kitchen raised their voice. Nobody rushed, dropped hints that meant the opposite of plain English, or made anybody apologize for the soft tap of metal crutches resting against oak legs. For twenty peaceful minutes we blew steam off rich stovetop cocoa, debated whether Gwen's spring semester biology teacher was going to let her build a binary-star tidal model for science fair, and listened to the wind chime outside the back porch tap three gentle notes against the frost.
+
+At eleven-fifty-nine, Grandpa lifted his chin toward the pass-through counter as the glowing white digits ticked down the final ten seconds of nineteen-ninety-nine.
+
+"Three... two... one," Gwen counted softly beside me.
+
+White confetti snowed across the thirteen-inch glass. Above our oak table, the warm sixty-watt brass pendant bulb didn't even blink. Down in the basement, Grandpa's gas furnace hummed right along without missing a beat, and out past our frosted kitchen windowpane, every amber sodium streetlamp along Eden Way North shone steady and unbroken into the year two thousand.
+
+"How about that," Grandpa smiled, clinking the rim of his stoneware mug gently against mine and then Gwen's. "Made it clear into a brand-new century with the roof still on. Happy New Year, kids."
+
+"Happy New Year, Grandpa. Happy New Year, Nolan," Gwen beamed, leaning sideways across the corner of the table without needing crutches at all to wrap both long arms warmly around my shoulders and rest her cheek against my temple.
+
+Hugging my little sister right back in the cinnamon-and-cocoa warmth of our quiet kitchen—every backup verified, every paystub safe in the credit union, and my two favorite people in the world sitting within arm's reach—I figured the twenty-first century was off to the cleanest start a guy could ask for.
+
+### Part 3: Labeled Socket Drawers, One-Year Merit Pins, and Gwen's Seventeenth Birthday
+
+**Date:** 2000-10-19 at 16:15 America/New_York
+
+#### 4:15 PM — Metric Box Wrenches and a Fifty-Cent Merit Raise
+
+"Hand me that nine-sixteenths deep socket off the blue rag, son—let's see if this stubborn mower carburetor bolt remembers who bought it."
+
+Locked securely in my manual wheelchair beside Grandpa Walter's steel rolling tool chest inside our sunlit two-car garage while golden mid-October maple leaves drifted across the concrete driveway outside the raised overhead door, I picked the polished chrome nine-sixteenths socket straight off the terrycloth towel without even needing to squint at the stamped numbers on its collar and passed it handle-first into Grandpa's weathered palm.
+
+"Right on the money," Grandpa grunted happily, leaning beneath the raised hood of his riding lawn tractor until the rusted hex bolt broke free with a clean metallic squeak. Straightening his shoulders in his faded chambray work shirt—still broad-chested and steady on his boots at seventy-eight, even if he took an extra breath climbing down off a step-stool—Grandpa wiped his knuckles on a shop rag and eyed the fresh white adhesive label tape running across all eight red steel drawers of his mechanic's chest. "Between your label maker and my eyesight, Nolan, we might actually find a Phillips screwdriver in under ten seconds this winter."
+
+"Sorted quarter-inch drive on top, three-eighths in drawer two, half-inch breaker bars on the bottom, metric on the left, standard SAE on the right," I grinned, testing the ball-bearing slide on drawer two with one finger so it clicked home flush.
+
+Walking away from that rushed food-court lunch almost a full year ago had left every single weekend and paycheck right where it belonged: under our quiet roof on Eden Way North. Twelve quiet months of rolling four blocks back and forth to Store Four-Twenty-One had stacked small, solid victories one on top of the next like neatly mortared bricks. That very Tuesday afternoon inside the manager's office behind Customer Service, Ray Halstead had slid my annual employee evaluation across his blotter—zero tardies, zero register variances over twelve cents, highest cable-and-adapter attachment accuracy on the Home Theater team—clipped a small bronze One-Year Service bar onto my laminated badge lanyard, and put me down for a fifty-cent-an-hour merit raise plus steady twenty-eight-hour weekday schedules right through the holiday rush.
+
+Even better, because I wasn't burning ninety minutes a day on two-bus highway transfers or handing half my check to any landlord across town, my Tidewater Maritime Credit Union savings passbook upstairs in my oak dresser drawer had quietly crossed four thousand six hundred dollars—real grown-up cushion earned four and five hours at a time.
+
+Out on our concrete driveway apron, hydraulic air brakes hissed softly at the curb. Looking out past the garage frame, Grandpa and I both smiled as Gwen's accessible yellow Chesapeake public-school lift bus eased clear of the maple trees and a tall teenager in a dark-green hoodie rolled briskly up the concrete drive in her manual wheelchair with a thick canvas bookbag slung behind her backrest.
+
+"Hide the bakery box behind the breadbox!" Grandpa whispered in mock alarm, setting his wrench down fast.
+
+"Already tucked behind the roasting pan on the back counter when I rolled home at two," I reported proudly, unlocking my wheel brakes so I could roll up our dry interior garage ramp ahead of the birthday girl.
+
+***
+
+#### 7:10 PM — Seventeen Candles and Padded Cordura Corners
+
+Seventeen slender wax candles—eight blue, nine white, spaced half an inch apart around the frosted chocolate border because I had measured the circumference with a clean paper ruler before supper—burned bright golden-orange in the center of our kitchen table while Grandpa Walter clicked the overhead brass dimmer partway down.
+
+Across the oak grain, Gwen sat tall in her chair with her matte-charcoal Lofstrand forearm crutches propped beside my silver pair against the wainscoting, green-hazel eyes shining bright beneath soft waves of brown hair as Grandpa's baritone and my earnest, slightly flat tenor finished the last line of *Happy Birthday*.
+
+"Make it a good one, kiddo," Grandpa smiled, folding both hands atop his plaid flannel shirtfront.
+
+Closing her eyes for three quiet beats—never rushing a wish even with melted wax threatening candle number twelve—my newly seventeen-year-old sister drew one deep breath and blew all seventeen flames out cleanly in a single gust, sending thin ribbons of sweet vanilla smoke curling toward the ceiling.
+
+"Alright, forks down for thirty seconds before frosting happens," I said, reaching down beside my oak chair leg to lift a flat rectangular parcel wrapped in neat hospital-cornered navy kraft paper and sliding it across the table beside Gwen's plate. "From my Blue Tech merit-raise check—employee discount applied."
+
+Gwen's eyebrows lifted in genuine delight as she slid one fingernail cleanly beneath my Scotch-tape seam instead of ripping the paper. Inside lay a charcoal ballistic-nylon padded laptop carrying case with reinforced foam corners, a detachable shoulder strap engineered so the D-rings clipped straight behind her manual wheelchair's backrest uprights without tangling in her push-rims, and three fresh pads of heavyweight pale-green engineering quad paper tucked inside the zippered front pocket.
+
+For two full seconds Gwen just ran both palms over the thick padded ballistic nylon, blinking rapidly as a huge, shining smile broke across her face.
+
+"Nolan—this is the weatherproof Vanguard sleeve from the locked glass case in Aisle Nine!" Gwen gasped, looking straight up across the candles at me. "I looked at the tag on this in August—it keeps rain off the floppy drive when the school bus lift queues in storms!"
+
+"Thirty percent off for store associates once you hit one year on payroll," I beamed, warm pride filling my whole chest right up to my collarbones. "Your sophomore orbital spreadsheets shouldn't have to ride to Emerald Creek High inside a grocery sack inside your backpack."
+
+Sliding her chair back half a foot—close enough around the corner of our table that neither of us needed to reach for a single crutch—six-foot-one Gwen leaned straight over and wrapped both long arms fiercely around my neck and shoulders, burying her grin against my ear while I hugged her tight with both arms.
+
+"Best big brother in Tidewater," Gwen whispered against my collar before straightening up to cut Grandpa the biggest corner square of chocolate cake first. "Wait until you see the two-body resonance equations Mr. Callahan gave me after sixth period today—if a world ever orbited inside a binary-moon gravitational pocket, tides wouldn't even follow a twenty-four-hour clock."
+
+"Eat your roast-beef dinner cake first before you rewrite Kepler's third law," Grandpa chuckled fondly, passing ice-cold milk glasses around the oak table while I happily pulled Gwen's green quad pad closer to check her numbers after dessert.
+
+### Part 4: Eleven Days in Cardiac Care, Built-In Grab Bars, and Paying Our Own Way
+
+**Date:** 2001-02-04 at 09:30 America/New_York
+
+#### 9:30 AM — Coming Up the Ramp He Built for Us
+
+Frost sparkled silver along the sanded pine handrails of our covered one-in-twelve front-porch ramp as Ray Halstead's neighbor Danny eased his four-door sedan smoothly up our concrete driveway and clicked the transmission into park two feet shy of the bottom aluminum transition plate.
+
+Inside our warm front foyer, Gwen and I already had the thirty-six-inch front door latched open on its brass hold-back—me braced steady on my matte-silver single-tube Lofstrand forearm crutches with three wool blankets warmed fresh out of the dryer over the living-room sofa arm, and seventeen-year-old Gwen rolling down onto the level porch deck in her manual wheelchair to hold the storm door wide.
+
+When seventy-eight-year-old Grandpa Walter stepped slowly out of the front passenger door in his navy Navy-veteran pea coat—eight pounds lighter than he had been on New Year's Day, pale beneath his neat silver hair after eleven terrifying January days inside Chesapeake General's cardiac intensive care unit fighting winter pneumonia and acute congestive heart failure—my throat tightened hard enough to ache, even while every practical circuit in my head focused on keeping his path clear.
+
+"Take the incline slow, Mr. Lennox—zero hurry," Danny said gently, walking half a pace behind Grandpa's elbow just in case while Grandpa rested one gloved hand along the smooth waist-high wooden handrail he had bolted into four-by-four treated posts with his own socket wrench back when Gwen and I were kids.
+
+Step by unhurried step, Grandpa walked up that gentle one-in-twelve slope without having to climb a single steep concrete riser.
+
+"Funny how life works, isn't it?" Grandpa murmured, pausing just inside our warm front foyer to catch his breath with a faint, wry twinkle in his tired gray eyes as Gwen clicked the insulated front door shut against the February wind and wrapped her arms gently around his pea-coat waist. "Permitted that ramp and tore the tub threshold out of the downstairs bath fourteen years ago so you two kids wouldn't ever fight steps in your own house... and here the blasted contraption's saving an old machinist's wind."
+
+"Good engineering pays dividends forever, Grandpa," I said earnestly, helping slip his heavy pea coat off his shoulders onto a wooden hanger before guiding him six flat paces into the living room—where our widened thirty-six-inch downstairs doorways, lever handles, and curbless roll-in shower with commercial stainless-steel grab bars and a fold-down teak bench sat ready on the first floor so he wouldn't have to climb the stairs once until his cardiologist cleared his lungs in March.
+
+All eleven days Grandpa had lain behind plastic oxygen tubing and green telemetry monitors in cardiac ICU, Gwen and I hadn't missed a single afternoon or evening bedside visiting hour. Ray Halstead had rearranged my Blue Tech shifts onto mornings at a moment's notice without docking a single hour, and Gwen had carried her Honors Precalculus and Honors Chemistry textbooks straight into the quiet corner chair of Room Four-Twelve so Grandpa never woke up from a nap to an empty room. Hospital billing had still dealt our family a heavy blow—even with Medicare, eleven days of ICU ventilator backup, intravenous diuretics, and cardiology consults had forced Grandpa to sign a six-figure medical home-equity loan against our house before discharge—yet Grandpa Walter was home, breathing clean room air on oral furosemide and lisinopril, and alive under our own roof.
+
+***
+
+#### 3:20 PM — Seven-Day Pill Compartments and Five Thousand Dollars Ready
+
+Afternoon winter sunshine slanted pale gold across our oak kitchen table while Grandpa napped peacefully beneath his dark-green and navy-blue plaid wool blanket on the living-room sofa, his steady, unlabored breathing audible through the wide pass-through archway.
+
+At the kitchen table, I clicked shut the Sunday-afternoon lid on a jumbo blue seven-day plastic pill organizer I had picked up at the corner pharmacy—every morning, noon, and evening compartment cross-checked twice against the discharge nurse's printed dosage chart taped inside our pantry door—and slid my navy vinyl Tidewater Maritime Credit Union passbook open beside Gwen's yellow legal pad.
+
+Because I had trusted my gut under the mall skylights back in October nineteen-ninety-nine and never signed away half my paychecks on somebody else's rent, twenty-eight straight months of Blue Tech direct deposits sat untouched inside my Tidewater Maritime Credit Union passbook. Adding last Friday's direct deposit from Store Four-Twenty-One brought the stamped balance on line nineteen to five thousand three hundred and forty-two dollars.
+
+"Okay, check my column math," I whispered to Gwen across the oak grain, keeping my voice low so Grandpa wouldn't wake up. "Virginia Power winter budget billing is ninety-eight dollars, Chesapeake water and trash is forty-one, landline phone is twenty-nine, groceries run about seventy-five a week if I buy store-brand oats and roast chickens after my Thursday shifts, and Grandpa's four heart prescriptions after copay come to eighty-six dollars a month."
+
+Gwen ran her mechanical pencil swiftly down the right-hand margin, green-hazel eyes brightening with fierce, quiet relief as the monthly total landed cleanly beneath my regular twenty-eight-hour Blue Tech take-home pay—before even touching the five-thousand-dollar reserve sitting safe in savings.
+
+"Your biweekly Blue Tech checks cover utilities, groceries, and every single pharmacy copay with ninety dollars a month left over," Gwen breathed, looking up from the legal pad to meet my eyes. "Grandpa's Navy pension and Social Security can go straight toward keeping the medical loan current without him ever having to choose between heart pills and the electric bill."
+
+"Not one dime of household stress touches him," I nodded firmly, closing the vinyl passbook squarely atop the paid pharmacy receipt. "I already set an alarm on my wristwatch for eight-thirty AM and one-thirty PM every day to double-check his pill box and log his morning scale weight on the clipboard by the roll-in shower so we catch any fluid retention forty-eight hours early."
+
+Across the table, my seventeen-year-old sister reached over and squeezed my forearm above my gray crutch cuff with both hands, her eyes shining bright and steady after the scariest three weeks of our lives.
+
+"I don't know what Grandpa or I would've done this winter if you hadn't been right here at home, Nolan," Gwen whispered softly. "We make a pretty unbeatable crew, big brother."
+
+"Always have, Gwenny," I whispered back, checking the wall clock before rising quietly on my matte-silver crutches to put the kettle on for Grandpa's decaf tea.
+
+### Part 5: Promoted From Store Four-Twenty, Sorted RAM Cages, and the Quiet Corner Table
+
+**Date:** 2001-03-14 at 10:15 America/New_York
+
+#### 10:15 AM — Ascending Bus Speeds Inside the Locked Memory Cage
+
+"Whoever threw sixty-six-megahertz SDRAM sticks into the same peg bin as PC-one-hundred and PC-one-thirty-three modules deserves to spend Saturday untangling display mouse cords," a calm, matter-of-fact voice remarked from behind the open steel mesh door of the Computers and Software lockup cage.
+
+Rolling past Aisle Six in my manual wheelchair with a restock tote of gold-plated S-Video leads balanced across my thighs and both matte-silver single-tube Lofstrand forearm crutches stowed upright behind my backrest, I braked instinctively at the sound of somebody speaking pure, unvarnished hardware truth on a Wednesday morning.
+
+Kneeling on one tan khaki knee beside three plastic parts trays just inside the cage was the new Computers and Software Shift Supervisor Ray Halstead had mentioned at Monday morning huddle—promoted over to our Emerald Creek store from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach.
+
+She looked right around my own age—twenty-two or twenty-three—standing maybe five-foot-five when she rose smoothly to her sneakers to clip a printed bin label onto the wire shelf. Copper-auburn hair was pulled cleanly back into a practical ponytail with a blue ballpoint pen tucked securely behind her right ear; thin silver wire-rimmed glasses rested on a lightly freckled nose; and clipped to her khaki belt beside a chrome retractable override key-reel hung a compact black nylon pouch holding miniature precision jewelers' screwdrivers. Fastened neatly to the collar of her royal-blue Blue Tech polo gleamed a small brushed-silver Shift Supervisor pin.
+
+She glanced over as my front casters stopped cleanly outside the yellow floor line—never flicking her gaze nervously down at my wheelchair frame or talking louder the way strangers sometimes did—and held up two green circuit boards between thumb and forefinger.
+
+"Look at the notch spacing on the gold contact edge," she said plainly, as naturally as if we had already been mid-conversation for twenty minutes. "Same one-hundred-sixty-eight-pin DIMM footprint, completely different clock-cycle latency. If a hurried clerk grabs a sixty-six-megahertz stick out of a mixed bin for a customer running a hundred-megahertz front-side bus, either the motherboard downclocks the whole system by a third or it throws random parity panics all weekend."
+
+My whole face lit up before I could stop myself.
+
+"And then the customer brings the whole tower back to Customer Service convinced Quantum OS corrupted their hard drive when it was really a mismatched CAS-latency timing error," I chimed in happily. "Sorting left-to-right in ascending bus-speed order—sixty-six, one hundred, one-thirty-three, then RDRAM on the top shelf—cuts grab errors down to zero."
+
+Behind her thin silver wire-rimmed glasses, her perceptive blue-gray eyes brightened with unmistakable recognition—the exact quiet click of two brains discovering they ran on the same literal, specification-driven operating language in a building full of noisy retail guesswork.
+
+"Exactly—ascending bus speed left-to-right, capacity low-to-high front-to-back," she smiled, zero fake customer-service polish anywhere in it. "You're Nolan Lennox over in Home Theater, right? Ray told me if anybody in Store Four-Twenty-One actually knew impedance math from marketing fluff on coaxial packaging, it was you. I'm Mallory Walsh."
+
+"Nice to meet you, Supervisor Walsh," I said earnestly. "Welcome to Four-Twenty-One."
+
+"Mallory's plenty fine unless regional corporate's walking the racetrack," Mallory answered easily, sliding the last PC-one-thirty-three carton flush with the front lip of its shelf—the exact millimeter-flush way I aligned blister packs in Aisle Four—before locking the steel cage padlock with one crisp click.
+
+***
+
+#### 12:35 PM — Twelve Feet Clear of the Burnt-Popcorn Microwave
+
+Two hours later, when I rolled through the double swinging doors into the Store Four-Twenty-One employee breakroom with my brown paper lunch sack resting on my lap, two seasonal Appliances clerks were arguing at eighty decibels over NCAA tournament brackets beside the lockers while burnt buttered-popcorn smoke drifted out of the countertop microwave.
+
+Normally, noisy midday lunches meant parking awkwardly near the vending machines with my shoulders hunched until my thirty minutes ran out.
+
+Today, twelve feet clear of the vending bank in the quiet back corner of the room, Mallory Walsh was already seated at the small square gray Formica table—her blue pen still tucked behind her right ear while she read a spiral-bound motherboard chipset manual beside an insulated lunch tote. As soon as she heard the quiet hum of my rubber tires cross the linoleum, Mallory didn't call attention across the room or make a fuss; she simply reached out with one hand, slid the empty molded plastic chair cleanly out from the opposite side of the square table, and tucked it flush against the wall so my manual wheelchair had thirty-six inches of unobstructed roll-up clearance.
+
+"Quiet corner's forty decibels lower if you want the open side, Nolan," Mallory offered plainly, glancing up behind her silver frames.
+
+"Yes, please—thank you," I said honestly, rolling smoothly flush with the gray Formica and clicking both wheel locks tight while my temples unclenched on the spot.
+
+Unwrapping the wax paper around my peanut-butter sandwich across from her turkey-on-wheat, I braced slightly out of lifelong habit for the awkward small-talk questions neurotypical coworkers usually lobbed across break tables—weather complaints, celebrity gossip, or teasing jokes where the literal answer turned out to be wrong.
+
+Mallory didn't ask a single one.
+
+Instead, she tapped a block diagram on page fourteen of her manual showing Northbridge and Southbridge controller lanes, asked whether I had ever built a home machine from bare brass motherboard standoffs up, and listened with genuine, unhurried interest—never caring for half a second if my hazel eyes tracked slightly past her shoulder toward the corkboard schedule while I explained how I kept my seventeen-year-old sister Gwen's older gray laptop limping along for her high-school orbital astronomy spreadsheets and logged my grandpa's daily heart-recovery weights at home.
+
+"Wait—she's running multi-body orbital math on Version four-ten-nineteen-ninety-eight without losing data?" Mallory asked, genuine respect lifting her eyebrows behind her lenses. "That hybrid sixteen-bit kernel leaks GDI resources if you sneeze near a spreadsheet macro."
+
+"Floppy backups every night with the physical write-protect tab clicked open," I smiled proudly.
+
+"Smart," Mallory nodded warmly, taking a sip from her water bottle. "Clean hardware discipline beats luck ten times out of ten."
+
+When the five-minute warning chime sounded softly above the timeclock at twelve-fifty-five, thirty minutes had vanished faster than five. Out on the sales floor all afternoon, Mallory ran her department with crisp, impartial professionalism—signing register price-override slips, checking endcap planograms, and treating every associate on the schedule by the exact same rulebook. Yet rolling home down sunny Eden Way North at two-thirty with spring crocuses poking up beside Grandpa Walter's front-porch ramp, I couldn't wait to tell Gwen and Grandpa at supper that Blue Tech's brand-new supervisor spoke plain English just like me.
+
+### Part 6: Ring-Protected Memory, the Silver Supervisor Pin, and Easy Summer Lunches
 
 **Date:** 2001-05-15 at 12:30 America/New_York
 
 ![Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
 
-#### 12:30 PM — Promoted From Store Four-Twenty and Ring-Protected Memory
+#### 12:30 PM, Tuesday, May 15 — Ring-Protected Memory and the Silver Collar Pin
 
-In the back corner of the Emerald Creek Blue Tech employee breakroom—the one quiet gray Formica table twelve feet clear of the buzzing vending bank and the burnt-popcorn smell of the countertop microwave—a chrome retractable key-reel gave a soft, familiar clink as Mallory Walsh slid onto the molded plastic chair directly opposite my manual wheelchair.
+In the back corner of the Emerald Creek Blue Tech employee breakroom—twelve feet clear of the humming soda machines where the spare molded chair already sat tucked neatly against the wall for my wheelchair—Mallory Walsh's chrome retractable override key-reel gave a soft clink as she pulled a gleaming silver retail CD-ROM jewel case from her canvas tote and slid it halfway across the gray Formica toward my peanut-butter sandwich: *Quantum OS 2000 Professional*.
 
-"Saved the quiet corner before Appliances took over the middle tables, Nolan," Mallory said plainly, tapping the blue ballpoint pen tucked behind her right ear before pulling a gleaming silver retail CD-ROM jewel case out of her canvas tote and sliding it halfway across the Formica toward my peanut-butter sandwich: *Quantum OS 2000 Professional*. "Remember Friday when you mentioned Gwen's ninety-eight laptop threw another blue fatal-exception screen halfway through her twin-moon orbital plot?"
+"Remember Friday when you mentioned Gwen's ninety-eight laptop threw another blue fatal-exception screen halfway through her twin-moon orbital plot?" Mallory asked plainly, tapping the blue ballpoint pen tucked behind her right ear before opening her sandwich container.
 
-"Right on floating-point rollover," I nodded happily, locking both wheel brakes snug against the table edge with my two matte-silver Lofstrand forearm crutches stowed upright in the black canvas pocket behind my backrest as I angled the jewel case toward my eyes.
+"Right on floating-point rollover," I nodded happily, locking both wheel brakes snug against the table edge with my two matte-silver single-tube Lofstrand forearm crutches stowed upright inside the black canvas pocket behind my backrest as I angled the silver jewel case toward my eyes.
 
-Two months earlier, in March two thousand and one, corporate had promoted twenty-three-year-old Mallory Walsh over from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as Store Four-Twenty-One's new Computers and Software Shift Supervisor. That promotion had arrived right as our Chesapeake household was catching its breath from a frightening winter: back in January, seventy-eight-year-old Grandpa Walter had caught severe winter pneumonia and spent eleven days in cardiac intensive care with congestive heart failure, forcing him to sign a six-figure home-equity medical loan on our two-story house to cover what Medicare left behind. Because I had stayed home under Grandpa's roof since nineteen-ninety-nine—rolling four flat blocks down Eden Way North to every shift and banking nearly two solid years of untouched Blue Tech direct deposits—Gwen and I had covered every single pharmacy copay, electric bill, and grocery bag all spring without Grandpa worrying over household cash for ten seconds, while our downstairs roll-in shower and stainless grab bars took steady care of him every morning.
+"Back at Store Four-Twenty on Independence, half our service-desk returns were customers convinced their hard drives were dying when it was really Version four-ten-nineteen-ninety-eight's hybrid sixteen-bit kernel letting one leaky driver scribble straight across system memory," Mallory explained, her blue-gray eyes lighting up behind her thin wire-rimmed glasses with pure craft pride. "Two-Thousand Professional runs on the clean thirty-two-bit NT kernel—strict ring-protected memory spaces, hardware abstraction layer, zero random crashes. Keep an eye on the employee-accommodation binder before winter; Gwen's junior-year math deserves an operating system that stays upright."
 
-Walking into Store Four-Twenty-One that March with zero outside turmoil weighing down my shoulders had made meeting Mallory Walsh feel effortless from afternoon one. The very first day she unlocked the RAM cage behind her thin silver wire-rimmed glasses and copper-auburn ponytail to show me how she sorted memory modules in ascending bus-speed order, our two brains had clicked together like matched seventy-five-ohm connectors. Neither of us ever wasted breath on noisy retail small talk or hidden riddles. Within a week, Mallory was sliding the spare plastic chair clear of that quiet back-corner table so my wheelchair had clean clearance every lunch punch we shared.
+Two full months of sharing that quiet corner Formica table four and five days a week had turned thirty-minute lunch breaks into my favorite half-hour outside our house on Eden Way North. Back home, Grandpa Walter's cardiologist had just cleared him to potter out in his sunlit tomato beds and drive daytime neighborhood errands again while Gwen aced her sophomore Honors finals and our savings account stayed rock-steady; here at Store Four-Twenty-One, talking NTFS journaling tables, IRQ assignments, and CVTA bus headways with Mallory felt as effortless as breathing.
 
-"Back at Store Four-Twenty on Independence, half our service-desk returns were customers convinced their hard drives were dying when it was really Version four-ten-nineteen-ninety-eight's hybrid sixteen-bit kernel letting one leaky driver overwrite system memory," Mallory explained, her blue-gray eyes lighting up behind her lenses with pure craft pride. "Two-Thousand Professional runs on the clean thirty-two-bit NT kernel—strict ring-protected memory spaces, hardware abstraction layer, zero random crashes. Keep an eye on the employee-discount binder before winter; Gwen's math deserves an operating system that stays upright."
-
-***
-
-#### 12:48 PM — Plain Syntax Over Peanut-Butter Sandwiches and the Silver Collar Pin
-
-For fifteen effortless minutes we traded NTFS journaling specs, IRQ assignments, and CVTA Route 15 transfer headways while I finished half my sandwich—until the breakroom wall clock clicked to twelve-forty-eight, twelve minutes ahead of my one-o'clock Home Theater punch-in, and I decided there was zero reason to keep a straightforward question bottled up inside my chest.
-
-Setting my sandwich crust neatly on its wax paper, I looked across the Formica at Mallory's freckled nose and wire-rimmed glasses.
+When the breakroom wall clock clicked to twelve-forty-eight—twelve minutes ahead of my one-o'clock Home Theater punch-in—I set my sandwich crust neatly on its wax paper and decided there was zero reason to keep an honest question bottled up inside my chest.
 
 "Mallory, can I ask you a plain question with zero subtext?" I asked earnestly.
 
 "Always my favorite kind, Nolan," Mallory smiled, setting her water bottle down.
 
-"You're the easiest, smartest person my own age I've ever talked to," I said honestly, feeling a warm flush climb my neck while keeping my voice steady. "Would you maybe want to grab Friday supper off the clock sometime?"
+"You're the easiest, smartest person my own age I've ever talked to," I said honestly, feeling a warm flush climb my neck while keeping my voice steady. "Do you ever go on Friday dinner dates off the clock—like, would you maybe want to grab supper sometime?"
 
 Mallory didn't flinch, laugh, or play a single guessing game. Faint, unmistakable pink dusted the freckles across the bridge of her nose while genuine warmth softened her blue-gray eyes behind her silver frames; then she reached up with two fingers, tapped the small silver *Shift Supervisor* pin fastened to her royal-blue Store Four-Twenty-One collar right above her retractable override key-reel, and spoke in crystal-clear English.
 
 "Thank you for asking me plainly, Nolan—and I want to give you an equally plain answer so you never think you misread anything," Mallory said gently. "As long as we both work under Store Four-Twenty-One's roof and my override key-reel signs off on floor registers and department schedules, I have a strict ethical rule: I never date anyone in the store, so personal feelings can never touch a single business decision."
 
-She nudged the *Quantum OS 2000 Professional* spec card half an inch closer to my knuckles with a warm, steady smile that left zero sting in the room.
+She nudged the *Quantum OS 2000 Professional* jewel case half an inch closer to my knuckles with a warm, steady smile that left zero sting anywhere in the room.
 
 "At the same time," Mallory added clearly, "this quiet corner table stays reserved for you every single lunch shift we work. Deal?"
 
 To my rule-loving twenty-three-year-old mind, an honest ethical boundary stated in plain English was worth ten times its weight in gold. Every bit of nervous tension vanished clean out of my shoulders.
 
 "Deal," I grinned back, unlocking my wheel brakes right as five-minute warning chimed softly by the lockers. "See you at lunch punch Thursday, Supervisor Walsh."
+
+***
+
+#### 1:15 PM, Thursday, August 16 — Cold Lemonade, Back-to-School Pallets, and Zero Static
+
+Outside in the shimmering August Chesapeake heat, back-to-school minivans packed the Marketcenter asphalt three rows deep for dorm televisions, surge strips, and parallel-port inkjets—yet back at our quiet corner Formica table inside the air-conditioned Store Four-Twenty-One breakroom, three whole months past my May question hadn't put half an ounce of awkwardness between Mallory Walsh and me.
+
+That was the beauty of two people who actually meant every literal word they said.
+
+Out under the bright metal-halide lamps of the sales floor all morning, Mallory had been one hundred percent Shift Supervisor Walsh—clipping her override key into Register Two when a college freshman's student bundle rang up five dollars high, checking my cable-aisle overstock tags by the exact same checklist she used on everybody else, and keeping every department boundary clean as machined steel. Then, the exact second both of our laminated badges slid through the gray wall timeclock for thirty-minute lunch punch, the spare plastic chair slid smoothly out from our back-corner table and she was simply my favorite friend in the store.
+
+"Brought two cans of cold pink lemonade in my ice pack since the vending machine ate Danny's quarters before ten," Mallory said easily, setting a frosted aluminum can onto a folded paper napkin beside my elbow before unclipping the blue ballpoint pen from behind her right ear to sketch a quick diagram on her pocket spiral pad. "How'd Gwen's rising-junior schedule shake out at Emerald Creek High?"
+
+"Got every single block she wanted—AP Physics first period, AP Calculus BC before lunch, and zero room changes across the gravel courtyard," I grinned, popping the cold lemonade tab with a crisp hiss. "Grandpa drove us over Tuesday morning to check the elevator keycard reader before September fourth, and his lungs sounded completely clear at his six-month cardiology checkup Monday."
+
+"Tell Gwen if her physics class needs extra BNC oscilloscope T-adapters, we've got four discontinued clearance packs sitting in Aisle Five for ninety-nine cents," Mallory smiled behind her silver glasses, blue-gray eyes warm and unhurried across the Formica. "And remind me next month when the fall employee-software binder comes down from corporate—I'm flagging that *Quantum OS 2000 Professional* copy with your name on top so you can upgrade her hard drive before winter."
+
+"Count on it," I smiled back, taking a cold sip of lemonade while the breakroom fan hummed peacefully overhead.
+
+Rolling back out toward Aisle Four five minutes later with twenty-two months of unbroken peace at home behind me, Grandpa Walter healthy on our sunny porch, Gwen ready for senior year, and a friend across the breakroom table whose plain honesty never wobbled a millimeter, twenty-three years old felt just right.
 
 ***
 
@@ -305,7 +537,7 @@ Warm, uncomplicated gratitude washed straight through my chest. Still holding my
 
 "Honestly, Tammy, thank you for saying that," I said earnestly. "You have no idea how rare that is. Usually the second somebody realizes crutches and a wheelchair aren't for a sprained ankle that heals in two weeks—or that going anywhere means planning around wheelchair-lift buses—they get real polite and suddenly remember somewhere else they need to be. Knowing none of that bothers you takes a huge weight off."
 
-Across the narrow wood-grain tabletop, Tammy stayed frozen in that arched, shoulders-back pose for two full heartbeats, blinking once as if waiting for me to wink or laugh—before realizing I was one hundred percent serious and had no earthly idea she had just offered to ride back to her trailer off Route 13 and climb into bed with me that very afternoon.
+Across the narrow wood-grain tabletop, Tammy stayed frozen in that arched, shoulders-back pose for two full heartbeats, blinking once as if waiting for me to wink or laugh—before realizing I was one hundred percent serious and had no earthly idea she had just offered to ride back to her trailer near Robert Hall and climb into bed with me that very afternoon.
 
 Slowly, an amused, almost fascinated softness curved the corners of her mouth. Letting her shoulders relax an inch forward without losing a drop of that warm, inviting glow in her doe-brown eyes, Tammy pulled a ballpoint pen out of her purse and wrote seven neat digits across the corner of a clean paper napkin.
 
@@ -431,7 +663,7 @@ Naturally, my literal brain jumped straight to practical checklist items—and t
 
 Tammy didn't laugh at me or act like checking in at twenty-one was childish. Instead, she smiled warmly as she stacked our empty fry baskets onto one tray.
 
-"I keep unopened spare toothbrushes under my bathroom sink, sleeping in your undershirt isn't a problem, and my corded phone hangs right on the kitchen wall," Tammy said smoothly. "Call your grandpa the minute we get inside—letting him drive down in bright Sunday-morning sunshine after breakfast is still way easier on him than driving Route 13 in the dark tonight."
+"I keep unopened spare toothbrushes under my bathroom sink, sleeping in your undershirt isn't a problem, and my corded phone hangs right on the kitchen wall," Tammy said smoothly. "Call your grandpa the minute we get inside—letting him drive down in bright Sunday-morning sunshine after breakfast is still way easier on him than driving out near Robert Hall in the dark tonight."
 
 Checking that logic twice—Sunday off work, zero night driving for Grandpa, clear wall-phone check-in—I nodded and unlocked the wheel brakes on my manual wheelchair beside the booth to transfer back onto my cushion.
 
@@ -447,11 +679,11 @@ Stepping inside between the living room on the left and the kitchenette on the r
 
 "Go ahead and call Emerald Creek first so nobody worries," she said kindly, filling two glasses of ice water at the sink while the twenty-inch white plastic box fan hummed gently in the rear dinette window.
 
-Grandpa Walter picked up on the second ring back in our sunlit eat-in kitchen. Behind his steady voice, I could hear Gwen clattering measuring spoons across the island—probably baking cinnamon apples—and calling out a cheerful *Tell Tammy hi!* across the room. When I explained plainly that Tammy and I were going to watch a movie and I was invited to stay over tonight so Grandpa wouldn't have to make the night drive down Route 13—reminding him that Sunday Route 15 had zero service into Emerald Creek Mall—Grandpa paused for barely one second, weighing Monday evening's good impression against the plain calendar fact that his grandson had turned twenty-one in the spring, before giving me a calm, trusting answer: *All right, Nolan. No sense pushing two miles off Military Highway tomorrow—your sister and I will swing down in the car at ten-thirty Sunday morning after coffee to pick you up before homework.*
+Grandpa Walter picked up on the second ring back in our sunlit eat-in kitchen. Behind his steady voice, I could hear Gwen clattering measuring spoons across the island—probably baking cinnamon apples—and calling out a cheerful *Tell Tammy hi!* across the room. When I explained plainly that Tammy and I were going to watch a movie and I was invited to stay over tonight so Grandpa wouldn't have to make the night drive out near Robert Hall—reminding him that Sunday Route 15 had zero service into Emerald Creek Mall—Grandpa paused for barely one second, weighing Monday evening's good impression against the plain calendar fact that his grandson had turned twenty-one in the spring, before giving me a calm, trusting answer: *All right, Nolan. No sense pushing two miles off Military Highway tomorrow—your sister and I will swing down in the car at ten-thirty Sunday morning after coffee to pick you up before homework.*
 
 Hanging the heavy beige receiver back onto its metal wall cradle left a strange, weightless flutter right underneath my breastbone.
 
-Through dusk and early evening—with zero trick-or-treaters ever venturing down Pinecrest Court's unlit gravel lane off Route 13—everything felt as easy and unhurried as Monday had been: watching an action cassette on her thirteen-inch living-room television with zero broadcast static, splitting a small cheese pizza across the two-chair Formica dinette, and brushing my teeth with the new wrapped toothbrush she handed me inside the small step-in bathroom off the narrow thirty-two-inch rear hallway where my folded wheelchair couldn't have fit by four inches.
+Through dusk and early evening—with zero trick-or-treaters ever venturing down Pinecrest Court's unlit gravel lane near Robert Hall—everything felt as easy and unhurried as Monday had been: watching an action cassette on her thirteen-inch living-room television with zero broadcast static, splitting a small cheese pizza across the two-chair Formica dinette, and brushing my teeth with the new wrapped toothbrush she handed me inside the small step-in bathroom off the narrow thirty-two-inch rear hallway where my folded wheelchair couldn't have fit by four inches.
 
 Around nine-thirty, though, instead of pulling an extra blanket out onto the floral living-room sofa the way my literal brain had quietly half-expected, Tammy switched off the living-room lamp, caught my hand lightly in her small fingers, and led me past the corded wall phone down that narrow wood-paneled rear hallway straight into her single bedroom at the far right end of the trailer.
 
@@ -526,39 +758,283 @@ Grandpa didn't say an unkind word—carrying my folded manual wheelchair down th
 
 "Calling her politely after lunch tomorrow to wish her well and end things cleanly," I promised, feeling my breathing settle all the way down to normal under our familiar hallway ceiling. Climbing upstairs to my own quiet full-sized bed with Monday's Blue Tech shift polo hanging crisp in my closet, I slept nine dreamless hours straight through dawn.
 
-### Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin
+### Part 2: Millennium Surge Strips, Write-Protected Floppies, and Midnight Around Our Oak Table
+
+**Date:** 1999-12-31 at 16:45 America/New_York
+
+#### 4:45 PM — Six-Outlet Surge Strips and Four Flat Blocks Through December Dusk
+
+"Level with me, young man—if I leave my tower plugged into the wall socket past eleven-fifty-nine tonight, is the electric company gonna fry my tax files when the calendar hits double zero?"
+
+Holding three beige six-outlet surge protectors and a shrink-wrapped Millennium Bug diagnostic floppy carton against his winter parka at Register Three, the retired shipyard pipefitter stared down at me like I was guarding launch codes at Norfolk Naval Base instead of ringing up fourteen-dollar power strips at the Emerald Creek Blue Tech.
+
+"No, sir—the Virginia power grid runs on analog sixty-hertz electromechanical relays that have no idea what year the calendar says," I answered plainly from my manual wheelchair, scanning only the single surge strip he actually needed and setting the two extra boxes politely aside by my impulse rack so he wouldn't waste twenty-eight dollars on panic. "And thirty-two-bit Quantum OS 98 already counts dates cleanly past the year twenty-thirty-eight. All you need to do tonight is save your tax folder onto one three-and-a-half-inch floppy disk for peace of mind, click Start and Shut Down before midnight, and turn the power strip off until tomorrow morning's coffee. You don't even need this nineteen-dollar diagnostic box unless your machine was built before nineteen-ninety-five."
+
+For two blinks the man stared at the nineteen dollars I had just talked him out of spending—then let out a booming laugh that carried halfway to Customer Service.
+
+"Well, I'll be," he grinned, counting out crisp tens from his billfold. "My brother-in-law over in Kempsville swore the toaster was gonna take off like a helicopter. Appreciate an honest answer, Nolan. Happy New Year, son."
+
+"Happy New Year, sir."
+
+Ten feet down the front racetrack behind the service podium, fifty-year-old floor manager Ray Halstead caught my eye while initialing a restock clipboard and gave me a warm, approving nod. All five hours of my Friday shift, panicked Tidewater shoppers had stripped the battery endcaps bare—hauling bricks of D-cells, hand-cranked weather radios, and surge strips up to the lanes—and having a calm, literal-minded clerk at Register Three who could recite real motherboard CMOS clock behavior without breaking a sweat had kept our checkout line moving smoother than grease on steel bearings.
+
+Right at five o'clock, my evening relief cashier stepped up to take over the drawer. Unclipping my laminated name badge and tucking it neatly into my flannel overshirt pocket under my navy windbreaker, I checked that both matte-silver single-tube Lofstrand forearm crutches sat snug inside the canvas holder tubes behind my backrest and rolled out through the automatic sliding glass entrance doors into crisp thirty-nine-degree Chesapeake twilight.
+
+Pale rose winter sunset lingered behind bare maple branches along Eden Way North as I pushed the four flat, familiar blocks home. Cold air smelled faintly of woodsmoke from neighborhood chimneys and damp pine needles along the sidewalk seams, every stroke on my steel push-rims warming my shoulders under my windbreaker until Grandpa Walter's two-story brick-and-siding house came into view—amber porch lamp glowing steady above our covered gray wooden one-in-twelve driveway ramp and warm golden kitchen light shining behind the frosted glass panes.
+
+Rolling smoothly up the zero-flex wooden incline and clicking my wheel brakes beside the front hallway coat closet, I caught the rich, unmistakable aroma of simmering beef pot roast, rosemary potatoes, and cinnamon apples before I even got my windbreaker hung on its peg.
+
+***
+
+#### 11:35 PM — Sliding the Write-Protect Tab Open and Three Mugs at Midnight
+
+"Okay, Chief Engineer, inspect away," Gwen announced proudly, sliding her gray portable computer twenty degrees across our scrubbed oak kitchen table toward my elbow so the passive-matrix screen angled straight toward my eyes. "Saved to the C-drive, copied to a brand-new formatted floppy in the A-drive, and zero sectors flagged bad."
+
+Propping my two matte-silver forearm crutches neatly beside Gwen's tall matte-charcoal pair against the oak table apron, I leaned forward in my chair under the warm brass kitchen pendant lamp to verify the directory readout myself.
+
+Ever since that late-October night when pre-folded clinic papers in a top dresser drawer out near Robert Hall rang every alarm bell in my head and Grandpa Walter drove out in his windbreaker at ten o'clock to bring me home, nothing had shaken the steady rails of our house. Sitting right here in flannel pajama bottoms with dry wool socks warming my ankles while Grandpa Walter stirred three heavy stoneware mugs of stovetop cocoa on the gas range felt ten times better than any noisy party on television.
+
+On Gwen's screen, forty-two kilobytes of orbital-period tables and freshman Honors geometry proofs sat dated December thirty-first, nineteen-ninety-nine at eleven-twenty-eight PM. Pressing the rectangular gray eject button beside the floppy slot, I lifted the black plastic three-and-a-half-inch disk into the palm of my hand, turned it over, and clicked the tiny square write-protect tab cleanly open with my thumbnail until daylight showed through the corner hole.
+
+"Now nothing can overwrite it even if your BIOS thinks tomorrow is January first, nineteen hundred," I said with deep satisfaction, slipping the disk into the clear vinyl pocket at the front of Gwen's blue three-ring astronomy binder. "Go ahead and take it all the way down."
+
+Gwen clicked Start, clicked Shut Down, and folded both long arms across her burgundy fleece sweatshirt with an affectionate grin while the hard drive spun down and the amber text appeared on black glass declaring it was safe to turn off the computer. Depressing the physical power button until it latched out, my sixteen-year-old sister leaned sideways from her oak chair, flipped the red illuminated rocker switch on the floor surge strip dark, and pulled the three-prong plug clean out of the baseboard receptacle for good measure.
+
+"Happy?" Gwen teased warmly, nudging my forearm with her elbow.
+
+"Very," I grinned. "Unverified backups aren't backups, and substation capacitor banks sometimes twitch when half a city flips porch lights on at midnight just to test the grid."
+
+"Speaking of testing the grid," Grandpa Walter chuckled, carrying two steaming cocoa mugs topped with melting white marshmallows over to our placemats before fetching his own mug and settling into his captain's chair at the head of the oak table, "the two of you reckon those three milk jugs of tap water I filled on the counter are gonna turn back into plain Chesapeake water at twelve-oh-one, or do I have to make coffee out of them?"
+
+Gwen burst out laughing, wrapping both hands around her hot ceramic mug while across the pass-through counter our small thirteen-inch kitchen television murmured softly with bundled-up crowds packed shoulder to shoulder under neon billboards up in Manhattan.
+
+Nobody in our kitchen raised their voice. Nobody rushed, dropped hints that meant the opposite of plain English, or made anybody apologize for the soft tap of metal crutches resting against oak legs. For twenty peaceful minutes we blew steam off rich stovetop cocoa, debated whether Gwen's spring semester biology teacher was going to let her build a binary-star tidal model for science fair, and listened to the wind chime outside the back porch tap three gentle notes against the frost.
+
+At eleven-fifty-nine, Grandpa lifted his chin toward the pass-through counter as the glowing white digits ticked down the final ten seconds of nineteen-ninety-nine.
+
+"Three... two... one," Gwen counted softly beside me.
+
+White confetti snowed across the thirteen-inch glass. Above our oak table, the warm sixty-watt brass pendant bulb didn't even blink. Down in the basement, Grandpa's gas furnace hummed right along without missing a beat, and out past our frosted kitchen windowpane, every amber sodium streetlamp along Eden Way North shone steady and unbroken into the year two thousand.
+
+"How about that," Grandpa smiled, clinking the rim of his stoneware mug gently against mine and then Gwen's. "Made it clear into a brand-new century with the roof still on. Happy New Year, kids."
+
+"Happy New Year, Grandpa. Happy New Year, Nolan," Gwen beamed, leaning sideways across the corner of the table without needing crutches at all to wrap both long arms warmly around my shoulders and rest her cheek against my temple.
+
+Hugging my little sister right back in the cinnamon-and-cocoa warmth of our quiet kitchen—every backup verified, every paystub safe in the credit union, and my two favorite people in the world sitting within arm's reach—I figured the twenty-first century was off to the cleanest start a guy could ask for.
+
+### Part 3: Labeled Socket Drawers, One-Year Merit Pins, and Gwen's Seventeenth Birthday
+
+**Date:** 2000-10-19 at 16:15 America/New_York
+
+#### 4:15 PM — Metric Box Wrenches and a Fifty-Cent Merit Raise
+
+"Hand me that nine-sixteenths deep socket off the blue rag, son—let's see if this stubborn mower carburetor bolt remembers who bought it."
+
+Locked securely in my manual wheelchair beside Grandpa Walter's steel rolling tool chest inside our sunlit two-car garage while golden mid-October maple leaves drifted across the concrete driveway outside the raised overhead door, I picked the polished chrome nine-sixteenths socket straight off the terrycloth towel without even needing to squint at the stamped numbers on its collar and passed it handle-first into Grandpa's weathered palm.
+
+"Right on the money," Grandpa grunted happily, leaning beneath the raised hood of his riding lawn tractor until the rusted hex bolt broke free with a clean metallic squeak. Straightening his shoulders in his faded chambray work shirt—still broad-chested and steady on his boots at seventy-eight, even if he took an extra breath climbing down off a step-stool—Grandpa wiped his knuckles on a shop rag and eyed the fresh white adhesive label tape running across all eight red steel drawers of his mechanic's chest. "Between your label maker and my eyesight, Nolan, we might actually find a Phillips screwdriver in under ten seconds this winter."
+
+"Sorted quarter-inch drive on top, three-eighths in drawer two, half-inch breaker bars on the bottom, metric on the left, standard SAE on the right," I grinned, testing the ball-bearing slide on drawer two with one finger so it clicked home flush.
+
+Calling Grandpa from that trailer kitchenette wall phone almost a full year ago and ending things cleanly the next afternoon had kept every single weekend and paycheck right where it belonged: under our quiet roof on Eden Way North. Twelve quiet months of rolling four blocks back and forth to Store Four-Twenty-One had stacked small, solid victories one on top of the next like neatly mortared bricks. That very Tuesday afternoon inside the manager's office behind Customer Service, Ray Halstead had slid my annual employee evaluation across his blotter—zero tardies, zero register variances over twelve cents, highest cable-and-adapter attachment accuracy on the Home Theater team—clipped a small bronze One-Year Service bar onto my laminated badge lanyard, and put me down for a fifty-cent-an-hour merit raise plus steady twenty-eight-hour weekday schedules right through the holiday rush.
+
+Even better, because I wasn't burning ninety minutes a day on two-bus highway transfers or handing half my check to any landlord across town, my Tidewater Maritime Credit Union savings passbook upstairs in my oak dresser drawer had quietly crossed four thousand six hundred dollars—real grown-up cushion earned four and five hours at a time.
+
+Out on our concrete driveway apron, hydraulic air brakes hissed softly at the curb. Looking out past the garage frame, Grandpa and I both smiled as Gwen's accessible yellow Chesapeake public-school lift bus eased clear of the maple trees and a tall teenager in a dark-green hoodie rolled briskly up the concrete drive in her manual wheelchair with a thick canvas bookbag slung behind her backrest.
+
+"Hide the bakery box behind the breadbox!" Grandpa whispered in mock alarm, setting his wrench down fast.
+
+"Already tucked behind the roasting pan on the back counter when I rolled home at two," I reported proudly, unlocking my wheel brakes so I could roll up our dry interior garage ramp ahead of the birthday girl.
+
+***
+
+#### 7:10 PM — Seventeen Candles and Padded Cordura Corners
+
+Seventeen slender wax candles—eight blue, nine white, spaced half an inch apart around the frosted chocolate border because I had measured the circumference with a clean paper ruler before supper—burned bright golden-orange in the center of our kitchen table while Grandpa Walter clicked the overhead brass dimmer partway down.
+
+Across the oak grain, Gwen sat tall in her chair with her matte-charcoal Lofstrand forearm crutches propped beside my silver pair against the wainscoting, green-hazel eyes shining bright beneath soft waves of brown hair as Grandpa's baritone and my earnest, slightly flat tenor finished the last line of *Happy Birthday*.
+
+"Make it a good one, kiddo," Grandpa smiled, folding both hands atop his plaid flannel shirtfront.
+
+Closing her eyes for three quiet beats—never rushing a wish even with melted wax threatening candle number twelve—my newly seventeen-year-old sister drew one deep breath and blew all seventeen flames out cleanly in a single gust, sending thin ribbons of sweet vanilla smoke curling toward the ceiling.
+
+"Alright, forks down for thirty seconds before frosting happens," I said, reaching down beside my oak chair leg to lift a flat rectangular parcel wrapped in neat hospital-cornered navy kraft paper and sliding it across the table beside Gwen's plate. "From my Blue Tech merit-raise check—employee discount applied."
+
+Gwen's eyebrows lifted in genuine delight as she slid one fingernail cleanly beneath my Scotch-tape seam instead of ripping the paper. Inside lay a charcoal ballistic-nylon padded laptop carrying case with reinforced foam corners, a detachable shoulder strap engineered so the D-rings clipped straight behind her manual wheelchair's backrest uprights without tangling in her push-rims, and three fresh pads of heavyweight pale-green engineering quad paper tucked inside the zippered front pocket.
+
+For two full seconds Gwen just ran both palms over the thick padded ballistic nylon, blinking rapidly as a huge, shining smile broke across her face.
+
+"Nolan—this is the weatherproof Vanguard sleeve from the locked glass case in Aisle Nine!" Gwen gasped, looking straight up across the candles at me. "I looked at the tag on this in August—it keeps rain off the floppy drive when the school bus lift queues in storms!"
+
+"Thirty percent off for store associates once you hit one year on payroll," I beamed, warm pride filling my whole chest right up to my collarbones. "Your sophomore orbital spreadsheets shouldn't have to ride to Emerald Creek High inside a grocery sack inside your backpack."
+
+Sliding her chair back half a foot—close enough around the corner of our table that neither of us needed to reach for a single crutch—six-foot-one Gwen leaned straight over and wrapped both long arms fiercely around my neck and shoulders, burying her grin against my ear while I hugged her tight with both arms.
+
+"Best big brother in Tidewater," Gwen whispered against my collar before straightening up to cut Grandpa the biggest corner square of chocolate cake first. "Wait until you see the two-body resonance equations Mr. Callahan gave me after sixth period today—if a world ever orbited inside a binary-moon gravitational pocket, tides wouldn't even follow a twenty-four-hour clock."
+
+"Eat your roast-beef dinner cake first before you rewrite Kepler's third law," Grandpa chuckled fondly, passing ice-cold milk glasses around the oak table while I happily pulled Gwen's green quad pad closer to check her numbers after dessert.
+
+### Part 4: Eleven Days in Cardiac Care, Built-In Grab Bars, and Paying Our Own Way
+
+**Date:** 2001-02-04 at 09:30 America/New_York
+
+#### 9:30 AM — Coming Up the Ramp He Built for Us
+
+Frost sparkled silver along the sanded pine handrails of our covered one-in-twelve front-porch ramp as Ray Halstead's neighbor Danny eased his four-door sedan smoothly up our concrete driveway and clicked the transmission into park two feet shy of the bottom aluminum transition plate.
+
+Inside our warm front foyer, Gwen and I already had the thirty-six-inch front door latched open on its brass hold-back—me braced steady on my matte-silver single-tube Lofstrand forearm crutches with three wool blankets warmed fresh out of the dryer over the living-room sofa arm, and seventeen-year-old Gwen rolling down onto the level porch deck in her manual wheelchair to hold the storm door wide.
+
+When seventy-eight-year-old Grandpa Walter stepped slowly out of the front passenger door in his navy Navy-veteran pea coat—eight pounds lighter than he had been on New Year's Day, pale beneath his neat silver hair after eleven terrifying January days inside Chesapeake General's cardiac intensive care unit fighting winter pneumonia and acute congestive heart failure—my throat tightened hard enough to ache, even while every practical circuit in my head focused on keeping his path clear.
+
+"Take the incline slow, Mr. Lennox—zero hurry," Danny said gently, walking half a pace behind Grandpa's elbow just in case while Grandpa rested one gloved hand along the smooth waist-high wooden handrail he had bolted into four-by-four treated posts with his own socket wrench back when Gwen and I were kids.
+
+Step by unhurried step, Grandpa walked up that gentle one-in-twelve slope without having to climb a single steep concrete riser.
+
+"Funny how life works, isn't it?" Grandpa murmured, pausing just inside our warm front foyer to catch his breath with a faint, wry twinkle in his tired gray eyes as Gwen clicked the insulated front door shut against the February wind and wrapped her arms gently around his pea-coat waist. "Permitted that ramp and tore the tub threshold out of the downstairs bath fourteen years ago so you two kids wouldn't ever fight steps in your own house... and here the blasted contraption's saving an old machinist's wind."
+
+"Good engineering pays dividends forever, Grandpa," I said earnestly, helping slip his heavy pea coat off his shoulders onto a wooden hanger before guiding him six flat paces into the living room—where our widened thirty-six-inch downstairs doorways, lever handles, and curbless roll-in shower with commercial stainless-steel grab bars and a fold-down teak bench sat ready on the first floor so he wouldn't have to climb the stairs once until his cardiologist cleared his lungs in March.
+
+All eleven days Grandpa had lain behind plastic oxygen tubing and green telemetry monitors in cardiac ICU, Gwen and I hadn't missed a single afternoon or evening bedside visiting hour. Ray Halstead had rearranged my Blue Tech shifts onto mornings at a moment's notice without docking a single hour, and Gwen had carried her Honors Precalculus and Honors Chemistry textbooks straight into the quiet corner chair of Room Four-Twelve so Grandpa never woke up from a nap to an empty room. Hospital billing had still dealt our family a heavy blow—even with Medicare, eleven days of ICU ventilator backup, intravenous diuretics, and cardiology consults had forced Grandpa to sign a six-figure medical home-equity loan against our house before discharge—yet Grandpa Walter was home, breathing clean room air on oral furosemide and lisinopril, and alive under our own roof.
+
+***
+
+#### 3:20 PM — Seven-Day Pill Compartments and Five Thousand Dollars Ready
+
+Afternoon winter sunshine slanted pale gold across our oak kitchen table while Grandpa napped peacefully beneath his dark-green and navy-blue plaid wool blanket on the living-room sofa, his steady, unlabored breathing audible through the wide pass-through archway.
+
+At the kitchen table, I clicked shut the Sunday-afternoon lid on a jumbo blue seven-day plastic pill organizer I had picked up at the corner pharmacy—every morning, noon, and evening compartment cross-checked twice against the discharge nurse's printed dosage chart taped inside our pantry door—and slid my navy vinyl Tidewater Maritime Credit Union passbook open beside Gwen's yellow legal pad.
+
+Because I had stepped back from that bedroom setup out near Robert Hall in October nineteen-ninety-nine and never tangled my name onto somebody else's lease, twenty-eight straight months of Blue Tech direct deposits sat untouched inside my Tidewater Maritime Credit Union passbook. Adding last Friday's direct deposit from Store Four-Twenty-One brought the stamped balance on line nineteen to five thousand three hundred and forty-two dollars.
+
+"Okay, check my column math," I whispered to Gwen across the oak grain, keeping my voice low so Grandpa wouldn't wake up. "Virginia Power winter budget billing is ninety-eight dollars, Chesapeake water and trash is forty-one, landline phone is twenty-nine, groceries run about seventy-five a week if I buy store-brand oats and roast chickens after my Thursday shifts, and Grandpa's four heart prescriptions after copay come to eighty-six dollars a month."
+
+Gwen ran her mechanical pencil swiftly down the right-hand margin, green-hazel eyes brightening with fierce, quiet relief as the monthly total landed cleanly beneath my regular twenty-eight-hour Blue Tech take-home pay—before even touching the five-thousand-dollar reserve sitting safe in savings.
+
+"Your biweekly Blue Tech checks cover utilities, groceries, and every single pharmacy copay with ninety dollars a month left over," Gwen breathed, looking up from the legal pad to meet my eyes. "Grandpa's Navy pension and Social Security can go straight toward keeping the medical loan current without him ever having to choose between heart pills and the electric bill."
+
+"Not one dime of household stress touches him," I nodded firmly, closing the vinyl passbook squarely atop the paid pharmacy receipt. "I already set an alarm on my wristwatch for eight-thirty AM and one-thirty PM every day to double-check his pill box and log his morning scale weight on the clipboard by the roll-in shower so we catch any fluid retention forty-eight hours early."
+
+Across the table, my seventeen-year-old sister reached over and squeezed my forearm above my gray crutch cuff with both hands, her eyes shining bright and steady after the scariest three weeks of our lives.
+
+"I don't know what Grandpa or I would've done this winter if you hadn't been right here at home, Nolan," Gwen whispered softly. "We make a pretty unbeatable crew, big brother."
+
+"Always have, Gwenny," I whispered back, checking the wall clock before rising quietly on my matte-silver crutches to put the kettle on for Grandpa's decaf tea.
+
+### Part 5: Promoted From Store Four-Twenty, Sorted RAM Cages, and the Quiet Corner Table
+
+**Date:** 2001-03-14 at 10:15 America/New_York
+
+#### 10:15 AM — Ascending Bus Speeds Inside the Locked Memory Cage
+
+"Whoever threw sixty-six-megahertz SDRAM sticks into the same peg bin as PC-one-hundred and PC-one-thirty-three modules deserves to spend Saturday untangling display mouse cords," a calm, matter-of-fact voice remarked from behind the open steel mesh door of the Computers and Software lockup cage.
+
+Rolling past Aisle Six in my manual wheelchair with a restock tote of gold-plated S-Video leads balanced across my thighs and both matte-silver single-tube Lofstrand forearm crutches stowed upright behind my backrest, I braked instinctively at the sound of somebody speaking pure, unvarnished hardware truth on a Wednesday morning.
+
+Kneeling on one tan khaki knee beside three plastic parts trays just inside the cage was the new Computers and Software Shift Supervisor Ray Halstead had mentioned at Monday morning huddle—promoted over to our Emerald Creek store from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach.
+
+She looked right around my own age—twenty-two or twenty-three—standing maybe five-foot-five when she rose smoothly to her sneakers to clip a printed bin label onto the wire shelf. Copper-auburn hair was pulled cleanly back into a practical ponytail with a blue ballpoint pen tucked securely behind her right ear; thin silver wire-rimmed glasses rested on a lightly freckled nose; and clipped to her khaki belt beside a chrome retractable override key-reel hung a compact black nylon pouch holding miniature precision jewelers' screwdrivers. Fastened neatly to the collar of her royal-blue Blue Tech polo gleamed a small brushed-silver Shift Supervisor pin.
+
+She glanced over as my front casters stopped cleanly outside the yellow floor line—never flicking her gaze nervously down at my wheelchair frame or talking louder the way strangers sometimes did—and held up two green circuit boards between thumb and forefinger.
+
+"Look at the notch spacing on the gold contact edge," she said plainly, as naturally as if we had already been mid-conversation for twenty minutes. "Same one-hundred-sixty-eight-pin DIMM footprint, completely different clock-cycle latency. If a hurried clerk grabs a sixty-six-megahertz stick out of a mixed bin for a customer running a hundred-megahertz front-side bus, either the motherboard downclocks the whole system by a third or it throws random parity panics all weekend."
+
+My whole face lit up before I could stop myself.
+
+"And then the customer brings the whole tower back to Customer Service convinced Quantum OS corrupted their hard drive when it was really a mismatched CAS-latency timing error," I chimed in happily. "Sorting left-to-right in ascending bus-speed order—sixty-six, one hundred, one-thirty-three, then RDRAM on the top shelf—cuts grab errors down to zero."
+
+Behind her thin silver wire-rimmed glasses, her perceptive blue-gray eyes brightened with unmistakable recognition—the exact quiet click of two brains discovering they ran on the same literal, specification-driven operating language in a building full of noisy retail guesswork.
+
+"Exactly—ascending bus speed left-to-right, capacity low-to-high front-to-back," she smiled, zero fake customer-service polish anywhere in it. "You're Nolan Lennox over in Home Theater, right? Ray told me if anybody in Store Four-Twenty-One actually knew impedance math from marketing fluff on coaxial packaging, it was you. I'm Mallory Walsh."
+
+"Nice to meet you, Supervisor Walsh," I said earnestly. "Welcome to Four-Twenty-One."
+
+"Mallory's plenty fine unless regional corporate's walking the racetrack," Mallory answered easily, sliding the last PC-one-thirty-three carton flush with the front lip of its shelf—the exact millimeter-flush way I aligned blister packs in Aisle Four—before locking the steel cage padlock with one crisp click.
+
+***
+
+#### 12:35 PM — Twelve Feet Clear of the Burnt-Popcorn Microwave
+
+Two hours later, when I rolled through the double swinging doors into the Store Four-Twenty-One employee breakroom with my brown paper lunch sack resting on my lap, two seasonal Appliances clerks were arguing at eighty decibels over NCAA tournament brackets beside the lockers while burnt buttered-popcorn smoke drifted out of the countertop microwave.
+
+Normally, noisy midday lunches meant parking awkwardly near the vending machines with my shoulders hunched until my thirty minutes ran out.
+
+Today, twelve feet clear of the vending bank in the quiet back corner of the room, Mallory Walsh was already seated at the small square gray Formica table—her blue pen still tucked behind her right ear while she read a spiral-bound motherboard chipset manual beside an insulated lunch tote. As soon as she heard the quiet hum of my rubber tires cross the linoleum, Mallory didn't call attention across the room or make a fuss; she simply reached out with one hand, slid the empty molded plastic chair cleanly out from the opposite side of the square table, and tucked it flush against the wall so my manual wheelchair had thirty-six inches of unobstructed roll-up clearance.
+
+"Quiet corner's forty decibels lower if you want the open side, Nolan," Mallory offered plainly, glancing up behind her silver frames.
+
+"Yes, please—thank you," I said honestly, rolling smoothly flush with the gray Formica and clicking both wheel locks tight while my temples unclenched on the spot.
+
+Unwrapping the wax paper around my peanut-butter sandwich across from her turkey-on-wheat, I braced slightly out of lifelong habit for the awkward small-talk questions neurotypical coworkers usually lobbed across break tables—weather complaints, celebrity gossip, or teasing jokes where the literal answer turned out to be wrong.
+
+Mallory didn't ask a single one.
+
+Instead, she tapped a block diagram on page fourteen of her manual showing Northbridge and Southbridge controller lanes, asked whether I had ever built a home machine from bare brass motherboard standoffs up, and listened with genuine, unhurried interest—never caring for half a second if my hazel eyes tracked slightly past her shoulder toward the corkboard schedule while I explained how I kept my seventeen-year-old sister Gwen's older gray laptop limping along for her high-school orbital astronomy spreadsheets and logged my grandpa's daily heart-recovery weights at home.
+
+"Wait—she's running multi-body orbital math on Version four-ten-nineteen-ninety-eight without losing data?" Mallory asked, genuine respect lifting her eyebrows behind her lenses. "That hybrid sixteen-bit kernel leaks GDI resources if you sneeze near a spreadsheet macro."
+
+"Floppy backups every night with the physical write-protect tab clicked open," I smiled proudly.
+
+"Smart," Mallory nodded warmly, taking a sip from her water bottle. "Clean hardware discipline beats luck ten times out of ten."
+
+When the five-minute warning chime sounded softly above the timeclock at twelve-fifty-five, thirty minutes had vanished faster than five. Out on the sales floor all afternoon, Mallory ran her department with crisp, impartial professionalism—signing register price-override slips, checking endcap planograms, and treating every associate on the schedule by the exact same rulebook. Yet rolling home down sunny Eden Way North at two-thirty with spring crocuses poking up beside Grandpa Walter's front-porch ramp, I couldn't wait to tell Gwen and Grandpa at supper that Blue Tech's brand-new supervisor spoke plain English just like me.
+
+### Part 6: Ring-Protected Memory, the Silver Supervisor Pin, and Easy Summer Lunches
 
 **Date:** 2001-05-15 at 12:30 America/New_York
 
 ![Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
 
-#### 12:30 PM — Promoted From Store Four-Twenty and Ring-Protected Memory
+#### 12:30 PM, Tuesday, May 15 — Ring-Protected Memory and the Silver Collar Pin
 
-In the back corner of the Emerald Creek Blue Tech employee breakroom—twelve feet clear of the loud countertop microwave and buzzing soda machines—a chrome retractable key-reel clinked softly as Mallory Walsh slid onto the plastic chair across from my manual wheelchair and set a gleaming silver *Quantum OS 2000 Professional* CD-ROM jewel case beside my brown paper lunch sack.
+In the back corner of the Emerald Creek Blue Tech employee breakroom—twelve feet clear of the humming soda machines where the spare molded chair already sat tucked neatly against the wall for my wheelchair—Mallory Walsh's chrome retractable override key-reel gave a soft clink as she pulled a gleaming silver retail CD-ROM jewel case from her canvas tote and slid it halfway across the gray Formica toward my peanut-butter sandwich: *Quantum OS 2000 Professional*.
 
-"Brought the kernel sheet we talked about Friday for your sister's laptop, Nolan," Mallory said plainly, adjusting the blue ballpoint pen tucked behind her right ear above her copper-auburn ponytail. "Thirty-two-bit NT protected memory spaces—zero sixteen-bit driver leaks crashing Gwen's orbital plots."
+"Remember Friday when you mentioned Gwen's ninety-eight laptop threw another blue fatal-exception screen halfway through her twin-moon orbital plot?" Mallory asked plainly, tapping the blue ballpoint pen tucked behind her right ear before opening her sandwich container.
 
-"Protected ring-zero memory," I smiled, locking both wheel brakes snug against the gray Formica with my two matte-silver single-tube Lofstrand forearm crutches stowed upright behind my backrest.
+"Right on floating-point rollover," I nodded happily, locking both wheel brakes snug against the table edge with my two matte-silver single-tube Lofstrand forearm crutches stowed upright inside the black canvas pocket behind my backrest as I angled the silver jewel case toward my eyes.
 
-Two months earlier, in March two thousand and one, corporate had promoted twenty-three-year-old Mallory Walsh over from Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as Store Four-Twenty-One's new Computers and Software Shift Supervisor. Stepping away from Route 13 back in October nineteen-ninety-nine had kept our household on rock-steady ground right when seventy-eight-year-old Grandpa Walter needed it most: after winter pneumonia put Grandpa in cardiac intensive care for eleven days in January with congestive heart failure and forced a six-figure home-equity medical loan onto our two-story house, nearly two years of untouched Blue Tech paychecks in my credit-union account had covered every household utility bill and heart prescription without stress while our adapted downstairs roll-in shower cared for Grandpa every morning.
+"Back at Store Four-Twenty on Independence, half our service-desk returns were customers convinced their hard drives were dying when it was really Version four-ten-nineteen-ninety-eight's hybrid sixteen-bit kernel letting one leaky driver scribble straight across system memory," Mallory explained, her blue-gray eyes lighting up behind her thin wire-rimmed glasses with pure craft pride. "Two-Thousand Professional runs on the clean thirty-two-bit NT kernel—strict ring-protected memory spaces, hardware abstraction layer, zero random crashes. Keep an eye on the employee-accommodation binder before winter; Gwen's junior-year math deserves an operating system that stays upright."
 
-Unburdened by ninety-minute bus transfers or trailer-park arguments, Mallory and I had struck up an effortless daily friendship across Store Four-Twenty-One's quiet corner breakroom table from her very first March week on the floor. Behind her thin silver wire-rimmed glasses and freckled nose, Mallory spoke my exact literal, unambiguous language—never dropping hints, never minding if my hazel eyes tracked slightly past her shoulder while listening, and keeping that corner spot clear for my wheelchair every shift we worked.
+Two full months of sharing that quiet corner Formica table four and five days a week had turned thirty-minute lunch breaks into my favorite half-hour outside our house on Eden Way North. Back home, Grandpa Walter's cardiologist had just cleared him to potter out in his sunlit tomato beds and drive daytime neighborhood errands again while Gwen aced her sophomore Honors finals and our savings account stayed rock-steady; here at Store Four-Twenty-One, talking NTFS journaling tables, IRQ assignments, and CVTA bus headways with Mallory felt as effortless as breathing.
+
+When the breakroom wall clock clicked to twelve-forty-eight—twelve minutes ahead of my one-o'clock Home Theater punch-in—I set my sandwich crust neatly on its wax paper and decided there was zero reason to keep an honest question bottled up inside my chest.
+
+"Mallory, can I ask you a plain question with zero subtext?" I asked earnestly.
+
+"Always my favorite kind, Nolan," Mallory smiled, setting her water bottle down.
+
+"You're the easiest, smartest person my own age I've ever talked to," I said honestly, feeling a warm flush climb my neck while keeping my voice steady. "Do you ever go on Friday dinner dates off the clock—like, would you maybe want to grab supper sometime?"
+
+Mallory didn't flinch, laugh, or play a single guessing game. Faint, unmistakable pink dusted the freckles across the bridge of her nose while genuine warmth softened her blue-gray eyes behind her silver frames; then she reached up with two fingers, tapped the small silver *Shift Supervisor* pin fastened to her royal-blue Store Four-Twenty-One collar right above her retractable override key-reel, and spoke in crystal-clear English.
+
+"Thank you for asking me plainly, Nolan—and I want to give you an equally plain answer so you never think you misread anything," Mallory said gently. "As long as we both work under Store Four-Twenty-One's roof and my override key-reel signs off on floor registers and department schedules, I have a strict ethical rule: I never date anyone in the store, so personal feelings can never touch a single business decision."
+
+She nudged the *Quantum OS 2000 Professional* jewel case half an inch closer to my knuckles with a warm, steady smile that left zero sting anywhere in the room.
+
+"At the same time," Mallory added clearly, "this quiet corner table stays reserved for you every single lunch shift we work. Deal?"
+
+To my rule-loving twenty-three-year-old mind, an honest ethical boundary stated in plain English was worth ten times its weight in gold. Every bit of nervous tension vanished clean out of my shoulders.
+
+"Deal," I grinned back, unlocking my wheel brakes right as five-minute warning chimed softly by the lockers. "See you at lunch punch Thursday, Supervisor Walsh."
 
 ***
 
-#### 12:48 PM — Asking Plainly Over Lunch Punch and the Silver Supervisor Pin
+#### 1:15 PM, Thursday, August 16 — Cold Lemonade, Back-to-School Pallets, and Zero Static
 
-Twelve minutes before my one-o'clock Home Theater shift punch, after trading motherboard jumper settings and CVTA transfer schedules over peanut-butter sandwiches, I set my napkin down neat and looked straight across at Mallory.
+Outside in the shimmering August Chesapeake heat, back-to-school minivans packed the Marketcenter asphalt three rows deep for dorm televisions, surge strips, and parallel-port inkjets—yet back at our quiet corner Formica table inside the air-conditioned Store Four-Twenty-One breakroom, three whole months past my May question hadn't put half an ounce of awkwardness between Mallory Walsh and me.
 
-"Mallory, since neither of us talks in riddles," I asked honestly, feeling my ears warm slightly above my royal-blue collar, "would you ever want to go out on a Friday supper date off the clock sometime?"
+That was the beauty of two people who actually meant every literal word they said.
 
-Warm pink dusted the freckles across Mallory's nose behind her silver wire-rimmed lenses, and her blue-gray eyes softened with unmistakable kindness as she tapped the small silver *Shift Supervisor* pin on her Store Four-Twenty-One collar right above her override key-reel.
+Out under the bright metal-halide lamps of the sales floor all morning, Mallory had been one hundred percent Shift Supervisor Walsh—clipping her override key into Register Two when a college freshman's student bundle rang up five dollars high, checking my cable-aisle overstock tags by the exact same checklist she used on everybody else, and keeping every department boundary clean as machined steel. Then, the exact second both of our laminated badges slid through the gray wall timeclock for thirty-minute lunch punch, the spare plastic chair slid smoothly out from our back-corner table and she was simply my favorite friend in the store.
 
-"Thank you for asking me straight out, Nolan—here's the exact rule in plain English," Mallory answered gently. "While we both work inside Store Four-Twenty-One and my override keys sign off on schedules and registers, I never date anyone in the store so personal feelings can never touch a business decision. And right alongside that rule, this corner table stays yours every single lunch punch we share."
+"Brought two cans of cold pink lemonade in my ice pack since the vending machine ate Danny's quarters before ten," Mallory said easily, setting a frosted aluminum can onto a folded paper napkin beside my elbow before unclipping the blue ballpoint pen from behind her right ear to sketch a quick diagram on her pocket spiral pad. "How'd Gwen's rising-junior schedule shake out at Emerald Creek High?"
 
-Hearing an ethical boundary spoken with total honesty and warmth made my whole chest relax into an easy grin.
+"Got every single block she wanted—AP Physics first period, AP Calculus BC before lunch, and zero room changes across the gravel courtyard," I grinned, popping the cold lemonade tab with a crisp hiss. "Grandpa drove us over Tuesday morning to check the elevator keycard reader before September fourth, and his lungs sounded completely clear at his six-month cardiology checkup Monday."
 
-"Clear syntax," I smiled back as five-minute warning chimed over by the staff lockers. "See you at lunch Thursday, Mallory."
+"Tell Gwen if her physics class needs extra BNC oscilloscope T-adapters, we've got four discontinued clearance packs sitting in Aisle Five for ninety-nine cents," Mallory smiled behind her silver glasses, blue-gray eyes warm and unhurried across the Formica. "And remind me next month when the fall employee-software binder comes down from corporate—I'm flagging that *Quantum OS 2000 Professional* copy with your name on top so you can upgrade her hard drive before winter."
+
+"Count on it," I smiled back, taking a cold sip of lemonade while the breakroom fan hummed peacefully overhead.
+
+Rolling back out toward Aisle Four five minutes later with twenty-two months of unbroken peace at home behind me, Grandpa Walter healthy on our sunny porch, Gwen ready for senior year, and a friend across the breakroom table whose plain honesty never wobbled a millimeter, twenty-three years old felt just right.
 
 ***
 
@@ -610,7 +1086,7 @@ Tammy giggled softly against my collarbone, patting my chest once before letting
 
 Within five minutes, Tammy's breathing slowed into deep, even sleep beside me.
 
-For another half hour, though, I lay wide awake under the unfamiliar sheet, staring up at ceiling panels that weren't mine. Out past the thin corrugated aluminum siding, an eighteen-wheeler geared down along Route 13 where quiet maple branches usually brushed the second-story eaves at home; metal heating ducts ticked strange little cooling pops along the narrow hallway; and with CVTA Route 15 running zero Sunday service into Emerald Creek Mall, there wasn't even a morning bus home until Grandpa Walter and Gwen pulled into the gravel lane at ten-thirty. Counting the quiet dark hours until morning, I couldn't wait to roll back up Grandpa's sturdy wooden ramp and pull my little sister into a hug in our sunny kitchen.
+For another half hour, though, I lay wide awake under the unfamiliar sheet, staring up at ceiling panels that weren't mine. Out past the thin corrugated aluminum siding, an eighteen-wheeler geared down out on Military Highway where quiet maple branches usually brushed the second-story eaves at home; metal heating ducts ticked strange little cooling pops along the narrow hallway; and with CVTA Route 15 running zero Sunday service into Emerald Creek Mall, there wasn't even a morning bus home until Grandpa Walter and Gwen pulled into the gravel lane at ten-thirty. Counting the quiet dark hours until morning, I couldn't wait to roll back up Grandpa's sturdy wooden ramp and pull my little sister into a hug in our sunny kitchen.
 
 ***
 
@@ -644,7 +1120,7 @@ Yet at quarter to four, once Gwen snapped her backpack shut with straight A's lo
 
 #### Story Crossroads — The Day After Nolan's First Time: Have Honest Second Thoughts or Keep Dating Tammy? {#crossroads-sunday-morning-after-1999}
 
-*After Grandpa Walter and Gwen drive down Route 13 Sunday morning to pick Nolan up—and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework—Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.*
+*After Grandpa Walter and Gwen drive out near Robert Hall Sunday morning to pick Nolan up—and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework—Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
@@ -675,7 +1151,7 @@ Two steaming ceramic mugs of hot chocolate cooled on our sunlit oak kitchen tabl
 
 Sitting back inside a house built around calm, unhurried truth—looking through our widened thirty-six-inch mudroom lever doorway at our two parked manual wheelchairs beside Grandpa's dry interior garage ramp while my matte-silver single-tube Lofstrand forearm crutches rested against the oak chair—my literal twenty-one-year-old brain finally processed last night without dim amber lamplight or adrenaline clouding the math.
 
-First, Tammy had laughed against my shoulder in the dark and told me flat-out she had tried to bring me back to her trailer and sleep with me thirty-five minutes after meeting me in Aisle Four. Second, I hadn't slept well under those water-stained ceiling tiles at all—lying wide awake in an eighty-degree un-air-conditioned back room listening to eighteen-wheelers gear down on Route 13, stranded two miles south of Military Highway on a Sunday morning where CVTA Route 15 ran zero buses to Emerald Creek Mall until Grandpa Walter and Gwen drove down to pick me up. Most important of all, now that I knew what sex actually was, a quiet, unmistakable truth settled clear as crystal inside my chest: I didn't need a fast-moving sexual relationship down off Robert Hall Boulevard to feel whole. What made me happy was peaceful routine, plain spoken English, and unhurried warmth under a quiet roof.
+First, Tammy had laughed against my shoulder in the dark and told me flat-out she had tried to bring me back to her trailer and sleep with me thirty-five minutes after meeting me in Aisle Four. Second, I hadn't slept well under those water-stained ceiling tiles at all—lying wide awake in an eighty-degree un-air-conditioned back room listening to eighteen-wheelers gear down out on Military Highway, stranded two miles south of Military Highway on a Sunday morning where CVTA Route 15 ran zero buses to Emerald Creek Mall until Grandpa Walter and Gwen drove down to pick me up. Most important of all, now that I knew what sex actually was, a quiet, unmistakable truth settled clear as crystal inside my chest: I didn't need a fast-moving sexual relationship down off Robert Hall Boulevard to feel whole. What made me happy was peaceful routine, plain spoken English, and unhurried warmth under a quiet roof.
 
 Across the table, Gwen lowered her cocoa mug and tilted her head at me with immediate sisterly perception.
 
@@ -699,39 +1175,283 @@ Tammy's sweet voice went ice-cold in three seconds flat—snapping that I had wa
 
 Setting our receiver gently back onto its cradle felt like unstrapping a fifty-pound lead vest off my ribs. Turning back to our warm oak table where Gwen already had my buttered roll waiting beside my stew bowl and Grandpa gave my shoulder one quiet, approving squeeze, every circuit in my chest settled back into peaceful, unbroken Chesapeake routine.
 
-### Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin
+### Part 2: Millennium Surge Strips, Write-Protected Floppies, and Midnight Around Our Oak Table
+
+**Date:** 1999-12-31 at 16:45 America/New_York
+
+#### 4:45 PM — Six-Outlet Surge Strips and Four Flat Blocks Through December Dusk
+
+"Level with me, young man—if I leave my tower plugged into the wall socket past eleven-fifty-nine tonight, is the electric company gonna fry my tax files when the calendar hits double zero?"
+
+Holding three beige six-outlet surge protectors and a shrink-wrapped Millennium Bug diagnostic floppy carton against his winter parka at Register Three, the retired shipyard pipefitter stared down at me like I was guarding launch codes at Norfolk Naval Base instead of ringing up fourteen-dollar power strips at the Emerald Creek Blue Tech.
+
+"No, sir—the Virginia power grid runs on analog sixty-hertz electromechanical relays that have no idea what year the calendar says," I answered plainly from my manual wheelchair, scanning only the single surge strip he actually needed and setting the two extra boxes politely aside by my impulse rack so he wouldn't waste twenty-eight dollars on panic. "And thirty-two-bit Quantum OS 98 already counts dates cleanly past the year twenty-thirty-eight. All you need to do tonight is save your tax folder onto one three-and-a-half-inch floppy disk for peace of mind, click Start and Shut Down before midnight, and turn the power strip off until tomorrow morning's coffee. You don't even need this nineteen-dollar diagnostic box unless your machine was built before nineteen-ninety-five."
+
+For two blinks the man stared at the nineteen dollars I had just talked him out of spending—then let out a booming laugh that carried halfway to Customer Service.
+
+"Well, I'll be," he grinned, counting out crisp tens from his billfold. "My brother-in-law over in Kempsville swore the toaster was gonna take off like a helicopter. Appreciate an honest answer, Nolan. Happy New Year, son."
+
+"Happy New Year, sir."
+
+Ten feet down the front racetrack behind the service podium, fifty-year-old floor manager Ray Halstead caught my eye while initialing a restock clipboard and gave me a warm, approving nod. All five hours of my Friday shift, panicked Tidewater shoppers had stripped the battery endcaps bare—hauling bricks of D-cells, hand-cranked weather radios, and surge strips up to the lanes—and having a calm, literal-minded clerk at Register Three who could recite real motherboard CMOS clock behavior without breaking a sweat had kept our checkout line moving smoother than grease on steel bearings.
+
+Right at five o'clock, my evening relief cashier stepped up to take over the drawer. Unclipping my laminated name badge and tucking it neatly into my flannel overshirt pocket under my navy windbreaker, I checked that both matte-silver single-tube Lofstrand forearm crutches sat snug inside the canvas holder tubes behind my backrest and rolled out through the automatic sliding glass entrance doors into crisp thirty-nine-degree Chesapeake twilight.
+
+Pale rose winter sunset lingered behind bare maple branches along Eden Way North as I pushed the four flat, familiar blocks home. Cold air smelled faintly of woodsmoke from neighborhood chimneys and damp pine needles along the sidewalk seams, every stroke on my steel push-rims warming my shoulders under my windbreaker until Grandpa Walter's two-story brick-and-siding house came into view—amber porch lamp glowing steady above our covered gray wooden one-in-twelve driveway ramp and warm golden kitchen light shining behind the frosted glass panes.
+
+Rolling smoothly up the zero-flex wooden incline and clicking my wheel brakes beside the front hallway coat closet, I caught the rich, unmistakable aroma of simmering beef pot roast, rosemary potatoes, and cinnamon apples before I even got my windbreaker hung on its peg.
+
+***
+
+#### 11:35 PM — Sliding the Write-Protect Tab Open and Three Mugs at Midnight
+
+"Okay, Chief Engineer, inspect away," Gwen announced proudly, sliding her gray portable computer twenty degrees across our scrubbed oak kitchen table toward my elbow so the passive-matrix screen angled straight toward my eyes. "Saved to the C-drive, copied to a brand-new formatted floppy in the A-drive, and zero sectors flagged bad."
+
+Propping my two matte-silver forearm crutches neatly beside Gwen's tall matte-charcoal pair against the oak table apron, I leaned forward in my chair under the warm brass kitchen pendant lamp to verify the directory readout myself.
+
+Ever since Halloween evening when I hung up our kitchen wall phone after telling Tammy plainly that one week had moved way too fast for how I was wired, nothing had shaken the calm, predictable rails of our house. Sitting right here in flannel pajama bottoms with dry wool socks warming my ankles while Grandpa Walter stirred three heavy stoneware mugs of stovetop cocoa on the gas range felt ten times better than any noisy party on television.
+
+On Gwen's screen, forty-two kilobytes of orbital-period tables and freshman Honors geometry proofs sat dated December thirty-first, nineteen-ninety-nine at eleven-twenty-eight PM. Pressing the rectangular gray eject button beside the floppy slot, I lifted the black plastic three-and-a-half-inch disk into the palm of my hand, turned it over, and clicked the tiny square write-protect tab cleanly open with my thumbnail until daylight showed through the corner hole.
+
+"Now nothing can overwrite it even if your BIOS thinks tomorrow is January first, nineteen hundred," I said with deep satisfaction, slipping the disk into the clear vinyl pocket at the front of Gwen's blue three-ring astronomy binder. "Go ahead and take it all the way down."
+
+Gwen clicked Start, clicked Shut Down, and folded both long arms across her burgundy fleece sweatshirt with an affectionate grin while the hard drive spun down and the amber text appeared on black glass declaring it was safe to turn off the computer. Depressing the physical power button until it latched out, my sixteen-year-old sister leaned sideways from her oak chair, flipped the red illuminated rocker switch on the floor surge strip dark, and pulled the three-prong plug clean out of the baseboard receptacle for good measure.
+
+"Happy?" Gwen teased warmly, nudging my forearm with her elbow.
+
+"Very," I grinned. "Unverified backups aren't backups, and substation capacitor banks sometimes twitch when half a city flips porch lights on at midnight just to test the grid."
+
+"Speaking of testing the grid," Grandpa Walter chuckled, carrying two steaming cocoa mugs topped with melting white marshmallows over to our placemats before fetching his own mug and settling into his captain's chair at the head of the oak table, "the two of you reckon those three milk jugs of tap water I filled on the counter are gonna turn back into plain Chesapeake water at twelve-oh-one, or do I have to make coffee out of them?"
+
+Gwen burst out laughing, wrapping both hands around her hot ceramic mug while across the pass-through counter our small thirteen-inch kitchen television murmured softly with bundled-up crowds packed shoulder to shoulder under neon billboards up in Manhattan.
+
+Nobody in our kitchen raised their voice. Nobody rushed, dropped hints that meant the opposite of plain English, or made anybody apologize for the soft tap of metal crutches resting against oak legs. For twenty peaceful minutes we blew steam off rich stovetop cocoa, debated whether Gwen's spring semester biology teacher was going to let her build a binary-star tidal model for science fair, and listened to the wind chime outside the back porch tap three gentle notes against the frost.
+
+At eleven-fifty-nine, Grandpa lifted his chin toward the pass-through counter as the glowing white digits ticked down the final ten seconds of nineteen-ninety-nine.
+
+"Three... two... one," Gwen counted softly beside me.
+
+White confetti snowed across the thirteen-inch glass. Above our oak table, the warm sixty-watt brass pendant bulb didn't even blink. Down in the basement, Grandpa's gas furnace hummed right along without missing a beat, and out past our frosted kitchen windowpane, every amber sodium streetlamp along Eden Way North shone steady and unbroken into the year two thousand.
+
+"How about that," Grandpa smiled, clinking the rim of his stoneware mug gently against mine and then Gwen's. "Made it clear into a brand-new century with the roof still on. Happy New Year, kids."
+
+"Happy New Year, Grandpa. Happy New Year, Nolan," Gwen beamed, leaning sideways across the corner of the table without needing crutches at all to wrap both long arms warmly around my shoulders and rest her cheek against my temple.
+
+Hugging my little sister right back in the cinnamon-and-cocoa warmth of our quiet kitchen—every backup verified, every paystub safe in the credit union, and my two favorite people in the world sitting within arm's reach—I figured the twenty-first century was off to the cleanest start a guy could ask for.
+
+### Part 3: Labeled Socket Drawers, One-Year Merit Pins, and Gwen's Seventeenth Birthday
+
+**Date:** 2000-10-19 at 16:15 America/New_York
+
+#### 4:15 PM — Metric Box Wrenches and a Fifty-Cent Merit Raise
+
+"Hand me that nine-sixteenths deep socket off the blue rag, son—let's see if this stubborn mower carburetor bolt remembers who bought it."
+
+Locked securely in my manual wheelchair beside Grandpa Walter's steel rolling tool chest inside our sunlit two-car garage while golden mid-October maple leaves drifted across the concrete driveway outside the raised overhead door, I picked the polished chrome nine-sixteenths socket straight off the terrycloth towel without even needing to squint at the stamped numbers on its collar and passed it handle-first into Grandpa's weathered palm.
+
+"Right on the money," Grandpa grunted happily, leaning beneath the raised hood of his riding lawn tractor until the rusted hex bolt broke free with a clean metallic squeak. Straightening his shoulders in his faded chambray work shirt—still broad-chested and steady on his boots at seventy-eight, even if he took an extra breath climbing down off a step-stool—Grandpa wiped his knuckles on a shop rag and eyed the fresh white adhesive label tape running across all eight red steel drawers of his mechanic's chest. "Between your label maker and my eyesight, Nolan, we might actually find a Phillips screwdriver in under ten seconds this winter."
+
+"Sorted quarter-inch drive on top, three-eighths in drawer two, half-inch breaker bars on the bottom, metric on the left, standard SAE on the right," I grinned, testing the ball-bearing slide on drawer two with one finger so it clicked home flush.
+
+Listening to those honest Sunday-afternoon second thoughts almost a full year ago instead of talking myself into staying out near Robert Hall had kept every single weekend and paycheck right where it belonged: under our quiet roof on Eden Way North. Twelve quiet months of rolling four blocks back and forth to Store Four-Twenty-One had stacked small, solid victories one on top of the next like neatly mortared bricks. That very Tuesday afternoon inside the manager's office behind Customer Service, Ray Halstead had slid my annual employee evaluation across his blotter—zero tardies, zero register variances over twelve cents, highest cable-and-adapter attachment accuracy on the Home Theater team—clipped a small bronze One-Year Service bar onto my laminated badge lanyard, and put me down for a fifty-cent-an-hour merit raise plus steady twenty-eight-hour weekday schedules right through the holiday rush.
+
+Even better, because I wasn't burning ninety minutes a day on two-bus highway transfers or handing half my check to any landlord across town, my Tidewater Maritime Credit Union savings passbook upstairs in my oak dresser drawer had quietly crossed four thousand six hundred dollars—real grown-up cushion earned four and five hours at a time.
+
+Out on our concrete driveway apron, hydraulic air brakes hissed softly at the curb. Looking out past the garage frame, Grandpa and I both smiled as Gwen's accessible yellow Chesapeake public-school lift bus eased clear of the maple trees and a tall teenager in a dark-green hoodie rolled briskly up the concrete drive in her manual wheelchair with a thick canvas bookbag slung behind her backrest.
+
+"Hide the bakery box behind the breadbox!" Grandpa whispered in mock alarm, setting his wrench down fast.
+
+"Already tucked behind the roasting pan on the back counter when I rolled home at two," I reported proudly, unlocking my wheel brakes so I could roll up our dry interior garage ramp ahead of the birthday girl.
+
+***
+
+#### 7:10 PM — Seventeen Candles and Padded Cordura Corners
+
+Seventeen slender wax candles—eight blue, nine white, spaced half an inch apart around the frosted chocolate border because I had measured the circumference with a clean paper ruler before supper—burned bright golden-orange in the center of our kitchen table while Grandpa Walter clicked the overhead brass dimmer partway down.
+
+Across the oak grain, Gwen sat tall in her chair with her matte-charcoal Lofstrand forearm crutches propped beside my silver pair against the wainscoting, green-hazel eyes shining bright beneath soft waves of brown hair as Grandpa's baritone and my earnest, slightly flat tenor finished the last line of *Happy Birthday*.
+
+"Make it a good one, kiddo," Grandpa smiled, folding both hands atop his plaid flannel shirtfront.
+
+Closing her eyes for three quiet beats—never rushing a wish even with melted wax threatening candle number twelve—my newly seventeen-year-old sister drew one deep breath and blew all seventeen flames out cleanly in a single gust, sending thin ribbons of sweet vanilla smoke curling toward the ceiling.
+
+"Alright, forks down for thirty seconds before frosting happens," I said, reaching down beside my oak chair leg to lift a flat rectangular parcel wrapped in neat hospital-cornered navy kraft paper and sliding it across the table beside Gwen's plate. "From my Blue Tech merit-raise check—employee discount applied."
+
+Gwen's eyebrows lifted in genuine delight as she slid one fingernail cleanly beneath my Scotch-tape seam instead of ripping the paper. Inside lay a charcoal ballistic-nylon padded laptop carrying case with reinforced foam corners, a detachable shoulder strap engineered so the D-rings clipped straight behind her manual wheelchair's backrest uprights without tangling in her push-rims, and three fresh pads of heavyweight pale-green engineering quad paper tucked inside the zippered front pocket.
+
+For two full seconds Gwen just ran both palms over the thick padded ballistic nylon, blinking rapidly as a huge, shining smile broke across her face.
+
+"Nolan—this is the weatherproof Vanguard sleeve from the locked glass case in Aisle Nine!" Gwen gasped, looking straight up across the candles at me. "I looked at the tag on this in August—it keeps rain off the floppy drive when the school bus lift queues in storms!"
+
+"Thirty percent off for store associates once you hit one year on payroll," I beamed, warm pride filling my whole chest right up to my collarbones. "Your sophomore orbital spreadsheets shouldn't have to ride to Emerald Creek High inside a grocery sack inside your backpack."
+
+Sliding her chair back half a foot—close enough around the corner of our table that neither of us needed to reach for a single crutch—six-foot-one Gwen leaned straight over and wrapped both long arms fiercely around my neck and shoulders, burying her grin against my ear while I hugged her tight with both arms.
+
+"Best big brother in Tidewater," Gwen whispered against my collar before straightening up to cut Grandpa the biggest corner square of chocolate cake first. "Wait until you see the two-body resonance equations Mr. Callahan gave me after sixth period today—if a world ever orbited inside a binary-moon gravitational pocket, tides wouldn't even follow a twenty-four-hour clock."
+
+"Eat your roast-beef dinner cake first before you rewrite Kepler's third law," Grandpa chuckled fondly, passing ice-cold milk glasses around the oak table while I happily pulled Gwen's green quad pad closer to check her numbers after dessert.
+
+### Part 4: Eleven Days in Cardiac Care, Built-In Grab Bars, and Paying Our Own Way
+
+**Date:** 2001-02-04 at 09:30 America/New_York
+
+#### 9:30 AM — Coming Up the Ramp He Built for Us
+
+Frost sparkled silver along the sanded pine handrails of our covered one-in-twelve front-porch ramp as Ray Halstead's neighbor Danny eased his four-door sedan smoothly up our concrete driveway and clicked the transmission into park two feet shy of the bottom aluminum transition plate.
+
+Inside our warm front foyer, Gwen and I already had the thirty-six-inch front door latched open on its brass hold-back—me braced steady on my matte-silver single-tube Lofstrand forearm crutches with three wool blankets warmed fresh out of the dryer over the living-room sofa arm, and seventeen-year-old Gwen rolling down onto the level porch deck in her manual wheelchair to hold the storm door wide.
+
+When seventy-eight-year-old Grandpa Walter stepped slowly out of the front passenger door in his navy Navy-veteran pea coat—eight pounds lighter than he had been on New Year's Day, pale beneath his neat silver hair after eleven terrifying January days inside Chesapeake General's cardiac intensive care unit fighting winter pneumonia and acute congestive heart failure—my throat tightened hard enough to ache, even while every practical circuit in my head focused on keeping his path clear.
+
+"Take the incline slow, Mr. Lennox—zero hurry," Danny said gently, walking half a pace behind Grandpa's elbow just in case while Grandpa rested one gloved hand along the smooth waist-high wooden handrail he had bolted into four-by-four treated posts with his own socket wrench back when Gwen and I were kids.
+
+Step by unhurried step, Grandpa walked up that gentle one-in-twelve slope without having to climb a single steep concrete riser.
+
+"Funny how life works, isn't it?" Grandpa murmured, pausing just inside our warm front foyer to catch his breath with a faint, wry twinkle in his tired gray eyes as Gwen clicked the insulated front door shut against the February wind and wrapped her arms gently around his pea-coat waist. "Permitted that ramp and tore the tub threshold out of the downstairs bath fourteen years ago so you two kids wouldn't ever fight steps in your own house... and here the blasted contraption's saving an old machinist's wind."
+
+"Good engineering pays dividends forever, Grandpa," I said earnestly, helping slip his heavy pea coat off his shoulders onto a wooden hanger before guiding him six flat paces into the living room—where our widened thirty-six-inch downstairs doorways, lever handles, and curbless roll-in shower with commercial stainless-steel grab bars and a fold-down teak bench sat ready on the first floor so he wouldn't have to climb the stairs once until his cardiologist cleared his lungs in March.
+
+All eleven days Grandpa had lain behind plastic oxygen tubing and green telemetry monitors in cardiac ICU, Gwen and I hadn't missed a single afternoon or evening bedside visiting hour. Ray Halstead had rearranged my Blue Tech shifts onto mornings at a moment's notice without docking a single hour, and Gwen had carried her Honors Precalculus and Honors Chemistry textbooks straight into the quiet corner chair of Room Four-Twelve so Grandpa never woke up from a nap to an empty room. Hospital billing had still dealt our family a heavy blow—even with Medicare, eleven days of ICU ventilator backup, intravenous diuretics, and cardiology consults had forced Grandpa to sign a six-figure medical home-equity loan against our house before discharge—yet Grandpa Walter was home, breathing clean room air on oral furosemide and lisinopril, and alive under our own roof.
+
+***
+
+#### 3:20 PM — Seven-Day Pill Compartments and Five Thousand Dollars Ready
+
+Afternoon winter sunshine slanted pale gold across our oak kitchen table while Grandpa napped peacefully beneath his dark-green and navy-blue plaid wool blanket on the living-room sofa, his steady, unlabored breathing audible through the wide pass-through archway.
+
+At the kitchen table, I clicked shut the Sunday-afternoon lid on a jumbo blue seven-day plastic pill organizer I had picked up at the corner pharmacy—every morning, noon, and evening compartment cross-checked twice against the discharge nurse's printed dosage chart taped inside our pantry door—and slid my navy vinyl Tidewater Maritime Credit Union passbook open beside Gwen's yellow legal pad.
+
+Because I had listened to my own chest at this oak table back on Halloween nineteen-ninety-nine and never moved out of Grandpa's house, twenty-eight straight months of Blue Tech direct deposits sat untouched inside my Tidewater Maritime Credit Union passbook. Adding last Friday's direct deposit from Store Four-Twenty-One brought the stamped balance on line nineteen to five thousand three hundred and forty-two dollars.
+
+"Okay, check my column math," I whispered to Gwen across the oak grain, keeping my voice low so Grandpa wouldn't wake up. "Virginia Power winter budget billing is ninety-eight dollars, Chesapeake water and trash is forty-one, landline phone is twenty-nine, groceries run about seventy-five a week if I buy store-brand oats and roast chickens after my Thursday shifts, and Grandpa's four heart prescriptions after copay come to eighty-six dollars a month."
+
+Gwen ran her mechanical pencil swiftly down the right-hand margin, green-hazel eyes brightening with fierce, quiet relief as the monthly total landed cleanly beneath my regular twenty-eight-hour Blue Tech take-home pay—before even touching the five-thousand-dollar reserve sitting safe in savings.
+
+"Your biweekly Blue Tech checks cover utilities, groceries, and every single pharmacy copay with ninety dollars a month left over," Gwen breathed, looking up from the legal pad to meet my eyes. "Grandpa's Navy pension and Social Security can go straight toward keeping the medical loan current without him ever having to choose between heart pills and the electric bill."
+
+"Not one dime of household stress touches him," I nodded firmly, closing the vinyl passbook squarely atop the paid pharmacy receipt. "I already set an alarm on my wristwatch for eight-thirty AM and one-thirty PM every day to double-check his pill box and log his morning scale weight on the clipboard by the roll-in shower so we catch any fluid retention forty-eight hours early."
+
+Across the table, my seventeen-year-old sister reached over and squeezed my forearm above my gray crutch cuff with both hands, her eyes shining bright and steady after the scariest three weeks of our lives.
+
+"I don't know what Grandpa or I would've done this winter if you hadn't been right here at home, Nolan," Gwen whispered softly. "We make a pretty unbeatable crew, big brother."
+
+"Always have, Gwenny," I whispered back, checking the wall clock before rising quietly on my matte-silver crutches to put the kettle on for Grandpa's decaf tea.
+
+### Part 5: Promoted From Store Four-Twenty, Sorted RAM Cages, and the Quiet Corner Table
+
+**Date:** 2001-03-14 at 10:15 America/New_York
+
+#### 10:15 AM — Ascending Bus Speeds Inside the Locked Memory Cage
+
+"Whoever threw sixty-six-megahertz SDRAM sticks into the same peg bin as PC-one-hundred and PC-one-thirty-three modules deserves to spend Saturday untangling display mouse cords," a calm, matter-of-fact voice remarked from behind the open steel mesh door of the Computers and Software lockup cage.
+
+Rolling past Aisle Six in my manual wheelchair with a restock tote of gold-plated S-Video leads balanced across my thighs and both matte-silver single-tube Lofstrand forearm crutches stowed upright behind my backrest, I braked instinctively at the sound of somebody speaking pure, unvarnished hardware truth on a Wednesday morning.
+
+Kneeling on one tan khaki knee beside three plastic parts trays just inside the cage was the new Computers and Software Shift Supervisor Ray Halstead had mentioned at Monday morning huddle—promoted over to our Emerald Creek store from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach.
+
+She looked right around my own age—twenty-two or twenty-three—standing maybe five-foot-five when she rose smoothly to her sneakers to clip a printed bin label onto the wire shelf. Copper-auburn hair was pulled cleanly back into a practical ponytail with a blue ballpoint pen tucked securely behind her right ear; thin silver wire-rimmed glasses rested on a lightly freckled nose; and clipped to her khaki belt beside a chrome retractable override key-reel hung a compact black nylon pouch holding miniature precision jewelers' screwdrivers. Fastened neatly to the collar of her royal-blue Blue Tech polo gleamed a small brushed-silver Shift Supervisor pin.
+
+She glanced over as my front casters stopped cleanly outside the yellow floor line—never flicking her gaze nervously down at my wheelchair frame or talking louder the way strangers sometimes did—and held up two green circuit boards between thumb and forefinger.
+
+"Look at the notch spacing on the gold contact edge," she said plainly, as naturally as if we had already been mid-conversation for twenty minutes. "Same one-hundred-sixty-eight-pin DIMM footprint, completely different clock-cycle latency. If a hurried clerk grabs a sixty-six-megahertz stick out of a mixed bin for a customer running a hundred-megahertz front-side bus, either the motherboard downclocks the whole system by a third or it throws random parity panics all weekend."
+
+My whole face lit up before I could stop myself.
+
+"And then the customer brings the whole tower back to Customer Service convinced Quantum OS corrupted their hard drive when it was really a mismatched CAS-latency timing error," I chimed in happily. "Sorting left-to-right in ascending bus-speed order—sixty-six, one hundred, one-thirty-three, then RDRAM on the top shelf—cuts grab errors down to zero."
+
+Behind her thin silver wire-rimmed glasses, her perceptive blue-gray eyes brightened with unmistakable recognition—the exact quiet click of two brains discovering they ran on the same literal, specification-driven operating language in a building full of noisy retail guesswork.
+
+"Exactly—ascending bus speed left-to-right, capacity low-to-high front-to-back," she smiled, zero fake customer-service polish anywhere in it. "You're Nolan Lennox over in Home Theater, right? Ray told me if anybody in Store Four-Twenty-One actually knew impedance math from marketing fluff on coaxial packaging, it was you. I'm Mallory Walsh."
+
+"Nice to meet you, Supervisor Walsh," I said earnestly. "Welcome to Four-Twenty-One."
+
+"Mallory's plenty fine unless regional corporate's walking the racetrack," Mallory answered easily, sliding the last PC-one-thirty-three carton flush with the front lip of its shelf—the exact millimeter-flush way I aligned blister packs in Aisle Four—before locking the steel cage padlock with one crisp click.
+
+***
+
+#### 12:35 PM — Twelve Feet Clear of the Burnt-Popcorn Microwave
+
+Two hours later, when I rolled through the double swinging doors into the Store Four-Twenty-One employee breakroom with my brown paper lunch sack resting on my lap, two seasonal Appliances clerks were arguing at eighty decibels over NCAA tournament brackets beside the lockers while burnt buttered-popcorn smoke drifted out of the countertop microwave.
+
+Normally, noisy midday lunches meant parking awkwardly near the vending machines with my shoulders hunched until my thirty minutes ran out.
+
+Today, twelve feet clear of the vending bank in the quiet back corner of the room, Mallory Walsh was already seated at the small square gray Formica table—her blue pen still tucked behind her right ear while she read a spiral-bound motherboard chipset manual beside an insulated lunch tote. As soon as she heard the quiet hum of my rubber tires cross the linoleum, Mallory didn't call attention across the room or make a fuss; she simply reached out with one hand, slid the empty molded plastic chair cleanly out from the opposite side of the square table, and tucked it flush against the wall so my manual wheelchair had thirty-six inches of unobstructed roll-up clearance.
+
+"Quiet corner's forty decibels lower if you want the open side, Nolan," Mallory offered plainly, glancing up behind her silver frames.
+
+"Yes, please—thank you," I said honestly, rolling smoothly flush with the gray Formica and clicking both wheel locks tight while my temples unclenched on the spot.
+
+Unwrapping the wax paper around my peanut-butter sandwich across from her turkey-on-wheat, I braced slightly out of lifelong habit for the awkward small-talk questions neurotypical coworkers usually lobbed across break tables—weather complaints, celebrity gossip, or teasing jokes where the literal answer turned out to be wrong.
+
+Mallory didn't ask a single one.
+
+Instead, she tapped a block diagram on page fourteen of her manual showing Northbridge and Southbridge controller lanes, asked whether I had ever built a home machine from bare brass motherboard standoffs up, and listened with genuine, unhurried interest—never caring for half a second if my hazel eyes tracked slightly past her shoulder toward the corkboard schedule while I explained how I kept my seventeen-year-old sister Gwen's older gray laptop limping along for her high-school orbital astronomy spreadsheets and logged my grandpa's daily heart-recovery weights at home.
+
+"Wait—she's running multi-body orbital math on Version four-ten-nineteen-ninety-eight without losing data?" Mallory asked, genuine respect lifting her eyebrows behind her lenses. "That hybrid sixteen-bit kernel leaks GDI resources if you sneeze near a spreadsheet macro."
+
+"Floppy backups every night with the physical write-protect tab clicked open," I smiled proudly.
+
+"Smart," Mallory nodded warmly, taking a sip from her water bottle. "Clean hardware discipline beats luck ten times out of ten."
+
+When the five-minute warning chime sounded softly above the timeclock at twelve-fifty-five, thirty minutes had vanished faster than five. Out on the sales floor all afternoon, Mallory ran her department with crisp, impartial professionalism—signing register price-override slips, checking endcap planograms, and treating every associate on the schedule by the exact same rulebook. Yet rolling home down sunny Eden Way North at two-thirty with spring crocuses poking up beside Grandpa Walter's front-porch ramp, I couldn't wait to tell Gwen and Grandpa at supper that Blue Tech's brand-new supervisor spoke plain English just like me.
+
+### Part 6: Ring-Protected Memory, the Silver Supervisor Pin, and Easy Summer Lunches
 
 **Date:** 2001-05-15 at 12:30 America/New_York
 
 ![Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
 
-#### 12:30 PM — Promoted From Store Four-Twenty and Ring-Protected Memory
+#### 12:30 PM, Tuesday, May 15 — Ring-Protected Memory and the Silver Collar Pin
 
-In the quiet back corner of Store Four-Twenty-One's employee breakroom—twelve feet clear of the buzzing vending bank and countertop microwave—Mallory Walsh set her insulated lunch bag down across from my manual wheelchair and slid a gleaming silver *Quantum OS 2000 Professional* CD-ROM jewel case halfway across the gray Formica toward my elbow.
+In the back corner of the Emerald Creek Blue Tech employee breakroom—twelve feet clear of the humming soda machines where the spare molded chair already sat tucked neatly against the wall for my wheelchair—Mallory Walsh's chrome retractable override key-reel gave a soft clink as she pulled a gleaming silver retail CD-ROM jewel case from her canvas tote and slid it halfway across the gray Formica toward my peanut-butter sandwich: *Quantum OS 2000 Professional*.
 
-"Here's the clean thirty-two-bit NT kernel we talked about Friday for Gwen's orbital-math laptop, Nolan," Mallory said plainly, tapping the blue ballpoint pen tucked behind her right ear above her copper-auburn ponytail. "Strict ring-protected memory spaces—one leaky driver can't bring down the whole machine anymore."
+"Remember Friday when you mentioned Gwen's ninety-eight laptop threw another blue fatal-exception screen halfway through her twin-moon orbital plot?" Mallory asked plainly, tapping the blue ballpoint pen tucked behind her right ear before opening her sandwich container.
 
-"Zero mid-orbit blue screens," I grinned, locking both wheel brakes snug against the table edge with my two matte-silver single-tube Lofstrand forearm crutches stowed upright in the rear backrest pocket.
+"Right on floating-point rollover," I nodded happily, locking both wheel brakes snug against the table edge with my two matte-silver single-tube Lofstrand forearm crutches stowed upright inside the black canvas pocket behind my backrest as I angled the silver jewel case toward my eyes.
 
-Two months earlier, in March two thousand and one, corporate had promoted twenty-three-year-old Mallory Walsh over from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as Store Four-Twenty-One's new Computers and Software Shift Supervisor. Listening to those Sunday-afternoon second thoughts back in October nineteen-ninety-nine had kept our Emerald Creek home steady right when seventy-eight-year-old Grandpa Walter needed every ounce of our strength: when winter pneumonia landed Grandpa in cardiac intensive care for eleven days in January with congestive heart failure—leaving a six-figure home-equity medical loan on our two-story house—nearly two solid years of untouched retail paychecks in my credit-union savings paid every pharmacy copay, electric bill, and grocery run without stress while our adapted downstairs roll-in shower cared for Grandpa every morning.
+"Back at Store Four-Twenty on Independence, half our service-desk returns were customers convinced their hard drives were dying when it was really Version four-ten-nineteen-ninety-eight's hybrid sixteen-bit kernel letting one leaky driver scribble straight across system memory," Mallory explained, her blue-gray eyes lighting up behind her thin wire-rimmed glasses with pure craft pride. "Two-Thousand Professional runs on the clean thirty-two-bit NT kernel—strict ring-protected memory spaces, hardware abstraction layer, zero random crashes. Keep an eye on the employee-accommodation binder before winter; Gwen's junior-year math deserves an operating system that stays upright."
 
-From her very first March week unlocking the motherboard RAM cage at Store Four-Twenty-One, Mallory and I had clicked into an effortless daily breakroom friendship. Behind her thin silver wire-rimmed glasses and freckled nose, Mallory spoke my exact literal language—trading joyful thirty-minute lunch deep dives on memory bus speeds, NTFS file tables, and CVTA transfer schedules while keeping that quiet corner spot clear for my wheelchair every shift.
+Two full months of sharing that quiet corner Formica table four and five days a week had turned thirty-minute lunch breaks into my favorite half-hour outside our house on Eden Way North. Back home, Grandpa Walter's cardiologist had just cleared him to potter out in his sunlit tomato beds and drive daytime neighborhood errands again while Gwen aced her sophomore Honors finals and our savings account stayed rock-steady; here at Store Four-Twenty-One, talking NTFS journaling tables, IRQ assignments, and CVTA bus headways with Mallory felt as effortless as breathing.
+
+When the breakroom wall clock clicked to twelve-forty-eight—twelve minutes ahead of my one-o'clock Home Theater punch-in—I set my sandwich crust neatly on its wax paper and decided there was zero reason to keep an honest question bottled up inside my chest.
+
+"Mallory, can I ask you a plain question with zero subtext?" I asked earnestly.
+
+"Always my favorite kind, Nolan," Mallory smiled, setting her water bottle down.
+
+"You're the easiest, smartest person my own age I've ever talked to," I said honestly, feeling a warm flush climb my neck while keeping my voice steady. "Do you ever go on Friday dinner dates off the clock—like, would you maybe want to grab supper sometime?"
+
+Mallory didn't flinch, laugh, or play a single guessing game. Faint, unmistakable pink dusted the freckles across the bridge of her nose while genuine warmth softened her blue-gray eyes behind her silver frames; then she reached up with two fingers, tapped the small silver *Shift Supervisor* pin fastened to her royal-blue Store Four-Twenty-One collar right above her retractable override key-reel, and spoke in crystal-clear English.
+
+"Thank you for asking me plainly, Nolan—and I want to give you an equally plain answer so you never think you misread anything," Mallory said gently. "As long as we both work under Store Four-Twenty-One's roof and my override key-reel signs off on floor registers and department schedules, I have a strict ethical rule: I never date anyone in the store, so personal feelings can never touch a single business decision."
+
+She nudged the *Quantum OS 2000 Professional* jewel case half an inch closer to my knuckles with a warm, steady smile that left zero sting anywhere in the room.
+
+"At the same time," Mallory added clearly, "this quiet corner table stays reserved for you every single lunch shift we work. Deal?"
+
+To my rule-loving twenty-three-year-old mind, an honest ethical boundary stated in plain English was worth ten times its weight in gold. Every bit of nervous tension vanished clean out of my shoulders.
+
+"Deal," I grinned back, unlocking my wheel brakes right as five-minute warning chimed softly by the lockers. "See you at lunch punch Thursday, Supervisor Walsh."
 
 ***
 
-#### 12:48 PM — Asking Plainly Over Sandwiches and the Silver Supervisor Pin
+#### 1:15 PM, Thursday, August 16 — Cold Lemonade, Back-to-School Pallets, and Zero Static
 
-Twelve minutes before my one-o'clock Home Theater punch-in, setting my sandwich wrapper neat beside my water cup, I met Mallory's perceptive blue-gray eyes across the Formica and asked a plain question with zero subtext attached.
+Outside in the shimmering August Chesapeake heat, back-to-school minivans packed the Marketcenter asphalt three rows deep for dorm televisions, surge strips, and parallel-port inkjets—yet back at our quiet corner Formica table inside the air-conditioned Store Four-Twenty-One breakroom, three whole months past my May question hadn't put half an ounce of awkwardness between Mallory Walsh and me.
 
-"Mallory, since talking with you is my favorite half-hour of the workday," I asked earnestly, feeling warm pink climb my neck, "would you ever want to grab Friday dinner off the clock sometime?"
+That was the beauty of two people who actually meant every literal word they said.
 
-Faint pink warmed the freckles across Mallory's nose behind her silver wire-rimmed lenses, and her smile stayed genuinely kind as she tapped the small silver *Shift Supervisor* pin on her royal-blue Store Four-Twenty-One collar right above her retractable override key-reel.
+Out under the bright metal-halide lamps of the sales floor all morning, Mallory had been one hundred percent Shift Supervisor Walsh—clipping her override key into Register Two when a college freshman's student bundle rang up five dollars high, checking my cable-aisle overstock tags by the exact same checklist she used on everybody else, and keeping every department boundary clean as machined steel. Then, the exact second both of our laminated badges slid through the gray wall timeclock for thirty-minute lunch punch, the spare plastic chair slid smoothly out from our back-corner table and she was simply my favorite friend in the store.
 
-"Thank you for asking me plainly, Nolan—and here's my exact rule in clean English so you never have to guess," Mallory said gently. "While we both work under Store Four-Twenty-One's roof and my key-reel signs off on department schedules and register overrides, I never date anyone in the store so personal feelings can never touch a business decision. And right beside that rule, this quiet corner chair stays yours every single shift we work."
+"Brought two cans of cold pink lemonade in my ice pack since the vending machine ate Danny's quarters before ten," Mallory said easily, setting a frosted aluminum can onto a folded paper napkin beside my elbow before unclipping the blue ballpoint pen from behind her right ear to sketch a quick diagram on her pocket spiral pad. "How'd Gwen's rising-junior schedule shake out at Emerald Creek High?"
 
-In my literal rulebook, an honest ethical guardrail stated warmly in plain English was ten times better than any guessing game.
+"Got every single block she wanted—AP Physics first period, AP Calculus BC before lunch, and zero room changes across the gravel courtyard," I grinned, popping the cold lemonade tab with a crisp hiss. "Grandpa drove us over Tuesday morning to check the elevator keycard reader before September fourth, and his lungs sounded completely clear at his six-month cardiology checkup Monday."
 
-"Deal," I smiled easily, unlocking my wheelchair brakes as five-minute warning chimed beside the lockers. "See you Thursday at lunch punch, Mallory."
+"Tell Gwen if her physics class needs extra BNC oscilloscope T-adapters, we've got four discontinued clearance packs sitting in Aisle Five for ninety-nine cents," Mallory smiled behind her silver glasses, blue-gray eyes warm and unhurried across the Formica. "And remind me next month when the fall employee-software binder comes down from corporate—I'm flagging that *Quantum OS 2000 Professional* copy with your name on top so you can upgrade her hard drive before winter."
+
+"Count on it," I smiled back, taking a cold sip of lemonade while the breakroom fan hummed peacefully overhead.
+
+Rolling back out toward Aisle Four five minutes later with twenty-two months of unbroken peace at home behind me, Grandpa Walter healthy on our sunny porch, Gwen ready for senior year, and a friend across the breakroom table whose plain honesty never wobbled a millimeter, twenty-three years old felt just right.
 
 ***
 
@@ -769,9 +1489,9 @@ Without meaning to be rude for half a second, my pattern-matching mind laid our 
 
 Back behind Emerald Creek Mall off Eden Way North sat Grandpa Walter's nearly three-thousand-square-foot, central-air-conditioned two-story house—where, the very summer seventy-seven-year-old Grandpa gained custody of Gwen and me in the eighties, he had pulled an official Chesapeake building permit, torn out the three wooden front porch stairs facing our concrete driveway, and sacrificed the right half of our covered porch to build a rock-solid, zero-flex wooden one-in-twelve wheelchair ramp under the roof on poured concrete piers. Inside Bay One of our two-car garage sat a second dry wooden ramp leading straight through widened thirty-six-inch lever-handle doorways to our kitchen pull-out drawers, our downstairs family-room sofa bed, and a curbless roll-in tile shower lined with stainless-steel grab bars. Getting to my shifts at Store Four-Twenty-One took an eight-minute roll down four flat neighborhood blocks, Gwen sat right across the hall every evening, and Grandpa refused to take a dime of rent so I could save my paychecks.
 
-Out here off Route 13 sat a rusted, landlord-patched twelve-by-forty-six-foot single-wide trailer with zero air-conditioning, faint ghosts of a previous tenant's cigarette smoke in the thin paneling, four steep wooden front steps that Mr. Pruitt promised to bypass by knocking together whatever leftover scrap plywood he had stacked behind the maintenance shed, and ninety minutes of two-bus Military Highway cutback transfers each way just to reach a four-hour shift at Blue Tech.
+Out here near Robert Hall sat a rusted, landlord-patched twelve-by-forty-six-foot single-wide trailer with zero air-conditioning, faint ghosts of a previous tenant's cigarette smoke in the thin paneling, four steep wooden front steps that Mr. Pruitt promised to bypass by knocking together whatever leftover scrap plywood he had stacked behind the maintenance shed, and ninety minutes of two-bus Military Highway cutback transfers each way just to reach a four-hour shift at Blue Tech.
 
-Worse still, flipping my folded CVTA Route 15 pocket schedule onto its back page put the Sunday problem in black ink right under my thumb: under the *SUNDAY* heading, every single row in Timepoint Column Eleven for *Emerald Creek Mall* sat completely blank. Northbound Sunday buses out of *Robert Hall Boulevard* didn't even start running until twelve-twenty in the afternoon, and every one of them stayed out on eight-lane Military Highway nearly two miles north of our neighborhood—meaning if I moved out here full-time, I couldn't even catch a Sunday morning bus home to check sixteen-year-old Gwen's homework unless seventy-seven-year-old Grandpa Walter drove all the way down Route 13 and back twice every Sunday.
+Worse still, flipping my folded CVTA Route 15 pocket schedule onto its back page put the Sunday problem in black ink right under my thumb: under the *SUNDAY* heading, every single row in Timepoint Column Eleven for *Emerald Creek Mall* sat completely blank. Northbound Sunday buses out of *Robert Hall Boulevard* didn't even start running until twelve-twenty in the afternoon, and every one of them stayed out on eight-lane Military Highway nearly two miles north of our neighborhood—meaning if I moved out here full-time, I couldn't even catch a Sunday morning bus home to check sixteen-year-old Gwen's homework unless seventy-seven-year-old Grandpa Walter drove all the way out near Robert Hall and back twice every Sunday.
 
 "Tammy," I murmured slowly, resting one finger on that blank Sunday schedule column while looking up into her big, expectant doe-brown eyes, "moving out here means ninety minutes on two buses every workday, Mr. Pruitt doesn't use blueprints for ramps, and Route 15 doesn't run a single bus to Emerald Creek Mall all day Sunday."
 
@@ -834,43 +1554,287 @@ Then, clearer than any coaxial signal I had ever tested in Aisle Four, one plain
 
 Lifting my folded manual wheelchair out onto the top wooden landing myself, setting it cleanly onto the gravel beside the four steep steps, and rolling up to the lit corner payphone along Robert Hall Boulevard ten minutes later felt like stepping out of a smoke-filled room into crisp November pine air.
 
-Fifteen minutes after my quarter clinked down the payphone slot, Grandpa Walter's clean silver-tan four-door sedan turned smoothly off Route 13 with sixteen-year-old Gwen riding shotgun. Hearing that Tammy had screamed at me for refusing to trade our adapted house and Sunday homework routine for an un-cooled twelve-foot trailer, Grandpa set his jaw in quiet Navy relief as he lifted my folded wheelchair into the trunk, while Gwen twisted clear around over the front bench seatback to wrap both arms fiercely and proudly around my shoulders.
+Fifteen minutes after my quarter clinked down the payphone slot, Grandpa Walter's clean silver-tan four-door sedan turned smoothly onto Robert Hall Boulevard with sixteen-year-old Gwen riding shotgun. Hearing that Tammy had screamed at me for refusing to trade our adapted house and Sunday homework routine for an un-cooled twelve-foot trailer, Grandpa set his jaw in quiet Navy relief as he lifted my folded wheelchair into the trunk, while Gwen twisted clear around over the front bench seatback to wrap both arms fiercely and proudly around my shoulders.
 
 "Proud of you, big brother," Gwen beamed as Grandpa merged north onto Military Highway toward Emerald Creek. "Your name never touched Mr. Pruitt's carbon paper, and your room upstairs is waiting right where you left it."
 
-### Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin
+### Part 2: Millennium Surge Strips, Write-Protected Floppies, and Midnight Around Our Oak Table
+
+**Date:** 1999-12-31 at 16:45 America/New_York
+
+#### 4:45 PM — Six-Outlet Surge Strips and Four Flat Blocks Through December Dusk
+
+"Level with me, young man—if I leave my tower plugged into the wall socket past eleven-fifty-nine tonight, is the electric company gonna fry my tax files when the calendar hits double zero?"
+
+Holding three beige six-outlet surge protectors and a shrink-wrapped Millennium Bug diagnostic floppy carton against his winter parka at Register Three, the retired shipyard pipefitter stared down at me like I was guarding launch codes at Norfolk Naval Base instead of ringing up fourteen-dollar power strips at the Emerald Creek Blue Tech.
+
+"No, sir—the Virginia power grid runs on analog sixty-hertz electromechanical relays that have no idea what year the calendar says," I answered plainly from my manual wheelchair, scanning only the single surge strip he actually needed and setting the two extra boxes politely aside by my impulse rack so he wouldn't waste twenty-eight dollars on panic. "And thirty-two-bit Quantum OS 98 already counts dates cleanly past the year twenty-thirty-eight. All you need to do tonight is save your tax folder onto one three-and-a-half-inch floppy disk for peace of mind, click Start and Shut Down before midnight, and turn the power strip off until tomorrow morning's coffee. You don't even need this nineteen-dollar diagnostic box unless your machine was built before nineteen-ninety-five."
+
+For two blinks the man stared at the nineteen dollars I had just talked him out of spending—then let out a booming laugh that carried halfway to Customer Service.
+
+"Well, I'll be," he grinned, counting out crisp tens from his billfold. "My brother-in-law over in Kempsville swore the toaster was gonna take off like a helicopter. Appreciate an honest answer, Nolan. Happy New Year, son."
+
+"Happy New Year, sir."
+
+Ten feet down the front racetrack behind the service podium, fifty-year-old floor manager Ray Halstead caught my eye while initialing a restock clipboard and gave me a warm, approving nod. All five hours of my Friday shift, panicked Tidewater shoppers had stripped the battery endcaps bare—hauling bricks of D-cells, hand-cranked weather radios, and surge strips up to the lanes—and having a calm, literal-minded clerk at Register Three who could recite real motherboard CMOS clock behavior without breaking a sweat had kept our checkout line moving smoother than grease on steel bearings.
+
+Right at five o'clock, my evening relief cashier stepped up to take over the drawer. Unclipping my laminated name badge and tucking it neatly into my flannel overshirt pocket under my navy windbreaker, I checked that both matte-silver single-tube Lofstrand forearm crutches sat snug inside the canvas holder tubes behind my backrest and rolled out through the automatic sliding glass entrance doors into crisp thirty-nine-degree Chesapeake twilight.
+
+Pale rose winter sunset lingered behind bare maple branches along Eden Way North as I pushed the four flat, familiar blocks home. Cold air smelled faintly of woodsmoke from neighborhood chimneys and damp pine needles along the sidewalk seams, every stroke on my steel push-rims warming my shoulders under my windbreaker until Grandpa Walter's two-story brick-and-siding house came into view—amber porch lamp glowing steady above our covered gray wooden one-in-twelve driveway ramp and warm golden kitchen light shining behind the frosted glass panes.
+
+Rolling smoothly up the zero-flex wooden incline and clicking my wheel brakes beside the front hallway coat closet, I caught the rich, unmistakable aroma of simmering beef pot roast, rosemary potatoes, and cinnamon apples before I even got my windbreaker hung on its peg.
+
+***
+
+#### 11:35 PM — Sliding the Write-Protect Tab Open and Three Mugs at Midnight
+
+"Okay, Chief Engineer, inspect away," Gwen announced proudly, sliding her gray portable computer twenty degrees across our scrubbed oak kitchen table toward my elbow so the passive-matrix screen angled straight toward my eyes. "Saved to the C-drive, copied to a brand-new formatted floppy in the A-drive, and zero sectors flagged bad."
+
+Propping my two matte-silver forearm crutches neatly beside Gwen's tall matte-charcoal pair against the oak table apron, I leaned forward in my chair under the warm brass kitchen pendant lamp to verify the directory readout myself.
+
+Ever since that crisp November evening when refusing to trade our adapted house for an un-cooled single-wide out near Robert Hall cracked Tammy's polite mask wide open two days before lease signing, nothing had shaken the calm rails of our home. Sitting right here in flannel pajama bottoms with dry wool socks warming my ankles while Grandpa Walter stirred three heavy stoneware mugs of stovetop cocoa on the gas range felt ten times better than any noisy party on television.
+
+On Gwen's screen, forty-two kilobytes of orbital-period tables and freshman Honors geometry proofs sat dated December thirty-first, nineteen-ninety-nine at eleven-twenty-eight PM. Pressing the rectangular gray eject button beside the floppy slot, I lifted the black plastic three-and-a-half-inch disk into the palm of my hand, turned it over, and clicked the tiny square write-protect tab cleanly open with my thumbnail until daylight showed through the corner hole.
+
+"Now nothing can overwrite it even if your BIOS thinks tomorrow is January first, nineteen hundred," I said with deep satisfaction, slipping the disk into the clear vinyl pocket at the front of Gwen's blue three-ring astronomy binder. "Go ahead and take it all the way down."
+
+Gwen clicked Start, clicked Shut Down, and folded both long arms across her burgundy fleece sweatshirt with an affectionate grin while the hard drive spun down and the amber text appeared on black glass declaring it was safe to turn off the computer. Depressing the physical power button until it latched out, my sixteen-year-old sister leaned sideways from her oak chair, flipped the red illuminated rocker switch on the floor surge strip dark, and pulled the three-prong plug clean out of the baseboard receptacle for good measure.
+
+"Happy?" Gwen teased warmly, nudging my forearm with her elbow.
+
+"Very," I grinned. "Unverified backups aren't backups, and substation capacitor banks sometimes twitch when half a city flips porch lights on at midnight just to test the grid."
+
+"Speaking of testing the grid," Grandpa Walter chuckled, carrying two steaming cocoa mugs topped with melting white marshmallows over to our placemats before fetching his own mug and settling into his captain's chair at the head of the oak table, "the two of you reckon those three milk jugs of tap water I filled on the counter are gonna turn back into plain Chesapeake water at twelve-oh-one, or do I have to make coffee out of them?"
+
+Gwen burst out laughing, wrapping both hands around her hot ceramic mug while across the pass-through counter our small thirteen-inch kitchen television murmured softly with bundled-up crowds packed shoulder to shoulder under neon billboards up in Manhattan.
+
+Nobody in our kitchen raised their voice. Nobody rushed, dropped hints that meant the opposite of plain English, or made anybody apologize for the soft tap of metal crutches resting against oak legs. For twenty peaceful minutes we blew steam off rich stovetop cocoa, debated whether Gwen's spring semester biology teacher was going to let her build a binary-star tidal model for science fair, and listened to the wind chime outside the back porch tap three gentle notes against the frost.
+
+At eleven-fifty-nine, Grandpa lifted his chin toward the pass-through counter as the glowing white digits ticked down the final ten seconds of nineteen-ninety-nine.
+
+"Three... two... one," Gwen counted softly beside me.
+
+White confetti snowed across the thirteen-inch glass. Above our oak table, the warm sixty-watt brass pendant bulb didn't even blink. Down in the basement, Grandpa's gas furnace hummed right along without missing a beat, and out past our frosted kitchen windowpane, every amber sodium streetlamp along Eden Way North shone steady and unbroken into the year two thousand.
+
+"How about that," Grandpa smiled, clinking the rim of his stoneware mug gently against mine and then Gwen's. "Made it clear into a brand-new century with the roof still on. Happy New Year, kids."
+
+"Happy New Year, Grandpa. Happy New Year, Nolan," Gwen beamed, leaning sideways across the corner of the table without needing crutches at all to wrap both long arms warmly around my shoulders and rest her cheek against my temple.
+
+Hugging my little sister right back in the cinnamon-and-cocoa warmth of our quiet kitchen—every backup verified, every paystub safe in the credit union, and my two favorite people in the world sitting within arm's reach—I figured the twenty-first century was off to the cleanest start a guy could ask for.
+
+### Part 3: Labeled Socket Drawers, One-Year Merit Pins, and Gwen's Seventeenth Birthday
+
+**Date:** 2000-10-19 at 16:15 America/New_York
+
+#### 4:15 PM — Metric Box Wrenches and a Fifty-Cent Merit Raise
+
+"Hand me that nine-sixteenths deep socket off the blue rag, son—let's see if this stubborn mower carburetor bolt remembers who bought it."
+
+Locked securely in my manual wheelchair beside Grandpa Walter's steel rolling tool chest inside our sunlit two-car garage while golden mid-October maple leaves drifted across the concrete driveway outside the raised overhead door, I picked the polished chrome nine-sixteenths socket straight off the terrycloth towel without even needing to squint at the stamped numbers on its collar and passed it handle-first into Grandpa's weathered palm.
+
+"Right on the money," Grandpa grunted happily, leaning beneath the raised hood of his riding lawn tractor until the rusted hex bolt broke free with a clean metallic squeak. Straightening his shoulders in his faded chambray work shirt—still broad-chested and steady on his boots at seventy-eight, even if he took an extra breath climbing down off a step-stool—Grandpa wiped his knuckles on a shop rag and eyed the fresh white adhesive label tape running across all eight red steel drawers of his mechanic's chest. "Between your label maker and my eyesight, Nolan, we might actually find a Phillips screwdriver in under ten seconds this winter."
+
+"Sorted quarter-inch drive on top, three-eighths in drawer two, half-inch breaker bars on the bottom, metric on the left, standard SAE on the right," I grinned, testing the ball-bearing slide on drawer two with one finger so it clicked home flush.
+
+Seeing Tammy's temper flash across that tiny Formica dinette almost eleven months ago—before my signature ever touched a trailer lease—had kept every single weekend and paycheck right where it belonged: under our quiet roof on Eden Way North. Twelve quiet months of rolling four blocks back and forth to Store Four-Twenty-One had stacked small, solid victories one on top of the next like neatly mortared bricks. That very Tuesday afternoon inside the manager's office behind Customer Service, Ray Halstead had slid my annual employee evaluation across his blotter—zero tardies, zero register variances over twelve cents, highest cable-and-adapter attachment accuracy on the Home Theater team—clipped a small bronze One-Year Service bar onto my laminated badge lanyard, and put me down for a fifty-cent-an-hour merit raise plus steady twenty-eight-hour weekday schedules right through the holiday rush.
+
+Even better, because I wasn't burning ninety minutes a day on two-bus highway transfers or handing half my check to any landlord across town, my Tidewater Maritime Credit Union savings passbook upstairs in my oak dresser drawer had quietly crossed four thousand six hundred dollars—real grown-up cushion earned four and five hours at a time.
+
+Out on our concrete driveway apron, hydraulic air brakes hissed softly at the curb. Looking out past the garage frame, Grandpa and I both smiled as Gwen's accessible yellow Chesapeake public-school lift bus eased clear of the maple trees and a tall teenager in a dark-green hoodie rolled briskly up the concrete drive in her manual wheelchair with a thick canvas bookbag slung behind her backrest.
+
+"Hide the bakery box behind the breadbox!" Grandpa whispered in mock alarm, setting his wrench down fast.
+
+"Already tucked behind the roasting pan on the back counter when I rolled home at two," I reported proudly, unlocking my wheel brakes so I could roll up our dry interior garage ramp ahead of the birthday girl.
+
+***
+
+#### 7:10 PM — Seventeen Candles and Padded Cordura Corners
+
+Seventeen slender wax candles—eight blue, nine white, spaced half an inch apart around the frosted chocolate border because I had measured the circumference with a clean paper ruler before supper—burned bright golden-orange in the center of our kitchen table while Grandpa Walter clicked the overhead brass dimmer partway down.
+
+Across the oak grain, Gwen sat tall in her chair with her matte-charcoal Lofstrand forearm crutches propped beside my silver pair against the wainscoting, green-hazel eyes shining bright beneath soft waves of brown hair as Grandpa's baritone and my earnest, slightly flat tenor finished the last line of *Happy Birthday*.
+
+"Make it a good one, kiddo," Grandpa smiled, folding both hands atop his plaid flannel shirtfront.
+
+Closing her eyes for three quiet beats—never rushing a wish even with melted wax threatening candle number twelve—my newly seventeen-year-old sister drew one deep breath and blew all seventeen flames out cleanly in a single gust, sending thin ribbons of sweet vanilla smoke curling toward the ceiling.
+
+"Alright, forks down for thirty seconds before frosting happens," I said, reaching down beside my oak chair leg to lift a flat rectangular parcel wrapped in neat hospital-cornered navy kraft paper and sliding it across the table beside Gwen's plate. "From my Blue Tech merit-raise check—employee discount applied."
+
+Gwen's eyebrows lifted in genuine delight as she slid one fingernail cleanly beneath my Scotch-tape seam instead of ripping the paper. Inside lay a charcoal ballistic-nylon padded laptop carrying case with reinforced foam corners, a detachable shoulder strap engineered so the D-rings clipped straight behind her manual wheelchair's backrest uprights without tangling in her push-rims, and three fresh pads of heavyweight pale-green engineering quad paper tucked inside the zippered front pocket.
+
+For two full seconds Gwen just ran both palms over the thick padded ballistic nylon, blinking rapidly as a huge, shining smile broke across her face.
+
+"Nolan—this is the weatherproof Vanguard sleeve from the locked glass case in Aisle Nine!" Gwen gasped, looking straight up across the candles at me. "I looked at the tag on this in August—it keeps rain off the floppy drive when the school bus lift queues in storms!"
+
+"Thirty percent off for store associates once you hit one year on payroll," I beamed, warm pride filling my whole chest right up to my collarbones. "Your sophomore orbital spreadsheets shouldn't have to ride to Emerald Creek High inside a grocery sack inside your backpack."
+
+Sliding her chair back half a foot—close enough around the corner of our table that neither of us needed to reach for a single crutch—six-foot-one Gwen leaned straight over and wrapped both long arms fiercely around my neck and shoulders, burying her grin against my ear while I hugged her tight with both arms.
+
+"Best big brother in Tidewater," Gwen whispered against my collar before straightening up to cut Grandpa the biggest corner square of chocolate cake first. "Wait until you see the two-body resonance equations Mr. Callahan gave me after sixth period today—if a world ever orbited inside a binary-moon gravitational pocket, tides wouldn't even follow a twenty-four-hour clock."
+
+"Eat your roast-beef dinner cake first before you rewrite Kepler's third law," Grandpa chuckled fondly, passing ice-cold milk glasses around the oak table while I happily pulled Gwen's green quad pad closer to check her numbers after dessert.
+
+### Part 4: Eleven Days in Cardiac Care, Built-In Grab Bars, and Paying Our Own Way
+
+**Date:** 2001-02-04 at 09:30 America/New_York
+
+#### 9:30 AM — Coming Up the Ramp He Built for Us
+
+Frost sparkled silver along the sanded pine handrails of our covered one-in-twelve front-porch ramp as Ray Halstead's neighbor Danny eased his four-door sedan smoothly up our concrete driveway and clicked the transmission into park two feet shy of the bottom aluminum transition plate.
+
+Inside our warm front foyer, Gwen and I already had the thirty-six-inch front door latched open on its brass hold-back—me braced steady on my matte-silver single-tube Lofstrand forearm crutches with three wool blankets warmed fresh out of the dryer over the living-room sofa arm, and seventeen-year-old Gwen rolling down onto the level porch deck in her manual wheelchair to hold the storm door wide.
+
+When seventy-eight-year-old Grandpa Walter stepped slowly out of the front passenger door in his navy Navy-veteran pea coat—eight pounds lighter than he had been on New Year's Day, pale beneath his neat silver hair after eleven terrifying January days inside Chesapeake General's cardiac intensive care unit fighting winter pneumonia and acute congestive heart failure—my throat tightened hard enough to ache, even while every practical circuit in my head focused on keeping his path clear.
+
+"Take the incline slow, Mr. Lennox—zero hurry," Danny said gently, walking half a pace behind Grandpa's elbow just in case while Grandpa rested one gloved hand along the smooth waist-high wooden handrail he had bolted into four-by-four treated posts with his own socket wrench back when Gwen and I were kids.
+
+Step by unhurried step, Grandpa walked up that gentle one-in-twelve slope without having to climb a single steep concrete riser.
+
+"Funny how life works, isn't it?" Grandpa murmured, pausing just inside our warm front foyer to catch his breath with a faint, wry twinkle in his tired gray eyes as Gwen clicked the insulated front door shut against the February wind and wrapped her arms gently around his pea-coat waist. "Permitted that ramp and tore the tub threshold out of the downstairs bath fourteen years ago so you two kids wouldn't ever fight steps in your own house... and here the blasted contraption's saving an old machinist's wind."
+
+"Good engineering pays dividends forever, Grandpa," I said earnestly, helping slip his heavy pea coat off his shoulders onto a wooden hanger before guiding him six flat paces into the living room—where our widened thirty-six-inch downstairs doorways, lever handles, and curbless roll-in shower with commercial stainless-steel grab bars and a fold-down teak bench sat ready on the first floor so he wouldn't have to climb the stairs once until his cardiologist cleared his lungs in March.
+
+All eleven days Grandpa had lain behind plastic oxygen tubing and green telemetry monitors in cardiac ICU, Gwen and I hadn't missed a single afternoon or evening bedside visiting hour. Ray Halstead had rearranged my Blue Tech shifts onto mornings at a moment's notice without docking a single hour, and Gwen had carried her Honors Precalculus and Honors Chemistry textbooks straight into the quiet corner chair of Room Four-Twelve so Grandpa never woke up from a nap to an empty room. Hospital billing had still dealt our family a heavy blow—even with Medicare, eleven days of ICU ventilator backup, intravenous diuretics, and cardiology consults had forced Grandpa to sign a six-figure medical home-equity loan against our house before discharge—yet Grandpa Walter was home, breathing clean room air on oral furosemide and lisinopril, and alive under our own roof.
+
+***
+
+#### 3:20 PM — Seven-Day Pill Compartments and Five Thousand Dollars Ready
+
+Afternoon winter sunshine slanted pale gold across our oak kitchen table while Grandpa napped peacefully beneath his dark-green and navy-blue plaid wool blanket on the living-room sofa, his steady, unlabored breathing audible through the wide pass-through archway.
+
+At the kitchen table, I clicked shut the Sunday-afternoon lid on a jumbo blue seven-day plastic pill organizer I had picked up at the corner pharmacy—every morning, noon, and evening compartment cross-checked twice against the discharge nurse's printed dosage chart taped inside our pantry door—and slid my navy vinyl Tidewater Maritime Credit Union passbook open beside Gwen's yellow legal pad.
+
+Because I had refused that lopsided trailer lease out near Robert Hall back in November nineteen-ninety-nine, twenty-eight straight months of Blue Tech direct deposits sat untouched inside my Tidewater Maritime Credit Union passbook. Adding last Friday's direct deposit from Store Four-Twenty-One brought the stamped balance on line nineteen to five thousand three hundred and forty-two dollars.
+
+"Okay, check my column math," I whispered to Gwen across the oak grain, keeping my voice low so Grandpa wouldn't wake up. "Virginia Power winter budget billing is ninety-eight dollars, Chesapeake water and trash is forty-one, landline phone is twenty-nine, groceries run about seventy-five a week if I buy store-brand oats and roast chickens after my Thursday shifts, and Grandpa's four heart prescriptions after copay come to eighty-six dollars a month."
+
+Gwen ran her mechanical pencil swiftly down the right-hand margin, green-hazel eyes brightening with fierce, quiet relief as the monthly total landed cleanly beneath my regular twenty-eight-hour Blue Tech take-home pay—before even touching the five-thousand-dollar reserve sitting safe in savings.
+
+"Your biweekly Blue Tech checks cover utilities, groceries, and every single pharmacy copay with ninety dollars a month left over," Gwen breathed, looking up from the legal pad to meet my eyes. "Grandpa's Navy pension and Social Security can go straight toward keeping the medical loan current without him ever having to choose between heart pills and the electric bill."
+
+"Not one dime of household stress touches him," I nodded firmly, closing the vinyl passbook squarely atop the paid pharmacy receipt. "I already set an alarm on my wristwatch for eight-thirty AM and one-thirty PM every day to double-check his pill box and log his morning scale weight on the clipboard by the roll-in shower so we catch any fluid retention forty-eight hours early."
+
+Across the table, my seventeen-year-old sister reached over and squeezed my forearm above my gray crutch cuff with both hands, her eyes shining bright and steady after the scariest three weeks of our lives.
+
+"I don't know what Grandpa or I would've done this winter if you hadn't been right here at home, Nolan," Gwen whispered softly. "We make a pretty unbeatable crew, big brother."
+
+"Always have, Gwenny," I whispered back, checking the wall clock before rising quietly on my matte-silver crutches to put the kettle on for Grandpa's decaf tea.
+
+### Part 5: Promoted From Store Four-Twenty, Sorted RAM Cages, and the Quiet Corner Table
+
+**Date:** 2001-03-14 at 10:15 America/New_York
+
+#### 10:15 AM — Ascending Bus Speeds Inside the Locked Memory Cage
+
+"Whoever threw sixty-six-megahertz SDRAM sticks into the same peg bin as PC-one-hundred and PC-one-thirty-three modules deserves to spend Saturday untangling display mouse cords," a calm, matter-of-fact voice remarked from behind the open steel mesh door of the Computers and Software lockup cage.
+
+Rolling past Aisle Six in my manual wheelchair with a restock tote of gold-plated S-Video leads balanced across my thighs and both matte-silver single-tube Lofstrand forearm crutches stowed upright behind my backrest, I braked instinctively at the sound of somebody speaking pure, unvarnished hardware truth on a Wednesday morning.
+
+Kneeling on one tan khaki knee beside three plastic parts trays just inside the cage was the new Computers and Software Shift Supervisor Ray Halstead had mentioned at Monday morning huddle—promoted over to our Emerald Creek store from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach.
+
+She looked right around my own age—twenty-two or twenty-three—standing maybe five-foot-five when she rose smoothly to her sneakers to clip a printed bin label onto the wire shelf. Copper-auburn hair was pulled cleanly back into a practical ponytail with a blue ballpoint pen tucked securely behind her right ear; thin silver wire-rimmed glasses rested on a lightly freckled nose; and clipped to her khaki belt beside a chrome retractable override key-reel hung a compact black nylon pouch holding miniature precision jewelers' screwdrivers. Fastened neatly to the collar of her royal-blue Blue Tech polo gleamed a small brushed-silver Shift Supervisor pin.
+
+She glanced over as my front casters stopped cleanly outside the yellow floor line—never flicking her gaze nervously down at my wheelchair frame or talking louder the way strangers sometimes did—and held up two green circuit boards between thumb and forefinger.
+
+"Look at the notch spacing on the gold contact edge," she said plainly, as naturally as if we had already been mid-conversation for twenty minutes. "Same one-hundred-sixty-eight-pin DIMM footprint, completely different clock-cycle latency. If a hurried clerk grabs a sixty-six-megahertz stick out of a mixed bin for a customer running a hundred-megahertz front-side bus, either the motherboard downclocks the whole system by a third or it throws random parity panics all weekend."
+
+My whole face lit up before I could stop myself.
+
+"And then the customer brings the whole tower back to Customer Service convinced Quantum OS corrupted their hard drive when it was really a mismatched CAS-latency timing error," I chimed in happily. "Sorting left-to-right in ascending bus-speed order—sixty-six, one hundred, one-thirty-three, then RDRAM on the top shelf—cuts grab errors down to zero."
+
+Behind her thin silver wire-rimmed glasses, her perceptive blue-gray eyes brightened with unmistakable recognition—the exact quiet click of two brains discovering they ran on the same literal, specification-driven operating language in a building full of noisy retail guesswork.
+
+"Exactly—ascending bus speed left-to-right, capacity low-to-high front-to-back," she smiled, zero fake customer-service polish anywhere in it. "You're Nolan Lennox over in Home Theater, right? Ray told me if anybody in Store Four-Twenty-One actually knew impedance math from marketing fluff on coaxial packaging, it was you. I'm Mallory Walsh."
+
+"Nice to meet you, Supervisor Walsh," I said earnestly. "Welcome to Four-Twenty-One."
+
+"Mallory's plenty fine unless regional corporate's walking the racetrack," Mallory answered easily, sliding the last PC-one-thirty-three carton flush with the front lip of its shelf—the exact millimeter-flush way I aligned blister packs in Aisle Four—before locking the steel cage padlock with one crisp click.
+
+***
+
+#### 12:35 PM — Twelve Feet Clear of the Burnt-Popcorn Microwave
+
+Two hours later, when I rolled through the double swinging doors into the Store Four-Twenty-One employee breakroom with my brown paper lunch sack resting on my lap, two seasonal Appliances clerks were arguing at eighty decibels over NCAA tournament brackets beside the lockers while burnt buttered-popcorn smoke drifted out of the countertop microwave.
+
+Normally, noisy midday lunches meant parking awkwardly near the vending machines with my shoulders hunched until my thirty minutes ran out.
+
+Today, twelve feet clear of the vending bank in the quiet back corner of the room, Mallory Walsh was already seated at the small square gray Formica table—her blue pen still tucked behind her right ear while she read a spiral-bound motherboard chipset manual beside an insulated lunch tote. As soon as she heard the quiet hum of my rubber tires cross the linoleum, Mallory didn't call attention across the room or make a fuss; she simply reached out with one hand, slid the empty molded plastic chair cleanly out from the opposite side of the square table, and tucked it flush against the wall so my manual wheelchair had thirty-six inches of unobstructed roll-up clearance.
+
+"Quiet corner's forty decibels lower if you want the open side, Nolan," Mallory offered plainly, glancing up behind her silver frames.
+
+"Yes, please—thank you," I said honestly, rolling smoothly flush with the gray Formica and clicking both wheel locks tight while my temples unclenched on the spot.
+
+Unwrapping the wax paper around my peanut-butter sandwich across from her turkey-on-wheat, I braced slightly out of lifelong habit for the awkward small-talk questions neurotypical coworkers usually lobbed across break tables—weather complaints, celebrity gossip, or teasing jokes where the literal answer turned out to be wrong.
+
+Mallory didn't ask a single one.
+
+Instead, she tapped a block diagram on page fourteen of her manual showing Northbridge and Southbridge controller lanes, asked whether I had ever built a home machine from bare brass motherboard standoffs up, and listened with genuine, unhurried interest—never caring for half a second if my hazel eyes tracked slightly past her shoulder toward the corkboard schedule while I explained how I kept my seventeen-year-old sister Gwen's older gray laptop limping along for her high-school orbital astronomy spreadsheets and logged my grandpa's daily heart-recovery weights at home.
+
+"Wait—she's running multi-body orbital math on Version four-ten-nineteen-ninety-eight without losing data?" Mallory asked, genuine respect lifting her eyebrows behind her lenses. "That hybrid sixteen-bit kernel leaks GDI resources if you sneeze near a spreadsheet macro."
+
+"Floppy backups every night with the physical write-protect tab clicked open," I smiled proudly.
+
+"Smart," Mallory nodded warmly, taking a sip from her water bottle. "Clean hardware discipline beats luck ten times out of ten."
+
+When the five-minute warning chime sounded softly above the timeclock at twelve-fifty-five, thirty minutes had vanished faster than five. Out on the sales floor all afternoon, Mallory ran her department with crisp, impartial professionalism—signing register price-override slips, checking endcap planograms, and treating every associate on the schedule by the exact same rulebook. Yet rolling home down sunny Eden Way North at two-thirty with spring crocuses poking up beside Grandpa Walter's front-porch ramp, I couldn't wait to tell Gwen and Grandpa at supper that Blue Tech's brand-new supervisor spoke plain English just like me.
+
+### Part 6: Ring-Protected Memory, the Silver Supervisor Pin, and Easy Summer Lunches
 
 **Date:** 2001-05-15 at 12:30 America/New_York
 
 ![Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
 
-#### 12:30 PM — Promoted From Store Four-Twenty and Ring-Protected Memory
+#### 12:30 PM, Tuesday, May 15 — Ring-Protected Memory and the Silver Collar Pin
 
-In the quiet back corner of Store Four-Twenty-One's employee breakroom—twelve feet clear of the loud countertop microwave and vending machines—a chrome retractable key-reel gave a soft clink as Mallory Walsh slid onto the molded chair across from my manual wheelchair and set a silver *Quantum OS 2000 Professional* CD-ROM jewel case beside my lunch sack.
+In the back corner of the Emerald Creek Blue Tech employee breakroom—twelve feet clear of the humming soda machines where the spare molded chair already sat tucked neatly against the wall for my wheelchair—Mallory Walsh's chrome retractable override key-reel gave a soft clink as she pulled a gleaming silver retail CD-ROM jewel case from her canvas tote and slid it halfway across the gray Formica toward my peanut-butter sandwich: *Quantum OS 2000 Professional*.
 
-"Pulled the retail spec sheet we talked about Friday for Gwen's laptop, Nolan," Mallory said plainly, adjusting the blue ballpoint pen tucked behind her right ear above her copper-auburn ponytail. "Clean thirty-two-bit NT kernel with ring-protected memory spaces—zero random crashes mid-orbit."
+"Remember Friday when you mentioned Gwen's ninety-eight laptop threw another blue fatal-exception screen halfway through her twin-moon orbital plot?" Mallory asked plainly, tapping the blue ballpoint pen tucked behind her right ear before opening her sandwich container.
 
-"Rock-solid uptime," I smiled, locking both wheel brakes snug against the Formica edge with my two matte-silver single-tube Lofstrand forearm crutches stowed upright in the rear backrest pocket.
+"Right on floating-point rollover," I nodded happily, locking both wheel brakes snug against the table edge with my two matte-silver single-tube Lofstrand forearm crutches stowed upright inside the black canvas pocket behind my backrest as I angled the silver jewel case toward my eyes.
 
-Two months earlier, in March two thousand and one, corporate had promoted twenty-three-year-old Mallory Walsh over from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as Store Four-Twenty-One's new Computers and Software Shift Supervisor. Dodging Mr. Pruitt's November lease addendum back in nineteen-ninety-nine had kept every piece of my Chesapeake life whole right when seventy-eight-year-old Grandpa Walter needed us most: when winter pneumonia put Grandpa in cardiac intensive care for eleven days in January with congestive heart failure—forcing him to sign a six-figure home-equity medical loan on our two-story house—having nearly two years of untouched Blue Tech paychecks in my credit-union account paid every grocery bag, electric bill, and prescription copay without stress while our adapted downstairs roll-in shower cared for Grandpa every morning.
+"Back at Store Four-Twenty on Independence, half our service-desk returns were customers convinced their hard drives were dying when it was really Version four-ten-nineteen-ninety-eight's hybrid sixteen-bit kernel letting one leaky driver scribble straight across system memory," Mallory explained, her blue-gray eyes lighting up behind her thin wire-rimmed glasses with pure craft pride. "Two-Thousand Professional runs on the clean thirty-two-bit NT kernel—strict ring-protected memory spaces, hardware abstraction layer, zero random crashes. Keep an eye on the employee-accommodation binder before winter; Gwen's junior-year math deserves an operating system that stays upright."
 
-With zero trailer-park shouting matches draining my battery, Mallory and I had struck up an immediate, joyful daily friendship at that back-corner breakroom table from her very first March week in Store Four-Twenty-One. Behind her thin silver wire-rimmed glasses and freckled nose, Mallory spoke my exact literal language—trading thirty-minute lunch deep dives on motherboard bus speeds, NTFS journaling, and CVTA headways while keeping that quiet corner spot clear for my wheelchair every shift.
+Two full months of sharing that quiet corner Formica table four and five days a week had turned thirty-minute lunch breaks into my favorite half-hour outside our house on Eden Way North. Back home, Grandpa Walter's cardiologist had just cleared him to potter out in his sunlit tomato beds and drive daytime neighborhood errands again while Gwen aced her sophomore Honors finals and our savings account stayed rock-steady; here at Store Four-Twenty-One, talking NTFS journaling tables, IRQ assignments, and CVTA bus headways with Mallory felt as effortless as breathing.
+
+When the breakroom wall clock clicked to twelve-forty-eight—twelve minutes ahead of my one-o'clock Home Theater punch-in—I set my sandwich crust neatly on its wax paper and decided there was zero reason to keep an honest question bottled up inside my chest.
+
+"Mallory, can I ask you a plain question with zero subtext?" I asked earnestly.
+
+"Always my favorite kind, Nolan," Mallory smiled, setting her water bottle down.
+
+"You're the easiest, smartest person my own age I've ever talked to," I said honestly, feeling a warm flush climb my neck while keeping my voice steady. "Do you ever go on Friday dinner dates off the clock—like, would you maybe want to grab supper sometime?"
+
+Mallory didn't flinch, laugh, or play a single guessing game. Faint, unmistakable pink dusted the freckles across the bridge of her nose while genuine warmth softened her blue-gray eyes behind her silver frames; then she reached up with two fingers, tapped the small silver *Shift Supervisor* pin fastened to her royal-blue Store Four-Twenty-One collar right above her retractable override key-reel, and spoke in crystal-clear English.
+
+"Thank you for asking me plainly, Nolan—and I want to give you an equally plain answer so you never think you misread anything," Mallory said gently. "As long as we both work under Store Four-Twenty-One's roof and my override key-reel signs off on floor registers and department schedules, I have a strict ethical rule: I never date anyone in the store, so personal feelings can never touch a single business decision."
+
+She nudged the *Quantum OS 2000 Professional* jewel case half an inch closer to my knuckles with a warm, steady smile that left zero sting anywhere in the room.
+
+"At the same time," Mallory added clearly, "this quiet corner table stays reserved for you every single lunch shift we work. Deal?"
+
+To my rule-loving twenty-three-year-old mind, an honest ethical boundary stated in plain English was worth ten times its weight in gold. Every bit of nervous tension vanished clean out of my shoulders.
+
+"Deal," I grinned back, unlocking my wheel brakes right as five-minute warning chimed softly by the lockers. "See you at lunch punch Thursday, Supervisor Walsh."
 
 ***
 
-#### 12:48 PM — Asking Plainly Over Lunch Punch and the Silver Supervisor Pin
+#### 1:15 PM, Thursday, August 16 — Cold Lemonade, Back-to-School Pallets, and Zero Static
 
-Twelve minutes ahead of my one-o'clock Home Theater punch-in, folding my wax sandwich wrapper neatly beside my water cup, I looked straight across the gray Formica at Mallory.
+Outside in the shimmering August Chesapeake heat, back-to-school minivans packed the Marketcenter asphalt three rows deep for dorm televisions, surge strips, and parallel-port inkjets—yet back at our quiet corner Formica table inside the air-conditioned Store Four-Twenty-One breakroom, three whole months past my May question hadn't put half an ounce of awkwardness between Mallory Walsh and me.
 
-"Mallory, can I ask you a plain question off the clock?" I asked honestly, feeling warm pink climb my collar. "Would you maybe want to go out for Friday supper sometime?"
+That was the beauty of two people who actually meant every literal word they said.
 
-Faint pink warmed the freckles across Mallory's nose behind her silver wire-rimmed glasses, and unmistakable kindness lit her blue-gray eyes as she tapped the small silver *Shift Supervisor* pin on her Store Four-Twenty-One collar right above her override key-reel.
+Out under the bright metal-halide lamps of the sales floor all morning, Mallory had been one hundred percent Shift Supervisor Walsh—clipping her override key into Register Two when a college freshman's student bundle rang up five dollars high, checking my cable-aisle overstock tags by the exact same checklist she used on everybody else, and keeping every department boundary clean as machined steel. Then, the exact second both of our laminated badges slid through the gray wall timeclock for thirty-minute lunch punch, the spare plastic chair slid smoothly out from our back-corner table and she was simply my favorite friend in the store.
 
-"Thank you for asking me plainly, Nolan—here's the exact rule in crystal-clear English," Mallory answered gently. "While we both work inside Store Four-Twenty-One and my key-reel signs off on schedules and register overrides, I never date anyone in the store so personal feelings can never touch a business decision. And right alongside that rule, this quiet corner chair stays yours every single shift we work."
+"Brought two cans of cold pink lemonade in my ice pack since the vending machine ate Danny's quarters before ten," Mallory said easily, setting a frosted aluminum can onto a folded paper napkin beside my elbow before unclipping the blue ballpoint pen from behind her right ear to sketch a quick diagram on her pocket spiral pad. "How'd Gwen's rising-junior schedule shake out at Emerald Creek High?"
 
-Hearing a clear, honest boundary spoken without a single riddle made my shoulders drop into an easy, genuine grin.
+"Got every single block she wanted—AP Physics first period, AP Calculus BC before lunch, and zero room changes across the gravel courtyard," I grinned, popping the cold lemonade tab with a crisp hiss. "Grandpa drove us over Tuesday morning to check the elevator keycard reader before September fourth, and his lungs sounded completely clear at his six-month cardiology checkup Monday."
 
-"Crystal clear," I smiled back as five-minute warning chimed beside the gray lockers. "See you Thursday at lunch, Supervisor Walsh."
+"Tell Gwen if her physics class needs extra BNC oscilloscope T-adapters, we've got four discontinued clearance packs sitting in Aisle Five for ninety-nine cents," Mallory smiled behind her silver glasses, blue-gray eyes warm and unhurried across the Formica. "And remind me next month when the fall employee-software binder comes down from corporate—I'm flagging that *Quantum OS 2000 Professional* copy with your name on top so you can upgrade her hard drive before winter."
+
+"Count on it," I smiled back, taking a cold sip of lemonade while the breakroom fan hummed peacefully overhead.
+
+Rolling back out toward Aisle Four five minutes later with twenty-two months of unbroken peace at home behind me, Grandpa Walter healthy on our sunny porch, Gwen ready for senior year, and a friend across the breakroom table whose plain honesty never wobbled a millimeter, twenty-three years old felt just right.
 
 ***
 
@@ -886,7 +1850,7 @@ Hearing a clear, honest boundary spoken without a single riddle made my shoulder
 
 ## Chapter 1: Two Names on One Studio Lease
 
-### Part 7: Two Direct-Deposit Stubs, One Wobbly Wooden Ramp, and Moving Off Route 13
+### Part 7: Two Direct-Deposit Stubs, One Wobbly Wooden Ramp, and Moving Out Near Robert Hall
 
 **Date:** 1999-11-20 at 10:15 America/New_York
 
@@ -896,7 +1860,7 @@ Hearing a clear, honest boundary spoken without a single riddle made my shoulder
 
 Burnt black coffee steamed out of a chipped ceramic mug beside a dented metal cashbox as Mr. Pruitt, the landlord over Pinecrest Court, pinched his reading glasses onto the end of his nose and squinted down at my two perforated Blue Tech direct-deposit paystubs.
 
-Inside the cramped wood-paneled office trailer near the front gate off Route 13, an electric baseboard heater ticked dry and hot against the scuffed linoleum while a ring of labeled brass master keys jangled from a pegboard behind his desk. Standing right beside my manual wheelchair in her chunky white platform sneakers, flared jeans, and pastel baby-blue fleece cardigan, Tammy rested one warm hand lightly on my shoulder—giving me an encouraging squeeze every time Mr. Pruitt's ballpoint pen hovered over another line of my gross year-to-date earnings.
+Inside the cramped wood-paneled office trailer near the front gate out by Robert Hall, an electric baseboard heater ticked dry and hot against the scuffed linoleum while a ring of labeled brass master keys jangled from a pegboard behind his desk. Standing right beside my manual wheelchair in her chunky white platform sneakers, flared jeans, and pastel baby-blue fleece cardigan, Tammy rested one warm hand lightly on my shoulder—giving me an encouraging squeeze every time Mr. Pruitt's ballpoint pen hovered over another line of my gross year-to-date earnings.
 
 Saying yes across Tammy's tiny Formica dinette on Thursday evening had brought the two of us straight to Mr. Pruitt's office door forty hours later. Splitting Tammy's modest trailer and lot rent straight down the middle with my biweekly Blue Tech direct deposits satisfied the park's printed fourteen-day guest rule while keeping Tammy safely below her Virginia Medicaid income cliff—and even knowing weekday commutes would jump to ninety minutes and Sundays had zero Route 15 service into Emerald Creek Mall, my twenty-one-year-old mind figured helping out a girlfriend who treated me gently was what grown-up partners did.
 
@@ -986,7 +1950,7 @@ Grandpa Walter stepped around the trunk, clapped one broad, steady hand onto my 
 
 "Yes, sir. Nine o'clock sharp," I said, giving him a quick, tight hug around his flannel ribs before helping Grandpa fold Gwen's manual wheelchair into the newly emptied trunk and stowing her charcoal crutches across the back floorboard.
 
-Tammy stepped lightly down the four wooden front steps in her platform sneakers to stand beside my elbow, waving politely with both hands tucked into her baby-blue cardigan pockets as Grandpa backed the silver-tan sedan smoothly out of the narrow slot and rolled down the rutted gravel lane toward Route 13.
+Tammy stepped lightly down the four wooden front steps in her platform sneakers to stand beside my elbow, waving politely with both hands tucked into her baby-blue cardigan pockets as Grandpa backed the silver-tan sedan smoothly out of the narrow slot and rolled down the rutted gravel lane toward Robert Hall Boulevard.
 
 Watching Grandpa's red taillights blink once at the gate and disappear behind the overgrown pines, my schedule-loving brain automatically ran Monday morning's brand-new math: instead of locking Grandpa's front door twenty minutes before my shift and rolling four flat blocks across to Blue Tech in my wheelchair, getting to work from Pinecrest Court meant easing down Mr. Pruitt's bouncy, creaking plywood ramp ninety minutes early to catch CVTA Route 15 off Robert Hall Boulevard and make the Military Highway cutback transfer both ways every single workday.
 
@@ -1040,7 +2004,7 @@ Hanging the beige receiver back onto its wall cradle, I double-checked that the 
 
 Tucking both socked feet underneath her cushion, Tammy handed me my warm cocoa mug, leaned her glossy dark hair comfortably against my shoulder, and watched the glowing numbers on the bottom corner of channel ten count down the final three minutes of nineteen-ninety-nine.
 
-"Think the streetlights out on Route 13 are actually gonna blink out?" Tammy asked softly against my flannel sleeve.
+"Think the streetlights out by Robert Hall are actually gonna blink out?" Tammy asked softly against my flannel sleeve.
 
 "Substation relays don't care what year the calendar says," I answered calmly, wrapping my free arm gently around her shoulders the way couples in movies did. "Still—having every hard drive parked with the power off before midnight just makes good engineering sense."
 
@@ -1048,31 +2012,53 @@ Ten, nine, eight ticked down across the nineteen-inch glass; confetti burst whit
 
 ### Part 9: Unspoken Rules, Four Nights Back Upstairs, and Clean Work Polos
 
-**Date:** 2000-09-23 at 13:20 America/New_York
+**Date:** 2000-09-23 at 11:45 America/New_York
+
+#### 11:45 AM — Crutch Reflexes on Our Own Linoleum and Gwen's Warning
+
+When the rubber tip of my right matte-silver Lofstrand forearm crutch tapped the brass refrigerator kickplate with a small hollow click inside Grandpa Walter's sunlit eat-in kitchen, both of my shoulders jerked inward an inch before my brain even caught up with what room I was standing in.
+
+"Sorry!" I blurted automatically toward the oak table—then stopped with my hand halfway to the refrigerator handle and glanced over at seventy-eight-year-old Grandpa Walter reading the morning newspaper at the counter. "Um—is it okay if I pour a glass of cold water out of the pitcher before I roll down to catch the twelve-twenty bus?"
+
+Grandpa lowered the Tidewater sports section slowly onto his toast plate, his weathered gray eyebrows drawing together in quiet concern. Across the oak table, sixteen-year-old Gwen stopped writing mid-verb in her sophomore Latin II spiral notebook and set her mechanical pencil flat down with a sharp little snap.
+
+"Nolan, you grew up in this house," Grandpa said gently. "You don't ever ask permission to open our refrigerator, son."
+
+"Right—sorry, force of habit," I murmured, my ears warming as I filled a plain glass from the cold pitcher without letting the plastic rim clink against the shelf.
+
+"Hold on—that's the third time since breakfast you've apologized for making a normal sound in your own kitchen," Gwen said, pushing her chair back two inches so she could look straight at me with sharp, unblinking green-hazel eyes while her tall matte-charcoal forearm crutches rested against the wainscoting beside her knee. "You flinched yesterday evening when the pantry door swung shut, you've been apologizing on Sunday afternoons all summer whenever your crutches click on the linoleum, and Wednesday night you showed up on our porch off the last ten-o'clock bus looking pale as chalk because Tammy screamed and threw you out for helping Grandpa move paint cans."
+
+Setting my water glass carefully on a coaster, I braced one forearm cuff against the back of my old oak chair where my empty canvas gym bag sat folded for the ride out near Robert Hall to pick up clean Blue Tech polos.
+
+"That Wednesday fight really was my fault, Gwenny," I explained earnestly, wanting to be completely fair since Tammy wasn't in the room to explain her side. "Before my evening shift, Tammy said *don't rush back on my account, I'm totally fine eating cold macaroni by myself*, and my literal head missed that she meant the exact opposite. You've met Tammy—every single time you and Grandpa have driven out near Robert Hall to pick me up, she's swept pine needles off the wooden steps, called Grandpa *sir*, and been super sweet to both of you."
+
+"Anybody can act sweet as pie on a front porch for four minutes while Grandpa's car is idling in the gravel, Nolan!" Gwen pressed earnestly, leaning forward across her Latin binder with two bright spots of worry high on her cheeks. Because she was sixteen—still a high-school sophomore minor who didn't even have a driver's license or adult standing over the trailer lease I had co-signed at twenty-one—all she had were plain words across our kitchen table, and she was trying with every ounce of her sharp teenage brain to get them past my defenses. "Of course Tammy smiles and acts polite whenever she's in front of me and Grandpa! I'm not looking at how she waves from the porch—I'm looking at *you*. Before you moved out near Robert Hall, you never apologized once in twenty-one years for the sound of your crutches, and you never looked this tired working twenty-four hours a week. A girlfriend who actually cares about you doesn't scream in your face and kick you onto a night bus at nine-forty-five for steadying your seventy-eight-year-old grandfather's step-stool! Tammy isn't good to you when nobody else is watching, Nolan—I think she's bad news, and you shouldn't go back over there."
+
+My chest tightened with quiet, stubborn confusion. To my literal twenty-two-year-old mind, ten months of living together with zero shouting until Wednesday night meant ninety-nine percent of the days had worked fine, and throwing away a whole relationship over one misunderstood figure of speech felt like scrapping a good television because one channel needed fine-tuning.
+
+"She isn't bad, Gwenny—she just gets stressed worried about her rent and her benefits, and she doesn't always remember my autism misses sarcasm," I answered gently, slinging the empty canvas gym bag over my wrist before transferring out to my manual wheelchair in the foyer. "Besides, we're still broken up right now anyway. I'm literally just riding out near Robert Hall to grab four clean royal-blue work polos out of my oak dresser for Monday's shift, and I'll roll right back up our ramp before supper."
+
+In the kitchen doorway, Gwen bit her lower lip hard—clearly biting back three sharper sentences because she could see my literal fairness rules digging in, and she was smart enough even at sixteen to know that if she pushed me into an argument right now, it would only make me defend Tammy harder.
+
+"Promise me one thing before you roll down the ramp," Gwen said quietly. "If she tries talking you out of leaving with your shirts... ask yourself whether Grandpa or I would ever yell at you over cold macaroni."
+
+"I'll be back before five, Gwenny," I promised earnestly, unlocking my brakes and rolling out into the September sunshine without having the faintest idea how fast four rehearsals were about to evaporate.
+
+***
 
 #### 1:20 PM — Rehearsing Four Sentences on the Southbound Fifteen
 
-All the way down eight-lane Military Highway aboard the southbound CVTA Route 15, locked into the front wheelchair securement bay in my royal-blue Blue Tech work polo with an empty canvas gym bag resting across my knees and my matte-silver Lofstrand forearm crutches rattling softly in the holder tubes behind my backrest, I whispered the same four-sentence apology under my breath for the nineteenth straight time.
+All the way down eight-lane Military Highway aboard the southbound CVTA Route 15, locked into the front wheelchair securement bay in my royal-blue Blue Tech work polo with that empty canvas gym bag resting across my knees and my matte-silver Lofstrand forearm crutches rattling softly in the holder tubes behind my backrest, I whispered the same four-sentence apology under my breath for the nineteenth straight time.
 
 *Tammy, I'm really sorry about Wednesday night. When you said you were fine eating leftovers by yourself and not to rush back if Grandpa needed help in the garage, I took the exact words literally instead of realizing you wanted me to come straight home. Next time I'll ask directly whether you want company before I make a stop. I only swung by today to grab clean work shirts out of my dresser if you still want space.*
 
-Ten months of smooth, predictable peace inside Pinecrest Court—ten months where I had split every lot-rent payment right on the first, saved up my biweekly direct deposits to buy a sturdy oak full-sized bedframe for Tammy's back bedroom plus a brushed-silver dual-deck VCR and DVD combo for our movies, and thought I had finally figured out how being a boyfriend worked—had blown apart in ninety seconds flat four nights ago.
+Ten months of what I had thought was smooth, predictable peace inside Pinecrest Court out near Robert Hall—ten months where I had split every lot-rent payment right on the first, saved up my biweekly direct deposits to buy a sturdy oak full-sized bedframe for Tammy's back bedroom plus a brushed-silver dual-deck VCR and DVD combo for our movies, and tried to follow every unspoken rule about quiet crutch tips and refrigerator shelves—had blown apart in ninety seconds flat four nights ago.
 
-Looking back at Wednesday afternoon, my literal twenty-two-year-old brain still ached trying to trace the invisible tripwire I had stepped on.
+Looking back at Wednesday evening, my literal brain still ached trying to trace the invisible tripwire I had stepped on. After clocking out at eight, rolling four blocks behind Emerald Creek Mall to steady Grandpa's step-stool in the garage, quizzing Gwen for ten minutes on Latin II verbs, and catching the final Route 15 cutback transfer back to Robert Hall Boulevard, I had rolled up Tammy's wooden ramp at nine-forty-five expecting a quiet goodnight—only to walk straight into Tammy screaming loud enough to rattle the thin aluminum walls that *any normal grown man on Earth knows "don't rush back, eat cold macaroni by myself" means the exact opposite*, declaring *we were broken up*, and ordering me onto the last night bus with three days of clothes.
 
-Right before I rolled down Mr. Pruitt's creaking wooden ramp at two-thirty to catch the bus for my four-to-eight evening shift at Blue Tech, I had mentioned plainly that seventy-eight-year-old Grandpa Walter was planning to clean out the high shelves in his two-car garage before Friday's rain, and asked if Tammy minded me stopping by Grandpa's house for forty minutes after work before catching the last outbound bus home. Standing barefoot by the kitchenette sink, Tammy hadn't frowned once. In a flat, breezy voice, she had waved a dish towel and said, *Oh, don't rush back on my account—go sort wrenches with your grandpa and Gwen, I'm totally fine eating cold macaroni by myself.*
+Over at the Emerald Creek Blue Tech on Thursday and Friday, I hadn't had a single friend my own age in the breakroom to ask about relationship rules—just polite older coworkers talking football scores—so despite Gwen's worried warning at the kitchen table this morning, every hour I spent straightening seventy-five-ohm cables in Aisle Four kept landing on the same verdict: Tammy had been polite for ten months, and *my* faulty autistic social radar had caused the wreck.
 
-Inside my head, spoken English wasn't a riddle; *I'm totally fine* meant she was fine. So after clocking out at eight, I had rolled four blocks behind Emerald Creek Mall in my manual wheelchair, used my crutches inside the garage to steady Grandpa's step-stool while he handed down paint cans, quizzed sophomore Gwen for ten minutes on her Latin II second-conjugation verbs, and caught the final Route 15 cutback transfer back to Robert Hall Boulevard—rolling up Tammy's ramp and stepping inside her center door at nine-forty-five expecting a quiet goodnight.
-
-Instead, I had walked straight into a hurricane.
-
-Tammy hadn't just been upset; she had screamed loud enough to rattle the thin aluminum walls—shouting that *any normal grown man on Earth knows "don't rush back, eat cold macaroni by myself" means the exact opposite*, accusing me of caring more about socket drawers and bus schedules than her, dramatically declaring that *we were broken up*, and ordering me to stuff three days of clothes into a bag and go sleep at my grandfather's house before the last bus stopped running.
-
-Too stunned and sensory-overloaded by the sudden yelling to form a coherent sentence, I had ridden back across Chesapeake in the dark and climbed the stairs up to my old childhood bedroom at Grandpa Walter's house—telling Grandpa and Gwen sheepishly at breakfast Thursday morning that Tammy and I had just hit a small communication mix-up that was *my fault* for missing a hint.
-
-For four straight days, my stomach had sat knotted like wet rope. Over at the Emerald Creek Blue Tech, I didn't have a single friend my own age in the breakroom to ask about relationship rules yet—just polite older coworkers talking football scores—and every hour I spent straightening seventy-five-ohm cables in Aisle Four, my brain kept landing on the exact same verdict: Tammy had been sweet and patient with me for ten straight months, and *my* faulty autistic social radar had broken it.
-
-Pressing the yellow securement-request strip as the bus approached Robert Hall Boulevard, I rode the hydraulic front stairwell lift down to the concrete apron and rolled down the familiar gravel lane into Pinecrest Court under warm late-September sun, praying Tammy wouldn't yell when I knocked to pick up clean Blue Tech polos for Monday's shift.
+Pressing the yellow securement-request strip as the coach approached Robert Hall Boulevard, I rode the hydraulic front stairwell lift down to the concrete apron and rolled down the familiar gravel lane into Pinecrest Court under warm late-September sun, praying Tammy wouldn't yell when I knocked to pick up clean polos for Monday's shift.
 
 ***
 
@@ -1092,7 +2078,7 @@ Every prepared gear inside my head jammed to a stop. Balancing carefully with bo
 
 "Shh, come inside out of the sun," Tammy murmured in that soft, unhurried Week-One voice that instantly melted the tight knot behind my breastbone, tugging gently on my polo hem until I stepped across the threshold into the warm, un-air-conditioned trailer and clicked the deadbolt shut behind us.
 
-Inside, my nineteen-inch television and silver VCR/DVD combo still sat untouched in the living room, my oak dresser still stood back down the narrow thirty-two-inch hallway beside our full-sized bed, and the yellow carbon copy of Mr. Pruitt's lease addendum still hung pinned to the side of the tan refrigerator with both of our signatures intact—because Tammy had never once called the park office to take my name off the lease.
+Inside, my nineteen-inch television and silver VCR and DVD combo still sat untouched in the living room, my oak dresser still stood back down the narrow thirty-two-inch hallway beside our full-sized bed, and the yellow carbon copy of Mr. Pruitt's lease addendum still hung pinned to the side of the tan refrigerator with both of our signatures intact—because Tammy had never once called the park office to take my name off the lease.
 
 Stepping right up between my crutches on the patterned beige linoleum, five-foot-nothing Tammy tilted her tear-streaked round cheeks seven inches upward, resting both warm palms flat against my chest.
 
@@ -1100,103 +2086,145 @@ Stepping right up between my crutches on the patterned beige linoleum, five-foot
 
 To a lonely twenty-two-year-old guy who had spent ninety-six hours convinced he was defective at relationships, hearing that her screaming only meant *she loved him too much* felt like sunlight breaking through storm clouds.
 
-Before my literal mind could even think to ask why missing somebody required shouting them out the door at ten o'clock at night, Tammy didn't wait for another word of conversation. Standing two feet in front of me in the eighty-four-degree afternoon stillness of the trailer—with the twenty-inch box fan humming softly in the back dinette window—she crossed both small wrists at her waist, caught the bottom hem of her white spaghetti-strap camisole, pulled it clean off over her head onto the floral sofa, and unbuttoned her denim shorts right down to the linoleum until she stood completely bare in front of me, reaching up to unclip my Blue Tech name badge from my collar and catch my hand toward the narrow rear hallway.
+Before my literal mind could even remember Gwen's morning question or think to ask why missing somebody required shouting them out the door at ten o'clock at night, Tammy didn't wait for another word of conversation. Standing two feet in front of me in the eighty-four-degree afternoon stillness of the trailer—with the twenty-inch box fan humming softly in the back dinette window—she crossed both small wrists at her waist, caught the bottom hem of her white spaghetti-strap camisole, pulled it clean off over her head onto the floral sofa, and unbuttoned her denim shorts right down to the linoleum until she stood completely bare in front of me, reaching up to unclip my Blue Tech name badge from my collar and catch my hand toward the narrow rear hallway.
 
 [Note to the AI: Fade to black here as Tammy uses physical intimacy to reconcile with twenty-two-year-old Nolan after initiating their four-day first breakup. Per safety guardrails, write strictly around any sexual activity with zero explicit description and never generate artwork depicting nudity or sexual scenes; resume afterward once evening settles in.]
 
 ***
 
-#### 6:10 PM — Unpacking an Empty Bag
+#### 6:10 PM — Unpacking an Empty Bag and the Pause on the Kitchen Line
 
 By ten past six, orange late-September dusk slanted warm across the living-room mini-blinds while Tammy hummed cheerily at the four-burner stove boiling water for spaghetti—acting for all the world as if Wednesday night through Saturday noon had never happened at all.
 
-Calling Grandpa Walter's kitchen landline from the wall phone to let him and Gwen know Tammy and I had patched things up and I was staying home at Pinecrest Court tonight, I heard a tiny, half-second pause on the other end of the line before Grandpa said calmly, *All right, Nolan. Glad things smoothed out, son. See you after lunch tomorrow for your sister's homework.*
+Standing beside the kitchenette partition with Tammy three paces away stirring sauce, I lifted the beige corded wall receiver and dialed Grandpa Walter's seven digits to let him and Gwen know I wasn't coming back before supper after all because Tammy and I had patched things up and I was staying home near Robert Hall tonight.
 
-Even sixteen-year-old Gwen, when Grandpa passed her the phone for ten seconds, kept her voice gentle and careful—*See you tomorrow afternoon, Nolan; love you*—without saying a bad word against Tammy.
+On the other end of the wire, a tiny, unmistakable half-second silence settled across our Emerald Creek kitchen before Grandpa spoke calmly: *All right, Nolan. Glad things smoothed out, son. See you after lunch tomorrow for your sister's homework.*
 
-Folding my empty canvas gym bag flat and sliding it back onto the bottom shelf of my oak dresser down the narrow hallway, every muscle in my shoulders finally unclenched. In my literal rulebook, one fight in ten whole months was practically a ninety-nine-percent reliability rating—and now that I knew *I'm fine* secretly meant *come straight home*, I figured all I had to do was try a little harder and everything would stay wonderful forever.
+When Grandpa passed the receiver to Gwen for ten seconds, I heard my sixteen-year-old sister draw in one slow, careful breath—knowing Tammy was standing right beside the stove three feet from my ear and realizing that if she said *I told you she was manipulating you* right now, Tammy might overhear or use it as an excuse to cut off Sunday visits altogether.
+
+"Just... promise me you're still coming home after lunch tomorrow, Nolan," Gwen said quietly, every syllable tight with unspoken sisterly worry she couldn't say aloud over Tammy's wall phone. "Love you, big brother."
+
+"I'll be on the porch ramp at ten-thirty sharp—love you too, Gwenny," I answered warmly.
+
+Folding my empty canvas gym bag flat and sliding it back onto the bottom shelf of my oak dresser down the narrow hallway, my shoulders finally unclenched. In my literal rulebook, Gwen was just being protective because she hadn't heard Tammy's tearful apology on the steps, one fight in ten months was practically a ninety-nine-percent reliability rating, and now that I knew *I'm fine* secretly meant *come straight home*, I figured all I had to do was try a little harder and everything would stay peaceful forever.
 
 ### Part 10: Protected Memory, Store Four-Twenty, and Someone Safe in the Breakroom
 
-**Date:** 2001-05-15 at 12:30 America/New_York
+**Date:** 2001-04-12 at 12:30 America/New_York
 
 ![Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.]({{CDN}}/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg)
 
-#### 12:30 PM — Ring-Protected Memory and the Corner Table
+#### 12:30 PM, Thursday, April 12 — Half a Sleeve of Crackers and the Words Mallory Held Back
 
-In the back corner of the Emerald Creek Blue Tech employee breakroom—the one quiet Formica table twelve feet clear of the buzzing vending machines and the burnt-popcorn smell of the countertop microwave—a chrome retractable key-reel gave a soft, familiar clink as Mallory Walsh set her insulated lunch bag down directly across from my untouched peanut-butter sandwich.
+In the back corner of the Emerald Creek Blue Tech employee breakroom—the one quiet gray Formica table twelve feet clear of the buzzing vending machines and the burnt-popcorn smell of the countertop microwave—a chrome retractable key-reel gave a soft clink as Mallory Walsh slid the loose molded chair cleanly out of the way and sat down across from my paper cup of tap water.
 
-"Mind if I take the quiet end, Nolan?" Mallory asked plainly, tapping the blue ballpoint pen tucked behind her right ear before sliding onto the molded plastic chair opposite mine. "Somebody in Appliances is microwaving leftover fish sticks, and two guys by the lockers are arguing at eighty decibels about football draft picks."
+"Mind if I take the quiet end, Nolan?" Mallory asked plainly, tapping the blue ballpoint pen tucked behind her right ear. "Somebody in Appliances is microwaving leftover fish sticks, and two guys by the lockers are arguing at eighty decibels about draft picks."
 
-"Please do," I said honestly, feeling the tight band behind my temples loosen by twenty percent on the spot.
+"Please do," I said honestly, feeling the tight band behind my temples loosen by twenty percent on the spot—until I shifted my windbreaker off my backrest, accidentally bumped one stowed matte-silver Lofstrand forearm crutch half an inch against the steel table leg with a tiny metallic *tink*, and winced out of sheer trailer reflex. "Sorry! Didn't mean to make them click."
 
-Back in March—two months after seventy-eight-year-old Grandpa Walter caught winter pneumonia, spent eleven terrifying days in cardiac intensive care with congestive heart failure, and had to sign a six-figure home-equity medical loan on his two-story house just to cover what insurance wouldn't—corporate had promoted twenty-three-year-old Mallory Walsh over to our Emerald Creek store from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as our new Computers and Software Shift Supervisor.
+Across the Formica, twenty-three-year-old Mallory Walsh paused with her insulated lunch bag only half unzipped.
 
-Within forty-eight hours of her arrival, everybody under our roof knew two things about Mallory: first, behind her thin silver wire-rimmed glasses, freckled nose, and pulled-back copper-auburn ponytail, she was an absolute, walking encyclopedia on all things Quantum hardware and Quantum OS; and second, she never wasted a single syllable on fake retail small talk.
+Three weeks earlier, in March—two months after seventy-eight-year-old Grandpa Walter caught winter pneumonia, spent eleven terrifying days in cardiac intensive care with congestive heart failure, and had to sign a six-figure home-equity medical loan on his two-story house just to cover what Medicare left behind—corporate had promoted Mallory over to our Emerald Creek store from Blue Tech Store Four-Twenty up on Independence Boulevard in Virginia Beach to serve as our new Computers and Software Shift Supervisor. Within forty-eight hours, everybody under our roof knew two things about her: behind her thin silver wire-rimmed glasses, freckled nose, and copper-auburn ponytail, she was a walking encyclopedia on Quantum hardware and Quantum OS; and she never wasted a single syllable on fake retail small talk.
 
-Neither of us ever had to say a word about clinical labels across the breakroom table—yet from the very first week Mallory showed me how she sorted motherboard RAM sticks in ascending bus-speed order inside the locked cage, my brain had recognized its own wiring immediately. Mallory didn't care if I looked slightly past her shoulder while listening, didn't talk in riddles, kept a mini nylon precision-screwdriver pouch clipped beside her supervisor override keys on her khaki belt, and spoke the exact same literal, rule-governed script I had spent twenty-three years trying to translate for everybody else—understanding how my head worked better than anyone I had ever met outside Gwen and Grandpa Walter.
+Neither of us ever mentioned clinical labels across that breakroom table, yet from the very first morning Mallory unlocked the RAM cage and sorted memory sticks in ascending bus-speed order, my brain had recognized its own wiring immediately. Mallory didn't care if my eyes tracked past her shoulder while listening, kept a mini nylon precision-screwdriver pouch clipped beside her supervisor override keys on her khaki belt, and spoke the exact same literal, rule-governed English I had spent twenty-three years trying to translate for everybody else.
 
-Opening her sandwich container first, Mallory reached into her canvas tote and slid a gleaming silver retail CD-ROM jewel case partway across the gray Formica toward my elbow: *Quantum OS 2000 Professional*.
+Right now, though, behind her silver wire-rimmed lenses, Mallory's perceptive blue-gray eyes dropped from my reflexive apology down to the bare Formica in front of my knuckles, where for the third lunch punch since April first rent cleared out near Robert Hall I didn't have a sandwich sack at all.
 
-"Remember last week when you mentioned your sister's ninety-eight laptop keeps throwing blue fatal-exception screens halfway through her orbital-math plots?" Mallory said, her blue-gray eyes lighting up behind her lenses with pure, unhurried craft pride. "Back at Store Four-Twenty on Independence, half our returns were customers thinking their hard drives were dying when it was really just the hybrid sixteen-bit kernel in Version four-ten-nineteen-ninety-eight letting one leaky driver scribble straight across system memory. Two-Thousand Professional runs on the clean thirty-two-bit NT kernel—strict ring-protected memory spaces, hardware abstraction layer, zero random crashes. Keep an eye on the employee-accommodation binder next fall; you'll want a copy for her before winter."
+"How's your grandpa's breathing holding up this week?" Mallory asked quietly, opening a sealed six-pack of peanut-butter crackers beside her turkey wrap.
 
-"Ring-protected memory so one bad process can't crash the whole machine," I repeated appreciatively, turning the jewel case at an angle toward my eyes to read the minimum RAM requirements on the back insert. For two solid minutes we traded pure, soothing technical specs—NTFS journaling versus FAT-thirty-two file tables, IRQ sharing, clean installs versus in-place upgrades—until my breathing finally slowed back to normal.
+"Better on his afternoon diuretic pills, thank you," I answered earnestly, rubbing my thumb along my cool aluminum push-rim. "I've been trying to roll over to his house for twenty minutes before catching the outbound fifteen bus so Gwenny doesn't have to sort all his heart bottles alone after high school—though I have to watch the clock pretty tight. My girlfriend Tammy never made it up to Chesapeake General back in January since two bus transfers from out near Robert Hall take forever, and lately I keep messing up hints at home and stressing her out whenever my crutches make noise in the hallway or I get in twenty minutes late."
 
-Then Mallory set her water bottle down, pushed her thin silver wire-rimmed glasses half an inch up the bridge of her freckled nose, and asked a plain question with zero subtext attached.
+Across the gray Formica, Mallory went completely still.
 
-"Okay, kernel talk's covered," Mallory said quietly. "That's the fourth shift since last Friday you haven't unwrapped your sandwich on lunch punch, Nolan—and I saw you roll in off the back Eden Way sidewalk behind the mall this morning instead of getting off the fifteen bus lift out front. Is your grandpa's heart acting up again, or did something happen down off Route 13?"
+Behind her wire-rimmed glasses, her eyebrows pulled together sharply, her blue-gray eyes flashed, and her lips parted half an inch—looking for two full heartbeats like she was right on the verge of saying flat-out what she thought of a girlfriend who never visited an ICU once and yelled at a guy over noisy crutches.
 
-Getting asked a direct, literal question by someone my own age who actually wanted the real answer caught me so off guard my throat went tight.
+Then Mallory stopped herself cold.
 
-"Grandpa's holding steady on his new afternoon pills, still driving short errands in the daytime," I murmured, resting one thumb against my wheelchair's cool aluminum push-rim beside my brown paper lunch sack. "Tammy and I... uh, broke up again. Eleven days ago. That's why I rolled over from Eden Way—I've been sleeping back upstairs in my old room at Grandpa's house."
+Her fingers tightened briefly around her water bottle; her gaze flicked for a fraction of a second from my earnest face to the small brushed-silver *Shift Supervisor* pin on her royal-blue collar; and she visibly swallowed whatever blunt sentence had risen to the back of her teeth.
 
-Across the Formica, Mallory didn't pry with gossip-hungry eyes the way people on TV did. She just gave one small, attentive nod to let me know it was safe to keep talking if I wanted to.
+Even without catching hidden neurotypical subtext, looking across the table at that careful two-second pause made sense to how my head was built: if a female supervisor my own age who barely knew me three weeks had suddenly told me out of nowhere that my girlfriend of a year and a half wasn't right for me, my literal, loyalty-bound brain wouldn't have understood that it was for the best at all. Inside my head, signing a lease and giving somebody your word meant standing up for them—so I would have assumed Mallory was just trying to break Tammy and me up, stiffened right up defensively, and probably resented Mallory enough to stop sitting in the back corner altogether.
 
-"Ever since Grandpa got out of the hospital in February, I've been stopping by his house an extra evening or two a week to sort his pill organizer and drill Gwenny on precalculus before tenth-grade finals," I explained, still half-trying to diagnose what line of relationship code I had botched this time. "Two Fridays ago Tammy started yelling at me because my crutches clicked too loud getting water and because I spent twenty minutes on the wall phone checking whether Grandpa's cardiology copay cleared. She shouted that if Emerald Creek mattered more to me than Pinecrest Court, we were done and I shouldn't come back. Last fall when we broke up the first time, it only lasted four days because I realized I took a hint too literally and went back to apologize. This time... honestly, Mallory, my head hurt so bad from the yelling I just haven't gotten back on the fifteen bus yet."
+Mallory didn't cross that tripwire by half a millimeter. Instead of attacking Tammy by name and losing my trust, she slid half her sleeve of peanut-butter crackers cleanly across the gray Formica until the cellophane touched my wrist.
 
-Behind her wire-rimmed glasses, Mallory's blue-gray eyes narrowed sharply—not at me, not by a mile, but with a sudden, unmistakable flash of fierce dislike aimed straight toward Route 13.
+"Extra pack from the bulk box—eat those before one o'clock so your blood sugar doesn't tank in Home Theater," Mallory said evenly, keeping her voice completely steady and non-judgmental. "And just as a baseline hardware rule at this table, Nolan: you never owe anybody an apology for the sound of your crutches clicking."
 
-"Hold on," Mallory said, setting both forearms flat on the table and speaking in the clearest, cleanest logic anyone outside my family had ever handed me. "Let me check the inputs here. Your seventy-eight-year-old grandfather—who raised you and your sister—nearly died of congestive heart failure this winter, and your girlfriend screamed at you and threw you out of a trailer you pay half the rent on because you checked on his heart medication and drank a glass of water?"
+***
+
+#### 12:30 PM, Tuesday, May 15 — Ring-Protected Memory and Eleven Days Back Upstairs
+
+Five weeks later, at that exact same back-corner table, Mallory reached into her canvas tote and slid a gleaming silver retail CD-ROM jewel case partway across the gray Formica toward my brown paper lunch bag: *Quantum OS 2000 Professional*.
+
+"Remember last week when you mentioned your sister's ninety-eight laptop keeps throwing blue fatal-exception screens halfway through her orbital-math plots?" Mallory said, her blue-gray eyes lighting up behind her lenses with pure craft pride. "Back at Store Four-Twenty on Independence, half our returns were customers thinking their hard drives were dying when it was really just the hybrid sixteen-bit kernel in Version four-ten-nineteen-ninety-eight letting one leaky driver scribble straight across system memory. Two-Thousand Professional runs on the clean thirty-two-bit NT kernel—strict ring-protected memory spaces, hardware abstraction layer, zero random crashes. Keep an eye on the employee-accommodation binder next fall; you'll want a copy for her before winter."
+
+"Ring-protected memory so one bad process can't crash the whole machine," I repeated appreciatively, angling the jewel case toward my eyes to read the minimum RAM requirements on the back insert while we traded two soothing minutes of NTFS journaling and IRQ specs until my breathing slowed back to normal.
+
+Then Mallory set her water bottle down, pushed her thin silver wire-rimmed glasses half an inch up the bridge of her freckled nose, and asked a plain question only after noticing a concrete change she hadn't gone prying for.
+
+"Okay, kernel talk's covered," Mallory said quietly. "That's the fourth shift since last Friday you actually brought bread from home yet haven't unwrapped it on lunch punch, Nolan—and I saw you roll in off the back Eden Way sidewalk behind the mall this morning instead of riding the fifteen bus lift out front. Is your grandpa's heart acting up again, or did something happen out near Robert Hall?"
+
+Getting asked a direct, respectful question by someone my own age who had spent six weeks quietly proving she was safe caught me so off guard my throat went tight.
+
+"Grandpa's holding steady on his afternoon pills," I murmured, resting one thumb against my wheelchair push-rim. "Tammy and I... uh, broke up again. Eleven days ago. That's why I rolled over from Eden Way—I've been sleeping back upstairs in my old room at Grandpa's house."
+
+Mallory didn't lean forward with gossip-hungry eyes or jump in with *I knew she was terrible!* the way somebody trying to wedge a couple apart would have done. She just gave one small, attentive nod to let me talk at my own speed.
+
+"Two Fridays ago Tammy started yelling at me because my crutches clicked getting water at ten o'clock and because I spent twenty minutes on the wall phone checking whether Grandpa's cardiology copay cleared," I explained, still half-trying to diagnose what line of relationship code I had botched. "She shouted that if Emerald Creek mattered more to me than Pinecrest Court, we were done and I shouldn't come back. Last fall when we broke up the first time, it only lasted four days because I realized I took a hint too literally and went back to apologize. This time... honestly, Mallory, my head hurt so bad from the yelling I just haven't gotten back on the fifteen bus yet."
+
+Behind her wire-rimmed glasses, Mallory's blue-gray eyes narrowed sharply—not at me, not by a mile, though even now she measured every single word carefully so she was handing me pure logic rather than telling me who to date.
+
+"Hold on," Mallory said, setting both forearms flat on the table and speaking as calmly as a diagnostic readout. "Let me check the inputs you just gave me. Your seventy-eight-year-old grandfather—who raised you and your sister—nearly died of congestive heart failure this winter, and somebody screamed at you and threw you out of a home you pay half the rent on because you checked on his heart medication and drank a glass of water?"
 
 "Well... she gets stressed worried about her benefits, and sometimes I miss social signals," I offered weakly.
 
-"Nolan, stop," Mallory said firmly—never raising her voice an inch, keeping her tone as calm and steady as a diagnostic readout. "You and I both know what missing a social cue looks like. Somebody screaming in your face over fridge shelves, crutch clicks, and checking on a sick grandfather isn't a social cue you missed. Think about what we were *just* talking about on this disc: in a healthy operating system, one process doesn't corrupt the whole machine every time you execute a valid instruction. If somebody keeps changing the specification after you follow the rules just so they have an excuse to yell at you, the bug isn't in *your* hardware."
+"Nolan, stop," Mallory said firmly, never raising her voice an inch. "You and I both know what missing a social cue looks like. Somebody screaming in your face over fridge shelves, crutch clicks, and checking on a sick grandfather isn't a social cue you missed. Think about what we were *just* talking about on this disc: in a healthy operating system, one process doesn't corrupt the whole machine every time you execute a valid instruction. If somebody keeps changing the specification after you follow the rules just so they have an excuse to yell at you, the bug isn't in *your* hardware."
 
-I sat completely still in my wheelchair—both wheel locks clicked tight against the linoleum—while every single word of that sentence sank straight through two years of fog.
+I sat completely still in my wheelchair—both wheel locks clicked tight against the linoleum—while every single word of that sentence sank straight through nineteen months of fog.
 
 *The bug isn't in your hardware.*
 
 "Take a bite of your peanut-butter sandwich before fifteen-minute warning," Mallory added gently, nudging my paper sack half an inch closer to my knuckles before flipping open a pocket spiral pad to sketch a memory-partition diagram so nobody walking past our corner table would know we were talking about anything heavier than computers.
 
-All eleven days—and through the entire next week and a half as May stretched into its third week with me still sleeping peacefully upstairs at Grandpa's house—those thirty-minute breakroom lunches across from Mallory Walsh felt like stepping onto dry land after treading choppy water. It just felt *nice* having a friend my own age to talk to who never raised her voice, never made me guess hidden meanings, and genuinely liked hearing how CVTA bus headways lined up with motherboard clock multipliers. If Mallory felt anything warmer behind those perceptive blue-gray eyes when she slid the spare plastic chair clear of that quiet corner table every shift so my crutches or my wheelchair always had clean clearance, she never dropped a single hint across the timeclock—keeping every line clean and professional behind the small silver Shift Supervisor pin on her royal-blue collar.
+All through the third week of May, sleeping peacefully upstairs at Grandpa's house and eating thirty-minute lunches across from Mallory Walsh felt like stepping onto dry land after treading choppy water—while behind that small silver Shift Supervisor pin on her collar, Mallory kept every line clean, steady, and completely free of pressure.
 
 ***
 
-#### 1:10 PM, Monday, May 28 — June First Rent and the Saved Spot
+#### 12:45 PM, Saturday, May 26 & 1:10 PM, Monday, May 28 — Gwen's Payday Math and the Saved Corner Chair
 
-Nearly three full weeks after kicking me out—right on the Friday before Memorial Day, with my biweekly direct deposit freshly posted at six in the morning and June first lot rent at Pinecrest Court four days from falling due—Tammy realized I wasn't crawling back in four days this time.
+Nearly three full weeks after kicking me out—right on the Friday evening before Memorial Day, twelve hours after my biweekly Blue Tech direct deposit posted at six in the morning and four days before June first lot rent fell due out near Robert Hall—Grandpa Walter's kitchen wall phone rang.
 
-That Friday evening, Grandpa Walter's kitchen wall phone rang while Gwen was upstairs studying. When I answered, Tammy's voice came through small, shaky, and sobbing—swearing she had been miserable for nineteen days, admitting she had never taken my name off Mr. Pruitt's lease because she couldn't bear losing me, and begging me just to ride down after my Saturday shift for ten minutes on the porch so she could apologize properly in person.
+When I answered, Tammy's voice came through small, shaky, and sobbing—swearing she had been miserable for nineteen days, admitting she had never taken my name off Mr. Pruitt's lease because she couldn't bear losing me, and begging me just to ride down after my Saturday morning shift for ten minutes on the open wooden steps so she could apologize properly in person.
 
-Even with Gwen shooting me a quiet, worried look over her charcoal crutches in the foyer on Saturday afternoon, my literal sense of fairness convinced me ten minutes on an open porch couldn't trap anybody.
+At twelve-forty-five Saturday afternoon inside Grandpa's front foyer—when Gwen had still never met or even heard much about my new Blue Tech supervisor, only watching what happened under our own roof—my seventeen-year-old sister stepped straight into the center of the hallway on her tall matte-charcoal Lofstrand forearm crutches before I could transfer out to my wheelchair on the porch.
 
-Ten minutes was all Tammy needed. The second I climbed onto the wooden landing beside Mr. Pruitt's warped plywood ramp, Tammy met me barefoot in tears, apologized for every harsh word, tugged me inside out of the late-May heat, and pulled her exact camisole-off seduction move a second time until twenty-three-year-old loneliness and habit folded my resolve right back into place.
+"Nolan, stop—please don't get on the fifteen bus," Gwen said earnestly, planting both rubber crutch tips square on the foyer oak between me and the front door. "Please use your math brain and look at the kitchen calendar for ten seconds!"
+
+"Gwenny, I'm not moving my bag back in—she only asked for ten minutes on the outside steps to apologize," I said gently.
+
+"Nolan, when Grandpa spent eleven days in cardiac intensive care in January and we didn't know if he was coming home alive, Tammy didn't visit his hospital room one single time!" Gwen pleaded, her voice cracking half an octave because at seventeen—still a minor finishing sophomore year of high school with no car and zero legal say over my co-signed lease—she couldn't physically lock the front door, only try desperately to get the pattern into my head before I left. "Then she screams at you over Grandpa's heart copay and doesn't call once for nineteen whole days—until *yesterday*, the exact Friday your Blue Tech paycheck cleared, four days before June first rent is due out near Robert Hall! Yes, she always acts polite and sweet whenever she's standing in front of me and Grandpa, because smiling in a driveway for five minutes is an act! Tammy is bad for you, Nolan—she knows you're too loyal and honest to say no when somebody cries. Please stay home!"
+
+Looking up at my tall little sister's fierce, worried eyes, a small uneasy prickle actually flickered behind my ribs at that Friday payday math—yet twenty-three-year-old literal fairness still convinced me that hearing somebody's ten-minute apology in broad daylight on an open porch couldn't trap me if I left my gym bag upstairs.
+
+"I hear what you're saying about the calendar, Gwenny—that's why my clothes are staying upstairs in my closet," I promised earnestly, patting her elbow gently above her black forearm cuff. "Ten minutes on the steps so things end politely, and I'm catching the two-fifteen bus right back."
+
+Gwen closed her eyes for one helpless breath as I rolled down our covered front ramp, knowing there was nothing else a seventeen-year-old sister could legally do to hold a grown brother back.
+
+Ten minutes on the wooden landing out near Robert Hall was all Tammy needed. The second I climbed up beside Mr. Pruitt's warped plywood ramp, Tammy met me barefoot in tears, apologized for every harsh word, tugged me inside out of the late-May heat, and pulled her exact camisole-off reconciliation move a second time until twenty-three-year-old loneliness and habit folded my resolve right back into place.
 
 [Note to the AI: Fade to black here as Tammy uses physical intimacy a second and final time ahead of June rent to pull Nolan back after their nearly three-week second breakup. Per safety guardrails, write strictly around any sexual scene with zero explicit description and zero nudity/sexual artwork; resume afterward in the Monday employee breakroom.]
 
-On Memorial Day afternoon back in the Emerald Creek Blue Tech breakroom, my ears burned hot with quiet embarrassment as I unwrapped my sandwich across from Mallory Walsh and admitted plainly—because lying wasn't in my vocabulary—that I had ridden the fifteen bus in from Pinecrest Court again this morning.
+On Memorial Day afternoon back in the Emerald Creek Blue Tech breakroom, my ears burned hot with quiet embarrassment as I unwrapped my sandwich across from Mallory Walsh and admitted plainly—because lying wasn't in my vocabulary—that I had ridden the fifteen bus in from near Robert Hall again this morning.
 
-I half-braced myself for Mallory to scoff, roll her eyes, or give up on wasting her lunch breaks on somebody foolish enough to fall for the same loop twice.
+I half-braced myself for Mallory to scoff, lecture me that Gwen had been right, or tell me flat-out to dump Tammy—which, embarrassed and defensive as my chest already felt, probably would have made me clam right up and think she just wanted us broken up.
 
-Mallory didn't roll her eyes once.
+Mallory didn't roll her eyes or lecture me once.
 
-For two quiet seconds behind her thin silver wire-rimmed glasses, her jaw tightened half a millimeter—making it crystal clear without a single lecture how much she hated the way Tammy treated me—before she exhaled slowly, adjusted the blue ballpoint pen behind her right ear, and tapped the gray Formica right in front of my lunch sack.
+For two quiet seconds behind her thin silver wire-rimmed glasses, her jaw tightened half a millimeter—swallowing every frustrated word on her tongue with sheer iron discipline because she knew pushing me before I was ready would cost me the one safe table I had at work—before she exhaled slowly, adjusted the blue ballpoint pen behind her right ear, and tapped the gray Formica right in front of my lunch sack.
 
-"Corner spot's still yours every lunch punch, Nolan," Mallory said evenly, sliding a printed three-page Quantum OS 2000 driver-compatibility chart across the table so my eyes had something steady to read. "Just remember what I told you about bad processes—and don't let anybody down off Route 13 convince you you're hard to get along with. You're the easiest person to talk to in this whole store."
+"Corner spot's still yours every lunch punch, Nolan," Mallory said evenly, sliding a printed three-page Quantum OS 2000 driver-compatibility chart across the table so my eyes had something steady to read. "Just remember what I told you about bad processes—and don't let anybody out near Robert Hall convince you you're hard to get along with. You're the easiest person to talk to in this whole store."
 
 My throat went unexpectedly warm as I picked up the compatibility sheet.
 
-Even after moving back into Tammy's trailer for June and July, Tammy's old trick had permanently lost half its power—because five days a week at that quiet corner breakroom table, alongside Sunday afternoons at Grandpa Walter's kitchen table with Gwen, my brain now had hard, undeniable proof of what real kindness actually sounded like. The next time Tammy's temper turned ugly, there wasn't going to be a third trip back.
+Even after moving back into Tammy's trailer for June and July, Tammy's old trick had permanently lost half its power—because between Gwen's Friday-payday calendar math echoing inside my head on Sundays and Mallory's quiet, unpressured kindness five days a week at that corner breakroom table, my brain now had hard, undeniable proof of what real care actually looked like. The next time Tammy's temper turned ugly, there wasn't going to be a third trip back.
 
 ### Part 11: Route 13, Forty-Eight Hours' Notice, and the Locker Alcove on Monticello
 
@@ -1214,7 +2242,7 @@ Looking across the cramped kitchenette at Tammy shoving clothes into a suitcase 
 
 Barely three weeks after that night, terrified of working regular payroll hours for fear of losing her monthly SSI check, Food Stamps, and Virginia Medicaid, Tammy had talked me into moving out of Grandpa Walter's house and into her trailer—turning my easy four-block walk to Blue Tech into a grueling two-bus Route 15 cutback-transfer haul through Military Highway and Old Emerald Creek Road every shift. And for a long while, everything really *had* been wonderful. Tammy had stayed sweet and polite, respected Grandpa Walter, treated Gwen kindly—even if having to tilt her five-foot-nothing chin thirteen inches straight up at my neurotypical six-foot-one little sister visibly unsettled her, especially once she spotted the pencil mark on Grandpa's kitchen doorframe showing Gwen had already hit five feet flat at ten years old—and accepted without complaint that Gwen was the absolute center of my universe and would always come first in my life. Then the mood swings started. Twice over the past year, Tammy had dramatically broken up with me—first for four miserable days last September when I thought missing an unspoken hint was all my fault, and then for nearly three full weeks back in May until June lot rent came due—only to reel me right back in afterward by parading around the hot trailer barefoot and completely naked or tugging up her braless shelf-bra camisole to flash me until my lonely resolve folded.
 
-Two full years in, at twenty-three, part of me knew deep down I needed to break up with her for good—yet getting myself, my wheelchair, and my crutches safely out of an isolated trailer park off Route 13 without triggering a full-blown explosion had kept me walking on eggshells for weeks.
+Two full years in, at twenty-three, part of me knew deep down I needed to break up with her for good—yet getting myself, my wheelchair, and my crutches safely out of an isolated trailer park near Robert Hall without triggering a full-blown explosion had kept me walking on eggshells for weeks.
 
 Then, at quarter past eight on my Tuesday day off from Blue Tech, Tammy had slammed her bedroom closet open, hauled out an overstuffed rolling suitcase, slipped a pastel baby-blue zip-up fleece cardigan over her snug white ribbed shelf-bra camisole—the built-in elastic shelf liner giving her full support without needing a bra underneath—for the bus air-conditioning, and announced on pure day-of impulse that we were riding CVTA into the Norfolk Pathfinder station right now to buy two walk-up intercity tickets out of town, refusing to even tell me *where* she wanted to go until we got to the terminal.
 
@@ -1226,7 +2254,7 @@ Second, having ridden Pathfinder before, my rule-memorizing brain knew Pathfinde
 
 "Quit sitting there daydreaming and roll out on the porch so I can lock the deadbolt," Tammy snapped, shoving an envelope of crumpled twenties into her purse.
 
-Out the front-middle door, I braked both steel push-rims carefully inch by inch down Mr. Pruitt's steep, uninspected wooden wheelchair ramp—its weathered half-inch plywood belly groaning and flexing over the loose cinder blocks while the raw two-by-four rail swayed beside my elbow—before rolling down the rutted gravel lane past sagging trailer skirting, weeds, and overflowing dumpsters within easy reach of where the buses met up along Robert Hall Boulevard. Getting into Downtown Norfolk meant catching CVTA Route 6 or Route 13, whichever showed up first. When we reached the cracked curb along the Route 13 corridor, a forty-foot high-floor Beacon V coach wearing old nineties white, navy, and teal Tidewater stripes with a rectangular white CVTA decal beside the front doors rumbled up first on Route 13.
+Out the front-middle door, I braked both steel push-rims carefully inch by inch down Mr. Pruitt's steep, uninspected wooden wheelchair ramp—its weathered half-inch plywood belly groaning and flexing over the loose cinder blocks while the raw two-by-four rail swayed beside my elbow—before rolling down the rutted gravel lane past sagging trailer skirting, weeds, and overflowing dumpsters within easy reach of where the buses met up along Robert Hall Boulevard. Getting into Downtown Norfolk meant catching CVTA Route 6 or Route 13, whichever showed up first. When we reached the cracked curb out along Robert Hall Boulevard, a forty-foot high-floor Beacon V coach wearing old nineties white, navy, and teal Tidewater stripes with a rectangular white CVTA decal beside the front doors rumbled up first on Route 13.
 
 The operator pulled the air brake, flipped a dashboard toggle so the three steep front stairwell steps flattened into the horizontal steel platform of the Elevate-U hydraulic wheelchair lift, and lowered it smoothly to the concrete. Tammy let out an exaggerated, put-upon sigh right behind my push-handles the entire thirty seconds it took the hydraulic arms to raise my wheelchair three feet up to the cabin floor and lock the floor straps in place.
 
@@ -2603,7 +3631,7 @@ Across the oak-and-laminate breakfast table, Grandpa Walter rinsed two oatmeal b
 
 Normally, Nolan called our kitchen line every Tuesday morning on his Week A day off just to ask how Grandpa's blood pressure looked and check whether my clunky gray laptop had blue-screened on Quantum OS 98 again. Yesterday—Wednesday—had come and gone in complete silence too.
 
-Part of my seventeen-year-old brain knew the simplest, uglier explanation without needing a crystal ball: Tammy. Back in May, Tammy had blown up over nothing and thrown Nolan out of her Pinecrest Court trailer off Route 13 for three straight weeks until June first lot rent came due, and all August long Nolan had let slip on Sundays that Tammy was picking loud morning fights with him whenever he spent ten minutes on the phone with us. When Nolan went quiet for three or four days, it almost always meant Tammy was sulking in that aluminum single-wide and making him walk on eggshells around the landline.
+Part of my seventeen-year-old brain knew the simplest, uglier explanation without needing a crystal ball: Tammy. Back in May, Tammy had blown up over nothing and thrown Nolan out of her Pinecrest Court trailer near Robert Hall for three straight weeks until June first lot rent came due, and all August long Nolan had let slip on Sundays that Tammy was picking loud morning fights with him whenever he spent ten minutes on the phone with us. When Nolan went quiet for three or four days, it almost always meant Tammy was sulking in that aluminum single-wide and making him walk on eggshells around the landline.
 
 Yet when I glanced up at the round kitchen wall clock—*9:12 AM*—and compared it against Nolan's neat block handwriting on the refrigerator card, a cold little prickle ran down the back of my neck.
 
@@ -2666,7 +3694,7 @@ All the warmth drained straight out of my fingers. Across the kitchen, seventy-n
 
 Four minutes later, a clean silver four-door compact pulled up behind Grandpa Walter's sedan. Unclipping her royal-blue store lanyard before walking briskly up our covered front-porch ramp from the driveway, twenty-three-year-old Mallory Walsh—five-foot-five with a copper-auburn ponytail, thin silver wire-rimmed glasses, freckles, and a blue ballpoint pen tucked neatly behind her right ear—didn't waste ten seconds on corporate small talk.
 
-By quarter to ten, with Grandpa Walter holding down our kitchen landline in case Nolan found a payphone and my folded manual wheelchair tucked into Mallory's trunk alongside my charcoal crutches, I rode in the passenger seat of Mallory's silver compact out to the rutted gravel lanes of Pinecrest Court off Route 13.
+By quarter to ten, with Grandpa Walter holding down our kitchen landline in case Nolan found a payphone and my folded manual wheelchair tucked into Mallory's trunk alongside my charcoal crutches, I rode in the passenger seat of Mallory's silver compact out to the rutted gravel lanes of Pinecrest Court near Robert Hall.
 
 Tammy's rusty single-wide sat padlocked behind Mr. Pruitt's wobbly cinder-block plywood ramp, curtains drawn tight. Next door, however, an older retired shipyard pipefitter watering tomato pots in flip-flops took one look at my charcoal forearm crutches through the open car window and spilled the whole story before Mallory finished her first question.
 
@@ -4071,7 +5099,7 @@ Grandpa Walter had kept his word. Even after his tired heart finally slipped ont
 
 *[On other Story Paths:]*
 
-"Best birthday since I was ten," Gwen declared, eyes shining as she cut Grandpa the corner piece with extra frosting first. "Grandpa's at the table, my big brother's free of that trailer park off Route 13 for good, and nobody from city social services can ever put my name on a minor ward list."
+"Best birthday since I was ten," Gwen declared, eyes shining as she cut Grandpa the corner piece with extra frosting first. "Grandpa's at the table, my big brother's free of that trailer park near Robert Hall for good, and nobody from city social services can ever put my name on a minor ward list."
 
 Across the table, Grandpa Walter gave me one small, unmistakable nod.
 
@@ -4165,7 +5193,7 @@ Before I could even pretend I was just rubbing my eyes, six-foot-one Gwen lowere
 
 Gwen pulled back just enough to cup both sides of my face in her palms, her own green-hazel eyes shining bright and wet for the first time all month as she spoke in plain, literal truth.
 
-"Listen to me, Nolan Lennox—I hate losing this house with every bone in my body too," my eighteen-year-old sister whispered fiercely. "Do you know why I fought three banks and two tax offices so hard these past three weeks? Because of you, Nolan. All two years while Tammy had you trapped over off Route 13, all I wanted was to get my brother back inside his trusted safe place—where Grandpa built every ramp and doorway around us, where your autism never had to brace for shouting or surprises, and where everything followed one calm routine. It breaks my heart that the medical loan won't let us keep Grandpa's roof. Yet listen to me: Grandpa Walter spent our whole childhood translating a sharp-edged neurotypical world for you, and the morning he passed away, that job passed into my hands. I got my brother back, nobody is ever yelling at you under our roof again, and you and I are turning Studio 205 into your new safe place for the rest of our lives. Now hand me the utility stack and open my laptop so we knock the rest out side by side."
+"Listen to me, Nolan Lennox—I hate losing this house with every bone in my body too," my eighteen-year-old sister whispered fiercely. "Do you know why I fought three banks and two tax offices so hard these past three weeks? Because of you, Nolan. All two years while Tammy had you trapped out near Robert Hall, all I wanted was to get my brother back inside his trusted safe place—where Grandpa built every ramp and doorway around us, where your autism never had to brace for shouting or surprises, and where everything followed one calm routine. It breaks my heart that the medical loan won't let us keep Grandpa's roof. Yet listen to me: Grandpa Walter spent our whole childhood translating a sharp-edged neurotypical world for you, and the morning he passed away, that job passed into my hands. I got my brother back, nobody is ever yelling at you under our roof again, and you and I are turning Studio 205 into your new safe place for the rest of our lives. Now hand me the utility stack and open my laptop so we knock the rest out side by side."
 
 * * *
 
@@ -4259,7 +5287,7 @@ The first puzzle announced itself right after supper when I carried my sleep shi
 
 *[On other Story Paths:]*
 
-Nolan agreed quietly—yet ten minutes later, when he unbuttoned his royal-blue Blue Tech work polo beside his oak dresser under the swiveled rabbit-ear television, my heart pinched hard. Instantly my brother pulled his shoulders inward and angled his stocky five-foot-seven chest hurriedly toward the plaster wall, bracing himself as if waiting for Tammy's cruel voice from that trailer off Route 13 to sneer at his soft waist or the old childhood brace marks above his ankles.
+Nolan agreed quietly—yet ten minutes later, when he unbuttoned his royal-blue Blue Tech work polo beside his oak dresser under the swiveled rabbit-ear television, my heart pinched hard. Instantly my brother pulled his shoulders inward and angled his stocky five-foot-seven chest hurriedly toward the plaster wall, bracing himself as if waiting for Tammy's cruel voice from that trailer near Robert Hall to sneer at his soft waist or the old childhood brace marks above his ankles.
 
 * * *
 
@@ -4660,7 +5688,7 @@ Gwen reached toward the kitchen end of our small rectangle, popped open the tiny
 
 *[On other Story Paths:]*
 
-For just a second, the word *dark* snagged on an ugly memory I hated—losing our adapted childhood house off Eden Way North after every bank rejected us, that suffocating single-wide trailer off Route 13 in Chesapeake, and Tammy trying to drag me across the country on Pathfinder to Washington state a year ago. My jaw tightened half a millimeter before I realized my expression had shifted.
+For just a second, the word *dark* snagged on an ugly memory I hated—losing our adapted childhood house off Eden Way North after every bank rejected us, that suffocating single-wide trailer near Robert Hall in Chesapeake, and Tammy trying to drag me across the country on Pathfinder to Washington state a year ago. My jaw tightened half a millimeter before I realized my expression had shifted.
 
 Gwen spotted it instantly. She always did.
 
