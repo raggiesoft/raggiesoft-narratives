@@ -2,7 +2,7 @@
 title: "The Uncharted Waystation"
 ---
 
-# Book One: Tidewater and Studio 205
+# Book Two: Tidewater and Studio 205
 
 ## Chapter 1: Two Names on One Studio Lease
 
@@ -507,7 +507,7 @@ Rolling back out toward Aisle Four five minutes later with twenty-two months of 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-emerald-creek-food-court-1999)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-emerald-creek-food-court-1999)*
 
 # Story Path: Miss the Hint Completely — Think She Means Wheelchair Lifts & Take Her Number {#crossroads-path-miss-food-court-hint-mainline}
 
@@ -515,7 +515,7 @@ Rolling back out toward Aisle Four five minutes later with twenty-two months of 
 
 *[← Return to the Story Crossroads](#crossroads-emerald-creek-food-court-1999)*
 
-# Book One: Tidewater and Studio 205
+# Book Two: Tidewater and Studio 205
 
 ## Chapter 1: Two Names on One Studio Lease
 
@@ -1038,7 +1038,7 @@ Rolling back out toward Aisle Four five minutes later with twenty-two months of 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-pinecrest-clinic-papers-1999)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-pinecrest-clinic-papers-1999)*
 
 # Story Path: Let the Printed Clinic Papers Calm Your Nerves & Stay the Night {#crossroads-path-stay-first-night-mainline}
 
@@ -1046,7 +1046,7 @@ Rolling back out toward Aisle Four five minutes later with twenty-two months of 
 
 *[← Return to the Story Crossroads](#crossroads-pinecrest-clinic-papers-1999)*
 
-# Book One: Tidewater and Studio 205
+# Book Two: Tidewater and Studio 205
 
 ## Chapter 1: Two Names on One Studio Lease
 
@@ -1455,7 +1455,7 @@ Rolling back out toward Aisle Four five minutes later with twenty-two months of 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-sunday-morning-after-1999)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-sunday-morning-after-1999)*
 
 # Story Path: Stay Together Through November Toward Tammy's Lease Talk {#crossroads-path-keep-dating-toward-november}
 
@@ -1463,7 +1463,7 @@ Rolling back out toward Aisle Four five minutes later with twenty-two months of 
 
 *[← Return to the Story Crossroads](#crossroads-sunday-morning-after-1999)*
 
-# Book One: Tidewater and Studio 205
+# Book Two: Tidewater and Studio 205
 
 ## Chapter 1: Two Names on One Studio Lease
 
@@ -1838,7 +1838,7 @@ Rolling back out toward Aisle Four five minutes later with twenty-two months of 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-pinecrest-trailer-downgrade-1999)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-pinecrest-trailer-downgrade-1999)*
 
 # Story Path: Agree to Split Lot Rent & Meet Mr. Pruitt on Saturday Morning {#crossroads-path-sign-pinecrest-lease-mainline}
 
@@ -1846,7 +1846,7 @@ Rolling back out toward Aisle Four five minutes later with twenty-two months of 
 
 *[← Return to the Story Crossroads](#crossroads-pinecrest-trailer-downgrade-1999)*
 
-# Book One: Tidewater and Studio 205
+# Book Two: Tidewater and Studio 205
 
 ## Chapter 1: Two Names on One Studio Lease
 
@@ -2484,7 +2484,7 @@ With a Chesapeake sheriff's deputy standing civil standby outside Pinecrest Cour
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-norfolk-bay-four-boarding-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-norfolk-bay-four-boarding-2001)*
 
 # Story Path: Tammy Keeps Her Sweet Week-One Voice — Let Them Load Your Chair & Board {#crossroads-path-seattle-pathfinder-exodus}
 
@@ -2611,7 +2611,7 @@ Swiping my thirty-day CVTA pass without spending a cent beyond my quarter phone 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-hampton-transit-center-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-hampton-transit-center-2001)*
 
 # Story Path: Believe Tammy's Richmond Promise & Stay on the Coach {#crossroads-path-continue-past-hampton}
 
@@ -2706,7 +2706,7 @@ Stringing the Peninsula spine smoothly together from memory—Route 116 south do
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-newport-news-ft-eustis-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-newport-news-ft-eustis-2001)*
 
 # Story Path: Stay in Row Seven Until Tammy Returns & Roll Toward Williamsburg {#crossroads-path-continue-past-newport-news}
 
@@ -2793,7 +2793,7 @@ Swiping my CVTA thirty-day pass with a reassuring beep as the operator logged *"
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-williamsburg-station-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-williamsburg-station-2001)*
 
 # Story Path: Leave Tidewater Transit Behind & Continue Up I-64 to Richmond {#crossroads-path-continue-past-williamsburg}
 
@@ -2886,7 +2886,7 @@ Ninety-five minutes later, seventy-nine-year-old Grandpa Walter pulled his silve
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-richmond-terminal-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-richmond-terminal-2001)*
 
 # Story Path: Freeze at Tammy's Baggage Threat & Board Gate Two West {#crossroads-path-continue-past-richmond}
 
@@ -2975,7 +2975,7 @@ Rolling off into Monticello Avenue in Downtown Norfolk at twelve minutes past on
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-roanoke-blue-ridge-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-roanoke-blue-ridge-2001)*
 
 # Story Path: Stay Silent Beside Tammy & Roll Down Dark Interstate 81 {#crossroads-path-continue-past-roanoke}
 
@@ -3060,7 +3060,7 @@ Inside the warm brick Bristol office, the kind night clerk brewed a fresh pot of
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-bristol-state-line-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-bristol-state-line-2001)*
 
 # Story Path: Stay in Row Seven as the Coach Crosses Into Tennessee {#crossroads-path-continue-past-bristol}
 
@@ -3179,7 +3179,7 @@ Sitting down onto my own wheelchair seat on dry concourse terrazzo felt like bre
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-nashville-terminal-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-nashville-terminal-2001)*
 
 # Story Path: Climb Back Onto Gate Five & Watch the Norfolk Bus Pull Away {#crossroads-path-continue-past-nashville}
 
@@ -3290,7 +3290,7 @@ Using Grandpa Walter's Tidewater Maritime Credit Union card for a clean airport 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-st-louis-airport-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-st-louis-airport-2001)*
 
 # Story Path: Let Tammy Wave Off Help & Merge Back Onto I-70 West {#crossroads-path-continue-past-st-louis}
 
@@ -3383,7 +3383,7 @@ Hearing a Kansas state trooper confirm over the receiver that I had just gotten 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-colby-kansas-plaza-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-colby-kansas-plaza-2001)*
 
 # Story Path: Obey Tammy's Snap & Climb Back Aboard Toward Colorado {#crossroads-path-continue-past-colby}
 
@@ -3464,7 +3464,7 @@ Ten minutes later, after reaching Grandpa Walter and Gwen off Eden Way North, Gr
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p013) • [← Return to the Story Crossroads](#crossroads-denver-terminal-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p013) • [← Return to the Story Crossroads](#crossroads-denver-terminal-2001)*
 
 # Story Path: Bite Your Tongue & Board Gate Eight Up US-287 Toward Laramie {#crossroads-path-continue-past-denver}
 
@@ -3601,7 +3601,7 @@ That evening, after Gwen printed *Gwendolyn M. Lennox* right beside *Nolan W. Le
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p019) • [← Return to the Story Crossroads](#crossroads-salt-lake-midnight-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p019) • [← Return to the Story Crossroads](#crossroads-salt-lake-midnight-2001)*
 
 # Story Path: Let Tammy Pull You Onto Gate Nine Overnight Toward Pasco {#crossroads-path-continue-past-salt-lake}
 
@@ -3944,7 +3944,7 @@ That evening, once Danny and Mallory headed home and Gwen printed *Gwendolyn M. 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p019) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p019) • [← Return to the Story Crossroads](#crossroads-chesapeake-thursday-phone-check-2001)*
 
 # Story Path: Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight {#crossroads-path-pasco-unwarned-meal-stop}
 
@@ -4205,7 +4205,7 @@ That night, once Gwen printed *Gwendolyn M. Lennox* beside *Nolan W. Lennox* on 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c001-p019) • [← Return to the Story Crossroads](#crossroads-pasco-family-restroom-door-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p019) • [← Return to the Story Crossroads](#crossroads-pasco-family-restroom-door-2001)*
 
 # Story Path: Too Exhausted and Scared of Tammy's Temper to Make a Loud Scene {#crossroads-path-seattle-full-exodus-rescue}
 
@@ -5009,7 +5009,7 @@ Nobody had to hurry anywhere tonight. Outside on West Brambleton Avenue, autumn 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c001-p001) • [← Return to the Story Crossroads](#crossroads-pasco-family-restroom-door-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e003-c001-p001) • [← Return to the Story Crossroads](#crossroads-pasco-family-restroom-door-2001)*
 
 ***
 
@@ -5029,7 +5029,7 @@ Nobody had to hurry anywhere tonight. Outside on West Brambleton Avenue, autumn 
 
 *[← Return to the Story Crossroads](#crossroads-norfolk-pathfinder-terminal-2001)*
 
-# Book One: Tidewater and Studio 205
+# Book Two: Tidewater and Studio 205
 
 ## Chapter 1: Two Names on One Studio Lease
 
@@ -5151,11 +5151,11 @@ Even better, when I worked up the nerve at our quiet breakroom corner table the 
 
 ***
 
-#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e001-c001-p013}
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e002-c001-p013}
 
 ***
 
-# Book One: Tidewater and Studio 205
+# Book Two: Tidewater and Studio 205
 
 ## Chapter 1: Two Names on One Studio Lease
 
@@ -5790,11 +5790,11 @@ Three feet away through the half-open white doorway of Studio 205, eighteen-year
 
 ***
 
-#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e001-c001-p019}
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e002-c001-p019}
 
 ***
 
-# Book One: Tidewater and Studio 205
+# Book Two: Tidewater and Studio 205
 
 ## Chapter 1: Two Names on One Studio Lease
 
@@ -5984,11 +5984,11 @@ Outside our rectangular room, the world kept treating two crutch-and-wheelchair 
 
 ***
 
-#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e002-c001-p001}
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e003-c001-p001}
 
 ***
 
-# Book Two: Vaeloria — Beyond the Studio Rift
+# Book Three: Vaeloria — Beyond the Studio Rift
 
 ## Chapter 1: No Wheelchairs in the Star-Moss
 
@@ -6509,7 +6509,7 @@ Test-spinning a whisper-smooth circle on the rose-quartz floor beside Nolan's ch
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c005-p001) • [← Return to the Story Crossroads](#crossroads-borderland-three-roads)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e003-c005-p001) • [← Return to the Story Crossroads](#crossroads-borderland-three-roads)*
 
 # Story Path: The Whisperwood Cushion-Moss Road {#crossroads-path-whisperwood-moss-road}
 
@@ -6721,7 +6721,7 @@ Test-spinning a whisper-smooth circle on the rose-quartz floor beside Nolan's ch
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c005-p001) • [← Return to the Story Crossroads](#crossroads-borderland-three-roads)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e003-c005-p001) • [← Return to the Story Crossroads](#crossroads-borderland-three-roads)*
 
 # Story Path: The Brass Counterweight Gondola Way {#crossroads-path-brass-counterweight-way}
 
@@ -6935,15 +6935,15 @@ Test-spinning a whisper-smooth circle on the rose-quartz floor beside Nolan's ch
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c005-p001) • [← Return to the Story Crossroads](#crossroads-borderland-three-roads)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e003-c005-p001) • [← Return to the Story Crossroads](#crossroads-borderland-three-roads)*
 
 ***
 
-#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e002-c005-p001}
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e003-c005-p001}
 
 ***
 
-# Book Two: Vaeloria — Beyond the Studio Rift
+# Book Three: Vaeloria — Beyond the Studio Rift
 
 ## Chapter 5: First Night Beneath the Twin-Moon Skylight
 
