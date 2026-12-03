@@ -20519,7 +20519,7 @@ Beside me on the Queen air mattress, Jessica was already wide awake, her express
 
 The moment Delores stomped downstairs toward the first floor, Jessica and I moved with silent military precision right on the clean perimeter of our air mattress.
 
-First, I helped Jessica get dressed for Redmond—guiding her into sharp, tailored business-casual slacks, leather shoes, and her crisp dark blue polo shirt stitched on the left breast in metallic silver thread beneath the Quantum emblem: *Jessica Ragsdale — Senior Technical Program Manager*. Next, she handed me clean heavy sweatpants and a dark blue Quantum retreat t-shirt so I was wearing a matching piece of her corporate armor too. Finally, while packing up her deflated mattress and bedding, I unplugged my battered Apex Meridian 110L laptop, slid it with its power brick and my wallet into my nylon backpack, and zipped it shut—leaving my two worn suitcases propped untouched by the closet as decoys.
+First, I helped Jessica get dressed—guiding her into sharp, tailored business-casual slacks, leather shoes, and a crisp dark blue polo shirt stitched on the left breast in metallic silver thread beneath the Quantum emblem: *Jessica Ragsdale — Senior Technical Program Manager*. Jessica never wore a company logo shirt on a regular workday back on the Redmond campus; she packed it strictly for off-site conferences and external deployments like Vancouver where clients needed to know on sight they were speaking to a Quantum lead, and she put it on this morning specifically to intimidate Delores into silence on the way to Kent Station. Next, she handed me clean heavy sweatpants and a dark blue Quantum retreat t-shirt so I was wearing a matching piece of her corporate armor too. Finally, while packing up her deflated mattress and bedding, I unplugged my battered Apex Meridian 110L laptop, slid it with its power brick and my wallet into my nylon backpack, and zipped it shut—leaving my two worn suitcases propped untouched by the closet as decoys.
 
 Scooping Jessica into my arms, I carried her carefully down the steep carpeted stairs, lowered her into her collapsible manual wheelchair by the front door, and rolled into the living room with my backpack slung over one shoulder.
 
@@ -20756,7 +20756,7 @@ Rachel dropped her return clipboard flat onto the counter and broke into a dead 
 
 Wrapping both arms around her back and lifting my five-foot-seven baby sister clean off her black work shoes in a massive, deep-pressure bear hug, I buried my face against her shoulder while she framed my cheeks with both hands and planted a fierce, joyful kiss right on my cheek—nobody seething behind us, nobody timing the clock, and zero fear anywhere in the building.
 
-"Look at you—you look clean, you look rested, and she isn't anywhere near you!" Rachel breathed, squeezing my ribs one more time before her fifteen-minute break window ticked down and Kristin wrapped me in a solid, welcoming hug of her own before heading out toward her 212A college bus. "Head back up to Jess's for lunch, Bear—the second that clock hits two o'clock, Kristin and I are bringing our weekend bags straight up to Renton!"
+"Look at you—you look clean, you look rested, and she isn't anywhere near you!" Rachel breathed, squeezing my ribs one more time before her fifteen-minute break window ticked down while Kristin offered me a warm, respectful wave from a careful step back—instinctively giving my personal space all the room in the world—before heading out toward her 212A college bus. "Head back up to Jess's for lunch, Bear—the second that clock hits two o'clock, Kristin and I are bringing our weekend bags straight up to Renton!"
 
 Feeding crisp QEFCU quarters into the northbound 574 farebox ten minutes later, watching Pierce County roll past the window on my way back up to Renton, I couldn't stop smiling the entire ride north.
 
@@ -20897,7 +20897,7 @@ Embroidered onto the left breast in bright metallic silver thread was the sweepi
 *Jessica Ragsdale*
 *Senior Technical Program Manager*
 
-To me, it was simply the work shirt my big sister wore, familiar from cell-phone pictures she had sent over the years. Yet inside that squalid bedroom, it wasn't a disposable plastic name tag you unpinned at the end of a shift; the title was woven permanently into the fabric like literal corporate armor.
+To me, I had seen that polo before in snapshots from her corporate travel. On a normal workday back on the Redmond campus, nobody in Building 35 walked around wearing a company logo shirt; Jessica kept that embroidered polo strictly for off-site conferences and external partner deployments like Vancouver, where outsiders needed to know on sight that they were speaking to a Quantum lead. Pulling it out of her bag inside Aunt Lynne's house this morning was pure, calculated psychological warfare—putting on unmistakable institutional armor specifically to scare Delores on the way to Kent Station.
 
 Reaching into her canvas bag one more time, Jessica handed me clean heavy sweatpants and a thick dark blue Quantum t-shirt from a company retreat.
 
@@ -22383,7 +22383,7 @@ I screamed out in pain, my knees buckling violently as I ripped myself backward 
 
 "What’s wrong?!" Rachel gasped, her hands flying up to her mouth in pure panic.
 
-"Michael!" Kristin shouted, lunging forward to catch my arm before I hit the floor.
+"Michael!" Kristin shouted, lunging half a step forward with her hands open before catching herself just short of my personal space as I braced my palm hard against the edge of the mattress to keep from hitting the floor.
 
 From the hallway, the rubber tires of Jessica's wheelchair squeaked loudly against the linoleum. She hadn't even started dinner yet. She wheeled back into the bedroom at maximum speed, her eyes darting across the room to assess the threat. "What happened?!"
 
@@ -22895,6 +22895,10 @@ She understood exactly what the gesture meant. Her Bear was officially back onli
 
 **Date:** 2006-11-17 at 18:00 America/Los_Angeles
 
+![Kristin, Rachel, Michael, and Jessica relaxing barefoot in thin cotton undershirts and soft cotton jersey drawstring lounge pants in Jessica's warm Renton living room after their Franklin's Market run]({{CDN}}/raggiesoft-books/images/scenes/rachel/b015/renton_post_franklins_jersey_loungewear_2006.jpg)
+
+![Michael closes his eyes in complete safety as he rests his head against taller Kristin's chest on Jessica's Renton sofa, witnessed closely by Rachel beside him and Jessica in her manual wheelchair]({{CDN}}/raggiesoft-books/images/scenes/rachel/b015/renton_kristin_first_safe_embrace_2006.jpg)
+
 #### 6:00 PM — The Lost Sentinel
 
 The digital clock in the corner of the 17-inch widescreen shifted to 6:00 PM.
@@ -22986,11 +22990,11 @@ By the time the paper plates were cleared from the coffee table, the adrenaline 
 
 Jessica recognized the shift in my baseline immediately.
 
-"Alright," Jessica announced, wheeling her chair back from the living room area. "Command center is officially powered down for the night. Let's get some sleep."
+"Alright," Jessica announced, wheeling her chair back slightly as the white electric baseboard heater beneath the living-room window hummed steadily against the freezing November night. "Command center is officially powered down for the evening. Let's get out of our street clothes and decompress."
 
-The second the directive was given, Rachel moved. She grabbed my hand, her grip tight and urgent, and practically dragged me down the short hallway into Jessica's bedroom. She wasn't just eager for rest; her separation anxiety was still completely redlining. The sun had gone down, plunging the outside world into darkness, and her traumatized brain was desperately demanding that the pack consolidate and lock the perimeter.
+The second the directive was given, Rachel moved. She grabbed my hand, her grip tight and urgent, and pulled me down the short hallway into Jessica's bedroom. Her separation anxiety was still completely redlining; the sun had gone down, plunging the outside world into darkness, and she refused to let me leave her line of sight for any reason.
 
-Kristin had left our freshly laundered, brand-new Franklin's Market sleepwear sitting in a neat stack on the edge of Jessica's mattress. The sharp chemical smell of the retail sizing starch was completely gone, replaced by the clean, comforting scent of standard laundry detergent.
+Kristin had left our freshly laundered, brand-new Franklin's Market loungewear sitting in a neat stack on the edge of Jessica's mattress—thin, breathable cotton undershirts paired with soft, lightweight cotton jersey drawstring lounge pants so nobody would overheat with the apartment heater running. The sharp chemical smell of the retail sizing starch was completely gone, replaced by the clean, comforting scent of standard laundry detergent.
 
 Rachel grabbed her stack of clothes with her left hand, never letting go of my right hand.
 
@@ -22998,13 +23002,31 @@ We didn't close the bedroom door, and neither of us turned around or asked for s
 
 For Rachel and me, turning our backs meant creating a visual blind spot. It meant breaking the tether.
 
-I pulled my shirt over my head, and Rachel unbuttoned her top at the exact same time. We stood perfectly facing each other in the dim light of the bedroom, maintaining an absolute, unbroken visual lock as we changed into our new, clean nightclothes. She needed to see the physical geometry of my existence—to verify that my chest was rising and falling, and that I was actually standing right in front of her. I needed the exact same proof from her.
+I pulled my shirt over my head, and Rachel unbuttoned her top at the exact same time. We stood perfectly facing each other in the dim light of the bedroom, maintaining an absolute, unbroken visual lock as we changed into our thin cotton undershirts and soft jersey drawstring pants. She needed to see the physical geometry of my existence—to verify that my chest was rising and falling, and that I was actually standing right in front of her. I needed the exact same proof from her.
 
-The second her oversized t-shirt was pulled down, she closed the half-step of distance between us. She wrapped her arms around my torso, burying her face into my shoulder in a fierce, heavy hug. The deep pressure instantly grounded my lagging nervous system.
+The second her heather-grey cotton tee was pulled down, she closed the half-step of distance between us. She wrapped her arms around my torso, burying her face into my shoulder in a fierce, heavy hug. The deep pressure instantly grounded my lagging nervous system.
 
-With Rachel clinging to my side, we stepped back out into the hallway, giving Jessica and Kristin the room to change.
+Barefoot on the warm floorboards, with Rachel clinging tightly to my side, we walked back out into the living room so Jessica and Kristin could take the bedroom to change.
 
-Ten minutes later, all four of us were gathered back in the bedroom.
+Five minutes later, Jessica wheeled back out in a muted plum cotton undershirt and black cotton jersey lounge pants, her bare feet resting comfortably on her footrests, with Kristin right behind her in a slate-blue cotton tee and dark navy drawstring pants. Before turning in for the night, all four of us settled together around the taupe living-room sofa under the amber glow of the end-table lamp—Kristin taking the left cushion, Rachel curling against my chest in the middle, and Jessica locking her brakes right beside the right armrest to lean her head warmly against my other shoulder.
+
+Sitting there in the quiet hum of the baseboard heat, the full weight of what these three women were doing for me finally settled over my chest. None of us had to rush out the door in the morning; we were staying right here in Renton until it was time to catch tomorrow's train down to Portland for live wrestling. Jessica had cleared her schedule, and both Rachel and Kristin had taken these days off from their part-time retail jobs—completely unpaid shifts for both of them, with Jessica quietly promising to cover every single bill and expense so nobody had to leave the perimeter.
+
+Earlier at the computer desk, grieving the way Delores had forced me to lose Ashley's contact information, I had thought my childhood Sentinel was irredeemably gone. Yet sitting two feet to my right on the sofa was my little sister's best friend—a young woman who didn't share a drop of blood with me, who had washed the starch out of my clothes, given up her own paycheck without blinking, and respected every single inch of my personal space since the moment I broke away from Delores. Not once in two days had Kristin crowded me, grabbed my arm, or expected so much as a handshake.
+
+And because both Jessica and Rachel trusted Kristin with their lives, the iron wall inside my chest finally gave way.
+
+Sensing what my posture was asking before I even found the words, Rachel shifted smoothly onto the right cushion beside me—never breaking visual contact for even half a second, keeping her eyes steady behind her glasses and resting her warm hand directly over my left forearm so I never left her sight or touch. Across the right armrest, Jessica eased back in her wheelchair, watching quietly behind her rose-tinted lenses.
+
+For the first time since breaking away from Delores, I let someone outside Jessica and Rachel hold me.
+
+Kristin didn't pull or demand; she simply opened her arms on the left cushion, and every ounce of survival tension drained straight out of my spine as I leaned sideways into her embrace, surrendering myself unconditionally to the safety of my sister's best friend.
+
+Because Kristin stood a sturdy five-foot-nine—two full inches taller than me—her seated frame sat naturally higher than mine on the cushions, and the side of my cheek came to rest squarely against the soft curve of her chest, pressed naturally against her breast over her thin cotton undershirt. There was nothing awkward, self-conscious, or inappropriate about it; it was simply where my head landed because she was taller, and Kristin did not stiffen or mind in the slightest. Wrapping one arm securely across my shoulders and cradling the top of my head gently with her other hand, she rested her cheek quietly against my hair, realizing in the warm silence of the apartment that my eyes had closed completely behind my glasses because—for the first time in years, witnessed by both of my sisters—I finally felt utterly safe.
+
+Nobody spoke for a long, unhurried stretch. Rachel's fingers stayed anchored calmly against my forearm, Jessica kept silent watch from her chair, and Kristin simply held me until my breathing slowed into a deep, even rhythm.
+
+When my eyelids finally grew too heavy to sit upright a minute longer, we rose together and walked the few steps down the hall into Jessica's bedroom.
 
 The logistical puzzle of fitting four adults onto a standard mattress was undeniably complex, but physical comfort was completely irrelevant. This wasn't about getting a good night's sleep; it was about structural security.
 
@@ -23215,18 +23237,18 @@ The air in my lungs suddenly turned to lead. The roaring noise of the train trac
 
 *[On other Story Paths:]*
 
-My trauma-wired brain slammed the emergency brakes. I hadn't willingly touched a non-family female since the nightmare in Kent. The violent, irredeemable assault committed by Delores and her maternal cousin, Brandi, had fundamentally shattered my physical boundaries. They had turned the very concept of a woman's touch into a weapon of absolute degradation and terror. For two years, my biological defense mechanism had been violently conditioned to equate female proximity outside my immediate family with extreme, predatory danger.
+My trauma-wired brain slammed the emergency brakes. Even after surrendering into Kristin's quiet embrace on Jessica's Renton sofa last night, standing upright in public triggered the old reflex all over again. The violent, irredeemable assault committed by Delores and her maternal cousin, Brandi, had fundamentally shattered my physical boundaries, turning a woman's proximity into a weapon of degradation and terror. Reaching out first with my own hand in public still made every nerve ending brace for an ambush.
 
 * * *
 
 *[If continuing from Story Path: Board Train With Jessica 2006:]*
 
-My conditioned brain slammed the emergency brakes. For twenty-six straight months in Portsmouth, Delores had screamed, interrogated, and punished me if I so much as made polite eye contact or stood within arm's reach of any non-family woman—training my biological defense reflex to equate female proximity outside my sisters with an immediate, explosive accusation.
+My conditioned brain slammed the emergency brakes. Even after letting myself lean into Kristin's quiet embrace on Jessica's Renton sofa last night, we were standing out in public now. For twenty-six straight months in Portsmouth, Delores had screamed, interrogated, and punished me if I so much as made polite eye contact or stood within arm's reach of any non-family woman in public—training my biological defense reflex to equate reaching out to a woman outside my sisters with an immediate, explosive accusation.
 
 
-Reaching out to touch Kristin felt like reaching into a live electrical panel.
+Reaching out first on a moving train still felt like reaching into a live electrical panel.
 
-But as I stood there, trembling slightly, my analytical processor engaged. I looked at Kristin. She wasn't looming over me. She wasn't demanding anything. She was just standing there, a steady, unshakeable pillar in the middle of a moving train, offering her physical strength to help me cross a gap. She had stood beside my Bug in the apartment. She had been ready to fight for me at Franklin's Market.
+But as I stood there, trembling slightly, my analytical processor engaged. I looked at Kristin. She wasn't looming over me. She wasn't demanding anything. She was the exact same steady, unshakeable pillar who had let me close my eyes against her shoulder in Renton the night before, offering her physical strength to help me cross a gap. She had stood beside my Bug in the apartment. She had been ready to fight for me at Franklin's Market.
 
 She wasn't a threat. She was the sentinel.
 
@@ -23998,7 +24020,7 @@ Delores had spent two years projecting her sick, twisted jealousy onto my family
 
 The logic locked into place. Kristin wasn't just offering comfort; she was a living, breathing shield against the monster.
 
-Through my tears, I felt Rachel shift against my ribs. I couldn't see my sister's face, but I felt her hand reach up and gently pat Kristin's knee. I heard Jessica let out a soft, knowing exhale. They saw exactly what I was doing. They watched me completely bypass my terror of being touched by a non-relative, and they instantly understood the silent math. They knew why I was clinging to the roommate. It was the ultimate barricade.
+Through my tears, I felt Rachel shift against my ribs. I couldn't see my sister's face, but I felt her hand reach up and gently pat Kristin's knee. I heard Jessica let out a soft, knowing exhale. Just like Friday night on Jessica's Renton sofa, they saw exactly what I was doing. They watched me lean past two years of conditioning into someone outside our bloodline, and they instantly understood the silent math. They knew why I was clinging to the roommate. It was the ultimate barricade.
 
 The heavy, agonizing grief pouring out of my lungs slowly began to transform. The tears were still falling rapidly, but the suffocating darkness was gone. It was just pure, overwhelming, blinding joy. My brain was desperately trying to categorize the warmth radiating from Kristin, rewriting two years of horrific conditioning in a matter of minutes. She was safe. She was an absolute sanctuary.
 
@@ -26535,6 +26557,8 @@ My black-and-white brain instantly logged the parameter. No traps. No transactio
 
 **Date:** 2006-11-22 at 18:45 America/Los_Angeles
 
+![Kristin, Rachel, Michael, and Jessica relaxing barefoot in thin cotton undershirts and soft 2006 fold-over-waist cotton lounge pants in Jessica's warm Renton living room on Thanksgiving Eve]({{CDN}}/raggiesoft-books/images/scenes/rachel/b017/renton_thanksgiving_eve_bootcut_loungewear_2006.jpg)
+
 #### 6:45 PM — The Heavyweight Knockout Grill
 
 We finally unlocked the door to Jessica’s apartment, stepping out of the freezing Washington rain and into the warm, brilliantly lit sanctuary.
@@ -26581,11 +26605,15 @@ I pulled Kristin into a deep, comfortable hug, burying my face in her shoulder. 
 
 The war was officially over.
 
+After we wiped down the slanted plates of the Heavyweight Knockout Grill and packed away the leftovers, nobody was ready to turn in right away—we just wanted to shed the damp chill of the transit loop and breathe. With the electric baseboard heater along the living-room wall humming steadily against the freezing Washington night, all four of us traded our heavy street layers for bare feet and thin, breathable cotton undershirts—soft heather-grey cotton jersey drawstring lounge pants for me, and comfortable fold-over-waist cotton bootcut lounge pants from our Franklin's haul for Kristin, Rachel, and Jessica.
+
+Melting onto the living-room sofa under the warm amber glow of the end-table lamp—Kristin curled comfortably on the left cushion, Rachel wrapping an arm across my chest, and Jessica wheeling tight against the right armrest with her bare feet resting on her footrests to lean her head against my other shoulder—we spent a quiet hour simply existing together in the heat without a single threat anywhere on the grid.
+
 ***
 
 #### 10:30 PM — The Sanctuary Bed
 
-By the time we finished cleaning the Heavyweight Knockout Grill and putting away the leftovers, the exhaustion of the day had finally caught up to all of us. But we had a logistical bottleneck: Jessica’s Renton apartment was a one-bedroom.
+By half past ten, the heavy exhaustion of the day had finally caught up to all of us. But we had a logistical bottleneck: Jessica’s Renton apartment was a one-bedroom.
 
 "Alright, pack rules," Jessica announced, wheeling toward the open door of her bedroom. "Nobody is sleeping on the floor or the sofa. It’s a queen-size mattress. We cram."
 
