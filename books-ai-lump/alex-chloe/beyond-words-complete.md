@@ -1300,6 +1300,8 @@ He clung to her, burying his face against her shoulder, the terror slowly, pains
 
 **Date:** 1999-09-05 at 07:00 America/New_York
 
+![Along the sunlit Virginia Beach Boardwalk overlooking Atlantic waves in late summer 1999, fourteen-year-old Alex Miller in his manual wheelchair shares blue raspberry slushies and laughter with fourteen-year-old Chloé Mason and seventeen-year-old cousin Megan Carter.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_virginia_beach_boardwalk_slushies.jpg)
+
 #### The Morning After – A New Normal
 
 The first light of Sunday morning filtered softly into Alex Miller’s bedroom. Outside, the neighborhood was still quiet. Inside, a profound peace reigned. Alex was still deeply asleep, the remnants of his earlier nightmare banished entirely by Chloé Mason’s calming presence. He was curled slightly on his side in his full-sized bed, and beside him, equally asleep, lay Chloé. Her arm was resting lightly around his shoulders where it had fallen as she comforted him, her breathing soft and even.
@@ -3108,6 +3110,8 @@ Alex felt a fresh wave of excitement mixed with a flutter of nerves. The trip wa
 
 **Date:** 2000-07-17 at 12:30 America/Toronto
 
+![In the sunlit Stanstead, Québec backyard of the Leclerc family home in July 2000, fifteen-year-old Alex Miller prepares to toss a silver steel pétanque boule from his manual wheelchair while Chloé and her Québécois cousins cheer beside the maple trees.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2000_stanstead_leclerc_petanque_reunion.jpg)
+
 #### A Québécois Welcome
 
 Thomas turned the minivan onto a quiet, tree-lined street in Stanstead and pulled up to a cheerful-looking house with a wide front porch and a big backyard, from which the sounds of music and lively chatter already drifted. "Here we are," he announced.
@@ -3261,6 +3265,8 @@ Chloé squeezed back, understanding completely. Within minutes, their breathing 
 ### The A/B Block & The Calendar Keeper
 
 **Date:** 2000-09-05 at 08:00 America/New_York
+
+![Moving side by side down a busy Northwood High School locker hallway in September 2000, fifteen-year-old Alex Miller propels his manual wheelchair with an angled communicator tablet on his tray while Chloé Mason walks beside him holding their color-coded Purple and Gold block schedule binder.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2000_northwood_purple_day_navigators.jpg)
 
 #### The A/B Block
 
@@ -3721,6 +3727,8 @@ She didn't say anything. She just reached out and took his hand, her grip firm a
 ### A Compatibility Crisis & A Lesson in Virtualization
 
 **Date:** 2001-10-15 at 19:00 America/New_York
+
+![In Alex's warm lamp-lit Virginia Beach bedroom in October 2001, sixteen-year-old Alex Miller in his manual wheelchair grins beside his beige CRT desktop computer holding up a vintage floppy disk and software jewel case while Chloé Mason laughs beside him.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2001_virtual_machine_floppy_unboxing.jpg)
 
 #### A Compatibility Crisis
 
@@ -4298,6 +4306,8 @@ This time, Josh Riley hadn't just crossed Mrs. DeMarco. He'd almost crossed a li
 
 **Date:** 2002-09-24 at 12:45 America/New_York
 
+![Inside Northwood High School's computer lab in September 2002, seventeen-year-old Alex Miller sits innocently in his manual wheelchair beside his angled tablet computer while his startled AP Computer Science teacher freezes mid-lecture at the chalkboard and classmates grin at the unexpected startup fanfare.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2002_ap_cs_fanfare_prank.jpg)
+
 #### The TADA Heard 'Round the Lab
 
 The first day of AP Computer Science was a quiet affair. The teacher, Mr. Davies, a man with a genuine passion for technology, had been briefed by the guidance department: he would have a non-verbal student named Alex Miller, who used a wheelchair and an AAC device to communicate. Mr. Davies was prepared to be accommodating and patient.
@@ -4659,6 +4669,8 @@ They didn't win Prom King and Queen. They didn't even care. They had each other.
 ### Exploring Seattle and Lynnwood & A New Threshold of Trust
 
 **Date:** 2003-07-21 at 10:00 America/Los_Angeles
+
+![Out on the sunlit open passenger deck of a green-and-white Puget Sound ferry in July 2003 with the Seattle skyline and snow-capped Mount Rainier in the distance, eighteen-year-old Alex Miller in his manual wheelchair holds hands at the railing with Chloé Mason in the sea breeze.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_puget_sound_ferry_deck_breeze.jpg)
 
 #### Exploring Seattle and Lynnwood
 
@@ -5941,6 +5953,8 @@ The simple, unconditional support was so different from Vera's constant, jealous
 ### Part 2: A Night of Healing & The Campus Tour
 
 **Date:** 2003-10-24 at 20:00 America/New_York
+
+![Beneath golden October foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg)
 
 #### A Night of Healing
 
@@ -7567,6 +7581,8 @@ They worked in a comfortable, happy silence, a perfect trio of friends at the he
 ### Part 2: Le Réveillon on Lisa Court & A Rivalry is Born
 
 **Date:** 2003-12-24 at 18:00 America/New_York
+
+![In a festive Christmas Eve living room on Lisa Court in December 2003 with homemade Québécois tourtière and holiday cookies on the coffee table, Chloé Mason and Megan Carter laugh on the floral sofa beside Alex Miller in his manual wheelchair while their fathers debate hockey by the lit tree.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg)
 
 #### Le Réveillon on Lisa Court
 
@@ -9277,6 +9293,8 @@ The test had been passed with flying colors. The last, crucial piece of their ne
 
 **Date:** 2004-06-08 at 14:00 America/New_York
 
+![Inside a bright mobility conversion bay in summer 2004, nineteen-year-old Alex Miller in his manual wheelchair smiles at the base of the fold-out right-side passenger ramp of a silver Holt Wayfarer minivan while Chloé holds up the keys alongside Megan and his father.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_silver_holt_wayfarer_ramp_freedom.jpg)
+
 #### A Marathon, Not a Sprint
 
 The summer of 2004 settled over Virginia Beach with a familiar, hazy warmth. For Alex, Chloé, and Megan, it was their first summer as a truly independent household, and their small apartment had become a perfect sanctuary. The spring semester at CCHR had been a resounding success. Alex, in particular, had found a new and profound passion in his biology lab, a spark of intellectual curiosity that had been dormant for too long.
@@ -9735,6 +9753,8 @@ They settled in, spreading their books and notes across the wide, sun-drenched t
 
 **Date:** 2006-03-15 at 14:00 America/New_York
 
+![Outside a sunlit convention plaza in spring 2006, Alex Miller and Chloé Mason wear matching navy commencement caps and gowns holding ribbon-tied diplomas—Alex seated proudly in his matte-black motorized power wheelchair—while older cousin Megan Carter applauds in a tailored navy blazer.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_cchr_commencement_caps_and_gowns.jpg)
+
 #### The Power Couple of Campus
 
 The CCHR Virginia Beach campus in the spring of 2006 was Alex and Chloé's kingdom. Alex, now twenty, was a master of his "Quantum Glide" power chair, navigating the busy hallways of the Advanced Technology Center with an effortless confidence that turned heads. His new communicator was lightning-fast. Chloé was his equal partner, walking beside him, their rhythm perfectly in sync.
@@ -10110,6 +10130,8 @@ It was a small victory, but a deeply satisfying one. Alex finally got to taste a
 ### Part 2: A Walk Through a Changed Town & Tensions at the Deli
 
 **Date:** 2006-07-23 at 10:30 America/Toronto
+
+![Inside a classic wood-paneled Montréal delicatessen in July 2006 with stacked smoked-meat rye sandwiches and kosher dill pickles on the table, Alex Miller in his matte-black motorized power wheelchair grins beside Chloé Mason and Megan Carter as an older waiter takes their order.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_montreal_smoked_meat_deli_lesson.jpg)
 
 #### A Walk Through a Changed Town
 
@@ -10984,6 +11006,8 @@ As the bus pulled away from the station and merged onto the freeway, heading sou
 ### Part 2: A Day in the City & The Welcome Home
 
 **Date:** 2006-08-28 at 11:45 America/Los_Angeles
+
+![Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chloé Mason and Megan Carter.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg)
 
 #### A Day in the City
 
@@ -12006,6 +12030,8 @@ A fresh wave of happy, tearful cheers erupted from the laptop speakers. The chap
 ### Part 1: Boots on the Ground & A Brand is Born
 
 **Date:** 2010-08-28 at 09:00 America/Los_Angeles
+
+![Inside a wood-paneled Seattle custom tailor shop in August 2010, twenty-five-year-old Alex Miller stands tall in the motorized upright standing mode of his power wheelchair wearing a bespoke charcoal tuxedo before a three-way mirror as the master tailor adjusts his lapel while Megan, James, and Thomas watch proudly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_seattle_bespoke_tuxedo_standing_mirror.jpg)
 
 #### Boots on the Ground
 
@@ -13623,6 +13649,8 @@ They had faced the virus, and they had won. They had been through the fire, and 
 
 **Date:** 2020-05-16 at 11:30 America/Los_Angeles
 
+![Driving along a sunlit Snohomish County country road past green pastures and grazing horses in May 2020 with the minivan windows rolled down, Chloé Mason smiles from the driver's seat while Alex Miller in his motorized power wheelchair rests peacefully against Megan Carter's shoulder.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2020_snohomish_country_drive_open_windows.jpg)
+
 #### The New Normal
 
 The weeks after their recovery were a slow, cautious re-emergence, not into the world they had known, but into a changed and wary version of it. The news began to speak of a "phased reopening." It wasn’t a return to normal, but a carefully controlled easing of restrictions. Masks were a mandatory, ubiquitous feature of any public space.
@@ -14271,6 +14299,8 @@ Alex just grinned, a profound, weary, and incredibly proud satisfaction on his f
 
 **Date:** 2024-10-15 at 09:00 America/Los_Angeles
 
+![Inside the cedar-and-stone aquatic gallery of the Lynnwood Discovery and Care Center, founders Alex Miller in his motorized power wheelchair, Chloé Mason, and Megan Carter watch rescued North American river otters swim playfully past an underwater viewing window.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2025_ldcc_river_otter_habitat_gallery.jpg)
+
 #### A Montage of Progress
 
 The year following the groundbreaking was a study in controlled chaos and relentless forward motion. The ten-acre plot in Lynnwood transformed from a quiet, wooded lot into a bustling construction zone, and the three of them became daily fixtures on-site, a trio of sidewalk supervisors with an unparalleled level of investment.
@@ -14474,6 +14504,8 @@ He clicked "Purchase." The order confirmation appeared on the screen. A new, mor
 ### Part 2: The Rejection & The Rejection Letter
 
 **Date:** 2028-07-18 at 14:00 America/Los_Angeles
+
+![In their sunlit timber-framed Echo Bridge founders' office overlooking Pacific Northwest evergreens in July 2028, Megan Carter sits poised at her workstation ready to send their refusal to Pinnacle Health Assurance while Alex Miller in his motorized power wheelchair and Chloé Mason stand united beside her.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_rejection_letter_send_it.jpg)
 
 #### The Rejection
 
@@ -14862,6 +14894,8 @@ She leaned her head back against the armchair, closed her eyes, and with a soft,
 ### Part 2: A Service for Three
 
 **Date:** 2057-02-03 at 14:00 America/Toronto
+
+![In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chloé Mason in her red-and-white Montréal Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg)
 
 The large, sunlit multipurpose room of *Le Centre de Découverte et de Soin des Cantons-de-l’Est* was filled to capacity. Through the large windows, the snow-covered shores of Lake Memphremagog sparkled, a peaceful, natural backdrop to the gathering.
 
