@@ -8,7 +8,7 @@ title: "Beyond Words"
 
 ### The First Meeting
 
-**Date:** 1987-07-13
+**Date:** 1987-07-13 at 13:00 America/New_York
 
 The summer of 1987 was a time of immense change for the Miller and Carter families. James and Emily, with their two-year-old son, Alex, had just completed the long, exhausting move from Newport, Rhode Island, to a small second-floor apartment on Level Green Boulevard in Virginia Beach. The primary reason for the move was to be closer to Emily's sister, Karen, and the rest of the family.
 
@@ -43,6 +43,10 @@ From that day forward, they were a unit. When Alex was at the Carter house, he w
 ## Elementary School
 
 ### Part 1: The First Day of Kindergarten & The Nickname
+
+**Date:** 1990-09-04 at 08:30 America/New_York
+
+![Under the dappled golden shade of a playground oak tree in Fall 1990, eight-year-old Megan Carter sits cross-legged on the grass reading aloud from a hardcover fantasy novel while five-year-old Alex Miller leans happily from his youth manual wheelchair tracing a castle blueprint in the dirt with a wooden stick.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg)
 
 #### The First Day of Kindergarten
 
@@ -122,15 +126,7 @@ He would hug her back fiercely, a profound sense of rightness and peace settling
 
 #### The Eye of the Storm
 
-The familiar, bickering energy of the sisters filled the house. But Alex didn't care. He wasn't focused on them. His entire world, in that moment, was focused on Megan.
-
-She, in turn, rolled her eyes at her sisters' drama, her priority clear. She dropped her own backpack by the door and walked directly over to Alex, her face breaking into a wide, genuine smile.
-
-"Hey, cuz," she'd say, leaning down to give him a big, familiar hug.
-
-He would hug her back fiercely, a profound sense of rightness and peace settling over him. He was no longer just the quiet observer in his grandmother's peaceful house. He was Alex, Megan's cuz. The chaos of the Carter sisters could rage on. He was in his sanctuary.
-
-After the hug, Megan pulled a chair up to the kitchen table. "Okay, I've got to practice my cursive," she said, pulling a workbook and a pencil from her backpack. "Mrs. Davison says my capital 'Q' looks like a sad balloon. You gonna be my study buddy?"
+After their usual afternoon hug, Megan pulled a chair up to the kitchen table. "Okay, I've got to practice my cursive," she said, pulling a workbook and a pencil from her backpack. "Mrs. Davison says my capital 'Q' looks like a sad balloon. You gonna be my study buddy?"
 
 Alex nodded, a happy, contented look on his face. He loved watching her work. The quiet, focused rhythm of her pencil scratching on the wide-ruled paper was a soothing, predictable sound that helped him feel calm.
 
@@ -196,7 +192,7 @@ Eight-year-old Megan, who was trying to read a book on the sofa with her best fr
 
 The argument escalated from angry words to a physical tug-of-war. As they wrestled with the doll, their scuffle sent them stumbling backward, directly towards the kitchen table. The table leg shuddered violently as one of them crashed against it. The block structure, with its carefully balanced towers and bridges, wobbled precariously. Alex flinched back, a small, sharp sound of distress escaping him as he watched his painstaking work nearly get destroyed.
 
-<aac>Hey!</aac>
+"Hey!"
 
 Megan's voice, sharp and full of a sudden, pent-up fury, cut through the room like a whip. Jessica and Cassie froze, their own fight instantly forgotten.
 
@@ -215,6 +211,8 @@ Megan, seeing the look on his face, reached over and playfully ruffled his hair.
 The word hung in the air, a simple, perfect, and instantly permanent declaration of their bond. It was more than just short for "cousin"; it was a title, a statement of allegiance, a name for their special partnership that she was now proudly sharing with the rest of her world. From that day forward, to her, he wasn't just Alex anymore. He was her cuz. And everyone, especially her sisters, knew it.
 
 ### Part 2: A Quiet Place in the Chaos & The Grand Prix
+
+**Date:** 1996-05-04 at 15:30 America/New_York
 
 #### A Quiet Place in the Chaos
 
@@ -268,6 +266,8 @@ By the end of the weekend, it was complete. The two-seater car sat on the garage
 
 ### Part 1: The Dare and The Setup & The Fizzle
 
+**Date:** 1998-10-06 at 12:00 America/New_York
+
 #### The Dare and The Setup
 
 The plan was born, as most cruel middle school plans are, from a potent combination of boredom and a desire for social power. It was a Tuesday in early October, and Ashley Parker, the undisputed queen bee of her eighth-grade friend group, was holding court in the cafeteria.
@@ -308,7 +308,7 @@ Alex, however, didn't move. He simply pointed his Quantum Communicator Jr. towar
 
 Alex looked at the standard theater seats, with their fixed, immovable armrests. He could, in theory, transfer on his own, but the location of the armrests made it a difficult and potentially unsafe maneuver. And there was absolutely no way he was going to trust these girls, who he barely knew and instinctively distrusted, to help him. He gave a single, firm, and decisive shake of his head.
 
-I AM STAYING IN MY CHAIR, his device voiced, its tone polite but completely non-negotiable.
+<aac>I am staying in my chair,</aac> his device voiced, its tone polite but completely non-negotiable.
 
 Ashley stared at him, a look of pure, thwarted rage on her face. Her entire, carefully constructed plan for an afternoon of cruel entertainment had just been demolished by a fixed armrest and Alex's quiet, unshakeable refusal to compromise his own safety.
 
@@ -466,6 +466,8 @@ For the rest of the afternoon, Alex was not a pawn in a cruel social game. He wa
 
 ### Part 2: A Better Kind of Friendship & The Aftermath at School
 
+**Date:** 1998-11-14 at 14:30 America/New_York
+
 #### A Better Kind of Friendship
 
 They left the food court and began to wander through the mall, their conversation easy and inclusive. Megan's friends asked him about his favorite video games, and they actually listened to his typed-out, detailed answers.
@@ -546,6 +548,8 @@ Alex looked across the kitchen table at his cousin, at the fierce, unwavering lo
 
 ### A Quiet Place in the Chaos & The Training Montage & The Sign
 
+**Date:** 1999-04-08 at 15:30 America/New_York
+
 #### A Quiet Place in the Chaos
 
 The weeks following the disastrous movie theater "date" and the subsequent fizzle of his "relationship" with Jennifer Thompson were a period of quiet, necessary retreat for Alex. The experience had left a deep, painful bruise on his trust. He wanted nothing to do with his peers, especially girls. There was only one female peer whose company he actively sought, the one who had always been his safe harbor: Megan.
@@ -582,11 +586,11 @@ A horrifying, gurgling moan echoed from around the corner.
 
 "Nope, nope, bad hallway," Megan said, instinctively making their character backpedal. "That sounds like a Rift Husk."
 
-IT'S JUST ONE, Alex typed quickly into a small chat window on the screen. I CAN TAKE IT. GO FORWARD.
+<aac>It's just one,</aac> Alex typed quickly into a small chat window on the screen. <aac>I can take it. Go forward.</aac>
 
 "Are you sure?" she whispered.
 
-POSITIVE.
+<aac>Positive.</aac>
 
 Megan took a deep breath. "Okay, cuz. Your show." She expertly strafed their character out from behind the corner. The shambling figure of a former scientist was right there. Alex, with a calm, precise movement of the mouse, lined up the crosshairs and fired a single, perfect shotgun blast. The Husk collapsed in a heap.
 
@@ -596,11 +600,11 @@ They spent hours like that, a perfect, symbiotic team, navigating the labyrinthi
 
 After they finally finished their session for the day, a new, intense look of concentration was on Alex's face. He wasn't thinking about the aliens or the story anymore. He was thinking about the *world itself*.
 
-MEGAN, he typed, his tone now full of a new, different kind of excitement. THE GAME CAME WITH A LEVEL EDITOR. A PROGRAM TO BUILD YOUR OWN MAPS.
+<aac>Megan,</aac> he typed, his tone now full of a new, different kind of excitement. <aac>The game came with a level editor. A program to build your own maps.</aac>
 
 "Oh yeah?" she said, intrigued. "You want to try and make one?"
 
-I WANT TO LEARN HOW IT WORKS, he corrected, his passion evident in the simple words. I WANT TO UNDERSTAND THE SYSTEM. HOW THEY BUILT IT.
+<aac>I want to learn how it works,</aac> he corrected, his passion evident in the simple words. <aac>I want to understand the system. How they built it.</aac>
 
 Megan smiled. It was a perfect Alex moment. He wasn't just content to play in the world; he had to understand its architecture. It was the first, brilliant spark of the engineer he would one day become, a desire born in the digital, monster-filled hallways of the Argos facility.
 
@@ -628,7 +632,7 @@ But for Alex and Megan, it was a masterpiece. When the movie ended, with its sho
 
 In the car on the way home, while Jessica and Cassie debated whether the movie was "stupid" or just "weird," Alex and Megan were having a completely different, high-level conversation.
 
-THEY USED A KERNEL-LEVEL HACK TO BREAK OUT OF THE SIMULATION, Alex typed excitedly on his Quantum Communicator Jr., THAT IS THE ONLY WAY IT WOULD WORK.
+<aac>They used a kernel-level hack to break out of the simulation,</aac> Alex typed excitedly on his Quantum Communicator Jr., <aac>that is the only way it would work.</aac>
 
 "Exactly!" Megan agreed, her own mind racing. "And the whole thing is a metaphor for Plato's Allegory of the Cave! The people in the pods are the prisoners, and The Administrator is the one showing them the shadows on the wall!"
 
@@ -652,7 +656,7 @@ Megan watched, a patient, curious smile on her face.
 
 He hit the "speak" button. The voice that came out was the familiar, distinctly robotic synthesizer of his older device, but the words were pure Alex.
 
-MEGAN, the device voiced. YOU ARE MY FAVORITE COUSIN. He paused, letting the first part land, then continued. AND... YOU ARE MY MOST FAVORITE WOMAN IN THE WHOLE WIDE WORLD.
+<aac>Megan,</aac> the device voiced. <aac>You are my favorite cousin.</aac> He paused, letting the first part land, then continued. <aac>And... you are my most favorite woman in the whole wide world.</aac>
 
 Megan stared at him, her own smile faltering, her eyes instantly welling up with tears. It was the most beautiful, heartfelt, and profound thing anyone had ever said to her. She didn't say anything. She just leaned in and pulled her cousin into a long, fierce, and deeply loving hug.
 
@@ -706,7 +710,7 @@ Alex followed her gaze. The familiar "For Sale" sign that had been a permanent f
 
 They both stared at the sign for a long moment. New neighbors. The thought was a small, interesting ripple in the quiet pond of their summer.
 
-I WONDER IF THEY HAVE ANY KIDS, Alex typed on his communicator, his voice now sounding clearer and more confident than ever before.
+<aac>I wonder if they have any kids,</aac> Alex typed on his communicator, his voice now sounding clearer and more confident than ever before.
 
 "Me too," Megan said, a thoughtful smile on her face. "Guess we'll find out soon enough."
 
@@ -717,6 +721,8 @@ She hopped out of the car to help him with his chair. The sign next door was a s
 ## The House Next Door
 
 ### Part 1: An Instant Connection & Boardwalk Blasts & Budding Bonds
+
+**Date:** 1999-06-29 at 10:30 America/New_York
 
 #### An Instant Connection
 
@@ -730,35 +736,35 @@ A few days later, Alex was in his front yard, enjoying the shade of the big oak 
 
 Alex tensed. His first instinct was to retreat, to put up a wall. The last time a girl had approached him so confidently, it had been the beginning of a cruel joke. He positioned his AAC, his guard fully up.
 
-HI CHLOE. I AM ALEX MILLER. WELCOME TO THE NEIGHBORHOOD, his device voiced, the synthesized tones clear, pronouncing her name the standard American way: "KLO-ee."
+<aac>Hi Chloe. I am Alex Miller. Welcome to the neighborhood,</aac> his device voiced, the synthesized tones clear, pronouncing her name the standard American way: "KLO-ee."
 
 Chloé’s smile was genuine, crinkling the corners of her eyes. "It's Chloé, actually," she said, her voice lilting slightly. "Like 'klo-AY'. The little line over the 'e' makes it fancy." She pointed to her own name as if he could see the accent mark hanging in the air. "It's the French way."
 
-Alex looked at her, processing this new piece of information. It was a gentle correction, not a criticism. He typed again, this time just her name, a silent question. CHLOÉ.
+Alex looked at her, processing this new piece of information. It was a gentle correction, not a criticism. He typed again, this time just her name, a silent question. <aac>Chloé.</aac>
 
 "Exactly! You got it!" she beamed, clearly delighted by his quick grasp. "Thanks, Alex!" She sat down comfortably on the grass near his wheelchair, as if this were the most natural thing in the world, tucking one leg under her. "It's… a lot different from where we used to live. Greener, for sure, but way hotter!" She fanned herself dramatically with her hand, then grinned. "So, what's there to do around here for someone who doesn't know a soul yet, besides, you know, melt?"
 
 Alex, who was prepared for a trick, found himself intrigued by her directness. He found Chloé’s directness refreshing. Her questions weren't just polite noises; she seemed genuinely interested. He began to type, a little more than his usual brief replies.
 
-THE LIBRARY IS AIR-CONDITIONED. VERY AIR-CONDITIONED.
+<aac>The library is air-conditioned. Very air-conditioned.</aac>
 
 Chloé laughed. "Air conditioning is definitely a key selling point right now! Are the library books mostly old and dusty, or do they have some good stuff?"
 
-GOOD STUFF, Alex typed. FANTASY. SCIENCE FICTION. MY FAVORITES.
+<aac>Good stuff,</aac> Alex typed. <aac>Fantasy. Science fiction. My favorites.</aac>
 
 "No way! Mine too!" Chloé exclaimed, her eyes lighting up. "Okay, library is officially on the list. What else does this town offer an intrepid explorer?"
 
 And just like that, a real conversation started, flowing more easily than Alex could have anticipated. He found himself describing the small ice cream parlor at Woods Corner – "Boardwalk Blasts & Cones" – that made the best strawberry milkshakes, and the quiet comic book store tucked away behind the post office. He even found himself typing out a surprisingly detailed (for him, with a new person) explanation of why the local pizza place, "Luigi's Villa," had superior crust to the national chain a shopping center over.
 
-Chloé listened intently, asking follow-up questions that showed she was actually hearing him: "Does Boardwalk Blasts have outdoor seating, or is it melt-before-you-exit kind of hot inside?" (INSIDE. AIR CONDITIONED, Alex’s device confirmed), or "Okay, crucial question: does Luigi's offer pineapple as a topping? Because that's a dealbreaker for some people, you know." (NO PINEAPPLE. SACRILEGE, Alex typed, a hint of his dry humor emerging, which made Chloé laugh again).
+Chloé listened intently, asking follow-up questions that showed she was actually hearing him: "Does Boardwalk Blasts have outdoor seating, or is it melt-before-you-exit kind of hot inside?" (<aac>Inside. Air conditioned,</aac> Alex’s device confirmed), or "Okay, crucial question: does Luigi's offer pineapple as a topping? Because that's a dealbreaker for some people, you know." (<aac>No pineapple. Sacrilege,</aac> Alex typed, a hint of his dry humor emerging, which made Chloé laugh again).
 
 She shared bits about her old town in Vermont, the much colder winters, her love for skiing which she'd miss, and how her mom, Sophie, was already trying to figure out where to plant a maple tree. They quickly discovered their shared status as only children, a small, immediate point of connection.
 
 "Being an only child is like being part of a secret club, right?" Chloé said, nudging his armrest playfully. "You get all the parental focus, for better or worse, and you get really good at entertaining yourself."
 
-Alex nodded, a rare, genuine smile spreading across his face. YES. VERY GOOD AT BEING ALONE. BUT SOMETIMES… He paused, then finished the thought, surprised at his own candor: SOMETIMES, COMPANY IS GOOD.
+Alex nodded, a rare, genuine smile spreading across his face. <aac>Yes. Very good at being alone. But sometimes…</aac> He paused, then finished the thought, surprised at his own candor: <aac>Sometimes, company is good.</aac>
 
-Chloé’s smile softened. "Yeah," she said quietly. "Sometimes, company is really good." She looked at him, her gaze open and kind, and Alex felt that cold knot of anxiety ease just a little. He genuinely wanted to keep talking to her. <aac>Maybe,</aac> a small, fragile thought entered his mind, <aac>maybe this is different</aac>, and to get to know this bright, easygoing girl who didn't seem to see his chair or his AAC as anything other than parts of him. And Chloé, for her part, saw a boy with intelligent, expressive eyes and a quick, dry wit that came through beautifully via his communication device. She found herself truly enjoying his company, his unique way of seeing the world. They’d hit it off, quickly and surprisingly easily.
+Chloé’s smile softened. "Yeah," she said quietly. "Sometimes, company is really good." She looked at him, her gaze open and kind, and Alex felt that cold knot of anxiety ease just a little. He genuinely wanted to keep talking to her. *Maybe,* a small, fragile thought entered his mind, *maybe this is different*, and to get to know this bright, easygoing girl who didn't seem to see his chair or his AAC as anything other than parts of him. And Chloé, for her part, saw a boy with intelligent, expressive eyes and a quick, dry wit that came through beautifully via his communication device. She found herself truly enjoying his company, his unique way of seeing the world. They’d hit it off, quickly and surprisingly easily.
 
 As their first conversation began to wind down, the sun climbing higher, Chloé beamed at him.
 
@@ -778,7 +784,7 @@ He was so surprised that he barely had time to register the sensation before Chl
 
 Alex, still processing the warmth of the hug, the unexpected feeling of genuine, physical friendly affection from someone new, simply stared for a moment, then a slow, shy smile spread across his own face. He nodded vigorously.
 
-YES. ICE CREAM. LATER. GOOD, his AAC finally voiced, a little breathlessly.
+<aac>Yes. Ice cream. Later. Good,</aac> his AAC finally voiced, a little breathlessly.
 
 "Awesome!" Chloé grinned. "Later!"
 
@@ -824,6 +830,8 @@ For James, Emily, Thomas, and Sophie, this simple ice cream outing was more than
 
 ### Part 2: Sandwiches and Shared Worlds & The Sweetness of a Hug
 
+**Date:** 1999-07-04 at 09:00 America/New_York
+
 #### Sandwiches and Shared Worlds
 
 The Sunday following their inaugural ice cream adventure dawned warm and bright. Megan Carter, as was her custom on many summer weekends, arrived at the Miller house just in time for breakfast. The moment she walked in, Alex’s face lit up with a joy and relief that was palpable. He wheeled over to her, and she immediately enveloped him in their familiar, comforting hug.
@@ -832,17 +840,17 @@ The Sunday following their inaugural ice cream adventure dawned warm and bright.
 
 He hugged her back fiercely, then pulled away, his fingers already flying across his AAC keypad. They sat down at the kitchen table with James and Emily, a comfortable, familiar scene.
 
-THE NEW GIRL. CHLOÉ. SHE CAME OVER TO TALK TO ME YESTERDAY, Alex typed, his excitement clear.
+<aac>The new girl. Chloé. She came over to talk to me yesterday,</aac> Alex typed, his excitement clear.
 
 “Oh yeah?” Megan said, her interest piqued. “And? How was it?”
 
-Alex paused, a thoughtful, almost wondrous expression on his face. IT WAS… GOOD, he typed. REALLY GOOD. SHE’S NICE, MEGAN. NOT LIKE… He didn’t have to finish the sentence. Megan and his parents knew exactly who he was talking about.
+Alex paused, a thoughtful, almost wondrous expression on his face. <aac>It was… good,</aac> he typed. <aac>Really good. She’s nice, Megan. Not like…</aac> He didn’t have to finish the sentence. Megan and his parents knew exactly who he was talking about.
 
 Emily Miller reached over and gave his hand a reassuring squeeze. "She seems like a lovely girl, honey. Her parents are wonderful, too. We've spoken with them a few times."
 
 "They're good people," James added, a look of quiet, paternal approval in his eyes. "The Masons seem like a very solid family." Their words were a gentle reassurance, not just for Alex, but for Megan, letting her know that they had already vetted these new people in their son's life.
 
-SHE WASN'T WEIRD ABOUT MY CHAIR, Alex continued, his excitement growing. AND SHE GAVE ME A HUG. A REAL HUG. IT FELT… SAFE. LIKE YOUR HUGS. He looked at her, his eyes full of a new, fragile hope. SHE’S COMING OVER AGAIN. FOR LUNCH.
+<aac>She wasn't weird about my chair,</aac> Alex continued, his excitement growing. <aac>And she gave me a hug. A real hug. It felt… safe. Like your hugs.</aac> He looked at her, his eyes full of a new, fragile hope. <aac>She’s coming over again. For lunch.</aac>
 
 Megan’s face broke into a wide, genuine smile. “Well, then,” she said, her voice full of a profound, sisterly approval, “I can’t wait to meet her.”
 
@@ -852,7 +860,7 @@ After the breakfast dishes were cleared, the anticipation of Chloé's lunchtime 
 
 His new Quantum OS computer was a beast for 1999, its large CRT monitor dominating his desk. But the real main event was the device that had given him his true voice: the "Quantum Communicator XT"
 
-IT'S THE NEWEST MODEL, he typed, his pride evident in the clear, synthesized voice. THE WORD PREDICTION IS TWICE AS FAST AS MY OLD ONE.
+<aac>It's the newest model,</aac> he typed, his pride evident in the clear, synthesized voice. <aac>The word prediction is twice as fast as my old one.</aac>
 
 "That's awesome, cuz," Megan said, her own genuine interest in the technology shining through. "Can I see?"
 
@@ -860,7 +868,7 @@ He spent the next half-hour giving her a full, enthusiastic demonstration, showi
 
 Then, with the technical demonstration complete, it was time for their real shared passion.
 
-DIMENSIONAL BREACH? Alex typed, a hopeful, mischievous glint in his eye.
+<aac>Dimensional Breach?</aac> Alex typed, a hopeful, mischievous glint in his eye.
 
 Megan's face broke into a huge grin. "Oh, you are so on. I've been dying to see if we can beat that new level."
 
@@ -872,7 +880,7 @@ On "three," she would strafe them out into the open, and Alex, with a single, pr
 
 They were in the middle of an intense firefight with a group of Rift Husks when the doorbell rang. Chloé had arrived. Alex, with a final, perfect shotgun blast, cleared the room.
 
-SAVED BY THE BELL, he typed, a triumphant grin on his face.
+<aac>Saved by the bell,</aac> he typed, a triumphant grin on his face.
 
 Megan just laughed, her own heart full. This was their sanctuary, their shared world. And now, they were about to invite a new person in.
 
@@ -882,7 +890,7 @@ Chloé appeared at the Millers' front door, a cheerful "Hello, Mrs. Miller!" pre
 
 As Chloé stepped inside, she saw Alex in the living room, his face lighting up. But he wasn't alone. Sitting comfortably on the sofa was another girl, a few years older, with bright, curly blonde hair and a warm, easy smile. Alex immediately began typing on his AAC, his excitement palpable.
 
-CHLOÉ, his device voiced, the tone bright and proud. I WANT YOU TO MEET SOMEONE. THIS IS MEGAN CARTER. SHE IS MY FAVORITE COUSIN. AND MY MOST FAVORITE WOMAN IN THE WHOLE WIDE WORLD.
+<aac>Chloé,</aac> his device voiced, the tone bright and proud. <aac>I want you to meet someone. This is Megan Carter. She is my favorite cousin. And my most favorite woman in the whole wide world.</aac>
 
 Megan let out a warm, embarrassed laugh, her cheeks flushing slightly as she stood up. "He lays it on a little thick, doesn't he?" she said, her voice friendly and genuine. "It's so great to finally meet you, Chloé. He hasn't stopped talking about the new girl next door."
 
@@ -898,13 +906,13 @@ The three of them settled in the living room, a comfortable and easy energy betw
 
 After lunch, Alex, feeling a new level of comfort, had an idea. He typed a message on his device.
 
-WOULD YOU LIKE ME TO SHOW YOU HOW THIS ACTUALLY WORKS? MY VOICE?
+<aac>Would you like me to show you how this actually works? My voice?</aac>
 
 Chloé’s eyes lit up. "Are you kidding? I'd love that! I've been super curious."
 
 Alex wheeled his chair closer. "He's a total pro with it," Megan said proudly, watching from the sofa.
 
-YES, Alex typed, the familiar, clear-but-robotic voice emanating from the small speaker. IT RUNS QUANTUM OS 98. THE PROGRAM IS CALLED QUANTUM SPEECH SUITE.
+<aac>Yes,</aac> Alex typed, the familiar, clear-but-robotic voice emanating from the small speaker. <aac>It runs Quantum OS 98. The program is called Quantum Speech Suite.</aac>
 
 On the screen, Chloé could see the program's interface. Alex expertly demonstrated how he typed, used the word prediction, and accessed his saved phrases for simple conversations.
 
@@ -922,7 +930,7 @@ As Chloé stood to leave, the ritual was already established. Alex met her goodb
 
 "Maybe tomorrow you can come over to my place?" Chloé suggested as she pulled back. "My mom said she’d teach us how to make her famous maple cookies."
 
-ABSOLUTELY, Alex typed, his eyes already sparkling. YOU HELP ME UP THE STEPS?
+<aac>Absolutely,</aac> Alex typed, his eyes already sparkling. <aac>You help me up the steps?</aac>
 
 With a final wave, Chloé slipped out the front door. Alex watched her go, a feeling of deep contentment settling over him. He had introduced his new friend to his favorite cousin, and it had felt... easy. Comfortable. Right. The last of his fears from the Jennifer incident, the wall he had built around his heart, was finally, truly, gone. He had two trusted women in his life now, two people who genuinely enjoyed his company, and he realized, with a profound sense of peace, that he trusted Chloé just as much as he trusted Megan. This summer, he knew, was going to be the best one yet.
 
@@ -946,21 +954,25 @@ As Chloé drew back, a playful glint sparked in her bright hazel eyes. She tilte
 
 Alex blinked, a slow grin spreading across his face. This easy teasing, this comfortable intimacy, was a world away from the awkward dismissals he’d experienced before Chloé. He thought of the vast emptiness of his social world before her arrival, the quiet ache of being an only child who deeply wished for a peer. Now, there was Chloé, filling his days with laughter, understanding, and these wonderful, unconditional hugs.
 
-He typed, his own playful spirit rising to meet hers: "ME? WHAT ABOUT YOU, CHLOÉ MASON? YOU'RE THE ONE WHO INVENTED THE 'BIG SQUEEZE HUG' ON THE VERY FIRST DAY WE MET! AND THE 'ICE CREAM EMERGENCY HUG' AT BOARDWALK BLASTS! I THINK YOU'RE THE REAL HUG AMBASSADOR AROUND HERE." He added a winking emoji icon.
+He typed, his own playful spirit rising to meet hers: <aac>Me? What about you, Chloé Mason? You're the one who invented the 'big squeeze hug' on the very first day we met! And the 'ice cream emergency hug' at Boardwalk Blasts! I think you're the real hug ambassador around here.</aac> He added a winking emoji icon.
 
 Chloé laughed, a bright, delighted sound that filled the room. "Hey! Those were totally justified 'we-just-met-and-you're-awesome' hugs! And the 'we-survived-the-great-ice-cream-avalanche-of-99' hug was a heroic necessity! And let’s not forget the 'we-finally-beat-that-impossible-Star-Voyager-game-level' hug!" She ticked them off on her fingers with dramatic flair. "All completely warranted!"
 
-<aac>And the 'good morning, let's go explore the creek even though it's probably full of snapping turtles' hugs?</aac> Alex typed, his eyes twinkling with shared amusement. <aac>And the 'thanks for explaining why the sky is blue for the tenth time because I like hearing you talk' hugs? And the 'just because it's a sunny wednesday and we're best friends' hugs?</aac>
+<aac>And the 'good morning, let's go explore the creek even though it's probably full of snapping turtles' hugs?</aac> Alex typed, his eyes twinkling with shared amusement. <aac>And the 'thanks for explaining why the sky is blue for the tenth time because I like hearing you talk' hugs? And the 'just because it's a sunny Wednesday and we're best friends' hugs?</aac>
 
 Chloé threw her head back and laughed again, the sound pure joy. "Okay, okay, you win! Maybe I like hugs. A lot." She then leaned in again, her expression softening, her voice quieter, filled with a genuine, deep affection that always made Alex’s heart feel a little too big for his chest. "But seriously, Alex," she said, her gaze direct and sincere, "it’s just… nice. You give really good hugs. And," she added, her eyes shining, "it’s just really, *really* nice to have a best friend who actually *likes* getting them and giving them back. There's no awkwardness, no weirdness. It just feels… right. Safe."
 
 Alex’s heart swelled almost painfully. *Safe*. That was it. Her hugs made him feel profoundly safe, seen, and anchored in a way nothing else ever had. He knew Chloé cherished their hugs for the friendship they represented. For him, it was that, but it was also a lifeline, a constant, gentle reassurance that he belonged, that he was valued, that this incredible girl, his best friend, genuinely delighted in his presence as much as he did in hers. Sometimes, the sheer force of this happy reality was almost overwhelming, a stark, beautiful contrast to the loneliness that had once been his shadow.
 
-He typed, his message heartfelt and direct, imbued with all the complex emotions her simple affection stirred in him: "YES. JUST... RIGHT. AND SAFE. I LIKE HUGGING YOU ALL THE TIME, CHLOÉ. MORE THAN ANYTHING. AND I'M REALLY, REALLY GLAD YOU LIKE HUGGING ME TOO. THANK YOU... FOR BEING MY FRIEND. AND FOR EVERY SINGLE HUG."
+He typed, his message heartfelt and direct, imbued with all the complex emotions her simple affection stirred in him: <aac>Yes. Just... right. And safe. I like hugging you all the time, Chloé. More than anything. And I'm really, really glad you like hugging me too. Thank you... for being my friend. And for every single hug.</aac>
 
 Chloé’s smile was radiant, understanding shining in her eyes. "Anytime, Alex Miller," she whispered, and then, as if to punctuate the sentiment that needed no more words, she pulled him into another warm, encompassing hug. Alex held on, breathing in the faint, familiar scent of her sunshine-and-adventure shampoo, grateful beyond measure for this amazing girl, for this incredible summer, and for the simple, overwhelming, shared joy of a hug between best friends who understood each other completely.
 
 ### Part 3: A Day at Fairlawn and Shared Stories & A Ramp of Welcome
+
+**Date:** 1999-07-17 at 13:00 America/New_York
+
+![In warm late-afternoon Virginia Beach sunlight during the summer of 1999, fourteen-year-old Alex Miller wheels his manual wheelchair across the newly built cedar ramp connecting the Miller and Mason backyards on Lisa Court as copper-haired Chloé Mason and seventeen-year-old cousin Megan Carter welcome him.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg)
 
 #### A Day at Fairlawn and Shared Stories
 
@@ -968,13 +980,13 @@ The familiar, slightly bumpy ride over the pothole-ridden parking lot of the Fai
 
 His dad, James, was driving, and his favorite cousin, Megan Carter, was in the passenger seat, having met them at the house. Megan, a senior at Northwood, was already a member and a regular. Chloé’s parents, Thomas and Sophie, followed in their own car, ready to get their own memberships for what Sophie had declared "a community treasure!"
 
-Inside the lobby, the Masons were immediately struck by the massive, unpainted dark grey concrete ramp spiraling upwards. Alex explained on his Quantum Communicator, MAIN WAY UP. DAD PUSHES ME. ELEVATOR USUALLY OFF – KIDS SNEAK TO THIRD FLOOR WEIGHT ROOM.
+Inside the lobby, the Masons were immediately struck by the massive, unpainted dark grey concrete ramp spiraling upwards. Alex explained on his Quantum Communicator, <aac>Main way up. Dad pushes me. Elevator usually off – kids sneak to third floor weight room.</aac>
 
 While James Miller nodded, already eyeing the ramp, Chloé and her parents approached the slightly beleaguered-looking Front Desk. The process of getting Chloé her youth yearly membership, and her parents their own, was straightforward, if a bit dated. Chloé, only 14, didn't have a state ID, but her parents' Virginia driver's licenses were sufficient proof of residency. Pictures were taken with a slightly clunky camera, and soon the Masons were proud new members.
 
 "Alright, team," James said once the formalities were complete. "Pool first, I presume?"
 
-YES! Alex's device declared. CHLOÉ! MEGAN! WANT TO SHOW YOU THE POOL! IT'S THE BEST PART!
+<aac>Yes!</aac> Alex's device declared. <aac>Chloé! Megan! Want to show you the pool! It's the best part!</aac>
 
 James, opting for the familiar challenge of the ramp, began to push Alex’s chair up the spiraling incline. Chloé, Megan, and the Masons followed, taking in the unique architecture of the beloved community staple.
 
@@ -988,7 +1000,7 @@ Alex was a decent swimmer, his strong arms propelling him effectively. Chloé an
 
 All too soon, it was time to go. The sudden chill of the 72-degree hallway hit them sharply as James helped Alex out of the pool and back into his chair. After getting changed, Alex was overjoyed to see Chloé and Megan waiting.
 
-YOUTH LOUNGE! he typed eagerly. WANT TO SHOW YOU THE ARCADE GAMES! AND THE POOL TABLES!
+<aac>Youth Lounge!</aac> he typed eagerly. <aac>Want to show you the arcade games! And the pool tables!</aac>
 
 They all headed back down the ramp. In the Youth Lounge, Megan, in her element as a cool upperclassman, immediately challenged Chloé to a game of air hockey while Alex took on one of the older arcade machines. The parents watched, amused, as the three of them filled the room with the happy sounds of friendly competition.
 
@@ -996,7 +1008,7 @@ After a short while, the happy exhaustion of the afternoon finally caught up wit
 
 Back on Lisa Court, as their families settled in from the energetic outing, that contented weariness was evident. While the adults started thinking about dinner, Alex had another idea. Megan was in the living room with them, a towel still draped around her neck.
 
-CHLOÉ, Alex typed, catching her eye as she was about to head to her own house. MY ROOM? WANT TO SHOW YOU… MY FAVORITE BOOK?
+<aac>Chloé,</aac> Alex typed, catching her eye as she was about to head to her own house. <aac>My room? Want to show you… my favorite book?</aac>
 
 Chloé’s tiredness seemed to lift, replaced by a warm smile. "I’d love to, Alex."
 
@@ -1004,7 +1016,7 @@ Megan, seeing the quiet, special moment unfolding, grinned. "You two go have fun
 
 A few minutes later, they were settled in Alex's bedroom. It was his sanctuary, filled with shelves of books, models he’d painstakingly assembled, and his Quantum OS computer setup. Chloé sat comfortably on the edge of his full-sized bed, while Alex positioned his wheelchair beside her. He gestured towards a well-worn fantasy novel on his nightstand.
 
-THIS PART, he typed, indicating a chapter. IT’S MY FAVORITE. BUT… SOMETIMES TIRED TO READ WITH MY EYES. WOULD YOU…? The unspoken request hung in the air.
+<aac>This part,</aac> he typed, indicating a chapter. <aac>It’s my favorite. But… sometimes tired to read with my eyes. Would you…?</aac> The unspoken request hung in the air.
 
 Chloé understood instantly. She picked up the book, a soft, tender expression on her face. "You want me to read it to you?"
 
@@ -1024,13 +1036,13 @@ After dinner, as dusk settled over Lisa Court, the contented weariness of the da
 
 She went first to Alex, leaning down to give him a big, familiar hug. "Thanks for a great day, cuz," she said, her voice full of genuine affection. "We have to do it again soon."
 
-TOMORROW? his device voiced hopefully, which made everyone laugh.
+<aac>Tomorrow?</aac> his device voiced hopefully, which made everyone laugh.
 
 "Maybe not tomorrow," Megan grinned. "But soon. Promise."
 
 Chloé knew it was her cue to leave as well. She walked over to Alex, her own expression soft and full of the easy comfort that now defined their friendship. "My mom wants to teach us how to make maple cookies tomorrow, remember?"
 
-ABSOLUTELY, he typed, his eyes sparkling.
+<aac>Absolutely,</aac> he typed, his eyes sparkling.
 
 She leaned in for their now-signature "big squeeze" hug, a final, warm, and reassuring end to a perfect day. "I'll see you in the morning, Alex," she whispered.
 
@@ -1044,21 +1056,21 @@ Megan walked to her car, and Chloé took the familiar, well-trodden path across 
 
 A few weeks into their inseparable summer, after a long afternoon spent exploring the creek behind their houses, Alex, Chloé, and Megan were settled in the Masons' living room. The sun was beginning to set, and Sophie Mason came in from the kitchen, a gentle but purposeful look on her face. She paused by Chloé's chair.
 
-"*Chloé, ma belle, il est temps,*" she said quietly, her Québécois French a private, mother-daughter code. (Chloé, my sweet, it's time.)
+"<lang="fr-CA" trans="Chloé, my sweet, it's time,">Chloé, ma belle, il est temps,</lang>" she said quietly, her Québécois French a private, mother-daughter code.
 
 Chloé looked up from the book she was reading aloud and gave a small, understanding, but slightly weary nod. "Okay, Maman." She turned to Alex, carefully switching to English, her voice taking on a gentle, reassuring tone. "Hey, I've got to... go do something for a little while. I'll be back."
 
 She started to get up, but a look of immediate, sharp anxiety flashed across Alex's face. His world, which had felt so calm and centered, suddenly tilted. She was leaving. He didn't understand why. His hands, which had been resting in his lap, began to fidget.
 
-WHERE ARE YOU GOING? his AAC device voiced, the synthesized English a little sharper than usual.
+<aac>Where are you going?</aac> his AAC device voiced, the synthesized English a little sharper than usual.
 
 "I just... I have to go to the bathroom for a bit," Chloé said, trying to keep her voice light.
 
-I CAN WAIT OUTSIDE, he typed immediately. The thought of her being behind a closed door, separated from him, was a new and deeply unwelcome feeling.
+<aac>I can wait outside,</aac> he typed immediately. The thought of her being behind a closed door, separated from him, was a new and deeply unwelcome feeling.
 
 Megan, who had been quietly reading on the other end of the sofa, saw his distress and immediately moved closer. She sat beside his wheelchair and put a firm, grounding arm around his shoulders. "It's okay, cuz," she said softly. "I'm right here. I'm not going anywhere."
 
-Alex leaned into his cousin's familiar, comforting hug, but his anxious gaze was still fixed on Chloé. WHY? his device asked, the question simple but full of a genuine, hurt confusion. <aac>Why do you need to be away from me?</aac>
+Alex leaned into his cousin's familiar, comforting hug, but his anxious gaze was still fixed on Chloé. <aac>Why?</aac> his device asked, the question simple but full of a genuine, hurt confusion. <aac>Why do you need to be away from me?</aac>
 
 Chloé knelt in front of his wheelchair, her expression full of a patience that was far beyond her fourteen years. She took his free hand, stilling its nervous movement.
 
@@ -1140,7 +1152,7 @@ By Sunday afternoon, it was complete: a handsome, well-angled wooden ramp, sturd
 
 With Emily and James watching proudly from their own yard, Alex wheeled over. He approached the base of the new ramp, his hands gripping his push rims. He started up, the incline gentle, the surface smooth. He reached the porch, turned easily, and then, with a triumphant grin, wheeled right through the open living room door where Sophie Mason was waiting with a plate of freshly baked maple cookies.
 
-IT WORKS! PERFECT! Alex typed on his AAC, his voice filled with genuine delight as he accepted a cookie from Sophie.
+<aac>It works! Perfect!</aac> Alex typed on his AAC, his voice filled with genuine delight as he accepted a cookie from Sophie.
 
 Chloé cheered, rushing over to give him a high-five, followed, of course, by one of their now-standard congratulatory hugs. "See, Alex? Now you can escape to our house for Mom’s cookies anytime you want, no problem!"
 
@@ -1148,25 +1160,27 @@ The new ramp wasn't just a piece of construction; it was a tangible symbol of we
 
 ### Part 4: Electives, Echoes of French, and an Informal Tutor & The First Sleepover
 
+**Date:** 1999-09-04 at 14:00 America/New_York
+
 #### Electives, Echoes of French, and an Informal Tutor
 
 The rhythm of Alex and Chloé's summer continued its easy, companionable beat. As August approached, bringing with it the tangible reality of high school registration, a new layer was added to their shared world. One sunny afternoon, they were settled comfortably on the Millers' living room sofa, official-looking Northwood High course catalogs spread open on the coffee table before them.
 
 "Okay, so for my electives," Chloé said, tapping a pencil thoughtfully against the glossy page, "I definitely want to continue with French. Madame Dubois at my old middle school in Vermont was amazing, and Mom says the French teacher at Northwood, a 'Madame Beaumont,' is supposed to be really good too. Plus," she grinned, giving Alex a friendly nudge with her shoulder, "it’s kind of fun being able to understand what Mom and her side of the family are saying when they really get going in Québécois!"
 
-Alex, who had been listening intently, felt a spark of genuine interest. OH, he typed on his AAC. YOUR MOM IS CANADIAN?
+Alex, who had been listening intently, felt a spark of genuine interest. <aac>Oh,</aac> he typed on his AAC. <aac>Your mom is Canadian?</aac>
 
 "Yup! Born and raised in Stanstead, Québec," Chloé said proudly. "That's why I'm a dual citizen. I have two passports and everything."
 
-Alex's eyes widened. He had read about dual citizenship in books, but he'd never met anyone who actually had it. TWO PASSPORTS? FOR REAL? LIKE A SPY?
+Alex's eyes widened. He had read about dual citizenship in books, but he'd never met anyone who actually had it. <aac>Two passports? For real? Like a spy?</aac>
 
 Chloé let out a delighted laugh. "Haha, not quite like a spy! It just means I'm a citizen of both countries. Because I was born in Vermont, that makes me American automatically. And because my mom is a Canadian citizen, that also makes me Canadian. So, I get both." She leaned in, her expression conspiratorial and a little proud. "My dad is a dual citizen too, actually."
 
-REALLY? HOW? Alex typed, fascinated.
+<aac>Really? How?</aac> Alex typed, fascinated.
 
 "Well, he grew up in Derby Line, right across the line from where my mom lived. After they got married, he moved to Stanstead with her for a few years so he could get his Canadian citizenship. He wanted our whole family to be able to live and work on either side of the border without any issues. So now, he and I have both passports. Mom is still just Canadian for now, but she has her Green Card, and she's planning on becoming a U.S. citizen too, now that we live here for her new job."
 
-THAT, Alex typed, his voice full of genuine awe, IS THE COOLEST THING I HAVE EVER HEARD. He looked at her, this girl whose family life was as fascinating and unique as she was. It was just another incredible layer to the most amazing person he had ever met.
+<aac>That,</aac> Alex typed, his voice full of genuine awe, <aac>is the coolest thing I have ever heard.</aac> He looked at her, this girl whose family life was as fascinating and unique as she was. It was just another incredible layer to the most amazing person he had ever met.
 
 "It is pretty neat," she admitted with a grin. She then nudged the course catalog. "So, back to the French thing. Mom's is Québécois French, which has its own awesome rhythm and some different words. School French, like what Madame Beaumont will probably teach, is usually more like Metropolitan French, which is what you hear on that classical station. But they’re super related! And no, it's not too hard, especially if you have someone to practice with." She gave him a pointed, hopeful look, perhaps gently shaking his shoulder. "Are you thinking about taking it, Alex? We could be in the same French I class! That would be amazing!"
 
@@ -1176,17 +1190,17 @@ James and Emily exchanged a subtle, pleased glance. This was an unexpected but w
 
 Alex looked at Chloé, her enthusiasm infectious, her arm still a comforting weight around him. The idea of sharing another class, another experience, was incredibly appealing. And the thought of understanding Sophie Mason’s cheerful Québécois exclamations, or maybe even surprising Chloé by learning a few phrases himself… it felt exciting.
 
-He nodded, a decisive look on his face. YES. I WANT TO TRY. FRENCH I. WITH YOU, CHLOÉ.
+He nodded, a decisive look on his face. <aac>Yes. I want to try. French I. With you, Chloé.</aac>
 
-<aac>Yes!</aac> Chloé cheered, pulling him into a full, joyous "big squeeze" hug right there on the sofa. "This is going to be the best! We can be study buddies! Nous allons être des 'study buddies' formidables!" (We are going to be awesome study buddies!) she added, already slipping into a bit of French, her eyes sparkling as she pulled back, though her arm naturally settled around his shoulders again.
+"Yes!" Chloé cheered, pulling him into a full, joyous "big squeeze" hug right there on the sofa. "This is going to be the best! We can be study buddies! <lang="fr-CA" trans="We are going to be awesome study buddies!">Nous allons être des 'study buddies' formidables!</lang>" she added, already slipping into a bit of French, her eyes sparkling as she pulled back, though her arm naturally settled around his shoulders again.
 
 And so, it was decided. Alex Miller and Chloé Mason, already inseparable, would embark on their high school journey with a shared elective: French I with Madame Beaumont.
 
 In the remaining weeks of summer, Chloé, brimming with excitement at Alex's decision, naturally began to informally introduce him to the sounds and basic phrases of her mother’s Québécois French. It wasn’t structured lessons, but rather woven into their everyday interactions, making learning feel like just another part of their comfortable companionship, often while they were just hanging out in the Millers' living room or their own.
 
-As they played their favorite Quantum OS computer games, Chloé might cheer, "Bon travail, Alex! Excellente stratégie!" (Good job, Alex! Excellent strategy!) or groan, "Oh, non! Les méchants arrivent! Vite, vite!" (Oh, no! The bad guys are coming! Quick, quick!)
+As they played their favorite Quantum OS computer games, Chloé might cheer, "<lang="fr-CA" trans="Good job, Alex! Excellent strategy!">Bon travail, Alex! Excellente stratégie!</lang>" or groan, "<lang="fr-CA" trans="Oh, no! The bad guys are coming! Quick, quick!">Oh, non! Les méchants arrivent! Vite, vite!</lang>"
 
-While sharing cookies Sophie had baked, which Chloé might bring over still warm from her own kitchen, she might say, "Veux-tu un autre biscuit, Alex? Ils sont délicieux, n'est-ce pas?" (Do you want another cookie, Alex? They're delicious, aren't they?) Alex, listening intently, would pick up words and phrases, his quick mind making connections. He’d use his AAC to ask Chloé what certain words meant, or how to say simple things like "yes," "no," "thank you" ("oui," "non," "merci") in her dialect, or to ask her to repeat a phrase slowly.
+While sharing cookies Sophie had baked, which Chloé might bring over still warm from her own kitchen, she might say, "<lang="fr-CA" trans="Do you want another cookie, Alex? They're delicious, aren't they?">Veux-tu un autre biscuit, Alex? Ils sont délicieux, n'est-ce pas?</lang>" Alex, listening intently, would pick up words and phrases, his quick mind making connections. He’d use his AAC to ask Chloé what certain words meant, or how to say simple things like "yes," "no," "thank you" ("oui," "non," "merci") in her dialect, or to ask her to repeat a phrase slowly.
 
 Chloé was a patient and enthusiastic informal tutor. She never pressured him, simply incorporating her maternal language into their shared world naturally, joyfully. She taught him playful Québécois slang her mother used, explained how some words were different from the more formal French she was also used to, and celebrated every small attempt he made to try out a new word or phrase via his AAC. His synthesized voice, programmed with a standard American English phonetic set, attempting Québécois pronunciation often resulted in giggles from both of them, hugs of encouragement from Chloé, but she always praised his effort.
 
@@ -1212,7 +1226,7 @@ Using the editor's primitive 3D modeling tools, he was meticulously constructing
 
 The biggest challenge, however, was the textures.
 
-THE TEXTURES ARE THE HARD PART, his Quantum Communicator XT voiced, its tone one of deep, focused frustration. THE EDITOR ONLY HAS SCI-FI METAL AND ALIEN GOOP. NO MARBLE.
+<aac>The textures are the hard part,</aac> his Quantum Communicator XT voiced, its tone one of deep, focused frustration. <aac>The editor only has sci-fi metal and alien goop. No marble.</aac>
 
 He showed them his solution. He had found a generic, grey, concrete wall texture and, using the editor's limited tools, had painstakingly overlaid it with a faint, repeating pattern of a lighter grey "vein" texture. It wasn't perfect, but it was an ingenious, clever hack. It was the illusion of marble.
 
@@ -1224,7 +1238,7 @@ He launched the level. On the screen, a blocky but instantly recognizable digita
 
 A slow, proud, and deeply satisfied smile spread across Alex's face. It was the most complex thing he had ever built.
 
-IT IS DONE, he typed, his excitement palpable as he turned to them. WANT TO TRY AND BEAT IT?
+<aac>It is done,</aac> he typed, his excitement palpable as he turned to them. <aac>Want to try and beat it?</aac>
 
 Chloé and Megan looked at each other, a shared, competitive grin on their faces. "Oh, you are so on," Megan said, already reaching for the keyboard.
 
@@ -1242,7 +1256,7 @@ On Saturday evening of that Labor Day weekend, after a shared family barbecue at
 
 "Hey," she said softly, once their parents were momentarily distracted with carrying dishes inside from the picnic table. "Nervous about sleeping tonight too?" The prospect of facing high school on Monday felt like a giant, shadowy monster.
 
-Alex looked at her, immense gratitude in his eyes for her understanding. He nodded, then typed on his AAC, its screen glowing faintly in the twilight: YES. WISH YOU DIDN'T HAVE TO GO HOME.
+Alex looked at her, immense gratitude in his eyes for her understanding. He nodded, then typed on his AAC, its screen glowing faintly in the twilight: <aac>Yes. Wish you didn't have to go home.</aac>
 
 Chloé bit her lip for a moment, then a thought sparked. "Well… what if I didn't?" she said, a little hesitantly, but with a growing resolve. "I mean, we're practically always together anyway. And it *is* a long weekend. Maybe… maybe I could just stay over? Here? I can take the sofa in the living room. We could watch that old sci-fi movie marathon on TV tonight, you know, the one with the terrible rubber-suit aliens? Keep each other from totally freaking out about freshman year." Her offer was immediate, her desire to ensure Alex wasn't alone with his anxiety palpable.
 
@@ -1258,7 +1272,7 @@ So, Chloé ran next door through the connecting yards in the gathering dusk to g
 
 She came to Alex’s doorway, a dim silhouette against the flickering light from the TV in the living room. "Night, Alex. Try not to dream about giant alien brains invading Northwood High during first period algebra."
 
-He managed a small, sleepy smile from his bed. NIGHT, CHLOÉ. THANKS FOR STAYING.
+He managed a small, sleepy smile from his bed. <aac>Night, Chloé. Thanks for staying.</aac>
 
 As she turned to leave for the sofa, Alex instinctively reached out a hand from under his covers. Chloé, without a word, stepped back into the room and took it. Their hands clasped for a moment. Then, in a gesture that had become as natural as breathing for them over the summer, she leaned down. Alex met her halfway, reaching up from his bed, and they shared one of their now-familiar, warm, reassuring hugs. It was a comforting embrace that spoke of shared nerves for the coming Monday and their unwavering, platonic support for each other.
 
@@ -1283,6 +1297,8 @@ He looked at her, disoriented, still caught in the dream's fear, the images of m
 He clung to her, burying his face against her shoulder, the terror slowly, painstakingly receding, replaced by the profound, grounding comfort of her steady presence, her familiar scent, the warmth of her body next to his. Eventually, lulled by her closeness, her gentle hand rubbing his back, and her soft, meaningless, soothing whispers, his sobs quieted, and he drifted into a peaceful, secure sleep, still nestled in her arms. Chloé, watching over him, her own nerves settling, eventually dozed off too, her arm still protectively around him, their breathing falling into a shared, quiet rhythm.
 
 ### Part 5: The Morning After & Oceanfront Wonders
+
+**Date:** 1999-09-05 at 07:00 America/New_York
 
 #### The Morning After – A New Normal
 
@@ -1330,7 +1346,7 @@ Later that Sunday, as both families gathered again in the Millers' backyard, Jam
 
 Chloé’s eyes lit up. An actual ocean beach was a novelty. "The ocean? Really? I've never actually *been* on a sandy ocean beach like that before!"
 
-Alex, hearing her excitement, felt a thrill. He loved the beach. The thought of sharing that with Chloé, of seeing her experience it for the first time, was incredibly exciting. He typed quickly on his AAC: YES! THE BEACH! CHLOÉ, YOU WILL LOVE IT! I CAN’T WAIT TO SHOW YOU THE SAND WITH THE BEACH CHAIR!
+Alex, hearing her excitement, felt a thrill. He loved the beach. The thought of sharing that with Chloé, of seeing her experience it for the first time, was incredibly exciting. He typed quickly on his AAC: <aac>Yes! The beach! Chloé, you will love it! I can’t wait to show you the sand with the beach chair!</aac>
 
 Sophie and Thomas Mason smiled. "That sounds absolutely wonderful, James, Emily," Sophie said.
 
@@ -1350,7 +1366,7 @@ Emily Miller smiled. "That's a very thoughtful idea, Chloé dear. Of course. You
 
 "Thanks, Mrs. Miller!" Chloé said, then turned to Alex. "Okay if I just run next door for a minute and grab my stuff?"
 
-Alex nodded, a happy anticipation for their beach day making his eyes sparkle. GOOD IDEA, CHLOÉ. TOMORROW WILL BE FUN.
+Alex nodded, a happy anticipation for their beach day making his eyes sparkle. <aac>Good idea, Chloé. Tomorrow will be fun.</aac>
 
 With a quick "Be right back!" Chloé dashed out the Millers' back door, across the well-worn path in the grass, and into her own house, returning a few minutes later with a small overnight bag containing her swimsuit, a fresh set of clothes for the next day, and her pajamas.
 
@@ -1364,7 +1380,7 @@ Alex patted the empty space beside him on his full-sized bed, an unspoken, entir
 
 Chloé smiled back, understanding completely. She placed Barnaby on the pillow, then slid under the covers beside Alex. They settled in, perhaps talking quietly for a few more minutes about what they were most excited to show each other at the beach – Alex eager for Chloé to experience the feel of the specialized beach wheelchair on the sand, Chloé curious about the vastness of the Atlantic after a childhood near the much smaller lakes of Vermont and Québec.
 
-"Think we'll see any dolphins?" Chloé whispered in the dark. MAYBE, Alex typed on his AAC, its screen a dim glow. HOPE SO. BUT EVEN IF NOT… SAND. WAVES. YOU. WILL BE PERFECT.
+"Think we'll see any dolphins?" Chloé whispered in the dark. <aac>Maybe,</aac> Alex typed on his AAC, its screen a dim glow. <aac>Hope so. But even if not… sand. Waves. You. Will be perfect.</aac>
 
 Chloé reached out in the darkness, and their hands found each other, a familiar, comforting clasp. The anxieties about high school were still there, lurking at the edges, but tonight, cocooned in the quiet safety of Alex's room, with the promise of a shared adventure by the ocean in the morning, those fears felt a little smaller, a little further away. They were together, and that, as always, made all the difference. Soon, their breathing evened out, two best friends drifting off to sleep, dreaming of sandcastles and salty air.
 
@@ -1382,7 +1398,7 @@ They pulled into the large municipal parking lot at 19th Street and Pacific Aven
 
 "Couldn't let you guys have the last beach day of the summer without me!" she called out, immediately coming over to give Alex a big hug.
 
-Alex beamed, his own excitement spilling over. He immediately began typing on his Quantum Communicator XT. MEGAN! YOU'RE NOT GOING TO BELIEVE IT! CHLOÉ STAYED OVER LAST NIGHT! I HAD A NIGHTMARE, AND SHE STAYED IN MY BED WITH ME AND HUGGED ME AND I WASN'T SCARED ANYMORE!
+Alex beamed, his own excitement spilling over. He immediately began typing on his Quantum Communicator XT. <aac>Megan! You're not going to believe it! Chloé stayed over last night! I had a nightmare, and she stayed in my bed with me and hugged me and I wasn't scared anymore!</aac>
 
 Megan’s smile softened, her eyes full of a deep, knowing affection. She looked at Chloé with a new level of respect and gratitude. "Oh, yeah?" she said, her voice warm. "Sounds like you've got another pro hugger on your team, cuz."
 
@@ -1392,7 +1408,7 @@ The group, now complete, made their way to the 17th Street access to get one of 
 
 For Chloé, whose previous "beach" experiences involved the rocky shores of Lake Memphremagog, this was a whole new world. Alex and Megan acted as enthusiastic co-tour guides, pointing out the fishing pier in the distance and explaining the mysteries of the tides.
 
-"You're going to love the boardwalk," Alex typed, his enthusiasm infectious. "It goes for miles! And the waves… they’re huge!"
+<aac>You're going to love the boardwalk,</aac> Alex typed, his enthusiasm infectious. <aac>It goes for miles! And the waves… they’re huge!</aac>
 
 Megan grinned. "And later, we'll get you some proper boardwalk fries. They're a mandatory part of the Oceanfront experience."
 
@@ -1406,7 +1422,7 @@ The moment James Miller parked their sedan in the 19th Street municipal lot, the
 
 After procuring one of the city's specialized beach wheelchairs, the entire family convoy made its way up the ramp to the beach. The moment the full vista of the Atlantic Ocean opened up before her, Chloé stopped dead in her tracks, an audible gasp escaping her. "Oh… wow," she breathed, her eyes enormous.
 
-Alex watched her reaction, his heart swelling. WHAT DO YOU THINK? he typed, his own smile mirroring her awe.
+Alex watched her reaction, his heart swelling. <aac>What do you think?</aac> he typed, his own smile mirroring her awe.
 
 "It's… it's incredible, Alex," she managed, still staring at the waves. "It just… goes on forever!"
 
@@ -1418,11 +1434,7 @@ Thomas nodded, and the two fathers moved to either side of Alex's beach chair. W
 
 The moment he was floating, a look of pure, unadulterated joy spread across his face. He was free.
 
-Chloé and Megan, who had been waiting eagerly in the water, were beside him in a flash. They met in a joyful, chaotic, and laughing tangle of limbs, a perfect three-person hug in the gentle waves.
-
-The moment he was floating, a look of pure, unadulterated joy spread across his face. He was free.
-
-Chloé and Megan were beside him in a flash. For the next hour, he was no longer a boy in a wheelchair; he was just Alex, a happy teenage boy frolicking in the Atlantic Ocean with his two most favorite women in the world.
+Chloé and Megan, who had been waiting eagerly in the water, were beside him in a flash. For the next hour, he was no longer a boy in a wheelchair; he was just Alex, a happy teenage boy frolicking in the Atlantic Ocean with his two most favorite women in the world.
 
 The water was their great equalizer. Here, with the buoyancy supporting him, he could "stand" on the sandy ocean floor. He opened his arms wide, and they met him in the middle, a joyful, chaotic, and laughing tangle of limbs in a three-person standing hug, the gentle waves breaking around them.
 
@@ -1450,7 +1462,7 @@ The invitation was more than just a convenience; it was an act of social protect
 
 "We'll be there," Chloé confirmed, a grateful smile on her face.
 
-DEFINITELY, Alex typed, a happy, tired grin on his face.
+<aac>Definitely,</aac> Alex typed, a happy, tired grin on his face.
 
 "Perfect," Megan said. "I'd offer you guys a ride to school, but your place on Lisa Court is completely the wrong direction for me to get to Northwood. It'd add twenty minutes to my drive."
 
@@ -1460,11 +1472,13 @@ With a final, cheerful wave to everyone, Megan hopped into her own car and drove
 
 Driving away from the Oceanfront, with the sun beginning to dip towards the horizon, Chloé leaned her head back against the seat, a contented sigh escaping her. "Alex," she said softly, "thank you. That was… the best beach day. Ever."
 
-Alex, sitting beside her, his own face reflecting a happy weariness, typed: I AM SO GLAD YOU LIKED IT, CHLOÉ. I KNEW YOU WOULD. IT WAS FUN SHOWING YOU.
+Alex, sitting beside her, his own face reflecting a happy weariness, typed: <aac>I am so glad you liked it, Chloé. I knew you would. It was fun showing you.</aac>
 
 Their last day of summer freedom had indeed been a day to remember. The daunting prospect of high school still waited, but for now, the memory of the sun, the sand, and the endless ocean, shared with his best friend and his favorite cousin, filled Alex with a quiet warmth and a renewed sense of courage.
 
 ### Part 6: A Drawer of Belonging
+
+**Date:** 1999-09-06 at 18:30 America/New_York
 
 The salty air and happy exhaustion of their Labor Day beach adventure still clung to Alex Miller and Chloé Mason as evening settled over Lisa Court. They had returned with their families from the Virginia Beach Oceanfront, sandy, sun-kissed, and filled with the joy of Chloé’s first encounter with the Atlantic. Tomorrow, Tuesday, loomed large – their first day as freshmen at Northwood High. The prospect was a mix of excitement and a significant dose of nerves for both fourteen-year-olds.
 
@@ -1474,7 +1488,7 @@ As Emily Miller tidied the kitchen and James Miller read the evening paper in hi
 
 Chloé looked at the bag, then around Alex’s familiar, welcoming room. "You know, Alex," she said thoughtfully, "I’m here so much now, especially with us being in French together and trying to survive freshman year as a team, my backpack is always overflowing. And trying to remember if I left my favorite Northwood High hoodie here or at my place is practically a daily guessing game." She grinned.
 
-Alex, who cherished her constant presence, typed on his AAC: MY ROOM IS YOUR ROOM TOO, CHLOÉ. YOU KNOW THAT.
+Alex, who cherished her constant presence, typed on his AAC: <aac>My room is your room too, Chloé. You know that.</aac>
 
 "I do," she said, her smile soft. She paused, then an idea seemed to spark. "Hey, Mrs. Miller!" she called out towards the living room.
 
@@ -1486,7 +1500,7 @@ Emily Miller looked from Chloé’s earnest face to Alex, who was watching his m
 
 "Chloé, dear," Emily said, her voice full of genuine affection, "that sounds like an eminently sensible idea. Honestly, I'm surprised it hadn't happened sooner." She smiled. "Alex, you’ve got that bottom drawer in your dresser that’s mostly empty, don’t you? The one where we keep those extra video game controllers you rarely use?"
 
-Alex nodded eagerly, his eyes bright. YES. BIG DRAWER. PERFECT FOR CHLOÉ STUFF. IT SHOULD BE CHLOÉ’S DRAWER.
+Alex nodded eagerly, his eyes bright. <aac>Yes. Big drawer. Perfect for Chloé stuff. It should be Chloé’s drawer.</aac>
 
 "Well, there you go," Emily said to Chloé with a warm smile. "Consider it your official Northwood High satellite locker, Miller House branch. You bring over whatever you need to feel comfortable, dear. You’re always welcome, and we love having you."
 
@@ -1505,6 +1519,8 @@ Alex hugged her back, a feeling of profound contentment and security settling ov
 ## Welcome to High School
 
 ### Part 1: The Unofficial Orientation & Bonjour, Madame Beaumont
+
+**Date:** 1999-09-07 at 08:45 America/New_York
 
 #### The Unofficial Orientation
 
@@ -1542,7 +1558,7 @@ After the upperclassmen had delivered their dramatic and slightly exaggerated wa
 
 "Okay," Megan said, her tone shifting from a seasoned senior to a caring cousin. "Time to face the music. Where are you two headed first?"
 
-"French I, with Madame Beaumont," Alex typed. "Room 112."
+<aac>French I, with Madame Beaumont,</aac> Alex typed. <aac>Room 112.</aac>
 
 "Ah, the language wing," Megan said with a knowing nod. "That's on my way. I'll walk with you."
 
@@ -1648,7 +1664,7 @@ Their saving grace was Megan Carter. As a senior, she was a seasoned veteran of 
 
 Alex smiled, a genuine, relaxed expression he reserved only for his inner circle. At this point in his life, Chloé and Megan were the only two people he felt truly comfortable hugging, and he cherished the easy, unconditional affection they both offered.
 
-Across the room, Josh Riley and his two goons had clearly not absorbed the upperclassmen's warnings about the legendary Mrs. DeMarco. About halfway through the lunch period, a ripple of nervous giggles started emanating from their table, followed by the unmistakable, booming shout – <aac>Penis!</aac> – from Josh Riley himself.
+Across the room, Josh Riley and his two goons had clearly not absorbed the upperclassmen's warnings about the legendary Mrs. DeMarco. About halfway through the lunch period, a ripple of nervous giggles started emanating from their table, followed by the unmistakable, booming shout – "*Penis!*" – from Josh Riley himself.
 
 Alex and Chloé exchanged a wide-eyed look. Megan just sighed, a look of profound, world-weary disappointment on her face. "And there it is," she muttered. "Every year, there's always one. An idiot who thinks he's the first person to ever discover 'The Penis Game'."
 
@@ -1680,7 +1696,7 @@ Josh Riley could only manage a strangled, "Y-yes, Mrs. DeMarco."
 
 With a final, withering glare, Mrs. DeMarco turned and resumed her patrol, leaving behind a cafeteria that erupted into a low buzz of awed, slightly terrified whispers. The legend was real.
 
-Alex and Chloé looked at each other, a mixture of shock and profound relief on their faces. Alex typed on his AAC: GLAD THAT WASN'T US. MRS. DEMARCO IS… SCARY GOOD.
+Alex and Chloé looked at each other, a mixture of shock and profound relief on their faces. Alex typed on his AAC: <aac>Glad that wasn't us. Mrs. DeMarco is… scary good.</aac>
 
 Megan just grinned, taking a calm bite of her sandwich. "See?" she said. "Northwood High Rule Number One: Do not cross Mrs. DeMarco. And that, my friends, is how it's done."
 
@@ -1752,11 +1768,13 @@ The legend continued to grow, now with its own signature scent.
 
 ### Part 3: The Delinquent, The Dumpsters, and The Deep Fryer's Due & A Humble Request and a Changing Tide
 
+**Date:** 1999-09-08 at 14:00 America/New_York
+
 #### The Delinquent, The Dumpsters, and The Deep Fryer's Due
 
 The memory of the previous afternoon's olfactory assault – a potent souvenir from his first official "date" with the Northwood High dumpsters – clung to Josh Riley like a second, unwelcome skin, impervious to the vigorous scrubbing he’d subjected himself to. As the dismissal bell for Wednesday, their second day of freshman year, echoed through the halls, a stubborn, arrogant thought took root in Josh’s mind: *I am too good for this. I am not spending another afternoon smelling like a skunk’s gym sock that’s been marinated in regret.*
 
-His two companions from the previous day’s "enrichment," Mark (whose last name was lost on Josh) and Ben Carter, looked even more downtrodden than before. They exchanged grim, resigned glances and, like condemned prisoners, began the now-familiar trudge towards the back of the school and their 2:15 PM appointment.
+His two companions from the previous day’s "enrichment," Mark Reynolds and Ben Carter, looked even more downtrodden than before. They exchanged grim, resigned glances and, like condemned prisoners, began the now-familiar trudge towards the back of the school and their 2:15 PM appointment.
 
 A little ahead of them, already heading with a distinct lack of enthusiasm in the same general direction, was Morgan McAllister. Her own sentence to what she sarcastically dubbed "Advanced Sanitation Studies," thanks to her chronic messiness, was a familiar burden. She still seethed internally at the memory of Josh's lewd proposition and subsequent sexist remarks from the day before.
 
@@ -1818,7 +1836,7 @@ Josh Riley’s brief flicker of rebellion was not just extinguished; it was grou
 
 "Yes, Mrs. DeMarco," he mumbled, the fight completely gone from him, replaced by a crushing wave of despair and the dawning, pungent aroma of his immediate future.
 
-"Excellent." She gave a curt nod. "Then I suggest you begin. Ms. McAllister, Mr. Carter, continue with Dumpster Number One. Mr. \[Mark's last name\], the perimeter. Mr. Riley, the particularly fragrant contents of Dumpster Number Three eagerly await your scholarly attention."
+"Excellent." She gave a curt nod. "Then I suggest you begin. Ms. McAllister, Mr. Carter, continue with Dumpster Number One. Mr. Reynolds, the perimeter. Mr. Riley, the particularly fragrant contents of Dumpster Number Three eagerly await your scholarly attention."
 
 As Josh Riley reluctantly picked up a grabber tool, he was too consumed by his own misery to notice the quiet efficiency that had begun to develop near Dumpster Number One. Morgan McAllister, after her initial disdainful attempt to get Josh to follow her, seemed to have made a pragmatic decision. Josh was clearly a lost cause. Ben Carter, however, looked genuinely miserable and out of his depth; his heart clearly wasn't in the "goon" business.
 
@@ -1900,6 +1918,8 @@ As they left her office, stepping back into the lunchtime roar, both Morgan and 
 
 ### Part 4: A Different Kind of 'The Talk' & A Quiet Understanding
 
+**Date:** 1999-09-11 at 09:30 America/New_York
+
 #### A Different Kind of "The Talk"
 
 The first week of freshman year at Northwood High had been a whirlwind for Alex Miller and Chloé Mason. By Saturday morning of that first weekend after school started, it was undeniable to all four parents – James and Emily Miller, and Thomas and Sophie Mason – that Alex and Chloé’s nightly platonic bed-sharing, born from Alex’s nightmare on Labor Day weekend, was becoming their new, comforting norm. The constant companionship clearly brought both fourteen-year-olds immense security as they navigated the overwhelming new world of high school.
@@ -1908,13 +1928,13 @@ While Alex and Chloé were perhaps engrossed in a shared video game in Alex's ro
 
 "James, Emily," Thomas Mason began, his Vermont practicality evident, "Sophie and I have noticed, as I'm sure you have, that Alex and Chloé are essentially inseparable, day and night. And frankly, they seem much calmer and more secure for it."
 
-Sophie nodded. "And honnêtement (honestly), we trust them both implicitly. Their friendship is so… pure. But they are fourteen, starting high school, and they are, well, always together, often alone in a room, sharing a bed. We all know they will have plenty of opportunities to be alone, unsupervised, as they get older, especially being next-door neighbors who practically live in each other's pockets."
+Sophie nodded. "And <lang="fr-CA" trans="honestly">honnêtement</lang>, we trust them both implicitly. Their friendship is so… pure. But they are fourteen, starting high school, and they are, well, always together, often alone in a room, sharing a bed. We all know they will have plenty of opportunities to be alone, unsupervised, as they get older, especially being next-door neighbors who practically live in each other's pockets."
 
 Emily Miller smiled softly. "We've seen it too, Thomas, Sophie. And you're right, the trust is absolute. But we also know they're growing up. They both took the Family Life classes at school, so they've had the basic biological information. However, their unique situation… it warrants a more personal conversation from us, I think."
 
 James Miller, ever the thoughtful father, added, "Exactly. We need to ensure they understand that we, their parents, are here for them, without judgment, no matter what questions or curiosities arise. We need to frame it as: we understand if they might want to experiment as they get older, or if they choose to abstain entirely. The critical thing is that any decision they ever make about physical intimacy, with anyone, or even with each other if their bond were to evolve in that direction years from now as adults, must be based on clear, enthusiastic, informed consent from both of them." He emphasized the last words.
 
-Sophie Mason leaned forward. "Precisely. We must talk about consent, about respect, about their bodies, and about making safe choices. And Chloé's specific medical situation regarding infertility \[a detail the Masons would have shared with the trusted Millers\] means one aspect of 'consequences' is different for her, but the importance of emotional safety, respect, and preventing STIs remains universal if they ever become sexually active with anyone."
+Sophie Mason leaned forward. "Precisely. We must talk about consent, about respect, about their bodies, and about making safe choices. And as you both know from what Thomas and I shared about Chloé's medical history, pregnancy isn't a factor for her—which means one aspect of 'consequences' is different, though the importance of emotional safety, respect, and preventing STIs remains universal if they ever become sexually active with anyone."
 
 Thomas Mason added, "They’re good kids. Smart kids. If we give them the information and trust them to make their own decisions, they will. But they need to know we're open to these conversations."
 
@@ -1940,7 +1960,7 @@ Alex and Chloé listened intently. The parents' approach – acknowledging their
 
 Alex typed on his AAC:
 
-THANK YOU. ALL OF YOU. FOR TALKING TO US LIKE THIS. FOR TRUSTING US. WE UNDERSTAND. OUR FRIENDSHIP IS MOST IMPORTANT. WE WILL ALWAYS TALK. AND BE RESPECTFUL.
+<aac>Thank you. All of you. For talking to us like this. For trusting us. We understand. Our friendship is most important. We will always talk. And be respectful.</aac>
 
 Chloé nodded, her own eyes thoughtful. "Yes. Thank you. It… it means a lot that you trust us this much, and that you're okay with us figuring things out for ourselves, but still want us to be safe and informed."
 
@@ -1958,11 +1978,11 @@ They might have been working on some early freshman year homework together, a sc
 
 The topic of their parents' earlier "talk" hung in the air, not uncomfortably, but as something profound that had been shared.
 
-Alex, who had been particularly moved by his parents' (and the Masons') trust, broke the silence, typing on his AAC device: THAT TALK TODAY… WITH OUR PARENTS… IT WAS… GOOD. THEY REALLY TRUST US.
+Alex, who had been particularly moved by his parents' (and the Masons') trust, broke the silence, typing on his AAC device: <aac>That talk today… with our parents… it was… good. They really trust us.</aac>
 
 Chloé, perhaps curled at the end of Alex’s bed with a textbook, looked up. "Yeah," she said softly. "It really was. My mom and dad have always been pretty open, but… having all four of them talk to us like that, together… it felt… really respectful." She paused, then added, a little more hesitantly, "They get it, don't they? About us? That we're… you know… just Alex and Chloé. Best friends. And that sharing your bed is about… comfort. Not… other stuff."
 
-Alex nodded, his gaze serious. YES. THEY UNDERSTAND. I THINK THEY UNDERSTAND US BETTER THAN ANYONE. HE CONTINUED TYPING: THEY TALKED ABOUT… OPPORTUNITIES. AND CHOICES. ABOUT… EXPERIMENTING. IF WE BOTH WANTED TO.
+Alex nodded, his gaze serious. <aac>Yes. They understand. I think they understand us better than anyone.</aac> He continued typing: <aac>They talked about… opportunities. And choices. About… experimenting. If we both wanted to.</aac>
 
 Chloé met his gaze, understanding the unspoken question. The parents, in their wisdom and love, had opened a door for conversation, not just between the families, but between Alex and Chloé themselves. They had acknowledged the physical intimacy of their shared nights and the potential for teenage curiosity, all while emphasizing consent and choice.
 
@@ -1970,7 +1990,7 @@ Chloé met his gaze, understanding the unspoken question. The parents, in their 
 
 A thoughtful silence settled between them for a moment. This was new territory, this explicit acknowledgment of a potential physical dimension beyond their established platonic comfort.
 
-Alex typed again, his fingers moving slowly, thoughtfully: I THINK… ABOUT THE HUGS. AND THE CUDDLING. WHEN I HAD THE NIGHTMARE. AND JUST… BEING CLOSE. THAT FEELS… REALLY GOOD. REALLY SAFE. WITH YOU. IT IS ALL I WANT. ALL I NEED. FROM YOU. FROM US.
+Alex typed again, his fingers moving slowly, thoughtfully: <aac>I think… about the hugs. And the cuddling. When I had the nightmare. And just… being close. That feels… really good. Really safe. With you. It is all I want. All I need. From you. From us.</aac>
 
 Chloé’s heart warmed at his words. That was exactly how she felt too. The profound comfort, the unwavering security, the simple joy of their platonic closeness – it was a precious, irreplaceable gift.
 
@@ -1978,7 +1998,7 @@ Chloé’s heart warmed at his words. That was exactly how she felt too. The pro
 
 Alex listened, a wave of relief so profound it was almost physical washing through him. He had wondered, just a little, after their parents’ talk, if Chloé might feel some unspoken pressure, or if *he* was supposed to feel curious in *that* way now that the topic had been broached by the adults. But hearing her voice his own internal feelings so perfectly, so honestly… it was like a final, gentle click into place.
 
-He typed, his message clear and unequivocal: YES. CHLOÉ. EXACTLY. HUGS AND CUDDLES AND SHARED BED IS… PERFECT. I AM PERFECTLY HAPPY, THANK YOU VERY MUCH, WITH THAT. NO OTHER STUFF. NOT INTERESTED. JUST… YOU. MY BEST FRIEND. CLOSE. SAFE.
+He typed, his message clear and unequivocal: <aac>Yes. Chloé. Exactly. Hugs and cuddles and shared bed is… perfect. I am perfectly happy, thank you very much, with that. No other stuff. Not interested. Just… you. My best friend. Close. Safe.</aac>
 
 A comfortable, affirming silence settled between them. They had, with the quiet honesty that defined their friendship, navigated the potential complexities introduced by their parents' well-intentioned and necessary conversation. They had both, together, decided that they were simply not interested in sexual exploration *with each other* during their teenage years. Their bond was different, deeper in some ways, and entirely fulfilling for both of them exactly as it was – built on unconditional platonic love, trust, and the profound comfort of shared presence.
 
@@ -1987,6 +2007,8 @@ A comfortable, affirming silence settled between them. They had, with the quiet 
 Later that night, as they settled into Alex’s full-sized bed – Chloé perhaps reading for a bit while Alex listened to music on the portable stereo with headphones, or maybe they just talked quietly in the dark as they often did – the conversation from earlier added not an ounce of awkwardness, but rather a new layer of understood security. Their parents trusted them. And they trusted each other, enough to have the conversation, and enough to know, with absolute certainty, that their unique, platonic intimacy was exactly what they both wanted and needed. There was no need for sexual exploration between them at this stage of their lives; their hugs, their cuddles, their shared bed, their constant companionship – that was their precious, perfect, and entirely complete expression of love.
 
 ### Part 5: An Interrupted Lesson and an Inevitable Summons
+
+**Date:** 1999-09-16 at 11:30 America/New_York
 
 The hushed, studious atmosphere of the Northwood High library was a welcome change from the usual lunchtime cacophony. At a table tucked away in a quieter section near the history stacks, Morgan McAllister was patiently explaining a particularly tricky algebra concept to Ben Carter. Her own grades, particularly in subjects she enjoyed, were surprisingly good; her primary academic failing had always been a spectacular inability to remember to clean up the resultant mess of study snacks and scattered papers in Mrs. DeMarco's cafeteria. Ben, on the other hand, was genuinely struggling. The weeks spent under Josh Riley’s toxic influence at the start of freshman year had done his concentration and homework completion no favors, and he was now diligently trying to catch up, with Morgan, his neighbor, offering to tutor him.
 
@@ -2076,8 +2098,6 @@ Morgan offered a genuine, warm smile, a stark contrast to her former "Morgue" pe
 
 The relative peace at Alex, Megan, and Chloé’s table (and the burgeoning positive vibe at Ben and Morgan's) was shattered by the swaggering arrival of Josh Riley, now flanked only by his remaining, increasingly weary-looking goon, Mark. Ben Carter’s absence from his usual spot by Josh’s side was a small but significant shift in the cafeteria's social landscape, one Josh clearly hadn't appreciated. Josh, apparently having learned nothing from his recent extended sentence involving grease traps and a ten-page essay, was clearly spoiling for another confrontation.
 
-The relative peace at their table was shattered by the swaggering arrival of Josh Riley, flanked by his remaining goon, Mark. He was clearly spoiling for a confrontation.
-
 "Well, well, Miller," Josh sneered, deliberately nudging the back of Alex's wheelchair with his foot, causing a slight, jarring movement. "Still need your little girlfriend here to hold your hand and figure out what to say?"
 
 Alex tensed, his fingers stilling above his AAC keypad, a familiar flicker of anxiety tightening his chest. Chloé’s head snapped up, her expression transforming into one of icy disdain.
@@ -2090,15 +2110,15 @@ That was the final straw. The casual, sexist dismissal of Megan was the spark th
 
 Chloé pushed her chair back with a sharp scrape and was on her feet, her eyes blazing. The condescending way Josh had spoken to Megan, on top of his bullying of Alex, was an unforgivable combination. And then, she began to speak, not in English, but in the sharp, rapid-fire, and decidedly colorful Québécois French that was as much a part of her as her coppery red hair.
 
-<aac>Tabarouette, riley!</aac> The expletive, like a pistol shot, cut through the immediate lunchtime chatter. Students at nearby tables paused, forks halfway to their mouths. Ben and Morgan looked over, Ben wincing, while Morgan watched with a mixture of annoyance at Josh and a flicker of impressed solidarity with Chloé.
+"<lang="fr-CA" trans="Darn it, Riley!">Tabarouette, Riley!</lang>" The expletive, like a pistol shot, cut through the immediate lunchtime chatter. Students at nearby tables paused, forks halfway to their mouths. Ben and Morgan looked over, Ben wincing, while Morgan watched with a mixture of annoyance at Josh and a flicker of impressed solidarity with Chloé.
 
 Alex stared, completely in awe, as Chloé unleashed a torrent of passionate, sharp, and wonderfully colorful Québécois French. He had never seen this side of her, this fierce, protective lioness. Megan, sitting beside him, looked equally stunned. Her jaw was slightly agape, a look of profound, almost terrified respect on her face. *Holy crap, Mason,* Megan thought, a genuine worry mixing with her amazement. *You're going to get yourself suspended.*
 
-"T’es dont ben écœurant, mon p’tit christ! Arrête d’achaler Alex, ostie d’mangeux d’blé d’Inde!..." (Translation for the reader: "Damn it, Riley! You're really disgusting, you little bastard! Stop hassling Alex, you goddamn corn-on-the-cob eater!...")
+"<lang="fr-CA" trans="You're really disgusting, you little bastard! Stop hassling Alex, you goddamn corn-on-the-cob eater!...">T’es dont ben écœurant, mon p’tit christ! Arrête d’achaler Alex, ostie d’mangeux d’blé d’Inde!...</lang>"
 
 Josh Riley stared, his jaw slack, completely dumbfounded by the torrent of unfamiliar sounds. He understood not a single word, but the sheer, unadulterated fury in Chloé’s voice and the blaze in her eyes were universally comprehensible. Mark looked equally stunned.
 
-Across the cafeteria, Luna Porter’s fork clattered onto her tray. "Whoa," she breathed, her eyes wide. "Did you hear that, Leo? What language is that? That girl is absolutely shredding Josh Riley!" Leo Porter, equally startled, turned his Quantum Communicator XT slightly to get a better view. He typed quickly: SOUNDS ANGRY. VERY ANGRY. DON'T KNOW THE WORDS. BUT GO HER! JOSH DESERVES IT.
+Across the cafeteria, Luna Porter’s fork clattered onto her tray. "Whoa," she breathed, her eyes wide. "Did you hear that, Leo? What language is that? That girl is absolutely shredding Josh Riley!" Leo Porter, equally startled, turned his Quantum Communicator XT slightly to get a better view. He typed quickly: <aac>Sounds angry. Very angry. Don't know the words. But go her! Josh deserves it.</aac>
 
 *So much for Mrs. DeMarco understanding every language,* Alex thought fleetingly, watching Chloé with a mixture of awe and apprehension. He glanced at Megan, whose worried expression mirrored his own. The upperclassmen had to have been exaggerating that part of the orientation.
 
@@ -2112,13 +2132,13 @@ Megan, however, wasn't surprised at all. As a senior, she knew the stories were 
 
 "*Oui, Madame DeMarco?*" Chloé managed, her Québécois accent suddenly feeling very pronounced.
 
-Mrs. DeMarco addressed Chloé, her Metropolitan French gliding out with an effortless, almost regal authority. "Mademoiselle, bien que je comprenne parfaitement la nature de votre… indignation… je vous prierais de modérer votre langage dans l'enceinte de cette cafétéria..." (Translation for the reader: "Miss Mason, while I perfectly understand the nature of your… indignation… I would ask you to moderate your language within the confines of this cafeteria...")
+Mrs. DeMarco addressed Chloé, her Metropolitan French gliding out with an effortless, almost regal authority. "<lang="fr-FR" trans="Miss Mason, while I perfectly understand the nature of your… indignation… I would ask you to moderate your language within the confines of this cafeteria...">Mademoiselle, bien que je comprenne parfaitement la nature de votre… indignation… je vous prierais de modérer votre langage dans l'enceinte de cette cafétéria...</lang>"
 
 As Mrs. DeMarco spoke, Megan stared, her own expression shifting from grim expectation to pure, unadulterated shock. She had been fully prepared for Mrs. DeMarco to understand the French. What she hadn't been prepared for was the *grace* of the response. This wasn't the prelude to a suspension. It was a masterclass in de-escalation. She couldn't believe Chloé wasn't about to be dragged to the principal's office.
 
 A wave of crimson flooded Chloé's cheeks. Not only had Mrs. DeMarco understood every colorful, uniquely Québécois curse, but she had delivered her reprimand with such linguistic elegance it was both a gentle correction and an undeniable display of authority. The upperclassmen hadn't been exaggerating after all. Alex stared, his own earlier skepticism vanishing in a puff of astonished respect.
 
-"*Oui, Madame. Pardonnez-moi. Il était... très impoli envers mon ami,*" Chloé replied, her own French instinctively becoming a little more formal, her respect for Mrs. DeMarco skyrocketing. (Yes, Madame. Forgive me. He was... very rude to my friend.)
+"<lang="fr-CA" trans="Yes, Madame. Forgive me. He was... very rude to my friend,">Oui, Madame. Pardonnez-moi. Il était... très impoli envers mon ami,</lang>" Chloé replied, her own French instinctively becoming a little more formal, her respect for Mrs. DeMarco skyrocketing.
 
 Mrs. DeMarco gave a curt, almost imperceptible nod, then her gaze, like chips of arctic ice, swiveled to fix upon a pale and sweating Josh Riley. She switched seamlessly to American English, her voice dangerously calm, each word dropping like a stone into the pool of stunned silence. "Mr. Riley. It has come to my attention yet again, through Mademoiselle Mason’s rather… spirited and, I must say, remarkably expressive defense of her friend, that your lunchtime conduct is once more under scrutiny and has fallen woefully short of acceptable standards."
 
@@ -2126,13 +2146,13 @@ Josh started to stammer, "B-but I... I didn't even know what she was yelling! It
 
 Megan, sitting at the table, had to physically suppress a snort of laughter. She hid her smile behind her hand. *Oh, you idiot,* she thought, a wave of pure, satisfying justice washing over her. *You didn't do anything? You poked the bear, and then you got mauled by a lioness, and now the zookeeper is here to put you in a cage.* She had no idea what Chloé had actually said, but she knew with absolute certainty that Josh had deserved every single syllable of it.
 
-Before Mrs. DeMarco could respond to that particular piece of idiocy, another voice, this one laced with snide arrogance and delivered in truly terrible, classroom-learned German, piped up from a nearby table. Kevin Schmidt, a sophomore known for his disruptive tendencies and a solid D-minus in second-year German, muttered to his snickering friends, just loud enough to be overheard by the hyper-alert Mrs. DeMarco, "Was für ein jämmerlicher Feigling. Riley kann nicht einmal für sich selbst kämpfen." *(What a pathetic coward. Riley can’t even fight for himself.)*
+Before Mrs. DeMarco could respond to that particular piece of idiocy, another voice, this one laced with snide arrogance and delivered in truly terrible, classroom-learned German, piped up from a nearby table. Kevin Schmidt, a sophomore known for his disruptive tendencies and a solid D-minus in second-year German, muttered to his snickering friends, just loud enough to be overheard by the hyper-alert Mrs. DeMarco, "<lang="de" trans="What a pathetic coward. Riley can’t even fight for himself.">Was für ein jämmerlicher Feigling. Riley kann nicht einmal für sich selbst kämpfen.</lang>"
 
 Megan, who had been watching with a satisfied grin, suddenly winced and physically cringed. "*Oh, you absolute moron,*" she whispered under her breath, a look of almost pitying horror on her face. She had heard the rumors for years about Mrs. DeMarco's linguistic talents, stories of past troublemakers trying to hide behind Spanish or Italian, only to be verbally dismantled. She knew exactly what was about to happen.
 
 If the cafeteria had been silent before, it was now a vacuum. Mrs. DeMarco’s head didn't just turn; it snapped towards Kevin Schmidt with the speed and precision of a striking hawk. The temperature in the room seemed to drop another ten degrees.
 
-"*Entschuldigung?*" she said, her voice suddenly devoid of any warmth, her German perfectly accented, crisp, and utterly fluent, a shocking contrast to Kevin's mangled attempt. "*Habe ich Sie richtig verstanden, junger Mann? ... Oder fürchten Sie sich vielleicht vor den Konsequenzen Ihrer unbedachten und unhöflichen Worte?*" (Translation for the reader: "Excuse me? Did I understand you correctly, young man? ... Or are you perhaps afraid of the consequences of your thoughtless and rude words?")
+"<lang="de" trans="Excuse me?">Entschuldigung?</lang>" she said, her voice suddenly devoid of any warmth, her German perfectly accented, crisp, and utterly fluent, a shocking contrast to Kevin's mangled attempt. "<lang="de" trans="Did I understand you correctly, young man? ... Or are you perhaps afraid of the consequences of your thoughtless and rude words?">Habe ich Sie richtig verstanden, junger Mann? ... Oder fürchten Sie sich vielleicht vor den Konsequenzen Ihrer unbedachten und unhöflichen Worte?</lang>"
 
 A new, even louder collective gasp swept the cafeteria. Luna Porter’s jaw had physically dropped. "No… WAY!" she breathed to Leo, her eyes wide with disbelief. "She speaks GERMAN too?! Like, perfect German?!"
 
@@ -2144,11 +2164,11 @@ Mrs. DeMarco didn't wait for Kevin’s stammering, terrified attempt at an apolo
 
 Josh and Kevin, faces pale and glistening with sweat, could only manage defeated, mumbled "Yes, Mrs. DeMarco"s. Two bullies down. The thought, unspoken, hung victoriously in the air, at least for Alex, Chloé, and the Porters. But a new thought was also dawning: just how many languages did Mrs. DeMarco command? And what other hidden talents did this formidable guardian of lunchtime order possess? The cafeteria was suddenly a much more interesting, and for some, a much more intimidating place.
 
-Mrs. DeMarco gave the two chastened boys one last sharp nod, then turned back to their table, her expression softening with surprising gentleness. She looked first at Chloé and Alex. "*Tout va bien maintenant, mes enfants?*" (Is everything alright now, my children?) she asked softly in French.
+Mrs. DeMarco gave the two chastened boys one last sharp nod, then turned back to their table, her expression softening with surprising gentleness. She looked first at Chloé and Alex. "<lang="fr-FR" trans="Is everything alright now, my children?">Tout va bien maintenant, mes enfants?</lang>" she asked softly in French.
 
-"*Oui, Madame. Merci beaucoup,*" Chloé replied, genuine gratitude and a newfound, profound awe in her voice. (Yes, Madame. Thank you very much.)
+"<lang="fr-CA" trans="Yes, Madame. Thank you very much,">Oui, Madame. Merci beaucoup,</lang>" Chloé replied, genuine gratitude and a newfound, profound awe in her voice.
 
-Alex, who had watched the entire exchange with wide, almost disbelieving eyes, typed quickly on his AAC: THANK YOU, MRS. DEMARCO. YOU ARE… AMAZING. TRULY. CHLOÉ IS A VERY GOOD FRIEND.
+Alex, who had watched the entire exchange with wide, almost disbelieving eyes, typed quickly on his AAC: <aac>Thank you, Mrs. DeMarco. You are… amazing. Truly. Chloé is a very good friend.</aac>
 
 Mrs. DeMarco’s lips curved into the faintest of smiles as she read Alex's message. "Indeed she is, young man." Her gaze then shifted to Megan, her expression one of clear, professional respect. "Miss Carter. I trust your senior year is off to an excellent start?"
 
@@ -2164,13 +2184,7 @@ With a final, satisfied nod, Mrs. DeMarco continued her patrol, leaving behind a
 
 Chloé and Alex exchanged a look of profound relief and shared, incredulous amusement. Northwood High, it seemed, was full of the most incredible surprises, and some of its guardians were more formidable than any superhero they’d ever read about.
 
-Across the room, Luna Porter let out a slow breath she hadn't realized she was holding. "Okay," she whispered to Leo, who was using his Quantum Communicator XT with a grin. "Mrs. DeMarco is officially my new hero. Did you see that? French and German? Josh and Kevin looked like they were going to wet their pants!" Leo typed, his own amusement evident: SHE IS VERY… EFFECTIVE. AND CHLOÉ… VERY BRAVE. LIKE YOU. GOOD TO SEE BULLIES GET WHAT THEY DESERVE. THE TRASH DUTY PART IS FUNNY. HOPE THEY HAVE TO SORT RECYCLING. Luna snickered. "Totally. Maybe Mrs. DeMarco will make them do it in French." She watched Chloé and Alex, who were now actually starting to eat their lunch, a visible sense of safety settled around them. "You know, Leo," Luna said thoughtfully, "that Chloé girl… she's alright. Really alright." Leo Porter nodded, a thoughtful expression on his face as he observed the other pair. YES. SHE IS. The day, and freshman year, suddenly felt a little less daunting, knowing there were unexpected allies and such effective forms of justice to be found, even in the chaotic world of the Northwood High cafeteria.
-
-***
-
-#### Chapter 2: A First Winter
-
-
+Across the room, Luna Porter let out a slow breath she hadn't realized she was holding. "Okay," she whispered to Leo, who was using his Quantum Communicator XT with a grin. "Mrs. DeMarco is officially my new hero. Did you see that? French and German? Josh and Kevin looked like they were going to wet their pants!" Leo typed, his own amusement evident: <aac>She is very… effective. And Chloé… very brave. Like you. Good to see bullies get what they deserve. The trash duty part is funny. Hope they have to sort recycling.</aac> Luna snickered. "Totally. Maybe Mrs. DeMarco will make them do it in French." She watched Chloé and Alex, who were now actually starting to eat their lunch, a visible sense of safety settled around them. "You know, Leo," Luna said thoughtfully, "that Chloé girl… she's alright. Really alright." Leo Porter nodded, a thoughtful expression on his face as he observed the other pair. <aac>Yes. She is.</aac> The day, and freshman year, suddenly felt a little less daunting, knowing there were unexpected allies and such effective forms of justice to be found, even in the chaotic world of the Northwood High cafeteria.
 
 ***
 
@@ -2184,19 +2198,21 @@ Chloé was at Alex's house, and they were planning to walk over to the local lib
 
 Alex paused, a look of genuine, logical confusion on his face. He had never heard that word before. He typed on his AAC.
 
-WHAT IS A TOQUE?
+<aac>What is a toque?</aac>
 
 Chloé blinked, then a look of understanding dawned on her face. "Oh! Right. You guys probably call them something else here. A toque," she said, pointing to the hat on her head, "is what we call a winter hat in Canada. You know, a knit hat. It's a Canadian thing."
 
 Alex's expression cleared. It was just a word. A Canadian word. It made perfect sense that Chloé, with her Québécois mother, would use it. He filed the new piece of information away in his mind, a new word for their shared vocabulary.
 
-I THINK MY MOM CALLS IT A BEANIE, he typed, his tone purely informational.
+<aac>I think my mom calls it a beanie,</aac> he typed, his tone purely informational.
 
 "Beanie! Okay, cool," Chloé said with a nod. "Well, you should go get your beanie, then. It's cold out!"
 
 A moment later, with Alex properly bundled in his own winter hat, they went out into the bright, cold afternoon, ready for their trip to the library.
 
 ### Part 7: A New Tradition & A Cross-Border Introduction
+
+**Date:** 1999-12-24 at 18:00 America/New_York
 
 #### A New Tradition
 
@@ -2206,7 +2222,7 @@ The first great adventure was the Christmas tree. The Millers' tradition was a t
 
 Alex and Chloé were a two-person selection committee. They moved through the rows of fragrant pine and fir trees, their conversation a serious, logical debate.
 
-THIS ONE IS TOO WIDE FOR THE LIVING ROOM, Alex's Quantum Communicator XT would state, his tone that of a seasoned engineer.
+<aac>This one is too wide for the living room,</aac> Alex's Quantum Communicator XT would state, his tone that of a seasoned engineer.
 
 "Agreed," Chloé would say, pacing out the dimensions. "But that one over there is too sparse. You can see right through it. It has no dignity."
 
@@ -2226,7 +2242,7 @@ Alex's face lit up with a pure, unadulterated joy. He had been waiting for this 
 
 "Oh, Alex, you shouldn't have!" she said, her own eyes shining. "Thank you!"
 
-MERRY CHRISTMAS, CHLOÉ, his device voiced, the simple words full of a deep, profound affection.
+<aac>Merry Christmas, Chloé,</aac> his device voiced, the simple words full of a deep, profound affection.
 
 "Merry Christmas, Alex," she whispered back.
 
@@ -2266,27 +2282,27 @@ After the parents had all gone to bed, a profound and magical quiet settled over
 
 "It's so quiet," Chloé whispered from her spot on his bed, a note of genuine wonder in her voice. "At our house, on Christmas Eve, this is when the party is just getting started. The whole family would be at the table for *Le Réveillon* right now."
 
-Alex smiled in the dark. He typed on his Quantum Communicator XT, the screen's dim light illuminating his face. WE DO THINGS DIFFERENTLY HERE, his device whispered. TONIGHT IS ABOUT WAITING. WE HAVE... A VERY IMPORTANT JOB TO DO.
+Alex smiled in the dark. He typed on his Quantum Communicator XT, the screen's dim light illuminating his face. <aac>We do things differently here,</aac> his device whispered. <aac>Tonight is about waiting. We have... a very important job to do.</aac>
 
 Chloé looked at him, her curiosity piqued. "A job? What kind of job?"
 
-COME ON, he typed. I'LL SHOW YOU.
+<aac>Come on,</aac> he typed. <aac>I'll show you.</aac>
 
 He quietly wheeled himself out of his room and into the dark, magical living room. Chloé followed, her bare feet silent on the carpet. He led her not to the presents under the tree, but to the kitchen.
 
-OKAY, he typed, his voice a conspiratorial whisper. WE NEED A PLATE. AND A GLASS. AND A CARROT.
+<aac>Okay,</aac> he typed, his voice a conspiratorial whisper. <aac>We need a plate. And a glass. And a carrot.</aac>
 
 Chloé, now completely intrigued, followed his instructions. She retrieved a small plate, a glass, and a single, crisp carrot from the refrigerator.
 
-NOW, Alex continued, pointing to the cookie jar on the counter, THE COOKIES. THE SUGAR COOKIES MOM MADE. SANTA LIKES THE ONES WITH THE RED SPRINKLES. TWO OF THEM.
+<aac>Now,</aac> Alex continued, pointing to the cookie jar on the counter, <aac>the cookies. The sugar cookies Mom made. Santa likes the ones with the red sprinkles. Two of them.</aac>
 
 A look of dawning, delighted understanding washed over Chloé's face. She carefully placed two of Emily's sugar cookies on the plate.
 
-AND A GLASS OF MILK, he finished.
+<aac>And a glass of milk,</aac> he finished.
 
 She poured a small glass of cold milk and set it beside the cookies. Then, she held up the carrot, a questioning look on her face.
 
-FOR RUDOLPH, Alex typed, his tone one of absolute, serious conviction.
+<aac>For Rudolph,</aac> Alex typed, his tone one of absolute, serious conviction.
 
 Chloé let out a soft, delighted laugh. "Of course," she whispered. "For Rudolph."
 
@@ -2296,7 +2312,7 @@ For Alex, this had always been a quiet ritual he performed with his parents. But
 
 She reached out in the soft glow of the tree lights and took his hand, her fingers lacing with his. "Thank you for showing me this, Alex," she whispered.
 
-YOU'RE WELCOME, he typed back, squeezing her hand. MERRY CHRISTMAS, CHLOÉ.
+<aac>You're welcome,</aac> he typed back, squeezing her hand. <aac>Merry Christmas, Chloé.</aac>
 
 "Merry Christmas, Alex," she replied.
 
@@ -2332,7 +2348,7 @@ As they were all finding their seats, the phone rang. Sophie Mason, who had been
 
 The entire Virginia contingent—James, Emily, Alex, Karen, Steve, and the Carter girls—trooped into the kitchen. Sophie put the landline phone on speaker, its crackling connection a bridge across a thousand miles.
 
-A warm, boisterous, and unmistakably Québécois voice, thick with a musical accent, filled the room. "*Allo, ma soeur! Joyeux Noël!*" (Hello, my sister! Merry Christmas!)
+A warm, boisterous, and unmistakably Québécois voice, thick with a musical accent, filled the room. "<lang="fr-CA" trans="Hello, my sister! Merry Christmas!">Allo, ma soeur! Joyeux Noël!</lang>"
 
 What followed was a beautiful, chaotic, and slightly overwhelming multilingual conversation. Sophie acted as the proud, happy translator. Geneviève and her husband, David, would speak in rapid-fire, passionate French, and Sophie would laugh and translate their warm, welcoming words.
 
@@ -2354,6 +2370,8 @@ The seed was planted. The invitation was extended. The two halves of their new, 
 
 ### Part 1: The Gaelic Gambit and the Grease Trap Lament & A Miller-Mason Birthday Extravaganza
 
+**Date:** 2000-04-08 at 11:30 America/New_York
+
 #### The Gaelic Gambit and the Grease Trap Lament
 
 Months had passed since Alex and Chloé first received their "unofficial orientation" to Northwood High. The initial shock of freshman year had worn off, replaced by a routine of classes, homework, and navigating the social currents of the bustling cafeteria. They'd seen Mrs. DeMarco in action a few times – mostly minor infractions met with stern glares or curt commands that quelled any burgeoning disruption.
@@ -2364,7 +2382,7 @@ Nearby, Ben Carter and Morgan McAllister were also having lunch. Their table, on
 
 A few tables away from them, a sophomore named Kevin O’Malley, recently transferred from a school with a Gaelic language program and possessing an ego far exceeding his linguistic skills, decided to impress his new companions. He poked at his slice of the loaf with disdain.
 
-" Is é seo an bia is measa ar domhan! " Kevin declared in a loud, grating voice, his pronunciation mangled and his grammar shaky. (This is the worst food in the world!) His friends snickered. " Ní ithefadh mo mhadra féin é! Blasann sé cosúil le seanbhróga agus éadóchas! " (My own dog wouldn’t eat it! It tastes like old shoes and despair!)
+"<lang="ga" trans="This is the worst food in the world!">Is é seo an bia is measa ar domhan!</lang>" Kevin declared in a loud, grating voice, his pronunciation mangled and his grammar shaky. His friends snickered. "<lang="ga" trans="My own dog wouldn’t eat it! It tastes like old shoes and despair!">Ní ithefadh mo mhadra féin é! Blasann sé cosúil le seanbhróga agus éadóchas!</lang>"
 
 At the same moment, Josh Riley, seated with his increasingly reluctant goon, Mark, saw Ben and Morgan’s shared hug. A sneer twisted his lips. He couldn't stand seeing Ben, who he still considered "his property" despite Ben’s clear distancing, actually looking happy with Morgan – the girl who had so thoroughly rejected *him*.
 
@@ -2372,11 +2390,11 @@ At the same moment, Josh Riley, seated with his increasingly reluctant goon, Mar
 
 The familiar, almost preternatural hush fell over the section of the cafeteria nearest O’Malley *and* now, Riley. Mrs. DeMarco, who had been observing the serving line, began to move with a slow, deliberate grace, her path taking her directly between the two offending tables. She stopped first beside Kevin O’Malley’s table.
 
-" An bhfuil fadhb agat leis an mbéile, a dhuine óig? " Mrs. DeMarco inquired, her voice calm, her Gaelic flowing smoothly. (Is there a problem with the meal, young man?)
+"<lang="ga" trans="Is there a problem with the meal, young man?">An bhfuil fadhb agat leis an mbéile, a dhuine óig?</lang>" Mrs. DeMarco inquired, her voice calm, her Gaelic flowing smoothly.
 
 Kevin O'Malley's jaw dropped. His face went chalk white.
 
-" B'fhéidir gur mhaith leat do chuid léirmheasanna mionsonraithe a roinnt leis an gcuid eile againn? Nó an bhfuil do chuid Gaeilge chomh dona le do bhéasa? " Mrs. DeMarco continued, a steely edge now apparent in her melodic Gaelic. (Perhaps you'd like to share your detailed criticisms with the rest of us? Or is your grasp of Irish as poor as your manners?)
+"<lang="ga" trans="Perhaps you'd like to share your detailed criticisms with the rest of us? Or is your grasp of Irish as poor as your manners?">B'fhéidir gur mhaith leat do chuid léirmheasanna mionsonraithe a roinnt leis an gcuid eile againn? Nó an bhfuil do chuid Gaeilge chomh dona le do bhéasa?</lang>" Mrs. DeMarco continued, a steely edge now apparent in her melodic Gaelic.
 
 Switching to flawless, unaccented English, she addressed the stunned sophomore. "Mr. O'Malley, your attempt to malign school property – in this case, today's carefully prepared meatloaf – using a noble language you clearly neither respect nor command, has been noted." She paused. "Therefore, you will be availing yourself of our after-school enrichment program. That will be two weeks of standard trash duty, commencing this afternoon. Due to the specific nature of your complaint, you will also be assigned to the thorough cleaning of the cafeteria's grease traps on alternate days. Furthermore," her voice was grimly pleasant, "you will submit a five-page essay, in Gaelic, on the principles of food safety and the importance of kitchen hygiene. Due upon completion of your custodial duties. If you please, offender!"
 
@@ -2396,7 +2414,7 @@ Mark, beside Josh, stared down at his tray, a profound sense of weariness washin
 
 Alex and Chloé watched the double takedown, momentarily forgetting their project. The warnings from orientation came flooding back. Ben and Morgan exchanged a look of profound, shared relief, a silent "thank goodness that's not us anymore" passing between them. Morgan might have even reached over and briefly, affectionately, squeezed Ben's hand under the table, their budding connection a small island of warmth in the midst of the cafeteria justice.
 
-Chloé slowly turned to Alex. Alex met her gaze, then slowly typed on his device: THE LEGENDS... ARE INDEED TRUE. AND MULTIPLYING.
+Chloé slowly turned to Alex. Alex met her gaze, then slowly typed on his device: <aac>The legends... are indeed true. And multiplying.</aac>
 
 Chloé nodded, a shiver going down her spine. Mrs. DeMarco, it turned out, wasn't just a strict lunch lady. She was a force of nature, a multilingual guardian of order, and apparently, had zero tolerance for either food critics or gossip-mongering bullies. Freshman year continued to be an education.
 
@@ -2410,13 +2428,13 @@ Chloé let out a theatrical sigh, tossing the magazine onto the coffee table. "U
 
 Alex paused his game, his curiosity piqued. He had been so wrapped up in their shared world of school, homework, and weekend adventures that the passage of time, and the approach of his own fifteenth birthday, had barely registered. He did some quick mental math. Next week...
 
-He typed on his AAC, the synthesized voice cutting through the quiet room. YOUR BIRTHDAY IS NEXT WEEK? WHAT DAY?
+He typed on his AAC, the synthesized voice cutting through the quiet room. <aac>Your birthday is next week? What day?</aac>
 
 "The eighth," Chloé said without looking up, still staring at the ceiling as if waiting for inspiration to strike. "April eighth. I'll officially be fifteen. Old and decrepit." She grinned, then noticed the profound silence from Alex's side of the couch. She turned to look at him. "Why? What's that look for?"
 
 Alex was staring at her, his eyes wide with an expression of pure, unadulterated astonishment. His fingers moved to his keypad, slowly, deliberately, as if typing the most important message of his life.
 
-CHLOÉ. MY BIRTHDAY… IS ALSO APRIL EIGHTH.
+<aac>Chloé. My birthday… is also April eighth.</aac>
 
 Chloé stared back at him, her brain taking a moment to process the words. "What?" she breathed. Then, a slow, incredulous smile spread across her face. "No. No way. You are totally messing with me right now."
 
@@ -2436,7 +2454,7 @@ When they finally pulled apart, both of them breathless and giddy, Chloé was lo
 
 Alex, his heart feeling almost too big for his chest, couldn't stop smiling. All his life, he had been an only child, his birthday a day that was just his. Now, he shared it with the most important person in his world. It didn't make him feel less special; it made him feel profoundly, deeply connected. He had found his other half, his platonic soulmate, and it turned out they had been linked from the very first day.
 
-BEST BIRTHDAY PRESENT EVER, he typed, his eyes shining. KNOWING THIS.
+<aac>Best birthday present ever,</aac> he typed, his eyes shining. <aac>Knowing this.</aac>
 
 Chloé’s smile softened, her own eyes shimmering with happy tears. "Me too, Alex," she said softly. "Me too." The discovery was a welcome, wonderful surprise, another perfect, unbreakable thread woven into the beautiful, ever-strengthening tapestry of their friendship.
 
@@ -2450,7 +2468,7 @@ The giddy, wonderful shock of their shared birthday discovery lingered in the ai
 
 Alex nodded enthusiastically. A party. The thought, which normally would have filled him with a quiet dread of forced social interaction, felt completely different when it was a party with Chloé. For him, a party had always been a small, quiet affair with his parents and maybe his grandparents. For Chloé, a party had always been a boisterous, cross-border affair. Depending on the year, it would be at their house in Derby Line or her aunt's in Stanstead, but it always meant a loud, wonderful invasion of her mother's entire Québécois family, filling the house with laughter, music, and the rapid-fire sound of French. Neither of them had ever had a big "friend" party. Chloé was Alex's first and only true friend, and since moving, Alex was her primary and closest companion.
 
-A JOINT PARTY SOUNDS GOOD, Alex typed. BUT… WHO DO WE INVITE?
+<aac>A joint party sounds good,</aac> Alex typed. <aac>But… who do we invite?</aac>
 
 The question hung in the air, a quiet acknowledgment of their small social circle. Most of Chloé's extended family, the Leclercs and others, were all the way up in Québec and Vermont. They couldn't just pop down for a birthday party. And Alex, whose autism made the intricate dance of forming friendships a significant challenge, didn't have a list of school friends to call.
 
@@ -2458,7 +2476,7 @@ Chloé considered this for a moment, her usual bubbly energy tempered by thought
 
 Alex nodded. His mother's parents lived just an hour away in Richmond, and he had an aunt and uncle with a couple of younger cousins in Chesapeake. They were the familiar faces of his childhood holidays.
 
-YES. GRANDMA AND GRANDPA MILLER. AUNT KAREN AND UNCLE STEVE, he typed.
+<aac>Yes. Grandma and Grandpa Miller. Aunt Karen and Uncle Steve,</aac> he typed.
 
 "Okay, then that's what we do," Chloé declared, a plan forming. "It'll be a family party. My family," she gestured between the two of them and towards the Masons' house next door, "and your family. Your *whole* family. It'll be a Miller-Mason birthday extravaganza!"
 
@@ -2474,7 +2492,7 @@ Emily turned, wiping her hands on a towel, a curious smile on her face. "News? E
 
 "Oh yeah, everything's great!" Chloé assured her. "It's just… well, we were talking about my birthday coming up next Saturday…"
 
-Alex picked up the thread, typing on his AAC. WE FIGURED OUT WE HAVE THE SAME BIRTHDAY, MOM. APRIL EIGHTH.
+Alex picked up the thread, typing on his AAC. <aac>We figured out we have the same birthday, Mom. April eighth.</aac>
 
 Emily’s eyes widened. She looked from Alex’s proud face to Chloé’s beaming one. "You're joking," she said, a delighted laugh escaping her. "Really? Both of you? April eighth?"
 
@@ -2482,7 +2500,7 @@ They both nodded vigorously. James, having come in from the garage, had heard th
 
 "We were thinking," Chloé continued, emboldened by their happy reaction, "since my family is so far away, and since it's *both* of our birthdays… maybe we could have one big party? Here? And invite Grandma and Grandpa, and Aunt Karen and Uncle Steve and the cousins?"
 
-Alex added his part. A JOINT FIFTEENTH BIRTHDAY. PLEASE?
+Alex added his part. <aac>A joint fifteenth birthday. Please?</aac>
 
 Emily and James looked at each other, their faces filled with a warmth and love that encompassed both teenagers. The idea was perfect. It was another beautiful, natural step in the merging of their two families.
 
@@ -2500,7 +2518,7 @@ Today, however, they were meeting a new Alex.
 
 "James," Grandma Miller whispered to her son, her eyes wide with happy disbelief as they watched the scene on the patio. "He's... holding court."
 
-And he was. Alex was in the center of a circle with his younger cousins, including a rapt Cassie Carter, a video game controller on his lap, his AAC device glowing. Chloé was perched on the arm of his wheelchair, laughing as he patiently explained a tricky maneuver in <aac>Kart Kraze</aac>. The catalyst for this transformation was undeniably Chloé, his constant, orbiting satellite of warmth and encouragement. Their frequent, easy hugs were a source of quiet amazement for the relatives, a testament to a bond of profound trust.
+And he was. Alex was in the center of a circle with his younger cousins, including a rapt Cassie Carter, a video game controller on his lap, his AAC device glowing. Chloé was perched on the arm of his wheelchair, laughing as he patiently explained a tricky maneuver in *Kart Kraze*. The catalyst for this transformation was undeniably Chloé, his constant, orbiting satellite of warmth and encouragement. Their frequent, easy hugs were a source of quiet amazement for the relatives, a testament to a bond of profound trust.
 
 About an hour into the party, Chloé noticed Alex starting to look overwhelmed by the rising noise level. In a moment of silent, perfect communication, she gently guided his chair towards the quiet patio swing at the edge of the yard. From the kitchen window, Emily and Sophie watched as Chloé wrapped him in a firm, grounding hug, a quiet island of calm in the sea of the party. "That," Emily said softly to Sophie, "is what safety looks like."
 
@@ -2512,7 +2530,7 @@ After everyone had a slice of cake, it was time for presents. Alex received a ne
 
 Alex opened it carefully. Inside was a software CD-ROM, its packaging written entirely in French. Alex looked up, his expression a mixture of confusion and intrigue.
 
-Sophie smiled. "*C'est une nouvelle voix pour ton ordinateur, mon cher,*" she explained softly. (It's a new voice for your computer, my dear.) "It is a Québécois French voice synthesizer. And a Metropolitan French one, too. I had to order it from a company in Montréal. I thought... I thought your voice should be able to speak our language, too."
+Sophie smiled. "<lang="fr-CA" trans="It's a new voice for your computer, my dear,">C'est une nouvelle voix pour ton ordinateur, mon cher,</lang>" she explained softly. "It is a Québécois French voice synthesizer. And a Metropolitan French one, too. I had to order it from a company in Montréal. I thought... I thought your voice should be able to speak our language, too."
 
 A stunned silence fell over Alex as the weight of the gift settled in. This wasn't just software; this was a key to a whole part of Chloé's world. Chloé let out a gasp of pure, ecstatic delight. "No way! Mom, you found one? That's amazing!"
 
@@ -2520,19 +2538,21 @@ Megan, who had come to stand behind her cousin, was equally thrilled. "Are you k
 
 James and Emily Miller looked at Sophie, their faces filled with a profound gratitude for a gift that was so much more than a disc in a box. It was a gift of belonging, of complete and total acceptance into their family.
 
-Alex looked from Sophie to Chloé, then back to the small box in his hands. He typed on his AAC, his synthesized voice filled with an emotion that went beyond simple thanks. MERCI, SOPHIE. C'EST… LE MEILLEUR CADEAU. (Thank you, Sophie. It is... the best gift.)
+Alex looked from Sophie to Chloé, then back to the small box in his hands. He typed on his AAC, his synthesized voice filled with an emotion that went beyond simple thanks. <aac><lang="fr-CA" trans="Thank you, Sophie. It is... the best gift.">Merci, Sophie. C'est… le meilleur cadeau.</lang></aac>
 
 Later, as the party wound down, Alex and Chloé found themselves on the swing again. The yard was filled with the warm, happy glow of a day that had been more than just a success; it had been a breakthrough.
 
-THAT WASN’T… SO BAD, Alex typed, a deep contentment in the words.
+<aac>That wasn’t… so bad,</aac> Alex typed, a deep contentment in the words.
 
 Chloé leaned her head on his shoulder. "It was great, Alex. You were great. You were the life of the party."
 
-I WASN’T ALONE, he typed, turning to look at her, his eyes full of a gratitude that went beyond words.
+<aac>I wasn’t alone,</aac> he typed, turning to look at her, his eyes full of a gratitude that went beyond words.
 
 "Never," Chloé whispered, and she pulled him into one last, perfect birthday hug. Sharing a birthday, a happy accident of timing, wasn't about dividing the attention. It was about having a teammate, an anchor who made it possible to not just endure the party, but to truly enjoy it.
 
 ### Part 2: A Change of Scenery & The First Step of the Adventure
+
+**Date:** 2000-04-08 at 19:30 America/New_York
 
 #### A Change of Scenery
 
@@ -2570,7 +2590,7 @@ And so, the plan was settled. A few minutes later, after James helped Alex with 
 
 Alex let out a long, shuddering sigh, the tension and exhaustion of the long, happy day finally releasing its grip. He reached for her hand in the dark.
 
-THANK YOU, CHLOÉ, his last message of the day had been. BEST BIRTHDAY. BEST FRIEND.
+<aac>Thank you, Chloé,</aac> his last message of the day had been. <aac>Best birthday. Best friend.</aac>
 
 "Happy birthday, Alex," she whispered back, squeezing his hand. "You know," she added, her voice full of wonder, "what I said at the party was true. My mom told me my original due date was actually April 29th. So, if I hadn't been so impatient, we wouldn't be birthday twins at all."
 
@@ -2600,7 +2620,7 @@ Emily reached across the table and placed her hand on Alex's. "Alex, honey," she
 
 The reality of it hit Alex with a happy jolt. This wasn't just a dream Chloé had spun anymore. It was real. They were really going. Passports. The word itself felt so adult, so full of the promise of travel and new experiences.
 
-PASSPORTS? FOR REAL? he typed, his excitement palpable. WE’RE REALLY GOING TO CANADA?
+<aac>Passports? For real?</aac> he typed, his excitement palpable. <aac>We’re really going to Canada?</aac>
 
 "For real," Thomas Mason confirmed with a chuckle from across the table. "You can't get into my wife's home country without the proper paperwork, you know."
 
@@ -2613,6 +2633,8 @@ The parents all laughed. The plan, born from a quiet, heartfelt conversation bet
 ## One Town, Two Countries
 
 ### Part 1: The Adventure Becomes Real & One Street, Two Countries
+
+**Date:** 2000-07-15 at 04:30 America/New_York
 
 #### The Adventure Becomes Real
 
@@ -2630,11 +2652,11 @@ James came in from the garage, drawn by the commotion. The four of them gathered
 
 Emily handed one to Alex, who took it, his hands trembling slightly. He ran a finger over the official text, the crisp new pages, the intricate watermarks. This wasn't just a document; it was a key. It was a promise.
 
-He looked over at Chloé, who was grinning at him, and a slow, brilliant smile spread across his face. He typed on his AAC, his synthesized voice bursting with pure joy. IT'S REAL. CHLOÉ, IT'S REAL. WE'RE REALLY GOING.
+He looked over at Chloé, who was grinning at him, and a slow, brilliant smile spread across his face. He typed on his AAC, his synthesized voice bursting with pure joy. <aac>It's real. Chloé, it's real. We're really going.</aac>
 
 "I know!" she breathed, her own excitement a perfect mirror of his. "It's official!"
 
-She launched herself from her chair, wrapping him in a huge, celebratory "big squeeze" hug right there on the patio. TO CANADA. WITH YOU, Alex’s device finished, the words spoken into her shoulder as he hugged her back.
+She launched herself from her chair, wrapping him in a huge, celebratory "big squeeze" hug right there on the patio. <aac>To Canada. With you,</aac> Alex’s device finished, the words spoken into her shoulder as he hugged her back.
 
 Just then, Thomas and Sophie, seeing the celebration from their own yard, came over through the well-worn path in the grass. The six of them stood in the Millers' backyard, passing the three new passports around, the tangible proof of their shared adventure now in their hands.
 
@@ -2654,7 +2676,7 @@ A moment later, Megan's voice came on the line, full of a teenager's typical goo
 
 "No way," Megan's voice crackled from the phone, already guessing. "Don't tell me... are they the passports?"
 
-THEY'RE HERE! Alex's device blared happily. IT'S OFFICIAL! WE'RE GOING TO CANADA!
+<aac>They're here!</aac> Alex's device blared happily. <aac>It's official! We're going to Canada!</aac>
 
 A genuine whoop of joy came from Megan on the other end of the line. "Oh my god, you guys, I am so happy for you! That's amazing!" Her voice then took on a wistful, slightly sad tone. "I wish I could go with you. So badly."
 
@@ -2674,7 +2696,7 @@ In Alex's room, Chloé was supervising his packing with the authority of a seaso
 
 "Okay, you've got enough t-shirts and shorts," she said, surveying the contents of his open duffel bag. "But you definitely need a hoodie. Trust me, even in July, the nights can get cool up there, especially if we're near the lake."
 
-Alex nodded, wheeling over to his closet to select his favorite Northwood High sweatshirt. He paused, then turned back to her, a question forming on his AAC. WHAT IS IT REALLY LIKE, CHLOÉ? THE BORDER?
+Alex nodded, wheeling over to his closet to select his favorite Northwood High sweatshirt. He paused, then turned back to her, a question forming on his AAC. <aac>What is it really like, Chloé? The border?</aac>
 
 Chloé sat on the edge of his bed, her expression thoughtful. "It's... hard to explain. It's a real border, with real guards. But it's also just... home. The agents are our neighbors. The line is just a thing you cross to get to the store. You'll see. It's not scary at all. It's just... different." She gave him a reassuring smile and one of their now-signature warm hugs. "And you'll have me, so you won't get lost."
 
@@ -2728,7 +2750,7 @@ The final leg of the journey, crossing from Vermont into Québec, felt like a ho
 
 Just as she'd predicted, a familiar, friendly face with a thick mustache poked his head out as they pulled to a stop. His eyes lit up with genuine recognition as he saw the vehicle.
 
-"Well, I'll be," Jean-Guy called out, his smile wide. "The Mason minivan! We heard you folks moved way down south. It's good to see you back! Thomas, Sophie! Ça fait un bail!" (It's been a while!)
+"Well, I'll be," Jean-Guy called out, his smile wide. "The Mason minivan! We heard you folks moved way down south. It's good to see you back! Thomas, Sophie! <lang="fr-CA" trans="It's been a while!">Ça fait un bail!</lang>"
 
 "Bonjour, Jean-Guy!" Sophie called back warmly. "We couldn't stay away for long. We had to come home for a visit."
 
@@ -2778,7 +2800,7 @@ They drove a few blocks into Derby Line and pulled up in front of a modest, two-
 
 "That was my bedroom window," Chloé said, pointing to a second-floor window, her arm linked comfortably with Alex's. "I used to be able to see the lights from the houses on the Québec side at night. And see that big maple tree? I tried to build a treehouse in it once. It... did not go well."
 
-Alex listened, captivated, absorbing the details of her former life. He could so easily picture a younger Chloé here, full of the same bright energy. He typed on his AAC, which he held on a strap around his neck. IT’S A GOOD HOUSE, CHLOÉ.
+Alex listened, captivated, absorbing the details of her former life. He could so easily picture a younger Chloé here, full of the same bright energy. He typed on his AAC, which he held on a strap around his neck. <aac>It’s a good house, Chloé.</aac>
 
 "It was," she said softly.
 
@@ -2802,7 +2824,7 @@ Alex looked across the road, a simple strip of pavement with a double yellow lin
 
 "That blue house there," Chloé continued, pointing to a home on the American side. "That's where the Pattersons live. Mrs. Patterson was my Brownie leader."
 
-SO… THEY’RE IN AMERICA RIGHT NOW? Alex typed on his AAC.
+<aac>So… they’re in America right now?</aac> Alex typed on his AAC.
 
 "Yup," Chloé confirmed. "Their whole house is in Vermont."
 
@@ -2820,13 +2842,17 @@ As they moved towards the backyard, Alex's wheelchair came to a stop at the bott
 
 "Made these years ago," Bill said as he quickly positioned them over the steps. "Old Mrs. Henderson two doors down was in a chair for a while after her hip surgery. Seemed silly she couldn't come over for a barbecue just 'cause of a couple of steps."
 
-He secured the ramps, and Alex was able to wheel himself right up onto the deck with ease. He looked at Mr. Patterson, deeply impressed by the simple, matter-of-fact kindness. THANK YOU, SIR. THAT’S… REALLY GREAT.
+He secured the ramps, and Alex was able to wheel himself right up onto the deck with ease. He looked at Mr. Patterson, deeply impressed by the simple, matter-of-fact kindness. <aac>Thank you, sir. That’s… really great.</aac>
 
 "Don't mention it, kid," Bill said, clapping him gently on the shoulder.
 
 They all settled onto the patio chairs, Mrs. Patterson bringing out a pitcher of cold lemonade. The conversation flowed easily, a mix of English and French, as they caught up on local news, the weather, and the fortunes of the Montréal Voyageurs. Alex and Chloé sat side-by-side, sharing a glass of lemonade, feeling the unique magic of the place. They were sitting on a back deck in Beebe Plain, Vermont, having arrived there from a street in Stanstead, Québec, without ever seeing a customs officer. It was a world built on thoughtful neighbors and homemade ramps, where kindness was more important than jurisdiction.
 
 ### Part 2: A Day of Two Nations & A Lesson in Chocolate and Law
+
+**Date:** 2000-07-16 at 08:30 America/Toronto
+
+![Inside the sunlit oak-paneled reading room of the binational Free Library on the Derby Line, Vermont and Stanstead, Québec border in July 2000, fifteen-year-old Alex Miller parks his manual wheelchair straddling the black USA–CANADA boundary line taped across the floor while holding hands across the border with smiling Chloé Mason.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2000_canusa_library_border_line.jpg)
 
 #### A Day of Two Nations
 
@@ -2862,7 +2888,7 @@ Running right across the polished wood was a thick, painted black line. On one s
 
 "There it is," Chloé whispered with reverence. "The border. We're standing in two countries right now."
 
-Alex wheeled his chair right up to the line, placing one wheel in Canada and one in the United States. He looked at Chloé, his expression one of pure, unadulterated fascination. THIS, he typed on his AAC, his synthesized voice a quiet hum in the library's stillness, IS THE COOLEST THING I HAVE EVER SEEN.
+Alex wheeled his chair right up to the line, placing one wheel in Canada and one in the United States. He looked at Chloé, his expression one of pure, unadulterated fascination. <aac>This,</aac> he typed on his AAC, his synthesized voice a quiet hum in the library's stillness, <aac>is the coolest thing I have ever seen.</aac>
 
 Chloé beamed, her heart swelling with pride for her strange, wonderful hometown. She reached out, took his hand across the black line, and gave it a squeeze. Their parents watched, smiling. In this quiet, shared space, the border wasn't a barrier. It was just a line on the floor, an invitation to stand in two worlds at once, a perfect symbol of the community itself.
 
@@ -2894,7 +2920,7 @@ Thomas gathered all six passports—three dark blue Canadian ones for his family
 
 "Chloé," he said with a nod, "you're getting as tall as your mother. And Alex, welcome to Canada. First time to Montréal?"
 
-YES, SIR. VERY EXCITED, Alex typed.
+<aac>Yes, sir. Very excited,</aac> Alex typed.
 
 "You'll love it," Michel said, stamping the documents with a series of firm thunks. He asked the standard questions about what they were bringing into the country, which Thomas answered clearly.
 
@@ -2916,7 +2942,7 @@ Their first stop, as planned, was the mountain itself. Thomas expertly navigated
 
 "You can see everything from up here," James added, equally impressed.
 
-Alex, positioned at the stone balustrade by Chloé, took in the panoramic view. It was immense, a landscape of human ambition and natural grandeur all at once. Chloé pointed out landmarks her mother had described to her. IT’S SO… BIG, Alex typed, the simple words imbued with a profound sense of scale. Chloé squeezed his shoulder in agreement, the two of them sharing the moment of awe.
+Alex, positioned at the stone balustrade by Chloé, took in the panoramic view. It was immense, a landscape of human ambition and natural grandeur all at once. Chloé pointed out landmarks her mother had described to her. <aac>It’s so… big,</aac> Alex typed, the simple words imbued with a profound sense of scale. Chloé squeezed his shoulder in agreement, the two of them sharing the moment of awe.
 
 Next, a pilgrimage for the taste buds. Thomas drove them to the vibrant, eclectic Mile End neighborhood, a place buzzing with a creative, bohemian energy. He double-parked for just a moment in front of a small, unassuming storefront with a line spilling onto the sidewalk: "La Flamme Ronde Bagels."
 
@@ -2934,7 +2960,7 @@ For Alex, however, with his slight breathing difficulty, the secondhand smoke wa
 
 Chloé, ever attuned to his slightest discomfort, noticed immediately. She saw the subtle tension around his eyes and heard the change in his breathing between bites. She leaned closer to him, her brow furrowed with concern. "You okay, Alex? Your breathing sounds a little... tight."
 
-Alex, who had been trying to hide his discomfort, met her gaze and gave a slight nod, bringing up his AAC. THE SMOKE. IT’S A LITTLE HARD TO BREATHE.
+Alex, who had been trying to hide his discomfort, met her gaze and gave a slight nod, bringing up his AAC. <aac>The smoke. It’s a little hard to breathe.</aac>
 
 The moment the synthesized voice spoke, all four parents immediately focused on him. James Miller's hand was instantly on his son's shoulder, his expression shifting from relaxed to concerned. "Okay, buddy. Let's get you some fresh air."
 
@@ -2948,7 +2974,7 @@ Their walk led them to a grand public square, dominated by the magnificent, twin
 
 They ended their city tour with a stroll along the Old Port. The wide, flat promenade was perfect for Alex's wheelchair. They watched street performers juggle fire, listened to the clip-clop of the horse-drawn carriages, and looked out over the wide, flowing river. The two families, a comfortable and happy unit, found a bench. Sophie and Emily shared one of the warm bagels from La Flamme Ronde, while James and Thomas watched the boats.
 
-Alex and Chloé sat a little apart, just watching the people go by. THIS WAS A GOOD DAY, Alex typed, a contented sigh in the rhythm of his fingers.
+Alex and Chloé sat a little apart, just watching the people go by. <aac>This was a good day,</aac> Alex typed, a contented sigh in the rhythm of his fingers.
 
 Chloé leaned her head on his shoulder, a familiar, comforting gesture. "The best day," she agreed softly. "I knew you'd love it." The city had been grand and exciting, but for both of them, the best part was simply being there, seeing it all, together.
 
@@ -3000,21 +3026,21 @@ Back in the quiet comfort of their adjoining hotel rooms at the Canusa Border In
 
 The memory of the border crossing, and the strange inside joke between her father and the customs officer, was still fresh in his mind. He turned to Chloé, his expression serious and curious, and typed on his AAC.
 
-OKAY, CHLOÉ. EXPLAIN KOKO-KAPSELS. WHY IS A CHOCOLATE EGG AN <aac>International incident</aac>?
+<aac>Okay, Chloé. Explain Koko-Kapsels. Why is a chocolate egg an international incident?</aac>
 
 Chloé’s conspiratorial smile returned, but it was mixed with a hint of seriousness. She patted the spot on the bed next to her, an invitation for him to bring his chair closer.
 
 "Okay, so," she began, lowering her voice slightly as if sharing a government secret. "A Koko-Kapsel is this awesome chocolate egg they sell in Canada and, like, the rest of the world. It's a hollow milk chocolate egg, and inside is a little plastic pod, like a capsule. And inside *that* is a surprise toy you have to put together. Some of them are really cool."
 
-THAT SOUNDS GREAT, Alex typed. SO… WHAT’S THE PROBLEM?
+<aac>That sounds great,</aac> Alex typed. <aac>So… what’s the problem?</aac>
 
 "That's the crazy part," Chloé said, leaning in. "It's illegal to bring them into the United States. Totally banned."
 
-Alex’s brow furrowed in confusion. WHY?
+Alex’s brow furrowed in confusion. <aac>Why?</aac>
 
 "It's two things, according to my dad," she explained, counting them off on her fingers. "First, there's some really old law from, like, the 1930s that says you can't sell candy that has a 'non-food object' totally hidden inside it. They were worried kids would accidentally choke on a toy or something they didn't know was in there."
 
-BUT… THE TOY IS IN THE CAPSULE, Alex reasoned.
+<aac>But… the toy is in the capsule,</aac> Alex reasoned.
 
 "Exactly!" Chloé exclaimed. "That's what everyone else in the world thinks! But the U.S. law is super strict about it. And second, the government also says the little toy parts themselves are a choking hazard for kids under three. So, it's like, double illegal."
 
@@ -3022,7 +3048,7 @@ She saw the look of baffled amusement on his face and her expression grew seriou
 
 "Here's the thing, though, Alex," she said, her voice dropping to an earnest whisper. "My dad and Frank were joking because they know each other. But it is absolutely no laughing matter if you get caught. For real."
 
-REALLY? FOR CHOCOLATE?
+<aac>Really? For chocolate?</aac>
 
 "Yes," Chloé said, her eyes wide and sincere. "My parents know people who have had their cars torn apart at the border because an agent thought they were smuggling them. People have gotten hit with huge fines, like hundreds of dollars, for having just one or two eggs they forgot were in their kid's bag. And I've heard stories… people have actually been detained, arrested… 'gone to jail,' even for a little while, because they tried to bring in a whole case of them."
 
@@ -3031,6 +3057,8 @@ She shook her head. "It seems so silly, a ban on a chocolate egg. But to the U.S
 Alex stared at her, processing the sheer absurdity of it. A law so strict it could land you in jail over a piece of candy with a toy inside. The casual, friendly border he had come to know over the past two days suddenly had a hidden, unyielding edge. It was another layer to this strange, wonderful, and confusing place—a world with unwritten rules of friendship and very, very serious written rules about chocolate.
 
 ### Part 3: The Forbidden Fruit
+
+**Date:** 2000-07-17 at 10:30 America/Toronto
 
 The morning after their grand Montréal adventure, a relaxed, happy energy filled the two adjoining rooms at the Canusa Border Inn. There was no pre-dawn rush today, no long drive home to prepare for. Instead, the day held the promise of a different kind of excitement: the Leclerc family reunion.
 
@@ -3046,11 +3074,11 @@ She led him to the candy aisle. And there, in a brightly colored cardboard displ
 
 Alex stared at them. They looked so ordinary, so appealing. He could see pictures on the box of the little toys hidden inside. He looked at Chloé, his expression a mix of curiosity and confusion.
 
-SO THAT’S THEM, he typed on his AAC. THE DANGEROUS INTERNATIONAL CONTRABAND.
+<aac>So that’s them,</aac> he typed on his AAC. <aac>The dangerous international contraband.</aac>
 
 Chloé giggled, but then her expression became serious, echoing the conversation from their hotel room. "That's them," she confirmed. "The forbidden fruit."
 
-THEY LOOK… NORMAL, Alex typed. FUN.
+<aac>They look… normal,</aac> Alex typed. <aac>Fun.</aac>
 
 "They are fun," Chloé agreed, her voice dropping to a conspiratorial whisper. "The toys are awesome. But remember what I told you. This is one of those things that seems silly, but it's a super serious, zero-tolerance rule for the U.S. border. We look, we admire, and we absolutely do not buy."
 
@@ -3060,7 +3088,7 @@ Just then, Sophie returned, her arms laden with bags of cheese curds, ketchup-fl
 
 She glanced at the Koko-Kapsels display and then at the two teens, a knowing, understanding smile on her face. "Ah, the famous Koko-Kapsels. So tempting, non? But these little treasures do not have a passport for America." She winked at Alex. "Some things are best enjoyed right where you find them."
 
-Alex, ever the logical thinker, processed this. A new question formed, and he typed it out on his AAC. BUT WHAT IF WE ATE THE CHOCOLATE HERE? IN CANADA? THEN IT'S NOT CANDY WITH A TOY INSIDE ANYMORE. JUST A TOY. CAN WE BRING JUST THE TOY?
+Alex, ever the logical thinker, processed this. A new question formed, and he typed it out on his AAC. <aac>But what if we ate the chocolate here? In Canada? Then it's not candy with a toy inside anymore. Just a toy. Can we bring just the toy?</aac>
 
 Chloé, having already been through this line of questioning with her own parents years ago, immediately shook her head, her expression serious.
 
@@ -3077,6 +3105,8 @@ Alex felt a fresh wave of excitement mixed with a flutter of nerves. The trip wa
 ## La Famille
 
 ### A Québécois Welcome & The Last Farewell
+
+**Date:** 2000-07-17 at 12:30 America/Toronto
 
 #### A Québécois Welcome
 
@@ -3100,7 +3130,7 @@ The warmth was immediate and genuine, but there was a practical, unspoken issue:
 
 James Miller moved towards Alex's chair, ready to begin the familiar, often awkward, process of navigating a barrier. But David Leclerc, seeing the situation instantly, stepped forward, waving him off with a kind but firm gesture.
 
-"Non, non, laissez-nous faire," he said to James. (No, no, let us.) He turned to his son. "Mathieu, viens aider." (Mathieu, come help.)
+"<lang="fr-CA" trans="No, no, let us,">Non, non, laissez-nous faire,</lang>" he said to James. He turned to his son. "<lang="fr-CA" trans="Mathieu, come help.">Mathieu, viens aider.</lang>"
 
 Without a moment's hesitation, David took the back of Alex's chair, and Mathieu, his earlier teasing demeanor replaced by a matter-of-fact helpfulness, took the front.
 
@@ -3136,7 +3166,7 @@ A few minutes later, after a flurry of introductions, David wiped his hands on h
 
 "James, Alex," he said, his gaze warm and inclusive. "*On va jouer à la pétanque.* You want to play? It's easy. You just try to get your balls closest to the little one."
 
-Mathieu, Chloé's older cousin, trotted over with a set of the heavy, silver *boules*. "*C’est le fun, Alex, tu vas voir,*" he said with a grin. (It's fun, Alex, you'll see.)
+Mathieu, Chloé's older cousin, trotted over with a set of the heavy, silver *boules*. "<lang="fr-CA" trans="It's fun, Alex, you'll see,">C’est le fun, Alex, tu vas voir,</lang>" he said with a grin.
 
 It was a perfect game for Alex. He could position his chair at the edge of the playing area and, with his strong arms, toss the *boules* with surprising accuracy. James joined in, his competitive spirit emerging as David and Mathieu patiently explained the finer points of the game in a mix of French and English. The Millers weren't just guests; they were immediately participants.
 
@@ -3154,11 +3184,11 @@ Chloé, meanwhile, was catching up with her cousins. Isabelle, no longer shy, wa
 
 Mathieu, her older brother, just grinned. "Don't listen to her, Chloé. She just wants to know if you've met any famous movie stars." He then turned his attention to Alex, who was quietly observing the lively scene from his wheelchair. "Hey, Alex," he said, switching to English for clarity. "Chloé says you're a genius with those computer games. I've got an Apex 64 inside. Later, you gotta show me some moves on Kart Kraze." The simple, inclusive invitation was Mathieu's own brand of welcome.
 
-The younger cousins, who had been watching Alex from a distance, were fascinated by his AAC device. Finally, a little girl of about seven, a cousin named Amélie, approached him, her eyes wide with innocent curiosity. "<aac>Comment ça marche, ta machine?</aac>" she asked. (How does your machine work?)
+The younger cousins, who had been watching Alex from a distance, were fascinated by his AAC device. Finally, a little girl of about seven, a cousin named Amélie, approached him, her eyes wide with innocent curiosity. "<lang="fr-CA" trans="How does your machine work?">Comment ça marche, ta machine?</lang>" she asked.
 
-Before any of the adults could shush her, Chloé knelt down beside the little girl. "*C'est la voix d'Alex,*" she explained gently in French. (It's Alex's voice.) "He thinks of the words, and his computer helps him say them out loud. It's very smart, just like him."
+Before any of the adults could shush her, Chloé knelt down beside the little girl. "<lang="fr-CA" trans="It's Alex's voice,">C'est la voix d'Alex,</lang>" she explained gently in French. "He thinks of the words, and his computer helps him say them out loud. It's very smart, just like him."
 
-Alex, in turn, typed a message for Amélie. HELLO, AMÉLIE. IT IS NICE TO MEET YOU. YOUR DRESS IS VERY PRETTY. The little girl giggled in delight at hearing the machine say her name and ran off to tell her mother. The interaction was seamless, a small moment of grace that dissolved any potential awkwardness.
+Alex, in turn, typed a message for Amélie. <aac>Hello, Amélie. It is nice to meet you. Your dress is very pretty.</aac> The little girl giggled in delight at hearing the machine say her name and ran off to tell her mother. The interaction was seamless, a small moment of grace that dissolved any potential awkwardness.
 
 Later, Uncle David found Alex watching the pétanque game. "It is a good machine, your communicator," David said, his tone one of genuine, practical interest. "You type very fast. I am a carpenter, you know? I like to see how things are built. The mechanics." He gestured towards his garage. "Come, I'll show you my project."
 
@@ -3178,7 +3208,7 @@ She moved from the swing to stand in front of his wheelchair, wrapping her arms 
 
 Finally, he gave her a gentle squeeze, a signal that he was okay. As she loosened her embrace, he took another deep breath, the tension visibly gone from his face. A soft, grateful smile touched his lips.
 
-YOUR FAMILY IS… LOUD, he typed, a hint of his dry humor returning. AND WONDERFUL. I REALLY LIKE THEM.
+<aac>Your family is… loud,</aac> he typed, a hint of his dry humor returning. <aac>And wonderful. I really like them.</aac>
 
 A wave of pure, unadulterated happiness washed over Chloé. Her two worlds—the boisterous, loving chaos of her Québécois family and the quiet, profound universe she shared with her best friend—had finally met. And they fit. She felt tears prick her eyes as she looked at him, her heart feeling almost too big for her chest.
 
@@ -3220,31 +3250,17 @@ They settled into the large king-sized bed, the familiar comfort of the routine 
 
 "That was..." Chloé whispered in the dark, "a lot."
 
-Alex, already half-asleep, reached for her hand, his fingers lacing with hers. He didn't need his device. He just gave her hand a gentle, grateful squeeze. It said everything. <aac>It was a lot. And it was perfect. And I'm glad you were there.</aac>
+Alex, already half-asleep, reached for her hand, his fingers lacing with hers. He didn't need his device. He just gave her hand a gentle, grateful squeeze. It said everything. *It was a lot. And it was perfect. And I'm glad you were there.*
 
 Chloé squeezed back, understanding completely. Within minutes, their breathing evened out, two exhausted but deeply contented teenagers falling asleep, their incredible summer adventure in this town of two countries drawing to a peaceful close. The long road home to Virginia was waiting for them in the morning.
-
-Outline for the End of the Trip (Start of a new "Departure" Chapter 5)
-
-Part X: The Last Farewell
-
-The End of the Party: As dusk settles, the reunion winds down. The scene is filled with long, emotional Québécois goodbyes—hugs, kisses on both cheeks, and loud promises to visit again soon. The Leclercs and other relatives extend a heartfelt, genuine invitation for the Millers to return anytime.
-
-The Final Crossing: The Mason minivan makes its final, casual southbound crossing from Stanstead to Derby Line to return to the hotel for their last night. The interaction with the U.S. officer (maybe Frank or Beth again) is brief, familiar, and tinged with the happy exhaustion of the day.
-
-Part Y: The Journey Home
-
-An Early Start: The next morning, they pack the minivan for the final time. There's a sense of bittersweet finality. They might make one last stop at a Derby Line diner for a classic American breakfast.
-
-The Drive South: The long drive back to Virginia serves as a bookend to their journey north. The conversation is more reflective, filled with memories of the trip. The Millers express their profound gratitude for the experience. Alex and Chloé might be quiet in the back, already processing the incredible adventure and perhaps feeling sad that it's over, but their physical closeness a constant comfort.
-
-The Final Image: The chapter concludes as they cross back into Virginia, leaving the unique world of the border far behind, filled with memories of a special time and place, unknowingly carrying the last impressions of a world on the cusp of permanent change.
 
 # Sophomore Year
 
 ## A New Rhythm
 
 ### The A/B Block & The Calendar Keeper
+
+**Date:** 2000-09-05 at 08:00 America/New_York
 
 #### The A/B Block
 
@@ -3256,7 +3272,7 @@ Their first day was a "Purple Day." The long, ninety-minute block of English 10 
 
 "Ninety minutes of dissecting a frog is going to be... an experience," Chloé whispered to Alex as they found their seats in the science lab, a look of mock horror on her face.
 
-AT LEAST IT'S NOT A 90-MINUTE LECTURE ON THE SYMBOLISM IN 'THE SCARLET LETTER', Alex's AAC device quipped back, earning a snort of laughter from Chloé.
+<aac>At least it's not a 90-minute lecture on the symbolism in 'The Scarlet Letter',</aac> Alex's AAC device quipped back, earning a snort of laughter from Chloé.
 
 The third-period bell brought the most welcome change of the new schedule: a full 90-minute block dedicated to lunch and a mandatory study hall. It was a built-in break in the middle of the day, a chance to decompress that both of them, especially Alex, were profoundly grateful for.
 
@@ -3286,9 +3302,9 @@ The freshman looked up, his face a mask of profound relief. "Oh my god, yes! Tha
 
 "You're in luck," Chloe said with a grin. "My friend here is the official keeper of the schedule."
 
-Alex turned his AAC screen so the freshman could see the clear, purple-highlighted entry for the day. The boy's face flooded with understanding. "Oh! It <aac>is</aac> a Purple Day! Thank you! So... Henderson is in the 400 wing?"
+Alex turned his AAC screen so the freshman could see the clear, purple-highlighted entry for the day. The boy's face flooded with understanding. "Oh! It *is* a Purple Day! Thank you! So... Henderson is in the 400 wing?"
 
-ONLY ON GOLD DAYS, Alex's device voiced, its tone helpful. ON PURPLE DAYS, HE IS IN THE 200 WING. ROOM 214.
+<aac>Only on Gold Days,</aac> Alex's device voiced, its tone helpful. <aac>On Purple Days, he is in the 200 wing. Room 214.</aac>
 
 The freshman looked like he might weep with gratitude. "Thank you! Seriously, thank you! I was about to have a total meltdown."
 
@@ -3300,13 +3316,15 @@ The three of them set off, the grateful ninth-grader walking beside them as Chlo
 
 ### A Simple Cough & Alex’s Recovery
 
+**Date:** 2000-09-25 at 08:00 America/New_York
+
 #### A Simple Cough
 
 It started with a simple cough. A few weeks into their sophomore year, Alex developed what seemed like a standard autumn cold. It was a dry, persistent cough that he tried to ignore, a minor annoyance in the background of their busy school days.
 
 "Are you sure you're okay?" Chloé asked one morning as they walked to their first-period class, hearing the rattling sound in his chest. "You sound kind of rough."
 
-IT'S JUST A COUGH, CHLOÉ, Alex's AAC device replied, a hint of his usual stoicism in the synthesized voice. I'M FINE.
+<aac>It's just a cough, Chloé,</aac> Alex's AAC device replied, a hint of his usual stoicism in the synthesized voice. <aac>I'm fine.</aac>
 
 But by the time the third-period bell rang for their Lunch/Study Hall block, he wasn't fine. The cough had deepened, and a weariness had settled into his bones that was more than just the usual end-of-week fatigue. He felt a little breathless, the simple act of propelling his chair from Biology to the cafeteria leaving him more winded than usual.
 
@@ -3394,7 +3412,7 @@ Chloé’s heart broke. She moved to his bedside, her own fear a cold knot in he
 
 His eyes fluttered open, hazy and unfocused at first. Then they found her. A flicker of profound, overwhelming relief washed over his face, so powerful it was almost a physical thing. He reached a shaky hand out to her.
 
-Chloé took his hand, her grip firm and sure. "Hey, Alex," she whispered, her voice a little shaky but full of a love that was as fierce as it was platonic. She instinctively switched to their safe language, the soft, familiar cadence of Québécois French. "*Je suis là, mon trésor. N'aie pas peur. Je suis avec toi.*" (I'm here, my treasure. Don't be afraid. I'm with you.)
+Chloé took his hand, her grip firm and sure. "Hey, Alex," she whispered, her voice a little shaky but full of a love that was as fierce as it was platonic. She instinctively switched to their safe language, the soft, familiar cadence of Québécois French. "<lang="fr-CA" trans="I'm here, my treasure. Don't be afraid. I'm with you.">Je suis là, mon trésor. N'aie pas peur. Je suis avec toi.</lang>"
 
 She just stood there, holding his hand, murmuring quiet, meaningless reassurances in French. She told him about her boring day in the waiting room, about a funny thing her dad had said. She didn't talk about him being sick. She just talked, her voice a steady, familiar anchor in his sea of fear and pain.
 
@@ -3402,7 +3420,7 @@ As she spoke, a remarkable thing happened. The frantic, jagged line on the heart
 
 The charge nurse, who had been observing from the doorway, exchanged a long, meaningful look with Emily.
 
-When the fifteen minutes were up, Chloé squeezed his hand one last time. "*Je dois y aller maintenant,*" she whispered. "*Mais je serai juste dehors. Je ne te quitte pas.*" (I have to go now. But I'll be right outside. I'm not leaving you.)
+When the fifteen minutes were up, Chloé squeezed his hand one last time. "<lang="fr-CA" trans="I have to go now,">Je dois y aller maintenant,</lang>" she whispered. "<lang="fr-CA" trans="But I'll be right outside. I'm not leaving you.">Mais je serai juste dehors. Je ne te quitte pas.</lang>"
 
 He gave her hand a weak squeeze in return, his eyes now clear and focused on her, full of a silent, profound gratitude.
 
@@ -3454,6 +3472,8 @@ Finally, after two long, quiet weeks at home, Alex was cleared to return to scho
 
 ### Re-establishing a Rhythm & A New Low
 
+**Date:** 2000-10-18 at 11:30 America/New_York
+
 #### Re-establishing a Rhythm
 
 Returning to Northwood High after a month-long, life-threatening ordeal felt like stepping back into a world that had kept spinning while theirs had stopped. For Alex, the physical toll of the pneumonia was still evident. He was thinner, and his stamina was low; the long push from the drop-off to their first-period class left him more tired than it used to. For Chloé, the emotional weight of the past month had been immense, and seeing Alex back in their shared classes, safe and recovering, was a quiet, profound relief.
@@ -3466,7 +3486,7 @@ The 90-minute Lunch/Study Hall block became the crucial anchor of their day. Aft
 
 The roles were reversed. For years, Alex, with his sharp, analytical mind, had often been the one to quietly help Chloé grasp a complex math problem or a scientific concept. Now, she was his academic lifeline. She would patiently go over what he had missed, explaining concepts, her handwriting a familiar, comforting guide on the pages of her notebook.
 
-Alex was a diligent student, his mind as sharp as ever, but the physical fatigue made the long school days a challenge. He would listen intently, his AAC device ready with questions. SO THE MITOCHONDRIA... THAT'S WHERE THE ATP IS ACTUALLY PRODUCED?
+Alex was a diligent student, his mind as sharp as ever, but the physical fatigue made the long school days a challenge. He would listen intently, his AAC device ready with questions. <aac>So the mitochondria... that's where the ATP is actually produced?</aac>
 
 "Exactly!" Chloé would whisper, a small, proud smile on her face. "See? You've got this."
 
@@ -3508,6 +3528,8 @@ Mrs. DeMarco gave them a small, almost imperceptible nod of support before resum
 
 ### The Blast Radius & The Unbreakable Bond
 
+**Date:** 2000-10-21 at 14:00 America/New_York
+
 #### The Blast Radius
 
 It was a crisp Saturday afternoon in October of their sophomore year. The initial chaos of the new A/B block schedule had settled into a familiar rhythm. Alex and Chloé were in Alex's room, a comfortable fortress of shared interests. A complex model spaceship, a multi-week project, sat on a low table between them. Today was the day for the final, most delicate phase: applying the tiny, intricate decals.
@@ -3522,13 +3544,13 @@ She got onto her hands and knees, her fingers carefully combing through the carp
 
 She reached for the tweezers, her offer a simple, practical act of teamwork, no different from the hundred other ways they helped each other every day. But today, it was different. For Alex, her offer wasn't a help; it was a glaring spotlight on his own body's failure. The frustration that had been simmering all afternoon—at his trembling hands, at his uncooperative muscles, at the simple task he desperately wanted to complete himself—finally boiled over.
 
-I DON'T NEED YOUR HELP! his AAC device suddenly blared, the volume startlingly loud in the quiet room, the synthesized voice sharp and laced with a venom she had never heard from him. I CAN DO IT MYSELF! WHY DO YOU ALWAYS HAVE TO TREAT ME LIKE I'M HELPLESS? JUST LEAVE ME ALONE!
+<aac>I don't need your help!</aac> his AAC device suddenly blared, the volume startlingly loud in the quiet room, the synthesized voice sharp and laced with a venom she had never heard from him. <aac>I can do it myself! Why do you always have to treat me like I'm helpless? Just leave me alone!</aac>
 
 Chloé froze, her hand hovering in mid-air. She stared at him, her eyes wide with shock and a deep, immediate hurt. The words were a physical blow. *Helpless?* Was that how he saw her? As someone who treated him like an invalid? She, who had fought so hard to be his partner, his equal?
 
 "Alex, I..." she began, her voice small, "I was just trying to help."
 
-WELL, DON'T! he snapped back via his device. I DON'T NEED YOU TO DO EVERYTHING FOR ME!
+<aac>Well, don't!</aac> he snapped back via his device. <aac>I don't need you to do everything for me!</aac>
 
 He hadn't meant it, not really. The anger wasn't for her; it was for his own body, for the CP, for the sheer, unfair frustration of it all. But in that moment, she was the closest person in the blast radius, and she took the full force of the explosion.
 
@@ -3556,15 +3578,15 @@ That night, for the first time, their shared bed was a cold and hostile territor
 
 The morning after their fight was a landscape of quiet misery. After a tense, silent breakfast, Chloé retreated to the living room, staring blankly out the window. The pain of the disconnection was a physical ache in her chest.
 
-In the den, Alex sat, his AAC device dark. The fear that had been tormenting him all night had reached a crescendo. <aac>I broke it. I broke the best thing in my life. She's going to leave.</aac> The fear was a cold, coiling serpent, and it was, finally, more powerful than his pride.
+In the den, Alex sat, his AAC device dark. The fear that had been tormenting him all night had reached a crescendo. *I broke it. I broke the best thing in my life. She's going to leave.* The fear was a cold, coiling serpent, and it was, finally, more powerful than his pride.
 
 He took a deep, shaky breath and wheeled himself into the living room. Chloé didn't turn. He stopped his chair a few feet behind her, his heart hammering. With trembling fingers, he activated his device and typed.
 
-I AM SO SORRY.
+<aac>I am so sorry.</aac>
 
 The synthesized words, quiet in the tense room, made Chloé flinch, but she didn't turn around. He continued, his fingers flying now, pouring all of his fear and regret into the machine.
 
-I HATE THIS. I HATE FIGHTING WITH YOU. PLEASE DON'T BE MAD AT ME ANYMORE. I CAN'T LOSE YOU, CHLOÉ. I CAN'T.
+<aac>I hate this. I hate fighting with you. Please don't be mad at me anymore. I can't lose you, Chloé. I can't.</aac>
 
 At the final, desperate plea, Chloé's rigid posture finally broke. A small, choked sob escaped her, and she spun around. Her face was streaked with tears, her own anger completely washed away by the raw vulnerability in his message.
 
@@ -3576,13 +3598,13 @@ Chloé held on just as tightly, her own sobs shaking her as she felt the depth o
 
 He pulled back just enough to look at her, his own tears now flowing freely. He reached for his device, his message immediate and unequivocal.
 
-NEVER. I WAS THE IDIOT. I WAS FRUSTRATED WITH MY BODY AND I TOOK IT OUT ON YOU. IT WASN'T FAIR. IT WILL NEVER HAPPEN AGAIN. I PROMISE.
+<aac>Never. I was the idiot. I was frustrated with my body and I took it out on you. It wasn't fair. It will never happen again. I promise.</aac>
 
 "We're okay?" she asked, her voice a fragile whisper.
 
 He looked at her, his best friend, his anchor, his entire world, and typed the two most important words he had ever written.
 
-WE'RE OKAY.
+<aac>We're okay.</aac>
 
 She let out a final, watery laugh and pulled him into another hug, this one softer, a gentle reaffirmation. The storm had passed. The silence was broken. And in the quiet, tear-stained aftermath of their first real fight, their bond, having been tested by fire for the first time, had not only survived; it had been forged into something even stronger.
 
@@ -3596,7 +3618,7 @@ Chloé was the first to break the silence, her voice soft and a little raw from 
 
 Alex turned to her, his own eyes full of a deep, lingering fear. He reached for his AAC, his message a direct and vulnerable echo of her own terror.
 
-I WAS SCARED TOO. MORE SCARED THAN I HAVE EVER BEEN. WHEN YOU WALKED OUT OF MY ROOM... IT FELT LIKE MY WHOLE WORLD WAS ENDING. I THOUGHT I HAD PUSHED YOU AWAY FOR GOOD. I THOUGHT I HAD LOST YOU.
+<aac>I was scared too. More scared than I have ever been. When you walked out of my room... it felt like my whole world was ending. I thought I had pushed you away for good. I thought I had lost you.</aac>
 
 The mutual admission of their shared, secret fear—that this one fight could have been the end of everything—was a powerful, unifying moment.
 
@@ -3604,7 +3626,7 @@ The mutual admission of their shared, secret fear—that this one fight could ha
 
 He looked at her, at the absolute certainty in her eyes, and he felt the last, tight knot of fear in his chest finally, truly, begin to dissolve. He typed his own vow, a promise born from the terror of the last twenty-four hours.
 
-I WILL NEVER LET THAT HAPPEN AGAIN. I WILL NEVER PUSH YOU AWAY LIKE THAT AGAIN. YOU ARE MY EVERYTHING, CHLOÉ. MY BEST FRIEND. MY ANCHOR.
+<aac>I will never let that happen again. I will never push you away like that again. You are my everything, Chloé. My best friend. My anchor.</aac>
 
 She leaned her head on his shoulder, a familiar, comforting weight. "You're my everything too, Alex," she murmured. "My best friend. My person."
 
@@ -3613,6 +3635,8 @@ They sat like that for a long time, the quiet of the house settling around them.
 ## A Different Kind of Connection
 
 ### The Lab Partner & The Answer
+
+**Date:** 2000-10-31 at 09:45 America/New_York
 
 #### The Lab Partner
 
@@ -3626,7 +3650,7 @@ Alex felt a familiar flicker of social anxiety. A new partner. He looked across 
 
 Later, as they broke into their new groups, Hannah pulled a stool up to Alex's accessible lab table. "Hi, Alex," she said, her voice soft. "I'm Hannah. I'm... not great at the Punnett squares, but I'm a pretty good note-taker."
 
-Alex, who was excellent at the logical puzzles of Punnett squares, offered a small smile in return. I AM GOOD AT THE SQUARES, his AAC device voiced. WE CAN BE A GOOD TEAM.
+Alex, who was excellent at the logical puzzles of Punnett squares, offered a small smile in return. <aac>I am good at the squares,</aac> his AAC device voiced. <aac>We can be a good team.</aac>
 
 Over the next few weeks, they were a surprisingly good team. Hannah was patient, intelligent, and, most importantly, completely unfazed by his AAC device. She would ask him a question and then wait, quietly and respectfully, while he typed his answer. She was genuinely impressed by his quick, logical mind. For Alex, it was a new and pleasant experience to work with someone other than Chloé who treated him with such simple, uncomplicated respect.
 
@@ -3638,7 +3662,7 @@ A week before the project was due, Hannah approached Alex after class. "Hey, Ale
 
 Alex looked over at Chloé, who was waiting for him by the door. She gave him a small, encouraging nod. It was good for him to have other academic connections.
 
-YES, Alex typed to Hannah. THE LIBRARY IS GOOD. WEDNESDAY?
+<aac>Yes,</aac> Alex typed to Hannah. <aac>The library is good. Wednesday?</aac>
 
 That Wednesday, after school, Alex and Hannah met in the library. Chloé, who had her own study group for a history project, gave him a wave as she headed to a different section. "See you at home later!" she called out.
 
@@ -3670,11 +3694,11 @@ Alex looked from Hannah's hopeful, well-intentioned face to Chloé's protective 
 
 He took a deep breath and began to type, his message slow, deliberate, and incredibly honest.
 
-HANNAH, his device voiced, its tone gentle but firm. YOU ARE A VERY NICE PERSON. AND I AM VERY FLATTERED THAT YOU ASKED ME. BUT... CHLOÉ IS NOT "JUST" MY FRIEND.
+<aac>Hannah,</aac> his device voiced, its tone gentle but firm. <aac>You are a very nice person. And I am very flattered that you asked me. But... Chloé is not 'just' my friend.</aac>
 
 He paused, making sure he had both of their full attention.
 
-SHE IS MY PERSON. MY EVERYTHING. THE SOCIAL PART OF MY LIFE... IT'S HER. A QUIET MOVIE NIGHT WITH CHLOÉ IS BETTER FOR ME THAN ANY BIG, LOUD DANCE. WHAT WE HAVE... IT'S DIFFERENT. IT'S COMPLETE. I AM NOT LOOKING FOR ANYTHING ELSE. I'M SORRY.
+<aac>She is my person. My everything. The social part of my life... it's her. A quiet movie night with Chloé is better for me than any big, loud dance. What we have... it's different. It's complete. I am not looking for anything else. I'm sorry.</aac>
 
 The words were a quiet, profound declaration. He wasn't just rejecting a dance; he was rejecting the entire premise of needing a different kind of social fulfillment. He was affirming the absolute, all-encompassing nature of his bond with Chloé.
 
@@ -3682,7 +3706,7 @@ Hannah stared at him for a long moment, the full weight of his words sinking in.
 
 "Oh," she said again, but this time, the word was full of a quiet, dawning comprehension. A sad but understanding smile touched her lips. "I get it. I'm... I'm sorry if I made things awkward."
 
-IT'S OKAY, Alex typed. THANK YOU FOR ASKING.
+<aac>It's okay,</aac> Alex typed. <aac>Thank you for asking.</aac>
 
 "Yeah," Hannah said, offering a small, genuine smile. "Well... I'll see you in class." She gave them a final, respectful nod and walked away.
 
@@ -3696,15 +3720,17 @@ She didn't say anything. She just reached out and took his hand, her grip firm a
 
 ### A Compatibility Crisis & A Lesson in Virtualization
 
+**Date:** 2001-10-15 at 19:00 America/New_York
+
 #### A Compatibility Crisis
 
 The fall semester of their junior year presented a new and frustrating technical hurdle for Alex. The school district, in its slow but steady technological march, had mandated that certain AP-level science and language courses now required the use of specific educational software. The problem was, this software—like the "Quantum Calc Pro" for his AP Physics class and an older but essential "Voice Tutor" for French—was notoriously unstable on his modern, 32-bit Quantum OS XN Professional machine.
 
 After a week of crashes and compatibility mode failures, Alex knew he had a serious problem. He presented it to his father, not as a complaint, but as an engineering challenge with a proposed solution.
 
-DAD, I HAVE A PROBLEM, his AAC device stated one evening. THE REQUIRED SCHOOL SOFTWARE KEEPS CRASHING. IT WAS BUILT FOR OLDER OPERATING SYSTEMS.
+<aac>Dad, I have a problem,</aac> his AAC device stated one evening. <aac>The required school software keeps crashing. It was built for older operating systems.</aac>
 
-He then explained his research. THERE'S A PROGRAM CALLED 'KINESIS VIRTUAL ENGINE.' IT LETS YOU BUILD A 'COMPUTER INSIDE A COMPUTER.' I COULD BUILD A PERFECT, STABLE QUANTUM OS 98 MACHINE INSIDE MY OS XN MACHINE. I COULD RUN ALL THE OLDER, INCOMPATIBLE SCHOOL SOFTWARE ON IT WITHOUT ANY PROBLEMS.
+He then explained his research. <aac>There's a program called 'Kinesis Virtual Engine.' It lets you build a 'computer inside a computer.' I could build a perfect, stable Quantum OS 98 machine inside my OS XN machine. I could run all the older, incompatible school software on it without any problems.</aac>
 
 ***
 
@@ -3724,7 +3750,7 @@ A few weeks later, a package arrived. Alex and Chloé gathered in his room, an a
 
 "Whoa," Chloé breathed, looking at the floppy disks. "I haven't seen those since, like, middle school."
 
-Alex was in heaven. NO QUANTUM OS ME, he typed with profound, satisfied relief. I TOLD DAD I WOULD NOT ALLOW 'MISTAKE EDITION' ON MY MACHINE, EVEN A VIRTUAL ONE.
+Alex was in heaven. <aac>No Quantum OS ME,</aac> he typed with profound, satisfied relief. <aac>I told Dad I would not allow 'Mistake Edition' on my machine, even a virtual one.</aac>
 
 Chloé just laughed, shaking her head at his nerdy purism.
 
@@ -3736,17 +3762,19 @@ That Saturday became a masterclass. With Chloé watching, completely fascinated,
 
 Alex, in his element, became the teacher. He first installed Kinesis Virtual Engine on his main OS XN system. Then, he launched it and began the process of creating his first virtual machine.
 
-RIGHT NOW, his AAC explained, MY COMPUTER IS THE <aac>Host.</aac> WE ARE BUILDING A <aac>Guest.</aac> WE ARE TELLING THE HOST TO PRETEND THAT A SMALL PART OF ITS HARD DRIVE IS A BRAND NEW, COMPLETELY EMPTY COMPUTER.
+<aac>Right now,</aac> his AAC explained, <aac>my computer is the 'Host.' We are building a 'Guest.' We are telling the host to pretend that a small part of its hard drive is a brand new, completely empty computer.</aac>
 
 Chloé watched as he allocated memory and virtual hard drive space. Then came the part that felt like magic to her. Alex inserted the Quantum OS 98 CD-ROM into his AAC device. He configured the virtual machine to "boot" from the CD drive. A moment later, a familiar, old-school blue setup screen appeared in a window on his modern desktop.
 
-NOW, he typed, a triumphant grin on his face, WE ARE INSTALLING A COMPLETELY SEPARATE OPERATING SYSTEM, INSIDE A WINDOW. IT THINKS IT'S A REAL COMPUTER, BUT IT'S JUST A GUEST IN MY HOUSE.
+<aac>Now,</aac> he typed, a triumphant grin on his face, <aac>we are installing a completely separate operating system, inside a window. It thinks it's a real computer, but it's just a guest in my house.</aac>
 
 They spent the rest of the afternoon installing the operating systems, Alex patiently explaining each step, Chloé asking a million insightful questions. For her, it was a fascinating look into the depths of his technical world. For him, it was the ultimate joy: sharing his greatest passion with his favorite person. By the end of the day, he had two new, perfectly stable virtual machines, ready for his schoolwork, and Chloé had a new and profound appreciation for the brilliant, complex mind of her best friend.
 
 ## Spring Break
 
 ### Part 1: Parents Make Plans & A Quiet Domesticity
+
+**Date:** 2002-04-13 at 09:00 America/New_York
 
 #### Parents Make Plans
 
@@ -3784,11 +3812,11 @@ The unspoken understanding hung in the air: this week alone was more than just u
 
 A comfortable quiet had settled in the Miller living room. The news of their upcoming week alone during Spring Break was still fresh, a mixture of excitement and a subtle awareness of new responsibilities in the air. Alex had been thoughtful for a while, his gaze distant. He finally turned his Quantum OS Tablet Pro towards Chloé, who was reading on the sofa nearby. Emily and James were in the kitchen, their voices a low murmur, but close enough to be part of a family discussion.
 
-Alex typed, his message appearing on the screen: "CHLOÉ? CAN WE TALK? ABOUT… SPRING BREAK? AND STUFF?"
+Alex typed, his message appearing on the screen: <aac>Chloé? Can we talk? About… Spring Break? And stuff?</aac>
 
 Chloé put her book down immediately, her full attention on him. "Of course, Alex. What's on your mind?"
 
-Alex hesitated, then continued typing: "WITH MOM AND DAD GONE… AND YOUR PARENTS TOO… FOR A WHOLE WEEK… I’LL NEED HELP. WITH… EVERYTHING. LIKE BATHS. AND THE TOILET. MORE THAN USUAL." He looked at her, his expression open and a little vulnerable. "WOULD YOU… BE OKAY WITH HELPING ME? REALLY HELPING? SINCE IT’LL BE JUST US?"
+Alex hesitated, then continued typing: <aac>With Mom and Dad gone… and your parents too… for a whole week… I’ll need help. With… everything. Like baths. And the toilet. More than usual.</aac> He looked at her, his expression open and a little vulnerable. <aac>Would you… be okay with helping me? Really helping? Since it’ll be just us?</aac>
 
 Before Chloé could answer, Emily and James walked in from the kitchen, having overheard the tail end of Alex's synthesized words. Emily’s expression was soft and understanding.
 
@@ -3816,7 +3844,7 @@ Afterward, as Chloé helped him dry off and into his pajamas, a new level of eas
 
 Chloé wheeled him from the warm, steamy bathroom back to his bedroom. "Okay, Mr. Miller," she said, a soft tease in her voice, "all clean and ready for an evening of… probably Quantum OS games?"
 
-Alex grinned, fatigue and contentment settling over him. <aac>Sounds perfect, mrs. Mason-in-training,</aac> his device quipped back.
+Alex grinned, fatigue and contentment settling over him. <aac>Sounds perfect, Mrs. Mason-in-training,</aac> his device quipped back.
 
 Chloé laughed. "I'll go get my own shower and change. Be right back."
 
@@ -3854,7 +3882,7 @@ James added, his voice calm and reassuring, "You both have keys to both houses, 
 
 Chloé finally spoke, her voice clear and steady, her hand instinctively resting on Alex’s arm in a familiar gesture of solidarity. "Don't worry," she said, addressing all four parents with a confident smile. "We'll be absolutely fine. It'll be quiet, just us. Probably a lot of studying and a movie marathon or two."
 
-Alex, using his AAC, added his own quiet assurance, the synthesized voice calm and clear. WE WILL BE VERY RESPONSIBLE. THANK YOU FOR TRUSTING US.
+Alex, using his AAC, added his own quiet assurance, the synthesized voice calm and clear. <aac>We will be very responsible. Thank you for trusting us.</aac>
 
 Sophie gave them both a loving, encompassing look. "We know you will be, *mes chéris*," she said softly. "We trust you completely."
 
@@ -3874,13 +3902,15 @@ Monday was a wash-out, a classic Virginia spring day of gray skies and relentles
 
 They reveled in a lineup of spectacularly terrible sci-fi movies, the kind of films with rubber-suited aliens, visible spaceship wires, and dialogue so earnest it was hilarious. It was a genre they both secretly adored, and one they knew for certain Megan would have mercilessly teased them about if she were there.
 
-THIS IS A CINEMATIC MASTERPIECE, Alex typed with perfect seriousness after a particularly bad special effect.
+<aac>This is a cinematic masterpiece,</aac> Alex typed with perfect seriousness after a particularly bad special effect.
 
 "An absolute classic," Chloé agreed, her voice full of mock reverence as she tossed a piece of popcorn at him.
 
 It was a simple, cozy day, but the fact that they could do it without interruption, in a quiet house that was entirely their own, made it feel special. They weren't just friends having a sleepover; they were partners, capable of building a life, solving problems, and navigating the world, together.
 
 ### Part 2: MEGAN!!!! & The Return
+
+**Date:** 2002-04-17 at 15:30 America/New_York
 
 #### MEGAN!!!!
 
@@ -3890,7 +3920,7 @@ The moment she stepped inside, the quiet, domestic energy of the house shifted, 
 
 "Hey, cuz!" she said, dropping her bags and immediately pulling him into a big, familiar hug. "Survive your first few days as masters of the universe?"
 
-IT HAS BEEN QUIET, his device voiced. TOO QUIET.
+<aac>It has been quiet,</aac> his device voiced. <aac>Too quiet.</aac>
 
 "I can fix that," she laughed.
 
@@ -3900,7 +3930,7 @@ They showed her the remnants of their lasagna experiment and the DVD evidence of
 
 "We've been doing all the prep work," Chloé explained, "backing up all his files. But we were waiting for you to be here, just in case something goes wrong."
 
-"And because my main device will be offline for a few hours," Alex's Quantum Communicator XT added. I WILL HAVE NO VOICE.
+<aac>And because my main device will be offline for a few hours,</aac> Alex's Quantum Communicator XT added. <aac>I will have no voice.</aac>
 
 Megan didn't hesitate. She immediately unzipped her own backpack and pulled out her sleek MagnaByte laptop. "Problem solved," she said, placing it on the desk next to his communicator. "It doesn't have your fancy software, but it's got MagnaSuite. You can type in MagnaWriter, and we can be your voice. The three of us are a team."
 
@@ -3916,13 +3946,13 @@ She pointed to the key next to the Ctrl key. "Hold down Option and press e at th
 
 Alex did. A perfect é appeared on the screen. His eyes widened in genuine, technical appreciation.
 
-THAT's... ELEGANT, he typed, this time using the new trick. ON QUANTUM OS, I HAVE TO INSTALL THE ENTIRE US-INTERNATIONAL KEYBOARD LAYOUT TO DO THAT.
+<aac>That's... elegant,</aac> he typed, this time using the new trick. <aac>On Quantum OS, I have to install the entire US-International keyboard layout to do that.</aac>
 
 Megan grinned. "Yeah, MagnaByte has always been good with that creative stuff. For a 'ç', it's just Option + c."
 
 He tried it. A ç appeared. A slow, impressed smile spread across his face. He was a Quantum OS power user through and through, but in that moment, he felt a profound respect for the simple, intuitive design philosophy of this other technological world.
 
-He finished his original thought for Megan to read aloud. "That is the French (Canada) MUI pack. My parents had to jump through a lot of hoops with the vendor to legally acquire it. It will let me install the Québécois voice synthesizer on the new OS."
+He finished his original thought for Megan to read aloud. <aac>That is the French (Canada) MUI pack. My parents had to jump through a lot of hoops with the vendor to legally acquire it. It will let me install the Québécois voice synthesizer on the new OS.</aac>
 
 Megan looked at him, a slow, proud smile spreading across her face. Of course. Even in a complex software upgrade, his connection to Chloé was a central part of the plan.
 
@@ -3938,7 +3968,7 @@ She helped him into his own accessible bathroom, the routine familiar and comfor
 
 Alex, who was sitting on the shower chair, looked at his cousin. He trusted her completely. He knew he could be open and honest with her in a way he couldn't be with almost anyone else. He reached for his Quantum Note, which was resting on the counter.
 
-SHE IS... MY FAVORITE PERSON, he typed. I AM HAPPIEST WHEN I AM WITH HER. I LIKE SHARING MY LIFE WITH HER. IT DOESN'T FEEL LONELY ANYMORE.
+<aac>She is... my favorite person,</aac> he typed. <aac>I am happiest when I am with her. I like sharing my life with her. It doesn't feel lonely anymore.</aac>
 
 Megan read the words, her heart swelling. He was describing, in the purest and most uncomplicated terms, the very definition of a high school sweetheart.
 
@@ -3946,7 +3976,7 @@ Megan read the words, her heart swelling. He was describing, in the purest and m
 
 Alex watched her, a slow, mischievous grin spreading across his face. He typed one more, crucial sentence.
 
-OF COURSE... YOU'RE STILL MY \*MOST\* FAVORITE.
+<aac>Of course... you're still my most favorite.</aac>
 
 Megan’s breath hitched for a half-second, and then she let out a soft, watery laugh, her own eyes shining. She leaned in and gave him a fierce, loving, one-armed hug. "You're a brat, you know that?" she whispered, her voice thick with emotion. "And I love you too, cuz."
 
@@ -3958,7 +3988,7 @@ She turned to Chloé first, giving her a quick, friendly hug. "Night, Chloé."
 
 Then, she turned to Alex. Her hug for him was different—longer, firmer, a familiar and deeply grounding embrace that had been a constant in his life since he was a small child. "Night, cuz," she whispered, giving his shoulder one last, affectionate squeeze. "I'm really proud of you."
 
-NIGHT, MEGAN, his device voiced softly. THANKS FOR... EVERYTHING.
+<aac>Night, Megan,</aac> his device voiced softly. <aac>Thanks for... everything.</aac>
 
 After Megan left, closing the bedroom door softly behind her, Alex and Chloé settled into their familiar sleepover routine, the quiet, peaceful house a perfect sanctuary.
 
@@ -3988,7 +4018,7 @@ Then, she knelt beside Alex's wheelchair for her real goodbye. She pulled him in
 
 Alex hugged her back just as tightly, a profound sense of sadness settling over him. He hated that she had to leave. Her presence had been a bright, steadying light, a reminder of a world of easy, uncomplicated fun and safety.
 
-I WILL MISS YOU, his device voiced, the words full of a genuine, quiet sorrow.
+<aac>I will miss you,</aac> his device voiced, the words full of a genuine, quiet sorrow.
 
 "I'll miss you too," she said, giving his shoulder one last, affectionate squeeze. "But I'll see you in a couple of days."
 
@@ -4028,6 +4058,8 @@ The conversation shifted then to the parents' own adventures—the cybersecurity
 
 ### Part 1: Cafeteria Entrance & Cafeteria & By the Dumpsters
 
+**Date:** 2002-09-03 at 07:15 America/New_York
+
 #### Cafeteria Entrance & Cafeteria – First Day, Fall 2002
 
 The bell for fourth period was still a distant promise, but the nervous energy of the incoming freshman class already vibrated through the crowded hallways of Northwood High. A small, slightly bewildered herd of them had been unofficially corralled near the imposing double doors of the cafeteria by four seniors who, three years prior, had stood in their very shoes: Alex Miller, Chloé Mason, and the Porter twins, Luna and Leo. It was their turn, a rite of passage, to deliver the Unofficial Orientation.
@@ -4042,9 +4074,9 @@ A few nervous giggles rippled through the freshmen.
 
 Alex typed on his AAC, and the clear, synthesized voice cut through: <aac>Mrs. DeMarco.</aac>
 
-"Exactly!" Luna pointed at Alex's device. "Mrs. DeMarco. She sees all. She knows all. And trust us," she leaned in conspiratorially, "you do <aac>not</aac> want to get on her bad side. We learned that Rule Number One on our very first day, didn't we, guys?"
+"Exactly!" Luna pointed at Alex's device. "Mrs. DeMarco. She sees all. She knows all. And trust us," she leaned in conspiratorially, "you do *not* want to get on her bad side. We learned that Rule Number One on our very first day, didn't we, guys?"
 
-Chloé nodded gravely. "Witnessed it firsthand. Josh Riley – he eventually left when his parents got military orders. The school threw a big party for it. First lunch, freshman year. Decided to impress everyone with 'The Penis Game'..." "Attempt number 253 in her official logbook, or so she claimed," Leo’s device chimed in, Luna glancing at his screen to read it out with perfect comedic timing. "Instant trash duty for a week," Chloé confirmed. "And that’s your baseline punishment, folks. It only gets worse."
+Chloé nodded gravely. "Witnessed it firsthand. Josh Riley – he eventually left when his parents got military orders. The school threw a big party for it. First lunch, freshman year. Decided to impress everyone with 'The Penis Game'..." <aac>Attempt number 253 in her official logbook, or so she claimed,</aac> Leo’s device chimed in, Luna glancing at his screen to read it out with perfect comedic timing. "Instant trash duty for a week," Chloé confirmed. "And that’s your baseline punishment, folks. It only gets worse."
 
 "Some say," Luna added, her eyes wide, "that Josh Riley practically *lived* at the dumpsters freshman year. They say Mrs. DeMarco still keeps a special, extra-stinky trash can liner with his name on it, just in case he gets nostalgic during his senior year and somehow comes back to Northwood. He’s got one more year of potential dumpster duty, after all."
 
@@ -4054,21 +4086,21 @@ A freshman boy, looking pale, raised a trembling hand. "W-what about the mystery
 
 Alex’s AAC added: <aac>And he had to eat it. Every day. For those three weeks.</aac> A collective gasp from the freshmen.
 
-"And languages!" Luna continued, "Don't think you're clever trying to slip something past her in another language. We saw her take down Riley for his English transgression, then Kevin Schmidt for his truly terrible German insults, all in the same breath, freshman year!" "She corrected Chloé's Québécois, then switched to perfect Metropolitan French with her, then to flawless German for Schmidt," Leo's device supplied, Luna reading with flair. "It was terrifyingly impressive." "And that wasn't even the half of it," Chloé said, shaking her head. "Junior year, some transfer student, O’Malley, thought he was safe insulting the meatloaf in Gaelic." Alex typed: <aac>Mrs. DeMarco responded. In fluent Gaelic. O’Malley got trash duty. Grease traps. And a five-page essay. In Gaelic. On food safety.</aac>
+"And languages!" Luna continued, "Don't think you're clever trying to slip something past her in another language. We saw her take down Riley for his English transgression, then Kevin Schmidt for his truly terrible German insults, all in the same breath, freshman year!" <aac>She corrected Chloé's Québécois, then switched to perfect Metropolitan French with her, then to flawless German for Schmidt,</aac> Leo's device supplied, Luna reading with flair. <aac>It was terrifyingly impressive.</aac> "And that wasn't even the half of it," Chloé said, shaking her head. "Junior year, some transfer student, O’Malley, thought he was safe insulting the meatloaf in Gaelic." Alex typed: <aac>Mrs. DeMarco responded. In fluent Gaelic. O’Malley got trash duty. Grease traps. And a five-page essay. In Gaelic. On food safety.</aac>
 
-"The legends are true," Chloé stated, her voice dropping ominously. "Every single one. The Great Pig Latin Incident of '98? Real. Her encyclopedic knowledge of all past pranks? Terrifyingly accurate." "But here's the kicker," Leo’s device offered, Luna reading with dramatic emphasis. "If you're polite. If you say 'please' and 'thank you.' If you don't act like a complete barbarian..." "...she can be a sweet angel," Chloé finished, a small, genuine smile on her face. "We've seen it. Kid drops a tray, crying? Mrs. DeMarco helps clean it up, gets him a new lunch, extra cookie, no words exchanged. Like a... a cafeteria ninja angel."
+"The legends are true," Chloé stated, her voice dropping ominously. "Every single one. The Great Pig Latin Incident of '98? Real. Her encyclopedic knowledge of all past pranks? Terrifyingly accurate." <aac>But here's the kicker,</aac> Leo’s device offered, Luna reading with dramatic emphasis. <aac>If you're polite. If you say 'please' and 'thank you.' If you don't act like a complete barbarian...</aac> "...she can be a sweet angel," Chloé finished, a small, genuine smile on her face. "We've seen it. Kid drops a tray, crying? Mrs. DeMarco helps clean it up, gets him a new lunch, extra cookie, no words exchanged. Like a... a cafeteria ninja angel."
 
-Alex nodded. <aac>She is... A complex and formidable woman. Show respect. Always. And you might survive lunch.</aac>
+Alex nodded. <aac>She is... a complex and formidable woman. Show respect. Always. And you might survive lunch.</aac>
 
 "So, to recap," Luna said, ticking points off on her fingers, momentarily steadying herself with a hand on Leo's shoulder rest. "No rudeness. No funny business with languages unless you want a multilingual smackdown. Be polite. Don't insult the food, especially the meat. And for the love of all that is holy, avoid the grease traps at all costs." "And if you see Josh Riley heading for the dumpsters this year," Chloé added, a twinkle in her eye, "just nod sympathetically and be glad it's not you. Again."
 
-The freshmen looked suitably terrified and awed. "Any questions?" Leo’s device asked, Luna relaying it with a final, arch look. Silence. "Good," Alex’s AAC stated. <aac>Welcome to Northwood High.</aac>
+The freshmen looked suitably terrified and awed. <aac>Any questions?</aac> Leo’s device asked, Luna relaying it with a final, arch look. Silence. <aac>Good,</aac> Alex’s AAC stated. <aac>Welcome to Northwood High.</aac>
 
 And with that, the four seniors, their duty done, shared a knowing look and headed off to their own first-period class.
 
 Later that day, during the chaotic 5th-period lunch, the very first lunch for this new crop of ninth-graders, the efficacy of the seniors' "Unofficial Orientation" was put to an immediate, and predictable, test.
 
-From a table near the center of the freshman section, it came. A booming, overconfident shout: <aac>Penis!</aac>
+From a table near the center of the freshman section, it came. A booming, overconfident shout: "*Penis!*"
 
 A hush fell over the immediate vicinity. Alex and Chloé, at their usual table, exchanged a look that screamed, *“Already?”* Mrs. DeMarco, who had been calmly observing the milk dispenser, turned her head with the slow, deliberate precision of a targeting system. Her gaze, unerring, found the culprit – a freshman boy with a particularly self-satisfied smirk.
 
@@ -4082,7 +4114,7 @@ Mr. Henderson stared, speechless.
 
 "Given your evident enthusiasm for public declarations," Mrs. DeMarco continued, her voice now crisping with authority, "I trust you will bring the same vigor to your new after-school responsibility. You will report to me, by the dumpsters at the back loading dock, promptly at 2:15 PM this afternoon, and every afternoon for the rest of this week. Today is Tuesday, so that means you have a full four-day immersion course. Your apprenticeship in advanced sanitation techniques awaits."
 
-She didn't need to raise her voice. Every freshman within earshot was frozen. The message was clear. Alex and Chloé watched, along with Luna and Leo from their table across the room. This was even faster than Josh Riley's downfall. Luna might have mouthed, "Told 'em so!" Leo’s device probably displayed: GENERATIONAL INEPTITUDE. AWAITING HENDERSON THE SECOND, CLASS OF 2006. Alex simply typed to Chloé: AND SO IT BEGINS. AGAIN. Chloé just shook her head, a small, very knowing smile playing on her lips. The legend of Mrs. DeMarco was safe for another generation.
+She didn't need to raise her voice. Every freshman within earshot was frozen. The message was clear. Alex and Chloé watched, along with Luna and Leo from their table across the room. This was even faster than Josh Riley's downfall. Luna might have mouthed, "Told 'em so!" Leo’s device probably displayed: <aac>Generational ineptitude. Awaiting Henderson the Second, Class of 2006.</aac> Alex simply typed to Chloé: <aac>And so it begins. Again.</aac> Chloé just shook her head, a small, very knowing smile playing on her lips. The legend of Mrs. DeMarco was safe for another generation.
 
 ***
 
@@ -4096,7 +4128,7 @@ Alex just nodded, the simple act feeling heavy. He hated this. He hated that for
 
 "I'll meet you right here, by these lockers, the second the bell rings, okay?" she promised, her hand resting on his shoulder for a moment, a familiar, grounding pressure he already missed.
 
-OKAY, his device voiced, the single word feeling small and inadequate.
+<aac>Okay,</aac> his device voiced, the single word feeling small and inadequate.
 
 She gave his shoulder a final, reassuring squeeze, then turned and headed down the crowded hallway in the opposite direction. Alex watched her go, a feeling of profound, terrifying loneliness settling over him. He took a deep, shaky breath and turned his own chair towards the computer lab at the other end of the school.
 
@@ -4190,6 +4222,8 @@ Mr. Henderson Jr. stared from the overflowing dumpster to Mrs. DeMarco’s unwav
 
 ### Part 2: A Line too Far
 
+**Date:** 2002-09-17 at 11:30 America/New_York
+
 The Northwood High cafeteria pulsed with its usual lunchtime chaos. Seniors Alex Miller and Chloé Mason were at their familiar table near the windows. Alex, in his "Quantum Glide" wheelchair, might have been showing Chloé something on his "Quantum OS Tablet Pro" AAC device, while Chloé, ever attentive, listened, her Québécois French occasionally peppering her replies. Across the room, Luna and Leo Porter were at their own table. Luna, her noticeable limp a familiar part of her rhythm as she moved around the cafeteria earlier, now sat comfortably, one hand perhaps resting on the armrest of Leo’s "Quantum PowerChair XT" as she often did for support when standing or shifting. Leo was engaged with his own "Quantum Communicator XT."
 
 Josh Riley, also a senior and a four-year veteran of Mrs. DeMarco's "special programs" (a status accompanied by a faint, lingering aroma of old school lunches), was, unfortunately, also present. He spotted Chloé first, perhaps as Alex was momentarily engrossed in his AAC.
@@ -4200,7 +4234,7 @@ Chloé looked up, her eyes instantly turning to ice. "It's Chloé, Josh. And wha
 
 Josh's smirk widened. "Ooh, feisty. I like feisty. So, ditch the Tin Man later for a real man?" He winked, leaning closer.
 
-Before Chloé could unleash the torrent of Québécois French that was clearly brewing, Alex’s AAC voiced, calm but firm: "JOSH. LEAVE. CHLOÉ. ALONE. NOW."
+Before Chloé could unleash the torrent of Québécois French that was clearly brewing, Alex’s AAC voiced, calm but firm: <aac>Josh. Leave. Chloé. Alone. Now.</aac>
 
 Josh just laughed, a harsh, dismissive sound. "Or what, Miller? You gonna beep at me louder?" He made to lean even closer to Chloé, his intentions clear.
 
@@ -4212,7 +4246,7 @@ He sauntered over to their table. "Hey there, Porter," he said, directing his at
 
 Luna stared at him, her good humor vanishing instantly, replaced by a cold fury. Leo's head snapped up, his fingers flying across his AAC.
 
-"She's not interested, Riley," Leo’s machine echoed, "And she's my twin sister. Show some respect, if you're capable of it."
+<aac>She's not interested, Riley,</aac> Leo’s machine echoed. <aac>And she's my twin sister. Show some respect, if you're capable of it.</aac>
 
 "Respect?" Josh scoffed. "I'm just saying, a girl like you shouldn't be tied down. I could show you a much better time than he ever could." He took another step closer to Luna, his intentions clear.
 
@@ -4262,6 +4296,8 @@ This time, Josh Riley hadn't just crossed Mrs. DeMarco. He'd almost crossed a li
 
 ### The TADA Heard 'Round the Lab & The Missing Semicolon
 
+**Date:** 2002-09-24 at 12:45 America/New_York
+
 #### The TADA Heard 'Round the Lab
 
 The first day of AP Computer Science was a quiet affair. The teacher, Mr. Davies, a man with a genuine passion for technology, had been briefed by the guidance department: he would have a non-verbal student named Alex Miller, who used a wheelchair and an AAC device to communicate. Mr. Davies was prepared to be accommodating and patient.
@@ -4282,7 +4318,7 @@ A slow, incredulous grin spread across Mr. Davies' face. He looked at Alex, who 
 
 "Mr. Miller," Mr. Davies said, his voice a mixture of awe and profound amusement. "The guidance office told me you used a communication device. They failed to mention it was apparently a museum piece from 1993. Are you... are you running a virtual machine of a ten-year-old operating system on your state-of-the-art communication device, just to amuse yourself on the first day of class?"
 
-Alex just smiled and typed a single, perfect, deadpan response. IT'S A VERY STABLE AND EFFICIENT OPERATING SYSTEM, MR. DAVIES.
+Alex just smiled and typed a single, perfect, deadpan response. <aac>It's a very stable and efficient operating system, Mr. Davies.</aac>
 
 Mr. Davies let out a single, sharp bark of laughter. He shook his head, a look of deep, genuine respect on his face. "Okay, Miller," he said, clapping him gently on the shoulder. "You win. You win the entire year. Just... try to use a 32-bit compiler for your assignments, will you?"
 
@@ -4328,6 +4364,8 @@ When the bell finally rang, and Chloé appeared in the doorway, she saw Alex and
 
 ### The 'What's Next?' Meeting
 
+**Date:** 2002-10-27 at 18:30 America/New_York
+
 The fall of their senior year at Northwood High was a pressure cooker of college applications, SAT scores, and the constant, looming question of "what's next?" For Alex and Chloé, the question was even more complex. It wasn't just about which college to choose; it was about how, or if, their inseparable unit could survive its first real encounter with the logistical realities of the adult world.
 
 One Sunday evening in late October, the six of them were gathered in the Millers' living room. The mood was different from their usual easygoing family dinners. It was loving, but serious. All four parents were there, and it was clear this was a planned family meeting.
@@ -4356,7 +4394,7 @@ Chloé was the first to speak, her voice trembling slightly. "Two years? But... 
 
 Alex's own fear was a roaring in his ears. His fingers flew across his AAC keypad, the words a raw, vulnerable plea.
 
-TWO YEARS IS AN ETERNITY. HOW DO WE DO THAT?
+<aac>Two years is an eternity. How do we do that?</aac>
 
 "It will be hard," Emily acknowledged, her eyes full of empathy. "Incredibly hard. But you two... you are stronger than any distance."
 
@@ -4364,17 +4402,19 @@ A new, more fragile plan began to form in the quiet of the room, a plan made not
 
 "We'll call," Chloé said, looking directly at Alex, a fierce promise in her eyes. "Every single day. A video call. No matter what."
 
-EVERY DAY, Alex's device confirmed, the words a solemn vow. AND BREAKS. YOU'LL COME HOME FOR CHRISTMAS? AND SUMMER?
+<aac>Every day,</aac> Alex's device confirmed, the words a solemn vow. <aac>And breaks. You'll come home for Christmas? And summer?</aac>
 
 "Every single break," she promised, her voice thick with emotion. "The second my classes end, I'll be on a plane back here. And then," she took a shaky breath, "after two years, you come to me. And we're never apart again."
 
-NEVER, he typed.
+<aac>Never,</aac> he typed.
 
 The fear of the separation was a physical thing in the room, a shared, aching grief for a future that was suddenly much more complicated than they had ever imagined. They had a plan, a logical, sensible plan. But as they sat there, surrounded by their loving, practical parents, all Alex and Chloé could feel was the terrifying, looming reality of the two long, empty years that now stretched between them.
 
 ## A Different Kind of Anchor
 
 ### A Quiet Hurt & A Simple Offer
+
+**Date:** 2002-12-10 at 12:45 America/New_York
 
 #### A Quiet Hurt
 
@@ -4400,11 +4440,11 @@ She looked up, startled, and tried to force a watery smile. "Hey, Alex."
 
 He didn't ask what was wrong. He just looked at her, his own eyes full of a quiet, profound empathy. He typed a simple, direct message on his AAC.
 
-YOU ARE SAD.
+<aac>You are sad.</aac>
 
 Hannah's fragile composure crumbled. A fresh wave of tears welled in her eyes, and she nodded, unable to speak.
 
-I AM SORRY, his device voiced. He was quiet for a moment, remembering the similar, quiet comfort she had offered him in the past. He typed again. SOMETIMES... A HUG HELPS.
+<aac>I am sorry,</aac> his device voiced. He was quiet for a moment, remembering the similar, quiet comfort she had offered him in the past. He typed again. <aac>Sometimes... a hug helps.</aac>
 
 He looked at her, his expression open and vulnerable, and then, he opened his arms.
 
@@ -4414,7 +4454,7 @@ It wasn't a "big squeeze" hug like Chloé's, but a familiar, gentle, comforting 
 
 When she finally pulled back, wiping her eyes, she looked at him with a deep, raw gratitude. "My boyfriend... he broke up with me this morning," she whispered. "He said I was... too serious about school."
 
-Alex's heart ached for her. He typed a new message, his response immediate and unequivocal. HE IS AN IDIOT.
+Alex's heart ached for her. He typed a new message, his response immediate and unequivocal. <aac>He is an idiot.</aac>
 
 A real, genuine, watery laugh escaped Hannah. "Yeah," she said, a small, true smile finally breaking through her tears. "He really is."
 
@@ -4433,6 +4473,8 @@ The three of them stood there for a moment, a small, supportive triangle in the 
 ## The Weight of Care
 
 ### The Accident & A Deeper Understanding
+
+**Date:** 2003-03-11 at 13:00 America/New_York
 
 #### The Accident
 
@@ -4458,9 +4500,9 @@ Chloé's heart sank. A wheelchair. For six weeks.
 
 "How are we going to manage?" Emily Miller asked, looking from Chloé's cast to Alex's own wheelchair. "Getting between classes, carrying books, lunch... it's a lot."
 
-Alex, who had been quiet, his mind racing, finally spoke, his AAC device calm and determined. WE WILL MANAGE. AS A TEAM.
+Alex, who had been quiet, his mind racing, finally spoke, his AAC device calm and determined. <aac>We will manage. As a team.</aac>
 
-He looked at the four parents. I CAN'T PUSH HER CHAIR. BUT I CAN CARRY HER BACKPACK ON MY LAP. I CAN GET HER LUNCH TRAY. I CAN TAKE NOTES FOR HER IN CLASS. I WILL BE HER HANDS.
+He looked at the four parents. <aac>I can't push her chair. But I can carry her backpack on my lap. I can get her lunch tray. I can take notes for her in class. I will be her hands.</aac>
 
 A new plan, a family plan, began to form.
 
@@ -4492,7 +4534,7 @@ Emily Miller, who had come over to help, had an immediate, practical solution. "
 
 And so, a new routine was established. Every evening, Sophie would walk Chloé across the lawn to the Millers' house. While Alex waited patiently in his room, Sophie would help Chloé into his accessible bathroom.
 
-"*Ma chérie,*" Sophie would say gently, helping Chloé get situated on the shower bench. "*Je vais te laisser un peu d'intimité maintenant. Appelle-moi quand tu auras fini.*" (My dear, I'm going to give you some privacy now. Call me when you're finished.)
+"<lang="fr-CA" trans="My dear,">Ma chérie,</lang>" Sophie would say gently, helping Chloé get situated on the shower bench. "<lang="fr-CA" trans="I'm going to give you some privacy now. Call me when you're finished.">Je vais te laisser un peu d'intimité maintenant. Appelle-moi quand tu auras fini.</lang>"
 
 Sophie would then step out, closing the door, giving Chloé the quiet, uninterrupted time she needed for her own private medical routine. It was a small, unspoken act of respect and understanding, a moment of dignity preserved in the midst of her new dependence.
 
@@ -4512,7 +4554,7 @@ One evening, as her recovery was nearing its end, they were in his room. Alex ha
 
 "Thank you, Alex," she whispered, her voice thick with emotion. "For everything. I... I never would have made it through this without you."
 
-He looked at her, at his best friend, his anchor, who he had been able to anchor in return. ALWAYS, CHLOÉ, his device voiced, the simple words a profound, unbreakable vow. I WILL ALWAYS TAKE CARE OF YOU.
+He looked at her, at his best friend, his anchor, who he had been able to anchor in return. <aac>Always, Chloé,</aac> his device voiced, the simple words a profound, unbreakable vow. <aac>I will always take care of you.</aac>
 
 Their bond, already unbreakable, had been tempered by this new, shared experience. The impending separation for college, once a distant, sad reality, now felt even more daunting. They had just proven, in the most tangible way possible, how much they truly needed each other, not just as friends, but as a single, functioning, and deeply loving unit.
 
@@ -4520,13 +4562,15 @@ Their bond, already unbreakable, had been tempered by this new, shared experienc
 
 ### The Decision & The Real Victory
 
+**Date:** 2003-05-10 at 14:00 America/New_York
+
 #### The Decision
 
 The buzz around the Northwood High senior prom, a week away, was a low hum of excitement and anxiety. For Alex and Chloé, the question wasn't *who* they were going with, but *if* they were going at all.
 
 "It's just a dance," Chloé said one afternoon, a note of uncertainty in her voice as they sat in their usual library spot. "It's loud music, a crowded gym... it's kind of your worst nightmare."
 
-IT IS, Alex's Quantum Glide voiced, his tone serious. BUT... IT IS ALSO OUR LAST HIGH SCHOOL DANCE. EVER. He paused, then looked at her, his expression clear and resolute. I WILL GO. IF YOU WILL GO WITH ME. AS MY BEST FRIEND.
+<aac>It is,</aac> Alex's Quantum Glide voiced, his tone serious. <aac>But... it is also our last high school dance. Ever.</aac> He paused, then looked at her, his expression clear and resolute. <aac>I will go. If you will go with me. As my best friend.</aac>
 
 Chloé's face broke into a radiant, relieved smile. "Are you kidding? I wouldn't go with anyone else."
 
@@ -4584,7 +4628,7 @@ Just then, a large, 50-gallon, industrial-grey trash can was wheeled into the ce
 
 The gymnasium absolutely erupted. The initial confusion of the crowd instantly morphed into a single, deafening, and completely merciless wave of pure, cathartic joy as they realized the beautiful, perfect prank that had just been pulled. Josh Riley's face, which had been a mask of triumph, crumpled into an expression of pure, abject humiliation.
 
-The students started to chant, a single, unified, and brutally funny chorus: *<aac>Kiss the queen! Kiss the queen! Kiss the queen!</aac>*
+The students started to chant, a single, unified, and brutally funny chorus: "*Kiss the queen! Kiss the queen! Kiss the queen!*"
 
 Flashes from disposable cameras went off, capturing the image of Josh, pale and horrified, and his silent, plastic, and beautifully tiara'd partner for eternity. The DJ, a senior with a wicked sense of humor, even started playing a slow, mournful ballad, the kind typically reserved for the Prom King and Queen's first dance.
 
@@ -4600,7 +4644,7 @@ That was the final blow. With a strangled cry of pure, impotent rage, Josh Riley
 
 #### The Real Victory
 
-Later that evening, after Josh's spectacular self-destruction and the crowning of the trash can, the DJ announced the final slow dance of the night. Alex, his face full of a quiet, triumphant peace, looked at Chloé. MAY I HAVE THIS DANCE? his Quantum Communicator XT voiced.
+Later that evening, after Josh's spectacular self-destruction and the crowning of the trash can, the DJ announced the final slow dance of the night. Alex, his face full of a quiet, triumphant peace, looked at Chloé. <aac>May I have this dance?</aac> his Quantum Communicator XT voiced.
 
 She just smiled and took his hand. She led him, in his manual wheelchair, to an open space on the edge of the dance floor. Other couples were swaying in the center of the gym, but they created their own quiet world.
 
@@ -4613,6 +4657,8 @@ They didn't win Prom King and Queen. They didn't even care. They had each other.
 ## A Pacific Northwest Interlude: Summer After Graduation
 
 ### Exploring Seattle and Lynnwood & A New Threshold of Trust
+
+**Date:** 2003-07-21 at 10:00 America/Los_Angeles
 
 #### Exploring Seattle and Lynnwood
 
@@ -4632,25 +4678,25 @@ The city lights of Lynnwood cast a soft glow through the window of their accessi
 
 Alex had been quieter than usual all evening. Chloé, ever attuned to him, sensed a new kind of thoughtfulness mixed with a subtle tension. She put her book down.
 
-"Ça va, Alex?" she asked softly in Québécois French, their language of deepest comfort and understanding. *(Are you okay, Alex?)*
+"<lang="fr-CA" trans="Are you okay, Alex?">Ça va, Alex?</lang>" she asked softly in Québécois French, their language of deepest comfort and understanding.
 
 He turned his head on the pillow, his gaze meeting hers, vulnerable and searching. He reached for his AAC device on the nightstand.
 
-"Chloé," his synthesized voice began, also in French. "Je… j'ai beaucoup réfléchi. À nous. À… grandir." <aac>(Chloé… I… I’ve been thinking a lot. About us. About… growing up.)</aac>
+<aac><lang="fr-CA" trans="Chloé,">Chloé,</lang></aac> his synthesized voice began, also in French. <aac><lang="fr-CA" trans="I… I've been thinking a lot. About us. About… growing up.">Je… j'ai beaucoup réfléchi. À nous. À… grandir.</lang></aac>
 
 Chloé waited patiently, her heart giving a little squeeze at the earnestness in his eyes.
 
-"Tu vas partir pour l'université bientôt," he continued. "Les choses vont changer. Et je… je suis curieux, Chloé. À propos de… choses. Des choses intimes. Comme nos parents en ont parlé, tu te souviens?" *(You’re leaving for university soon. Things will change. And I… I’m curious, Chloé. About… things. Intimate things. Like our parents talked about, remember?)*
+<aac><lang="fr-CA" trans="You're leaving for university soon,">Tu vas partir pour l'université bientôt,</lang></aac> he continued. <aac><lang="fr-CA" trans="Things will change. And I… I'm curious, Chloé. About… things. Intimate things. Like our parents talked about, remember?">Les choses vont changer. Et je… je suis curieux, Chloé. À propos de… choses. Des choses intimes. Comme nos parents en ont parlé, tu te souviens?</lang></aac>
 
 Chloé remembered the conversation with their parents vividly – the open, trusting talk about consent, choices, and the unique opportunities their constant closeness afforded, whether they chose to experiment or abstain. She knew Alex was referring to physical intimacy, to sex. Her own heart sped up a little. She hadn't expected this, not now, though the deep platonic intimacy they shared was undeniable and had always been a bedrock of their friendship.
 
-"Oui, Alex, je m'en souviens très bien," she said gently, her voice a little husky. *(Yes, Alex, I remember it very well.)*
+"<lang="fr-CA" trans="Yes, Alex, I remember it very well,">Oui, Alex, je m'en souviens très bien,</lang>" she said gently, her voice a little husky.
 
-He took a shaky breath, the words typed slowly. "Chloé, j'ai entendu des gens parler de... différents types de baisers. Tu sais, ceux dont on parle dans les films ou les livres... parfois avec la langue? Ça semble... un peu étrange, peut-être. Mais je suis curieux de savoir ce que ça fait. Toi aussi?" <aac>(Chloé, I've heard people talk about... different kinds of kisses. You know, the ones they talk about in movies or books... sometimes with tongues? It sounds... a bit weird, maybe. But I'm curious what it feels like. Are you?)</aac>
+He took a shaky breath, the words typed slowly. <aac><lang="fr-CA" trans="Chloé, I've heard people talk about... different kinds of kisses. You know, the ones they talk about in movies or books... sometimes with tongues? It sounds... a bit weird, maybe. But I'm curious what it feels like. Are you?">Chloé, j'ai entendu des gens parler de... différents types de baisers. Tu sais, ceux dont on parle dans les films ou les livres... parfois avec la langue? Ça semble... un peu étrange, peut-être. Mais je suis curieux de savoir ce que ça fait. Toi aussi?</lang></aac>
 
 Chloé met his gaze, a small, thoughtful smile playing on her lips. She understood his curiosity came from the same place as hers – a desire to understand a facet of human experience with the one person in the world he felt utterly safe with. It wasn't about initiating a romance; it was about shared exploration within their unique, deeply trusting bond.
 
-"Oui, Alex," she said softly, her Québécois French a gentle reassurance. "Un peu étrange, peut-être, mais oui, je suis curieuse aussi. Surtout avec toi. Avec toi, Alex, je n'ai pas peur d'être curieuse." *(Yes, Alex. A bit weird, perhaps, but yes, I'm curious too. Especially with you. With you, Alex, I'm not afraid to be curious.)*
+"<lang="fr-CA" trans="Yes, Alex,">Oui, Alex,</lang>" she said softly, her Québécois French a gentle reassurance. "<lang="fr-CA" trans="A bit weird, perhaps, but yes, I'm curious too. Especially with you. With you, Alex, I'm not afraid to be curious.">Un peu étrange, peut-être, mais oui, je suis curieuse aussi. Surtout avec toi. Avec toi, Alex, je n'ai pas peur d'être curieuse.</lang>"
 
 A quiet understanding passed between them. This wasn't a prelude to a grand passion, but a simple, shared desire to know, to experience, within the unparalleled safety of their friendship.
 
@@ -4660,17 +4706,17 @@ She leaned in, and he met her halfway. Their first kiss was soft, hesitant, a si
 
 Then, with a silent, mutual consent that needed no words, their curiosity led them further. The kiss deepened, a tentative, exploratory touch of tongues. It was… different. Unfamiliar, yes, a strange new sensation. For Alex, there was a brief flicker of *this is what people talk about*, but it was immediately overlaid with a profound sense of *this is Chloé*. Because it was Chloé, there was no fear, no pressure, just a shared moment of discovery. It felt surprisingly… okay. Not earth-shattering, not a revelation of hidden romantic desire, but simply… an experience. An intimate one, yes, but one grounded entirely in the absolute trust they had for each other. It felt like another secret they could share, another way of being close that belonged only to them.
 
-Chloé pulled back slowly, her eyes searching his, a soft, questioning look on her face. "Alors?" (So?) she whispered.
+Chloé pulled back slowly, her eyes searching his, a soft, questioning look on her face. "<lang="fr-CA" trans="So?">Alors?</lang>" she whispered.
 
-Alex let out a shaky breath. He reached for his AAC device on the nightstand, his fingers finding the keys. "INTÉRESSANT," his synthesized French voice said. "PAS ROMANTIQUE. PAS EFFRAYANT. JUSTE… DIFFÉRENT. ET BIEN. PARCE QUE C'EST TOI, CHLOÉ. JE TE FAIS CONFIANCE COMPLÈTEMENT, SANS QUESTION." <aac>(INTERESTING. NOT ROMANTIC. NOT SCARY. JUST… DIFFERENT. AND OKAY. BECAUSE IT'S YOU, CHLOÉ. I TRUST YOU COMPLETELY, UNCONDITIONALLY.)</aac>
+Alex let out a shaky breath. He reached for his AAC device on the nightstand, his fingers finding the keys. <aac><lang="fr-CA" trans="Interesting,">Intéressant,</lang></aac> his synthesized French voice said. <aac><lang="fr-CA" trans="Not romantic. Not scary. Just… different. And okay. Because it's you, Chloé. I trust you completely, unconditionally.">Pas romantique. Pas effrayant. Juste… différent. Et bien. Parce que c'est toi, Chloé. Je te fais confiance complètement, sans question.</lang></aac>
 
-Chloé smiled, a genuine, relieved smile. "Moi aussi, Alex," she agreed. "Juste… nous. Qui explorons. Qui nous faisons confiance." *(Me too, Alex. Just… us. Exploring. Trusting each other.)* And for both of them, there was an unspoken understanding: this exploration, these kisses, born of curiosity and deep trust, didn't have to be a one-time event before college separated them. It could be another quiet facet of their unique platonic life partnership, an occasional current in the deep ocean of their trust and affection, resurfacing if and when they both felt it was right, without pressure or expectation, always secondary to the unwavering foundation of their best friendship, and always meaning "I trust you completely, unconditionally" rather than romance.
+Chloé smiled, a genuine, relieved smile. "<lang="fr-CA" trans="Me too, Alex,">Moi aussi, Alex,</lang>" she agreed. "<lang="fr-CA" trans="Just… us. Exploring. Trusting each other.">Juste… nous. Qui explorons. Qui nous faisons confiance.</lang>" And for both of them, there was an unspoken understanding: this exploration, these kisses, born of curiosity and deep trust, didn't have to be a one-time event before college separated them. It could be another quiet facet of their unique platonic life partnership, an occasional current in the deep ocean of their trust and affection, resurfacing if and when they both felt it was right, without pressure or expectation, always secondary to the unwavering foundation of their best friendship, and always meaning "I trust you completely, unconditionally" rather than romance.
 
 A comfortable silence settled. They had crossed a small threshold together, not into romance, but into another shared experience, another layer of their unique, multifaceted intimacy.
 
-Chloé then squeezed his hand. "Et pour les autres 'choses intimes' dont tu as parlé, Alex?" she asked gently, her voice still soft, bringing them back to his earlier, broader question about exploring sexual intimacy further. "Tu te sens toujours prêt à en parler, à explorer ça aussi, avec moi?" *(And for the other 'intimate things' you spoke of, Alex? Do you still feel ready to talk about that, to explore that too, with me?)*
+Chloé then squeezed his hand. "<lang="fr-CA" trans="And for the other 'intimate things' you spoke of, Alex?">Et pour les autres 'choses intimes' dont tu as parlé, Alex?</lang>" she asked gently, her voice still soft, bringing them back to his earlier, broader question about exploring sexual intimacy further. "<lang="fr-CA" trans="Do you still feel ready to talk about that, to explore that too, with me?">Tu te sens toujours prêt à en parler, à explorer ça aussi, avec moi?</lang>"
 
-A slow, radiant smile spread across Alex’s face, a smile of profound relief and gratitude, and that unique, safe love he shared only with Chloé. He squeezed her hand. "Oui, Chloé," his device voiced. "Je suis prêt. Si tu l'es." <aac>(Yes, Chloé. I am ready. If you are.)</aac>
+A slow, radiant smile spread across Alex’s face, a smile of profound relief and gratitude, and that unique, safe love he shared only with Chloé. He squeezed her hand. <aac><lang="fr-CA" trans="Yes, Chloé,">Oui, Chloé,</lang></aac> his device voiced. <aac><lang="fr-CA" trans="I am ready. If you are.">Je suis prêt. Si tu l'es.</lang></aac>
 
 There were no further words needed for a while. The understanding passed between them, a silent agreement to embark on this new, deeply personal adventure together, grounded in years of unwavering platonic love and absolute trust, now with the shared, quiet knowledge of a first type of kiss that was uniquely theirs, and the open possibility of future shared explorations born from that same trust.
 
@@ -4688,31 +4734,31 @@ He felt… good. Peaceful. And incredibly grateful for Chloé, for her trust, he
 
 Chloé stirred slightly, pressing a soft, sleepy kiss to his shoulder – a gesture of affection as natural and comforting as the countless hugs they’d shared over the years.
 
-"Tu vas bien?" she murmured in French, her voice husky with sleep. (Are you okay?)
+"<lang="fr-CA" trans="Are you okay?">Tu vas bien?</lang>" she murmured in French, her voice husky with sleep.
 
 Alex tightened his arm around her slightly, a silent yes. He reached for his AAC, the dim light of its screen barely illuminating their faces.
 
-"Mieux que bien, Chloé," his device whispered their shared language. "Merci. Pour… pour être toi." (Better than okay, Chloé. Thank you. For… for being you.)
+<aac><lang="fr-CA" trans="Better than okay, Chloé,">Mieux que bien, Chloé,</lang></aac> his device whispered their shared language. <aac><lang="fr-CA" trans="Thank you. For… for being you.">Merci. Pour… pour être toi.</lang></aac>
 
-She snuggled closer, a soft sigh of contentment escaping her. "Toujours, Alex. Toujours." (Always, Alex. Always.) Her own thoughts mirrored his; the idea of this kind of intimacy with anyone but Alex, her safest person, the one who understood her without words, was simply not something she could envision. This experience, with him, had felt uniquely theirs, born of their unique bond.
+She snuggled closer, a soft sigh of contentment escaping her. "<lang="fr-CA" trans="Always, Alex. Always.">Toujours, Alex. Toujours.</lang>" Her own thoughts mirrored his; the idea of this kind of intimacy with anyone but Alex, her safest person, the one who understood her without words, was simply not something she could envision. This experience, with him, had felt uniquely theirs, born of their unique bond.
 
 A comfortable silence settled again, warm and secure. Alex found himself thinking about the experience they'd just shared. It hadn't been frightening, or awkward, or anything like the confusing, often negative portrayals of sex he'd sometimes encountered. With Chloé, it had felt… natural. An extension of their trust. It felt right for them, in that moment, and he knew, with a quiet certainty, it would continue to feel right if and when they chose to share it again.
 
 He typed again, his thoughts turning to the future, to her leaving for NPU.
 
-"Chloé?"
+<aac><lang="fr-CA" trans="Chloé?">Chloé?</lang></aac>
 
 "Hmm?" she murmured sleepily.
 
-"Ce soir… c'était… spécial. Et… je ne veux pas que ce soit la seule fois. Si… si tu es d'accord, et si ça semble juste pour nous deux, de temps en temps." (Tonight… it was… special. And… I don’t want it to be the only time. If… if you’re okay with it, and if it feels right for both of us, from time to time.)
+<aac><lang="fr-CA" trans="Tonight… it was… special. And… I don't want it to be the only time. If… if you're okay with it, and if it feels right for both of us, from time to time.">Ce soir… c'était… spécial. Et… je ne veux pas que ce soit la seule fois. Si… si tu es d'accord, et si ça semble juste pour nous deux, de temps en temps.</lang></aac>
 
 Chloé shifted, lifting her head slightly to look at him in the dim light. She saw the earnestness in his expression, the quiet hope, and the underlying trust that this wouldn't redefine them in a way either of them didn't want. She understood. This wasn't a demand for a conventional romantic or sexual relationship. It was an acknowledgment of a new facet within their unique platonic partnership, a layer of intimacy that could exist because their foundation of friendship was so incredibly strong. For them, this physical intimacy would become another comfortable, consensual layer of their closeness, another way of sharing and supporting each other, always secondary to, and an outgrowth of, their primary bond as best friends. It would always feel right because it was them, navigating it with their established honesty and mutual respect.
 
-"Non, Alex," she whispered, her voice soft but clear, her hand finding his. "Ce ne sera pas la seule fois, si nous le voulons tous les deux, quand ça nous semblera juste. Notre amitié d'abord, toujours. C'est la chose la plus importante." (No, Alex. It won’t be the only time, if we both want it to be, when it feels right to us. Our friendship first, always. That is the most important thing.) She gave his hand a reassuring squeeze. "Mais ceci… oui, ceci peut aussi faire partie de nous, occasionnellement. Une autre façon d'être proches, en sécurité ensemble, si c'est ce que nous choisissons, toi et moi." (But this… yes, this can also be a part of us, occasionally. Another way of being close, safe together, if that’s what we choose, you and I.)
+"<lang="fr-CA" trans="No, Alex,">Non, Alex,</lang>" she whispered, her voice soft but clear, her hand finding his. "<lang="fr-CA" trans="It won't be the only time, if we both want it to be, when it feels right to us. Our friendship first, always. That is the most important thing.">Ce ne sera pas la seule fois, si nous le voulons tous les deux, quand ça nous semblera juste. Notre amitié d'abord, toujours. C'est la chose la plus importante.</lang>" She gave his hand a reassuring squeeze. "<lang="fr-CA" trans="But this… yes, this can also be a part of us, occasionally. Another way of being close, safe together, if that's what we choose, you and I.">Mais ceci… oui, ceci peut aussi faire partie de nous, occasionnellement. Une autre façon d'être proches, en sécurité ensemble, si c'est ce que nous choisissons, toi et moi.</lang>"
 
 A profound sense of peace washed over Alex. She understood completely. It wouldn't change the essence of their friendship; it would just be another quiet thread woven into its rich and unique fabric. It wouldn’t be a primary focus, perhaps not even a frequent occurrence, but rather something that could exist gently in the background of their deep platonic love, an occasional expression of their unique bond, always predicated on mutual comfort, curiosity, and explicit, ongoing consent, always feeling right because it was them, and because neither could imagine such intimacy with anyone else.
 
-"Oui," he typed, his heart full. "Notre amitié d'abord. Et ceci… quand ça nous semble juste." (Yes. Our friendship first. And this… when it feels right to us.)
+<aac><lang="fr-CA" trans="Yes,">Oui,</lang></aac> he typed, his heart full. <aac><lang="fr-CA" trans="Our friendship first. And this… when it feels right to us.">Notre amitié d'abord. Et ceci… quand ça nous semble juste.</lang></aac>
 
 They drifted back to sleep, entwined not in the fire of a new romance, but in the warm, steady glow of a friendship that had dared to explore, and gently define, a new dimension of intimacy. It would simply become another quiet facet of their already profound platonic life partnership, an occasional current in the deep ocean of their trust and affection, resurfacing if and when they both felt it was right, without pressure or expectation, always secondary to the unwavering foundation of their best friendship. Their last big adventure before college had indeed become one for the memory books, opening a new, gently acknowledged, and always mutually defined chapter.
 
@@ -4738,13 +4784,15 @@ He didn't need his device for this. He simply met her gaze and gave her a slow, 
 
 Chloé's relieved smile was radiant. "Okay," she whispered.
 
-\[Maintenance Dilation Occurs Off-Screen\]
+***
 
 A little while later, they were settled back in their king-sized bed. Alex was reading aloud from a fantasy novel, his synthesized voice a calm, steady presence in the quiet room. Chloé’s head was resting on his shoulder, her eyes closed, listening. The boundary that had existed between them for four years was gone, replaced by an even deeper, more seamless intimacy. They were best friends, platonic soulmates, and now, they were partners in every aspect of their shared lives, with no secrets and no walls between them.
 
 ## A Very Hard Goodbye
 
 ### Two Separate Worlds & Home Safe
+
+**Date:** 2003-08-24 at 14:00 America/New_York
 
 #### Two Separate Worlds
 
@@ -4776,7 +4824,7 @@ Chloé knew she had to give him something concrete, a lifeline to hold onto acro
 
 The promise of a specific date, a definite reunion, was the only thing that could have reached him. The trembling began to subside, though he still clung to her hands. He finally, shakily, reached for his AAC. His fingers moved slowly, typing a message that was a raw, vulnerable echo of the song by Odyssey they both loved, a testament to their unique bond.
 
-TWO SEPARATE WORLDS NOW. BUT I AM FOREVER YOURS.
+<aac>Two separate worlds now. But I am forever yours.</aac>
 
 Tears streamed down Chloé's face as she read the words. "Oh, Alex," she whispered, her voice choked with emotion. "Always. I am forever yours, too."
 
@@ -4806,7 +4854,7 @@ The person who understood the specific rhythm of his anxieties, the one whose to
 
 His parents tried to comfort him, their love a warm but insufficient blanket against the cold terror gripping him. He finally reached for his AAC device, his fingers trembling as he typed a single, desperate, impossible request.
 
-I NEED A HUG. A CHLOÉ HUG.
+<aac>I need a hug. A Chloé hug.</aac>
 
 Emily let out a small, choked sob, pulling him closer, knowing her own loving embrace wasn't the one he needed. The long, silent ride back to Lisa Court continued. The void in Alex’s life, the one Chloé had so completely and wonderfully filled, was now open, raw, and waiting. It was a vulnerability so profound that it would leave him tragically susceptible to the false promises of the first person who offered to fill it.
 
@@ -4846,7 +4894,7 @@ Emily held the phone out to him. "Alex?" Chloé's voice was a lifeline across tw
 
 He reached for his AAC, his fingers fumbling in their haste.
 
-I MISS YOU SO MUCH, the device voiced, the words raw and full of the night's loneliness.
+<aac>I miss you so much,</aac> the device voiced, the words raw and full of the night's loneliness.
 
 "Oh, Alex, I miss you too," she said, and he could hear the tears in her voice. "So, so much. I hate this. But I'm okay. And you're going to be okay. It's just until Christmas, remember? I promise."
 
@@ -4864,7 +4912,7 @@ A profound, bone-deep wave of relief washed over Alex, so powerful it almost mad
 
 "It's only ten o'clock here," she continued, "but I know it's super late for you. I just... I had to get my bags and find the taxi to the apartment. But I couldn't go to sleep without talking to you."
 
-He reached for his AAC device, his fingers finally steady. I WAS WAITING, the device voiced, full of his exhaustion and overwhelming gratitude. I WAS SO SCARED. I MISS YOU SO MUCH.
+He reached for his AAC device, his fingers finally steady. <aac>I was waiting,</aac> the device voiced, full of his exhaustion and overwhelming gratitude. <aac>I was so scared. I miss you so much.</aac>
 
 "Oh, Alex, I miss you too," she said, her voice choked with tears. "So, so much. I hate this. But I'm okay. And you're going to be okay. It's just until Christmas, remember? I promise."
 
@@ -4880,7 +4928,7 @@ She had made it. All the way to her new home.
 
 "Now you have to get some sleep," she whispered. "You have classes tomorrow. We'll set up the video chat as soon as I get my computer hooked up, I promise."
 
-OKAY, CHLOÉ. GOODNIGHT. BE SAFE.
+<aac>Okay, Chloé. Goodnight. Be safe.</aac>
 
 "Always," she promised. "Goodnight, Alex. I miss you already."
 
@@ -4891,6 +4939,8 @@ After hanging up, Alex finally felt the adrenaline of his grief and anxiety begi
 ## A Community College Beginning
 
 ### Part 1: Student Development 101 & Moving Fast
+
+**Date:** 2003-08-25 at 10:00 America/New_York
 
 #### Student Development 101
 
@@ -4912,7 +4962,7 @@ She looked at Alex’s AAC device, her gaze sharp and intelligent. She didn't ju
 
 "That's quite an impressive setup," she said, her voice softening with what sounded like genuine empathy. "It must take a lot of strength to navigate a new place like this on your first day. You're handling it with a lot of grace."
 
-Her words, acknowledging a struggle he felt but was trying desperately to hide, caught him off guard. He found himself responding with a message that went beyond his standard greetings: <aac>It is... Difficult. I am alex miller. Nice to meet you, vera.</aac>
+Her words, acknowledging a struggle he felt but was trying desperately to hide, caught him off guard. He found himself responding with a message that went beyond his standard greetings: <aac>It is... difficult. I am Alex Miller. Nice to meet you, Vera.</aac>
 
 "Alex," Vera repeated, her smile seeming to widen with genuine pleasure. "It's truly lovely to meet you too." She leaned in slightly, her voice a conspiratorial whisper that created an instant bubble of intimacy around their table. "Don't worry," she murmured. "We'll get through this first-day chaos together. I'll be your ally."
 
@@ -4926,7 +4976,7 @@ When it was Alex's turn, his device voiced his prepared answer about his goals i
 
 Alex thought of the thousands of hours he and Chloé had spent, her head bent close to his as he explained a complex idea, her unwavering belief in his brilliance. The memory was a fresh, sharp pang of loss. He typed a simple, painful truth.
 
-"MY BEST FRIEND, CHLOÉ, UNDERSTANDS. SHE IS VERY SUPPORTIVE. BUT... SHE JUST LEFT FOR COLLEGE. IN SEATTLE."
+<aac>My best friend, Chloé, understands. She is very supportive. But... she just left for college. In Seattle.</aac>
 
 Vera’s face softened into a mask of profound, perfect sympathy. "Oh, Alex," she said, her voice dripping with compassion. "That must be so incredibly hard. To have your person, your number one supporter, be three thousand miles away right when you're starting this new chapter. That's a heavy weight to carry alone."
 
@@ -4958,15 +5008,15 @@ He looked up to see Sarah Jenkins, Megan's best friend, her face breaking into a
 
 A wave of profound, uncomplicated relief washed over Alex. A familiar face. A safe person. He had been so focused on his own fear that he hadn't even thought about the possibility of seeing anyone he knew.
 
-SARAH, his Quantum Communicator XT voiced, the tone full of his own surprised delight. IT IS REALLY GOOD TO SEE YOU, TOO.
+<aac>Sarah,</aac> his Quantum Communicator XT voiced, the tone full of his own surprised delight. <aac>It is really good to see you, too.</aac>
 
 "This is my class, too," she said, her smile not faltering for a second as she gestured to the empty chair beside his table. "Do you mind? It's been ages since I've seen you."
 
-PLEASE, he typed, genuinely happy for the company.
+<aac>Please,</aac> he typed, genuinely happy for the company.
 
 As she settled in beside him, she saw the subtle but constant tension in his shoulders, the haunted look in his eyes that was a stark contrast to the happy, nerdy kid she remembered from Megan's house. Her smile softened with a gentle, non-judgmental concern. "You okay?" she asked softly. "You seem a little... on edge."
 
-IT'S JUST... A LOT, he typed, the vague answer a poor shield for the specific, Vera-shaped fear that was consuming him. FIRST DAY.
+<aac>It's just... a lot,</aac> he typed, the vague answer a poor shield for the specific, Vera-shaped fear that was consuming him. <aac>First day.</aac>
 
 "I get it," she said, her voice full of an easy, uncomplicated empathy. Seeing his distress, she did what felt most natural, what she had done a dozen times before. Without a word, she leaned in and wrapped him in a warm, familiar, and completely uncomplicated hug.
 
@@ -4990,7 +5040,7 @@ Now, there was a pause. Alex felt a flicker of warmth, a brief respite from the 
 
 Portsmouth. A drive. Being alone with someone new. A year ago, a week ago, he would have politely declined. But the thought of leaving this conversation, of returning to his empty house where every corner screamed Chloé's absence, was a physical pain. Vera was offering him an extension, a way to keep the crushing loneliness at bay for a few more hours. The phrase that had been echoing in his thoughts—*it's nice to have someone in his life again*—solidified into a desperate need.
 
-He typed on his Quantum Communicator XT: THAT SOUNDS… REALLY NICE, VERA. YES. I’D LIKE THAT.
+He typed on his Quantum Communicator XT: <aac>That sounds… really nice, Vera. Yes. I’d like that.</aac>
 
 Vera's smile was radiant. "Wonderful! My car is just parked out back."
 
@@ -5014,8 +5064,6 @@ Vera’s smile widened. She stood, guiding him as he maneuvered his wheelchair t
 
 He knew what she was asking. And in that moment, all he knew was that she was here, and Chloé wasn't.
 
-\[Sex Scene Skipped per Safety Guidelines\]
-
 ***
 
 #### The Promise
@@ -5028,7 +5076,7 @@ He carefully reached for his AAC device on the nightstand. <aac>Vera,</aac> his 
 
 She stirred, pressing a soft, sleepy kiss to his shoulder. "Shhh," she murmured. "It was amazing, wasn't it?"
 
-YES, he typed, the word emphatic, a conscious choice to focus on the pleasure and ignore the fleeting comparison. I… I WANT MORE OF THIS. WITH YOU.
+<aac>Yes,</aac> he typed, the word emphatic, a conscious choice to focus on the pleasure and ignore the fleeting comparison. <aac>I… I want more of this. With you.</aac>
 
 Vera chuckled, a low, satisfied sound. She propped herself up on an elbow, looking down at him, her eyes glittering. "Oh, Alex," she said, tracing a finger along his lips. "There will be plenty more where that came from. This is just the beginning for us." She kissed him again, deeply.
 
@@ -5050,11 +5098,11 @@ The third Student Development class felt almost like a blur to Alex. His anticip
 
 "My place?" she murmured, her hand lightly brushing his arm. There was no talk of coffee this time, no pretense of discussing linguistics. The question was a statement, an expectation.
 
-Alex, still buzzing from their last encounter and her promise of "more," simply nodded, a thrill mixing with a now-familiar nervousness. YES, his Quantum Communicator XT voiced.
+Alex, still buzzing from their last encounter and her promise of "more," simply nodded, a thrill mixing with a now-familiar nervousness. <aac>Yes,</aac> his Quantum Communicator XT voiced.
 
 The drive to her Portsmouth apartment in her Holt Automotive sedan was filled with a light, charged energy. Once inside the apartment – again, blessedly empty – there was no lingering in the living room. Vera’s hand found his, her touch electric, and she led him directly to the bedroom.
 
-\[Sex Scene Skipped per Safety Guidelines\]
+***
 
 Afterward, lying in the rumpled sheets of Vera’s bed, Alex felt the physical pleasure, a comforting warmth against the persistent chill of loneliness he felt without Chloé. He watched Vera as she hummed softly, getting dressed across the room. Outwardly, he mirrored the contentment she seemed to expect, offering a small smile when she glanced his way.
 
@@ -5062,29 +5110,29 @@ But inwardly, a subtle disquiet had taken root. This was happening so *fast*. Th
 
 Vera, oblivious to his internal turmoil, finished dressing and came to sit on the edge of the bed, bright and energetic. "That was wonderful, wasn't it?" she said, leaning down to kiss him.
 
-YES, Alex typed, pushing the unsettling thoughts firmly to the back of his mind. He focused on the present, on the feeling of being wanted. VERY WONDERFUL.
+<aac>Yes,</aac> Alex typed, pushing the unsettling thoughts firmly to the back of his mind. He focused on the present, on the feeling of being wanted. <aac>Very wonderful.</aac>
 
 "I have a little time before Mom gets home," Vera said, glancing at her watch. "Anything you need to do? Call anyone?"
 
-The mention of calling someone immediately brought Chloé to the forefront of his mind. He did need to talk to her, to hear her voice. It felt like an anchor he desperately needed. I SHOULD CALL CHLOÉ, he typed. JUST TO CATCH UP.
+The mention of calling someone immediately brought Chloé to the forefront of his mind. He did need to talk to her, to hear her voice. It felt like an anchor he desperately needed. <aac>I should call Chloé,</aac> he typed. <aac>Just to catch up.</aac>
 
 "Of course," Vera said, her smile a little tight but still accommodating. "The phone's in the living room."
 
 Alex maneuvered into his wheelchair and went to the living room. He used the landline, punching in Chloé’s number, his heart aching with a sudden wish that he could see her face. His AAC was ready beside the phone.
 
-"*Allo?*" Chloé’s voice, clear and familiar, was a balm to his frayed nerves.
+"<lang="fr-CA" trans="Hello?">Allo?</lang>" Chloé’s voice, clear and familiar, was a balm to his frayed nerves.
 
-CHLOÉ! IT'S ALEX! his device voiced. "Alex! Hey! How are you?"
+<aac>Chloé! It's Alex!</aac> his device voiced. "Alex! Hey! How are you?"
 
 They talked for several minutes, catching up on classes, and for a moment, the thousands of miles between them seemed to disappear. He was grounded again.
 
 Vera appeared in the doorway, her expression gentle. She waited for a slight pause. "Alex, honey," she said softly, "I don't mean to rush you, but Mom will be home in about twenty minutes."
 
-Alex looked up, startled. He quickly typed a farewell. CHLOÉ, I HAVE TO GO. VERA'S MOM WILL BE HOME SOON. BUT IT WAS SO GOOD TO TALK TO YOU. I MISS YOU.
+Alex looked up, startled. He quickly typed a farewell. <aac>Chloé, I have to go. Vera's mom will be home soon. But it was so good to talk to you. I miss you.</aac>
 
-"Miss you too, Alex! Call me again soon, okay?" I WILL. BYE.
+"Miss you too, Alex! Call me again soon, okay?" <aac>I will. Bye.</aac>
 
-He hung up, the lingering warmth from Chloé's call mixing uncomfortably with the reactivated anxiety of Vera's mother's imminent arrival. He turned to Vera. THANK YOU FOR LETTING ME CALL HER.
+He hung up, the lingering warmth from Chloé's call mixing uncomfortably with the reactivated anxiety of Vera's mother's imminent arrival. He turned to Vera. <aac>Thank you for letting me call her.</aac>
 
 Vera smiled. "Of course. It's important to keep in touch with old friends." She then moved closer, taking his hand. "Actually, Alex, I was thinking… Mom’s really looking forward to meeting you. I’ve told her a bit about this wonderful, intelligent man who’s come into my life." She squeezed his hand. "Why don't you stay? Just for a little while longer. Meet her. I think she’d really like you, and it would mean a lot to me."
 
@@ -5094,11 +5142,13 @@ He hesitated, the guilt about Chloé and the speed of everything vying with his 
 
 ### Part 2: How I Met Her Mother & The Presentation and the Aftermath
 
+**Date:** 2003-08-29 at 17:00 America/New_York
+
 #### How I Met Her Mother
 
 Alex, still caught in the confusing swirl of new physical intimacy and the underlying guilt about Chloé, looked at Vera. Meet her mother? The thought sent a fresh wave of nervousness through him. This was all moving so incredibly fast. But Vera’s expectant smile, her hand still holding his, was persuasive. He was already here. And he did want to make her happy.
 
-OKAY, his Quantum Communicator XT voiced. I CAN STAY FOR A LITTLE WHILE.
+<aac>Okay,</aac> his Quantum Communicator XT voiced. <aac>I can stay for a little while.</aac>
 
 Vera beamed. "Wonderful! Mom will be so pleased."
 
@@ -5110,11 +5160,11 @@ Vera rushed to help. "Mom, this is Alex. Alex, this is my mother, Robyn Kowalski
 
 "Alex, it's so lovely to finally meet you!" Robyn’s smile was warm and genuine. "Vera's told me a little about the bright young man she met in her college class."
 
-Alex offered a polite greeting: NICE TO MEET YOU TOO, MS. KOWALSKI.
+Alex offered a polite greeting: <aac>Nice to meet you too, Ms. Kowalski.</aac>
 
 "Oh, it's a pleasure, Alex," she said. "Now, you two haven't eaten, have you? Would you stay for dinner, Alex? I make a pretty decent pan-fried flounder."
 
-The offer was so normal, so... motherly. Before he could formulate a polite refusal, Vera chimed in. "That sounds wonderful, Mom! Alex would love to stay, wouldn't you, sweetie?" Trapped, Alex typed, THAT'S VERY KIND. THANK YOU.
+The offer was so normal, so... motherly. Before he could formulate a polite refusal, Vera chimed in. "That sounds wonderful, Mom! Alex would love to stay, wouldn't you, sweetie?" Trapped, Alex typed, <aac>That's very kind. Thank you.</aac>
 
 Dinner was a pleasant affair. Robyn was an easy conversationalist, asking Alex about his college courses with genuine curiosity. Vera sat close to Alex, her hand often on his arm, her gaze affectionate. Afterward, she drove him home.
 
@@ -5126,7 +5176,7 @@ Later, in his room, Alex initiated a video call to Chloé. Her face filled the s
 
 "She sounds... really nice, Alex," Chloé said, and he could see the genuine happiness for him in her eyes. "I'm so glad you're meeting people. It makes me feel better knowing you're not alone."
 
-Her sincere support made the knot of guilt in his stomach tighten. IT’S GOOD, he typed, BUT IT'S NOT THE SAME AS HAVING YOU HERE. I MISS YOU A LOT, CHLOÉ.
+Her sincere support made the knot of guilt in his stomach tighten. <aac>It’s good,</aac> he typed, <aac>but it's not the same as having you here. I miss you a lot, Chloé.</aac>
 
 "Oh, Alex, I miss you like crazy too!" Chloé’s voice was thick with emotion. "But hey, Christmas isn't that far away. And when I come home, we'll have tons of time to catch up properly. We can sleep together in your room, just like we always did, and I can hear all about Vera then, okay? It'll be just like old times."
 
@@ -5134,7 +5184,7 @@ A few houses down, Vera sat in her car, parked in the shadows. She had told Alex
 
 She heard Chloé's promise clearly through the quiet night: "...sleep together in your room, just like we always did..."
 
-Vera's warm, possessive smile faltered. Her expression became still, thoughtful. She heard Alex's device voice his final words of the call, full of an earnest longing that was unmistakable even through the speaker. I CAN'T WAIT, CHLOÉ. REALLY. COUNTING THE DAYS.
+Vera's warm, possessive smile faltered. Her expression became still, thoughtful. She heard Alex's device voice his final words of the call, full of an earnest longing that was unmistakable even through the speaker. <aac>I can't wait, Chloé. Really. Counting the days.</aac>
 
 Vera didn't move for a long moment after the call ended and Alex's light went out. The warmth she had projected all evening was gone, replaced by something cool and unreadable in her eyes. Without another glance at the house, she put the car in drive and pulled away from the curb, disappearing silently into the night.
 
@@ -5156,9 +5206,9 @@ Alex looked up from his Quantum Communicator XT, a flicker of surprise in his ey
 
 "It's just…" she started, choosing her words with a careful, empathetic precision. "You seem really stressed lately. Is everything okay? With… with your girlfriend?"
 
-The question hung in the air. Alex froze. His programming was to say "everything is fine." But this wasn't just a random classmate. This was <aac>Sarah</aac>. A person from Megan's world. A person who knew the "before." He slowly, hesitantly, typed a single, devastatingly simple word.
+The question hung in the air. Alex froze. His programming was to say "everything is fine." But this wasn't just a random classmate. This was *Sarah*. A person from Megan's world. A person who knew the "before." He slowly, hesitantly, typed a single, devastatingly simple word.
 
-NO.
+<aac>No.</aac>
 
 Sarah’s expression didn't change, but a profound, aching sadness filled her eyes. She had been right. "I'm so sorry, Alex," she whispered. She then did something brave. She leaned in, her voice a low, confidential murmur. "Listen. You're a really great guy. You're Megan's cuz. And you deserve to be happy. If you ever... if you ever just need a safe place to land, or a friend to talk to who isn't… *her*… I'm here. Okay? No judgment. No strings attached."
 
@@ -5172,11 +5222,11 @@ It was warm, and safe, and completely uncomplicated. It was just a hug from a fr
 
 They pulled apart, and he gave her a small, watery, but genuine smile.
 
-THANK YOU, SARAH, his device voiced softly.
+<aac>Thank you, Sarah,</aac> his device voiced softly.
 
 "Anytime, Alex," she whispered back.
 
-He gathered his books with a new, lighter energy. I HAVE TO GO, he typed. VERA IS WAITING FOR ME.
+He gathered his books with a new, lighter energy. <aac>I have to go,</aac> he typed. <aac>Vera is waiting for me.</aac>
 
 As he said his goodbyes and wheeled himself out of the quiet sanctuary of the library, the warmth of the hug began to fade, replaced by a cold, creeping dread. *How would Vera feel about this?* he thought, his heart beginning to pound. *What would she say if she knew I had just hugged another girl? Especially Megan's best friend?*
 
@@ -5198,23 +5248,21 @@ He was too scared and too trapped to take Sarah up on her earlier offer to talk 
 
 ### Part 1: A Doubt Starts to Form & A Debrief at Lisa Court
 
+**Date:** 2003-09-19 at 19:00 America/New_York
+
 #### A Doubt Starts to Form
 
 The invitation had come after their fourth Student Development class. Vera had caught him as he was leaving, her smile bright and conspiratorial. "My mom's visiting her sister out of town for the whole weekend, Alex," she’d said, her voice a low murmur. "The apartment will be completely ours. Why don't you come over tonight? Stay the night. We can order in, watch movies… just be together."
 
 Alex’s heart had done a familiar flip. Spending the entire night with Vera, in her bed. Outwardly, he felt a surge of anticipation; he was looking forward to the physical intimacy, to not being alone. He’d told his parents Vera had invited him for a movie night and that he might stay late, a partial truth they accepted, trusting his judgment as an eighteen-year-old.
 
-Inwardly, as he packed a small overnight bag, a familiar ache surfaced: the "someone" he truly yearned for that profound, easy comfort with was not named Vera Kowalski. It was Chloé Mason.
+Inwardly, as he packed a small overnight bag, a familiar, aching counterpoint surfaced: the "someone" he truly yearned for that profound, easy comfort with was not named Vera Kowalski. The easy, safe sanctuary he felt when sharing a bed with Chloé and Megan wasn't a feeling he could summon for Vera. It was Chloé Mason.
 
 Later that evening, in Vera’s bedroom, the door closed against the rest of the empty apartment, the air was thick with a practiced intimacy. Vera was attentive, affectionate, her touch confident as she drew him close.
 
-\[Sex Scene Skipped per Safety Guidelines\]
+***
 
-Afterward, as Alex lay beside Vera, the earlier thrill had given way to a hollow echo. Outwardly, he tried to mirror the satisfied sigh Vera let out, to return her sleepy smile as she snuggled against him. He told himself he was happy; he had Vera. This was what having a girlfriend was like, wasn't it?
-
-But inwardly, as he packed a small overnight bag, a familiar, aching counterpoint surfaced. The easy, safe comfort he felt when sharing a bed with Chloé and Megan wasn't a feeling he could summon for Vera. That was a sanctuary. This felt... different.
-
-Later that evening, in Vera’s bedroom, the air was thick with a practiced intimacy. Vera was attentive, affectionate, her touch confident as she drew him close. But after the initial thrill had passed, a hollow echo remained. He tried to mirror the satisfied sigh Vera let out, to return her sleepy smile as she snuggled against him. He told himself he was happy. He had a girlfriend. He wasn't alone. This was what normal felt like, wasn't it?
+Afterward, as Alex lay beside Vera, the earlier thrill had given way to a hollow echo. Outwardly, he tried to mirror the satisfied sigh Vera let out, to return her sleepy smile as she snuggled against him. He told himself he was happy. He had a girlfriend. He wasn't alone. This was what normal felt like, wasn't it?
 
 But the unease, the persistent thrum beneath the surface, grew louder. This wasn't the safe, grounding hug from Megan. This wasn't the profound, soul-deep peace he felt with Chloé. This felt... transactional. Conditional. As if her affection were a currency she was spending, expecting a specific return on her investment.
 
@@ -5228,17 +5276,17 @@ After an hour of lying beside Vera in the tense, hollow silence, the internal ba
 
 He sat up, the movement causing Vera to stir beside him. He reached for his Quantum Note, the only device he had with him.
 
-VERA, he typed, his thumbs moving with a new, shaky resolve. I'M REALLY TIRED. I THINK... I WANT TO GO HOME NOW.
+<aac>Vera,</aac> he typed, his thumbs moving with a new, shaky resolve. <aac>I'm really tired. I think... I want to go home now.</aac>
 
 Vera's sleepy, content expression instantly vanished, replaced by a look of sharp, wounded disbelief. "Go home?" she repeated, sitting up. "What are you talking about? You're staying the night. We talked about this."
 
-I KNOW, he typed. BUT I'VE CHANGED MY MIND. I'M NOT... COMFORTABLE. I WANT TO GO HOME.
+<aac>I know,</aac> he typed. <aac>But I've changed my mind. I'm not... comfortable. I want to go home.</aac>
 
 "Don't be silly, Alex," she said, her voice shifting from wounded to a tone of sweet, condescending reason that immediately set his teeth on edge. "You're staying with me. We're a couple. This is what couples do." She reached out and stroked his arm, her touch suddenly feeling possessive and cloying. "You're just nervous. It's our first time. Just relax."
 
 Her complete dismissal of his feelings, the casual way she reframed his genuine discomfort as simple "nerves," was a jarring, cold shock. He pulled his arm away.
 
-I AM NOT NERVOUS, VERA, he typed, his message now firm and direct. I AM UNCOMFORTABLE. I WANT YOU TO TAKE ME HOME. THAT IS MY FINAL DECISION.
+<aac>I am not nervous, Vera,</aac> he typed, his message now firm and direct. <aac>I am uncomfortable. I want you to take me home. That is my final decision.</aac>
 
 The smile on Vera's face evaporated, replaced by a cold, hard glare. "No," she said, her voice now flat and devoid of any warmth. "I'm not driving you all the way back to Virginia Beach at ten o'clock at night just because you changed your mind. You're being ridiculous. You're staying here."
 
@@ -5256,11 +5304,11 @@ Moving as quietly as he could, he transferred from the bed to his wheelchair. He
 
 The phone on the other end rang several times before a groggy, sleepy voice answered. "H'lo?"
 
-Alex held the receiver precariously between his shoulder and his ear, his AAC’s own voice a low, desperate whisper. "Megan? It's Alex. I... I'm at Vera's. In Portsmouth. And I need you to come get me. Now."
+Alex held the receiver precariously between his shoulder and his ear, his AAC’s own voice a low, desperate whisper. <aac>Megan? It's Alex. I... I'm at Vera's. In Portsmouth. And I need you to come get me. Now.</aac>
 
 There was no hesitation on the other end of the line. Megan's voice was instantly awake, sharp, and full of a quiet, protective fury. "Stay right there," she said, her tone leaving no room for argument. "Don't engage with her. Don't argue. Just get back to the bedroom and wait for my knock when I'm outside. I'm leaving VDU right now. I'll be there in twenty minutes."
 
-"Okay," Alex breathed, a profound wave of relief washing over him. "Okay, Megan."
+<aac>Okay,</aac> his device whispered, a profound wave of relief washing over him. <aac>Okay, Megan.</aac>
 
 "I'm on my way," she said, and hung up.
 
@@ -5280,7 +5328,7 @@ Alex had just settled back into his wheelchair in the dark bedroom when he heard
 
 "What the hell was that?" she demanded, her voice a harsh whisper. "What are you doing up? I heard you rolling around out there."
 
-Alex's mind raced, searching for a plausible, non-confrontational excuse. He was about to type the first lie that came to his mind—I HAD TO USE THE TOILET—but before his fingers could even touch the keyboard, a firm, distinctive knock that he remembered very well from his childhood came from the apartment's front door. Thump-thump... thump-thump-thump.
+Alex's mind raced, searching for a plausible, non-confrontational excuse. He was about to type the first lie that came to his mind—*I had to use the toilet*—but before his fingers could even touch the keyboard, a firm, distinctive knock that he remembered very well from his childhood came from the apartment's front door. Thump-thump... thump-thump-thump.
 
 Vera froze, a new, sharp, and paranoid fear in her eyes. "Who is that?" she hissed. "It's almost eleven o'clock at night. Don't you dare open that door. This is a rough neighborhood, you don't know who could be out there."
 
@@ -5324,29 +5372,29 @@ They drove in a comfortable silence for nearly half an hour, crossing the tunnel
 
 Alex was quiet for a long moment, gathering his thoughts. He trusted Megan with anything. He knew, with an absolute certainty, that this was a safe space. He reached for his Quantum Note, the small device a familiar comfort in his hands.
 
-SHE DOESN'T LIKE ME TALKING TO CHLOÉ, he typed.
+<aac>She doesn't like me talking to Chloé,</aac> he typed.
 
 Megan's hands tightened slightly on the steering wheel, but her voice remained calm. "That's weird," she said, her tone carefully neutral. "Chloé is your best friend. The Chloé I know would want you to talk to everyone. She'd never try to cut you off from your family."
 
-SHE MONITORS MY CALLS, Alex typed, the admission a quiet, shameful confession. SHE SAYS MY HOMEWORK TAKES TOO MUCH TIME AWAY FROM HER.
+<aac>She monitors my calls,</aac> Alex typed, the admission a quiet, shameful confession. <aac>She says my homework takes too much time away from her.</aac>
 
 "Wait," Megan said, a note of disbelief in her voice. "Your *homework*? Alex, Chloé used to sit with you for hours, helping you study. She was your biggest cheerleader when it came to school."
 
 The contrast was stark, and hearing Megan lay it out so plainly was like a light being turned on in a dark room. Each point she made was a quiet, irrefutable comparison between the healthy, supportive love he knew from Chloé and the strange, possessive control Vera exerted.
 
-SHE HATES MY MOVIES, he typed, the confession feeling almost silly, but deeply true.
+<aac>She hates my movies,</aac> he typed, the confession feeling almost silly, but deeply true.
 
 "The terrible sci-fi ones?" Megan asked, a small, incredulous laugh escaping her. "But... that's like, your and Chloé's *thing*. Watching bad movies and making fun of them is your love language."
 
 He had no response to that. She was right.
 
-SHE SAYS I'M LACTOSE INTOLERANT. THAT I CAN'T HAVE MILK, he typed, the lie sounding even more absurd now that he was saying it to someone else.
+<aac>She says I'm lactose intolerant. That I can't have milk,</aac> he typed, the lie sounding even more absurd now that he was saying it to someone else.
 
 That was the one that made Megan's expression harden. "Alex," she said, her voice now deadly serious. "Your mom has been giving you a glass of milk before bed since you were a baby. That's not just a lie; that's... that's cruel."
 
 He just sat in the darkness, the truth of his situation, reflected back at him through Megan's clear, logical eyes, finally beginning to sink in.
 
-IT'S... NOT RIGHT. IS IT? he typed, the words a raw, vulnerable question.
+<aac>It's... not right. Is it?</aac> he typed, the words a raw, vulnerable question.
 
 "No, cuz," Megan said, her voice full of a deep, aching love for him. "It's not right. It's not what love is supposed to feel like."
 
@@ -5388,7 +5436,7 @@ Seeing how late it was, Emily added, "Honey, you can't drive back to the dorm th
 
 Before Megan could answer, Alex looked at her, his expression full of a quiet, vulnerable plea.
 
-MEGAN? his Quantum Note voiced softly. CAN YOU... STAY? IN MY ROOM? WITH ME? LIKE WHEN WE WERE KIDS?
+<aac>Megan?</aac> his Quantum Note voiced softly. <aac>Can you... stay? In my room? With me? Like when we were kids?</aac>
 
 The request, so full of a raw need for safety and comfort, hung in the air. The four parents looked at their son, then at their niece, and their hearts broke with a profound, aching love. They understood completely.
 
@@ -5406,6 +5454,8 @@ She smiled, a small, sad, and deeply loving smile, and climbed in beside him, pu
 
 ### Part 2: The Morning Debrief & The Love Bomb
 
+**Date:** 2003-09-20 at 08:30 America/New_York
+
 #### The Morning Debrief
 
 Alex woke up slowly, the morning light filtering into his own familiar bedroom. For a moment, the terror of the previous night rushed back. Then, he felt a steady, comforting weight beside him. He turned his head and saw Megan, still fast asleep, her arm resting protectively over his shoulders. He was safe. He was home.
@@ -5418,11 +5468,11 @@ The other three parents immediately chimed in with their own heartfelt agreement
 
 Alex looked around the table at their faces, at the pure, unconditional love and support, and a huge weight he didn't even know he was carrying lifted from his shoulders. He took a deep breath and reached for his Quantum Note.
 
-SHE... SHE WOULDN'T LET ME LEAVE, he began to type, recounting the events of the previous night. I TOLD HER I WAS UNCOMFORTABLE AND WANTED TO GO HOME. SHE SAID NO. THAT I WAS BEING RIDICULOUS. THAT I HAD TO STAY.
+<aac>She... she wouldn't let me leave,</aac> he began to type, recounting the events of the previous night. <aac>I told her I was uncomfortable and wanted to go home. She said no. That I was being ridiculous. That I had to stay.</aac>
 
-Sophie Mason let out a small, sharp gasp. "*Mon Dieu.* She trapped you."
+Sophie Mason let out a small, sharp gasp. "<lang="fr-CA" trans="My God.">Mon Dieu.</lang> She trapped you."
 
-YES, Alex typed. I FELT TRAPPED. I WAS SCARED. SO I CALLED MEGAN.
+<aac>Yes,</aac> Alex typed. <aac>I felt trapped. I was scared. So I called Megan.</aac>
 
 "And you were right to," Emily said, her own voice a mixture of fierce love and barely concealed rage at Vera. "You never, ever have to stay somewhere you don't feel safe."
 
@@ -5434,7 +5484,7 @@ James looked at his son, his expression now one of gentle, probing concern. "Ale
 
 Alex was quiet for a long moment, struggling to put the complex, confusing feeling into words. He looked at Megan, his gaze full of a lifetime of trust, and then his eyes drifted to a picture of him and Chloé that sat on the mantelpiece. He began to type.
 
-HER HUGS... THEY ARE NOT LIKE THE HUGS I GET FROM CHLOÉ... OR FROM YOU, he typed, the message directed at Megan. The words were a raw, vulnerable confession. CHLOÉ'S HUGS ARE KIND. MEGAN'S HUGS ARE SAFE. VERA'S... THEY FEEL LIKE SHE IS HOLDING ON TOO TIGHT. LIKE SHE IS AFRAID I WILL LEAVE. IT DOESN'T FEEL... KIND. IT FEELS... NEEDY.
+<aac>Her hugs... they are not like the hugs I get from Chloé... or from you,</aac> he typed, the message directed at Megan. The words were a raw, vulnerable confession. <aac>Chloé's hugs are kind. Megan's hugs are safe. Vera's... they feel like she is holding on too tight. Like she is afraid I will leave. It doesn't feel... kind. It feels... needy.</aac>
 
 The four parents exchanged a look of profound, dawning horror. It was worse than they thought. He wasn't just being controlled; he was being smothered.
 
@@ -5444,7 +5494,7 @@ The four parents immediately voiced their support. "It's a fantastic idea, Megan
 
 All eyes turned to Alex. He had been listening, a profound internal battle raging on his face.
 
-I... I WANT TO GO, his Quantum Note voiced, the words quiet and full of a deep, weary longing. BUT VERA... SHE WILL BE SO ANGRY. SHE WILL NOT UNDERSTAND.
+<aac>I... I want to go,</aac> his Quantum Note voiced, the words quiet and full of a deep, weary longing. <aac>But Vera... she will be so angry. She will not understand.</aac>
 
 Megan's expression hardened. "I don't give a damn how Vera would react," she said, her voice a low, protective growl. "You are allowed to spend time with your family, Alex. Period."
 
@@ -5456,7 +5506,7 @@ All too soon, it was time for Megan to leave for her own classes. The goodbyes a
 
 "You be strong, cuz," she whispered, pulling him into a final, fierce hug. "And you call me. Anytime. For anything. I will always come."
 
-I WILL, he typed, hugging her back.
+<aac>I will,</aac> he typed, hugging her back.
 
 He stood in the doorway with his parents and watched her drive away. The moment her car disappeared, the quiet, safe bubble of the morning seemed to pop. The house felt empty. The profound sense of loneliness and the cold, creeping dread of having to face Vera again began to creep back in. He was safe, for now. But he was still trapped. And he was sad all over again.
 
@@ -5486,13 +5536,15 @@ The final cave-in happened after she had made him dinner—a real, home-cooked m
 
 The false promises, the intense, manufactured affection, it was all too much. The thought of the massive, emotionally draining battle it would take to leave her felt impossible. The path of least resistance was to simply... believe her. To surrender.
 
-He reached for his Quantum Communicator XT and typed the words that sealed his fate. I KNOW YOU ARE. I LOVE YOU TOO, VERA.
+He reached for his Quantum Communicator XT and typed the words that sealed his fate. <aac>I know you are. I love you too, Vera.</aac>
 
 The moment the words were spoken, he saw a flicker of cold, possessive triumph in her eyes before it was quickly masked by another beaming smile. The escape hatch had just been closed. The vacuum of his loneliness had been filled, and he was once again, completely and utterly, in her clutches.
 
 ## Lingering Connections, Looming Threats
 
 ### The Video Call Interruption & A Secret Rebellion
+
+**Date:** 2003-10-03 at 16:30 America/New_York
 
 #### The Video Call Interruption
 
@@ -5508,31 +5560,31 @@ The living room was soon filled with the cheerful, familiar sound of Chloé Maso
 
 "...so then Professor Abernathy actually tried to explain quantum entanglement using sock puppets!" Chloé was saying from her dorm room, laughing. "It was… memorable!"
 
-Alex grinned, typing quickly on his AAC: HE DID NOT! SOCK PUPPETS? THAT IS AMAZING.
+Alex grinned, typing quickly on his AAC: <aac>He did not! Sock puppets? That is amazing.</aac>
 
 Vera, who had been ostensibly helping Emily, appeared in the living room doorway. "Alex," her voice cut in sharply. "Are you still on the phone with *her*? We were supposed to watch that movie I brought over."
 
-Alex startled, his smile faltering. JUST FINISHING UP, VERA, he typed.
+Alex startled, his smile faltering. <aac>Just finishing up, Vera,</aac> he typed.
 
 Chloé, on screen, picked up on the sudden tension. "Hey Alex, no worries if you need to go! We can talk later, okay?"
 
 "No, it's fine," Vera said, her voice dripping with false sweetness as she positioned herself in the webcam's view. "I just think it's a little rude, Alex, to ignore your *actual* girlfriend for some long-distance high school buddy."
 
-Alex felt a flush of embarrassment. Instinctively, hoping to create a small space of comfort, he switched his AAC to its Québécois French voice: CHLOÉ, MA BELLE AMIE, VERA EST UN PEU… TENDUE AUJOURD'HUI. (Chloé, my dear friend, Vera is a little… tense today.)
+Alex felt a flush of embarrassment. Instinctively, hoping to create a small space of comfort, he switched his AAC to its Québécois French voice: <aac><lang="fr-CA" trans="Chloé, my dear friend, Vera is a little… tense today.">Chloé, ma belle amie, Vera est un peu… tendue aujourd'hui.</lang></aac>
 
-Chloé, understanding perfectly, immediately responded in kind. "*Pas de problème, Alex, mon cher. Prends ton temps.*" (No problem, Alex, my dear. Take your time.)
+Chloé, understanding perfectly, immediately responded in kind. "<lang="fr-CA" trans="No problem, Alex, my dear. Take your time.">Pas de problème, Alex, mon cher. Prends ton temps.</lang>"
 
 Vera, hearing the sudden switch to a language she didn’t understand, looked furious. "What the hell? What are you two even saying? Alex, speak English! This is rude!"
 
-At this point, Emily and Sophie Mason, who had been working together in the kitchen, intervened. Emily walked into the living room, a warm, unruffled smile on her face. "*Chère Chloé, bonjour! Comment vas-tu à Lynnwood?*" she said, her own learned Québécois surprisingly warm and natural. (Dear Chloé, hello! How are you in Lynnwood?)
+At this point, Emily and Sophie Mason, who had been working together in the kitchen, intervened. Emily walked into the living room, a warm, unruffled smile on her face. "<lang="fr-CA" trans="Dear Chloé, hello! How are you in Lynnwood?">Chère Chloé, bonjour! Comment vas-tu à Lynnwood?</lang>" she said, her own learned Québécois surprisingly warm and natural.
 
-Sophie followed, wiping her hands on an apron. "*On est en train de préparer une surprise pour le souper, ma belle! Une vraie poutine!*" (We're making a surprise for dinner, my sweet! Real poutine!)
+Sophie followed, wiping her hands on an apron. "<lang="fr-CA" trans="We're making a surprise for dinner, my sweet! Real poutine!">On est en train de préparer une surprise pour le souper, ma belle! Une vraie poutine!</lang>"
 
 Vera stared, completely bewildered. They all spoke French?
 
-Chloé, on screen, let out a gasp of pure, ecstatic delight. "*Pas possible! Maman, vous avez utilisé les bons fromages en grains? Ceux qu'on a rapportés de Stanstead?*" (No way! Mom, did you use the good cheese curds? The ones we brought back from Stanstead?)
+Chloé, on screen, let out a gasp of pure, ecstatic delight. "<lang="fr-CA" trans="No way! Mom, did you use the good cheese curds? The ones we brought back from Stanstead?">Pas possible! Maman, vous avez utilisé les bons fromages en grains? Ceux qu'on a rapportés de Stanstead?</lang>"
 
-"*Bien sûr!*" Sophie confirmed proudly. (Of course!)
+"<lang="fr-CA" trans="Of course!">Bien sûr!</lang>" Sophie confirmed proudly.
 
 James Miller then stepped forward, also addressing Chloé in comfortable Québécois French. "Chloé, *ma fille*, it's good to see your face. Alex, son, please, don't let Vera interrupt your call. You continue chatting with Chloé. Take all the time you need. We don't care if it's in Québécois French or American English – though, frankly, Sophie and Thomas have taught us so well, we rather enjoy hearing the French!" He winked.
 
@@ -5548,9 +5600,9 @@ Vera looked from James's unyielding expression to Emily's calm but firm one. She
 
 Alex let out a shaky breath, the tension slowly ebbing. His parents… they had seen. They had stepped in. They had defended him. He turned back to the computer screen, where Chloé was waiting, her expression a mixture of concern, relief, and wry amusement.
 
-MERCI D'AVOIR ATTENDU! he typed, his relief palpable. MES PARENTS SONT LES MEILLEURS! VERA EST… TRÈS DIFFICILE AUJOURD'HUI. (THANKS FOR WAITING! MY PARENTS ARE THE BEST! VERA IS… VERY DIFFICULT TODAY.)
+<aac><lang="fr-CA" trans="Thanks for waiting!">Merci d'avoir attendu!</lang></aac> he typed, his relief palpable. <aac><lang="fr-CA" trans="My parents are the best! Vera is… very difficult today.">Mes parents sont les meilleurs! Vera est… très difficile aujourd'hui.</lang></aac>
 
-Chloé’s laughter, warm and genuine, filled the speakers again. "*Je vois ça, Alex! Tes parents sont magnifiques! Alors, la poutine...*" (I see that, Alex! Your parents are magnificent! So, about that poutine...)
+Chloé’s laughter, warm and genuine, filled the speakers again. "<lang="fr-CA" trans="I see that, Alex! Your parents are magnificent! So, about that poutine...">Je vois ça, Alex! Tes parents sont magnifiques! Alors, la poutine...</lang>"
 
 Their conversation resumed, Alex feeling a profound sense of gratitude. Vera had made a scene, but in doing so, she had only revealed her own unpleasant nature further and solidified the Millers' understanding that Chloé was, indeed, a far more positive and connected presence in their son's life. The lines had been drawn, and Alex's loving parents had made it unequivocally clear on which side they stood.
 
@@ -5562,9 +5614,9 @@ An hour later, the five of them were gathered around the Millers' dining table. 
 
 The main event arrived with a flourish. Sophie and Emily emerged from the kitchen, carrying a massive platter. It was a beautiful, authentic poutine—a mountain of golden-brown french fries, dotted with fresh, squeaky cheese curds, all smothered in a rich, dark gravy.
 
-POUTINE! Alex's Quantum Communicator XT blared, its synthesized voice full of pure, unadulterated joy.
+<aac>Poutine!</aac> Alex's Quantum Communicator XT blared, its synthesized voice full of pure, unadulterated joy.
 
-Thomas Mason's face lit up. "*Ah, magnifique!*" he declared.
+Thomas Mason's face lit up. "<lang="fr-CA" trans="Ah, magnificent!">Ah, magnifique!</lang>" he declared.
 
 Vera, however, just stared at the platter. She remembered Chloé's excited question from the video call: "*Did you use the good cheese curds? The ones we brought back from Stanstead?*" This wasn't just dinner; this was *Chloé food*. It was a taste of Québec, a symbol of the deep, shared history that connected this entire family, a history she was not a part of.
 
@@ -5626,7 +5678,7 @@ When her face appeared on the screen, bright and beloved, he felt a wave of reli
 
 "Hey, Alex!" she said, her smile warm but her eyes full of a quiet concern. "It's so good to see you. Really see you. How are you?"
 
-He typed, his fingers flying, the words a torrent of pent-up frustration and fear. I HATE THIS, CHLOÉ. I HATE IT. VERA... SHE'S... TOO MUCH. I DON'T KNOW WHAT TO DO.
+He typed, his fingers flying, the words a torrent of pent-up frustration and fear. <aac>I hate this, Chloé. I hate it. Vera... she's... too much. I don't know what to do.</aac>
 
 Chloé’s expression softened with a deep, aching empathy. She had been waiting for this, hoping he would finally feel safe enough to tell her the truth. "I know, Alex," she said softly. "I can see it. She's trying to cut you off from everyone."
 
@@ -5636,7 +5688,7 @@ She shared her screen. A moment later, a familiar webpage appeared: the official
 
 Alex stared, his heart stopping for a beat. English Composition. Calculus I. General Biology with Lab. All at the Virginia Beach campus.
 
-CHLOÉ... WHAT IS THIS? he typed, his fingers trembling.
+<aac>Chloé... what is this?</aac> he typed, his fingers trembling.
 
 "It's my new plan," she said, her voice full of a quiet, fierce conviction. "My dream school isn't a place, Alex. It's you. I can't do this for two years. I'm coming home." She pointed to the screen. "I've already been accepted. I've already registered. And I picked these classes because I know you'll need to take them too. Here," she said, bringing up a text document, "are the Class ID numbers. If you want... we can have the same schedule. Just like in high school."
 
@@ -5678,6 +5730,8 @@ Vera was none the wiser. Alex was still trapped for now, but he had just execute
 
 ### Part 1: The Cavalry Arrives & A Taste of Normalcy
 
+**Date:** 2003-10-24 at 09:00 America/New_York
+
 #### The Cavalry Arrives
 
 The Friday of the VDU Open House weekend was a day of quiet, internal warfare for Alex. He woke up with a knot of anxiety in his stomach that had nothing to do with his classes and everything to do with the conversation he knew he had to have at the end of the day.
@@ -5696,15 +5750,15 @@ The final class of the week, a shared Student Development course, ended with a m
 
 Alex stopped her with a small, almost imperceptible shake of his head. He had been dreading this conversation all day, but also, in a strange way, looking forward to it. He had been worn down by weeks of her passive aggression and her subtle attempts to isolate him. He was tired of being managed. He had made a plan with his cousin, and he was going to see it through, no matter what Vera said. He reached for his Quantum Note.
 
-I'M NOT GOING WITH YOU TONIGHT, VERA, he typed, the words a quiet declaration of independence.
+<aac>I'm not going with you tonight, Vera,</aac> he typed, the words a quiet declaration of independence.
 
 Vera's smile froze, a flicker of anger instantly replacing it. "What do you mean, you're not coming with me? We always spend Friday nights together."
 
-MY COUSIN, MEGAN, IS PICKING ME UP, he continued, his thumbs moving with a slow, deliberate purpose. I AM GOING TO SPEND THE WEEKEND WITH HER. AT HER DORM. FOR THE VDU OPEN HOUSE.
+<aac>My cousin, Megan, is picking me up,</aac> he continued, his thumbs moving with a slow, deliberate purpose. <aac>I am going to spend the weekend with her. At her dorm. For the VDU Open House.</aac>
 
 "Your cousin?" Vera repeated, the word dripping with suspicion. "Why didn't you tell me about this?"
 
-I AM TELLING YOU NOW, he typed. He then took a deep breath and deployed the test, a single, carefully chosen sentence designed to gauge the very nature of her affection. SHE IS MY MOST FAVORITE WOMAN IN THE WHOLE WIDE WORLD. I HAVEN'T PROPERLY SEEN HER SINCE THE SUMMER, AND I MISS HER.
+<aac>I am telling you now,</aac> he typed. He then took a deep breath and deployed the test, a single, carefully chosen sentence designed to gauge the very nature of her affection. <aac>She is my most favorite woman in the whole wide world. I haven't properly seen her since the summer, and I miss her.</aac>
 
 Vera's reaction was immediate and venomous. Her face contorted into a mask of pure, jealous rage. "Your *favorite* woman?" she hissed, her voice a low, dangerous whisper. "What is that supposed to mean? What about me? *I'm* your girlfriend! You should be spending the weekend with *me*, not running off to have a sleepover with your 'favorite' cousin!"
 
@@ -5716,7 +5770,7 @@ The accusation was so monstrous, so completely divorced from the pure, platonic 
 
 He had his answer.
 
-SHE WILL BE HERE ANY MINUTE, he typed, the message a simple, unarguable statement of fact. I AM GOING TO WAIT FOR HER OUTSIDE.
+<aac>She will be here any minute,</aac> he typed, the message a simple, unarguable statement of fact. <aac>I am going to wait for her outside.</aac>
 
 Without another word, he turned his wheelchair and navigated his way out of the classroom, leaving Vera standing there, fuming. He made his way to the curb outside the main academic building, the cool, crisp autumn air a welcome relief after the suffocating toxicity of the classroom. He was free. At least, for a moment. He knew she would follow. He knew the confrontation wasn't over. But for the first time, he had stood his ground. And he knew, with a certainty that was both terrifying and liberating, that his cavalry was on its way.
 
@@ -5732,7 +5786,7 @@ The sight of another attractive, confident woman smiling at Alex sent a jolt of 
 
 Megan’s friendly smile faltered as she took in the raw hostility radiating from the woman beside her cousin. Alex, however, summoned a new and unfamiliar courage.
 
-THIS IS MY COUSIN, MEGAN, his Quantum Communicator XT voiced, its tone calm and steady. I TOLD YOU. WE ARE GOING TO SPEND THE WEEKEND TOGETHER.
+<aac>This is my cousin, Megan,</aac> his Quantum Communicator XT voiced, its tone calm and steady. <aac>I told you. We are going to spend the weekend together.</aac>
 
 Megan, unfazed, got out of the car and walked around to Alex. "It's so good to see you," she said, her voice warm, completely ignoring Vera. She leaned down and wrapped Alex in a big, familiar, loving hug.
 
@@ -5746,7 +5800,7 @@ Megan pulled back slowly, her expression shifting from warm affection to a look 
 
 Vera was so taken aback by the direct challenge that she was momentarily speechless. Alex, meanwhile, just looked at her, his expression now one of tired, steely finality. He had made his decision. He was going.
 
-IT IS JUST FOR THE WEEKEND, VERA, his device stated, the words not an apology, but a simple, unarguable fact. I WILL SEE YOU IN CLASS ON MONDAY.
+<aac>It is just for the weekend, Vera,</aac> his device stated, the words not an apology, but a simple, unarguable fact. <aac>I will see you in class on Monday.</aac>
 
 Without another word, he allowed Megan to help him get his bag stowed before he transferred into the passenger seat. He didn't look back as Megan closed the door, gave Vera one last, withering glare, and got behind the wheel.
 
@@ -5772,17 +5826,17 @@ The call began as a warm, chaotic, multi-generational affair. The parents caught
 
 The conversation, now just between Alex and Chloé, was mostly in English for Megan's benefit, but it had a private, intimate rhythm all its own.
 
-I MISS YOU, Alex’s device voiced, the words simple and full of a profound ache.
+<aac>I miss you,</aac> Alex’s device voiced, the words simple and full of a profound ache.
 
 "I miss you too, so much," Chloé replied, her own voice soft. "How are you? Really?"
 
-BETTER NOW, he typed. THIS WEEKEND IS GOOD. MEGAN IS HERE.
+<aac>Better now,</aac> he typed. <aac>This weekend is good. Megan is here.</aac>
 
 Chloé’s smile was full of gratitude as she looked at Megan. "I'm so glad. I've been so worried."
 
 Alex, wanting to connect with her on a deeper level, switched to their shared, safe language. His fluency was now remarkable, nearly flawless after years of practice.
 
-"<aac>Salut, Chloé,</aac>" his device voiced in its Québécois French synthesizer. "<aac>Tu me manques. Comment vont tes cours?</aac>" (Hi, Chloé. I miss you. How are your classes?)
+<aac><lang="fr-CA" trans="Hi, Chloé,">Salut, Chloé,</lang></aac> his device voiced in its Québécois French synthesizer. <aac><lang="fr-CA" trans="I miss you. How are your classes?">Tu me manques. Comment vont tes cours?</lang></aac>
 
 A look of pure, unadulterated joy washed over Chloé’s face. Hearing his voice in her "heart language," even through a speaker three thousand miles away, was a profound comfort. She replied in kind, their conversation flowing into a rapid, intimate exchange that was just for them. They talked for nearly an hour, an easy, rambling conversation that was a lifeline for them both, a powerful reminder of their unbreakable bond. The other family members just watched, content to witness the quiet, powerful connection that was the center of their universe.
 
@@ -5794,7 +5848,7 @@ In his room, Megan helped him gather his things. She pulled one of his nerdy sci
 
 "Oh, we are definitely packing this one," she said with a warm, knowing smile. "Chloé would never forgive me if I let you go a whole weekend without the official uniform of your bad movie club."
 
-Alex grinned, typing a dry response on his Quantum Note. IT IS A CINEMATIC MASTERPIECE. YOU LACK TASTE.
+Alex grinned, typing a dry response on his Quantum Note. <aac>It is a cinematic masterpiece. You lack taste.</aac>
 
 They were just heading back out the front door, laughing, when a familiar, unwelcome sedan slowly cruised down the cul-de-sac. It was Vera. She didn't stop, just slowed to a crawl, her window down, her face a mask of pure, impotent rage.
 
@@ -5810,7 +5864,7 @@ Megan made a left from Lisa Court onto Blue Knob Road, then a right onto Hidden 
 
 Megan didn't sigh. She didn't curse. She just acted. With a calm, almost bored expression, she flicked on her turn signal and made a smooth, decisive right turn onto Sundance Court, a small residential cul-de-sac. She used the space to execute a perfect three-point turn, then made a left back onto Hidden Valley, heading in the opposite direction.
 
-THAT'S... THE LONG WAY, Alex's device voiced, a note of confusion in its tone.
+<aac>That's... the long way,</aac> Alex's device voiced, a note of confusion in its tone.
 
 "Yep," Megan said, her eyes fixed on the road, her knuckles no longer white on the steering wheel. "It is. And right now, the long way is the right way."
 
@@ -5838,7 +5892,7 @@ She helped him into the bathroom, her assistance with his toileting needs as fam
 
 When they came back out into the living room, Megan gestured to the kitchen. "Are you hungry? I can make us some dinner. A real, home-cooked meal."
 
-YES, his Quantum Communicator XT voiced, the word full of a quiet, profound longing.
+<aac>Yes,</aac> his Quantum Communicator XT voiced, the word full of a quiet, profound longing.
 
 Another realization hit him. He couldn't remember the last time he'd had a real meal that wasn't from a fast-food bag or cobbled together from the meager, processed scraps in Vera's kitchen, with the single exception of the one meal her mother had cooked.
 
@@ -5858,7 +5912,7 @@ The meal was a quiet revelation. It was the first real, home-cooked dinner he'd 
 
 "Remember that time at Grandpa's when you tried to teach me how to play that strategy computer game?" Megan asked, a laugh in her voice. "I was so bad at it, and you got so frustrated, you just took over and won the game for both of us."
 
-A rare, genuine smile spread across Alex's face. YOU WERE TERRIBLE, his Quantum Communicator XT voiced, the tone full of a playful, shared history. YOU SENT YOUR ENTIRE ARMY INTO A TRAP.
+A rare, genuine smile spread across Alex's face. <aac>You were terrible,</aac> his Quantum Communicator XT voiced, the tone full of a playful, shared history. <aac>You sent your entire army into a trap.</aac>
 
 "I know!" she laughed. "But you fixed it. You always did."
 
@@ -5868,13 +5922,13 @@ The easy back-and-forth was a healing balm. As they finished their meal, Megan's
 
 Alex’s smile faded. He looked down at his plate, his fingers stilling on his keyboard. He knew he was supposed to say everything was great. That's what Vera would expect. That's what he had been conditioned to do. But sitting here, in the safety of Megan's apartment, a different, more honest answer began to form.
 
-IT IS... COMPLICATED, he typed, the words a quiet, massive admission.
+<aac>It is... complicated,</aac> he typed, the words a quiet, massive admission.
 
 Megan didn't push. She just nodded, a world of understanding in her expression. "Complicated how?" she asked softly.
 
 He thought for a long moment, trying to find the right words to describe the suffocating fog he lived in.
 
-SHE... DOES NOT LIKE MY FRIENDS, he finally typed. OR MY FAMILY. SHE THINKS I SHOULD ONLY BE WITH HER.
+<aac>She... does not like my friends,</aac> he finally typed. <aac>Or my family. She thinks I should only be with her.</aac>
 
 It was the first time he had ever voiced that truth aloud to anyone.
 
@@ -5886,13 +5940,15 @@ The simple, unconditional support was so different from Vera's constant, jealous
 
 ### Part 2: A Night of Healing & The Campus Tour
 
+**Date:** 2003-10-24 at 20:00 America/New_York
+
 #### A Night of Healing
 
 After the plates from their home-cooked dinner were cleared and loaded into the dishwasher, Megan’s mission of healing continued. She scrolled through a small collection of DVDs she kept by her television.
 
 "Alright, cuz," she said, her eyes twinkling. "I found the absolute worst sci-fi movie in my collection. It's called *Galaxy Marauders 3*, the special effects are terrible, and the plot makes no sense. I figured it would be right up your and Chloé's alley."
 
-A rare, genuine smile spread across Alex's face. A CINEMATIC MASTERPIECE, his device voiced with his signature dry wit.
+A rare, genuine smile spread across Alex's face. <aac>A cinematic masterpiece,</aac> his device voiced with his signature dry wit.
 
 "Exactly," she grinned. "But you can't watch a cinematic masterpiece from way over there. The sofa is much more comfortable."
 
@@ -5928,7 +5984,7 @@ Chloé saw the hug, and a visible wave of relief washed over her features. In he
 
 The call was for Alex. Megan and Chloé both knew it, and Megan gracefully faded into a supportive, background presence. They talked for over an hour, about everything and nothing. They were already counting down the days until Christmas break. Chloé talked about her classes at NPU, her grades were excellent, and she was already a favorite of her Library Sciences professor.
 
-When she asked Alex about his own classes, a shadow passed over his face. THEY ARE OKAY, his device voiced, but the tone of the message lacked his usual confidence. I AM... NERVOUS. ABOUT MY GRADES.
+When she asked Alex about his own classes, a shadow passed over his face. <aac>They are okay,</aac> his device voiced, but the tone of the message lacked his usual confidence. <aac>I am... nervous. About my grades.</aac>
 
 Both Chloé and Megan heard the unspoken truth loud and clear. Alex was a brilliant student. He shouldn't be nervous about his grades. His anxiety was a clear symptom of the deeper, suffocating stress of his life with Vera. They both knew, with a shared, aching certainty, that he was not okay. But they also knew he wasn't ready to admit the full truth of it, not yet.
 
@@ -5940,7 +5996,7 @@ The words hung in the air, the first time either of them had ever said them. It 
 
 Alex stared at the screen, at her beautiful, tear-streaked face. Her love was a lifeline, a warm, bright light in the suffocating darkness of his life with Vera. He typed, his own fingers trembling with the weight of the moment.
 
-I LOVE YOU TOO, CHLOÉ.
+<aac>I love you too, Chloé.</aac>
 
 They said their goodbyes, and Megan ended the call. Alex just sat there, the echo of their words filling the quiet room. He had a girlfriend, one who claimed to love him. But Vera's "love" felt like a cage, a constant, anxious pressure. Chloé's love, even from three thousand miles away, felt like freedom. It felt like home.
 
@@ -5966,11 +6022,11 @@ Megan's goal was clear. This was a mission of restorative care. She worked with 
 
 Megan was thorough, her movements respectful and clinical as she washed his intimate areas, a necessary act of care she had performed for him many times before. She was determined to make sure he was truly, properly clean. Her touch was not just about hygiene; it was a deliberate, loving act designed to remind his autistic brain, his entire being, what safe, appropriate, and caring affection was supposed to feel like.
 
-After she was done, she turned the water off. A quiet, steamy silence filled the room. Alex didn't make a move to get out. He just sat there, the clean, warm water a profound comfort. MEGAN? his device, resting on a dry towel on the counter, voiced softly. CAN YOU... JUST SIT WITH ME? FOR A MINUTE?
+After she was done, she turned the water off. A quiet, steamy silence filled the room. Alex didn't make a move to get out. He just sat there, the clean, warm water a profound comfort. <aac>Megan?</aac> his device, resting on a dry towel on the counter, voiced softly. <aac>Can you... just sit with me? For a minute?</aac>
 
 "Of course," she said, pulling a small stool over and sitting beside the tub.
 
-He looked at her, his eyes full of a quiet, unspoken plea. He slowly extended his wet hand from the water. CAN I HOLD YOUR HAND?
+He looked at her, his eyes full of a quiet, unspoken plea. He slowly extended his wet hand from the water. <aac>Can I hold your hand?</aac>
 
 A wave of profound, aching love washed over Megan. She reached out without a second's hesitation and took his hand, her warm, dry fingers lacing with his cool, wet ones. She gave his hand a firm, steady, reassuring squeeze.
 
@@ -5986,7 +6042,7 @@ After a few minutes, he gave her hand a gentle squeeze back and let go. She help
 
 After Megan helped him out of the bathroom, clean and in his pajamas, she gestured towards her neatly made full-sized bed. Alex, however, stopped his chair, a look of quiet uncertainty on his face. He gestured towards the living room.
 
-SHOULDN'T I TAKE THE SOFA? his Quantum Communicator XT voiced. I DON'T WANT TO CROWD YOU.
+<aac>Shouldn't I take the sofa?</aac> his Quantum Communicator XT voiced. <aac>I don't want to crowd you.</aac>
 
 Megan’s expression softened. She walked over and placed a gentle hand on his shoulder. "Don't be silly, cuz," she said, her voice firm but full of warmth. "It's just easier this way. The bathroom is right here if you need to get up in the middle of the night, and I'm right here to help. The sofa is out. You're staying in here with me."
 
@@ -6074,6 +6130,8 @@ The entire process was a seamless, private act of care and practicality. They em
 
 ### Part 3: The Residential Tour & The Second Video Call
 
+**Date:** 2003-10-25 at 13:00 America/New_York
+
 #### The Residential Tour
 
 After lunch, the open house attendees split into even smaller groups for the residential life tour. Megan and Alex joined a group led by a cheerful RA, heading into one of the older, traditional dormitory buildings on campus.
@@ -6088,7 +6146,7 @@ He knew, with an absolute certainty, what he wanted. He wanted what Megan had—
 
 Megan, sensing his discomfort, moved to his side. "A little different from my place, huh?" she whispered.
 
-A LOT DIFFERENT, his device voiced quietly. THIS... WOULD NOT WORK.
+<aac>A lot different,</aac> his device voiced quietly. <aac>This... would not work.</aac>
 
 "I know," she said, her voice full of understanding. She reached out and placed a comforting hand on his shoulder, giving it a firm, reassuring squeeze. The simple, loving gesture was another spark in the growing fire of his internal conflict.
 
@@ -6126,7 +6184,7 @@ The woman's husband scoffed. "A precaution? We're trapped in a tin can a hundred
 
 As a low murmur of panic began to bubble up, Alex's calm, synthesized voice cut through the tension.
 
-THE EMERGENCY BRAKES HAVE ENGAGED, his Quantum Communicator XT stated, the words clear, logical, and completely devoid of emotion. THE LURCH WAS THE SYSTEM WORKING CORRECTLY TO PREVENT A FALL. THE CABIN IS SECURE. WE ARE NOT IN DANGER. WE JUST HAVE TO WAIT.
+<aac>The emergency brakes have engaged,</aac> his Quantum Communicator XT stated, the words clear, logical, and completely devoid of emotion. <aac>The lurch was the system working correctly to prevent a fall. The cabin is secure. We are not in danger. We just have to wait.</aac>
 
 The sheer, unexpected calm of the synthesized voice had a bizarrely soothing effect on the panicked adults. They all turned to look at Alex, who simply sat in his chair, a beacon of unruffled, logical assessment in the middle of their crisis.
 
@@ -6148,7 +6206,7 @@ One by one, the other members of the tour group were checked for signs of distre
 
 "Blood pressure is good, heart rate is a little elevated, but that's to be expected," the paramedic said after checking Alex. "Do you feel any pain? Dizziness? We can take you over to the ER to get fully checked out if you'd like."
 
-Alex looked at Megan, who already knew his answer. I AM FINE, his device voiced. NO HOSPITAL. THANK YOU.
+Alex looked at Megan, who already knew his answer. <aac>I am fine,</aac> his device voiced. <aac>No hospital. Thank you.</aac>
 
 "Same for me," Megan added. "We're both okay. Just a little shaken up."
 
@@ -6198,7 +6256,7 @@ The VDU library was a vast, modern building, its quiet, scholarly atmosphere a s
 
 "My treat," Megan said, wheeling Alex up to the counter. "What can I get you?"
 
-HOT CHOCOLATE, PLEASE, his device voiced. LARGE. WITH WHIPPED CREAM.
+<aac>Hot chocolate, please,</aac> his device voiced. <aac>Large. With whipped cream.</aac>
 
 Megan smiled at the barista. "Two large hot chocolates with extra whipped cream, please. And can you make sure they're both made with whole milk?" she added, a deliberate, pointed emphasis in her voice.
 
@@ -6228,7 +6286,7 @@ They ordered at the counter and found a small, accessible table. A few minutes l
 
 He tried a piece of the thick, buttery, toasted bread. It was unlike any toast he’d ever had—soft on the inside, perfectly crisp and golden on the outside. Then, he dipped a crinkle-cut fry into the small cup of tangy, creamy dipping sauce. The unique, savory flavor was instantly addictive.
 
-MEGAN, his Quantum Communicator XT voiced, a note of genuine awe in its tone. THIS SAUCE. AND THE TOAST. WHAT IS THIS?
+<aac>Megan,</aac> his Quantum Communicator XT voiced, a note of genuine awe in its tone. <aac>This sauce. And the toast. What is this?</aac>
 
 Megan laughed, a full, happy sound. "That's the magic of The Tender Shack, cuz. The chicken is good, but the toast and the sauce are what make it legendary."
 
@@ -6250,9 +6308,9 @@ Megan laughed and settled onto the sofa next to Alex, pulling him into the same 
 
 The call, like the night before, was a comfortable space for all three of them, but everyone understood it was for Alex and Chloé's benefit. He was the one who did most of the talking, his Quantum Communicator XT buzzing with a new, confident energy.
 
-IT WAS GOOD, he began, detailing his day. He talked about the academic fair, the professors he'd spoken to, and the insightful questions he'd asked. I WAS PRACTICING, he explained. FOR WHEN WE HAVE TO TALK TO THE NPU DEPARTMENTS. I KNOW WHAT TO ASK NOW.
+<aac>It was good,</aac> he began, detailing his day. He talked about the academic fair, the professors he'd spoken to, and the insightful questions he'd asked. <aac>I was practicing,</aac> he explained. <aac>For when we have to talk to the NPU departments. I know what to ask now.</aac>
 
-He then told her about the residential tour, his tone shifting. THEY SHOWED US A DORM ROOM. IT WAS TERRIBLE, CHLOÉ. SO SMALL. AND TWO BEDS. The simple statement was loaded with meaning. I WOULD NOT BE HAPPY IN A ROOM WITH SOME OTHER GUY, IN A TINY TWIN BED. I WANT A ROOM WITH YOU. I WANT TO BE BACK IN BED WITH YOU.
+He then told her about the residential tour, his tone shifting. <aac>They showed us a dorm room. It was terrible, Chloé. So small. And two beds.</aac> The simple statement was loaded with meaning. <aac>I would not be happy in a room with some other guy, in a tiny twin bed. I want a room with you. I want to be back in bed with you.</aac>
 
 "I know, my love," Chloé said softly, her own voice full of longing. "Me too. The Christmas break can't come fast enough." A thought occurred to her. "What about Megan's place? Is her apartment on campus?"
 
@@ -6263,6 +6321,8 @@ The confirmation settled it. An off-campus apartment was their only path forward
 They talked for another hour, the conversation drifting easily from topic to topic. Alex felt relaxed and safe, his body leaning into his cousin's supportive embrace, his mind and heart fully engaged with his best friend on the screen. He was surrounded, in person and through the screen, by the two most important women in his life, and in that moment, the suffocating presence of Vera felt like a distant, powerless ghost.
 
 ### Part 4: Starship Sentinels & The Aftermath
+
+**Date:** 2003-10-25 at 21:00 America/New_York
 
 #### Starship Sentinels
 
@@ -6296,11 +6356,11 @@ The bath was another quiet ritual of healing. She didn't need to scrub as hard t
 
 When she was done, he once again asked her to just sit with him. She pulled the stool over, and he reached his hand out of the warm water. She took it without hesitation, her grip a firm, steady promise of safety.
 
-I MISS CHLOÉ SO MUCH, his Quantum Communicator XT, resting on the counter, voiced softly.
+<aac>I miss Chloé so much,</aac> his Quantum Communicator XT, resting on the counter, voiced softly.
 
 "I know you do, cuz," Megan said, her thumb gently rubbing the back of his hand. "Christmas will be here before you know it."
 
-He was quiet for a long moment, his brow furrowed in thought. VERA... he typed, the name seeming to cost him a great deal of effort. SHE IS... NOT LIKE YOU. OR CHLOÉ. SHE WOULDN'T DO THIS. HELP ME. SHE SAYS IT'S... INAPPROPRIATE.
+He was quiet for a long moment, his brow furrowed in thought. <aac>Vera...</aac> he typed, the name seeming to cost him a great deal of effort. <aac>She is... not like you. Or Chloé. She wouldn't do this. Help me. She says it's... inappropriate.</aac>
 
 Megan’s heart ached for him. She chose her words carefully, knowing this wasn't the time for the full intervention. This was just a time for listening. "There is nothing inappropriate about taking care of the people you love, Alex," she said, her voice a low, firm anchor. "Nothing at all."
 
@@ -6344,11 +6404,11 @@ Alex tensed, his own fork stilling in his hand.
 
 Alex looked down, the truth of her words a heavy, undeniable weight. He began to type on his Quantum Note, which was on the table beside him.
 
-SHE... SHE ACCUSED ME... he typed, the words a raw, painful confession. OF CHEATING. WITH YOU. SHE SAID THE ONLY REASON I WANTED TO COME HERE THIS WEEKEND WAS TO HAVE SEX WITH YOU.
+<aac>She... she accused me...</aac> he typed, the words a raw, painful confession. <aac>Of cheating. With you. She said the only reason I wanted to come here this weekend was to have sex with you.</aac>
 
 Megan's face, which had been full of concern, hardened into a look of pure, cold fury. She was disgusted, but she kept her voice calm for him. "Alex, that is the most insane, twisted, and disgusting thing I have ever heard."
 
-AND WHEN I TOLD HER YOU WERE MY MOST FAVORITE WOMAN IN THE WORLD, he continued, SHE GOT SO ANGRY. SHE SAID I WASN'T ALLOWED TO FEEL THAT WAY. THAT \*SHE\* HAD TO BE THE ONLY ONE.
+<aac>And when I told her you were my most favorite woman in the world,</aac> he continued, <aac>she got so angry. She said I wasn't allowed to feel that way. That she had to be the only one.</aac>
 
 Megan shook her head, a look of profound, aching pity in her eyes. She knew, with an absolute certainty that came from a lifetime of loving him, that Chloé would never react that way. Chloé would be thrilled that Alex had someone like Megan in his life. Chloé would never be threatened by their bond; she would celebrate it. The contrast was a chasm, a night-and-day difference between possessive control and real, supportive love.
 
@@ -6392,6 +6452,8 @@ Later that night, as he lay in his bed, the emptiness was a physical presence. H
 
 ### Part 1: The Vacuum & Across the Country on a Pathfinder
 
+**Date:** 2003-10-27 at 09:00 America/New_York
+
 #### The Vacuum
 
 The Monday after his weekend at VDU felt like returning to a foreign country. Alex arrived on the CCHR campus with a new, fragile resolve. The escape hatch Megan had offered was a real, tangible thing, a bright promise of a future in December. He just had to hold on for a few more weeks. He could do this.
@@ -6414,7 +6476,7 @@ The final cave-in happened during a "study date" at her apartment. She had made 
 
 The false promises, the intense, manufactured affection, it was all too much. The thought of the massive, emotionally draining battle it would take to leave her felt impossible. The path of least resistance was to simply... believe her. To surrender.
 
-He reached for his Quantum Communicator XT and typed the words that sealed his fate. I KNOW YOU ARE. I LOVE YOU TOO, VERA.
+He reached for his Quantum Communicator XT and typed the words that sealed his fate. <aac>I know you are. I love you too, Vera.</aac>
 
 The moment the words were spoken, he saw a flicker of cold, possessive triumph in her eyes before it was quickly masked by another beaming smile. The escape hatch had just been closed. The vacuum of his loneliness had been filled, and he was once again, completely and utterly, in her clutches.
 
@@ -6432,7 +6494,7 @@ She was feeding them their own deepest hopes: that Alex was growing and building
 
 "What do you think, Alex?" Emily asked gently.
 
-He had been worn down by weeks of her renewed, intense affection. Arguing felt like a betrayal of the "good" girlfriend she was being. It was easier to just agree. He typed a short, simple response. IT IS A GOOD IDEA.
+He had been worn down by weeks of her renewed, intense affection. Arguing felt like a betrayal of the "good" girlfriend she was being. It was easier to just agree. He typed a short, simple response. <aac>It is a good idea.</aac>
 
 The words were all the parents needed. With cautious hope, they agreed. Vera’s face lit up with a triumphant joy. "Oh, thank you! I'll take great care of him, I promise. I'll bring him back on Friday."
 
@@ -6440,7 +6502,7 @@ Later, in the car, she made a quick call to her own mother, telling her the oppo
 
 They arrived at her small, stuffy apartment. The moment the door was locked, her bubbly demeanor evaporated, replaced by a frantic, manic energy. "I have the most amazing surprise!" she announced, pulling two printed tickets from her purse. "Tada! We're not just staying here! We're going on a real adventure! We're going to Seattle!"
 
-Alex stared at the tickets. They were for a Pathfinder bus, leaving the next morning. A cold, terrifying dread washed over him. VERA, he typed, his hands starting to tremble. WHAT IS THIS? WHY ARE WE GOING TO SEATTLE?
+Alex stared at the tickets. They were for a Pathfinder bus, leaving the next morning. A cold, terrifying dread washed over him. <aac>Vera,</aac> he typed, his hands starting to tremble. <aac>What is this? Why are we going to Seattle?</aac>
 
 "To see my aunt, of course," she said quickly. "But that's not the best part." She leaned in, her expression a perfect mask of conspiratorial glee. "I've been talking to Chloé."
 
@@ -6450,7 +6512,7 @@ Alex froze.
 
 The hook was set. It was the one thing in the world that could override his anxiety and the deep, cold unease he felt. The thought of seeing Chloé sooner than Christmas... it was an irresistible, all-powerful lure.
 
-REALLY? he typed, the word a simple, desperate plea for it to be true. WE ARE REALLY GOING TO SEE CHLOÉ?
+<aac>Really?</aac> he typed, the word a simple, desperate plea for it to be true. <aac>We are really going to see Chloé?</aac>
 
 "Of course we are, silly!" she sang, snatching the small bag of clothes his parents had packed for him. "It'll be the best Thanksgiving ever! Now, you can't call and spoil the surprise, okay? This is our secret."
 
@@ -6500,6 +6562,8 @@ As Vera guided his wheelchair onto the lift and into the crowded, stuffy interio
 
 ### Part 2: Welcome to Hell, Welcome to Kent
 
+**Date:** 2003-11-25 at 18:30 America/Los_Angeles
+
 Aunt Carol was waiting at the Kent Train Station. She was a woman who looked a little overwhelmed but managed a genuinely delighted smile when she saw Vera. "Vera! My goodness, child! The last time I saw you, you were two years old!” She enveloped Vera in a hug. Then she turned to Alex, her smile becoming a little more hesitant as she took in his pale, drawn face, his wheelchair, and how thin he had become. "And this must be your... friend?” Internally, Aunt Carol noted the massive age difference; Vera was a young woman, but this young man looked almost like a boy beside her, so thin and frail. "I wasn't expecting... well, Vera, you certainly are full of surprises!” "This is Alex, Aunt Carol!" Vera trilled. "My wonderful Alex!"
 
 Getting Alex and his wheelchair into Aunt Carol’s small Holt Astra sedan was a struggle; it barely fit, but she managed with some awkward shoving from Vera. The short drive to Aunt Carol's house was made in relative silence, Aunt Carol occasionally glancing at Alex in the rearview mirror with a worried frown. She set them up in the guest room.
@@ -6542,13 +6606,15 @@ Later, as Vera slept beside him, Alex lay awake, trembling, his heart still raci
 
 ### Part 1: The Desperate Call & Race to Kent
 
+**Date:** 2003-11-26 at 07:30 America/Los_Angeles
+
 #### The Desperate Call
 
 The dreary Kent dawn did little to lift Alex Miller’s spirits. It was early Wednesday morning, the day before Thanksgiving, and each moment in the stuffy, unfamiliar house of Vera’s Aunt Carol felt like an oppressive weight. The cross-country bus trip from Virginia had been a harrowing ordeal of escalating neglect. Vera hadn’t packed his essential Cerebral Palsy medications, and the constant sitting, combined with her dismissiveness when he indicated pain, meant the tell-tale ache of developing pressure sores was now a throbbing, undeniable reality. He felt more powerless than he had since childhood. To make matters worse, Alex was basically starving. Vera had expected something akin to a five-star meal upon their arrival, hinting broadly to Aunt Carol, and when that didn’t materialize, she had clearly helped herself to whatever substantial food she could find when Aunt Carol wasn't looking. For Alex, however, there had been nothing more than the same insufficient snacks that had been his only sustenance on the bus, leaving him weak and his hunger a constant, painful reminder of Vera’s profound disregard for his basic needs.
 
 Vera, who had seemed so charming just months ago, was now a capricious jailer, her moods swinging wildly. This morning, however, she swept into the small guest room where Alex lay, miserable, in pain, and deeply hungry, with a burst of forced cheerfulness. "Morning, sweetie!" Vera chirped, her smile not quite reaching her eyes. "Guess what? I was looking at a map! Lynnwood – where your precious Chloé is – it’s really not that far from here at all! Just in the same greater Puget Sound area! So, I was thinking, today’s a good day as any. We can go see her *today*! Surprise her for Thanksgiving a day early!".
 
-Alex’s head snapped up, a jolt of pure, desperate hope – the first he’d felt in days – coursing through him despite the agony in his body and the gnawing emptiness in his stomach. See Chloé? Today? It was the promise that had gotten him through the nightmare bus journey. "CHLOÉ?" his Quantum Communicator XT voiced, the synthesized tone filled with a raw, pleading eagerness. <aac>Today? We go to lynnwood?</aac> "Absolutely!" Vera said brightly. "We'll just... head over there. It'll be great!” She was vague on the details of <aac>how</aac> they would get there, as she genuinely had no idea of the local geography or transit, beyond a general sense of proximity. The only thing Vera knew about the distance to Lynnwood was that they both saw a bus the other night in Downtown Seattle that was signed for Lynnwood, so it had to be nearby.
+Alex’s head snapped up, a jolt of pure, desperate hope – the first he’d felt in days – coursing through him despite the agony in his body and the gnawing emptiness in his stomach. See Chloé? Today? It was the promise that had gotten him through the nightmare bus journey. <aac>Chloé?</aac> his Quantum Communicator XT voiced, the synthesized tone filled with a raw, pleading eagerness. <aac>Today? We go to Lynnwood?</aac> "Absolutely!" Vera said brightly. "We'll just... head over there. It'll be great!” She was vague on the details of *how* they would get there, as she genuinely had no idea of the local geography or transit, beyond a general sense of proximity. The only thing Vera knew about the distance to Lynnwood was that they both saw a bus the other night in Downtown Seattle that was signed for Lynnwood, so it had to be nearby.
 
 Aunt Carol, passing by the open doorway on her way to the kitchen, overheard Vera’s pronouncement and Alex’s sudden, almost heartbreakingly excited reaction. She paused, unseen for a moment. A flicker of unease, which had been steadily growing since their arrival, intensified within her. Vera’s explanations for Alex’s condition had been inconsistent, her tone with him often sharp and dismissive, and Alex himself seemed to shrink whenever his supposed girlfriend was nearby. She had witnessed Vera's volatility and Alex's obvious distress, planting seeds of doubt about what was truly happening under her roof. Now, this sudden, vague promise of a trip to Lynnwood *today* – when Vera had previously only mentioned Kent as their destination and had seemed entirely unprepared for Alex's extensive needs, including his apparent starvation – struck Carol as another potential falsehood. Alex was clearly unwell, and Vera’s breezy ignorance of how one might actually get from Kent to Lynnwood on short notice, especially with someone in Alex’s condition, felt irresponsible at best. She was starting to realize that her niece was probably lying, not just about the ease of this new proposed jaunt, but likely about much more. Carol knew perfectly well that going from Kent to Lynnwood wasn’t just a quick trip up the street, but it also wasn’t a cross-country jaunt either.
 
@@ -6560,7 +6626,7 @@ Later that morning, as Vera monopolized the bathroom for one of her lengthy, ste
 
 Alex looked up, his eyes filled with a desperate, hunted expression. He slowly reached for his wallet, his hands shaking. He fumbled with a worn plastic sleeve and pulled out a slightly creased photograph. He held it out to her. The photo was of two teenagers, maybe sixteen, radiating a pure, uncomplicated joy. It was Alex, younger and healthier, in his wheelchair. Beside him, a girl with a brilliant smile and coppery red hair was wrapped around him in a fierce, all-encompassing hug. The happiness in the photo was a tangible, living thing.
 
-"Oh, my," Carol breathed, her heart clenching at the stark contrast. "Who is this, dear?" Alex reached for his AAC device. CHLOÉ. MY BEST FRIEND. The name clicked into place with a horrifying clarity. <aac>Chloé</aac>. That was the name Vera had spat out with such venom. Carol looked from the radiant joy in the photograph to the memory of her niece's jealous rage, and her unease solidified into horrified certainty. This girl, Chloé, was not a rival; she was his lifeline. And Vera was trying to cut the line.
+"Oh, my," Carol breathed, her heart clenching at the stark contrast. "Who is this, dear?" Alex reached for his AAC device. <aac>Chloé. My best friend.</aac> The name clicked into place with a horrifying clarity. *Chloé*. That was the name Vera had spat out with such venom. Carol looked from the radiant joy in the photograph to the memory of her niece's jealous rage, and her unease solidified into horrified certainty. This girl, Chloé, was not a rival; she was his lifeline. And Vera was trying to cut the line.
 
 "Alex," Carol said, a new resolve hardening her voice. "Do you need to call Chloé? Right now, while Vera’s… occupied?" His head snapped up, hope warring with fear in his eyes. He nodded vigorously. "Alright then," Carol said, her own anxieties now solidifying into a protective determination. "The phone is in the kitchen. It’s an old rotary, but it works. Do you know her number?” Alex nodded again, relief making him tremble. "Come on then, dear." Carol gently helped him guide his wheelchair from the guest room. "Let's get you to that phone. Quickly now."
 
@@ -6570,25 +6636,25 @@ Chloé Mason was just finishing a quick breakfast before needing to catch the Tr
 
 Aunt Carol, standing near Alex in the kitchen, heard the clear, friendly "Hello?" from the receiver. Then, she watched as Alex, his face a mask of desperate urgency, began to use his device. The synthesized voice that emerged was not English. It was a flowing, melodic language she didn't recognize at all – but it was clearly a language, structured and filled with emotion.
 
-"CHLOÉ! C'EST ALEX!" his device pleaded, the unfamiliar words tumbling out, faint and tinny, but filled with undeniable panic.
+<aac><lang="fr-CA" trans="Chloé! It's Alex!">Chloé! C'est Alex!</lang></aac> his device pleaded, the unfamiliar words tumbling out, faint and tinny, but filled with undeniable panic.
 
 Chloé gasped, nearly dropping her coffee mug. She knew the synthesized voices of Alex's AAC device intimately. If he had manually navigated the menus to switch from English to Québécois French, it meant one horrifying thing: he was terrified of being understood by someone in the room.
 
-Switching instantly to her native tongue, she pressed the receiver hard against her ear. "Alex?!" she cried out. "Alex, pourquoi tu parles en français ? T'es où ? T'es censé être en Virginie !" *(Alex, why are you speaking in French? Where are you? You're supposed to be in Virginia!)*
+Switching instantly to her native tongue, she pressed the receiver hard against her ear. "Alex?!" she cried out. "<lang="fr-CA" trans="Alex, why are you speaking in French? Where are you? You're supposed to be in Virginia!">Alex, pourquoi tu parles en français? T'es où? T'es censé être en Virginie!</lang>"
 
-Alex didn't have time to explain the cross-country nightmare. His hands shook as he painstakingly hit the keys. "AU SECOURS ! JE SUIS PRIS À KENT, WASHINGTON. CHEZ LA TANTE DE VERA. AS-TU DE QUOI ÉCRIRE ? PRENDS L'ADRESSE EN NOTE !" *(HELP! I'M TRAPPED IN KENT, WASHINGTON. AT VERA'S AUNT'S HOUSE. DO YOU HAVE SOMETHING TO WRITE WITH? TAKE DOWN THE ADDRESS!)*
+Alex didn't have time to explain the cross-country nightmare. His hands shook as he painstakingly hit the keys. <aac><lang="fr-CA" trans="Help! I'm trapped in Kent, Washington. At Vera's aunt's house. Do you have something to write with? Take down the address!">Au secours! Je suis pris à Kent, Washington. Chez la tante de Vera. As-tu de quoi écrire? Prends l'adresse en note!</lang></aac>
 
-"Kent ? Washington ?!" Chloé scrambled, her heart hammering against her ribs as she grabbed a notebook and pen from her backpack. "Oui, oui, j'ai un crayon ! Vas-y !" *(Yes, yes, I have a pencil! Go!)*
+"<lang="fr-CA" trans="Kent? Washington?!">Kent? Washington?!</lang>" Chloé scrambled, her heart hammering against her ribs as she grabbed a notebook and pen from her backpack. "<lang="fr-CA" trans="Yes, yes, I have a pencil! Go!">Oui, oui, j'ai un crayon! Vas-y!</lang>"
 
-<aac>Quatre-vingt-douze, avenue maple. Kent.</aac> *(NINETY-TWO, MAPLE AVENUE. KENT.)* Alex paused, his eyes darting terrified toward the hallway. "L'AS-TU NOTÉE ?" *(DID YOU GET IT DOWN?)*
+<aac><lang="fr-CA" trans="Ninety-two, Maple Avenue. Kent.">Quatre-vingt-douze, avenue Maple. Kent.</lang></aac> Alex paused, his eyes darting terrified toward the hallway. <aac><lang="fr-CA" trans="Did you get it down?">L'as-tu notée?</lang></aac>
 
-"Quatre-vingt-douze, avenue Maple, Kent," Chloé repeated back to him rapidly in French, her handwriting frantic. "Je l'ai. Alex, qu'est-ce qui se passe ?" *(I have it. Alex, what's going on?)*
+"<lang="fr-CA" trans="Ninety-two, Maple Avenue, Kent,">Quatre-vingt-douze, avenue Maple, Kent,</lang>" Chloé repeated back to him rapidly in French, her handwriting frantic. "<lang="fr-CA" trans="I have it. Alex, what's going on?">Je l'ai. Alex, qu'est-ce qui se passe?</lang>"
 
-"VERA EST… VRAIMENT MÉCHANTE. J'AI PEUR. FAUT QUE TU VIENNES M'AIDER. LÀ, TOUT DE SUITE !" *(VERA IS… REALLY MEAN. I'M SCARED. YOU HAVE TO COME HELP ME. RIGHT NOW!)*
+<aac><lang="fr-CA" trans="Vera is… really mean. I'm scared. You have to come help me. Right now!">Vera est… vraiment méchante. J'ai peur. Faut que tu viennes m'aider. Là, tout de suite!</lang></aac>
 
 Aunt Carol stared, completely taken aback. It wasn't English, but it wasn't "gibberish" as Vera had dismissively claimed earlier when ranting about Alex trying to talk to Chloé. This was structured, it had inflection, it was communication. And Alex sounded absolutely terrified. A cold knot of unease tightened in her stomach. Why would he be speaking in his best friend's native dialect unless Vera wasn't supposed to understand? What was Vera hiding?
 
-Just as Chloé's voice echoed faintly through the receiver—"Je m'en viens, lâche pas—" *(I'm on my way, hang in there—)*—the distant, rhythmic drumming of the shower abruptly ceased. The pipes groaned as the water was shut off.
+Just as Chloé's voice echoed faintly through the receiver—"<lang="fr-CA" trans="I'm on my way, hang in there—">Je m'en viens, lâche pas—</lang>"—the distant, rhythmic drumming of the shower abruptly ceased. The pipes groaned as the water was shut off.
 
 Alex’s eyes widened in sheer terror. He looked at Carol, panicked, and slammed the heavy receiver back onto the cradle, cutting the line dead.
 
@@ -6614,6 +6680,8 @@ Chloé typed a quick email to her professor – “family emergency, won’t mak
 
 ### Part 2: Confrontation and Choice & The Drive to Lynnwood
 
+**Date:** 2003-11-26 at 09:00 America/Los_Angeles
+
 #### Confrontation and Choice
 
 The drive from Lynnwood to the quiet residential street in Kent felt like an eternity to Chloé Mason. Each mile her Horizon Avalon covered was filled with a gnawing anxiety for Alex Miller, her best friend since they were fourteen. His desperate, fragmented call from Vera's "Aunt Carol's" house – the plea for help in that urgent Québécois French, the fear in his synthesized voice before the line abruptly cut – had been a summons she couldn't ignore.
@@ -6622,7 +6690,7 @@ Chloé pulled up to the small, slightly run-down house, her heart pounding. She 
 
 The door opened to reveal an older woman with kind, worried eyes. The woman's gaze flickered from Chloé's face to the coppery red hair, and a look of profound, dawning recognition washed over her. She had seen this face before, in a photograph, radiating a joy that was a world away from the fear she had seen in Alex's eyes. This was the girl from the picture. This was help.
 
-"You must be Chloé," Aunt Carol said, her voice full of a quiet, urgent relief, pronouncing her name correctly—<aac>klo-AY</aac>—just as she had heard it from Alex's device. "Thank God you're here. He's in the guest room."
+"You must be Chloé," Aunt Carol said, her voice full of a quiet, urgent relief, pronouncing her name correctly—*klo-AY*—just as she had heard it from Alex's device. "Thank God you're here. He's in the guest room."
 
 She opened the door wider, a silent, powerful invitation. Before Chloé could even step inside, she spoke, her voice clear and loud enough for Alex to hear, a beacon of safety sent into the house. "I'm here for Alex Miller. He called me. I'm here to take him home."
 
@@ -6630,23 +6698,23 @@ Just then, Vera appeared in the hallway, her face a mask of fury. "Who the hell 
 
 But it was too late. Alex, hearing Chloé's beloved, familiar voice, summoned the very last of his reserves. He wheeled himself with a surge of desperate strength from the living room, the single act of self-propulsion taking everything he had left. It would be the last time he would move his own chair until Chloé could nurse him back to health in Lynnwood. His face, pale and gaunt, was illuminated with a desperate, incandescent hope.
 
-CHLOÉ! MON AMIE! TU ES VENUE! his device cried out. (CHLOÉ! MY FRIEND! YOU CAME!)
+<aac><lang="fr-CA" trans="Chloé! My friend! You came!">Chloé! Mon amie! Tu es venue!</lang></aac> his device cried out.
 
-Chloé’s eyes were locked on Alex, her heart breaking at the sight of him. She stepped inside, her focus entirely on him, her voice a soothing balm of their shared, safe language. "*Oui, Alex, mon trésor. Je suis là.*" (Yes, Alex, my treasure. I am here.)
+Chloé’s eyes were locked on Alex, her heart breaking at the sight of him. She stepped inside, her focus entirely on him, her voice a soothing balm of their shared, safe language. "<lang="fr-CA" trans="Yes, Alex, my treasure. I am here.">Oui, Alex, mon trésor. Je suis là.</lang>"
 
 Carol stood by the open door, her presence a quiet, unshakeable bulwark. She looked at her furious, manipulative niece, and then at the two best friends, and she knew, with absolute certainty, that she had made the right choice. She was ready to help Chloé get Alex out, no matter what Vera said or did.
 
-"Leave?" Vera shrieked, her initial confusion overcome by possessive rage. "He's not going anywhere! He's my boyfriend! My husband!" She lunged for Alex's wheelchair handle. Chloé moved like lightning, stepping smoothly between Vera and Alex. "*Non, tu ne touches pas à lui!*" (No, you don't touch him!) she snapped instinctively in Québécois French, before reverting to American English for Vera and Aunt Carol's benefit. "Don't touch him, Vera.” To Alex, in soothing Québécois French again, she murmured, "*Je te protège, Alex. Reste calme.*" (I'm protecting you, Alex. Stay calm.).
+"Leave?" Vera shrieked, her initial confusion overcome by possessive rage. "He's not going anywhere! He's my boyfriend! My husband!" She lunged for Alex's wheelchair handle. Chloé moved like lightning, stepping smoothly between Vera and Alex. "<lang="fr-CA" trans="No, you don't touch him!">Non, tu ne touches pas à lui!</lang>" she snapped instinctively in Québécois French, before reverting to American English for Vera and Aunt Carol's benefit. "Don't touch him, Vera.” To Alex, in soothing Québécois French again, she murmured, "<lang="fr-CA" trans="I'm protecting you, Alex. Stay calm.">Je te protège, Alex. Reste calme.</lang>"
 
 "He's sick, he doesn't know what he's saying!" Vera insisted, glaring at Chloé. "Aunt Carol, stop her! She’s trying to kidnap my husband!” Carol looked from Vera’s frantic, lying face to Alex’s terrified one, then to Chloé’s calm but resolute stance. Her own face was now pale, but her eyes held a new, firm light. "Vera," she said, her voice surprisingly strong, "he is not your husband, and he is clearly not sick in the way you mean. He is frightened, and this young woman is his friend. He wishes to leave with her."
 
-Chloé, sensing an unexpected ally, knelt beside Alex's chair, speaking to him in soft, reassuring Québécois French: "<aac>Alex, mon ami, tu veux venir avec moi? Dis-le clairement pour elles, si tu peux, en anglais. Mais je sais déjà ta réponse.</aac>" (Alex, my friend, do you want to come with me? Say it clearly for them, if you can, in English. But I already know your answer.). He nodded vigorously, fresh tears of relief streaming down his face. He switched his AAC back to American English, his synthesized voice firm despite his trembling: "YES! YES, CHLOÉ! I WANT TO GO HOME WITH YOU! NOW!"
+Chloé, sensing an unexpected ally, knelt beside Alex's chair, speaking to him in soft, reassuring Québécois French: "<lang="fr-CA" trans="Alex, my friend, do you want to come with me? Say it clearly for them, if you can, in English. But I already know your answer.">Alex, mon ami, tu veux venir avec moi? Dis-le clairement pour elles, si tu peux, en anglais. Mais je sais déjà ta réponse.</lang>" He nodded vigorously, fresh tears of relief streaming down his face. He switched his AAC back to American English, his synthesized voice firm despite his trembling: <aac>Yes! Yes, Chloé! I want to go home with you! Now!</aac>
 
 "Then let's go," Chloé said, her voice soft for Alex. She looked up at Vera, her eyes like steel. "He’s made his choice. I'm taking Alex right NOW! Get his bag. And his medications, if you even bothered to pack them." The last part was pure, biting sarcasm. Vera just sputtered, her face a mask of fury and thwarted control. But before she could unleash another torrent, Carol spoke. "I'll get his bag, dear," she said to Chloé, her voice quiet but firm. She turned to Vera. "You will stay here, Vera. You will not make this any harder for him.” Ignoring Vera’s sputtering protests, Carol went to the guest room and returned a moment later with Alex's single, meager duffel bag. Her lips thinned as she noted its sparse contents. "He doesn't have much," she said to Chloé, handing over the bag, her eyes conveying a deep apology. The small amount of simple food – some crackers and a piece of fruit – she had managed to get into Alex while Vera was distracted earlier had clearly not been nearly enough, and he still looked desperately thin.
 
 Vera tried to block the doorway. "I'm calling the police! You're kidnapping him! He needs me! He's my husband!” "Go ahead, Vera," Chloé said, her voice dangerously calm in American English. "Call them. Explain to them why an adult man, who is clearly distressed, visibly unwell, desperately hungry, and explicitly asking to leave your abusive presence, isn't allowed to. Explain the lack of his essential medications. Explain the pressure sores I can already see forming on his hip from here because you haven't been caring for him properly.” She paused. "Or perhaps you'd prefer I call them and explain it?" Vera paled visibly. Her bluster finally, completely, deflated. She knew she had no leg to stand on. Her control was broken. Carol opened the front door wider. "Go on, children," she urged gently.
 
-With a final, contemptuous look at Vera, Chloé gently took the handles of Alex's wheelchair. "*On y va, Alex,*" she murmured in Québécois French. (Let's go, Alex.).
+With a final, contemptuous look at Vera, Chloé gently took the handles of Alex's wheelchair. "<lang="fr-CA" trans="Let's go, Alex,">On y va, Alex,</lang>" she murmured in Québécois French.
 
 It was in this moment, the fresh air filling his lungs, Chloé’s steadfast presence a tangible shield beside him, that a sudden, sharp, and fiercely defiant thought sliced through the fog of his misery and gratitude. The summer. Their trip to Seattle and Lynnwood just a few months ago. The king-sized bed in their hotel room, the quiet conversation in their shared Québécois French, their tentative, trusting exploration of different kinds of kisses, including that first, curious tongue kiss. And then, that special evening, their equally gentle, consensual first experience with sex. He was so incredibly grateful for that summer, for Chloé’s unwavering friendship that had allowed for such safe, respectful first experiences. Because it now suddenly, with stark and empowering clarity, meant one undeniable thing: Vera Kowalski, despite everything she had done to him, everything she had taken, *wasn’t* his first. Not for his first real kiss with a tongue, and certainly not for his first sexual experience. For both, his first partner had been Chloé – the one person he trusted more than anyone in the world. A small, almost imperceptible smile touched Alex’s lips, a flicker of triumph amidst the pain. Vera had violated him, yes. She had hurt him, terrified him, stripped him of his dignity with her coercive actions. But she hadn’t taken *those* firsts. Those uniquely precious, consensual explorations were his and Chloé’s, rooted in years of platonic love and absolute trust. And there was nothing Vera could do about it, whether she liked it or not. That specific piece of his history, of his agency, remained untainted by her touch, a small, fiercely guarded sanctuary within him, a truth Vera could never rewrite.
 
@@ -6660,9 +6728,9 @@ The click of the car door shutting as Chloé Mason slid into the driver's seat o
 
 Chloé skillfully navigated the residential streets, her car's dashboard GPS unit promptly chiming in with directions. Chloé had set its language preference to "Français," and its synthesized voice, clear and a bit formal, delivered instructions in Metropolitan French.
 
-"*Continuez tout droit sur Elm Street pendant un kilomètre,*" the GPS intoned. (Continue straight on Elm Street for one kilometer.)
+"<lang="fr-FR" trans="Continue straight on Elm Street for one kilometer,">Continuez tout droit sur Elm Street pendant un kilomètre,</lang>" the GPS intoned.
 
-As they approached end of SR-167, and the on-ramp for the next freeway, the GPS announced clearly, "*Prenez la bretelle d'accès à droite pour I-405 Nord en direction d’Bellevue.*" (Take the ramp on the right for I-405 North toward Bellevue.)
+As they approached end of SR-167, and the on-ramp for the next freeway, the GPS announced clearly, "<lang="fr-FR" trans="Take the ramp on the right for I-405 North toward Bellevue.">Prenez la bretelle d'accès à droite pour I-405 Nord en direction d’Bellevue.</lang>"
 
 Hearing those words – "I-405 Nord en direction d'Bellevue" – even in the formal French of the GPS, caused a huge, almost involuntary sigh of relief to escape Alex. Bellevue. Lynnwood was north of Bellevue, on the way. They were truly heading north, away from Kent, towards Chloé’s home, towards safety. He *knew* he was out of Kent now. That simple directional confirmation was a more powerful reassurance than he could have imagined.
 
@@ -6670,51 +6738,51 @@ Traffic was indeed picking up, the early signs of the pre-Thanksgiving rush alre
 
 He glanced over at Chloé as she expertly merged onto I-405 North. He reached for his AAC, its voice output also set to the Québécois French Chloé had helped him program years ago.
 
-"<aac>Chloé,</aac>" his device voiced, the Québécois lilt familiar and comforting, "<aac>quand le GPS a dit 'direction Bellevue... j'ai su. J'ai su que nous étions vraiment sortis de là. Merci.</aac>" (Chloé, when the GPS said 'toward you Bellevue... I knew. I knew we were really out of there. Thank you.)
+<aac><lang="fr-CA" trans="Chloé,">Chloé,</lang></aac> his device voiced, the Québécois lilt familiar and comforting, <aac><lang="fr-CA" trans="when the GPS said 'toward Bellevue'... I knew. I knew we were really out of there. Thank you.">quand le GPS a dit 'direction Bellevue'... j'ai su. J'ai su que nous étions vraiment sortis de là. Merci.</lang></aac>
 
-Chloé glanced at him, a small, tired but deeply reassuring smile touching her lips. "*Oui, Alex, mon trésor. On est sortis. Tu es en sécurité maintenant. On rentre à la maison.*" (Yes, Alex, my treasure. We're out. You are safe now. We're going home.)
+Chloé glanced at him, a small, tired but deeply reassuring smile touching her lips. "<lang="fr-CA" trans="Yes, Alex, my treasure. We're out. You are safe now. We're going home.">Oui, Alex, mon trésor. On est sortis. Tu es en sécurité maintenant. On rentre à la maison.</lang>"
 
 A comfortable silence held for a few miles, Chloé focusing on the increasingly dense traffic, Alex simply absorbing the feeling of safety. Then Chloé spoke again, her voice soft but filled with a gentle determination, still in their shared Québécois French.
 
-"*Alex, écoute-moi. Quand on arrivera à mon appartement, voici ce qu'on va faire, d'accord?*" (Alex, listen to me. When we get to my apartment, here's what we're going to do, okay?)
+"<lang="fr-CA" trans="Alex, listen to me. When we get to my apartment, here's what we're going to do, okay?">Alex, écoute-moi. Quand on arrivera à mon appartement, voici ce qu'on va faire, d'accord?</lang>"
 
 Alex turned his head slightly, looking at her, waiting.
 
-"Premièrement," Chloé continued, her tone practical but infused with care, "on va appeler tes parents. Tout de suite. Il faut qu'ils sachent que tu es en sécurité avec moi, et ce qui s'est réellement passé. Vera leur a sûrement raconté des mensonges." (Firstly, we're going to call your parents. Right away. They need to know that you are safe with me, and what really happened. Vera surely told them lies.)
+"<lang="fr-CA" trans="Firstly,">Premièrement,</lang>" Chloé continued, her tone practical but infused with care, "<lang="fr-CA" trans="we're going to call your parents. Right away. They need to know that you are safe with me, and what really happened. Vera surely told them lies.">on va appeler tes parents. Tout de suite. Il faut qu'ils sachent que tu es en sécurité avec moi, et ce qui s'est réellement passé. Vera leur a sûrement raconté des mensonges.</lang>"
 
 Alex nodded slowly, the thought of his parents, of their inevitable worry and anger at Vera, a fresh wave of emotion.
 
-"Deuxièmement," Chloé went on, her gaze briefly flicking to him, noting his pallor and the way he was still subtly trembling, "tu as désespérément besoin d'un bain. Un vrai bon bain chaud pour te laver de toute cette… cette saleté de Vera. Et il faut vérifier ta peau, s'assurer qu'il n'y a pas de plaies." (Secondly, you desperately need a bath. A real good hot bath to wash off all this… this filth from Vera. And we need to check your skin, make sure there are no sores.)
+"<lang="fr-CA" trans="Secondly,">Deuxièmement,</lang>" Chloé went on, her gaze briefly flicking to him, noting his pallor and the way he was still subtly trembling, "<lang="fr-CA" trans="you desperately need a bath. A real good hot bath to wash off all this… this filth from Vera. And we need to check your skin, make sure there are no sores.">tu as désespérément besoin d'un bain. Un vrai bon bain chaud pour te laver de toute cette… cette saleté de Vera. Et il faut vérifier ta peau, s'assurer qu'il n'y a pas de plaies.</lang>"
 
 He flinched almost imperceptibly at the mention of his skin, the memory of the developing pressure sores a fresh sting of shame and fear. He trusted Chloé implicitly to care for him, as she always had during their high school years when he needed help, but the thought of his current neglected state being seen by her was still mortifying.
 
-Chloé, sensing his discomfort, reached over and briefly squeezed his arm. "*Ne t'inquiète pas, Alex. C'est moi. Je vais prendre soin de toi. Comme toujours.*" (Don't worry, Alex. It's me. I will take care of you. Like always.)
+Chloé, sensing his discomfort, reached over and briefly squeezed his arm. "<lang="fr-CA" trans="Don't worry, Alex. It's me. I will take care of you. Like always.">Ne t'inquiète pas, Alex. C'est moi. Je vais prendre soin de toi. Comme toujours.</lang>"
 
 Her simple reassurance, spoken in the language of their deepest trust, eased some of his apprehension.
 
-"Et troisièmement," Chloé concluded, her voice softening further, "il faut que tu manges quelque chose de bon, quelque chose de chaud. Tu as l'air affamé, mon pauvre ami. Je ne sais pas quand tu as mangé pour la dernière fois un vrai repas." (And thirdly, you need to eat something good, something hot. You look starved, my poor friend. I don't know when you last ate a real meal.)
+"<lang="fr-CA" trans="And thirdly,">Et troisièmement,</lang>" Chloé concluded, her voice softening further, "<lang="fr-CA" trans="you need to eat something good, something hot. You look starved, my poor friend. I don't know when you last ate a real meal.">il faut que tu manges quelque chose de bon, quelque chose de chaud. Tu as l'air affamé, mon pauvre ami. Je ne sais pas quand tu as mangé pour la dernière fois un vrai repas.</lang>"
 
 The thought of simple, warm food, prepared by Chloé, felt like a distant dream. He *was* starving. Vera had barely bothered with proper meals on the bus or at Aunt Carol's, often just handing him a bag of chips or a stale sandwich, if anything at all.
 
-He typed on his AAC: "Oui, Chloé. Tes plans sont bons. J'ai… j'ai très faim. Et le bain… oui, s'il te plaît. Merci d'être venue pour moi. Merci de me ramener à la maison." (Yes, Chloé. Your plans are good. I… I am very hungry. And the bath… yes, please. Thank you for coming for me. Thank you for bringing me home.)
+He typed on his AAC: <aac><lang="fr-CA" trans="Yes, Chloé. Your plans are good. I… I am very hungry. And the bath… yes, please. Thank you for coming for me. Thank you for bringing me home.">Oui, Chloé. Tes plans sont bons. J'ai… j'ai très faim. Et le bain… oui, s'il te plaît. Merci d'être venue pour moi. Merci de me ramener à la maison.</lang></aac>
 
-The GPS chimed in again: "*Restez sur I-405 Nord pendant encore vingt kilomètres.*" (Stay on I-405 North for another twenty kilometers.)
+The GPS chimed in again: "<lang="fr-FR" trans="Stay on I-405 North for another twenty kilometers.">Restez sur I-405 Nord pendant encore vingt kilomètres.</lang>"
 
-Chloé smiled faintly. "*Vingt kilomètres, Alex. Bientôt, tu seras vraiment chez toi. Dans notre petit sanctuaire à Lynnwood.*" (Twenty kilometers, Alex. Soon, you will truly be home. In our little sanctuary in Lynnwood.)
+Chloé smiled faintly. "<lang="fr-CA" trans="Twenty kilometers, Alex. Soon, you will truly be home. In our little sanctuary in Lynnwood.">Vingt kilomètres, Alex. Bientôt, tu seras vraiment chez toi. Dans notre petit sanctuaire à Lynnwood.</lang>"
 
 He closed his eyes, leaning his head against the cool glass of the passenger window, the vibrations of the Horizon Avalon a soothing rhythm. The pain in his hip was still there, the exhaustion was a heavy blanket, but for the first time in what felt like an eternity, Alex felt a tiny, fragile seed of peace begin to take root in the ravaged landscape of his heart. Chloé was driving, her voice a melody of care in their safe language, her GPS confirming their northward path away from the darkness, in the only language he felt safe with at the moment. And he was beside her. That was all that mattered.
 
-The metallic, synthesized voice of the GPS cut through the quiet hum of the car, a proclamation of finality. "Dans deux virgule cinq kilomètres, prenez la sortie à droite pour l'Interstate 5 Sud en direction de Lynnwood et Seattle." (In 2.5 kilometers, take the exit on the right for Interstate 5 South toward Lynnwood and Seattle.)
+The metallic, synthesized voice of the GPS cut through the quiet hum of the car, a proclamation of finality. "<lang="fr-FR" trans="In 2.5 kilometers, take the exit on the right for Interstate 5 South toward Lynnwood and Seattle.">Dans deux virgule cinq kilomètres, prenez la sortie à droite pour l'Interstate 5 Sud en direction de Lynnwood et Seattle.</lang>"
 
 Alex’s eyes, which had been closed, fluttered open. He looked past Chloé to the large green sign looming ahead, its white letters spelling out the words the GPS had just spoken. *I-5 South. Lynnwood.* These were the signposts of his real life, the one before Vera, the one centered around his family and Chloé. Seeing them now felt like seeing a lighthouse after being lost at sea. A single tear, hot and silent, escaped the corner of his eye and traced a clean path through the grime on his cheek. He wasn't just safe *from* Kent; he was safe *in* Lynnwood. The distinction was monumental. He was home.
 
-Chloé glanced over, her eyes catching the glint of his tear in the afternoon light. Her expression softened. "On y est presque, Alex. Presque à la maison," she murmured, her Québécois a soft counterpoint to the GPS's formal French. (We're almost there, Alex. Almost home.)
+Chloé glanced over, her eyes catching the glint of his tear in the afternoon light. Her expression softened. "<lang="fr-CA" trans="We're almost there, Alex. Almost home,">On y est presque, Alex. Presque à la maison,</lang>" she murmured, her Québécois a soft counterpoint to the GPS's formal French.
 
 She expertly maneuvered the Avalon into the exit lane. The car climbed the long, sweeping ramp that arced over the steady stream of I-405 traffic below. As they merged seamlessly onto I-5 South, the change was immediate. The flow of cars felt different, more familiar. They were on the final leg.
 
-No sooner had their tires settled onto the new freeway than the GPS chimed again, its instruction clipped and efficient. "Prenez la sortie 181A à droite, 196th Street Southwest." (Take exit 181A on the right, 196th Street Southwest.)
+No sooner had their tires settled onto the new freeway than the GPS chimed again, its instruction clipped and efficient. "<lang="fr-FR" trans="Take exit 181A on the right, 196th Street Southwest.">Prenez la sortie 181A à droite, 196th Street Southwest.</lang>"
 
-"Et voilà," Chloé said, a note of triumph in her voice as she flicked on her right turn signal. "C'est notre sortie." (And there we go. That's our exit.)
+"<lang="fr-CA" trans="And there we go,">Et voilà,</lang>" Chloé said, a note of triumph in her voice as she flicked on her right turn signal. "<lang="fr-CA" trans="That's our exit.">C'est notre sortie.</lang>"
 
 The roar of the interstate fell away as they descended the off-ramp, replaced by the familiar stop-and-go of suburban traffic. They passed the Evergreen Commons Mall, its parking lots already beginning to fill with early holiday shoppers.
 
@@ -6724,11 +6792,11 @@ The engine cut out. The GPS screen went dark. The vibrations ceased.
 
 In the sudden, profound silence, the only sound was Alex’s own shaky breath. He looked from the unassuming three-story apartment building to Chloé, whose face was turned toward him, etched with concern and a fierce, unwavering loyalty.
 
-"On est arrivés, Alex," she said softly, her voice thick with emotion. She unbuckled her seatbelt. "Bienvenue chez nous." (We've arrived, Alex. Welcome to our home.)
+"<lang="fr-CA" trans="We've arrived, Alex,">On est arrivés, Alex,</lang>" she said softly, her voice thick with emotion. She unbuckled her seatbelt. "<lang="fr-CA" trans="Welcome to our home.">Bienvenue chez nous.</lang>"
 
-<aac>Chez nous.</aac> Our home. Not <aac>my</aac> home, but <aac>our</aac> home. The words wrapped around him like the warmest, safest blanket he had ever known. He slowly lifted a hand to his AAC, his fingers fumbling slightly from exhaustion and emotion. He typed a single word.
+*Chez nous.* Our home. Not *my* home, but *our* home. The words wrapped around him like the warmest, safest blanket he had ever known. He slowly lifted a hand to his AAC, his fingers fumbling slightly from exhaustion and emotion. He typed a single word.
 
-"Maison," the device spoke, the simple Québécois word filling the car, full of relief, gratitude, and the promise of a new beginning. (Home.)
+<aac><lang="fr-CA" trans="Home,">Maison,</lang></aac> the device spoke, the simple Québécois word filling the car, full of relief, gratitude, and the promise of a new beginning.
 
 The drive from Kent to Lynnwood, though filled with the snarl of increasing pre-Thanksgiving traffic on I-405 North, felt like a journey from a shadowed abyss into fragile light for eighteen-year-old Alex Miller. Beside him, Chloé Mason, also eighteen, drove her reliable Horizon Avalon with a focused calm, her presence a steady, reassuring anchor. The car’s GPS unit, set to "Français," occasionally offered directions in formal Metropolitan French, a sound that, while different from Chloé’s familiar Québécois, was still blessedly *not* the American English Vera had used to chip away at Alex’s spirit. Their own conversation in the car had been sparse, conducted entirely in the soft, comforting cadence of Québécois French – the language Alex now clung to as a shield, a safe space Vera couldn't penetrate.
 
@@ -6738,13 +6806,17 @@ As they finally pulled into the parking lot of Chloé’s small, off-campus one-
 
 ### Part 1: An Urgent Call Home & A Healing Nap and a New Plan
 
+**Date:** 2003-11-26 at 10:30 America/Los_Angeles
+
+![In a cozy lamp-lit Lynnwood apartment with raindrops on the window on Thanksgiving Eve 2003, eighteen-year-old Alex Miller sits wrapped in a warm plaid blanket in his wheelchair smiling with relief as eighteen-year-old Chloé Mason points out her Virginia transfer acceptance on her desktop monitor.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lynnwood_thanksgiving_eve_videocall.jpg)
+
 #### An Urgent Call Home
 
 Her apartment, though simple, felt like a sanctuary. The moment they were inside, with the door securely locked, Chloé’s priority was clear. Alex was visibly trembling, the residue of Vera’s control clinging to him like a shroud.
 
-"Alex," Chloé said gently, her voice full of resolve, continuing in the Québécois French that had become their lifeline. "*Mon cher, avant toute chose, il faut appeler tes parents. Et Megan. Maintenant. Ils doivent savoir que tu es en sécurité.*" (My dear, before anything else, we have to call your parents. And Megan. Right now. They need to know you're safe.)
+"Alex," Chloé said gently, her voice full of resolve, continuing in the Québécois French that had become their lifeline. "<lang="fr-CA" trans="My dear, before anything else, we have to call your parents. And Megan. Right now. They need to know you're safe.">Mon cher, avant toute chose, il faut appeler tes parents. Et Megan. Maintenant. Ils doivent savoir que tu es en sécurité.</lang>"
 
-Alex nodded, his eyes wide and haunted, immensely grateful. Chloé guided him towards her small desk where her Quantum OS computer sat. "On va faire un appel vidéo," she said. "Ils ont besoin de te voir." (We'll do a video call. They need to see you.)
+Alex nodded, his eyes wide and haunted, immensely grateful. Chloé guided him towards her small desk where her Quantum OS computer sat. "<lang="fr-CA" trans="We'll do a video call,">On va faire un appel vidéo,</lang>" she said. "<lang="fr-CA" trans="They need to see you.">Ils ont besoin de te voir.</lang>"
 
 She quickly logged into her video call application. It was still late morning in Lynnwood, making it mid-afternoon back in Virginia. She initiated a three-way call, connecting to the Millers' home and to Megan's number at VDU.
 
@@ -6752,31 +6824,31 @@ Emily Miller's kind face appeared first. "Chloé, dear! What a pleasant surprise
 
 Chloé took a deep, steadying breath. This was it. She gently guided Alex, pale and exhausted, fully into the webcam's view beside her. She responded in the warm, familiar Québécois French the Millers knew so well, knowing it was the safest language for Alex right now.
 
-"*Madame Miller, Megan, bonjour,*" Chloé began, her voice calm but serious. "*Alex est ici avec moi… à Lynnwood, en état de Washington.*" (Mrs. Miller, Megan, hello. Alex is here with me… in Lynnwood, Washington State.)
+"<lang="fr-CA" trans="Mrs. Miller, Megan, hello,">Madame Miller, Megan, bonjour,</lang>" Chloé began, her voice calm but serious. "<lang="fr-CA" trans="Alex is here with me… in Lynnwood, Washington State.">Alex est ici avec moi… à Lynnwood, en état de Washington.</lang>"
 
-The smiles on both screens froze. James Miller appeared beside Emily, his expression instantly grave. "Lynnwood? Washington?!" James repeated in stunned Québécois. "*Mais… on pensait qu'il était à Portsmouth! Avec Vera!*" (But… we thought he was in Portsmouth! With Vera!)
+The smiles on both screens froze. James Miller appeared beside Emily, his expression instantly grave. "<lang="fr-CA" trans="Lynnwood? Washington?!">Lynnwood? Washington?!</lang>" James repeated in stunned Québécois. "<lang="fr-CA" trans="But… we thought he was in Portsmouth! With Vera!">Mais… on pensait qu'il était à Portsmouth! Avec Vera!</lang>"
 
 Megan’s face was a mask of pure confusion. "Lynnwood? What's going on? I don't understand."
 
 Chloé saw Megan's bewildered expression and immediately switched gears, her mind working on two linguistic tracks at once. She first continued in French for the Millers and for Alex's comfort.
 
-"*Vera vous a menti, Monsieur Miller. Elle l'a entraîné dans un bus à travers le pays jusqu'à la maison de sa tante à Kent,*" she said quickly. (Vera lied to you, Mr. Miller. She dragged him on a bus across the country to her aunt's house in Kent.)
+"<lang="fr-CA" trans="Vera lied to you, Mr. Miller. She dragged him on a bus across the country to her aunt's house in Kent,">Vera vous a menti, Monsieur Miller. Elle l'a entraîné dans un bus à travers le pays jusqu'à la maison de sa tante à Kent,</lang>" she said quickly.
 
 Then, without missing a beat, she turned her focus slightly and switched to clear, urgent English for Megan. "Megan, Vera lied to everyone. She didn't take him to her mom's in Portsmouth. She put him on a bus and took him all the way to her Aunt Carol's house in Kent, Washington."
 
 The horror dawned on everyone's faces simultaneously.
 
-"*En autobus?!*" Emily gasped in French. "*Mais ses médicaments… ses soins… Oh, Alex!*" (By bus?! But his medications… his care… Oh, Alex!)
+"<lang="fr-CA" trans="By bus?!">En autobus?!</lang>" Emily gasped in French. "<lang="fr-CA" trans="But his medications… his care… Oh, Alex!">Mais ses médicaments… ses soins… Oh, Alex!</lang>"
 
-Chloé continued, seamlessly translating the core of her message. "*Il était sans ses médicaments, il était négligé...*" she said to the Millers, before switching back to English for Megan. "She wasn't caring for him properly. He was without his essential medications for days, and he was in a very bad, neglectful situation. He managed to call me this morning from the aunt’s landline. He was trapped and scared. So, I drove down and got him. He's here with me now in Lynnwood. He’s safe."
+Chloé continued, seamlessly translating the core of her message. "<lang="fr-CA" trans="He was without his medications, he was neglected...">Il était sans ses médicaments, il était négligé...</lang>" she said to the Millers, before switching back to English for Megan. "She wasn't caring for him properly. He was without his essential medications for days, and he was in a very bad, neglectful situation. He managed to call me this morning from the aunt’s landline. He was trapped and scared. So, I drove down and got him. He's here with me now in Lynnwood. He’s safe."
 
-The full, horrifying picture was now clear to everyone on the call. Alex, listening, typed quickly on his AAC, his voice output in the protective cloak of Québécois French. MAMAN. PAPA. MEGAN. PARDON. VERA A MENTI. KENT ÉTAIT HORRIBLE. CHLOÉ M'A SAUVÉ. JE SUIS EN SÉCURITÉ MAINTENANT. (MOM. DAD. MEGAN. SORRY. VERA LIED. KENT WAS AWFUL. CHLOÉ RESCUED ME. I AM SAFE NOW.)
+The full, horrifying picture was now clear to everyone on the call. Alex, listening, typed quickly on his AAC, his voice output in the protective cloak of Québécois French. <aac><lang="fr-CA" trans="Mom. Dad. Megan. Sorry. Vera lied. Kent was awful. Chloé rescued me. I am safe now.">Maman. Papa. Megan. Pardon. Vera a menti. Kent était horrible. Chloé m'a sauvé. Je suis en sécurité maintenant.</lang></aac>
 
-"Oh, Alex, my poor boy!" Emily sobbed. "*Cette femme… Chloé, merci.*" (That woman… Chloé, thank you.)
+"Oh, Alex, my poor boy!" Emily sobbed. "<lang="fr-CA" trans="That woman… Chloé, thank you.">Cette femme… Chloé, merci.</lang>"
 
 "Thank God you called her, Alex," Megan cut in, her voice shaking with rage. "Thank God. That offer, cuz, the one we talked about? It still stands. The second I graduate, you come to me. We get you out of there for good."
 
-James Miller then spoke, his Québécois firm, his gratitude to Chloé immense, but his anger at Vera palpable. "*Chloé, ma chère, merci du fond du cœur. Tu as sauvé notre fils. Quant à cette Vera… elle aura de nos nouvelles.*" (Chloé, my dear, thank you from the bottom of our hearts. You saved our son. As for this Vera… she will hear from us.) He looked at his son through the screen. "*Alex, mon fils, le plus important c'est que tu sois en sécurité avec Chloé. Nous avons une confiance absolue en elle. Reste là-bas avec elle.*" (Alex, my son, the most important thing is you are safe with Chloé. We have absolute trust in her. Stay there with her.)
+James Miller then spoke, his Québécois firm, his gratitude to Chloé immense, but his anger at Vera palpable. "<lang="fr-CA" trans="Chloé, my dear, thank you from the bottom of our hearts. You saved our son. As for this Vera… she will hear from us.">Chloé, ma chère, merci du fond du cœur. Tu as sauvé notre fils. Quant à cette Vera… elle aura de nos nouvelles.</lang>" He looked at his son through the screen. "<lang="fr-CA" trans="Alex, my son, the most important thing is you are safe with Chloé. We have absolute trust in her. Stay there with her.">Alex, mon fils, le plus important c'est que tu sois en sécurité avec Chloé. Nous avons une confiance absolue en elle. Reste là-bas avec elle.</lang>"
 
 The rest of the conversation continued, a multilingual flow of trust and family, discussing practicalities and reaffirming their love and support. Vera's name was mentioned only with contempt. For Alex, hearing this crucial conversation unfold, with his parents, his cousin, and Chloé all seamlessly communicating their care, was another profound step away from Vera’s isolating manipulation. He was truly back within his circle of trust.
 
@@ -6788,11 +6860,11 @@ The video call with James and Emily Miller ended, leaving a fragile sense of pea
 
 Chloé looked at her best friend, truly looked at him. The dried tear tracks on his pale cheeks, the way his travel-worn clothes seemed to hang on his eighteen-year-old frame, the subtle but unmistakable sour odor of days without proper hygiene – it all spoke of Vera’s cruelty. Her anger simmered, but she pushed it down, focusing entirely on Alex’s immediate needs.
 
-"Okay, Alex," she said, her voice imbued with a gentle firmness that brooked no argument. She switched fully to the soft, familiar cadence of Québécois French. "*Mon ami, première chose. Avant la nourriture, avant plus de repos, avant toute autre chose, il faut te nettoyer. Vraiment bien nettoyer. Ce monstre ne t'a pas seulement fait du mal au cœur; elle a négligé ton corps, et ça, on va le réparer tout de suite.*" (My friend, first thing. Before food, before more rest, before anything else, we need to get you clean. Really properly clean. That monster didn't just hurt your heart; she neglected your body, and that, we are fixing right now.)
+"Okay, Alex," she said, her voice imbued with a gentle firmness that brooked no argument. She switched fully to the soft, familiar cadence of Québécois French. "<lang="fr-CA" trans="My friend, first thing. Before food, before more rest, before anything else, we need to get you clean. Really properly clean. That monster didn't just hurt your heart; she neglected your body, and that, we are fixing right now.">Mon ami, première chose. Avant la nourriture, avant plus de repos, avant toute autre chose, il faut te nettoyer. Vraiment bien nettoyer. Ce monstre ne t'a pas seulement fait du mal au cœur; elle a négligé ton corps, et ça, on va le réparer tout de suite.</lang>"
 
-Alex looked at her, a mixture of exhaustion and profound gratitude in his eyes. He reached for his AAC, which Chloé had carefully placed on her small kitchen table, and typed his reply in the same comforting dialect: UN BAIN? MAINTENANT? S'IL TE PLAÎT, CHLOÉ? JE ME SENS… TERRIBLE. (A bath? Now? Please, Chloé? I feel… awful.)
+Alex looked at her, a mixture of exhaustion and profound gratitude in his eyes. He reached for his AAC, which Chloé had carefully placed on her small kitchen table, and typed his reply in the same comforting dialect: <aac><lang="fr-CA" trans="A bath? Now? Please, Chloé? I feel… awful.">Un bain? Maintenant? S'il te plaît, Chloé? Je me sens… terrible.</lang></aac>
 
-"*Oui, un bain maintenant,*" Chloé confirmed, her Québécois warm and reassuring. "*Et pas juste une petite débarbouillette. Ça demande le grand nettoyage.*" (Yes, a bath now. And not just a quick wash. This calls for the serious cleaning.)
+"<lang="fr-CA" trans="Yes, a bath now,">Oui, un bain maintenant,</lang>" Chloé confirmed, her Québécois warm and reassuring. "<lang="fr-CA" trans="And not just a quick wash. This calls for the serious cleaning.">Et pas juste une petite débarbouillette. Ça demande le grand nettoyage.</lang>"
 
 The challenge, however, was her apartment bathroom. It was tiny, standard-issue, and decidedly not wheelchair friendly. With Alex leaning heavily on her, and using every ounce of her strength, she carefully helped him pivot and lower himself onto the tub's edge, then swing his legs over and slide down into the tub itself. It was awkward, physically demanding. Alex was clearly in pain from his pressure sores, but he bore it, his trust in Chloé absolute.
 
@@ -6804,11 +6876,11 @@ When it was done, getting him out was another careful effort. Chloé wrapped him
 
 Wrapped in Chloé Mason’s softest, oversized NPU t-shirt and her largest, most comfortable pajama pants, Alex Miller sat in his wheelchair in the small, combined living and dining area of Chloé’s one-bedroom off-campus apartment in Lynnwood. The lingering scent of her gentle shampoo from his recent bath was a comforting contrast to the grime he’d endured for days. The raw, angry marks of the Stage I pressure sores on his hips and lower back were a dull, throbbing reminder of Vera’s neglect, but the immediate, gnawing ache of hunger was beginning to assert itself with surprising force.
 
-As Chloé ended the video call with his parents, a gentle but determined look settled on her face. "*Bon, Alex,*" she said, her voice soft but practical as she turned from her computer, continuing in their shared, safe Québécois French. "*Tu dois mourir de faim, mon pauvre. Qu'est-ce qui te ferait plaisir?*" (Okay, Alex. You must be starving, my poor thing. What sounds good to you?)
+As Chloé ended the video call with his parents, a gentle but determined look settled on her face. "<lang="fr-CA" trans="Okay, Alex,">Bon, Alex,</lang>" she said, her voice soft but practical as she turned from her computer, continuing in their shared, safe Québécois French. "<lang="fr-CA" trans="You must be starving, my poor thing. What sounds good to you?">Tu dois mourir de faim, mon pauvre. Qu'est-ce qui te ferait plaisir?</lang>"
 
-Alex looked at her, a wave of gratitude so profound it almost brought fresh tears to his eyes. He reached for his AAC device, its screen still a bit dim from the low battery but functional enough for now. His fingers, still a little shaky, carefully typed in Québécois French: DES ŒUFS BROUILLÉS? ET DES TOASTS? C'EST FACILE À MANGER. (Scrambled eggs? And toast? It's easy to eat.)
+Alex looked at her, a wave of gratitude so profound it almost brought fresh tears to his eyes. He reached for his AAC device, its screen still a bit dim from the low battery but functional enough for now. His fingers, still a little shaky, carefully typed in Québécois French: <aac><lang="fr-CA" trans="Scrambled eggs? And toast? It's easy to eat.">Des œufs brouillés? Et des toasts? C'est facile à manger.</lang></aac>
 
-Chloé’s face lit up with a warm smile. "*Des œufs brouillés et des toasts? Parfait! Ça arrive tout de suite!*" (Scrambled eggs and toast? Perfect! Coming right up!)
+Chloé’s face lit up with a warm smile. "<lang="fr-CA" trans="Scrambled eggs and toast? Perfect! Coming right up!">Des œufs brouillés et des toasts? Parfait! Ça arrive tout de suite!</lang>"
 
 She went into her small kitchen and rummaged through her meager, student-sized pantry. She wasn't a doctor. She had no idea about the complexities of refeeding a malnourished person. She just knew that her best friend was starving, and that eggs and toast sounded simple, gentle, and nourishing. It was a choice born from pure, loving intuition and the simple luck of what she had on hand.
 
@@ -6816,9 +6888,9 @@ The apartment soon filled with the comforting, mundane sounds and smells of brea
 
 Alex looked down at the plate. It wasn't fancy. It was simple, honest food. But in that moment, it looked like the most exquisite meal he had ever seen. He ate slowly at first, then with more eagerness as his body registered the nourishment it had been craving. When he was finished, having cleaned his plate, a profound sense of warmth and contentment spread through him, deeper than just the food. It was the feeling of being cared for, of being safe.
 
-He reached for his AAC again, typing a heartfelt message in Québécois French: CHLOÉ. MERCI. LES MEILLEURS ŒUFS BROUILLÉS DU MONDE. JE ME SENS… TELLEMENT MIEUX. (Chloé. Thank you. Best scrambled eggs in the world. I feel… so much better.)
+He reached for his AAC again, typing a heartfelt message in Québécois French: <aac><lang="fr-CA" trans="Chloé. Thank you. Best scrambled eggs in the world. I feel… so much better.">Chloé. Merci. Les meilleurs œufs brouillés du monde. Je me sens… tellement mieux.</lang></aac>
 
-Chloé’s smile widened. "*N'importe quand, Alex. N'importe quand. Concentre-toi seulement sur te reposer et reprendre des forces.*" (Anytime, Alex. Anytime at all. Just focus on resting and getting your strength back.) She then added with a twinkle in her eye, "*Mais d'abord, je pense qu'une sérieuse sieste s'impose pour nous deux. Sauver et être sauvé, c'est épuisant!*" (But first, I think a serious nap is in order for both of us. Rescuing and being rescued is exhausting work!)
+Chloé’s smile widened. "<lang="fr-CA" trans="Anytime, Alex. Anytime at all. Just focus on resting and getting your strength back.">N'importe quand, Alex. N'importe quand. Concentre-toi seulement sur te reposer et reprendre des forces.</lang>" She then added with a twinkle in her eye, "<lang="fr-CA" trans="But first, I think a serious nap is in order for both of us. Rescuing and being rescued is exhausting work!">Mais d'abord, je pense qu'une sérieuse sieste s'impose pour nous deux. Sauver et être sauvé, c'est épuisant!</lang>"
 
 Alex couldn't have agreed more. Food, safety, and the promise of peaceful, uninterrupted rest in Chloé's shared king-sized bed – it was more than he could have hoped for just that morning. He was finally, truly, beginning to heal.
 
@@ -6828,13 +6900,13 @@ Alex couldn't have agreed more. Food, safety, and the promise of peaceful, unint
 
 After the simple but deeply nourishing meal, a profound weariness settled over Alex. The adrenaline that had fueled his desperate call from Kent had finally given way to the bone-deep exhaustion of days of stress, fear, and physical neglect. His eyelids felt impossibly heavy.
 
-Chloé, ever attuned to him, noticed his drooping posture. "*Alex, mon ami,*" she said gently in Québécois French, "*tu as l'air sur le point de t'endormir sur ta chaise. Que dirais-tu de cette sieste dont on a parlé?*" (Alex, my friend, you look like you're about to fall asleep in your chair. How about that nap we talked about?)
+Chloé, ever attuned to him, noticed his drooping posture. "<lang="fr-CA" trans="Alex, my friend,">Alex, mon ami,</lang>" she said gently in Québécois French, "<lang="fr-CA" trans="you look like you're about to fall asleep in your chair. How about that nap we talked about?">tu as l'air sur le point de t'endormir sur ta chaise. Que dirais-tu de cette sieste dont on a parlé?</lang>"
 
 Alex managed a small, grateful nod. The thought of real sleep, in a safe place, beside Chloé, felt like the most profound luxury.
 
 With the same gentle efficiency she’d shown during his bath, Chloé helped Alex prepare for rest. She ensured he was comfortable in her softest pajamas, checked the antiseptic cream on his healing pressure sores, and then, without a word needed, pulled back the covers on her king-sized bed. This was a return to normalcy for them, to the platonic comfort and security they had shared countless nights throughout high school. Alex transferred from his chair, and Chloé slid in beside him, her presence an immediate balm to his frayed spirit.
 
-As they settled in, Chloé glanced at her bedside clock. It was just past noon in Lynnwood. A sudden realization dawned, and a small, relieved laugh escaped her. "*C'est vrai! C'est la veille de Thanksgiving! La bibliothèque a fermé à midi pour le congé. J'avais complètement oublié avec tout ce qui s'est passé.*" (That's right! It's the day before Thanksgiving! The library closed at noon for the holiday break. I completely forgot with everything that's happened.) The universe, it seemed, was telling them they both desperately needed this rest. Within minutes, both eighteen-year-olds were deeply, blessedly asleep.
+As they settled in, Chloé glanced at her bedside clock. It was just past noon in Lynnwood. A sudden realization dawned, and a small, relieved laugh escaped her. "<lang="fr-CA" trans="That's right! It's the day before Thanksgiving! The library closed at noon for the holiday break. I completely forgot with everything that's happened.">C'est vrai! C'est la veille de Thanksgiving! La bibliothèque a fermé à midi pour le congé. J'avais complètement oublié avec tout ce qui s'est passé.</lang>" The universe, it seemed, was telling them they both desperately needed this rest. Within minutes, both eighteen-year-olds were deeply, blessedly asleep.
 
 Several hours later, as the late afternoon sun began to cast long shadows into Chloé’s Lynnwood apartment, they stirred. The nap had been deep, restorative, a true healing balm for Alex’s exhausted body and mind. He woke feeling groggy, but the sharp edges of his earlier terror had softened, replaced by a quiet sense of security. Chloé was still beside him, her hair fanned out on the pillow, her face peaceful in sleep.
 
@@ -6842,27 +6914,27 @@ After waking, Chloé knew it was time for the important follow-up conversation w
 
 The second video call to James and Emily Miller and Thomas and Sophie Mason in Virginia was calmer than the first, though still charged with emotion. All four parents looked tired but resolute, their faces a united front of love and concern. The entire conversation took place in their now-shared language of support, Québécois French, a deliberate choice to keep Alex in a space of linguistic safety.
 
-"*Comment va-t-il, Chloé?*" Emily asked immediately. (How is he, Chloé?)
+"<lang="fr-CA" trans="How is he, Chloé?">Comment va-t-il, Chloé?</lang>" Emily asked immediately.
 
-"*Il va mieux,*" Chloé said, her voice soft but steady. "*Il a mangé, et nous avons tous les deux fait une longue sieste. Il est épuisé, mais il est en sécurité.*" (He's better. He ate, and we both just had a long nap. He's exhausted, but he's safe.)
+"<lang="fr-CA" trans="He's better,">Il va mieux,</lang>" Chloé said, her voice soft but steady. "<lang="fr-CA" trans="He ate, and we both just had a long nap. He's exhausted, but he's safe.">Il a mangé, et nous avons tous les deux fait une longue sieste. Il est épuisé, mais il est en sécurité.</lang>"
 
-James Miller’s face was grim. "Nous avons discuté, les enfants. Et après ce que tu as vécu, Alex... nous pensons qu'il est préférable que vous rentriez tous les deux à la maison. Le plus tôt possible. Tu dois être ici, où nous pouvons t'aider, dans ta propre maison familière sur Lisa Court." (We've been talking, kids. And after what you've been through, Alex... we think it's for the best that you both come home. As soon as possible. You need to be here, where we can help, in your own familiar home on Lisa Court.)
+James Miller’s face was grim. "<lang="fr-CA" trans="We've been talking, kids. And after what you've been through, Alex... we think it's for the best that you both come home. As soon as possible. You need to be here, where we can help, in your own familiar home on Lisa Court.">Nous avons discuté, les enfants. Et après ce que tu as vécu, Alex... nous pensons qu'il est préférable que vous rentriez tous les deux à la maison. Le plus tôt possible. Tu dois être ici, où nous pouvons t'aider, dans ta propre maison familière sur Lisa Court.</lang>"
 
 Alex, listening, felt a wave of profound relief. He didn't want to be in Lynnwood. He wanted to be home.
 
-"*C'est... en fait ce dont je voulais vous parler,*" Chloé said, taking a deep breath. She looked at Alex, a small, hopeful smile on her face. "*J'ai quelque chose à vous montrer.*" (That's... actually what I wanted to talk to you all about. I have something to show you.)
+"<lang="fr-CA" trans="That's... actually what I wanted to talk to you all about,">C'est... en fait ce dont je voulais vous parler,</lang>" Chloé said, taking a deep breath. She looked at Alex, a small, hopeful smile on her face. "<lang="fr-CA" trans="I have something to show you.">J'ai quelque chose à vous montrer.</lang>"
 
 She shared her screen. A moment later, a familiar webpage appeared: the official registration portal for the Community College of Hampton Roads. And on the screen was her official class schedule for the Spring 2004 semester.
 
-A stunned silence came from the other end of the call. "*Chloé... qu'est-ce que c'est?*" Thomas Mason finally asked, his voice full of a dawning understanding. (Chloé... what is this?)
+A stunned silence came from the other end of the call. "<lang="fr-CA" trans="Chloé... what is this?">Chloé... qu'est-ce que c'est?</lang>" Thomas Mason finally asked, his voice full of a dawning understanding.
 
-"C'est mon nouveau plan," she said, her voice full of a quiet, fierce conviction. "Je l'ai fait il y a quelques semaines, avant... avant que tout cela n'arrive. Mon école de rêve n'est pas un lieu, Alex. C'est toi. Je rentrais déjà à la maison." She pointed to the screen. "J'ai déjà été acceptée. Je me suis déjà inscrite. J'allais te le dire, Alex, comme surprise pour Noël. Le plan a toujours été de rentrer à la maison." (It's my new plan. I made it a few weeks ago, before... before any of this happened. My dream school isn't a place, Alex. It's you. I was already coming home. I've already been accepted. I've already registered. I was going to tell you, Alex, as a surprise for Christmas. The plan was always to come home.)
+"<lang="fr-CA" trans="It's my new plan,">C'est mon nouveau plan,</lang>" she said, her voice full of a quiet, fierce conviction. "<lang="fr-CA" trans="I made it a few weeks ago, before... before any of this happened. My dream school isn't a place, Alex. It's you. I was already coming home.">Je l'ai fait il y a quelques semaines, avant... avant que tout cela n'arrive. Mon école de rêve n'est pas un lieu, Alex. C'est toi. Je rentrais déjà à la maison.</lang>" She pointed to the screen. "<lang="fr-CA" trans="I've already been accepted. I've already registered. I was going to tell you, Alex, as a surprise for Christmas. The plan was always to come home.">J'ai déjà été acceptée. Je me suis déjà inscrite. J'allais te le dire, Alex, comme surprise pour Noël. Le plan a toujours été de rentrer à la maison.</lang>"
 
 Alex stared at the screen, at the tangible, undeniable proof of her love, of her unwavering commitment to him. The tears that came to his eyes now were not of fear, but of a profound, overwhelming gratitude.
 
 On the screen, the four parents looked at each other, a wave of shared, tearful relief passing between them. Their fierce, wonderful, practical Chloé had already been one step ahead of them.
 
-"Eh bien," James said, his voice thick with emotion. "Ça règle la question." He looked at his son, his expression full of love. "Le plus important en ce moment, c'est que tu guérisses, Alex. Et le meilleur endroit pour ça, c'est à la maison, avec ta famille. Toute ta famille." (Well. That settles it then. The most important thing right now is for you to heal, Alex. And the best place for that is at home, with your family. All of your family.)
+"<lang="fr-CA" trans="Well,">Eh bien,</lang>" James said, his voice thick with emotion. "<lang="fr-CA" trans="That settles it then.">Ça règle la question.</lang>" He looked at his son, his expression full of love. "<lang="fr-CA" trans="The most important thing right now is for you to heal, Alex. And the best place for that is at home, with your family. All of your family.">Le plus important en ce moment, c'est que tu guérisses, Alex. Et le meilleur endroit pour ça, c'est à la maison, avec ta famille. Toute ta famille.</lang>"
 
 They came to a quick, unanimous decision. The new plan was a compromise. Chloé would finish her current Fall Quarter at NPU as planned, as her classes and grades were in good standing. The immediate focus was on Alex. The parents would work with his CCHR professors to salvage what they could of his disastrous first semester, leveraging the professors' understanding of the "extraordinary circumstances" to allow him to submit work remotely. And then, for Christmas, the parents would fly to Seattle, help the two of them pack up Chloé's apartment, and they would all fly back to Virginia together.
 
@@ -6870,15 +6942,17 @@ For the Spring 2004 semester, Alex and Chloé would both be enrolled at the CCHR
 
 ### Part 2: A Quiet Thanksgiving
 
+**Date:** 2003-11-27 at 07:30 America/Los_Angeles
+
 The first pale light of Thanksgiving morning 2003 filtered through the blinds of Chloé Mason’s small one-bedroom Lynnwood apartment. Alex Miller stirred beside her in the king-sized bed, surfacing slowly from a deep, exhausted sleep.
 
 Chloé woke a few moments after him, her first thought, as always, Alex’s well-being. She saw him blinking, orienting himself, the haunted look in his eighteen-year-old eyes slightly softened by rest, but still present.
 
-"*Bonjour, Alex, mon ami,*" she whispered in their now-default Québécois French. "*Bien dormi, un peu?*" (Good morning, Alex, my friend. Did you sleep well, a little?)
+"<lang="fr-CA" trans="Good morning, Alex, my friend,">Bonjour, Alex, mon ami,</lang>" she whispered in their now-default Québécois French. "<lang="fr-CA" trans="Did you sleep well, a little?">Bien dormi, un peu?</lang>"
 
-Alex turned his head on the pillow, offering her a small, fragile smile. He reached for his AAC device, which Chloé had carefully placed on the nightstand. OUI, CHLOÉ. MIEUX. MERCI D'ÊTRE LÀ. (Yes, Chloé. Better. Thank you for being here.)
+Alex turned his head on the pillow, offering her a small, fragile smile. He reached for his AAC device, which Chloé had carefully placed on the nightstand. <aac><lang="fr-CA" trans="Yes, Chloé. Better. Thank you for being here.">Oui, Chloé. Mieux. Merci d'être là.</lang></aac>
 
-"*Toujours, Alex,*" she replied, her hand finding his for a reassuring squeeze. (Always, Alex.)
+"<lang="fr-CA" trans="Always, Alex,">Toujours, Alex,</lang>" she replied, her hand finding his for a reassuring squeeze.
 
 While Alex rested, Chloé spent the morning not on her own coursework, but in a frantic, desperate research session on her MagnaByte laptop. She knew he was malnourished. She knew that reintroducing food had to be done carefully, but she didn't know why or how. She sat at her small desk, her laptop connected wirelessly to her MagnaByte AeroLink Base Station, a small, UFO-shaped device that provided her apartment with a fast broadband internet connection. She typed search terms like "refeeding after starvation" and "malnutrition recovery diet" into the search engine, her heart sinking as she read about the complex and dangerous medical realities of refeeding syndrome.
 
@@ -6886,23 +6960,25 @@ She wasn't a doctor. She was a terrified eighteen-year-old trying to save her be
 
 Later that afternoon, the apartment filled with a new, comforting aroma. She sat beside Alex at her small table.
 
-"*Bon, Alex,*" she said gently. "*Il faut manger quelque chose de plus substantiel aujourd'hui.*" (Okay, Alex. You need to eat something more substantial today.)
+"<lang="fr-CA" trans="Okay, Alex,">Bon, Alex,</lang>" she said gently. "<lang="fr-CA" trans="You need to eat something more substantial today.">Il faut manger quelque chose de plus substantiel aujourd'hui.</lang>"
 
 He looked at her, his trust absolute. In front of him, she placed a small bowl of simple, boiled white rice and another bowl of clear, warm chicken broth she had made from a bouillon cube. It was bland, simple, and, based on her frantic research, one of the safest things she could possibly give him.
 
-"It's not much," she said, her voice full of a quiet apology for the meager Thanksgiving feast. "*Mais d'après ce que j'ai lu, c'est ce qu'il y a de plus sûr pour toi en ce moment. Il faut y aller doucement.*" (But from what I've read, this is the safest thing for you right now. We have to go slow.)
+"It's not much," she said, her voice full of a quiet apology for the meager Thanksgiving feast. "<lang="fr-CA" trans="But from what I've read, this is the safest thing for you right now. We have to go slow.">Mais d'après ce que j'ai lu, c'est ce qu'il y a de plus sûr pour toi en ce moment. Il faut y aller doucement.</lang>"
 
 Alex looked at her, at her tired, worried face, at the simple, carefully prepared meal. He understood, with a profound clarity, the immense effort and love that had gone into this simple bowl of rice.
 
-He reached for his AAC, his fingers moving with a new strength. CHLOÉ, ÇA SEMBLE… PARFAIT. C'EST LE MEILLEUR THANKSGIVING QUE JE POUVAIS ESPÉRER. MERCI. (Chloé, that sounds… perfect. That's the best Thanksgiving I could hope for. Thank you.)
+He reached for his AAC, his fingers moving with a new strength. <aac><lang="fr-CA" trans="Chloé, that sounds… perfect. That's the best Thanksgiving I could hope for. Thank you.">Chloé, ça semble… parfait. C'est le meilleur Thanksgiving que je pouvais espérer. Merci.</lang></aac>
 
-A warm, genuine smile lit Chloé’s face. "Alors, c'est un plan, mon ami! Un Thanksgiving simple, rempli de bonne nourriture de base, peut-être un marathon de films quétaines, et absolument aucun drame. Juste nous." (Then, it's a plan, my friend! A simple Thanksgiving, filled with good, basic food, maybe a cheesy movie marathon, and absolutely no drama. Just us.)
+A warm, genuine smile lit Chloé’s face. "<lang="fr-CA" trans="Then, it's a plan, my friend! A simple Thanksgiving, filled with good, basic food, maybe a cheesy movie marathon, and absolutely no drama. Just us.">Alors, c'est un plan, mon ami! Un Thanksgiving simple, rempli de bonne nourriture de base, peut-être un marathon de films quétaines, et absolument aucun drame. Juste nous.</lang>"
 
 Alex nodded, a sense of peace settling over him. After the darkness with Vera, Chloé's simple, loving offer of rice and safety, spoken in their shared language of trust, felt like the most profound blessing in the world.
 
 ## Reestablishing Alex’s Agency
 
 ### Part 1: A Quiet Conversation & The Weight of Certainty
+
+**Date:** 2003-11-29 at 10:00 America/Los_Angeles
 
 #### A Quiet Conversation
 
@@ -6912,25 +6988,25 @@ A lull had settled. Alex looked over at Chloé, who was curled up on the sofa wi
 
 He reached for his Quantum Communicator XT AAC device, his fingers moving with a newfound resolve.
 
-"Chloé?" his synthesized Québécois French voice was soft.
+<aac><lang="fr-CA" trans="Chloé?">Chloé?</lang></aac> his synthesized Québécois French voice was soft.
 
-She looked up from her book, her expression immediately warm and attentive. "Oui, Alex?"
+She looked up from her book, her expression immediately warm and attentive. "<lang="fr-CA" trans="Yes, Alex?">Oui, Alex?</lang>"
 
-He hesitated for a moment, gathering his courage. The subject was difficult, born from a place of fear and violation, but with Chloé, he felt safe enough to voice it. "Ce qui s'est passé à Kent avec Vera…" Alex began, his gaze vulnerable, "…le fait qu'elle m'ait forcé… je pense… je pense que je devrais faire des tests, Chloé. Pour les ITS. Juste pour être sûr. Pour ma santé." *(Translation: What happened in Kent with Vera… the fact that she forced me… I think… I think I should get tested, Chloé. For STIs. Just to be sure. For my health.)*
+He hesitated for a moment, gathering his courage. The subject was difficult, born from a place of fear and violation, but with Chloé, he felt safe enough to voice it. <aac><lang="fr-CA" trans="What happened in Kent with Vera…">Ce qui s'est passé à Kent avec Vera…</lang></aac> Alex began, his gaze vulnerable, <aac><lang="fr-CA" trans="…the fact that she forced me… I think… I think I should get tested, Chloé. For STIs. Just to be sure. For my health.">…le fait qu'elle m'ait forcé… je pense… je pense que je devrais faire des tests, Chloé. Pour les ITS. Juste pour être sûr. Pour ma santé.</lang></aac>
 
 Chloé’s heart ached at the quiet bravery in his words. She closed her textbook, moving from the sofa to sit on the floor beside his wheelchair, taking his hand. Her voice, when she spoke, was incredibly gentle, still in their shared French.
 
-"Alex, mon cher ami," she began, her thumb stroking the back of his hand. "C'est une décision très courageuse et très responsable. Tu as absolument raison. C'est important de vérifier, pour ta tranquillité d'esprit et pour ta santé. Je suis tellement désolée que tu doives même penser à ça à cause d'elle." *(Translation: Alex, my dear friend. That is a very brave and very responsible decision. You are absolutely right. It's important to check, for your peace of mind and for your health. I am so sorry you even have to think about this because of her.)*
+"<lang="fr-CA" trans="Alex, my dear friend,">Alex, mon cher ami,</lang>" she began, her thumb stroking the back of his hand. "<lang="fr-CA" trans="That is a very brave and very responsible decision. You are absolutely right. It's important to check, for your peace of mind and for your health. I am so sorry you even have to think about this because of her.">C'est une décision très courageuse et très responsable. Tu as absolument raison. C'est important de vérifier, pour ta tranquillité d'esprit et pour ta santé. Je suis tellement désolée que tu doives même penser à ça à cause d'elle.</lang>"
 
-She squeezed his hand gently. "Bien sûr que nous allons le faire. Je chercherai une clinique ici à Lynnwood, ou peut-être près de NPU à Seattle si c'est plus facile, qui est accessible et très discrète. J'irai avec toi, à chaque étape du chemin. Tu n'es pas seul dans tout ça." *(Translation: Of course, we will do it. I’ll find a clinic here in Lynnwood, or maybe near NPU in Seattle if that’s easier, that’s accessible and very discreet. I’ll go with you, every step of the way. You are not alone in this.)*
+She squeezed his hand gently. "<lang="fr-CA" trans="Of course, we will do it. I'll find a clinic here in Lynnwood, or maybe near NPU in Seattle if that's easier, that's accessible and very discreet. I'll go with you, every step of the way. You are not alone in this.">Bien sûr que nous allons le faire. Je chercherai une clinique ici à Lynnwood, ou peut-être près de NPU à Seattle si c'est plus facile, qui est accessible et très discrète. J'irai avec toi, à chaque étape du chemin. Tu n'es pas seul dans tout ça.</lang>"
 
 Alex nodded slowly, absorbing her unwavering support. As Chloé spoke, another thought, an extension of this sudden focus on his sexual health, began to form. He looked at her, his expression pensive. He knew about her infertility; it was a fact they had both understood when they had shared their own first, gentle intimate experiences that past summer before Vera, a context of trust and shared knowledge.
 
-"Chloé," his device voiced again. "Pendant que... pendant que je fais ces tests... pour les ITS... je me demandais..." He paused. "Tu sais pour toi, pour ta fertilité. Et après tout ça avec Vera... je pense que j'aimerais savoir pour moi aussi. Juste... pour savoir. Pour avoir une image complète de ma propre santé. Serait-ce possible de vérifier ça aussi? Ma fertilité?" <aac>(Translation: Chloé... While... while I'm doing these tests... for the STIs... I was wondering... You know about yourself, about your fertility. And after all this with Vera... I think I'd like to know about myself too. Just... to know. To have a complete picture of my own health. Would it be possible to check that too? My fertility?)</aac>
+<aac><lang="fr-CA" trans="Chloé,">Chloé,</lang></aac> his device voiced again. <aac><lang="fr-CA" trans="While... while I'm doing these tests... for the STIs... I was wondering...">Pendant que... pendant que je fais ces tests... pour les ITS... je me demandais...</lang></aac> He paused. <aac><lang="fr-CA" trans="You know about yourself, about your fertility. And after all this with Vera... I think I'd like to know about myself too. Just... to know. To have a complete picture of my own health. Would it be possible to check that too? My fertility?">Tu sais pour toi, pour ta fertilité. Et après tout ça avec Vera... je pense que j'aimerais savoir pour moi aussi. Juste... pour savoir. Pour avoir une image complète de ma propre santé. Serait-ce possible de vérifier ça aussi? Ma fertilité?</lang></aac>
 
 Chloé’s eyes softened with immediate understanding. She recognized Alex’s thoughtful nature, his need for comprehensive knowledge, especially now. After such a profound violation, wanting a full understanding of his own physical self was a way of reclaiming agency.
 
-"Oui, Alex, mon cher," Chloé replied gently, her hand still holding his. "Oui, bien sûr, c'est possible. C'est une très bonne idée, en fait. C'est important de connaître son propre corps, surtout après ce que tu as vécu. Quand je chercherai la clinique, je demanderai aussi s'ils peuvent faire un test de fertilité, ou nous orienter vers quelqu'un qui peut le faire en même temps. On affrontera ça ensemble, comme tout le reste. Pour que tu aies toutes les informations dont tu as besoin." *(Translation: Yes, Alex, my dear. Yes, of course, it's possible. It's a very good idea, actually. It's important to know one's own body, especially after what you've been through. When I look for the clinic, I'll also ask if they can do a fertility test, or refer us to someone who can do it at the same time. We'll face this together, like everything else. So you have all the information you need.)*
+"<lang="fr-CA" trans="Yes, Alex, my dear,">Oui, Alex, mon cher,</lang>" Chloé replied gently, her hand still holding his. "<lang="fr-CA" trans="Yes, of course, it's possible. It's a very good idea, actually. It's important to know one's own body, especially after what you've been through. When I look for the clinic, I'll also ask if they can do a fertility test, or refer us to someone who can do it at the same time. We'll face this together, like everything else. So you have all the information you need.">Oui, bien sûr, c'est possible. C'est une très bonne idée, en fait. C'est important de connaître son propre corps, surtout après ce que tu as vécu. Quand je chercherai la clinique, je demanderai aussi s'ils peuvent faire un test de fertilité, ou nous orienter vers quelqu'un qui peut le faire en même temps. On affrontera ça ensemble, comme tout le reste. Pour que tu aies toutes les informations dont tu as besoin.</lang>"
 
 Alex gave her a small, grateful smile. The path ahead felt a little less daunting knowing Chloé would be there, advocating for him, supporting him, and that he would soon have a fuller understanding of himself.
 
@@ -6942,11 +7018,11 @@ True to her word, Chloé had found a clinic in Seattle’s University District, 
 
 Upon arriving, they were met with a calm, professional atmosphere. Chloé, speaking in gentle English, explained their need for French-language support and that Alex required both STI screenings and a consultation regarding fertility testing. The receptionist was immediately understanding.
 
-Within minutes, a nurse named Sylvie, her smile warm and her Metropolitan French surprisingly fluent, greeted them. "Bonjour Monsieur Miller, Madame Miller," she said, using Chloé's married name naturally. "Bienvenue. Comment puis-je vous aider aujourd'hui?" *(Translation: Hello Mr. Miller, Mrs. Miller. Welcome. How can I help you today?)*
+Within minutes, a nurse named Sylvie, her smile warm and her Metropolitan French surprisingly fluent, greeted them. "<lang="fr-FR" trans="Hello Mr. Miller, Mrs. Miller,">Bonjour Monsieur Miller, Madame Miller,</lang>" she said, using Chloé's married name naturally. "<lang="fr-FR" trans="Welcome. How can I help you today?">Bienvenue. Comment puis-je vous aider aujourd'hui?</lang>"
 
 Chloé briefly explained in French that Alex needed routine health screenings following a difficult situation and was also interested in understanding his fertility status. Nurse Sylvie listened with visible empathy, her gaze kind and direct when she addressed Alex, always allowing him time to formulate his responses via his AAC, which was set to its Québécois French output.
 
-Nurse Sylvie detailed the STI testing process clearly and respectfully. Then, she addressed the fertility testing. "Concernant la fertilité, Monsieur Miller," she explained, "nous pouvons faire un premier dépistage aujourd'hui avec votre échantillon. Cela nous donnera une indication initiale. Pour une évaluation absolument concluante, des tests plus approfondis avec un spécialiste seraient nécessaires par la suite, mais nous pouvons commencer le processus." *(Translation: Regarding fertility, Mr. Miller, we can do an initial screening today with your sample. This will give us an initial indication. For an absolutely conclusive evaluation, more in-depth tests with a specialist would be necessary afterwards, but we can begin the process.)*
+Nurse Sylvie detailed the STI testing process clearly and respectfully. Then, she addressed the fertility testing. "<lang="fr-FR" trans="Regarding fertility, Mr. Miller,">Concernant la fertilité, Monsieur Miller,</lang>" she explained, "<lang="fr-FR" trans="we can do an initial screening today with your sample. This will give us an initial indication. For an absolutely conclusive evaluation, more in-depth tests with a specialist would be necessary afterwards, but we can begin the process.">nous pouvons faire un premier dépistage aujourd'hui avec votre échantillon. Cela nous donnera une indication initiale. Pour une évaluation absolument concluante, des tests plus approfondis avec un spécialiste seraient nécessaires par la suite, mais nous pouvons commencer le processus.</lang>"
 
 Alex typed his questions, and Nurse Sylvie answered with patience and sensitivity. The fact that he could understand everything directly, in a language that felt safe, with Chloé by his side translating any nuanced medical terms if needed, significantly eased his anxiety. The actual sample collections for both sets of tests were handled with utmost professionalism and regard for his dignity.
 
@@ -6954,17 +7030,17 @@ The wait for the results over the next few days was subtly tense. Alex tried to 
 
 When the clinic called Chloé with the initial results, she took the call privately first, her heart pounding. Then, with a deep, slow breath of profound relief regarding one part, and gentle preparedness for the other, she went to Alex, who was waiting anxiously in the living room.
 
-"Alex," she said, kneeling beside his chair, her voice soft, her eyes shining. She spoke in French. "Les résultats des tests ITS sont arrivés. Tout est clair, mon cher. Tu es en parfaite santé. Pas d'infections." *(Translation: Alex. The STI test results are back. Everything is clear, my dear. You are in perfect health. No infections.)*
+"Alex," she said, kneeling beside his chair, her voice soft, her eyes shining. She spoke in French. "<lang="fr-CA" trans="The STI test results are back. Everything is clear, my dear. You are in perfect health. No infections.">Les résultats des tests ITS sont arrivés. Tout est clair, mon cher. Tu es en parfaite santé. Pas d'infections.</lang>"
 
 An immense, unspoken weight lifted from both of them. Alex closed his eyes for a moment, a shudder passing through him. Vera’s physical violation, as horrific as it had been, had not left *that* particular lasting scar. He reached for Chloé’s hand, his grip tight.
 
-Chloé took another gentle breath, her expression turning incredibly tender. "Et pour le test de fertilité préliminaire, Alex..." she began. "Les premiers résultats indiquent... eh bien, ils montrent que, comme moi, il semble que tu ne pourras pas concevoir d'enfants biologiquement. Ton sperme... les médecins disent qu'il est comme 'tirer à blanc'. Comme l'infirmière Sylvie l'a expliqué, d'autres tests plus approfondis seraient nécessaires avec un spécialiste pour confirmer cela absolument, mais c'est ce que l'analyse initiale suggère très fortement." *(Translation: And for the preliminary fertility test, Alex... The initial results indicate... well, they show that, like me, it seems you won't be able to conceive children biologically. Your sperm... the doctors say it's like 'shooting blanks'. As Nurse Sylvie explained, other, more in-depth tests would be needed with a specialist to absolutely confirm this, but this is what the initial analysis very strongly suggests.)*
+Chloé took another gentle breath, her expression turning incredibly tender. "<lang="fr-CA" trans="And for the preliminary fertility test, Alex...">Et pour le test de fertilité préliminaire, Alex...</lang>" she began. "<lang="fr-CA" trans="The initial results indicate... well, they show that, like me, it seems you won't be able to conceive children biologically. Your sperm... the doctors say it's like 'shooting blanks'. As Nurse Sylvie explained, other, more in-depth tests would be needed with a specialist to absolutely confirm this, but this is what the initial analysis very strongly suggests.">Les premiers résultats indiquent... eh bien, ils montrent que, comme moi, il semble que tu ne pourras pas concevoir d'enfants biologiquement. Ton sperme... les médecins disent qu'il est comme 'tirer à blanc'. Comme l'infirmière Sylvie l'a expliqué, d'autres tests plus approfondis seraient nécessaires avec un spécialiste pour confirmer cela absolument, mais c'est ce que l'analyse initiale suggère très fortement.</lang>"
 
 Alex absorbed this news quietly. It wasn't a shock like the fear of an STI had been. Knowing about Chloé's infertility for so long, and now this strong indication about himself... it felt like another piece of their intertwined reality, another way their paths, their very bodies, mirrored each other in unexpected ways. There might be a quiet flicker of sadness, a resignation for a possibility he hadn't actively considered but that was now being framed, yet it was strangely buffered by Chloé's presence, by their shared journey.
 
-He looked at Chloé, whose eyes were filled with love and understanding. He typed on his AAC: <aac>Alors... Le premier pas est fait. Pas d'its. C'est le plus important maintenant. Pour le reste... Nous verrons ensemble, avec les autres tests.</aac> <aac>(Translation: SO... THE FIRST STEP IS DONE. NO STIS. THAT'S THE MOST IMPORTANT THING NOW. FOR THE REST... WE WILL SEE TOGETHER, WITH THE OTHER TESTS.)</aac>
+He looked at Chloé, whose eyes were filled with love and understanding. He typed on his AAC: <aac><lang="fr-CA" trans="So... the first step is done. No STIs. That's the most important thing now. For the rest... we will see together, with the other tests.">Alors... le premier pas est fait. Pas d'ITS. C'est le plus important maintenant. Pour le reste... nous verrons ensemble, avec les autres tests.</lang></aac>
 
-Chloé brought his hand to her cheek. "Oui, Alex. Pas d'ITS. C'est une immense victoire. Et pour le reste, nous sommes ensemble, quoi qu'il arrive. Toujours." *(Translation: Yes, Alex. No STIs. That's a huge victory. And for the rest, we are together, no matter what. Always.)*
+Chloé brought his hand to her cheek. "<lang="fr-CA" trans="Yes, Alex. No STIs. That's a huge victory. And for the rest, we are together, no matter what. Always.">Oui, Alex. Pas d'ITS. C'est une immense victoire. Et pour le reste, nous sommes ensemble, quoi qu'il arrive. Toujours.</lang>"
 
 The initial all-clear on the STIs was a vital reclamation of his physical well-being. The preliminary news about his fertility, while significant, was something they would face together, seeking conclusive answers in the coming weeks. For now, the most immediate shadow had lifted.
 
@@ -6978,13 +7054,13 @@ There was no grand discussion, just a shared, unspoken understanding. After a si
 
 Later, wrapped in the soft darkness of their shared king-sized bed, a profound and peaceful contentment filled the space. Alex lay beside Chloé, her head resting on his shoulder, his arm loosely around her. This was their true afterglow—not of passion, but of a shared, quiet victory over adversity. This intimacy, their intimacy, was theirs alone, reclaimed and reaffirmed.
 
-Chloé stirred, pressing a soft, sleepy kiss to his shoulder. "*Tu vas bien, mon cœur?*" she murmured in French, the endearment slipping out naturally in the quiet of their room. (Are you okay, my heart?)
+Chloé stirred, pressing a soft, sleepy kiss to his shoulder. "<lang="fr-CA" trans="Are you okay, my heart?">Tu vas bien, mon cœur?</lang>" she murmured in French, the endearment slipping out naturally in the quiet of their room.
 
 Alex tightened his arm around her, a contented sigh escaping him. He reached for his AAC.
 
-PLUS QUE BIEN, CHLOÉ. ENTIER. EN SÉCURITÉ. AVEC TOI, his device whispered their shared language. MERCI. DE PRENDRE SOIN DE MOI. DE NOUS. (More than okay, Chloé. Whole. Safe. With you. Thank you. For taking care of me. Of us.)
+<aac><lang="fr-CA" trans="More than okay, Chloé. Whole. Safe. With you,">Plus que bien, Chloé. Entier. En sécurité. Avec toi,</lang></aac> his device whispered their shared language. <aac><lang="fr-CA" trans="Thank you. For taking care of me. Of us.">Merci. De prendre soin de moi. De nous.</lang></aac>
 
-She snuggled closer. "*Toujours, Alex. Toujours.*" (Always, Alex. Always.)
+She snuggled closer. "<lang="fr-CA" trans="Always, Alex. Always.">Toujours, Alex. Toujours.</lang>"
 
 The promise they had made that summer evening in the hotel felt even more resonant now. Their unique physical intimacy, born of platonic love and profound trust, was the quiet, gentle, and most powerful facet of their extraordinary partnership. It would always feel right because it was theirs, and because neither could, nor would, imagine it with anyone else.
 
@@ -6996,19 +7072,19 @@ Wrapped in the comforting darkness, with Chloé’s soft breathing a steady rhyt
 
 Being intimate with Chloé, an act born of their unique platonic love, mutual curiosity, and absolute trust, felt like washing away the last vestiges of Vera’s shadow. It was a quiet affirmation that he was safe, that he was cherished for who he was, and that he had agency over his own body and his own experiences. A memory surfaced, clear and sharp: the morning after his rescue, tasting cereal with lots of cold milk, a simple pleasure Vera had denied him. This moment, lying here with Chloé, felt like that, magnified a thousand times. It was the taste of freedom, the feeling of a fundamental right restored, a profound sense of *this is good, this is right, this is ours*.
 
-Chloé stirred, her sleepy murmur in Québécois French a familiar comfort. "*Tu es bien, Alex?*" (Are you okay, Alex?)
+Chloé stirred, her sleepy murmur in Québécois French a familiar comfort. "<lang="fr-CA" trans="Are you okay, Alex?">Tu es bien, Alex?</lang>"
 
 He held her a little closer. He reached for his AAC, his fingers moving with a new, lighter touch. He wanted to tell her, to share this profound shift he felt. He started to type in their usual French, then paused. A different impulse, tentative but clear, nudged him. He switched the language setting on his device.
 
 His synthesized voice, when it came, was in American English, the first time he had voluntarily chosen it for such an intimate, emotional expression since Vera. The words were soft, a little hesitant, but clear.
 
-"Chloé," it said. "Yes. So good. Like… like finally having milk on my cereal again, but… so much more. Thank you."
+<aac>Chloé,</aac> it said. <aac>Yes. So good. Like… like finally having milk on my cereal again, but… so much more. Thank you.</aac>
 
 Chloé went very still for a moment, absorbing his words, and more profoundly, the language he had chosen. She understood instantly the depth of the gift he was offering her, the monumental step he was taking. Tears pricked her eyes. She lifted her head to look at him in the dim light, her own voice a little thick with emotion, also in gentle American English.
 
 "Oh, Alex," she whispered. "That's… that’s the most beautiful thing you could have said." She knew exactly what he meant about the milk, the symbolism of reclaiming something precious and denied. "I'm so glad you feel safe enough. With me."
 
-He smiled, a genuine, untainted smile that reached his eyes. "Only with you, Chloé. Always."
+He smiled, a genuine, untainted smile that reached his eyes. <aac>Only with you, Chloé. Always.</aac>
 
 A new ease settled between them. In the days and weeks that followed, this linguistic healing continued, always organically, always led by Alex. During video calls with their parents, he would start to offer more of his contributions in English when discussing plans, his parents responding with quiet joy. While watching an American movie, he might make a joke in English about a character’s silly line, and Chloé would laugh, the sound pure and unforced.
 
@@ -7024,7 +7100,7 @@ But the appointment for the conclusive results of his more in-depth fertility te
 
 They were sitting together in the living area, Alex working on a coding project on his MagnaPad, Chloé reading nearby, the atmosphere quiet but underscored with a gentle anticipation. The landline phone rang, and Chloé answered, her voice calm.
 
-"Allo, Dr. Henderson? Oui, c'est Chloé Miller... Alex est juste ici... Oui, nous sommes prêts." She listened, her expression unreadable for a moment, then it softened with a deep, empathetic understanding. She murmured her thanks and hung up.
+"<lang="fr-CA" trans="Hello, Dr. Henderson? Yes, this is Chloé Miller... Alex is right here... Yes, we're ready.">Allo, Dr. Henderson? Oui, c'est Chloé Miller... Alex est juste ici... Oui, nous sommes prêts.</lang>" She listened, her expression unreadable for a moment, then it softened with a deep, empathetic understanding. She murmured her thanks and hung up.
 
 She turned to Alex, who had paused his work, watching her. She came to him, taking his hands. This time, she spoke in gentle American English, a reflection of the comfort he was finding in the language again with her.
 
@@ -7051,6 +7127,8 @@ She kissed his forehead. "Me too, Alex. Me too."
 The certainty of his infertility, once a potential source of sorrow, had, in the sanctuary of their love and shared experience, become just another truth they held together, another thread woven into the extraordinary tapestry of their life partnership.
 
 ### Part 2: Homeward Bound for Graduation
+
+**Date:** 2003-12-10 at 19:00 America/Los_Angeles
 
 The whirlwind of remote coursework for Alex at the Community College of Hampton Roads (CCHR) and Chloé’s demanding quarter at Northwest Pacific University (NPU) was finally drawing to a close. The small Lynnwood apartment had been a hive of quiet study and the steady, comforting presence of their unique partnership. They had both passed their finals, a testament to their shared resilience.
 
@@ -7079,6 +7157,8 @@ He leaned his head against her shoulder, a familiar gesture of comfort. The appr
 ## The Journey Home
 
 ### Part 1: The Cavalry Arrives & Magna Cum Laude
+
+**Date:** 2003-12-12 at 14:00 America/New_York
 
 #### The Cavalry Arrives
 
@@ -7122,9 +7202,9 @@ The next few days were a masterclass in gentle, purposeful action. The goal was 
 
 The small apartment had become a busy, loving command center. James and Thomas, with their practical nature, moved with a shared, unspoken understanding, carefully dismantling furniture. Emily and Sophie were the heart of the packing operation, surrounded by a sea of cardboard boxes. And Megan was the versatile floater, a bridge between worlds, helping pack one minute and providing a steadying presence for Alex the next.
 
-The conversation was a fluid, bilingual dance. Sophie would hold up a chipped NPU coffee mug. "*Tu penses qu'elle veut garder ça?*" she'd murmur. (Do you think she wants to keep this?) Before Megan could look confused, Emily would answer in French and then seamlessly translate. "*Ah, oui, c'est certain,*" she'd say with a knowing smile. "She and Alex bought matching ones their first week here."
+The conversation was a fluid, bilingual dance. Sophie would hold up a chipped NPU coffee mug. "<lang="fr-CA" trans="Do you think she wants to keep this?">Tu penses qu'elle veut garder ça?</lang>" she'd murmur. Before Megan could look confused, Emily would answer in French and then seamlessly translate. "<lang="fr-CA" trans="Oh, yes, definitely,">Ah, oui, c'est certain,</lang>" she'd say with a knowing smile. "She and Alex bought matching ones their first week here."
 
-They saw firsthand the living reality of the bond that had ultimately saved their son. They saw how Chloé would instinctively pause her task, her head tilting. She’d turn to Alex, who was positioned near the sliding glass door, watching the rain. "*T'as soif?*" she'd ask softly. (Are you thirsty?) Alex would just give a subtle nod, a gesture so small only she would catch it. As she held a straw to his lips, the parents and Megan would pause, a single, orbiting system, careful not to break their gravitational pull.
+They saw firsthand the living reality of the bond that had ultimately saved their son. They saw how Chloé would instinctively pause her task, her head tilting. She’d turn to Alex, who was positioned near the sliding glass door, watching the rain. "<lang="fr-CA" trans="Are you thirsty?">T'as soif?</lang>" she'd ask softly. Alex would just give a subtle nod, a gesture so small only she would catch it. As she held a straw to his lips, the parents and Megan would pause, a single, orbiting system, careful not to break their gravitational pull.
 
 The evenings brought the most intimate and necessary acts of care. Chloé's small, student-sized bathroom was not handicapped accessible, a challenge they now faced as a team. Megan and Chloé would work in perfect, unspoken sync to help Alex with his bathing and toileting needs. Chloé, who knew Alex's body and needs better than anyone, would guide the process, while Megan provided the essential extra set of strong, steady hands. For Alex, surrounded by their gentle, respectful care, the shame and helplessness Vera had cultivated began to wash away.
 
@@ -7134,7 +7214,7 @@ On the last night, as the room was nearly empty, filled with the ghosts of poste
 
 Alex lifted his hand to his keyboard. A few soft taps, and the synthesized voice broke the quiet. It was soft, but it carried across the nearly empty room with absolute clarity.
 
-"*Prêt à rentrer.*" (Ready to go home.)
+<aac><lang="fr-CA" trans="Ready to go home.">Prêt à rentrer.</lang></aac>
 
 ***
 
@@ -7190,7 +7270,7 @@ As they got inside, a profound, bone-deep weariness, the culmination of months o
 
 He reached for his AAC, his fingers moving with a slow, deliberate purpose.
 
-I NEED MY BED.
+<aac>I need my bed.</aac>
 
 It was a simple statement, but it was laden with a world of meaning. He didn't just want to rest; he wanted the ultimate sanctuary. But as he looked at his familiar room, a new, cold spike of fear lanced through him. His room was at the front of the house. The window faced the street. A dark, irrational terror gripped him: *Vera. What if she comes in the middle of the night? What if she tries to take me again?*
 
@@ -7230,7 +7310,7 @@ His carefully constructed composure began to fray. A tremor started in his hands
 
 Chloé saw it instantly. She didn't make a scene. She just reached over and placed a firm, grounding hand on his knee, her touch a silent, powerful anchor. She leaned in close, her lips brushing his ear, and whispered in the soft, safe cadence of their shared Québécois French.
 
-"*Respirez, mon amour. Je suis là,*" she murmured, her voice a private current in the ocean of noise. "*C'est juste de la joie. Laisse-la entrer. Je te tiens.*" (Breathe, my love. I am here. It's just joy. Let it in. I've got you.)
+"<lang="fr-CA" trans="Breathe, my love. I am here,">Respirez, mon amour. Je suis là,</lang>" she murmured, her voice a private current in the ocean of noise. "<lang="fr-CA" trans="It's just joy. Let it in. I've got you.">C'est juste de la joie. Laisse-la entrer. Je te tiens.</lang>"
 
 Her voice, her touch, her language—it was the perfect combination. The roaring in his head subsided. The tremor in his hands eased. He took a long, shuddering breath and found his focus again, just as the dean began to announce the graduates from the College of Arts and Letters.
 
@@ -7238,13 +7318,15 @@ When Megan's name was called, a proud, booming announcement echoed through the h
 
 Their family erupted in a joyous, tearful cheer. Alex, now fully present, watched with a look of pure, unadulterated pride as his cousin, his first and truest friend, walked across the stage to receive her diploma. He reached for his Quantum Note, his fingers moving with a new steadiness, and showed the screen to Chloé.
 
-SHE DID IT.
+<aac>She did it.</aac>
 
 Chloé squeezed his knee, her own eyes shining. "She sure did."
 
 The rest of the ceremony passed in a happy, peaceful blur. Alex had weathered the storm. He had been overwhelmed not by fear or by trauma, but by joy, and for the first time, he had been able to ride the wave instead of being pulled under. He had shown up for his cousin, and that was all that mattered.
 
 ### Part 2: The Three-Way Escape Hatch
+
+**Date:** 2003-12-20 at 13:30 America/New_York
 
 After the commencement ceremony, the entire family gathered at a large, round table at a nearby restaurant to celebrate Megan's incredible achievement. The mood was joyous and full of pride. Alex, seated between Chloé and Megan, was quiet but present, the earlier emotional storm having passed, leaving a calm, thoughtful clarity in its wake.
 
@@ -7256,7 +7338,7 @@ The parents had called the restaurant ahead of time to explain Alex's specific, 
 
 The small, professional act of accommodation allowed the family to relax and focus on the celebration. Alex, who had been thinking about the future, about the terrifying but necessary step of leaving Vera for good, turned to his cousin.
 
-MEGAN, his Quantum Communicator XT voiced, its tone quiet but firm, cutting through the happy chatter at the table. THE OFFER. FROM THE OPEN HOUSE. ABOUT LIVING WITH YOU. IS IT STILL… A THING?
+<aac>Megan,</aac> his Quantum Communicator XT voiced, its tone quiet but firm, cutting through the happy chatter at the table. <aac>The offer. From the Open House. About living with you. Is it still… a thing?</aac>
 
 A gentle silence fell over the table as all eyes turned to them. Megan’s celebratory smile softened into one of profound, unwavering support. She reached over and took his hand.
 
@@ -7276,6 +7358,8 @@ And so, it was settled. The final, definitive plan was forged right there at the
 
 ### Part 1: The Insurance Dilemma and a Loving Proposition & A Day of Two Cultures
 
+**Date:** 2003-12-21 at 19:30 America/New_York
+
 #### The Insurance Dilemma and a Loving Proposition
 
 The flight from Seattle to Norfolk for winter break had been Alex Miller’s first, and having Chloé Mason and Megan Carter steadfastly by his side had made all the difference. The weeks spent in the quiet sanctuary of Chloé’s Lynnwood apartment since his rescue had been a period of intense healing. Now, back in Virginia, surrounded by his entire family, Alex felt a fragile sense of peace.
@@ -7284,17 +7368,17 @@ The upcoming Christmas holiday held a special anticipation for Chloé, with her 
 
 James Miller, after a thoughtful pause, gently broached the topic that had been on all their minds. "Alex, son," he began, "we need to talk about next year. And about long-term support. Especially," he added, his brow furrowing slightly, "health insurance."
 
-Alex nodded, understanding the weight of his father’s words. I KNOW, DAD. INSURANCE IS EXPENSIVE. I WORRY TOO, he typed.
+Alex nodded, understanding the weight of his father’s words. <aac>I know, Dad. Insurance is expensive. I worry too,</aac> he typed.
 
 Chloé spoke up. "Once I graduate and get a good full-time job, those kinds of jobs usually come with really good family health benefits. But," she added, "those benefits are generally for the employee, their legal spouse, and dependent children."
 
 James leaned forward slightly. "Alex, there is… a legal way that you could potentially be considered Chloé’s 'family member' for insurance purposes in the future..."
 
-A tense silence filled the room. Alex felt a sudden, cold dread. He knew, with sickening certainty, what his father was alluding to. <aac>Marriage.</aac> The word itself felt like a brand, seared into his memory by Vera. His body began to tremble, his fingers flying across his AAC keypad, the English words tumbling out in a rush of pure panic: NO! DAD, NO! MARRIAGE? CHLOÉ AND I… WE ARE BEST FRIENDS! I CAN’T… VERA… SHE SAID… IT WOULD RUIN EVERYTHING!
+A tense silence filled the room. Alex felt a sudden, cold dread. He knew, with sickening certainty, what his father was alluding to. *Marriage.* The word itself felt like a brand, seared into his memory by Vera. His body began to tremble, his fingers flying across his AAC keypad, the English words tumbling out in a rush of pure panic: <aac>No! Dad, no! Marriage? Chloé and I… we are best friends! I can’t… Vera… she said… it would ruin everything!</aac>
 
 His voice, via the device, was high with distress. He was spiraling. In an instant, he was flanked. Chloé was on one side, her hand on his arm, her voice a low, calming hum of their soothing Québécois French. Megan was on the other, her arm wrapping around his shoulders in a firm, grounding hug, a solid, unwavering presence.
 
-"Shhh, Alex, *respire avec moi, mon trésor*," Chloé murmured. (Shhh, Alex, breathe with me, my treasure.) "I've got you, cuz," Megan whispered into his other ear. "Just breathe. We've got you."
+"<lang="fr-CA" trans="Shhh, Alex, breathe with me, my treasure,">Shhh, Alex, respire avec moi, mon trésor,</lang>" Chloé murmured. "I've got you, cuz," Megan whispered into his other ear. "Just breathe. We've got you."
 
 "Oh, sweetheart, no," Emily Miller said gently. "That's not what your father meant. We all know your bond with Chloé is a precious, platonic friendship."
 
@@ -7304,13 +7388,13 @@ Sophie Mason added her warm, Québécois-inflected English, "Think of it, *mes c
 
 He looked at Chloé, at the absolute sincerity in her eyes. Then he looked at Megan, whose steadying hug was a silent promise of protection. This wasn't Vera. This was his family.
 
-He took a deep breath. He switched his AAC back to English, his eyes on Chloé. CHLOÉ. OUR PARENTS. IF THIS MARRIAGE… IS JUST A LEGAL WAY… FOR YOU TO HELP ME... AND IF NOTHING ELSE… NOTHING ABOUT US… CHANGES… THEN… THEN YES. I THINK… I THINK I CAN DO THAT. TO BE SAFE. TO STAY WITH YOU.
+He took a deep breath. He switched his AAC back to English, his eyes on Chloé. <aac>Chloé. Our parents. If this marriage… is just a legal way… for you to help me... and if nothing else… nothing about us… changes… then… then yes. I think… I think I can do that. To be safe. To stay with you.</aac>
 
 Chloé’s eyes welled, but she smiled, a radiant, relieved smile. "Yes, Alex. Absolutely. Still Alex and Chloé."
 
 A quiet, profound understanding settled over the room. Alex then turned his gaze to Megan, a new, brilliant idea forming.
 
-MEGAN, he typed, his voice now steady. I HAVE A QUESTION. FOR THE WEDDING. THE GROOM IS SUPPOSED TO HAVE A BEST MAN. BUT... WHY DOES IT HAVE TO BE A MAN? He paused, looking at his cousin, his first friend, the one who had just flown across the country to be his shield. WILL YOU BE MY BEST WOMAN?
+<aac>Megan,</aac> he typed, his voice now steady. <aac>I have a question. For the wedding. The groom is supposed to have a best man. But... why does it have to be a man?</aac> He paused, looking at his cousin, his first friend, the one who had just flown across the country to be his shield. <aac>Will you be my Best Woman?</aac>
 
 The room erupted in a fresh wave of happy, tearful laughter. Megan pulled him into another fierce hug. "Are you kidding me?" she cried. "Of course, I will! I would be honored, Alex!"
 
@@ -7318,9 +7402,9 @@ A few minutes later, Sophie was on the speakerphone with her sister in Stanstead
 
 "And Geneviève," she said, "Alex just asked Megan to be his Best Woman at the ceremony!"
 
-A delighted cheer came over the line. "*Formidable!*" Uncle David's booming voice declared. "*C'est ça, la famille!*" (Wonderful! That's what family is!)
+A delighted cheer came over the line. "<lang="fr-CA" trans="Wonderful!">Formidable!</lang>" Uncle David's booming voice declared. "<lang="fr-CA" trans="That's what family is!">C'est ça, la famille!</lang>"
 
-"*Pas de problème,*" Geneviève said, her voice clear and resolved. "We will change our flights. We will be there. Of course, we will be there."
+"<lang="fr-CA" trans="No problem,">Pas de problème,</lang>" Geneviève said, her voice clear and resolved. "We will change our flights. We will be there. Of course, we will be there."
 
 The plan was set. Their entire, united, cross-border family would be there to witness the quiet, powerful union, with Alex's Best Woman standing proudly by his side.
 
@@ -7370,15 +7454,15 @@ Alex, who had been sitting between Chloé and Megan on the sofa, a silent, power
 
 He reached for his Quantum Communicator XT, his fingers moving with a speed and a certainty they hadn't had in months. The synthesized voice that emerged was not one of a victim; it was the voice of a survivor, issuing a final, unshakeable decree.
 
-I WANT TO BE CLEAR, the device stated, its tone devoid of any of his usual gentle humor. I WANT EVERYONE TO HEAR THIS. I WILL NEVER SEE VERA KOWALSKI AGAIN. I WILL NEVER SPEAK TO HER. IF SHE EVER TRIES TO CONTACT ME, I WILL CALL THE POLICE. FOR ME, SHE IS GONE. FOREVER.
+<aac>I want to be clear,</aac> the device stated, its tone devoid of any of his usual gentle humor. <aac>I want everyone to hear this. I will never see Vera Kowalski again. I will never speak to her. If she ever tries to contact me, I will call the police. For me, she is gone. Forever.</aac>
 
 The declaration hung in the air, a powerful, definitive severing of the past. The four parents looked at their son, their hearts swelling with a profound, fierce pride.
 
 He then turned his head, looking from Chloé to Megan, his expression one of deep, unwavering, and unconditional trust. He continued to type.
 
-AND FOR MY RECOVERY... FOR MY LIFE... I NEED MY TEAM. I NEED BOTH OF YOU.
+<aac>And for my recovery... for my life... I need my team. I need both of you.</aac>
 
-He looked at his parents, his meaning absolute. CHLOÉ IS MY WIFE. AND MEGAN IS MY GUARDIAN. I NEED THEM BOTH. WITH ME. ALWAYS. THAT IS MY NEW NORMAL.
+He looked at his parents, his meaning absolute. <aac>Chloé is my wife. And Megan is my guardian. I need them both. With me. Always. That is my new normal.</aac>
 
 It wasn't a request; it was a statement of a foundational truth. Chloé and Megan immediately enveloped him in a three-person hug, a silent, powerful confirmation of their shared commitment.
 
@@ -7402,7 +7486,7 @@ Alex, who had been listening intently, looked around the room, at his family, at
 
 He typed on his Quantum Communicator XT, his decision clear and firm.
 
-I WANT MY ROOM. MY BED.
+<aac>I want my room. My bed.</aac>
 
 Chloé, understanding him perfectly, picked up the thought. "He's right. His room is his safe space." She then looked at Megan. "But we can't all fit..."
 
@@ -7426,7 +7510,7 @@ A moment later, the Leclerc family appeared: Tante Geneviève and Oncle David, t
 
 The reunion was a joyful, chaotic collision of hugs and a rapid-fire mix of French and English. After the initial flurry of greetings, Chloé took Megan's arm, pulling her forward.
 
-"*Tante Geneviève, Oncle David,*" she said in proud, happy French, "*je vous présente Megan. C'est la cousine d'Alex.*" (Aunt Geneviève, Uncle David, I'd like you to meet Megan. She's Alex's cousin.)
+"<lang="fr-CA" trans="Aunt Geneviève, Uncle David,">Tante Geneviève, Oncle David,</lang>" she said in proud, happy French, "<lang="fr-CA" trans="I'd like you to meet Megan. She's Alex's cousin.">je vous présente Megan. C'est la cousine d'Alex.</lang>"
 
 Megan, who didn't speak a word of French, just smiled warmly and extended her hand. "It is so wonderful to finally meet all of you," she said, her voice genuine. "Alex and Chloé have told me so much."
 
@@ -7458,15 +7542,15 @@ The plan for the day was a perfect fusion of their two families' traditions: a t
 
 The entire group—the Millers, the Masons, the Leclercs, and Megan—descended on the local supermarket in a convoy of two minivans. For Mathieu and Isabelle, the sheer scale of the suburban Virginia supermarket was an attraction in itself.
 
-" *Regarde la taille de ça!* " Mathieu whispered to Isabelle, his eyes wide as they stared down an aisle that seemed to stretch for a mile, dedicated entirely to breakfast cereal. (Look at the size of this place!)
+"<lang="fr-CA" trans="Look at the size of this place!">Regarde la taille de ça!</lang>" Mathieu whispered to Isabelle, his eyes wide as they stared down an aisle that seemed to stretch for a mile, dedicated entirely to breakfast cereal.
 
-The shopping trip was a loud, happy, bilingual chaos. The cousins, Mathieu and Isabelle, were on a mission of their own, fascinated by the variety of American snack foods. They were in the cracker aisle when Mathieu suddenly stopped, pulling a can off the shelf. "*C'est quoi, ça?*" he asked, turning the can over in his hands. (What is this?)
+The shopping trip was a loud, happy, bilingual chaos. The cousins, Mathieu and Isabelle, were on a mission of their own, fascinated by the variety of American snack foods. They were in the cracker aisle when Mathieu suddenly stopped, pulling a can off the shelf. "<lang="fr-CA" trans="What is this?">C'est quoi, ça?</lang>" he asked, turning the can over in his hands.
 
 It was a bright blue can with a picture of a cracker covered in a perfect swirl of orange cheese: "Rocket Cheese."
 
 Megan, who was pushing the cart alongside Alex and Chloé, burst out laughing. "Oh, that's a classic American treasure," she said. "It's cheese in a can."
 
-Isabelle's eyes went wide. "*Du fromage... en canette? Comme de la crème fouettée?*" (Cheese... in a can? Like whipped cream?)
+Isabelle's eyes went wide. "<lang="fr-CA" trans="Cheese... in a can? Like whipped cream?">Du fromage... en canette? Comme de la crème fouettée?</lang>"
 
 "Exactly!" Chloé confirmed. "You can't get it in Canada at all. Mom says it's because it's so processed it can't legally be called 'cheese' there. It doesn't meet the food standards."
 
@@ -7482,6 +7566,8 @@ They worked in a comfortable, happy silence, a perfect trio of friends at the he
 
 ### Part 2: Le Réveillon on Lisa Court & A Rivalry is Born
 
+**Date:** 2003-12-24 at 18:00 America/New_York
+
 #### Le Réveillon on Lisa Court
 
 The Mason house on Lisa Court had been completely transformed. It was no longer a quiet suburban home; it was a bustling, fragrant outpost of Québec, filled with the boisterous, happy sounds of a family reunited. Christmas Eve was here, and with it came the most sacred of their holiday traditions: Le Réveillon.
@@ -7494,11 +7580,11 @@ Joining them, a bowl of snacks in her lap, was Megan. As a native of Quincy, Mas
 
 The moment the puck dropped, Chloé's entire demeanor changed. Her usual calm, gentle focus was replaced by a passionate, fiery intensity. She was on her feet, pacing, her voice a running commentary of cheers and groans in sharp, rapid-fire Québécois French.
 
-"*Allez, les gars! Tirez au but, tabarnak!*" she yelled at the screen when a Voyageurs player missed a shot.
+"<lang="fr-CA" trans="Come on, guys! Shoot at the net, darn it!">Allez, les gars! Tirez au but, tabarnak!</lang>" she yelled at the screen when a Voyageurs player missed a shot.
 
 Alex stared, a look of pure, amused astonishment on his face. This was a side of Chloé he had never met.
 
-Uncle David just roared with laughter. "*Bien dit, Chloé!*" He then turned to James. "*Tu vois, James? C'est ça, la passion! Ta pauvre équipe, elle n'a aucune chance ce soir!*" (You see, James? That's passion! Your poor team, it doesn't stand a chance tonight!)
+Uncle David just roared with laughter. "<lang="fr-CA" trans="Well said, Chloé!">Bien dit, Chloé!</lang>" He then turned to James. "<lang="fr-CA" trans="You see, James? That's passion! Your poor team, it doesn't stand a chance tonight!">Tu vois, James? C'est ça, la passion! Ta pauvre équipe, elle n'a aucune chance ce soir!</lang>"
 
 James, good-naturedly outnumbered, just laughed and raised his hands in mock surrender. "I'm just here for the food, David. I know better." He caught Megan's eye, and they exchanged a small, conspiratorial wink.
 
@@ -7510,7 +7596,7 @@ An absolute, stunned, horrified silence fell over the living room. Chloé stared
 
 Into that heavy, silent void, James Miller and Megan Carter exchanged a quiet, satisfied, and perfectly understated look of victory. James just offered a simple, "Well, how about that."
 
-Alex, who had been a neutral observer, saw the crushing disappointment on Chloé's face. He typed a quick, diplomatic message on his AAC, the synthesized voice a perfect, gentle tease. DON'T WORRY. I AM SURE SANTA WILL STILL BRING YOU ALL PRESENTS. EVEN IF YOUR TEAM IS ON THE NAUGHTY LIST.
+Alex, who had been a neutral observer, saw the crushing disappointment on Chloé's face. He typed a quick, diplomatic message on his AAC, the synthesized voice a perfect, gentle tease. <aac>Don't worry. I am sure Santa will still bring you all presents. Even if your team is on the naughty list.</aac>
 
 For a moment, the silence held. Then, a reluctant snort of laughter came from Thomas, followed by a giggle from Isabelle. Even Chloé's devastation cracked, a small, pained smile touching her lips. The tension was broken.
 
@@ -7524,21 +7610,21 @@ By 10:30 PM, the magnificent Réveillon feast at the Mason house was winding dow
 
 The sting of the Brawlers' last-minute victory, however, had not entirely faded.
 
-"*Le vol du siècle,*" Uncle David muttered into his coffee cup for the fifth time that hour, shaking his head. "That referee was definitely on the Boston payroll." (Translation for the reader: "The robbery of the century.")
+"<lang="fr-CA" trans="The robbery of the century,">Le vol du siècle,</lang>" Uncle David muttered into his coffee cup for the fifth time that hour, shaking his head. "That referee was definitely on the Boston payroll."
 
 James Miller, sitting across from him, just took a quiet, satisfied sip of his own coffee. Beside him, Megan did the same, a small, knowing smile playing on her lips. They didn't have to say a word. They were being perfectly gracious winners, of course. (Conspiratorial wink.)
 
 Across the room, the cousins were slumped on the living room sofa, the initial excitement of their *Kart Kraze* tournament having long since worn off. Mathieu and Isabelle, now facing the imminent prospect of returning to the shared full-sized bed in Chloé's room, looked particularly grumpy.
 
-"*J'peux pas croire qu'on doit encore dormir ensemble,*" Isabelle whispered to her brother, just loud enough for Chloé to overhear. "*Il prend toute la place.*" (Translation for the reader: "I can't believe we have to sleep together again. He takes up all the space.")
+"<lang="fr-CA" trans="I can't believe we have to sleep together again,">J'peux pas croire qu'on doit encore dormir ensemble,</lang>" Isabelle whispered to her brother, just loud enough for Chloé to overhear. "<lang="fr-CA" trans="He takes up all the space.">Il prend toute la place.</lang>"
 
-"*Toi, tu ronfles comme un tracteur,*" Mathieu shot back without opening his eyes. (You snore like a tractor.)
+"<lang="fr-CA" trans="You snore like a tractor,">Toi, tu ronfles comme un tracteur,</lang>" Mathieu shot back without opening his eyes.
 
-Alex, sitting near them, overheard the exchange and typed a quick message on his AAC, a perfect deadpan observation. SHARING A BED ISN'T SO BAD. YOU GET USED TO IT.
+Alex, sitting near them, overheard the exchange and typed a quick message on his AAC, a perfect deadpan observation. <aac>Sharing a bed isn't so bad. You get used to it.</aac>
 
 Chloé, catching the message, let out a snort of laughter, which earned her a half-hearted glare from both of her cousins.
 
-Finally, Mémère Madeleine clapped her hands together, her voice a warm, authoritative presence that cut through the lingering hockey gloom and teenage grumbling. "*Bon, c'est assez!*" she declared. "Time to clear these plates. We still have one present to open before Santa Claus comes for the Americans!" (Alright, that's enough!)
+Finally, Mémère Madeleine clapped her hands together, her voice a warm, authoritative presence that cut through the lingering hockey gloom and teenage grumbling. "<lang="fr-CA" trans="Alright, that's enough!">Bon, c'est assez!</lang>" she declared. "Time to clear these plates. We still have one present to open before Santa Claus comes for the Americans!"
 
 The announcement sparked a fresh wave of energy. The family worked together to clear the table, their movements a practiced, easy rhythm. The long, wonderful, and slightly contentious Réveillon was officially over. As they all migrated into the living room and settled around the brightly lit Christmas tree for their "one present" compromise, a deep sense of peace and belonging filled the house, powerful enough to overcome even the most tragic of hockey losses and the most awkward of sleeping arrangements.
 
@@ -7573,7 +7659,7 @@ Underneath, in smaller print, it detailed the promise:
 
 Alex and Chloé looked up from the certificate, then at each other, their eyes wide with a joy so profound it was almost disbelief. The memory of that miserable, rainy afternoon in the CCHR parking lot, of Chloé's exhaustion and their shared frustration, was still so fresh. This wasn't just a gift; it was the answer. It was freedom.
 
-THIS IS... PERFECT, Alex's device voiced, the words imbued with deep, heartfelt gratitude. THANK YOU. ALL OF YOU.
+<aac>This is... perfect,</aac> Alex's device voiced, the words imbued with deep, heartfelt gratitude. <aac>Thank you. All of you.</aac>
 
 "We saw how hard that daily struggle with the old car was on all of you," Emily said gently, her gaze including Megan. "We wanted to give you the right tool for the job, right from the start of your new life together."
 
@@ -7623,13 +7709,13 @@ As James passed a platter of turkey down the table to a still-slightly-grumpy Un
 
 "You know, David," James said, his tone dripping with good-natured triumph, "I have to say, this turkey tastes an awful lot like victory. A Boston Brawlers victory, to be specific. Funny how that works, eh?"
 
-A collective, theatrical groan went up from the Canadian side of the table. "*Ah, non, pas encore!*" Geneviève lamented, shaking her head. (Oh no, not again!)
+A collective, theatrical groan went up from the Canadian side of the table. "<lang="fr-CA" trans="Oh no, not again!">Ah, non, pas encore!</lang>" Geneviève lamented, shaking her head.
 
 Chloé rolled her eyes, but she was smiling. "Don't encourage him, Mr. Miller. They're still in mourning over here."
 
 Alex, who had watched the previous night's game with the detached curiosity of a neutral observer, had been thinking. He had seen the raw passion the game ignited in Chloé and her family. For the first time in his life, he was curious. He turned to his dad and typed a question on his AAC.
 
-DAD, WERE THE BRAWLERS SUPPOSED TO WIN? ARE THEY A GOOD TEAM?
+<aac>Dad, were the Brawlers supposed to win? Are they a good team?</aac>
 
 James Miller's face lit up. It was the opening he'd been waiting for his entire life as a father and a fan. Before he could even launch into his speech, Megan jumped in from across the table, her own eyes alight with the passion of a true Boston fan.
 
@@ -7657,13 +7743,13 @@ Megan, sitting on Alex's other side with an arm draped comfortably around his sh
 
 Alex turned to Chloé, a slow, teasing smile spreading across his face. He alt-tabbed to a simple text editor and typed, the words appearing in a clean, sans-serif font.
 
-\<They seem like a good team. Smart. Strategic.\>
+<aac>They seem like a good team. Smart. Strategic.</aac>
 
 Chloé leaned in to read the screen. "They're the bad guys, Alex!" she insisted, playfully nudging his shoulder. "We're the Voyageurs! We're the heroes of the story!"
 
 He chuckled, a soft, happy sound, and typed his reply below the first one.
 
-\<Who won last night?\>
+<aac>Who won last night?</aac>
 
 Chloé gasped, feigning a mortal wound as she read the words. "Oh, you are not bringing that up again! That was a fluke!" she said, but she couldn't suppress her own laugh.
 
@@ -7677,7 +7763,7 @@ With Megan gone, a more serious quiet settled between them. Chloé's expression 
 
 Alex's smile faded slightly. He looked down at the laptop, his hands stilling on the keyboard. He thought for a moment before typing his honest reply in the text editor.
 
-\<I'm scared. The word... 'marriage'... it still makes me feel... bad. Because of Vera.\>
+<aac>I'm scared. The word... 'marriage'... it still makes me feel... bad. Because of Vera.</aac>
 
 Chloé’s heart ached for him. She reached out and took his hand, her grip firm and reassuring. "I know," she said softly. "And that is completely okay. We don't ever have to call it that, between us. It's just a piece of paper, Alex. A legal tool to keep you safe. That's all."
 
@@ -7686,6 +7772,8 @@ She looked at him, her gaze direct and full of the unwavering, platonic love tha
 He looked at her, at the absolute sincerity in her eyes. She understood. She always understood. She wasn't just his best friend; she was his teammate. And for the first time, the thought of the ceremony in a few weeks didn't feel like a terrifying echo of the past, but like the first step into a safer, stronger future, with his captain right by his side.
 
 ### Part 3: A Quiet 'I Do' & A Shared Secret
+
+**Date:** 2004-01-05 at 09:30 America/New_York
 
 #### A Quiet "I Do"
 
@@ -7701,7 +7789,7 @@ The celebrant's words were simple and direct. When it came time for the vows, th
 
 "I, Chloé Mason, take you, Alex Miller, to be my husband," Chloé said, her voice clear and steady, her eyes locked on his. "To be my partner, my best friend, and my family. To have and to hold, in sickness and in health, to protect and support, always."
 
-Alex, in turn, had pre-programmed his vows. He pressed a button on his AAC, and the synthesized voice, full of a quiet, unwavering devotion, spoke the words he had written. I, ALEX MILLER, TAKE YOU, CHLOÉ MASON, TO BE MY WIFE. MY BEST FRIEND. MY ANCHOR. AND MY HOME. I PROMISE TO BE YOUR CONSTANT, TO TRUST YOU, AND TO CHERISH YOU, ALL THE DAYS OF MY LIFE.
+Alex, in turn, had pre-programmed his vows. He pressed a button on his AAC, and the synthesized voice, full of a quiet, unwavering devotion, spoke the words he had written. <aac>I, Alex Miller, take you, Chloé Mason, to be my wife. My best friend. My anchor. And my home. I promise to be your constant, to trust you, and to cherish you, all the days of my life.</aac>
 
 A soft sob came from the front row, where Mémère Madeleine was dabbing her eyes with a handkerchief.
 
@@ -7749,11 +7837,11 @@ Mrs. DeMarco’s stern expression softened almost imperceptibly as her gaze shif
 
 A rare, genuine smile of pure, unadulterated pride spread across Mrs. DeMarco's face. She reached out and gave Megan's arm a firm, approving squeeze. "Magna Cum Laude," she repeated, her voice full of satisfaction. "Excellent. I expected nothing less. Congratulations, my dear."
 
-Her gaze then shifted to Alex and Chloé, and she addressed them in perfect, clear, Metropolitan French. "*Monsieur Miller, Madame Miller, bonjour. C'est un plaisir de vous revoir. Vous semblez bien portants,*" she said, her tone shifting to one of polite warmth. (English translation for the reader: "Mr. Miller, Mrs. Miller, hello. It's a pleasure to see you again. You seem to be doing well.")
+Her gaze then shifted to Alex and Chloé, and she addressed them in perfect, clear, Metropolitan French. "<lang="fr-FR" trans="Mr. Miller, Mrs. Miller, hello. It's a pleasure to see you again. You seem to be doing well,">Monsieur Miller, Madame Miller, bonjour. C'est un plaisir de vous revoir. Vous semblez bien portants,</lang>" she said, her tone shifting to one of polite warmth.
 
-Chloé, delighted, responded in her own best formal French. "*Bonjour, Madame DeMarco! Quel plaisir inattendu! Oui, nous allons très bien, merci.*" (English translation for the reader: "Hello, Mrs. DeMarco! What an unexpected pleasure! Yes, we are very well, thank you.")
+Chloé, delighted, responded in her own best formal French. "<lang="fr-CA" trans="Hello, Mrs. DeMarco! What an unexpected pleasure! Yes, we are very well, thank you.">Bonjour, Madame DeMarco! Quel plaisir inattendu! Oui, nous allons très bien, merci.</lang>"
 
-Alex, using his AAC device, typed a greeting in English: HELLO, MRS. DEMARCO! SO GOOD TO SEE YOU!
+Alex, using his AAC device, typed a greeting in English: <aac>Hello, Mrs. DeMarco! So good to see you!</aac>
 
 Mrs. DeMarco acknowledged Alex's greeting, then her attention snapped back to the now thoroughly cowed freshman bully. She switched seamlessly back to American English.
 
@@ -7769,13 +7857,13 @@ The boy flushed but met Alex’s gaze and said, more clearly, "Sorry, I... I did
 
 The freshmen nodded frantically, eyes wide with terror.
 
-"Excellent," Mrs. DeMarco said. She then gave Alex, Chloé, and Megan another surprisingly warm smile, switching back to Metropolitan French. "*Alors, un bon voyage de retour à Lynnwood, mes chers. Et continuez à bien étudier.*" (English translation for the reader: "Well then, have a good trip back to Lynnwood, my dears. And continue to study well.")
+"Excellent," Mrs. DeMarco said. She then gave Alex, Chloé, and Megan another surprisingly warm smile, switching back to Metropolitan French. "<lang="fr-FR" trans="Well then, have a good trip back to Lynnwood, my dears. And continue to study well.">Alors, un bon voyage de retour à Lynnwood, mes chers. Et continuez à bien étudier.</lang>"
 
 Chloé's own smile was a little sad, but full of a new, profound certainty. She replied in her own best formal French.
 
-"Merci, Madame, mais je ne retourne pas à Lynnwood," she explained respectfully. "Je suis rentrée à la maison. Ma place est ici, en Virginie, avec Alex. Mon rêve, ce n'était pas une université. C'était lui." (English translation for the reader: "Thank you, Madame, but I am not returning to Lynnwood. I have come home. My place is here, in Virginia, with Alex. My dream wasn't a university. It was him.")
+"<lang="fr-CA" trans="Thank you, Madame, but I am not returning to Lynnwood,">Merci, Madame, mais je ne retourne pas à Lynnwood,</lang>" she explained respectfully. "<lang="fr-CA" trans="I have come home. My place is here, in Virginia, with Alex. My dream wasn't a university. It was him.">Je suis rentrée à la maison. Ma place est ici, en Virginie, avec Alex. Mon rêve, ce n'était pas une université. C'était lui.</lang>"
 
-Mrs. DeMarco's expression softened into one of deep, quiet understanding and profound respect. She simply nodded, a silent acknowledgment of the powerful, life-altering choice the young woman had made. "*Alors,*" she said, her voice now imbued with a genuine, personal warmth, "*je vous souhaite une très belle vie ensemble. Continuez à bien prendre soin l'un de l'autre.*" (English translation for the reader: "Well then, I wish you a very beautiful life together. Continue to take good care of each other.")
+Mrs. DeMarco's expression softened into one of deep, quiet understanding and profound respect. She simply nodded, a silent acknowledgment of the powerful, life-altering choice the young woman had made. "<lang="fr-FR" trans="Well then,">Alors,</lang>" she said, her voice now imbued with a genuine, personal warmth, "<lang="fr-FR" trans="I wish you a very beautiful life together. Continue to take good care of each other.">je vous souhaite une très belle vie ensemble. Continuez à bien prendre soin l'un de l'autre.</lang>"
 
 With a final, sharp glance at the now-silent freshmen, Mrs. DeMarco turned and continued her own shopping.
 
@@ -7783,7 +7871,7 @@ Emily Miller, who had been watching with quiet admiration, chuckled. "Well," she
 
 Megan laughed. "She once made a senior football player cry just by looking at him after he cut in the lunch line," she added. "He never did it again."
 
-Alex typed to Chloé, a grin spreading across his face: MRS. DEMARCO. STILL AMAZING. THAT POOR FRESHMAN IN JANUARY!
+Alex typed to Chloé, a grin spreading across his face: <aac>Mrs. DeMarco. Still amazing. That poor freshman in January!</aac>
 
 Chloé laughed, shaking her head in amusement and relief. "Never, ever cross Mrs. DeMarco. That's Northwood High Rule Number One. Some lessons, it seems, are timeless, in any language."
 
@@ -7809,21 +7897,21 @@ Vera’s disbelief curdled into a sneer. "Not welcome? He's my boyfriend! He's c
 
 Alex recoiled, pressing back into the safety of Megan's hug. That was all Chloé needed. The protective fury she’d felt simmering since Kent, now supercharged with the cold, hard knowledge from Dr. Adams that Alex had been just days from death, erupted not in English, but in her "heart language."
 
-<aac>Tabarouette, vera!</aac> Chloé’s voice, sharp and carrying, switched instantly to the rapid-fire, unmistakably furious cadence of Québécois French. The sudden shift, the sheer intensity of it, made Vera take an involuntary step back. The Québécoise woman's eyes widened in surprised recognition.
+"<lang="fr-CA" trans="Darn it, Vera!">Tabarouette, Vera!</lang>" Chloé’s voice, sharp and carrying, switched instantly to the rapid-fire, unmistakably furious cadence of Québécois French. The sudden shift, the sheer intensity of it, made Vera take an involuntary step back. The Québécoise woman's eyes widened in surprised recognition.
 
-"T'es encore après lui, maudite vipère?! Mon MARI?!" Chloé spat the word "mari" (husband) with such sarcastic venom it was clear she was mocking Vera’s delusion. "Alex est MON meilleur ami, et oui, mon mari LÉGALEMENT, pour sa sécurité! Tu n'as AUCUN droit sur lui! Tu l'as négligé, tu l'as abusé, tu l'as terrorisé! Tu l'as presque TUÉ!" (DAMN IT, VERA! You’re still after him, you damned viper?! My HUSBAND?! Alex is MY best friend, and yes, my HUSBAND LEGALLY, for his safety! You have NO right to him! You neglected him, you abused him, you terrorized him! You almost KILLED him!)
+"<lang="fr-CA" trans="You're still after him, you damned viper?! My HUSBAND?!">T'es encore après lui, maudite vipère?! Mon MARI?!</lang>" Chloé spat the word "<lang="fr-CA" trans="husband">mari</lang>" with such sarcastic venom it was clear she was mocking Vera’s delusion. "<lang="fr-CA" trans="Alex is MY best friend, and yes, my HUSBAND LEGALLY, for his safety! You have NO right to him! You neglected him, you abused him, you terrorized him! You almost KILLED him!">Alex est MON meilleur ami, et oui, mon mari LÉGALEMENT, pour sa sécurité! Tu n'as AUCUN droit sur lui! Tu l'as négligé, tu l'as abusé, tu l'as terrorisé! Tu l'as presque TUÉ!</lang>"
 
 Vera stared, open-mouthed, understanding only the raw fury. The older woman, however, nodded subtly, a grim smile playing on her lips.
 
-Chloé took another step closer, her voice rising, each French word a lash. "Le docteur nous a tout dit! La malnutrition, les escarres, l'infection qui commençait! Quelques jours de plus et il serait MORT à cause de ta négligence!" (The doctor told us everything! The malnutrition, the pressure sores, the infection that was starting! A few more days and he would be DEAD because of your neglect!) She gestured sharply towards their rings. "Ces alliances? Elles représentent la sécurité, la confiance, le SOIN – des choses dont tu ne sais RIEN! Elles représentent le fait qu'il ne sera PLUS JAMAIS à ta merci!" (These rings? They represent safety, trust, CARE – things you know NOTHING about! They represent the fact that he will NEVER be at your mercy again!)
+Chloé took another step closer, her voice rising, each French word a lash. "<lang="fr-CA" trans="The doctor told us everything! The malnutrition, the pressure sores, the infection that was starting! A few more days and he would be DEAD because of your neglect!">Le docteur nous a tout dit! La malnutrition, les escarres, l'infection qui commençait! Quelques jours de plus et il serait MORT à cause de ta négligence!</lang>" She gestured sharply towards their rings. "<lang="fr-CA" trans="These rings? They represent safety, trust, CARE – things you know NOTHING about! They represent the fact that he will NEVER be at your mercy again!">Ces alliances? Elles représentent la sécurité, la confiance, le SOIN – des choses dont tu ne sais RIEN! Elles représentent le fait qu'il ne sera PLUS JAMAIS à ta merci!</lang>"
 
-"Get lost, Vera!" Chloé’s voice was a low, dangerous command. "Sors de ce magasin. Sors de nos vies. Si je te revois encore une fois près d'Alex, ce sera la police de Virginia Beach au complet! DÉCALISSE! HOSTIE DE CRISSE!" (Get out of this store. Get out of our lives. If I see you near Alex one more time, it'll be the entire Virginia Beach police force! SCRAM! GOD DAMN IT!)
+"Get lost, Vera!" Chloé’s voice was a low, dangerous command. "<lang="fr-CA" trans="Get out of this store. Get out of our lives. If I see you near Alex one more time, it'll be the entire Virginia Beach police force! SCRAM! GOD DAMN IT!">Sors de ce magasin. Sors de nos vies. Si je te revois encore une fois près d'Alex, ce sera la police de Virginia Beach au complet! DÉCALISSE! HOSTIE DE CRISSE!</lang>"
 
-The final, uniquely Québécois expletives, delivered with such force, seemed to physically push Vera back. She looked wildly around, seeing the disapproving stares of shoppers, and the distinct, almost approving nods from the few who understood French. The older Québécoise woman even let out a soft, satisfied "*Bien dit, ma fille!*" (Well said, my girl!).
+The final, uniquely Québécois expletives, delivered with such force, seemed to physically push Vera back. She looked wildly around, seeing the disapproving stares of shoppers, and the distinct, almost approving nods from the few who understood French. The older Québécoise woman even let out a soft, satisfied "<lang="fr-CA" trans="Well said, my girl!">Bien dit, ma fille!</lang>"
 
 Vera’s face crumpled. Her delusion, her last vestiges of control, had been utterly demolished by a petite young woman speaking a language whose meaning was terrifyingly clear. Without another word, Vera turned and fled down the aisle, disappearing into the depths of ValueMart.
 
-As Vera scurried away, Chloé’s fury instantly evaporated, replaced by a deep concern for Alex. She and Megan turned to him, their expressions softening. "*Ça va, mon cœur?*" she asked gently. (Are you okay, my heart?)
+As Vera scurried away, Chloé’s fury instantly evaporated, replaced by a deep concern for Alex. She and Megan turned to him, their expressions softening. "<lang="fr-CA" trans="Are you okay, my heart?">Ça va, mon cœur?</lang>" she asked gently.
 
 Alex looked at them, at his two protectors, his eyes shining with an emotion too deep for his AAC to fully capture. He simply reached out and took both of their hands, his grip tight and unwavering. Vera's power over him was well and truly broken.
 
@@ -7833,7 +7921,7 @@ Alex looked at them, at his two protectors, his eyes shining with an emotion too
 
 In the sudden, blessed quiet of the ValueMart aisle, the lingering energy of the confrontation slowly dissipated. Vera was long gone. Chloé and Megan formed a tight, protective circle around Alex, their hands a comforting weight on his shoulders.
 
-"*Ça va, mon cœur?*" Chloé asked again, her voice a soft, gentle murmur. (Are you okay, my heart?)
+"<lang="fr-CA" trans="Are you okay, my heart?">Ça va, mon cœur?</lang>" Chloé asked again, her voice a soft, gentle murmur.
 
 Alex took a long, shuddering breath and gave a small nod. He was shaken, but the raw terror had been replaced by a profound sense of relief.
 
@@ -7853,7 +7941,7 @@ Chloé shook her head, her expression grim and realistic. "No," she said. "She's
 
 Alex listened to them, to his two protectors already planning their next strategic move. But he wasn't thinking about Vera anymore. He was just looking at them—his best friend, his wife, the fierce lioness who had just defended him in her heart language, and his favorite cousin, his steadfast guardian, who was his unbreakable shield. He was just so incredibly glad to have his two most favorite women in the whole world at his side.
 
-CAN WE FINISH SHOPPING NOW? his AAC device voiced, the words a simple, resolute statement. I AM STILL HUNGRY.
+<aac>Can we finish shopping now?</aac> his AAC device voiced, the words a simple, resolute statement. <aac>I am still hungry.</aac>
 
 A slow, proud smile spread across Chloé's face. He wasn't retreating. He was refusing to let Vera chase them out of their own day. "Yeah," she said, her voice full of a quiet, fierce pride. "Yeah, let's finish our shopping."
 
@@ -7887,6 +7975,8 @@ He let out a shaky breath, hugging Chloé back tightly. He had executed his firs
 
 ### Gearing Up & A New Sanctuary
 
+**Date:** 2004-01-08 at 10:00 America/New_York
+
 #### Gearing Up
 
 The rest of the week was a happy, domestic blur of preparation. On Thursday, they made a trip to the CCHR bookstore, a place that had felt intimidating and lonely to Alex just a few months ago. This time, they weren't alone. Megan, having officially moved into the Miller's guest room for the semester, came with them, a cheerful and essential extra set of hands.
@@ -7914,6 +8004,8 @@ They climbed into Chloé's familiar full-sized bed, the space a mirror of his ow
 ## The Final Severance
 
 ### The Empty Seat & The Letter
+
+**Date:** 2004-01-12 at 09:00 America/New_York
 
 #### The Empty Seat
 
@@ -7955,7 +8047,7 @@ The word "wife" hit Vera with the force of a physical blow. She stared from Jame
 
 Alex, flanked by his protectors, was no longer the isolated boy she had manipulated. He was an adult in his own home. He typed on his AAC.
 
-VERA. I MADE MY CHOICE. MY LIFE IS WITH CHLOÉ. He paused, then delivered the final, definitive severance. PLEASE LEAVE ME AND MY WIFE ALONE.
+<aac>Vera. I made my choice. My life is with Chloé.</aac> He paused, then delivered the final, definitive severance. <aac>Please leave me and my wife alone.</aac>
 
 Vera’s face crumpled. It was true. The rings, the words, their united front—it was all real. Her desperate hope of trapping him, of securing her future, was evaporating. The cold dread in her stomach intensified, the *suspicion* of her pregnancy now a terrifying, solitary burden.
 
@@ -8031,7 +8123,7 @@ The simple, clinical truth cut through the emotional chaos. Thomas and Sophie Ma
 
 Alex, hearing his mother state the fact he knew to be true, lifted his head. He looked at Chloé, at the fire in her eyes, and at Megan, at her unwavering support. He reached for his AAC, his fingers moving with a new, shaky resolve.
 
-SHE IS LYING, his device voiced, the words a quiet but firm declaration. IT IS NOT POSSIBLE. IT IS A LIE. I JUST WANT THIS TO BE OVER.
+<aac>She is lying,</aac> his device voiced, the words a quiet but firm declaration. <aac>It is not possible. It is a lie. I just want this to be over.</aac>
 
 "Of course it is, son," James said, his voice a low, dangerous growl as he looked down at the letter. "It's a cruel, calculated, and pathetic lie."
 
@@ -8042,6 +8134,8 @@ The lie, in all its monstrous cruelty, had been officially launched. But in that
 ## The Unraveling Lie
 
 ### Part 1: A Family's Resolve & A New Beginning
+
+**Date:** 2004-01-26 at 10:00 America/New_York
 
 #### A Family's Resolve
 
@@ -8079,7 +8173,7 @@ James and Emily looked at each other and nodded in unanimous, resolute agreement
 
 Alex, who had been listening to this debate about his future, felt a surge of empowerment. He was surrounded by a team of warriors, all ready to fight for him. He looked at Megan, at the brilliant, strategic mind of his favorite cousin. He looked at Chloé, at the unwavering, absolute belief in her eyes. He was not a victim. He was a part of this team. He reached for his AAC, his fingers moving with a new, steady resolve.
 
-YES, his device voiced, the single word a powerful, definitive command. DO IT. I WANT THE DNA TEST.
+<aac>Yes,</aac> his device voiced, the single word a powerful, definitive command. <aac>Do it. I want the DNA test.</aac>
 
 The decision was made. The strategy was set. They were no longer just defending against Vera's attack; they were launching a counter-offensive, armed with the one weapon she could never defeat: the truth.
 
@@ -8145,7 +8239,7 @@ One afternoon, as he and Chloé were working together on a lab assignment, disse
 
 Alex was completely absorbed in the task, fascinated by the creature's unique physiology, its ability to regenerate. He typed a question to Chloé, his AAC device full of a genuine, intellectual curiosity that had been muted for months.
 
-IF IT CAN REGENERATE A WHOLE ARM, COULD WE DESIGN A SUPPORT BRACE FOR AN INJURED ARM TO HELP IT HEAL IN THE RIGHT SHAPE?
+<aac>If it can regenerate a whole arm, could we design a support brace for an injured arm to help it heal in the right shape?</aac>
 
 Chloé looked up from her own work, a slow, brilliant smile spreading across her face. She saw the old Alex, the brilliant, curious, problem-solving Alex, shining through. "That," she said, her voice full of a quiet pride, "is a fantastic question, Alex. I have no idea. But I bet we could figure it out."
 
@@ -8154,6 +8248,8 @@ From the end of the table, Megan lowered her book, a look of pure, unadulterated
 In that moment, surrounded by the quiet hum of the science lab, with his wife on one side and his favorite cousin on the other, both looking at him with absolute belief in his brilliance, a new, shared passion was born. It wasn't just about code or language anymore. It was about the intricate, beautiful, and often fragile machinery of life itself. And for the first time in a very long time, Alex felt truly, completely, and boundlessly hopeful about the future.
 
 ### Part 2: Vera’s Reckoning & Un Avenir Sans Fardeau
+
+**Date:** 2004-02-18 at 14:00 America/New_York
 
 #### Vera’s Reckoning – A Mother's Fury, A Daughter's Ruin
 
@@ -8197,7 +8293,7 @@ The color drained completely from Vera’s face. David, dead? Killed in a bar fi
 
 Vera looked defeated, tears streaming down her face. "No! Only Alex! I only ever had sex with Alex and David! I swear! And I cheated on Alex just that once with David. Just once! But with Alex… it was multiple times! So Alex HAS to be the father, right? RIGHT?!" Her voice cracked on the last word, a desperate, almost unhinged plea.
 
-Robyn’s anger flared anew at Vera’s blatant refusal to accept the facts, at her continued, pathetic attempt to implicate Alex. <aac>Right?!</aac> Robyn seethed, her voice dangerously low. "No, Vera, not right! Wrong! Dead wrong! Are you even listening to yourself? The DNA test says Alex is NOT the father! It doesn't matter how many times you were with him! He is medically incapable of fathering a child!"
+Robyn’s anger flared anew at Vera’s blatant refusal to accept the facts, at her continued, pathetic attempt to implicate Alex. "*Right?!*" Robyn seethed, her voice dangerously low. "No, Vera, not right! Wrong! Dead wrong! Are you even listening to yourself? The DNA test says Alex is NOT the father! It doesn't matter how many times you were with him! He is medically incapable of fathering a child!"
 
 Vera began to shake her head again, "But... Alex ejaculated into me! Several times! I know he did!" she pleaded, as if that physical act superseded scientific proof.
 
@@ -8269,7 +8365,7 @@ Alex read the report himself, his eyes tracing the cold, beautiful, scientific w
 
 James then held up the other document. "And this," he said, his voice now a low, dangerous growl, "is a copy of the Cease and Desist order that was delivered to Vera and her mother this afternoon. It details, in no uncertain terms, that she is to have no contact with any of us, ever again. It includes the DNA results and the medical report on your infertility. It is ironclad."
 
-IT'S... REALLY OVER? Alex's device voiced, the words a quiet, hopeful question.
+<aac>It's... really over?</aac> Alex's device voiced, the words a quiet, hopeful question.
 
 "It's really over, cuz," Megan said, squeezing his shoulder. "She has no move left to make. She's been legally and scientifically checkmated."
 
@@ -8282,6 +8378,8 @@ Later that night, after the Masons had gone back next door, the house settled in
 Chloé smiled at her, a look of profound, sisterly gratitude passing between them. The conversation didn't need to be had. This was the plan. This was the team. The three of them, together, were ready to start their new, unburdened life.
 
 ### Part 3: Building the Sanctuary
+
+**Date:** 2004-02-21 at 08:30 America/New_York
 
 The day after the Cease and Desist was confirmed, a new kind of energy filled the Miller house. The heavy, anxious weight of the legal battle was gone, replaced by a bright, purposeful sense of mission. It was time to build the sanctuary.
 
@@ -8301,9 +8399,11 @@ She stood in the doorway, a look of profound, happy satisfaction on her face. "O
 
 Alex looked around the room, at the tangible proof of his family's love and his cousin's unwavering commitment. He looked at Chloé, who was beaming, and at Megan, his fierce protector. For the first time in a very long time, the future didn't feel like something to be survived. It felt like something to be excited about.
 
-## A New Beginning
+## The Breaking Point
 
 ### The Morning Commute & The Breaking Point
+
+**Date:** 2004-02-23 at 06:30 America/New_York
 
 #### The Morning Commute
 
@@ -8319,7 +8419,7 @@ With James's help, Alex transferred into the passenger seat. Chloé slid behind 
 
 Alex grinned, the morning light catching the simple gold band on his finger. He reached into his jacket pocket and pulled out his "Quantum Note QN-300." It was a wedding present from all four of their parents, a tool for the moments when his main communicator was packed away. His thumbs moved deftly over the tiny, backlit keyboard. The device's speaker was small, its synthesized voice simpler and more robotic than his main one, but the message was clear.
 
-READY, MRS. MILLER. DON'T BE LATE FOR BIOLOGY.
+<aac>Ready, Mrs. Miller. Don't be late for biology.</aac>
 
 Chloé laughed, a bright, happy sound that filled the car. "Right. Wouldn't want to get on Dr. Sharma's bad side on day one."
 
@@ -8337,7 +8437,7 @@ They found their first class—General Biology with Dr. Sharma—and chose a spo
 
 Before Alex could type, Chloé, who was in on the plan, reached out and offered her hand to Sarah. "Chloé Miller," she said, her voice full of warmth and gratitude for this girl who had clearly been an ally. "Thank you for being so kind to him last semester. Things were... very difficult."
 
-SARAH, IT IS REALLY GOOD TO SEE YOU, Alex's device voiced, his tone conveying deep, genuine appreciation. VERA IS GONE. CHLOÉ AND I ARE MARRIED NOW. I AM BACK FOR GOOD.
+<aac>Sarah, it is really good to see you,</aac> Alex's device voiced, his tone conveying deep, genuine appreciation. <aac>Vera is gone. Chloé and I are married now. I am back for good.</aac>
 
 Sarah's jaw dropped slightly as she looked at their matching gold wedding bands, then her expression turned to one of absolute delight. "Married? Oh, Alex, that's the best news I've heard all year! I knew it!" she said, looking at Chloé. "When he talked about you last semester, his whole face lit up. I knew you were the one who was important." She then beamed at them both. "Wow. Okay, this is the best start to a semester ever. It's so good to see you looking so happy and safe."
 
@@ -8355,19 +8455,19 @@ Sarah’s kind face lit up. "I'd love that," she said, her gaze shifting to Alex
 
 They found a quiet corner table in the bustling café. After Chloé returned with the drinks, Alex took a slow, steadying breath, his fingers moving to the keyboard of his "Quantum Communicator XT."
 
-SARAH, the device voiced, the tone calm but imbued with a deep seriousness. THANK YOU. FOR LAST SEMESTER. FOR BEING KIND TO ME. I… I DIDN'T KNOW HOW TO RESPOND THEN. I WAS IN A BAD SITUATION.
+<aac>Sarah,</aac> the device voiced, the tone calm but imbued with a deep seriousness. <aac>Thank you. For last semester. For being kind to me. I… I didn't know how to respond then. I was in a bad situation.</aac>
 
 "You don't have to thank me, Alex," Sarah said softly. "I could see you were going through something. I was just glad to be a friendly face."
 
-IT WAS MORE THAN THAT, Alex typed, his pace picking up. YOU SAW THE TRUTH. ABOUT VERA. YOU TRIED TO WARN ME, AND I DIDN'T LISTEN. I'M SO SORRY.
+<aac>It was more than that,</aac> Alex typed, his pace picking up. <aac>You saw the truth. About Vera. You tried to warn me, and I didn't listen. I'm so sorry.</aac>
 
 "You have nothing to be sorry for," Sarah insisted gently. "You were in an impossible situation."
 
-A tremor went through Alex's hands as he typed the next part, the memory raw and vivid. WHEN... WHEN SHE TOOK ME ON THAT BUS TRIP... IT WAS A NIGHTMARE. IN RICHMOND, AT THE FIRST BUS CHANGE, I KNEW I HAD MADE A MISTAKE. I REMEMBERED THE ESCAPE HATCH MY COUSIN MEGAN HAD OFFERED ME. I WISHED SO BADLY THAT I COULD JUST CALL HER AND HAVE HER COME AND GET ME.
+A tremor went through Alex's hands as he typed the next part, the memory raw and vivid. <aac>When... when she took me on that bus trip... it was a nightmare. In Richmond, at the first bus change, I knew I had made a mistake. I remembered the escape hatch my cousin Megan had offered me. I wished so badly that I could just call her and have her come and get me.</aac>
 
 Chloé’s eyes widened slightly. This was the first time she was hearing this level of detail. She listened, her heart aching.
 
-THEN, WHEN WE WERE DRIVING THROUGH ROANOKE, Alex continued, I REMEMBERED WHAT YOU SAID. HOW YOU SAW IT. I THOUGHT, 'SHE TRIED TO WARN ME, AND I DIDN'T LISTEN.' I WANTED TO CALL YOU. I WANTED TO TELL YOU THAT YOU WERE RIGHT. AND BY THE TIME WE GOT TO NASHVILLE, I KNEW FOR SURE. I KNEW THE WHOLE TRIP WAS A TERRIBLE, TERRIBLE MISTAKE. BUT IT WAS TOO LATE. I WAS TRAPPED.
+<aac>Then, when we were driving through Roanoke,</aac> Alex continued, <aac>I remembered what you said. How you saw it. I thought, 'She tried to warn me, and I didn't listen.' I wanted to call you. I wanted to tell you that you were right. And by the time we got to Nashville, I knew for sure. I knew the whole trip was a terrible, terrible mistake. But it was too late. I was trapped.</aac>
 
 The raw honesty of his confession hung in the air. Chloé’s hand found his arm, her grip a firm, grounding pressure. Sarah’s face was a mask of profound, aching empathy.
 
@@ -8375,11 +8475,11 @@ The raw honesty of his confession hung in the air. Chloé’s hand found his arm
 
 The clinical, academic term for his experience, spoken with such validating certainty, was a release. Alex let out a shuddering breath, the sheer emotional weight of the confession suddenly overwhelming him. He slumped slightly in his chair, his focus turning inward, his hands gripping his armrests. The noise of the café, once a dull hum, was suddenly a roaring in his ears.
 
-Chloé saw the signs instantly. She leaned in close, her voice a low, soothing murmur of their safe language. "*Respirez avec moi, Alex. Je suis là. Tu es en sécurité,*" she whispered in Québécois French. (Breathe with me, Alex. I'm here. You're safe.) She placed her hand over his, stilling their trembling.
+Chloé saw the signs instantly. She leaned in close, her voice a low, soothing murmur of their safe language. "<lang="fr-CA" trans="Breathe with me, Alex. I'm here. You're safe.">Respirez avec moi, Alex. Je suis là. Tu es en sécurité,</lang>" she whispered in Québécois French. She placed her hand over his, stilling their trembling.
 
 Sarah watched, her expression full of a quiet, professional respect for their bond. She gave them space, waiting patiently. After a long moment, Alex’s breathing evened out. He turned his gaze from Chloé back to Sarah, his eyes full of a deep, weary gratitude.
 
-THANK YOU, SARAH, he typed, the message simple. FOR UNDERSTANDING.
+<aac>Thank you, Sarah,</aac> he typed, the message simple. <aac>For understanding.</aac>
 
 "Always, Alex," Sarah replied, her voice thick with emotion. She looked at both of them, at their unshakable partnership. "You two have something really special. I'm just so glad you're back together, and that you're safe."
 
@@ -8411,7 +8511,7 @@ A stunned silence fell as Alex, Chloé, and Megan looked at each other, trying t
 
 "What we're saying," James said, a loving smile breaking through his serious expression, "is that we think it's time the three of you got your own place."
 
-Alex's eyes widened. An apartment? For them? The thought was both thrilling and terrifying. Chloé’s jaw dropped in surprise. He immediately thought of the cost, the logistics. BUT... COLLEGE... MONEY..., he began to type.
+Alex's eyes widened. An apartment? For them? The thought was both thrilling and terrifying. Chloé’s jaw dropped in surprise. He immediately thought of the cost, the logistics. <aac>But... college... money...,</aac> he began to type.
 
 Thomas held up a hand, anticipating the question. "That's the other part of this, son," he said. "This isn't us kicking you out. This is us wanting to invest in your future. All four of us. We want to fund a two-bedroom apartment for you. One room for you and Chloé, and one for Megan. We'll take care of the rent and utilities so that you can all focus on what's important: your health, your studies, and learning how to be partners in your own home."
 
@@ -8419,7 +8519,7 @@ Chloé turned to Alex, her face a mirror of his own shocked gratitude. Her first
 
 The sheer generosity of the offer, the profound vote of confidence from their united family, was overwhelming. This wasn't just about being given a place to live; it was about their parents fully understanding and supporting their unique, three-person sanctuary.
 
-YOU... YOU WOULD REALLY DO THAT? FOR US? Alex's device voiced, the synthesized words full of a quiet, profound awe.
+<aac>You... you would really do that? For us?</aac> Alex's device voiced, the synthesized words full of a quiet, profound awe.
 
 "Without a second's hesitation," James Miller said, his voice thick with emotion. "You three are the best part of all of us. You deserve a happy, independent life. And we want to help you build it."
 
@@ -8435,7 +8535,7 @@ The excitement of finding their first apartment settled into a quiet, purposeful
 
 "The parents are amazing," she said. "But I was thinking... it would be nice to be able to afford a pizza on a Friday night. And more importantly," she added, her expression turning serious, "we need to start our 'Survival Fund' for Washington. We can't rely on them forever."
 
-Alex nodded, his focus absolute. I AGREE, his Quantum Communicator XT voiced. A JOB. FOR BOTH OF US. ON CAMPUS.
+Alex nodded, his focus absolute. <aac>I agree,</aac> his Quantum Communicator XT voiced. <aac>A job. For both of us. On campus.</aac>
 
 The next day, between classes, they went to the student services office. The plan clicked into place with a perfect symmetry. Chloé saw a posting for a "Library Circulation Desk Assistant" and her face lit up. A few listings down, Alex pointed to one that read: "Student Aide, Academic Computer Labs."
 
@@ -8481,13 +8581,13 @@ She looked from Chloé to Alex. "He says it completely changed their lives. No l
 
 Alex and Chloé looked at each other. The same thought, the same memory, sparked in their eyes at the exact same time.
 
-THE CHRISTMAS PRESENT, Alex's Quantum Note voiced into the quiet room.
+<aac>The Christmas present,</aac> Alex's Quantum Note voiced into the quiet room.
 
 Megan’s face broke into a knowing smile. "Yeah, cuz. The Christmas present."
 
 Chloé's head snapped up, her exhaustion replaced by a new, fierce determination. "The 'Family Adventure Package'," she said, the words a rediscovered promise.
 
-IT'S TIME, Alex typed. WE BITE THE BULLET. WE GET THE VAN.
+<aac>It's time,</aac> Alex typed. <aac>We bite the bullet. We get the van.</aac>
 
 "Yes," Chloé agreed, her voice now firm. "Yes, we do. Tonight. We call the parents, and we tell them we're cashing it in."
 
@@ -8496,6 +8596,8 @@ Megan sat back, a look of profound, sisterly pride on her face. Her part of the 
 ## The Apartment Hunt
 
 ### Part 1: The Excitement and the Learning Curve & The Discovery
+
+**Date:** 2004-02-28 at 09:00 America/New_York
 
 #### The Excitement and the Learning Curve
 
@@ -8523,7 +8625,7 @@ Alex, Chloé, and Megan were speechless. They had come in ready to start a negot
 
 "Okay," she finally managed to say, a happy, watery laugh escaping her. "Okay. Let's find an apartment."
 
-They all dove into the task, a multi-generational task force on a mission. While their fathers debated logistics, Alex and Chloé were lost in the dream of it. LOOK AT THAT KITCHEN, Alex typed on his Quantum Note. COUNTER SPACE!
+They all dove into the task, a multi-generational task force on a mission. While their fathers debated logistics, Alex and Chloé were lost in the dream of it. <aac>Look at that kitchen,</aac> Alex typed on his Quantum Note. <aac>Counter space!</aac>
 
 Chloé leaned over his shoulder, a happy grin on her face. "And look at that living room! Our sofa would fit perfectly by that window."
 
@@ -8545,7 +8647,7 @@ Alex’s own face had fallen. The dream of independent travel, a freedom he had 
 
 Chloé immediately reached over and took one of his hands. Megan, seeing his distress, took the other, her grip firm and reassuring.
 
-IT'S OKAY, CHLOÉ, his device voiced softly, though the message was as much for himself as it was for her. WE HAVE THE VAN COMING. YOU TWO ARE MY RIDE. WE ARE A TEAM.
+<aac>It's okay, Chloé,</aac> his device voiced softly, though the message was as much for himself as it was for her. <aac>We have the van coming. You two are my ride. We are a team.</aac>
 
 "Damn right we are," Megan said, squeezing his hand.
 
@@ -8597,7 +8699,7 @@ They met the agent, a harried-looking man named Gary, in the lobby. "Right this 
 
 He led them to the elevator and pressed the "up" button. Nothing happened. The light didn't illuminate. He pressed it again, harder this time. Still nothing. A flicker of annoyance crossed his face as he jabbed the button repeatedly.
 
-IS THE ELEVATOR WORKING? Alex's device asked, its synthesized voice calm and direct.
+<aac>Is the elevator working?</aac> Alex's device asked, its synthesized voice calm and direct.
 
 "Yeah, yeah, it's just... sticky sometimes," Gary muttered, now pressing the button with his thumb. "Maintenance must be doing a reset or something. It was working fine this morning."
 
@@ -8619,23 +8721,23 @@ They turned and walked away, leaving the agent standing alone in front of his br
 
 The discouraging day of failed apartment tours left them feeling deflated. The next afternoon, trying to clear their heads, Chloé and Alex went for a long, winding drive through the sprawling residential heart of Virginia Beach. As they turned onto Indian River Road, a large, familiar-looking complex came into view.
 
-"Wait a second," Alex typed on his Quantum Note, his head turning to get a better look. PULL IN HERE, CHLOÉ.
+<aac>Wait a second,</aac> Alex typed on his Quantum Note, his head turning to get a better look. <aac>Pull in here, Chloé.</aac>
 
 "Here?" she asked, looking at the sign. "Chesapeake Crossings? Do you know this place?"
 
-I USED TO LIVE HERE, his device voiced, a note of surprise in the synthesized tone. WHEN I WAS A LITTLE KID. FROM 1989 TO 1991. I REMEMBER IT.
+<aac>I used to live here,</aac> his device voiced, a note of surprise in the synthesized tone. <aac>When I was a little kid. From 1989 to 1991. I remember it.</aac>
 
 Chloé pulled their Avalon into the complex, driving slowly. The two-story buildings, with their weathered vinyl siding, were older, but the grounds were well-kept. As they meandered through the parking lots, Alex suddenly pointed, his hand trembling slightly.
 
-STOP. RIGHT THERE.
+<aac>Stop. Right there.</aac>
 
 Chloé brought the car to a halt. He was pointing at a ground-floor apartment on Maize Court. There, breaking the line of the curb, was a simple, asphalt curb cut ramp, weathered and cracked with age.
 
-CHLOÉ. THAT RAMP, Alex typed, his voice full of a dawning, disbelieving awe. THE LANDLORD PUT THAT IN FOR US. SO I COULD GET MY CHAIR ONTO THE SIDEWALK. THAT WAS MY APARTMENT. I CAN'T BELIEVE IT'S STILL HERE.
+<aac>Chloé. That ramp,</aac> Alex typed, his voice full of a dawning, disbelieving awe. <aac>The landlord put that in for us. So I could get my chair onto the sidewalk. That was my apartment. I can't believe it's still here.</aac>
 
 Chloé stared, her own eyes wide with wonder. The ramp was a tangible piece of his history. On the surface, the complex now looked more than perfect; it felt like destiny.
 
-IT FEELS… LIKE A SIGN, Alex typed. MAYBE WE SHOULD LOOK.
+<aac>It feels… like a sign,</aac> Alex typed. <aac>Maybe we should look.</aac>
 
 A new sense of hope bloomed. They drove to the leasing office and scheduled a tour for the following afternoon, feeling more optimistic than they had in weeks.
 
@@ -8659,7 +8761,7 @@ Her words solidified the fear they were all feeling. Chloé immediately agreed. 
 
 Alex, hearing their immediate, protective consensus, reached for his AAC, his fingers moving with a slow, deliberate finality.
 
-CALL THEM IN THE MORNING, his device stated, its voice calm but carrying the unshakeable weight of a commander issuing a final order. CANCEL THE TOUR. WE ARE NOT LIVING THERE. EVER.
+<aac>Call them in the morning,</aac> his device stated, its voice calm but carrying the unshakeable weight of a commander issuing a final order. <aac>Cancel the tour. We are not living there. Ever.</aac>
 
 Thomas Mason nodded grimly from his chair. "He's right. If one building has that flaw, they all have it. It's a tinderbox."
 
@@ -8673,7 +8775,7 @@ The morning they were supposed to tour Chesapeake Crossings was grey and somber,
 
 After their afternoon classes, Chloé and Alex were driving home, both quiet and contemplative. As Chloé brought the Avalon to a stop at the stop sign for the Buckner Boulevard exit, Alex’s gaze drifted to the large, well-maintained apartment complex directly across the street. He saw a large "Now Leasing" banner.
 
-He nudged Chloé’s arm and pointed. CHLOÉ. WHAT ABOUT THERE? his Quantum Note voiced.
+He nudged Chloé’s arm and pointed. <aac>Chloé. What about there?</aac> his Quantum Note voiced.
 
 On a shared, unspoken whim, she turned into the apartment complex. As they walked toward the leasing office, Chloé pulled out her phone and started a video call. "Megan," she said, "we're checking out a place on a whim. Be our eyes and ears from afar."
 
@@ -8685,7 +8787,7 @@ Mrs. Gable explained that the unit was already equipped with grab bars and that 
 
 From the phone, Megan’s voice was full of excitement. "Guys. This is it. This is the one."
 
-CHLOÉ. THIS IS THE ONE, Alex's device voiced, a profound certainty in its tone.
+<aac>Chloé. This is the one,</aac> Alex's device voiced, a profound certainty in its tone.
 
 "It really is," she breathed. She turned to Mrs. Gable. "We need to call our parents. Right now. Can they come see it?"
 
@@ -8711,6 +8813,8 @@ As they left the office, the weight of the past month of searching lifted comple
 
 ### Part 2: Project Freedom & Shopping for a Van
 
+**Date:** 2004-02-29 at 13:00 America/New_York
+
 #### Project Freedom
 
 The apartment hunt on Saturday had been an exhilarating success, cementing the first half of their new future. On Sunday afternoon, the "family of six" plus Megan reconvened in the Millers' living room to tackle the second, equally important project: cashing in the Christmas present. The mission was to find the perfect accessible van.
@@ -8729,9 +8833,9 @@ The screen filled with the image of a shiny new Holt Wayfarer. The four parents 
 
 Alex watched them all, a quiet, intense focus in his eyes. He wasn't just a passenger in this decision; he was the lead engineer. He had spent the morning on the websites of accessibility vendors, and he knew exactly what to look for. He wheeled himself closer to the desk, his gaze fixed on the optional features list for the minivan. He spotted a potential disaster.
 
-WAIT, his Quantum Communicator XT voiced, the single word cutting through the chatter. Everyone stopped and looked at him. He pointed to a specific line on the screen.
+<aac>Wait,</aac> his Quantum Communicator XT voiced, the single word cutting through the chatter. Everyone stopped and looked at him. He pointed to a specific line on the screen.
 
-STOWAWAY SEATING, his device read aloud. THE SECOND-ROW SEATS FOLD INTO THE FLOOR. THAT MEANS THERE ARE COMPARTMENTS BUILT INTO THE CHASSIS. He paused, his fingers flying across the keyboard. THOSE COMPARTMENTS WILL MAKE IT IMPOSSIBLE FOR THE VENDOR TO DO A FULLY LOWERED FLOOR CONVERSION. WE CANNOT GET THAT OPTION.
+<aac>StowAway seating,</aac> his device read aloud. <aac>The second-row seats fold into the floor. That means there are compartments built into the chassis.</aac> He paused, his fingers flying across the keyboard. <aac>Those compartments will make it impossible for the vendor to do a fully lowered floor conversion. We cannot get that option.</aac>
 
 A hush fell over the room. It was a critical, expert observation that none of them had considered. The very feature a typical family would want was the one thing that would make the van useless for them.
 
@@ -8827,13 +8931,15 @@ As they drove back to Lisa Court, the three of them were already making plans. T
 
 ### A Quiet Day Trip & The Three Musketeers
 
+**Date:** 2004-03-06 at 09:00 America/New_York
+
 #### A Quiet Day Trip
 
 The first week of March 2004 arrived, bringing with it CCHR's Spring Break. The lease on their first apartment was signed, the move-in date a tangible promise on the horizon. The week stretched before them, an open expanse of time to simply be together and dream.
 
 The morning after the successful apartment and car hunt, the three of them were having a lazy breakfast at the Miller house. Alex was watching a nature documentary.
 
-I WISH WE COULD JUST DRIVE TO STANSTEAD, his Quantum Note voiced, a wistful tone in its simpler, synthesized voice. SEE YOUR FAMILY. SHOW THEM PICTURES OF THE NEW APARTMENT.
+<aac>I wish we could just drive to Stanstead,</aac> his Quantum Note voiced, a wistful tone in its simpler, synthesized voice. <aac>See your family. Show them pictures of the new apartment.</aac>
 
 Chloé looked at him, her heart aching with a familiar empathy. "I know, my love," she said softly, taking his hand. "And we will. Soon."
 
@@ -8849,7 +8955,7 @@ This was their first real "outing" as a married couple without the loving, prote
 
 They spent a long time in the cool darkness of the Appalachian Cove exhibit, watching the otters swim their slick, joyful loops. In the Virginia's World of Darkness gallery, Alex was captivated by the silent flight of a barn owl. He would point, and Chloé would lean in, reading the placards aloud, her voice a soft murmur against the ambient sounds of the museum.
 
-He used his Quantum Note to share his observations, his insights sharp and full of a genuine wonder that made Chloé’s heart swell with pride. THE BIOMECHANICS OF A BAT'S WING ARE INCREDIBLY EFFICIENT, he typed as they watched the small creatures navigate their enclosure. THEY ARE THE ONLY MAMMAL CAPABLE OF TRUE, SUSTAINED FLIGHT.
+He used his Quantum Note to share his observations, his insights sharp and full of a genuine wonder that made Chloé’s heart swell with pride. <aac>The biomechanics of a bat's wing are incredibly efficient,</aac> he typed as they watched the small creatures navigate their enclosure. <aac>They are the only mammal capable of true, sustained flight.</aac>
 
 "You should tell Dr. Sharma that," Chloé said, squeezing his shoulder. "She'd probably give you extra credit."
 
@@ -8869,7 +8975,7 @@ The great sofa debate lasted for nearly an hour, with the parents deadlocked. Wh
 
 They exchanged a look—a silent, perfect communication. This was it.
 
-Alex wheeled over to his parents. WE FOUND ONE, his Quantum Communicator XT announced, its voice cutting through the debate. He led them over to the sectional.
+Alex wheeled over to his parents. <aac>We found one,</aac> his Quantum Communicator XT announced, its voice cutting through the debate. He led them over to the sectional.
 
 The four parents stopped and looked. It was the perfect compromise. "Well, I'll be," James said, a slow, impressed grin spreading across his face. "Kid's got good taste."
 
@@ -8883,21 +8989,21 @@ As they drove home in the Masons' minivan, the mood was triumphant. The furnitur
 
 In the quiet of the minivan, Alex, who had been looking thoughtfully out the window, turned to Chloé and Megan, who were seated on either side of him. He reached for his Quantum Note.
 
-THE APARTMENT... he typed. IT'S TWO BEDROOMS, RIGHT?
+<aac>The apartment...</aac> he typed. <aac>It's two bedrooms, right?</aac>
 
 "That's right," Chloé said, a little confused. "One for us, and one for Megan."
 
-He paused, gathering his thoughts. I REMEMBER... THE FIRST NIGHT I CAME HOME. FROM WASHINGTON. I WAS SO SCARED. AND I NEEDED BOTH OF YOU. WE ALL SLEPT ON THE SOFA BED.
+He paused, gathering his thoughts. <aac>I remember... the first night I came home. From Washington. I was so scared. And I needed both of you. We all slept on the sofa bed.</aac>
 
 Megan and Chloé both looked at him, a wave of deep, loving understanding washing over them. They knew what he was asking.
 
-THIS NEW PLACE... he continued, his vulnerability a profound act of trust. IT'S A BIG CHANGE. I'M... NERVOUS. IT'S NOT HOME YET. I WANT TO FEEL SAFE. I WANT... He looked from Chloé's eyes to Megan's. I WANT US TO SHARE A ROOM. ALL THREE OF US. LIKE WE DID THAT FIRST NIGHT.
+<aac>This new place...</aac> he continued, his vulnerability a profound act of trust. <aac>It's a big change. I'm... nervous. It's not home yet. I want to feel safe. I want...</aac> He looked from Chloé's eyes to Megan's. <aac>I want us to share a room. All three of us. Like we did that first night.</aac>
 
 Chloé’s heart melted. She would have moved heaven and earth to make him feel secure. The thought of him being in a separate room from his two primary protectors while he was still healing felt, in that moment, completely wrong. "Of course, Alex," she said softly, without a moment's hesitation. "Of course. That's a great idea."
 
 Megan, on his other side, immediately chimed in, her voice full of a bright, practical warmth. "That actually makes perfect sense. My work-from-home setup can get pretty messy anyway. It would be way better to turn that second bedroom into a dedicated, three-person office for all of us. We can put our desks in there and keep the bedroom as a pure sanctuary."
 
-A visible wave of relief washed over Alex's face. REALLY? YOU WOULD BOTH BE OKAY WITH THAT?
+A visible wave of relief washed over Alex's face. <aac>Really? You would both be okay with that?</aac>
 
 "Are you kidding?" Megan said, giving his shoulder a firm, reassuring squeeze. "It's the perfect plan."
 
@@ -8911,11 +9017,11 @@ With the large furniture secured and its April delivery scheduled, the next miss
 
 The vast, brightly lit aisles of Landmark were a world of infinite choices. They started in the home goods section, their shopping cart rattling before them.
 
-The towel debate was first. Chloé immediately gravitated towards a set of plush, deep teal towels. Alex, ever the pragmatist, wheeled closer and typed on his Quantum Note. VERY NICE. ALSO VERY EXPENSIVE. ARE WE DRYING OURSELVES WITH CASHMERE?
+The towel debate was first. Chloé immediately gravitated towards a set of plush, deep teal towels. Alex, ever the pragmatist, wheeled closer and typed on his Quantum Note. <aac>Very nice. Also very expensive. Are we drying ourselves with cashmere?</aac>
 
 Megan laughed. "He's got a point, Chloé. We're on a budget." She spotted a display of perfectly good, soft towels in a classic navy blue, on sale. "Compromise?"
 
-COMPROMISE, Alex agreed, and the navy towels went into the cart.
+<aac>Compromise,</aac> Alex agreed, and the navy towels went into the cart.
 
 They moved through the aisles as a seamless team. The next big decision was bedding for their new king-sized bed. As they stood before a wall of sheets and comforters, Alex grew quiet, a flicker of his old anxiety crossing his face.
 
@@ -8927,7 +9033,7 @@ Alex gave a small, hesitant nod.
 
 "She's right, Alex," Chloé added, taking his hand. "I wouldn't want it any other way. The most important thing is that you feel safe. And you're safest when you're with us. Both of us."
 
-His shoulders visibly relaxed. The reassurance, so freely and lovingly given, was exactly what he needed to hear. He looked at the bedding options, his focus returning. He pointed to a simple, cozy-looking comforter set in a warm, neutral grey. THAT ONE.
+His shoulders visibly relaxed. The reassurance, so freely and lovingly given, was exactly what he needed to hear. He looked at the bedding options, his focus returning. He pointed to a simple, cozy-looking comforter set in a warm, neutral grey. <aac>That one.</aac>
 
 "Good choice," Chloé and Megan said in near-perfect unison, which made them all laugh.
 
@@ -8935,7 +9041,7 @@ They found a sturdy set of silverware and simple, white ceramic dishes. In the m
 
 "Okay," she said, holding them up. "These are non-negotiable. For our first morning coffee and hot chocolate in the new place."
 
-NON-NEGOTIABLE, Alex typed, a warm smile spreading across his face.
+<aac>Non-negotiable,</aac> Alex typed, a warm smile spreading across his face.
 
 As they finally made their way to the checkout, their cart was full to bursting with the humble architecture of a first home: bath towels, dishes, a king-sized comforter, a cutting board, a new welcome mat, and three perfect mugs. Chloé swiped their new debit card, and Alex carefully entered the PIN. It was a simple, mundane transaction, but it felt monumental.
 
@@ -8991,7 +9097,7 @@ Alex, from his wheelchair, was the official, and often ruthless, judge. Chloé w
 
 "Keep or donate?" she'd ask, a nostalgic smile on her face.
 
-DONATE, Alex's Quantum Note would voice, its tone deadpan. UNLESS YOU PLAN ON RELIVING YOUR AWKWARD PHASE.
+<aac>Donate,</aac> Alex's Quantum Note would voice, its tone deadpan. <aac>Unless you plan on reliving your awkward phase.</aac>
 
 Megan would laugh, tossing the shirt into the donation bag. "He's right. No mercy."
 
@@ -8999,7 +9105,7 @@ In the afternoon, they migrated across the lawn to the Miller house to tackle Al
 
 "Okay, cuz," she'd say, "time to make some hard choices. *Starship Sentinels* is a definite keep, but what about *Galaxy Marauders 3*?"
 
-KEEP, Alex and Chloé would say in near-perfect unison, a shared, fond memory of their movie night at VDU passing between them.
+<aac>Keep,</aac> Alex's Quantum Note would voice as Chloé said, "Keep," in near-perfect unison, a shared, fond memory of their movie night at VDU passing between them.
 
 The day was filled with these small, intimate moments. They weren't just packing boxes; they were sifting through their shared history, their separate pasts now completely and joyfully intertwined. They were a single, cohesive unit, moving seamlessly between the two houses that had become one combined home. The quiet, happy work was the perfect, peaceful interlude, another brick laid in the foundation of the new life they were all about to build, together.
 
@@ -9009,7 +9115,7 @@ The day was filled with these small, intimate moments. They weren't just packing
 
 On the final Saturday of their Spring Break, the sun was shining, and the air was warm with the promise of spring. After a week of practical errands and quiet domesticity, Alex had an idea.
 
-FAIRLAWN, his Quantum Communicator XT announced at the breakfast table. ALL THREE OF US. TODAY.
+<aac>Fairlawn,</aac> his Quantum Communicator XT announced at the breakfast table. <aac>All three of us. Today.</aac>
 
 Megan, who was planning a quiet day of reading, looked up, a surprised smile on her face. "Me too? Are you sure?"
 
@@ -9017,7 +9123,7 @@ Megan, who was planning a quiet day of reading, looked up, a surprised smile on 
 
 An hour later, they arrived at the familiar, beloved recreation center. After enthusiastically sponsoring a new membership for Megan, they headed for the second floor. This time, however, the routine was different. Alex had a plan. He was already wearing his swimsuit bottoms, water shoes, and a comfortable swim shirt top under his regular clothes.
 
-"You guys go on ahead," he said to Chloé and Megan, a look of quiet, determined independence on his face. "I've got this. I'll meet you on the pool deck."
+<aac>You guys go on ahead,</aac> his device voiced to Chloé and Megan, a look of quiet, determined independence on his face. <aac>I've got this. I'll meet you on the pool deck.</aac>
 
 He didn't need their help in a private restroom this time. He confidently wheeled himself into the men's locker room. He was able to transfer to a bench, change out of his street clothes, and pack everything, including his AAC device, into a locker by himself. It was a simple act, but for him, it was a monumental declaration of independence.
 
@@ -9033,6 +9139,8 @@ For Alex, the moment was perfect. He was in his favorite place, surrounded by hi
 
 ### The Keys & A New (Old) Trusted Friend
 
+**Date:** 2004-04-02 at 15:00 America/New_York
+
 #### The Keys
 
 The first week of April arrived on a wave of warm, sunny Virginia weather, a perfect parallel to the bright hope that filled their small household. The day had finally come. Their apartment was ready.
@@ -9045,7 +9153,7 @@ They met the landlord, Mrs. Gable, who greeted them with a warm, genuine smile.
 
 Chloé took them, her hand trembling slightly. She immediately handed one to Alex and one to Megan. They all looked at their keys, then at each other, their faces beaming with pure, unadulterated joy. This was it. The key to their future, to their first home, just in time for the weekend.
 
-THANK YOU, MRS. GABLE, Alex's device voiced, the words full of a gratitude that went beyond just the keys. FOR EVERYTHING.
+<aac>Thank you, Mrs. Gable,</aac> Alex's device voiced, the words full of a gratitude that went beyond just the keys. <aac>For everything.</aac>
 
 "It's my pleasure," she replied kindly. "Welcome home. Have a wonderful weekend moving in."
 
@@ -9077,7 +9185,7 @@ Megan squeezed his shoulder. "We know you're scared," she added, her voice full 
 
 Alex looked from Chloé's face to Megan's, at the absolute, unconditional love and support in their eyes. He let out a breath he hadn't realized he was holding.
 
-IT'S OURS, his Quantum Communicator XT stated, the two simple words now filled not just with hope, but with a deep and profound sense of security.
+<aac>It's ours,</aac> his Quantum Communicator XT stated, the two simple words now filled not just with hope, but with a deep and profound sense of security.
 
 ***
 
@@ -9123,7 +9231,7 @@ Their final task of the night was a symbolic one: making their new, shared king-
 
 It was in that quiet moment that Alex turned to them, his expression a mixture of exhaustion and a quiet, vulnerable hope.
 
-I NEED A BATH, his Quantum Communicator XT voiced. He paused, his gaze moving from Chloé to Megan and back again. I NEED... BOTH OF YOU. TO HELP. I NEED TO KNOW WE ARE A TEAM. HERE.
+<aac>I need a bath,</aac> his Quantum Communicator XT voiced. He paused, his gaze moving from Chloé to Megan and back again. <aac>I need... both of you. To help. I need to know we are a team. Here.</aac>
 
 The request hung in the air, a profound act of trust. He needed to be sure that the fortress of safety he had on Lisa Court had successfully moved with them to this new, unfamiliar place.
 
@@ -9153,7 +9261,7 @@ Alex’s face lit up the moment he saw his cousin. He wheeled over to her, and s
 
 This was it. The moment. Alex looked at Sarah, then back at Megan. He knew, with a quiet, certain instinct, that this was the right time.
 
-SARAH, his Quantum Communicator XT voiced, its tone clear and proud. I WANT YOU TO MEET SOMEONE. THIS IS MEGAN CARTER. SHE IS MY FAVORITE COUSIN. He paused, his gaze full of a profound, uncomplicated love as he looked at Megan. AND MY MOST FAVORITE WOMAN IN THE WHOLE WIDE WORLD.
+<aac>Sarah,</aac> his Quantum Communicator XT voiced, its tone clear and proud. <aac>I want you to meet someone. This is Megan Carter. She is my favorite cousin.</aac> He paused, his gaze full of a profound, uncomplicated love as he looked at Megan. <aac>And my most favorite woman in the whole wide world.</aac>
 
 Chloé watched the exchange, a quiet, knowing smile on her face. The test had been deployed.
 
@@ -9166,6 +9274,8 @@ The test had been passed with flying colors. The last, crucial piece of their ne
 ## The Long Wait
 
 ### Part 1: A Marathon, Not a Sprint & A Fragile Sanctuary
+
+**Date:** 2004-06-08 at 14:00 America/New_York
 
 #### A Marathon, Not a Sprint
 
@@ -9187,7 +9297,7 @@ Megan shook her head, a look of grim, cynical understanding on her face. "That's
 
 "I know, honey," James said, his expression one of paternal empathy. "And we'll keep fighting. But the vendor was very clear with me. He said to be prepared for this to be a marathon, not a sprint. They'll likely deny it the first time, we'll appeal, they'll ask for more documentation... Realistically, we're looking at nine months to a year before we see a final approval. If we're lucky."
 
-Alex, who had been listening from his spot at the table, wheeled back a few inches. He'd been through this before. He knew the drill. I TOLD YOU, his device voiced, the tone one of grim resignation but not defeat. IT'S A BATTLE. WE JUST HAVE TO KEEP PUSHING.
+Alex, who had been listening from his spot at the table, wheeled back a few inches. He'd been through this before. He knew the drill. <aac>I told you,</aac> his device voiced, the tone one of grim resignation but not defeat. <aac>It's a battle. We just have to keep pushing.</aac>
 
 "And we will, son," James said, his voice full of a quiet, fierce resolve. "We will stay on them every single week. I just don't want you getting your hopes up for a quick delivery. For now, we'll just have to make do. We can buy a new battery for the old communicator to tide you over."
 
@@ -9271,7 +9381,7 @@ James slid the official denial letter across the table. Chloé snatched it and r
 
 The room was silent for a long moment. Alex had been listening, his expression unreadable. But inside, a familiar, cold rage was building. It was the rage of powerlessness. He wheeled himself to the table, his movements sharp and precise. His fingers flew across the keyboard of his "functional" device, which was, of course, plugged into the wall.
 
-SO, his AAC voiced, the synthesized tone cold and sharp. SOMEONE IN AN OFFICE IN ANOTHER STATE, WHO HAS NEVER MET ME, WHO HAS NEVER SEEN ME STRUGGLE TO REACH A BOOK ON A SHELF, THINKS THEY KNOW MY BODY BETTER THAN MY DOCTORS. BETTER THAN MY PHYSICAL THERAPIST. BETTER THAN MY FAMILY. He paused, his gaze locking with his father's. THEY THINK THEY KNOW BETTER THAN ME.
+<aac>So,</aac> his AAC voiced, the synthesized tone cold and sharp. <aac>Someone in an office in another state, who has never met me, who has never seen me struggle to reach a book on a shelf, thinks they know my body better than my doctors. Better than my physical therapist. Better than my family.</aac> He paused, his gaze locking with his father's. <aac>They think they know better than me.</aac>
 
 "Yes, son," James said, his voice a low growl of shared anger. "They do. They think if they say 'no' enough times, we'll get tired and go away." He then reached into his briefcase and pulled out another, even thicker, stack of papers. "And now, we prove them wrong."
 
@@ -9289,7 +9399,7 @@ Chloé was the tip of the spear. Her anger from the initial denial had cooled in
 
 "Okay," she said, her voice crisp and business-like. "Section C: 'Detailed description of how the patient's current equipment fails to meet their daily medical and functional needs.' Let's give them a novel." She looked at Alex. "Let's start with the communicator. How many times did the battery die on you last week?"
 
-Alex, his own anger now a cold, hard resolve, began to type. SEVEN TIMES DURING CLASS. FOUR TIMES AT WORK. TWICE WHILE YOU WERE IN THE SHOWER.
+Alex, his own anger now a cold, hard resolve, began to type. <aac>Seven times during class. Four times at work. Twice while you were in the shower.</aac>
 
 Chloé transcribed his words, her handwriting sharp and angry. "Good," she muttered. "Let's add that the single USB 1.1 port makes transferring class assignments a ten-minute ordeal, causing him to fall behind his peers."
 
@@ -9321,7 +9431,7 @@ Just a few dozen feet away, in the glass-walled computer lab, Alex was in his el
 
 Today, a student was struggling with a corrupted file for a graphic design class. The young woman was near tears, convinced her entire mid-term project was lost.
 
-THE FILE HEADER IS CORRUPTED, BUT THE CORE DATA SEEMS INTACT, Alex's device voiced after a few moments of diagnostic work. I CAN REBUILD THE HEADER, BUT SOME OF THE FORMATTING MIGHT BE LOST.
+<aac>The file header is corrupted, but the core data seems intact,</aac> Alex's device voiced after a few moments of diagnostic work. <aac>I can rebuild the header, but some of the formatting might be lost.</aac>
 
 "I don't care about the formatting! Can you just get the images back?" she pleaded.
 
@@ -9345,17 +9455,19 @@ Chloé's head snapped up, her blood running cold. She was out from behind the de
 
 She immediately knelt in front of his wheelchair, her movements calm and practiced, her presence a desperate anchor in his swirling storm. She put her hands firmly on his knees, providing a grounding, steady pressure.
 
-"*Alex, mon amour, je suis là,*" she whispered, her voice a low, soothing murmur of their safe language. (Alex, my love, I am here.) "*Regarde-moi. Juste moi. Tu es en sécurité. Tu es ici, avec moi, dans la bibliothèque.*" (Look at me. Just me. You are safe. You are here, with me, in the library.)
+"<lang="fr-CA" trans="Alex, my love, I am here.">Alex, mon amour, je suis là,</lang>" she whispered, her voice a low, soothing murmur of their safe language. "<lang="fr-CA" trans="Look at me. Just me. You are safe. You are here, with me, in the library.">Regarde-moi. Juste moi. Tu es en sécurité. Tu es ici, avec moi, dans la bibliothèque.</lang>"
 
 She didn't try to touch his hands or face, knowing it would be too much. She just kept her hands on his knees, kept her voice a low, steady hum, repeating the same grounding phrases over and over. Slowly, painstakingly, her voice began to cut through the roaring in his head. His trembling began to subside. His rigid posture softened. After what felt like an eternity, his wide, terrified eyes finally focused on hers.
 
 He let out a long, shuddering sob, the storm breaking.
 
-"*Je t'ai,*" she whispered, her own tears now flowing freely. (I've got you.)
+"<lang="fr-CA" trans="I've got you.">Je t'ai,</lang>" she whispered, her own tears now flowing freely.
 
 She stayed with him, right there on the floor of the computer lab, until his breathing was even and the last of the tremors had passed. The library, their sanctuary, had been violated by a ghost from his past. But their partnership, the deep, unshakable foundation of their life together, had held. The accommodation hadn't just been a convenience; it had been a lifeline.
 
 ### Part 2: The Aftermath & The Approval
+
+**Date:** 2004-10-12 at 17:30 America/New_York
 
 #### The Aftermath
 
@@ -9365,17 +9477,17 @@ He took a shaky breath and leaned forward just enough to indicate what he needed
 
 After a long moment, he gave her a gentle squeeze, a signal that he was okay. As she loosened her embrace, he reached for his keyboard, his hands still trembling slightly.
 
-I AM OKAY, his device voiced, the tone a little shaky but resolute. I AM SORRY.
+<aac>I am okay,</aac> his device voiced, the tone a little shaky but resolute. <aac>I am sorry.</aac>
 
 "You have nothing to be sorry for," Chloé whispered, wiping a tear from her own cheek. "Do you want to go home?"
 
-He shook his head, his determination returning. NO. I WANT TO FINISH MY SHIFT. He looked towards the circulation desk, then back at her. AND YOU NEED TO FINISH YOURS. WE CAN'T LET IT WIN.
+He shook his head, his determination returning. <aac>No. I want to finish my shift.</aac> He looked towards the circulation desk, then back at her. <aac>And you need to finish yours. We can't let it win.</aac>
 
 Chloé's heart ached with a fierce, proud love for him. Even after a terrifying meltdown, his first instinct was to reclaim his space, to refuse to be driven out by the ghosts of his past.
 
 "Okay," she said softly. "Okay, we finish our shifts. But you promise me—if you feel it coming back, even a little, you use your communicator to call my desk. Immediately. Deal?"
 
-DEAL, he typed.
+<aac>Deal,</aac> he typed.
 
 She gave his hand one last squeeze and, with a reassuring look at the head librarian who had been watching from a distance, walked back to her post at the circulation desk. Alex took another deep, centering breath and turned back to the student's corrupted file. With a quiet, focused intensity, he went back to work.
 
@@ -9393,7 +9505,7 @@ The last hour of Chloé's shift passed in a blur of routine tasks. But through i
 
 She gathered her things and walked over to Alex's table. "Ready to go home?" she asked softly.
 
-He gave a single, firm nod. YES, his device voiced, the word simple and full of a deep, weary longing. HOME.
+He gave a single, firm nod. <aac>Yes,</aac> his device voiced, the word simple and full of a deep, weary longing. <aac>Home.</aac>
 
 Chloé gently took the handles of his wheelchair, her touch a familiar, comforting weight. It was an unspoken agreement, an act of care that he accepted without question. Tonight, he didn't need to be independent; he needed to be taken care of.
 
@@ -9409,7 +9521,7 @@ Megan went to work in the kitchen. She didn't ask what he wanted; she already kn
 
 She soon emerged from the kitchen carrying three plates. On each was a perfectly golden-brown grilled ham and cheese sandwich, served with a side of crispy potato chips and a tall glass of ice-cold milk. She handed one plate to Chloé, then turned to Alex.
 
-MEGAN, his Quantum Communicator XT voiced softly from its stand near the sofa. SIT WITH US. PLEASE.
+<aac>Megan,</aac> his Quantum Communicator XT voiced softly from its stand near the sofa. <aac>Sit with us. Please.</aac>
 
 "Of course, cuz," she said, her voice full of a deep, unwavering love.
 
@@ -9459,6 +9571,10 @@ Chloé was beside him in an instant, her arms wrapping around him in a fierce, c
 
 ### Delivery Day & A New Day on Campus
 
+**Date:** 2005-10-28 at 10:00 America/New_York
+
+![Inside their sunlit Virginia Beach apartment in October 2005 with blue, green, and yellow ceramic mugs on the kitchen counter behind them, twenty-year-old Alex Miller rises upright at full height in the motorized standing mode of his new matte-black Quantum Glide power wheelchair to hug Chloé eye-to-eye while Megan smiles through happy tears.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg)
+
 #### Delivery Day
 
 The air in Alex and Chloé's apartment across the street from CCHR was thick with an almost unbearable anticipation. It was a crisp autumn day, nearly a year after the family had made the decision to pursue new equipment for Alex. A year of specialists, evaluations, mountains of paperwork, and a grinding, persistent battle with the insurance company had all led to this moment. Today was Delivery Day.
@@ -9489,7 +9605,7 @@ After a long, perfect moment, they slowly pulled apart, their hands still linked
 
 The new, more natural-sounding synthesized voice spoke the words, clear and full of a wonder that was all Alex's.
 
-CHLOÉ... I CAN SEE YOUR EYES.
+<aac>Chloé... I can see your eyes.</aac>
 
 A fresh wave of happy tears streamed down Chloé's face. As she squeezed his hand, Alex, still standing, turned his gaze to his cousin. Megan was standing nearby, her own face a mask of pure, unadulterated pride and joy for him. He opened his other arm, a silent, clear invitation.
 
@@ -9507,7 +9623,7 @@ The morning after Delivery Day, Alex woke before the alarm, his mind buzzing wit
 
 He quietly transferred into his new chair. As he drove into the kitchen, he saw Megan already sitting at the kitchen table, her laptop open, the soft glow of the screen illuminating her face. She looked up, a warm, conspiratorial smile on her face. "And where do you think you're going, Mister?" she whispered playfully. "Big plans this morning?"
 
-He smiled back and typed on his Quantum Note. MAKING HOT CHOCOLATE. A SURPRISE. FOR CHLOÉ.
+He smiled back and typed on his Quantum Note. <aac>Making hot chocolate. A surprise. For Chloé.</aac>
 
 Megan's smile widened. "I'm in," she whispered back. "I'll be your silent partner in crime, just in case something goes wrong."
 
@@ -9527,13 +9643,13 @@ Chloé took another sip, her eyes never leaving Alex's face. "So," she began sof
 
 Alex's smile widened. He gestured for them to follow him to the kitchen table. He sat, the chair smoothly lowering him to a perfect height, and typed on his new Quantum Communicator Pro V.
 
-TALL, the device voiced, a note of simple wonder in its more natural tone. I FEEL TALL. AND... CAPABLE. He paused, then added, IT WAS GOOD. MAKING THE HOT CHOCOLATE. I FELT... USEFUL.
+<aac>Tall,</aac> the device voiced, a note of simple wonder in its more natural tone. <aac>I feel tall. And... capable.</aac> He paused, then added, <aac>It was good. Making the hot chocolate. I felt... useful.</aac>
 
 The word "useful" hung in the air, so full of a quiet, profound longing that it made both Chloé's and Megan's hearts ache. Chloé reached across the table and took his hand. "You've always been useful, Alex. You're the smartest person I know."
 
 "But this is different," she added, her voice full of a bright, new excitement. "This is a whole new thing for us." Her eyes lit up with an idea. "Are you hungry? Do you want to... I don't know... help me make some pancakes? For real this time? As a team?"
 
-A look of pure, unadulterated joy spread across Alex's face. YES.
+A look of pure, unadulterated joy spread across Alex's face. <aac>Yes.</aac>
 
 For the next half-hour, their small kitchen was filled with the sounds and smells of their first true culinary collaboration. Chloé mixed the batter, and Alex, standing at his accessible counter section with Megan providing a steady hand when needed, was in charge of the electric griddle. He carefully poured the batter, and for the very first time in his life, he flipped a pancake.
 
@@ -9545,7 +9661,7 @@ They ate at their small kitchen table, the stacks of slightly misshapen but deli
 
 Sunday evening settled over their small apartment, a quiet, comfortable end to a revolutionary weekend. The excitement of Alex's new freedom still hummed in the air. After a simple dinner of leftovers, Alex wheeled over to the small shelf where they kept their modest collection of DVDs.
 
-MOVIE NIGHT? his Quantum Communicator Pro V voiced, its new, clearer speakers filling the room. ON MY SCREEN THIS TIME.
+<aac>Movie night?</aac> his Quantum Communicator Pro V voiced, its new, clearer speakers filling the room. <aac>On my screen this time.</aac>
 
 A warm, happy smile spread across Chloé's face. For the past year, movie nights had consisted of the three of them huddling together, squinting at a small MagnaByte laptop screen. "I thought you'd never ask," she said. "Your turn to pick."
 
@@ -9553,7 +9669,7 @@ He selected an old favorite, a classic, famously terrible sci-fi film they had a
 
 Megan, who had been cleaning up in the kitchen, came into the living room, a playful, long-suffering sigh on her lips. "Are we really watching *Galaxy Marauders 3* again?" she asked, but her eyes were twinkling. "I thought we agreed that movie was a cinematic war crime."
 
-IT IS A MASTERPIECE, Alex typed, a grin on his face.
+<aac>It is a masterpiece,</aac> Alex typed, a grin on his face.
 
 "It's his celebration," Chloé said, "he gets to pick the masterpiece."
 
@@ -9569,7 +9685,7 @@ Before Alex could type, Megan answered from his other side, her voice a quiet, k
 
 Alex looked at Megan and gave her a small, grateful nod. He then typed to confirm.
 
-IT'S... EASIER FOR ME. IT HELPS ME PROCESS WHAT I'M HEARING.
+<aac>It's... easier for me. It helps me process what I'm hearing.</aac>
 
 "Oh," Chloé said, a wave of understanding and love washing over her. It was another small, essential detail about the incredible, complex mind of the man she loved, a detail his cousin already knew from a lifetime of quiet observation. "Of course. That makes perfect sense."
 
@@ -9587,11 +9703,11 @@ They were both off from their work-study jobs today, so after their morning clas
 
 "Okay," Chloé said, pulling out her notes as they entered the vast, quiet space. "I need to find a few books on early 20th-century archiving techniques. What are you looking for?"
 
-THERE'S A SPECIFIC HISTORY TEXT I NEED, his Quantum Communicator Pro V voiced, its tone clear and steady. DR. HARRISON MENTIONED IT IN HIS LECTURE. IT SHOULD BE IN THE AMERICAN HISTORY SECTION, UPSTAIRS.
+<aac>There's a specific history text I need,</aac> his Quantum Communicator Pro V voiced, its tone clear and steady. <aac>Dr. Harrison mentioned it in his lecture. It should be in the American History section, upstairs.</aac>
 
 Out of pure, loving habit, Chloé turned towards the stacks. "Okay, what's the call number? I'll go grab it for you."
 
-Alex stopped her with a look, a small, triumphant smile playing on his lips. I'VE GOT IT, he typed.
+Alex stopped her with a look, a small, triumphant smile playing on his lips. <aac>I've got it,</aac> he typed.
 
 Chloé's eyes widened, and then she smiled back, a look of pure, dawning joy on her face. "Oh," she said softly. "Of course you do."
 
@@ -9605,7 +9721,7 @@ When he returned to the table where Chloé was waiting, she didn't say anything.
 
 She started to head towards their usual table, a prized spot nestled conveniently next to a pillar with a highly-coveted electrical outlet. Alex, however, gently steered his chair in the opposite direction, towards a large, empty table bathed in the sunlight streaming through one of the library's massive picture windows. It was a beautiful spot, but it was in the middle of the room, nowhere near a power source.
 
-HOW ABOUT HERE? he asked.
+<aac>How about here?</aac> he asked.
 
 Chloé stopped, looked at the table, and then back at him, and she understood completely. She looked at her own MagnaByte laptop, then at his new communicator, both with their brand-new, long-lasting batteries. A wide, liberated grin spread across her face.
 
@@ -9617,6 +9733,8 @@ They settled in, spreading their books and notes across the wide, sun-drenched t
 
 ### The Power Couple of Campus & Graduation Day
 
+**Date:** 2006-03-15 at 14:00 America/New_York
+
 #### The Power Couple of Campus
 
 The CCHR Virginia Beach campus in the spring of 2006 was Alex and Chloé's kingdom. Alex, now twenty, was a master of his "Quantum Glide" power chair, navigating the busy hallways of the Advanced Technology Center with an effortless confidence that turned heads. His new communicator was lightning-fast. Chloé was his equal partner, walking beside him, their rhythm perfectly in sync.
@@ -9627,7 +9745,7 @@ One afternoon, a young woman named Jessica, a student from his statistics class,
 
 "Alex, you have to help me," she said, gesturing wildly at her screen. "My spreadsheet for my final project is completely messed up. The formulas are all broken, and it's due tomorrow!"
 
-IT'S OKAY, his Quantum Communicator Pro V voiced, its tone calm and reassuring. LET ME TAKE A LOOK.
+<aac>It's okay,</aac> his Quantum Communicator Pro V voiced, its tone calm and reassuring. <aac>Let me take a look.</aac>
 
 For the next fifteen minutes, Alex was a paragon of focused competence. He methodically diagnosed the problem—a circular reference in a complex formula—and patiently walked her through the steps to fix it. He was kind, he was brilliant, and he didn't make her feel foolish for her mistake.
 
@@ -9635,7 +9753,7 @@ Jessica was completely captivated. She had seen Alex in class, but this was the 
 
 "Wow," she said, leaning a little closer, placing a hand on his arm. "You're, like, a total genius with this stuff. I would have been completely lost without you." She either didn't see, or chose to ignore, the simple gold wedding band on his left hand.
 
-Alex, focused entirely on the screen, didn't seem to notice the gesture. IT IS A COMMON MISTAKE, he typed. YOU JUST NEED TO CHECK YOUR CELL RANGES. He finalized the fix and turned the monitor back towards her. IT SHOULD BE WORKING NOW.
+Alex, focused entirely on the screen, didn't seem to notice the gesture. <aac>It is a common mistake,</aac> he typed. <aac>You just need to check your cell ranges.</aac> He finalized the fix and turned the monitor back towards her. <aac>It should be working now.</aac>
 
 "You're a lifesaver," she breathed, her smile now a clear invitation. "Hey, I owe you one. Maybe I could buy you a coffee sometime? To say thank you?"
 
@@ -9643,17 +9761,17 @@ From her post at the circulation desk, Chloé watched the entire exchange, a slo
 
 Alex, however, was beautifully, simply, and completely oblivious to the subtext. He took her offer at face value.
 
-THAT IS A KIND OFFER, JESSICA, BUT I AM GOING TO HAVE COFFEE WITH MY WIFE AFTER OUR SHIFT, his device stated, the tone polite and matter-of-fact. He gestured with his head towards the front of the library. CHLOÉ IS WAITING FOR ME. I AM GLAD I COULD HELP YOU WITH YOUR SPREADSHEET.
+<aac>That is a kind offer, Jessica, but I am going to have coffee with my wife after our shift,</aac> his device stated, the tone polite and matter-of-fact. He gestured with his head towards the front of the library. <aac>Chloé is waiting for me. I am glad I could help you with your spreadsheet.</aac>
 
 Jessica's face flushed with a brief wave of embarrassment as she finally followed his gaze and saw Chloé, who gave her a small, friendly, and completely unthreatening wave. "Oh," Jessica said, her voice a little smaller. "Right. Of course. Well, uh... thanks again." She gathered her things and hurried away.
 
 Alex watched her go, a little confused by her abrupt departure, before turning back to his work. A moment later, his communicator pinged with a new instant message. It was from Chloé's MagnaByte laptop at the front desk.
 
-NICE JOB, GURU, the message read. TRY NOT TO BREAK TOO MANY HEARTS. YOU'RE A MARRIED MAN, YOU KNOW.
+*Nice job, guru,* the message read. *Try not to break too many hearts. You're a married man, you know.*
 
 Alex looked up and met her gaze across the library. He grinned, and for the first time, a flicker of understanding dawned on his face. He quickly typed a reply.
 
-ONLY EVER YOURS.
+*Only ever yours.*
 
 She smiled back, a private, perfect communication in their shared, quiet kingdom.
 
@@ -9681,11 +9799,11 @@ Mark's confident smile faltered. He followed her gaze and saw Alex, who gave him
 
 Chloé watched him go, then turned her gaze back to the computer lab, a soft, amused smile on her face. A moment later, an instant message popped up on the screen of her MagnaByte laptop. It was from Alex.
 
-HE SHOOTS, HE MISSES. BETTER LUCK NEXT TIME, MARK.
+*He shoots, he misses. Better luck next time, Mark.*
 
 She laughed quietly, her fingers flying across the keyboard in response.
 
-DON'T GET COCKY, MILLER. YOU'RE THE ONLY ONE ON THE TEAM.
+*Don't get cocky, Miller. You're the only one on the team.*
 
 He looked up and met her gaze across the library. His synthesized voice wasn't needed. The look they shared was a private, perfect communication, a silent affirmation of a bond that was so complete, so absolute, that the rest of the world simply faded away.
 
@@ -9697,7 +9815,7 @@ The CCHR café in the Kempsville Building was packed with the lunchtime rush, a 
 
 "I'm telling you," Sarah said, laughing, "if I have to calculate one more standard deviation, my brain is going to melt."
 
-I FIND IT SOOTHING, Alex's device voiced, a hint of his dry humor in the synthesized tone. THE LOGIC IS VERY CALM.
+<aac>I find it soothing,</aac> Alex's device voiced, a hint of his dry humor in the synthesized tone. <aac>The logic is very calm.</aac>
 
 "Of course you do, you weirdo," Chloé teased, bumping his shoulder with hers. "Some of us prefer the chaotic beauty of English literature."
 
@@ -9705,7 +9823,7 @@ Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a 
 
 As they were finishing their meal, the conversation turned back to the previous semester. "I just want to say one more time, Alex," Sarah said, her expression turning serious and sincere. "I'm so glad you're okay. I was genuinely worried about you."
 
-Alex's own expression softened. He reached across the table and, in a simple, profound gesture of friendship and gratitude, pulled her into a warm, one-armed hug. I AM GLAD YOU ARE MY FRIEND, SARAH, he typed after they pulled apart.
+Alex's own expression softened. He reached across the table and, in a simple, profound gesture of friendship and gratitude, pulled her into a warm, one-armed hug. <aac>I am glad you are my friend, Sarah,</aac> he typed after they pulled apart.
 
 Across the crowded café, Jessica and Mark were watching. Mark just raised an eyebrow in surprise. Jessica, however, scowled. "Can you believe that?" she muttered to Mark, her voice dripping with a petty, jealous spite. "Right in front of his wife. She just lets him hug other girls like that?"
 
@@ -9731,11 +9849,11 @@ Megan was their unwavering support system, the cheerleader for their final push 
 
 The day of his capstone presentation was a triumph. He presented his design to a panel of three computer science professors, his arguments clear, logical, and revolutionary. At the end, he took a deep breath.
 
-AND NOW, his device voiced, A BRIEF, PARTIALLY FUNCTIONAL DEMONSTRATION.
+<aac>And now,</aac> his device voiced, <aac>a brief, partially functional demonstration.</aac>
 
 He launched the prototype application. A new, sleeker interface appeared on his screen. The professors leaned in, their expressions a mixture of surprise and intense interest. He typed a single starting word: "The." A series of contextually relevant phrases instantly appeared. He selected one with a single click.
 
-THE THEORETICAL FRAMEWORK OF THIS PROJECT IS BASED ON…
+<aac>The theoretical framework of this project is based on…</aac>
 
 The professors were stunned. It was a working proof-of-concept that went far beyond the requirements of the assignment. It wasn't just a capstone project; it was a powerful statement of who he was, a brilliant fusion of his lived experience and his profound technical skill.
 
@@ -9753,7 +9871,7 @@ The moment the organ began to play the opening notes of "Pomp and Circumstance,"
 
 His carefully constructed composure began to fray. A tremor started in his hands, and he discreetly adjusted the high-fidelity earplugs he was wearing.
 
-Chloé saw it instantly. She didn't make a scene. She just reached over and placed a firm, grounding hand on his knee, her touch a silent, powerful anchor. "*Respirez, mon amour,*" she murmured, her voice a private current in the ocean of noise. "*C'est juste de la joie. Je te tiens.*" (Breathe, my love. It's just joy. I've got you.)
+Chloé saw it instantly. She didn't make a scene. She just reached over and placed a firm, grounding hand on his knee, her touch a silent, powerful anchor. "<lang="fr-CA" trans="Breathe, my love.">Respirez, mon amour,</lang>" she murmured, her voice a private current in the ocean of noise. "<lang="fr-CA" trans="It's just joy. I've got you.">C'est juste de la joie. Je te tiens.</lang>"
 
 Her voice, her touch, her language—it was the perfect combination. The roaring in his head subsided. He took a long, shuddering breath and found his focus again, just as the moment arrived.
 
@@ -9779,6 +9897,8 @@ They had done it. They had faced down trauma, navigated the challenges of colleg
 
 ### Part 1: The Launch & A Sweet Discovery
 
+**Date:** 2006-07-22 at 05:00 America/Toronto
+
 #### The Launch
 
 The late July morning on Lisa Court was a study in organized chaos. The brand-new, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready to be filled. This wasn't the final move to Washington—that was still a month away—but the beginning of a final, grand adventure: a two-week "farewell tour" up the coast, culminating in Megan Carter's first-ever trip to Canada.
@@ -9793,7 +9913,7 @@ The goodbyes were a long, loving, and tearful affair.
 
 "And if you get lost," James added, giving Alex's shoulder a proud squeeze, "remember what I taught you. The Tappan Zee Bridge is your friend."
 
-"*Amusez-vous bien, mes amours,*" Sophie said, kissing each of them on both cheeks. "*Et Megan, bienvenue au Canada, en avance!*" (Have fun, my loves. And Megan, welcome to Canada, in advance!)
+"<lang="fr-CA" trans="Have fun, my loves.">Amusez-vous bien, mes amours,</lang>" Sophie said, kissing each of them on both cheeks. "<lang="fr-CA" trans="And Megan, welcome to Canada, in advance!">Et Megan, bienvenue au Canada, en avance!</lang>"
 
 With a final round of hugs and promises to call, the three of them piled into the van. Chloé was behind the wheel, Megan was in the passenger seat, and Alex was in his secure, locked-down position in the middle, a perfect command center.
 
@@ -9815,7 +9935,7 @@ Lunch was a quintessential road trip experience at a bustling service area on th
 
 Back on the road, with Chloé now at the wheel, they followed the sacred Miller family plan to bypass New York City traffic. At Exit 11, they left the Turnpike for the Garden State Parkway. The Parkway took them north to I-287, which became the New York State Thruway, leading them west towards the wide expanse of the Tappan Zee Bridge.
 
-DAD MADE A GOOD CALL, Alex typed, sending a text message to his father. TAPPAN ZEE IS WIDE OPEN.
+*Dad made a good call,* Alex typed, sending a text message to his father. *Tappan Zee is wide open.*
 
 On the other side of the Hudson River, they transitioned onto the scenic Hutchinson River Parkway, which seamlessly became Connecticut's State Route 15—the Merritt Parkway. The road was beautiful, but its narrow lanes kept Chloé alert at the wheel.
 
@@ -9849,7 +9969,7 @@ She pulled the Holt Wayfarer up to the Canada Border Services Agency (CBSA) boot
 
 Chloé, as was her absolute right, immediately and politely responded in her native language, handing him her Canadian passport first. "*Bonjour, Monsieur,*" she said, her Québécois French warm and confident.
 
-The officer, without missing a beat, switched seamlessly to French. "*Bonjour. Vos documents, s'il vous plaît.*" (Hello. Your documents, please.)
+The officer, without missing a beat, switched seamlessly to French. "<lang="fr-CA" trans="Hello. Your documents, please.">Bonjour. Vos documents, s'il vous plaît.</lang>"
 
 Chloé handed over the neat stack of documents: her Canadian Passport, Virginia Driver's License, and NEXUS card; Alex's U.S. Passport, Virginia State ID, and NEXUS card; and Megan's U.S. Passport, Virginia Driver's License, and NEXUS card.
 
@@ -9871,11 +9991,11 @@ The moment the gate lifted and their van rolled onto Canadian soil, a palpable s
 
 Chloé navigated the familiar streets of Stanstead, a fond smile on her face, and pulled the large Holt Wayfarer into her aunt and uncle's driveway. The front door of the cheerful house flew open and Geneviève Leclerc rushed out, her face beaming with pure delight.
 
-"*Mes amours! Vous êtes enfin arrivés!*" she cried, enveloping Chloé in a fierce, loving hug the moment she stepped out of the van. (My loves! You've finally arrived!)
+"<lang="fr-CA" trans="My loves! You've finally arrived!">Mes amours! Vous êtes enfin arrivés!</lang>" she cried, enveloping Chloé in a fierce, loving hug the moment she stepped out of the van.
 
 Her warm gaze then fell on Alex as Chloé operated the van's lift. Geneviève's eyes widened in amazement as he emerged, not in the manual chair she remembered, but in his sleek, new power chair. "Alex! My goodness, look at you! So handsome!"
 
-Alex smiled, his AAC device voicing a warm greeting in Québécois French. BONJOUR, TANTE GENEVIÈVE. IT IS SO GOOD TO SEE YOU. (Hello, Aunt Geneviève.)
+Alex smiled, his AAC device voicing a warm greeting in Québécois French. <aac><lang="fr-CA" trans="Hello, Aunt Geneviève.">Bonjour, Tante Geneviève.</lang> It is so good to see you.</aac>
 
 After another round of welcoming hugs, Chloé took Megan's arm, pulling her forward. "*Tante, je te présente Megan, la cousine d'Alex,*" she said, before seamlessly switching to English for Megan's benefit. "Auntie, this is Alex's cousin, Megan. It's her first time in Canada!"
 
@@ -9891,9 +10011,9 @@ She sighed, a sound of fond resignation for a world that was gone. "If you cross
 
 Chloé nodded, a flicker of sadness in her eyes. "I know, Tante. We're prepared."
 
-Alex, who had been listening intently, typed a response. I REMEMBER, his synthesized voice said, a note of melancholy in the tone. IT IS A SHAME. I LIKED THE 'ONE TOWN'.
+Alex, who had been listening intently, typed a response. <aac>I remember,</aac> his synthesized voice said, a note of melancholy in the tone. <aac>It is a shame. I liked the 'one town'.</aac>
 
-"*Moi aussi, mon cher. Moi aussi,*" Geneviève said, patting his hand. (Me too, my dear. Me too.) She then brightened, shaking off the somber mood. "*Mais!* You are here now, for a whole week! We will have a wonderful time. Now, tell me everything!"
+"<lang="fr-CA" trans="Me too, my dear. Me too.">Moi aussi, mon cher. Moi aussi,</lang>" Geneviève said, patting his hand. She then brightened, shaking off the somber mood. "*Mais!* You are here now, for a whole week! We will have a wonderful time. Now, tell me everything!"
 
 The new reality was set. Their visit, unlike the fluid, borderless adventure of their youth, would be confined to one country. But within that country, a week of new memories with family awaited them.
 
@@ -9919,7 +10039,7 @@ The reality of the new rules hit them with a sudden, frustrating thud. "Oh," Chl
 
 A disappointed silence fell over the table. All of their fluid, easy plans of weaving back and forth between their two hometowns were impossible.
 
-Alex, who had been listening intently, watched the disappointment on Chloé's face. He reached for his AAC. CHLOÉ. IT’S OKAY. WE CAN MAKE A NEW PLAN. WHAT IF WE DO ALL THE CANADA THINGS FIRST? THEN, ON OUR LAST DAY, WE OFFICIALLY LEAVE, AND SPEND THE WHOLE DAY ON THE AMERICAN SIDE BEFORE WE DRIVE TO THE AIRPORT.
+Alex, who had been listening intently, watched the disappointment on Chloé's face. He reached for his AAC. <aac>Chloé. It’s okay. We can make a new plan. What if we do all the Canada things first? Then, on our last day, we officially leave, and spend the whole day on the American side before we drive to the airport.</aac>
 
 Chloé looked at him, a new idea sparking. "You're right," she said, her practical nature taking over. She turned to her aunt. "Okay, what about this? We spend from now until Thursday morning here in Quebec. We'll do Montréal, we'll drive around the Townships, and have the big family dinner. Then, on Thursday, we say our goodbyes and officially cross back into the U.S. That gives us all day Thursday to be tourists in Derby Line and Newport before our flight."
 
@@ -9945,7 +10065,7 @@ After a wonderful breakfast, the three of them said a temporary goodbye to Aunt 
 
 "Well, it's just after ten," she said. "Our check-in at the hotel isn't until three. We've got about five hours to kill. What do you guys want to do?"
 
-Alex thought for a moment, a slow grin spreading across his face as he typed. I THINK, his device voiced, THAT WE SHOULD BEGIN OUR TRIP THE SAME WAY WE ENDED OUR LAST ONE. WITH A QUEST FOR FORBIDDEN KNOWLEDGE.
+Alex thought for a moment, a slow grin spreading across his face as he typed. <aac>I think,</aac> his device voiced, <aac>that we should begin our trip the same way we ended our last one. With a quest for forbidden knowledge.</aac>
 
 Megan, who was in the back with Alex, looked confused. "Forbidden knowledge? What are you talking about?"
 
@@ -9961,13 +10081,13 @@ The Stanstead corner store was just as they remembered it. They browsed the aisl
 
 "It's true," Chloé confirmed. "It’s a shame, too. The chocolate is the best."
 
-I’VE ALWAYS WONDERED WHAT IT TASTES LIKE, Alex’s device voiced wistfully.
+<aac>I’ve always wondered what it tastes like,</aac> Alex’s device voiced wistfully.
 
 "Wait a second," Chloé said, her eyes lighting up. She pointed to a bright blue bag hanging on a hook right next to the display. The logo was the same, but the name was different: Koko-Bons. The bag showed a picture of small, bite-sized chocolate eggs. Chloé grabbed the bag and read the description.
 
 "'Bite-sized milk chocolate eggs, filled with a milk and hazelnut cream.' Guys... there's no toy. It's just the chocolate!"
 
-A look of genuine delight dawned on Alex's face. SO… WE CAN ACTUALLY BUY THESE ONES?
+A look of genuine delight dawned on Alex's face. <aac>So… we can actually buy these ones?</aac>
 
 "Yes! They're totally legal!" Chloé said triumphantly. She reached for a bag, then paused, her practical nature taking over. "But... you know what? Let's not risk it. Imagine trying to explain the subtle difference to a U.S. border officer who's having a bad day. It's not worth the hassle. These will have to be a 'Canada-only' treat for us."
 
@@ -9975,7 +10095,7 @@ Alex and Megan both nodded, understanding immediately. The potential stress was 
 
 "But," Chloé added, her grin returning, "that doesn't mean we can't enjoy them now." She turned to Megan. "And it's time for French lesson number two."
 
-She held up the bag. "*On va manger des chocolats,*" she said slowly and clearly. (We are going to eat some chocolates.)
+She held up the bag. "<lang="fr-CA" trans="We are going to eat some chocolates.">On va manger des chocolats,</lang>" she said slowly and clearly.
 
 "*On... va... manger... des... chocolats,*" Megan repeated, her pronunciation clumsy but enthusiastic.
 
@@ -9989,13 +10109,15 @@ It was a small victory, but a deeply satisfying one. Alex finally got to taste a
 
 ### Part 2: A Walk Through a Changed Town & Tensions at the Deli
 
+**Date:** 2006-07-23 at 10:30 America/Toronto
+
 #### A Walk Through a Changed Town
 
 After finishing their Koko-Bons on the park bench, a sense of satisfaction settled over the three of them.
 
 "So," Chloé said, checking the time. "Still four and a half hours to kill before we can check in. What's next on the grand tour?"
 
-SHOW ME MORE OF YOUR CHILDHOOD, Alex typed. WHERE DID YOU GO TO SCHOOL?
+<aac>Show me more of your childhood,</aac> Alex typed. <aac>Where did you go to school?</aac>
 
 Chloé’s face lit up. "Great idea! Come on."
 
@@ -10045,25 +10167,25 @@ They walked towards the corner, back towards Canada. As they prepared to step on
 
 "*Bonjour,*" the officer said, before switching to English, the default for anyone walking from the U.S. side. "Afternoon, folks. Just a quick spot check, can I see your travel documents, please?"
 
-"*Bonjour, Monsieur. Bien sûr,*" Chloé replied, her Québécois French flowing naturally and catching the officer slightly by surprise. "*Voici nos documents.*" (Hello, sir. Of course. Here are our documents.)
+"<lang="fr-CA" trans="Hello, sir. Of course.">Bonjour, Monsieur. Bien sûr,</lang>" Chloé replied, her Québécois French flowing naturally and catching the officer slightly by surprise. "<lang="fr-CA" trans="Here are our documents.">Voici nos documents.</lang>"
 
 She handed over her Canadian passport and her NEXUS card. Alex and Megan, in turn, presented their U.S. passports and NEXUS cards.
 
-The officer's eyebrows raised slightly at her fluent, local-sounding French. His own French became a little warmer as he took the documents. "*Merci. Alors, quel est le but de votre visite au Canada aujourd'hui?*" (Thank you. So, what is the purpose of your visit to Canada today?)
+The officer's eyebrows raised slightly at her fluent, local-sounding French. His own French became a little warmer as he took the documents. "<lang="fr-CA" trans="Thank you. So, what is the purpose of your visit to Canada today?">Merci. Alors, quel est le but de votre visite au Canada aujourd'hui?</lang>"
 
-"Nous séjournons à l'hôtel ici à Stanstead pour la semaine pour rendre visite à ma famille," Chloé explained. "Nous étions juste à la bibliothèque pour un moment." (We are staying at the hotel here in Stanstead for the week to visit my family. We were just at the library for a bit.)
+"<lang="fr-CA" trans="We are staying at the hotel here in Stanstead for the week to visit my family.">Nous séjournons à l'hôtel ici à Stanstead pour la semaine pour rendre visite à ma famille,</lang>" Chloé explained. "<lang="fr-CA" trans="We were just at the library for a bit.">Nous étions juste à la bibliothèque pour un moment.</lang>"
 
-The officer nodded, looking at Alex's documents. Alex then used his AAC, its synthesized voice also in perfect Québécois French. C'EST MA PREMIÈRE VISITE DEPUIS SIX ANS. C'EST BON D'ÊTRE DE RETOUR. (This is my first visit in six years. It's good to be back.)
+The officer nodded, looking at Alex's documents. Alex then used his AAC, its synthesized voice also in perfect Québécois French. <aac><lang="fr-CA" trans="This is my first visit in six years. It's good to be back.">C'est ma première visite depuis six ans. C'est bon d'être de retour.</lang></aac>
 
 The officer then turned to Megan, his expression still professional as he looked at her U.S. passport. "And you, Miss?" he asked, switching back to English.
 
 "It's my first visit ever," Megan said, her voice friendly and clear. "I'm with them. We're all here for the week to visit family."
 
-The officer looked from the U.S. passports to Chloé, the picture of their cross-border life becoming clear. He smiled. "*Eh bien, bienvenue chez nous, alors,*" he said to all of them, the phrase a warm welcome back and a welcome for the first time. (Well, welcome home, then.)
+The officer looked from the U.S. passports to Chloé, the picture of their cross-border life becoming clear. He smiled. "<lang="fr-CA" trans="Well, welcome home, then.">Eh bien, bienvenue chez nous, alors,</lang>" he said to all of them, the phrase a warm welcome back and a welcome for the first time.
 
-He handed back their documents. "*Tout est en ordre. Profitez bien de votre semaine.*" (Everything is in order. Enjoy your week.)
+He handed back their documents. "<lang="fr-CA" trans="Everything is in order. Enjoy your week.">Tout est en ordre. Profitez bien de votre semaine.</lang>"
 
-"*Merci beaucoup, Monsieur,*" (Thank you very much, sir) Chloé said.
+"<lang="fr-CA" trans="Thank you very much, sir.">Merci beaucoup, Monsieur,</lang>" Chloé said.
 
 They walked the last few feet to their Holt Wayfarer, the interaction smooth and respectful, a successful navigation of the new, more formal rules of the border. A few minutes later, they pulled into the parking lot of their hotel in Stanstead. The clock on the dashboard read 3:05 PM. As they entered the lobby, the clerk greeted them with a warm smile.
 
@@ -10079,9 +10201,9 @@ The Stanstead hotel room was quiet, a peaceful haven after their long day of tra
 
 Alex was by the window in his wheelchair, looking out at the view. Chloé came to stand behind him, her hands resting gently on his shoulders. Megan was curled up in a comfortable armchair, reading a book, a quiet, steady presence in the room.
 
-"*C'est étrange d'être de retour, non?*" Chloé said softly in their shared Québécois French. (It's strange to be back, isn't it?)
+"<lang="fr-CA" trans="It's strange to be back, isn't it?">C'est étrange d'être de retour, non?</lang>" Chloé said softly in their shared Québécois French.
 
-YES, his AAC device replied, its voice a quiet hum. EVERYTHING IS THE SAME, BUT EVERYTHING IS DIFFERENT.
+<aac>Yes,</aac> his AAC device replied, its voice a quiet hum. <aac>Everything is the same, but everything is different.</aac>
 
 "I know," she murmured, her chin resting on the top of his head for a moment. "But one thing isn't different. We're here. Together."
 
@@ -10095,7 +10217,7 @@ It was a perfect, loving, and completely graceful excuse. She was not leaving be
 
 The door clicked shut, leaving Alex and Chloé alone. The atmosphere in the room, already intimate, deepened. Chloé turned on her side to face him, her hazel eyes soft in the dim light. She reached out, her fingers gently tracing the line of his jaw. Alex met her gaze, his own eyes full of a deep, unwavering trust. This was Chloé, his wife, his best friend, his safe harbor. He leaned forward, and she met him halfway.
 
-\[Sex Scene Skipped per Safety Guidelines\]
+***
 
 Later, wrapped in the soft darkness of the hotel room, a profound peace filled the space. They lay side-by-side, Chloé's head resting on Alex's shoulder, his arm securely around her. The experience had been a quiet, deeply felt affirmation of their unique bond.
 
@@ -10115,7 +10237,7 @@ The morning of their first planned day trip to Montréal, Chloé was in her elem
 
 Chloé looked up from the map with a sympathetic sigh. "I wish, Meg. I did a ton of research. The problem isn't that the system is that old, it's how it was built back in the sixties. They didn't design any of the original stations with elevators. So, for us," she said, gesturing to include Alex, "it's not an option."
 
-OH, Alex's Quantum Communicator Pro V voiced, a note of disappointment in the tone. DRIVING IT IS, THEN.
+<aac>Oh,</aac> Alex's Quantum Communicator Pro V voiced, a note of disappointment in the tone. <aac>Driving it is, then.</aac>
 
 "Driving it is," Chloé confirmed with a determined smile. "It just means our first adventure of the day will be 'The Hunt for the Mythical Accessible Parking Space.'"
 
@@ -10141,17 +10263,17 @@ The atmosphere at their table was a happy, impromptu French lesson.
 
 "Okay, so when the waiter comes, the first thing you say is '*Bonjour, hi*,'" Chloé instructed Megan, who was listening with rapt attention. "It's the unofficial password of Montréal."
 
-THEN YOU ASK FOR THE SMOKED MEAT 'MEDIUM-FAT', Alex's device chimed in, its Québécois voice a perfect mimic of a local. IT IS THE ONLY CORRECT WAY.
+<aac>Then you ask for the smoked meat 'medium-fat',</aac> Alex's device chimed in, its Québécois voice a perfect mimic of a local. <aac>It is the only correct way.</aac>
 
 "Right, medium-fat," Megan repeated, practicing the French pronunciation. "And then I want a Black Cherry soda. How do I say that?"
 
 As Chloé was coaching her, the woman at the nearby table grew more agitated. Finally, she stood up and approached their table, her gaze fixed with a sharp, condescending disapproval on Megan, the only one speaking English.
 
-"*Excusez-moi, mais c'est le Québec ici. On parle français!*" she said sharply, her own French very formal and Parisian-sounding. (Excuse me, but this is Quebec. We speak French here!)
+"<lang="fr-FR" trans="Excuse me, but this is Quebec. We speak French here!">Excusez-moi, mais c'est le Québec ici. On parle français!</lang>" she said sharply, her own French very formal and Parisian-sounding.
 
-Megan looked up, startled and confused. Before she could even respond, Chloé’s expression hardened. "*Oui, on sait, Madame,*" Chloé replied, her own Québécois calm but firm. "*Et c'est exactement ce qu'on fait. On lui apprend.*" (Yes, we know, Ma'am. And that's exactly what we're doing. We're teaching her.)
+Megan looked up, startled and confused. Before she could even respond, Chloé’s expression hardened. "<lang="fr-CA" trans="Yes, we know, Ma'am.">Oui, on sait, Madame,</lang>" Chloé replied, her own Québécois calm but firm. "<lang="fr-CA" trans="And that's exactly what we're doing. We're teaching her.">Et c'est exactement ce qu'on fait. On lui apprend.</lang>"
 
-The tourist was taken aback. "*Mais... un peu de respect, s'il vous plaît! C'est la loi! Je vais porter plainte à l'Office québécois de la langue française!*" (But... a little respect, please! It's the law! I'm going to file a complaint with the Office of the French Language!)
+The tourist was taken aback. "<lang="fr-FR" trans="But... a little respect, please! It's the law! I'm going to file a complaint with the Office of the French Language!">Mais... un peu de respect, s'il vous plaît! C'est la loi! Je vais porter plainte à l'Office québécois de la langue française!</lang>"
 
 A ripple went through the surrounding tables. The other patrons—local Montréalers who knew the tourist was wrong—exchanged looks of weary amusement. Then, a quiet, unspoken act of solidarity began. A man at one table, who had been speaking French, deliberately switched.
 
@@ -10161,11 +10283,11 @@ Slowly, contagiously, the low hum of French in the restaurant began to be replac
 
 The tourist looked around, completely bewildered as the room turned against her in a way she couldn't comprehend.
 
-Before she could process this subtle rebellion, the seasoned waiter intervened, his Québécois French calm but firm. "Madame, avec tout le respect, cette jeune femme essaie d'apprendre notre langue. C'est une belle chose. S'il vous plaît, profitez de votre repas et de votre visite dans notre ville." (Ma'am, with all due respect, this young woman is trying to learn our language. It is a beautiful thing. Please, enjoy your meal and your visit to our city.)
+Before she could process this subtle rebellion, the seasoned waiter intervened, his Québécois French calm but firm. "<lang="fr-CA" trans="Ma'am, with all due respect, this young woman is trying to learn our language. It is a beautiful thing. Please, enjoy your meal and your visit to our city.">Madame, avec tout le respect, cette jeune femme essaie d'apprendre notre langue. C'est une belle chose. S'il vous plaît, profitez de votre repas et de votre visite dans notre ville.</lang>"
 
 The woman, having been publicly and correctly identified as a tourist trying to police a local teaching an American, flushed a deep crimson. She returned to her table, defeated.
 
-Alex and Chloé watched her go, both feeling a sense of secondhand embarrassment. Alex typed on his device, his synthesized American English voice quiet but clear. THAT WAS... UNCOMFORTABLE. SHE IS WRONG. LEARNING A LANGUAGE IS ABOUT CONNECTION. NOT ABOUT FORCING PEOPLE.
+Alex and Chloé watched her go, both feeling a sense of secondhand embarrassment. Alex typed on his device, his synthesized American English voice quiet but clear. <aac>That was... uncomfortable. She is wrong. Learning a language is about connection. Not about forcing people.</aac>
 
 Chloé reached across the table and squeezed his hand. "Exactly," she said, also in English. "That's not what being proud of your language is about. That's just being a bully."
 
@@ -10175,7 +10297,7 @@ Megan, who had been sitting in stunned silence, finally found her voice. "Wow," 
 
 The woman, having been publicly and correctly identified as a tourist trying to police a local teaching an American, flushed a deep crimson. She returned to her table, defeated, but not without shooting a final, withering glare in their direction.
 
-Alex and Chloé watched her go, both feeling a sense of secondhand embarrassment. Alex typed on his device, his synthesized American English voice quiet but clear. THAT WAS... UNCOMFORTABLE. SHE IS WRONG.
+Alex and Chloé watched her go, both feeling a sense of secondhand embarrassment. Alex typed on his device, his synthesized American English voice quiet but clear. <aac>That was... uncomfortable. She is wrong.</aac>
 
 Chloé reached across the table and squeezed his hand. "Exactly," she said. "That's not what being proud of your language is about. That's just being a bully."
 
@@ -10183,11 +10305,11 @@ Megan, who had been sitting in stunned silence, finally found her voice. "Wow," 
 
 "You didn't cause anything," Chloé said, her voice fierce and protective. The glare from the tourist's table intensified. Chloé noticed it, and a wicked, defiant glint appeared in her eyes. "And now," she added, her voice suddenly loud and theatrically cheerful, "your next lesson. How to order a smoked meat sandwich. In French. Very loudly."
 
-She turned to Megan, ignoring the tourist completely. "*Répète après moi, Meg,*" she instructed. (Repeat after me, Meg.) "*Je vais prendre un smoked meat, medium-fat, s'il vous plaît.*"
+She turned to Megan, ignoring the tourist completely. "<lang="fr-CA" trans="Repeat after me, Meg.">Répète après moi, Meg,</lang>" she instructed. "*Je vais prendre un smoked meat, medium-fat, s'il vous plaît.*"
 
 Megan, catching on to the game, repeated the phrase, her voice a little hesitant but much louder than necessary. The tourist shot them another furious glare. Chloé just rolled her eyes and leaned in to whisper to Megan, "Don't give a damn about the tourist, Meg. She's a lunatic."
 
-Just then, the waiter arrived, a knowing, amused look on his face. He turned to Megan. "*Et pour vous, mademoiselle?*" (And for you, miss?)
+Just then, the waiter arrived, a knowing, amused look on his face. He turned to Megan. "<lang="fr-CA" trans="And for you, miss?">Et pour vous, mademoiselle?</lang>"
 
 Megan took a deep, theatrical breath and, with a proud look at Chloé, declared in her best, loudest Québécois accent, "*Je vais prendre un smoked meat, medium-fat, s'il vous plaît! Et un cola aux cerises!*"
 
@@ -10205,9 +10327,11 @@ The tourist stared, her face a mask of pure, horrified bewilderment as she was m
 
 Utterly defeated and completely humiliated, she grabbed her purse and, without having eaten a single bite of her food, fled the restaurant.
 
-The moment the door closed behind her, a spontaneous, warm, and deeply appreciative round of applause broke out in the deli, all of it directed at Alex, Chloé, and Megan's table. The waiter just grinned. "*Excellent choix,*" he said to Megan. (Excellent choice.)
+The moment the door closed behind her, a spontaneous, warm, and deeply appreciative round of applause broke out in the deli, all of it directed at Alex, Chloé, and Megan's table. The waiter just grinned. "<lang="fr-CA" trans="Excellent choice.">Excellent choix,</lang>" he said to Megan.
 
 ### Part 3: A Quiet Day of Decompression & A New Dream on the Boardwalk
+
+**Date:** 2006-07-26 at 09:00 America/Toronto
 
 #### A Quiet Day of Decompression
 
@@ -10231,13 +10355,13 @@ The quiet walk through the familiar town was a welcome change from the chaos of 
 
 They exchanged a knowing, reminiscent smile. Megan, now in on the joke, shook her head. "The forbidden fruit," she said with a laugh.
 
-STILL A FEDERAL CRIME, Alex's device commented, a hint of humor in the synthesized voice.
+<aac>Still a federal crime,</aac> Alex's device commented, a hint of humor in the synthesized voice.
 
 Chloé's eyes then scanned the display. "Wait a second..." She pointed to a bag of Koko-Bons. "Look. No toy. Just the chocolate."
 
-OUR TRADITION? Alex's AAC device asked, though he already knew the answer.
+<aac>Our tradition?</aac> Alex's AAC device asked, though he already knew the answer.
 
-"*Bien sûr,*" Chloé replied with a grin, tossing a bag of Koko-Bons into their basket. (Of course.)
+"<lang="fr-CA" trans="Of course.">Bien sûr,</lang>" Chloé replied with a grin, tossing a bag of Koko-Bons into their basket.
 
 After paying for their items, they went directly to their favorite park bench. Chloé tore open the bag of the toy-free chocolate eggs. They sat together, the three of them, eating the creamy, hazelnut-filled chocolates, a familiar and cherished "Canada-only" treat. When they were finished, Chloé bunched up the empty wrapper and tossed it decisively into a nearby Canadian trash can, leaving no evidence to take back across the border. This was simply a small, sweet pleasure they enjoyed one last time before heading back to the United States.
 
@@ -10247,21 +10371,21 @@ After paying for their items, they went directly to their favorite park bench. C
 
 That evening, the Leclerc house was filled with the warm, inviting aroma of a home-cooked meal. The three of them arrived for their farewell dinner, greeted at the door by the entire family. Seated in a comfortable armchair of honor was Chloé’s maternal grandmother, Mémère Madeleine.
 
-"*Ah, Chloé, ma petite-fille!*" she said, her Quebecois French a rich, comforting sound. "*Et voici tes Américains!*"(Ah, Chloé, my granddaughter! And here are your Americans!)
+"<lang="fr-CA" trans="Ah, Chloé, my granddaughter!">Ah, Chloé, ma petite-fille!</lang>" she said, her Quebecois French a rich, comforting sound. "<lang="fr-CA" trans="And here are your Americans!">Et voici tes Américains!</lang>"
 
-Alex wheeled closer, offering a warm smile. BONJOUR, MADAME. C'EST UN HONNEUR DE VOUS RENCONTRER ENFIN. (Good evening, Madame. It is an honour to finally meet you.)
+Alex wheeled closer, offering a warm smile. <aac><lang="fr-CA" trans="Good evening, Madame. It is an honour to finally meet you.">Bonjour, Madame. C'est un honneur de vous rencontrer enfin.</lang></aac>
 
-Mémère Madeleine’s eyes twinkled as she listened to the device, patting Alex’s hand. "<aac>Un jeune homme avec de bonnes manières,</aac>" she declared to the room. "<aac>Et il parle un bon français! Tu as bien choisi, Chloé.</aac>" (A young man with good manners. And he speaks good French! You chose well, Chloé.)
+Mémère Madeleine’s eyes twinkled as she listened to the device, patting Alex’s hand. "<lang="fr-CA" trans="A young man with good manners,">Un jeune homme avec de bonnes manières,</lang>" she declared to the room. "<lang="fr-CA" trans="And he speaks good French! You chose well, Chloé.">Et il parle un bon français! Tu as bien choisi, Chloé.</lang>"
 
 The dinner was a loud, happy, and chaotic affair. The table was laden with classic Quebecois comfort food. The conversation, almost entirely in French, swirled around them. Megan, seated between Chloé and Tante Geneviève, was a happy and engaged participant, her brain working overtime to keep up with her week-long crash course in Québécois French. The family was delighted by her efforts, patiently correcting her pronunciation and cheering every time she successfully constructed a sentence.
 
-Uncle David, a passionate fan, inevitably turned the conversation to hockey. He looked at Alex and Megan with a curious grin. "*Alors, mes Américains. Vous venez de la Nouvelle-Angleterre. Vous devez bien avoir une équipe de hockey, non?*" (So, my Americans. You're from New England. You must have a hockey team, right?)
+Uncle David, a passionate fan, inevitably turned the conversation to hockey. He looked at Alex and Megan with a curious grin. "<lang="fr-CA" trans="So, my Americans. You're from New England. You must have a hockey team, right?">Alors, mes Américains. Vous venez de la Nouvelle-Angleterre. Vous devez bien avoir une équipe de hockey, non?</lang>"
 
-Alex, who had never given it much thought, considered the question. I SUPPOSE THE BRAWLERS ARE OUR HOME TEAM, his device replied in English for Megan's benefit.
+Alex, who had never given it much thought, considered the question. <aac>I suppose the Brawlers are our home team,</aac> his device replied in English for Megan's benefit.
 
 Megan nodded emphatically. "The Boston Brawlers. Best team in the league," she declared with a proud, confident grin.
 
-Uncle David recoiled with a look of mock-seriousness, placing a hand over his heart. "Attendez, attendez," he said dramatically. "Vous êtes des partisans des Brawlers? Tous les deux? Ma nièce, une fille des Voyageurs, mariée à un fan des Brawlers? C'est une tragédie!" (Translation for the reader: "Wait, wait. You're Brawlers fans? Both of you? My niece, a Voyageurs girl, married to a Brawlers supporter? It's a tragedy!")
+Uncle David recoiled with a look of mock-seriousness, placing a hand over his heart. "<lang="fr-CA" trans="Wait, wait.">Attendez, attendez,</lang>" he said dramatically. "<lang="fr-CA" trans="You're Brawlers fans? Both of you? My niece, a Voyageurs girl, married to a Brawlers supporter? It's a tragedy!">Vous êtes des partisans des Brawlers? Tous les deux? Ma nièce, une fille des Voyageurs, mariée à un fan des Brawlers? C'est une tragédie!</lang>"
 
 The cousins, Mathieu and Isabelle, immediately jumped in, teasing Alex and Megan mercilessly about their "terrible" choice in hockey teams. Chloé, swept up in her family's passionate loyalty, found herself laughing and instinctively taking their side.
 
@@ -10269,11 +10393,11 @@ Alex and Megan took the good-natured assault with matching grins. The friendly r
 
 All too soon, it was time to leave. The goodbies were long and heartfelt, with hugs and kisses on both cheeks for all three of them.
 
-"*Revenez bientôt, vous entendez?*" Uncle David said, shaking Alex's hand firmly. "*On va faire de vrais partisans des Voyageurs de vous deux!*" (You come back soon, you hear? We will make true Voyageurs fans of you both!)
+"<lang="fr-CA" trans="You come back soon, you hear?">Revenez bientôt, vous entendez?</lang>" Uncle David said, shaking Alex's hand firmly. "<lang="fr-CA" trans="We will make true Voyageurs fans of you both!">On va faire de vrais partisans des Voyageurs de vous deux!</lang>"
 
 As Chloé drove the van back to their hotel for their last night in Canada, a comfortable, bittersweet silence settled between them. The week had been a whirlwind of new memories layered over old ones.
 
-YOUR GRANDMOTHER IS WONDERFUL, Alex typed into the quiet of the car.
+<aac>Your grandmother is wonderful,</aac> Alex typed into the quiet of the car.
 
 "She is," Chloé agreed, her voice a little thick with emotion. "She loved both of you." She glanced over at him, a playful smile returning. "Even if you are a Brawlers fan."
 
@@ -10293,7 +10417,7 @@ It was a perfect, loving, and completely graceful excuse. She was not leaving be
 
 The door clicked shut, leaving Alex and Chloé alone. The atmosphere in the room, already intimate, deepened. In the quiet of the room, they came together, a natural and gentle affirmation of their unique, loving bond and the profound trust that defined them. It was a quiet, cherished moment, their first and only time being intimate together in Canada.
 
-\[Sex Scene Skipped per Safety Guidelines\]
+***
 
 Afterward, a deep and peaceful contentment filled the room. A little while later, Megan’s phone buzzed in the quiet of the hotel lobby. It was a simple text message from Chloé:
 
@@ -10355,7 +10479,7 @@ Alex took a spoonful. The flavor was immediate and incredible—not just vaguely
 
 "Whoa," Megan breathed. "Okay, you were not kidding. That is amazing."
 
-WOW, Alex typed. THAT IS... REALLY GOOD.
+<aac>Wow,</aac> Alex typed. <aac>That is... really good.</aac>
 
 "Right?" Chloé said, happily licking her cone. "It's the taste of my childhood summers."
 
@@ -10371,7 +10495,7 @@ The late afternoon sun cast a golden glow over the Newport waterfront. The three
 
 Alex looked out over the water, then at a young family walking by, a father laughing as he lifted his small daughter onto his shoulders. He watched them for a long moment, a thoughtful, tender expression on his face. He turned to Chloé, who was leaning contentedly against his shoulder, and began to type on his AAC.
 
-CHLOÉ, the device voiced softly. THIS TRIP... SEEING YOUR FAMILY, YOUR HOME. IT MAKES ME THINK ABOUT... OUR FUTURE. He paused, gathering his thoughts. I KNOW IT'S IMPOSSIBLE. BUT... I WOULD HAVE LIKED TO HAVE KIDS WITH YOU.
+<aac>Chloé,</aac> the device voiced softly. <aac>This trip... seeing your family, your home. It makes me think about... our future.</aac> He paused, gathering his thoughts. <aac>I know it's impossible. But... I would have liked to have kids with you.</aac>
 
 The words, so simple and so heartfelt, hung in the quiet air. Megan, who was sitting on Alex's other side, heard the words and her own heart ached with a profound, quiet empathy for her two best friends.
 
@@ -10391,11 +10515,11 @@ A slow, brilliant smile began to spread across Alex's face as he caught her visi
 
 Megan, her own mind now racing with the possibilities, jumped in. "And it could be more than just a shelter," she added, her voice full of a sudden, brilliant clarity. "It could be a place for people, too. People like us. A place that's quiet, and calm, and accessible. A place where a kid like you, Alex, could come and learn about animals without being overwhelmed. A place for discovery."
 
-A CARE CENTER, Alex typed, the words coming quickly now, full of excitement. FOR ANIMALS IN NEED. I COULD DESIGN ACCESSIBLE HABITATS. YOU COULD RUN IT.
+<aac>A care center,</aac> Alex typed, the words coming quickly now, full of excitement. <aac>For animals in need. I could design accessible habitats. You could run it.</aac>
 
 "Exactly!" Chloé beamed, squeezing his hand tightly. "And Megan could be our ambassador, our connection to the community!" She looked at the city name on a nearby tourist sign. "We could call it... I don't know... The Lynnwood Discovery and..." She paused, looking for the final piece.
 
-...AND CARE CENTER, Alex's device finished, the name now complete.
+<aac>...and Care Center,</aac> Alex's device finished, the name now complete.
 
 The Lynnwood Discovery and Care Center. The name hung in the air, a perfect, hopeful seed planted on a quiet afternoon by a Vermont lake. The dream of the children they could never have was gently laid to rest, replaced by the birth of a new, shared purpose. They looked at each other—the three of them—the path of their future, a future filled with creatures great and small, suddenly stretching out before them, bright and full of possibility.
 
@@ -10404,6 +10528,8 @@ The Lynnwood Discovery and Care Center. The name hung in the air, a perfect, hop
 They settled in for the last major drive of their vacation, leaving the border towns and their ghosts of the past behind them. The two-hour journey south on the interstate was quiet and reflective. The week had been a whirlwind of family, memories, and new realities. As they drove towards the setting sun, their hearts were full, carrying with them the sweet taste of a shared maple creemee and the quiet, triumphant birth of a dream they would build together.
 
 ### Part 4: The Long Road Home
+
+**Date:** 2006-07-28 at 09:00 America/New_York
 
 The two-hour journey south from Newport to Burlington was quiet and reflective. The week had been a whirlwind of family, memories, and profound, life-altering realizations. As they drove towards the setting sun, they were tired, but their hearts were full, carrying with them the sweet taste of a shared maple creemee and the quiet, triumphant birth of a dream they would build together.
 
@@ -10420,6 +10546,8 @@ They had left Virginia as three young adults embarking on an exciting vacation. 
 ## The Last Summer in Virginia
 
 ### Part 1: Operation: Pacific Northwest & The Last Swim
+
+**Date:** 2006-07-31 at 19:00 America/New_York
 
 #### Operation: Pacific Northwest
 
@@ -10449,7 +10577,7 @@ Megan looked up from her screen, her eyes shining with an idea so audacious, so 
 
 The implications of the email crashed down on them. Megan wouldn't be left behind. Their team, their sanctuary, their perfect three-person household—it could continue.
 
-MEGAN. THAT'S... Alex began to type, his own fingers fumbling with the sheer, wonderful shock of it. AMAZING.
+<aac>Megan. That's...</aac> Alex began to type, his own fingers fumbling with the sheer, wonderful shock of it. <aac>Amazing.</aac>
 
 "Amazing doesn't even cover it," Chloé breathed, a slow, brilliant smile spreading across her face. She looked at the map on the wall, no longer a symbol of their impending separation from Megan, but a map of their shared future. "You have to do it, Meg. You absolutely have to."
 
@@ -10499,11 +10627,11 @@ Alex was the lead analyst. His new Quantum Communicator Pro V, with its fast pro
 
 "Okay," Megan said, pointing to a promising-looking apartment complex on the map in Tacoma. "This one's in Pierce County. It's a nice building, and the rent is a little cheaper."
 
-Alex's fingers flew across his keyboard. He pulled up the bus schedule. PIERCE COUNTY IS AN OPTION, his device voiced. TAPS ROUTE 586 RUNS FROM THE TACOMA DOME STATION EXPRESS TO THE NPU CAMPUS. BUT... THE TRIP IS OVER AN HOUR EACH WAY IN RUSH HOUR TRAFFIC.
+Alex's fingers flew across his keyboard. He pulled up the bus schedule. <aac>Pierce County is an option,</aac> his device voiced. <aac>TAPS Route 586 runs from the Tacoma Dome Station express to the NPU campus. But... the trip is over an hour each way in rush hour traffic.</aac>
 
 "An hour on a bus, twice a day?" Chloé said, shaking her head. "That's a lot of lost study time. What about closer, in King County?"
 
-MORE EXPENSIVE, Alex typed, bringing up apartment listings near Seattle. AND THE LOCAL BUSES HAVE MORE STOPS. THE COMMUTE TIME ISN'T MUCH BETTER UNLESS WE LIVE RIGHT NEXT TO CAMPUS, AND THE ACCESSIBLE APARTMENTS THERE ARE WAY OUT OF OUR BUDGET.
+<aac>More expensive,</aac> Alex typed, bringing up apartment listings near Seattle. <aac>And the local buses have more stops. The commute time isn't much better unless we live right next to campus, and the accessible apartments there are way out of our budget.</aac>
 
 It was a frustrating logistical puzzle. They needed affordability, accessibility, and efficiency.
 
@@ -10511,7 +10639,7 @@ It was a frustrating logistical puzzle. They needed affordability, accessibility
 
 Alex's focus shifted. He brought up a new set of bus routes—the 800-series commuter express lines. His eyes lit up.
 
-THIS IS IT, he declared, his tone full of the excitement of a strategist who has just found the perfect solution. LOOK. MULTIPLE 800-SERIES ROUTES RUN FROM THE LYNNWOOD TRANSIT CENTER AND ASH WAY PARK & RIDE. THEY RUN EXPRESS, STRAIGHT TO THE NPU CAMPUS. THE MORNING COMMUTE IS ABOUT THIRTY-FIVE MINUTES. AND THE BUSES RUN EVERY FIFTEEN MINUTES DURING PEAK HOURS.
+<aac>This is it,</aac> he declared, his tone full of the excitement of a strategist who has just found the perfect solution. <aac>Look. Multiple 800-series routes run from the Lynnwood Transit Center and Ash Way Park & Ride. They run express, straight to the NPU campus. The morning commute is about thirty-five minutes. And the buses run every fifteen minutes during peak hours.</aac>
 
 He then cross-referenced it with their apartment listings. "And," Chloé added, a triumphant smile on her face, "there are three different, fully accessible, modern apartment complexes within a ten-minute walk of the Lynnwood Transit Center. All in our price range."
 
@@ -10535,7 +10663,7 @@ A look of pure, unadulterated joy passed between Alex, Chloé, and Megan. The "e
 
 "Now, the route," James said, tapping the atlas. He traced a long, northern path with his finger. "It's the most efficient and the most scenic. About three thousand miles. We'll break it into five manageable driving days."
 
-Alex's device chimed in, displaying his own digital map. DAY ONE: VIRGINIA BEACH TO SOUTH BEND, INDIANA. APPROXIMATELY ELEVEN HOURS. DAY TWO: TO OMAHA, NEBRASKA. EIGHT HOURS... He continued, outlining the entire five-day, four-night journey with a calm, digital precision.
+Alex's device chimed in, displaying his own digital map. <aac>Day one: Virginia Beach to South Bend, Indiana. Approximately eleven hours. Day two: to Omaha, Nebraska. Eight hours...</aac> He continued, outlining the entire five-day, four-night journey with a calm, digital precision.
 
 While Alex and James focused on the driving, Chloé, Megan, and Sophie were on Chloé's MagnaByte laptop, handling the accommodations.
 
@@ -10561,7 +10689,7 @@ She took them into the master bathroom. "And as you requested, this unit is alre
 
 It was everything they needed. But there were two final, crucial tests.
 
-THE LOCATION, Alex's device voiced, his own excitement palpable. CAN YOU CONFIRM THE DISTANCE TO THE LYNNWOOD TRANSIT CENTER?
+<aac>The location,</aac> Alex's device voiced, his own excitement palpable. <aac>Can you confirm the distance to the Lynnwood Transit Center?</aac>
 
 "Absolutely," Linda said, a smile in her voice. "We're a five-minute walk, maybe seven minutes at a slower pace. It's a straight, flat shot down the sidewalk, with curb cuts at every intersection."
 
@@ -10571,7 +10699,7 @@ Megan then leaned in. "Alex, can you check one more thing for me? What's the com
 
 Alex's fingers flew across his keyboard, a second window already open with the Transit Authority of the Puget Sound map. A moment later, he looked up, a slow, triumphant grin spreading across his face.
 
-TAPS ROUTE 535, his device stated. IT'S AN EXPRESS BUS. IT LEAVES FROM THE LYNNWOOD TRANSIT CENTER AND GOES DIRECTLY TO THE OVERLAKE TRANSIT CENTER IN REDMOND, RIGHT NEXT TO THE QUANTUM CAMPUS.
+<aac>TAPS Route 535,</aac> his device stated. <aac>It's an express bus. It leaves from the Lynnwood Transit Center and goes directly to the Overlake Transit Center in Redmond, right next to the Quantum campus.</aac>
 
 It was a perfect trifecta. An apartment that was accessible for Alex, with an easy commute to NPU for him and Chloé, and an equally easy commute to Quantum for Megan.
 
@@ -10595,7 +10723,7 @@ They pulled into the parking lot, expertly navigating around the familiar, crate
 
 "First things first," Megan declared as they walked into the lobby. "Let's see if a miracle has occurred." She led them to the bowling alley, only to be greeted by a familiar, hand-written "Out of Order" sign taped to the door.
 
-AGAIN? Alex's communicator voiced, a note of deep, comical resignation in its tone.
+<aac>Again?</aac> Alex's communicator voiced, a note of deep, comical resignation in its tone.
 
 Chloé just laughed. "Of course it is. Some things never change."
 
@@ -10603,7 +10731,7 @@ As they passed the door to the Youth Lounge, a wave of nostalgia washed over the
 
 The three of them looked at each other, a shared, silent acknowledgment passing between them. They weren't kids anymore.
 
-They headed up to the second floor to check in for the pool. Alex, having prepared for this, was already wearing his swimsuit, water shoes, and a swim shirt under his regular clothes. "Alright," he said to Chloé and Megan, a look of quiet confidence on his face. "I've got this. I'll meet you two on the pool deck."
+They headed up to the second floor to check in for the pool. Alex, having prepared for this, was already wearing his swimsuit, water shoes, and a swim shirt under his regular clothes. <aac>Alright,</aac> his device voiced to Chloé and Megan, a look of quiet confidence on his face. <aac>I've got this. I'll meet you two on the pool deck.</aac>
 
 He confidently wheeled himself into the men's locker room, able to change and secure his belongings independently. He met the two women out on the pool deck a few minutes later, a look of profound, quiet victory on his face.
 
@@ -10625,11 +10753,13 @@ They went through the routine of changing and emerged back into the main hallway
 
 "Well," Chloé said as they emerged into the main hallway, "we're stuck here for a while. What do you want to do?"
 
-Alex gestured with his head down the hall. LET'S CHECK OUT THE ADULT LOUNGE, his Quantum Communicator Pro V voiced. WE'RE FINALLY OLD ENOUGH.
+Alex gestured with his head down the hall. <aac>Let's check out the Adult Lounge,</aac> his Quantum Communicator Pro V voiced. <aac>We're finally old enough.</aac>
 
 A small smile touched Chloé's lips. He was right. This was a new frontier for them. They walked past the familiar, boisterous sounds of the Youth Lounge and into the quiet, more subdued atmosphere of the Adult Lounge. They found a comfortable spot, ready to wait out the storm, no longer children seeking refuge in the noisy arcade, but three adults, quietly and patiently weathering a storm, together.
 
 ### Part 2: Weathering the Storm
+
+**Date:** 2006-08-20 at 15:30 America/New_York
 
 They went through the routine of changing. Alex, with his newfound confidence, handled the men's locker room by himself, retrieving his main AAC device from his locker. He met Chloé and Megan in the hallway, and they helped him quickly towel-dry his hair as another flash of lightning lit the windows. They then headed down the massive concrete ramp to the first floor.
 
@@ -10651,7 +10781,7 @@ The moving truck was packed. The apartment was empty. Their new life was waiting
 
 They lay together in his familiar full-sized bed, the three of them a comfortable, familiar tangle of limbs. The air was cool and clean after the storm.
 
-ARE YOU SCARED? Alex's Quantum Note voiced from the nightstand, its simple, synthesized tone a quiet question in the dark.
+<aac>Are you scared?</aac> Alex's Quantum Note voiced from the nightstand, its simple, synthesized tone a quiet question in the dark.
 
 Chloé, nestled on one side of him, turned and wrapped her arm around him. "A little," she whispered, her voice full of a nervous, thrilling hope. "It's big. It's a whole new world out there." She paused, then squeezed his hand, her own fear completely overshadowed by a profound sense of peace. "But mostly, I'm just… happy. Happy that this time, we're going together. No horrible buses. Just us, and our van, and our team, with a real plan."
 
@@ -10666,6 +10796,8 @@ The chapter closed on the three of them holding hands, ready for the dawn and th
 ## The Road West
 
 ### Part 1: The Launch & The First Adventure
+
+**Date:** 2006-08-21 at 05:30 America/Los_Angeles
 
 #### The Launch
 
@@ -10739,7 +10871,7 @@ At the base of the pass, the highway split. The signs pointed in two directions:
 
 "Okay, team," James said from the passenger seat of the Wayfarer. "Decision time. 405 is the quick and dirty way. 90 will take us across the lake and through the city. It'll add forty-five minutes, but..."
 
-THE VIEW, Alex's Quantum Communicator Pro V finished for him, his own voice full of a quiet, hopeful anticipation. I WANT TO SEE THE VIEW.
+<aac>The view,</aac> Alex's Quantum Communicator Pro V finished for him, his own voice full of a quiet, hopeful anticipation. <aac>I want to see the view.</aac>
 
 "Me too," Chloé and Megan said in unison from the car behind them over their walkie-talkies. The decision was unanimous. They were taking the scenic route.
 
@@ -10803,7 +10935,7 @@ The day was a masterclass in organized chaos. James and Sophie, with their paren
 
 In the middle of it all, Alex was the undisputed director of operations. He sat in his power chair in the center of the living room, a digital floor plan of their apartment on his Quantum Communicator Pro V, and guided the entire process with the precision of an air traffic controller.
 
-SOFA AGAINST THE FAR WALL, his device would voice. LEAVE EIGHTEEN INCHES OF CLEARANCE ON THE LEFT FOR MY CHAIR.
+<aac>Sofa against the far wall,</aac> his device would voice. <aac>Leave eighteen inches of clearance on the left for my chair.</aac>
 
 The movers, initially a little surprised to be taking orders from a young man's synthesized voice, were quickly won over by his clear, logical, and unfailingly polite instructions.
 
@@ -10811,7 +10943,7 @@ While the men handled the big picture, Chloé and Megan were a whirlwind of focu
 
 The most profound moment of the day came when the movers brought in a large, carefully wrapped flat box.
 
-CAREFUL, Alex's device warned, his voice full of a quiet urgency. THAT ONE IS FRAGILE.
+<aac>Careful,</aac> Alex's device warned, his voice full of a quiet urgency. <aac>That one is fragile.</aac>
 
 With the help of James, they carefully unwrapped it. It was the painting of Lake Memphremagog from Stanstead, a gift from the Masons from their first apartment. The three of them—Alex, Chloé, and Megan—all stopped, a quiet, reverent silence falling over them as they looked at the beautiful, familiar image. It was a piece of their past and a promise of their future, now officially hanging on the wall of their new home.
 
@@ -10851,6 +10983,8 @@ As the bus pulled away from the station and merged onto the freeway, heading sou
 
 ### Part 2: A Day in the City & The Welcome Home
 
+**Date:** 2006-08-28 at 11:45 America/Los_Angeles
+
 #### A Day in the City
 
 The TAPS Route 511 express bus dropped them off in the heart of downtown Seattle, directly in front of Westlake Plaza, a bustling, modern shopping center. The energy of the city was a vibrant, chaotic symphony, and the three of them stood on the corner for a moment, tourists in their new home, figuring out a plan.
@@ -10859,7 +10993,7 @@ Their first stop was a short, flat walk away: Pioneer Public Market. It was a gl
 
 From there, Chloé, the designated navigator, had a plan. "Okay," she said, looking at a city map on her phone. "The next stop is up the hill. A very, *very* big hill." She pointed up the impossibly steep incline of a nearby street, a legacy of the infamous Denny Regrade that had flattened some parts of the city while leaving others as near-cliffs. "There is no way we're trying to push Alex's chair up that. It's too steep even for the power assist."
 
-AGREED, Alex's device voiced. EVEN MY CHAIR HAS LIMITS. THAT IS A WALL, NOT A HILL.
+<aac>Agreed,</aac> Alex's device voiced. <aac>Even my chair has limits. That is a wall, not a hill.</aac>
 
 "Exactly," Chloé said. "So, we take the scenic route."
 
@@ -10887,7 +11021,7 @@ Megan, who had been looking out the window with a happy, tired smile, let out a 
 
 Chloé just laughed, a sound of weary resignation. "Welcome to I-5," she said.
 
-Alex, however, was fascinated. He watched the complex, chaotic dance of cars as the express lanes prepared to merge back into the regular lanes a few miles ahead. IT IS AN INEFFICIENT SYSTEM, his Quantum Communicator Pro V voiced, a note of pure, analytical critique in its tone. THE THROUGHPUT IS SEVERELY LIMITED BY THIS MERGE POINT.
+Alex, however, was fascinated. He watched the complex, chaotic dance of cars as the express lanes prepared to merge back into the regular lanes a few miles ahead. <aac>It is an inefficient system,</aac> his Quantum Communicator Pro V voiced, a note of pure, analytical critique in its tone. <aac>The throughput is severely limited by this merge point.</aac>
 
 Megan and Chloé looked at each other and burst out laughing.
 
@@ -10947,6 +11081,8 @@ The long road west was over. Their new life had begun. And in the quiet darkness
 
 ### The Micro-Test & A Quiet Success
 
+**Date:** 2006-11-04 at 14:00 America/Los_Angeles
+
 #### The Micro-Test
 
 The dream that had been born on the Newport boardwalk—a future filled with rescued animals—had settled into a quiet, constant hum in the background of their lives. The Lynnwood Discovery and Care Center was a distant, lofty goal. Back in their small apartment, surrounded by the practical realities of university coursework and part-time jobs, the question became: where do we start?
@@ -10957,7 +11093,7 @@ The answer came on a rainy Saturday afternoon. The three of them were in their l
 
 Alex looked up from his computer, his interest immediately piqued. Megan, who had been reading in an armchair, lowered her book, a slow, interested smile spreading across her face. It was the perfect idea. Not just a pet, but a self-contained world they could build together. A micro-test of their shared goal.
 
-A REAL ONE, Alex typed on his Quantum Communicator Pro V. A PLANTED TANK. A FULL ECOSYSTEM.
+<aac>A real one,</aac> Alex typed on his Quantum Communicator Pro V. <aac>A planted tank. A full ecosystem.</aac>
 
 "Exactly!" Chloé's eyes lit up. "Not just some plastic castle and neon gravel. A real, living aquarium."
 
@@ -10977,11 +11113,11 @@ The setup was a perfect symphony of their teamwork.
 
 "Okay, the book says we have to rinse the substrate first to get the dust out," Chloé announced, heaving a bag towards the kitchen sink.
 
-While she handled the heavy, wet work, and Megan carefully prepped the new filter, Alex directed the artistic vision from his chair. THE LARGE PIECE OF DRIFTWOOD SHOULD GO ON THE LEFT, ANGLED TOWARDS THE BACK CORNER, he'd type. IT WILL CREATE A NATURAL CAVE.
+While she handled the heavy, wet work, and Megan carefully prepped the new filter, Alex directed the artistic vision from his chair. <aac>The large piece of driftwood should go on the left, angled towards the back corner,</aac> he'd type. <aac>It will create a natural cave.</aac>
 
 Chloé, following his design, would carefully position the wood. "Like this?"
 
-PERFECT.
+<aac>Perfect.</aac>
 
 Together, they carefully added the substrate, arranged the hardscape, and then began the delicate process of planting the live aquatic plants they had chosen—graceful Amazon swords, feathery Java ferns, and a lush, green carpet of dwarf hairgrass. Finally, they filled the tank with water. Alex installed the high-tech plant light and programmed the timer. For the next two weeks, they patiently let the tank cycle, testing the water, their anticipation building with each passing day.
 
@@ -10993,7 +11129,7 @@ Finally, the day came. Their little world was stable, the water crystal clear, t
 
 They moved slowly from tank to tank, making their choices with the same care they applied to everything else. They chose a school of bright, peaceful Neon Tetras to bring a flash of color and a handful of industrious Corydoras catfish to happily clean the substrate. For their centerpiece, Chloé initially pointed to the magnificent, flowing fins of a male Betta.
 
-NO, Alex typed immediately, having already researched them. TOO AGGRESSIVE. HE WOULD BULLY THE TETRAS.
+<aac>No,</aac> Alex typed immediately, having already researched them. <aac>Too aggressive. He would bully the tetras.</aac>
 
 "He's right," Megan confirmed, reading the info card on the tank. "Says here they're called 'fighting fish' for a reason. Definitely not a community player."
 
@@ -11015,7 +11151,7 @@ Alex reached out, his hand finding Chloé's on one side and Megan's on the other
 
 ### Weekend Warriors & The Long Road to a Dream
 
-**Date:** 2026-07-13
+**Date:** 2007-04-14 at 09:00 America/Los_Angeles
 
 #### Weekend Warriors
 
@@ -11037,7 +11173,7 @@ Alex, however, wasn't just seeing a sad case. He was looking at the way the dog 
 
 That evening, back in their apartment, Alex was quiet and intensely focused. He pulled up a 3D modeling program on his computer.
 
-WE NEED TO GO BACK TOMORROW, he typed. I NEED TO TAKE SOME MEASUREMENTS.
+<aac>We need to go back tomorrow,</aac> he typed. <aac>I need to take some measurements.</aac>
 
 The next day, while Chloé kept the beagle calm with treats and Megan carefully wrote down the numbers, Alex used a soft measuring tape, meticulously noting the height of the dog's hips, the width of his body, and the length of his good leg. Back home, he translated those numbers into a blueprint. For the next week, their apartment was filled with the low hum of their home 3D printer as Alex prototyped piece after piece, with Megan and Chloé acting as his quality control team, testing different wheel sizes and harness connection points.
 
@@ -11061,7 +11197,7 @@ Maria stood beside him, completely speechless. She looked at the happy, mobile d
 
 Alex looked at Chloé, and then at Megan. They were both beaming at him through their happy tears, their nods emphatic. This was it. This was the moment their dream became real. His work at Quantum was a job; this was a calling.
 
-I WOULD BE HONORED, his AAC device voiced, the words clear and full of a new, powerful purpose.
+<aac>I would be honored,</aac> his AAC device voiced, the words clear and full of a new, powerful purpose.
 
 The Lynnwood Discovery and Care Center was still a distant dream, but there, in a muddy play yard on a Saturday afternoon, Alex Miller had just accepted its very first contract.
 
@@ -11093,7 +11229,7 @@ Their apartment's shared office was transformed into a non-profit incubator. The
 
 "Okay," Chloé would say, pointing to a chapter on grant writing. "My next big assignment is to write a full, mock grant proposal for a fictional non-profit."
 
-Alex's Quantum Communicator Pro V would immediately buzz with ideas. WE CAN USE MY BEAGLE CART AS THE TEST CASE. A PROPOSAL TO FUND THE DEVELOPMENT OF TEN MORE CUSTOM MOBILITY AIDS FOR THE SHELTER.
+Alex's Quantum Communicator Pro V would immediately buzz with ideas. <aac>We can use my beagle cart as the test case. A proposal to fund the development of ten more custom mobility aids for the shelter.</aac>
 
 Megan, whose work at Quantum involved creating polished, professional documents every single day, immediately saw how she could help. "That's a great idea, cuz," she said, her eyes lighting up. "But a good grant proposal isn't just about the data; it's about the story. We need to frame it perfectly."
 
@@ -11119,7 +11255,7 @@ The experience, though successful, left them shaken. On the drive home from the 
 
 Megan, who was driving, met her gaze in the rearview mirror. "She's right," she said, her voice full of a new, steely resolve. "We can't just be the volunteer fix-it crew forever. The shelter can't help them all, and we can't either. Not from our apartment."
 
-Alex, from his spot in the middle of the van, looked from his wife to his cousin, his own expression full of the same determination. WE NEED... A REAL PLACE, his AAC device stated. A PLACE DESIGNED FOR CASES LIKE THAT.
+Alex, from his spot in the middle of the van, looked from his wife to his cousin, his own expression full of the same determination. <aac>We need... a real place,</aac> his AAC device stated. <aac>A place designed for cases like that.</aac>
 
 Chloé nodded, her own eyes shining. "Yes," she said. "A real place. Our place."
 
@@ -11145,17 +11281,17 @@ Their lives had found a new rhythm. Every spare dollar from their paychecks went
 
 Chloé let out a long sigh, rubbing her tired eyes. "I think if I read the phrase 'fiduciary responsibility' one more time, my brain is going to melt," she said, stretching her arms over her head.
 
-Alex looked up from his design, a small, empathetic smile on his face. He typed a quick message on his AAC. WE NEED THIS VACATION.
+Alex looked up from his design, a small, empathetic smile on his face. He typed a quick message on his AAC. <aac>We need this vacation.</aac>
 
 "You can say that again," Megan said, not even looking up from her screen, a real smile finally breaking through her focus. "A whole week of no grant proposals, no 3D printing, and absolutely no corporate jargon. I can't wait."
 
 Chloé got up and walked over to Alex, wrapping her arms around his shoulders from behind and leaning down to look at his screen. "How's the brace coming?"
 
-ALMOST THERE, he voiced. THE JOINT MECHANISM IS THE TRICKY PART. IT NEEDS TO BE STRONG BUT NOT RESTRICTIVE.
+<aac>Almost there,</aac> he voiced. <aac>The joint mechanism is the tricky part. It needs to be strong but not restrictive.</aac>
 
 "You'll figure it out. You always do," she said, kissing the top of his head. She looked around their apartment, at the organized piles of work, the humming printer, the shared purpose that filled every corner. "You know," she said softly, her gaze including Megan, "this trip to Stanstead is coming at the perfect time. We need a break. We need to just... be us for a week. See the family. Yell at a hockey game."
 
-Alex reached up and placed his hand over hers on his shoulder. YES. A BREAK. THEN WE COME BACK AND KEEP BUILDING.
+Alex reached up and placed his hand over hers on his shoulder. <aac>Yes. A break. Then we come back and keep building.</aac>
 
 "Exactly," Chloé whispered, her own resolve hardening as she looked back at her mountain of paperwork. The trip wasn't an escape; it was a refueling stop on the long, difficult, but wonderful road they had chosen to travel, together.
 
@@ -11164,6 +11300,8 @@ Alex reached up and placed his hand over hers on his shoulder. YES. A BREAK. THE
 ## A House Divided
 
 ### Part 1: The Matchup is Set & The Spoils of Victory
+
+**Date:** 2010-02-26 at 12:00 America/Toronto
 
 #### The Matchup is Set
 
@@ -11175,15 +11313,15 @@ As the second game—Canada vs. Slovakia—began, the atmosphere in the room shi
 
 The moment the game ended, the living room erupted in a cheer of pure, unadulterated relief and joy. But that joy quickly morphed into something else: a dawning, electrifying realization.
 
-"*Mon Dieu,*" Aunt Geneviève breathed, her hands clasped together. "*C'est ça. C'est la finale de rêve.*" (My God. This is it. It's the dream final.)
+"<lang="fr-CA" trans="My God.">Mon Dieu,</lang>" Aunt Geneviève breathed, her hands clasped together. "<lang="fr-CA" trans="This is it. It's the dream final.">C'est ça. C'est la finale de rêve.</lang>"
 
 Canada versus the United States. For all the glory!
 
 In the midst of the celebration, Uncle David Leclerc, a man of action, had already grabbed the phone from the kitchen wall. "I have to call Renaud, right now!" he announced.
 
-He dialed, his expression urgent. "Renaud, c'est David! Écoute, la finale, c'est Canada-États-Unis! Il me faut la grande table dans le coin, dimanche. Pour toute la gang!" (Renaud, it's David! Listen, the final is Canada-USA! I need the big corner table on Sunday. For the whole gang!)
+He dialed, his expression urgent. "<lang="fr-CA" trans="Renaud, it's David! Listen, the final is Canada-USA! I need the big corner table on Sunday. For the whole gang!">Renaud, c'est David! Écoute, la finale, c'est Canada-États-Unis! Il me faut la grande table dans le coin, dimanche. Pour toute la gang!</lang>"
 
-He listened for a moment, a grin spreading across his face. "Excellent! Maintenant, juste pour te prévenir... on amène deux Américains avec nous! Oui, le mari de ma nièce, et sa cousine. Des fans des Brawlers! On va leur montrer comment les vrais champions célèbrent! Assure-toi que tes gars sont gentils, hein? C'est de la famille." (Translation for the reader: "Excellent! Now, just to warn you... we're bringing two Americans with us! Yes, my niece's husband, and his cousin. Brawlers fans! We're going to show them how real champions celebrate! Make sure your guys are nice, eh? They're family.")
+He listened for a moment, a grin spreading across his face. "<lang="fr-CA" trans="Excellent! Now, just to warn you... we're bringing two Americans with us! Yes, my niece's husband, and his cousin. Brawlers fans! We're going to show them how real champions celebrate! Make sure your guys are nice, eh? They're family.">Excellent! Maintenant, juste pour te prévenir... on amène deux Américains avec nous! Oui, le mari de ma nièce, et sa cousine. Des fans des Brawlers! On va leur montrer comment les vrais champions célèbrent! Assure-toi que tes gars sont gentils, hein? C'est de la famille.</lang>"
 
 David let out a booming laugh at whatever Renaud said on the other end, then hung up the phone. He turned to the room, his face a mask of pure triumph.
 
@@ -11203,17 +11341,17 @@ Beside her, Alex Miller and his cousin, Megan Carter, were a quiet, brave, two-p
 
 Chloé's hand rarely left Alex’s arm, a subtle but clear protective signal to the rest of the bar. Unaware that her uncle had already briefed the owner to ensure the two Americans were treated as welcome guests, her instinct was always to be their first line of defense: *They're with me. Be nice.*
 
-During a commercial break in the tense third period, with the Canadians clinging to a 2-1 lead, Alex and Megan exchanged a look. It was time. Alex typed on his AAC, the volume turned up high to be heard over the din. YOU KNOW, FOR SOMEONE BORN IN VERMONT, YOU'RE MAKING A LOT OF NOISE FOR THE WRONG TEAM.
+During a commercial break in the tense third period, with the Canadians clinging to a 2-1 lead, Alex and Megan exchanged a look. It was time. Alex typed on his AAC, the volume turned up high to be heard over the din. <aac>You know, for someone born in Vermont, you're making a lot of noise for the wrong team.</aac>
 
 A nearby patron who overheard let out a shocked but amused laugh. Chloé threw her head back and laughed, then leaned in to shout her reply, not just to Alex and Megan, but to everyone at their table, entirely in passionate Québécois French.
 
-"*C'était un heureux accident, et vous le savez très bien!*" she retorted, her eyes sparkling. "*Je suis née au Vermont seulement parce que j'étais trop impatiente!*" (Translation for the reader: "That was a happy accident, and you know it very well! I was only born in Vermont because I was too impatient!")
+"<lang="fr-CA" trans="That was a happy accident, and you know it very well!">C'était un heureux accident, et vous le savez très bien!</lang>" she retorted, her eyes sparkling. "<lang="fr-CA" trans="I was only born in Vermont because I was too impatient!">Je suis née au Vermont seulement parce que j'étais trop impatiente!</lang>"
 
-She then turned her gaze to Alex, her smile softening with deep affection as she added, "*Il fallait bien que je partage mon anniversaire avec mon meilleur ami, non?*" (Translation for the reader: "It was necessary that I share my birthday with my best friend, right?")
+She then turned her gaze to Alex, her smile softening with deep affection as she added, "<lang="fr-CA" trans="It was necessary that I share my birthday with my best friend, right?">Il fallait bien que je partage mon anniversaire avec mon meilleur ami, non?</lang>"
 
-Finally, she turned back to the surrounding patrons, her voice rising with pride. "*J'étais censée être une bonne petite Québécoise, née sur notre glace! Mon cœur est ici!*" (Translation for the reader: "I was supposed to be a good little Quebecer, born on our ice! My heart is here!")
+Finally, she turned back to the surrounding patrons, her voice rising with pride. "<lang="fr-CA" trans="I was supposed to be a good little Quebecer, born on our ice! My heart is here!">J'étais censée être une bonne petite Québécoise, née sur notre glace! Mon cœur est ici!</lang>"
 
-The man at the next table roared his approval, "*Bien dit, madame! Allez les Rouges!*" (Well said, ma'am! Go Reds!), and Chloé raised her glass in a toast. The friendly rivalry, and Chloé's unshakable allegiance, was now a matter of public record.
+The man at the next table roared his approval, "<lang="fr-CA" trans="Well said, ma'am! Go Reds!">Bien dit, madame! Allez les Rouges!</lang>" and Chloé raised her glass in a toast. The friendly rivalry, and Chloé's unshakable allegiance, was now a matter of public record.
 
 The final minute of the game was agonizing. The entire bar was on its feet, a single, roaring organism. The Americans pulled their goalie. Then, with less than thirty seconds left, a scramble, a shot, a goal. The U.S. had tied the game.
 
@@ -11223,11 +11361,11 @@ Every head in the bar swiveled to stare at them. Alex and Megan both froze, real
 
 The entire bar was a single, tense entity, waiting for sudden-death overtime to begin. In the brief intermission, Chloé leaned over to the two hopeful Americans, a wicked glint in her hazel eyes. Speaking in loud, clear, and challenging Québécois French for the benefit of everyone around them, she made her proposition.
 
-"Bon, les Américains, le gros pari, là, maintenant," she said, her voice carrying over the din. "Si le Canada gagne... vous deux, vous enlevez vos chandails, pis vous mettez celui du gagnant pour le reste du voyage." (Okay, Americans, the big bet, right now. If Canada wins... you two, you take off your jerseys, and you put on the winner's for the rest of the trip.)
+"<lang="fr-CA" trans="Okay, Americans, the big bet, right now.">Bon, les Américains, le gros pari, là, maintenant,</lang>" she said, her voice carrying over the din. "<lang="fr-CA" trans="If Canada wins... you two, you take off your jerseys, and you put on the winner's for the rest of the trip.">Si le Canada gagne... vous deux, vous enlevez vos chandails, pis vous mettez celui du gagnant pour le reste du voyage.</lang>"
 
 She gestured to a bag under the table where Uncle David had stashed two brand new Canadian jerseys. A cheer of approval went up from the surrounding tables. Uncle David slammed his hand on their table in delighted agreement. The bet was now a public contract.
 
-Alex and Megan exchanged a look of pure, competitive fire. He grinned. YOU’RE ON, MASON, his device voiced.
+Alex and Megan exchanged a look of pure, competitive fire. He grinned. <aac>You’re on, Mason,</aac> his device voiced.
 
 "Hope you like wearing stars and stripes, Chloé!" Megan added, her own voice full of a confident, teasing challenge.
 
@@ -11237,9 +11375,9 @@ The silence didn't just break; it exploded. The bar erupted into a single, deafe
 
 Alex and Megan sat amidst the happy pandemonium, a disappointed but awestruck pair of witnesses. After the initial wave of celebration passed, Chloé pushed her way back through the jubilant crowd to their side, a triumphant, teasing smile on her face.
 
-"*Il est temps de payer, mes chers Américains!*" she yelled over the noise. (Time to pay up, my dear Americans!)
+"<lang="fr-CA" trans="Time to pay up, my dear Americans!">Il est temps de payer, mes chers Américains!</lang>" she yelled over the noise.
 
-Uncle David, roaring with laughter, pulled the two pristine Canadian jerseys from the bag and held them up like trophies. The patrons at the surrounding tables, realizing what was happening, began to cheer and chant a single, unified command: "*Mettez-le! Mettez-le! Mettez-le!*" (Put it on! Put it on! Put it on!)
+Uncle David, roaring with laughter, pulled the two pristine Canadian jerseys from the bag and held them up like trophies. The patrons at the surrounding tables, realizing what was happening, began to cheer and chant a single, unified command: "<lang="fr-CA" trans="Put it on! Put it on! Put it on!">Mettez-le! Mettez-le! Mettez-le!</lang>"
 
 Alex and Megan exchanged a look of theatrical, shared defeat. With the entire section of the bar now watching them, they both reached up and slowly pulled off their American beanies, placing them on the table. Then, they pulled their American jerseys off over their heads, revealing simple grey undershirts.
 
@@ -11249,7 +11387,7 @@ Chloé was laughing so hard tears streamed down her face as she quickly raised h
 
 After snapping the photo, Chloé finally lowered the phone and gave Alex a huge, triumphant hug. "It looks good on you," she said, her voice full of love for her defeated rival.
 
-TRAITOR, his device replied, but the synthesized voice couldn't hide the smile on his face.
+<aac>Traitor,</aac> his device replied, but the synthesized voice couldn't hide the smile on his face.
 
 Megan just shook her head, a grin finally breaking through her pained expression. "Okay, you win this round, Mason," she conceded. "But just you wait until the Brawlers play the Voyageurs."
 
@@ -11273,11 +11411,11 @@ For now, he just knew, with a certainty that settled deep in his soul, that his 
 
 The jubilant, singing crowd spilled out of "La Taverne des Voyageurs" and onto the streets of Montréal, which had erupted into a city-wide celebration. Amidst the sea of red and white, Alex Miller and Megan Carter were a conspicuous, newly-converted pair, their Canadian jerseys feeling heavy on their shoulders. Chloé, her arm linked happily through Alex's, was still buzzing with adrenaline.
 
-"You know, my loves," she said, leaning in with a teasing grin as they approached the family's van, "*le pari n'était pas juste pour le chandail.*" (The bet wasn't just for the jersey.)
+"You know, my loves," she said, leaning in with a teasing grin as they approached the family's van, "<lang="fr-CA" trans="the bet wasn't just for the jersey.">le pari n'était pas juste pour le chandail.</lang>"
 
-Alex and Megan exchanged a look of dawning horror. WHAT ELSE? Alex's AAC device asked, the tone almost pleading.
+Alex and Megan exchanged a look of dawning horror. <aac>What else?</aac> Alex's AAC device asked, the tone almost pleading.
 
-"*C'est les couleurs du gagnant pour le reste du voyage. Entièrement,*" Chloé declared, her eyes sparkling. (It's the winner's colors for the rest of the trip. Entirely.)
+"<lang="fr-CA" trans="It's the winner's colors for the rest of the trip. Entirely.">C'est les couleurs du gagnant pour le reste du voyage. Entièrement,</lang>" Chloé declared, her eyes sparkling.
 
 Uncle David, who had overheard, let out a booming laugh. "She is right! You cannot wear your American pants with those glorious jerseys! It is a crime against hockey! There is a Northern Athletics Outfitter on the way out of the city, we must stop!"
 
@@ -11285,21 +11423,21 @@ The decision was, of course, unanimous among the Canadians. A short drive later,
 
 Chloé, Isabelle, and Mathieu were on a mission, gleefully pulling the most obnoxiously patriotic gear they could find from the shelves for both of their defeated American relatives. They returned with armfuls of red and white apparel.
 
-"*Et pour finir le look...*" Mathieu announced with a dramatic flourish, holding up a pair of bright red sneakers with a maple leaf on the side. (Translation for the reader: "And to finish the look...")
+"<lang="fr-CA" trans="And to finish the look...">Et pour finir le look...</lang>" Mathieu announced with a dramatic flourish, holding up a pair of bright red sneakers with a maple leaf on the side.
 
 He held them out towards Alex, but Chloé saw the flicker of genuine anxiety in Alex's eyes. She held up a hand, her expression shifting from teasing to serious in a heartbeat.
 
-"Ah, *non*," she said, her voice firm and absolute, leaving no room for argument. "*On ne touche pas aux souliers.*" (Translation for the reader: "Ah, no. We don't touch the shoes.")
+"<lang="fr-CA" trans="Ah, no,">Ah, non,</lang>" she said, her voice firm and absolute, leaving no room for argument. "<lang="fr-CA" trans="We don't touch the shoes.">On ne touche pas aux souliers.</lang>"
 
 Her cousins and Uncle David looked at her, confused for a moment.
 
-"Les souliers d'Alex sont spécialisés," she explained quietly but clearly, so only their family could hear. "C'est pour son handicap, pour lui donner le bon support. Il ne peut pas porter n'importe quoi. Le reste, c'est correct, mais les souliers, c'est la limite." (Translation for the reader: "Alex's shoes are specialized. It's for his disability, to give him the right support. He can't wear just anything. The rest is fair game, but the shoes are the limit.")
+"<lang="fr-CA" trans="Alex's shoes are specialized.">Les souliers d'Alex sont spécialisés,</lang>" she explained quietly but clearly, so only their family could hear. "<lang="fr-CA" trans="It's for his disability, to give him the right support. He can't wear just anything. The rest is fair game, but the shoes are the limit.">C'est pour son handicap, pour lui donner le bon support. Il ne peut pas porter n'importe quoi. Le reste, c'est correct, mais les souliers, c'est la limite.</lang>"
 
 The understanding on her family's faces was immediate and total.
 
-"*Absolument,*" Uncle David said, his tone shifting from boisterous to gentle. "*Bien sûr. Les souliers, c'est pour sa santé. Le pari, c'est pour le fun.*" (Translation for the reader: "Absolutely. Of course. The shoes are for his health. The bet is for fun.")
+"<lang="fr-CA" trans="Absolutely.">Absolument,</lang>" Uncle David said, his tone shifting from boisterous to gentle. "<lang="fr-CA" trans="Of course. The shoes are for his health. The bet is for fun.">Bien sûr. Les souliers, c'est pour sa santé. Le pari, c'est pour le fun.</lang>"
 
-He then turned, a wicked, triumphant grin returning to his face as his gaze fell upon Megan. "*Mais toi, ma nièce américaine... tu n'as pas d'excuse!*" (But you, my American niece... you have no excuse!)
+He then turned, a wicked, triumphant grin returning to his face as his gaze fell upon Megan. "<lang="fr-CA" trans="But you, my American niece... you have no excuse!">Mais toi, ma nièce américaine... tu n'as pas d'excuse!</lang>"
 
 Mathieu, catching on, presented the sneakers to Megan with a dramatic bow. Megan looked at the flimsy-looking fan sneakers, then at the sea of expectant, victorious Canadian faces, and let out a long, theatrical sigh of defeat. "Fine," she said, taking the shoes. "But I'm getting extra poutine for this."
 
@@ -11307,9 +11445,9 @@ The moment passed as quickly as it came. The teasing was about hockey, not about
 
 Alex and Megan endured the indignity of having the red fleece pants held up against them for size. The teasing was merciless but good-natured. The final items were, of course, the headwear.
 
-"*Et maintenant, la couronne des champions!*" Uncle David declared with a grand, theatrical gesture. (And now, the crown of champions!)
+"<lang="fr-CA" trans="And now, the crown of champions!">Et maintenant, la couronne des champions!</lang>" Uncle David declared with a grand, theatrical gesture.
 
-He and Mathieu presented Alex and Megan each with a classic, bright red and white toque, the word <aac>Canada</aac> knitted across the front. Chloé gleefully paid for the two new, complete "wardrobes of shame."
+He and Mathieu presented Alex and Megan each with a classic, bright red and white toque, the word *Canada* knitted across the front. Chloé gleefully paid for the two new, complete "wardrobes of shame."
 
 Back in the van, they sat in the back, now fully decked out in Canadian colors from head to toe. The drive back to the hotel in Stanstead was filled with the family's triumphant rehashing of every great save, every brilliant pass, and, of course, the legendary golden goal. For Alex and Megan, it was a long, quiet, and deeply painful ninety-minute drive.
 
@@ -11343,7 +11481,9 @@ Alex, flanked by his two favorite women in the whole wide world, a warm, safe, a
 
 ### Part 2: The Uniform of Defeat & The Preclearance Predicament
 
-**Date:** 2026-07-13
+**Date:** 2010-03-01 at 08:30 America/Toronto
+
+![Inside their sunlit Stanstead hotel room overlooking snowy Québec stone buildings the morning after the 2010 overtime golden goal, Megan Carter pouts with crossed arms on the bed and Alex Miller scowls deadpan in his matte-black motorized power wheelchair—both dressed head-to-toe in red maple-leaf jerseys, red fleece pants, and red knit hats—while Chloé grins victoriously beside them.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg)
 
 #### The Uniform of Defeat
 
@@ -11353,9 +11493,9 @@ With deep, theatrical sighs of condemned prisoners, they began the process of dr
 
 "I can't believe I have to wear this," Megan muttered, pulling the toque down over her ears. "It's an affront to my Bostonian soul."
 
-IT IS THE ENEMY'S BEANIE, Alex's device voiced with grim finality as he pulled on his own.
+<aac>It is the enemy's beanie,</aac> Alex's device voiced with grim finality as he pulled on his own.
 
-Just then, Chloé emerged from the bathroom, still glowing with victory, having heard his pronouncement. "*Excusez-moi?*" she said, her voice a perfect blend of mock offense and pure delight. "*C'est une TOQUE, et c'est la couronne des champions!*" (Excuse me? That is a TOQUE, and it's the crown of champions!)
+Just then, Chloé emerged from the bathroom, still glowing with victory, having heard his pronouncement. "<lang="fr-CA" trans="Excuse me?">Excusez-moi?</lang>" she said, her voice a perfect blend of mock offense and pure delight. "<lang="fr-CA" trans="That is a TOQUE, and it's the crown of champions!">C'est une TOQUE, et c'est la couronne des champions!</lang>"
 
 Megan just grinned at her, a look of pure, unapologetic solidarity with her cousin on her face. "Nope. Pretty sure it's the enemy's beanie."
 
@@ -11369,15 +11509,15 @@ As they walked through the main part of Stanstead, the town was still buzzing. L
 
 As they passed the local *boucherie*, Uncle David "coincidentally" stepped out, a wide grin splitting his face. He saw them and boomed in loud, proud, Québécois French for the whole street to hear.
 
-"Alex! Megan! Mes Américains préférés! Les chandails, ils vous vont à ravir! Ça prend des Américains courageux pour honorer un pari avec autant de style!" (Translation for the reader: "Alex! Megan! My favorite Americans! The jerseys look magnificent on you! It takes brave Americans to honor a bet with such style!")
+"<lang="fr-CA" trans="Alex! Megan! My favorite Americans! The jerseys look magnificent on you! It takes brave Americans to honor a bet with such style!">Alex! Megan! Mes Américains préférés! Les chandails, ils vous vont à ravir! Ça prend des Américains courageux pour honorer un pari avec autant de style!</lang>"
 
 The handful of locals who overheard this burst into a new wave of appreciative, knowing laughter. Alex and Megan were no longer just fans; they were the Americans who had lost the bet. Their humiliation was now specific, public, and complete.
 
-An older woman wiping flour from her hands stepped out from the doorway of the *boulangerie*. "*Ah, les pauvres Américains!*" she called out, her eyes twinkling. "*N'vous inquiétez pas, mes p'tits. Le rouge et blanc, ça vous va bien au teint!*" (Translation for the reader: "Ah, the poor Americans! Don't you worry, little ones. The red and white suits your complexion!")
+An older woman wiping flour from her hands stepped out from the doorway of the *boulangerie*. "<lang="fr-CA" trans="Ah, the poor Americans!">Ah, les pauvres Américains!</lang>" she called out, her eyes twinkling. "<lang="fr-CA" trans="Don't you worry, little ones. The red and white suits your complexion!">N'vous inquiétez pas, mes p'tits. Le rouge et blanc, ça vous va bien au teint!</lang>"
 
 Chloé, for her part, just laughed and playfully brandished the captured American jerseys, solidifying their victory. She leaned in and whispered to them, "See? They love you. You're honorary Canadians for the day."
 
-LUCKY US, Alex's device deadpanned.
+<aac>Lucky us,</aac> Alex's device deadpanned.
 
 "Yeah, lucky us," Megan grumbled, but a small smile finally broke through. The teasing was merciless, but it was also undeniably warm and, in its own strange way, welcoming.
 
@@ -11387,15 +11527,15 @@ LUCKY US, Alex's device deadpanned.
 
 On the morning of their departure, after packing their bags, Chloé had one last practical matter to attend to. An hour later, the four of them—Alex, Chloé, Megan, and Uncle David—went into a downtown Stanstead branch of a large national bank. Alex and Megan, still in their full Canadian "uniforms of shame" sans toques, maneuvered inside.
 
-"*Bonjour,*" Chloé said to the representative, her Québécois French flawless. "*Mon mari, notre cousine, et moi, nous aimerions ouvrir un compte conjoint, s'il vous plaît.*" (Hello. My husband, his cousin, and I would like to open a joint account, please.)
+"<lang="fr-CA" trans="Hello.">Bonjour,</lang>" Chloé said to the representative, her Québécois French flawless. "<lang="fr-CA" trans="My husband, his cousin, and I would like to open a joint account, please.">Mon mari, notre cousine, et moi, nous aimerions ouvrir un compte conjoint, s'il vous plaît.</lang>"
 
 The representative, a professional young woman, smiled. After the initial document check—Chloé's Canadian passport, Alex's and Megan's U.S. passports and NEXUS cards—she couldn't help but grin at the two Americans' jerseys.
 
-"*Ah, je vois! On a deux nouveaux partisans des Voyageurs!*" she quipped. (Ah, I see! We have two new Voyageurs fans!)
+"<lang="fr-CA" trans="Ah, I see! We have two new Voyageurs fans!">Ah, je vois! On a deux nouveaux partisans des Voyageurs!</lang>" she quipped.
 
-David let out a booming laugh. "*C'est vrai! On les a convertis!*" (It's true! We've converted them!)
+David let out a booming laugh. "<lang="fr-CA" trans="It's true! We've converted them!">C'est vrai! On les a convertis!</lang>"
 
-Alex managed a pained smile as his AAC device delivered a deadpan, J'AI PERDU UN PARI. (I lost a bet), while Megan just shook her head with theatrical misery, much to the amusement of everyone.
+Alex managed a pained smile as his AAC device delivered a deadpan, <aac><lang="fr-CA" trans="I lost a bet.">J'ai perdu un pari,</lang></aac> while Megan just shook her head with theatrical misery, much to the amusement of everyone.
 
 After the lighthearted moment, the representative's tone became more serious as she finalized their paperwork. "Okay, everything looks perfect," she said, switching to English for clarity. "Now, since this will be your first Canadian bank account as U.S. residents, there are just a couple of important tax details I need to go over with all three of you."
 
@@ -11409,7 +11549,7 @@ Chloé nodded, absorbing the information. "Thank you. That's very helpful to kno
 
 At this, David immediately pulled a crisp fifty-dollar Canadian bill from his wallet and slid it across the desk.
 
-"C'est pour moi, ça," he said warmly in French, his gesture encompassing all three of them. "Un cadeau pour vous souhaiter la bienvenue dans la famille. Et puis, c'est pas cher payé pour le spectacle que vous nous avez donné hier, Alex et Megan." He winked. (Translation for the reader: "This one's on me," he said warmly. "A gift to welcome you both to the family. And besides, it's a small price to pay for the show you two gave us yesterday, Alex and Megan." He winked.)
+"<lang="fr-CA" trans="This one's on me,">C'est pour moi, ça,</lang>" he said warmly in French, his gesture encompassing all three of them. "<lang="fr-CA" trans="A gift to welcome you both to the family. And besides, it's a small price to pay for the show you two gave us yesterday, Alex and Megan.">Un cadeau pour vous souhaiter la bienvenue dans la famille. Et puis, c'est pas cher payé pour le spectacle que vous nous avez donné hier, Alex et Megan.</lang>" He winked.
 
 Megan, who had been watching the entire process with a quiet, focused intensity, let out a small sigh of relief. She reached over and gave Alex's shoulder a firm, proud squeeze. "This is great, cuz," she said, her voice full of genuine happiness. "So much easier now. I'm so glad you guys will be able to function financially on both sides of the border without any hassle."
 
@@ -11421,11 +11561,11 @@ They left the bank, their mission accomplished. They were now an official, cross
 
 After a final, tease-filled goodbye with the Leclercs, the three of them drove their rental van to Montréal-Trudeau International Airport (YUL) to begin their journey home. They returned the van and checked their luggage for their direct Gateway Airlines flight to Seattle.
 
-As they walked through the main terminal toward the U.S. Departures area, they were a sight to behold. Alex and Megan were still in their full hockey jerseys and patriotic fleece pants. The airport was buzzing with other victorious fans heading home. A group of travelers spotted their jerseys and called out, "*Félicitations! Quelle partie!*" (Congratulations! What a game!)
+As they walked through the main terminal toward the U.S. Departures area, they were a sight to behold. Alex and Megan were still in their full hockey jerseys and patriotic fleece pants. The airport was buzzing with other victorious fans heading home. A group of travelers spotted their jerseys and called out, "<lang="fr-CA" trans="Congratulations! What a game!">Félicitations! Quelle partie!</lang>"
 
 Chloé beamed, waving back. Then, seizing the opportunity, she pointed a thumb directly at Alex and Megan, who were trying to look as inconspicuous as possible.
 
-"*Merci! Et regardez-les!*" she announced loudly and proudly to the strangers. "*Ce sont des Américains! Ils ont perdu le pari!*" (Thanks! And look at them! They're Americans! They lost the bet!)
+"<lang="fr-CA" trans="Thanks! And look at them!">Merci! Et regardez-les!</lang>" she announced loudly and proudly to the strangers. "<lang="fr-CA" trans="They're Americans! They lost the bet!">Ce sont des Américains! Ils ont perdu le pari!</lang>"
 
 The travelers roared with appreciative laughter, their cheers doubling in volume. The news spread like wildfire. Now, Alex and Megan weren't just fans; they were legends—the defeated American ambassadors, living trophies of Canada's national victory. They endured the pointing, the grins, and the mercilessly cheerful teasing with the stoic resignation of people who knew they were utterly beaten.
 
@@ -11433,7 +11573,7 @@ As they finally approached the signs for "U.S. Customs and Border Protection Pre
 
 She quickly pulled her Canadian jersey off, revealing a plain t-shirt underneath, and stuffed the jersey into her carry-on. She was now in regular jeans and a t-shirt. Alex and Megan watched her, their expressions a perfect, shared portrait of good-natured misery.
 
-I WISH I COULD DO THAT, Alex's AAC device stated plaintively.
+<aac>I wish I could do that,</aac> Alex's AAC device stated plaintively.
 
 "Nope! A bet's a bet, and the bet was for the rest of the trip," Chloé said with a merciless grin. "Should've cheered for Canada in the bar."
 
@@ -11441,13 +11581,13 @@ They joined the line for U.S. Customs. When their turn came, they approached the
 
 Two rolling tributes to the Canadian hockey federation. They handed over their own U.S. Passports and NEXUS cards.
 
-The officer paused. He looked down at the proud American eagles on the passports in his hand. He then looked up at the giant, unapologetic red maple leaves on their chests. He looked up again at the bright red <aac>Canada</aac> toques on their heads. His professional expression did not change, but he blinked slowly, processing the deeply contradictory information.
+The officer paused. He looked down at the proud American eagles on the passports in his hand. He then looked up at the giant, unapologetic red maple leaves on their chests. He looked up again at the bright red *Canada* toques on their heads. His professional expression did not change, but he blinked slowly, processing the deeply contradictory information.
 
 After a long, deadpan moment, he looked Alex straight in the eye.
 
 "Lost a bet, son?"
 
-Alex's AAC, with perfect, defeated clarity, voiced the reply: YES, SIR. A VERY BAD ONE.
+Alex's AAC, with perfect, defeated clarity, voiced the reply: <aac>Yes, sir. A very bad one.</aac>
 
 The officer's gaze then shifted to Megan. "You too, ma'am?"
 
@@ -11462,6 +11602,8 @@ The moment they were clear of the booth and walking into the U.S. departures lou
 ## The Weight of Care, Revisited
 
 ### The Accident & The Hospital Revelation
+
+**Date:** 2010-03-27 at 14:00 America/Los_Angeles
 
 #### The Accident
 
@@ -11487,7 +11629,7 @@ Alex and Megan were on her in an instant. Alex was already typing frantically on
 
 Chloé just lay there, gritting her teeth against the white-hot waves of pain. "My ankle," she managed to gasp out. "I think... I think it's broken."
 
-CALL 911, Alex's device blared, the synthesized voice a sharp, commanding crack in the quiet afternoon. NOW, MEGAN. CALL 911.
+<aac>Call 911,</aac> Alex's device blared, the synthesized voice a sharp, commanding crack in the quiet afternoon. <aac>Now, Megan. Call 911.</aac>
 
 Megan, snapping into action, was already pulling out her phone. The quiet, productive afternoon had just shattered into a million pieces. Their world, for the second time in their lives, was about to revolve around a hospital, a broken bone, and a long, uncertain road to recovery.
 
@@ -11627,15 +11769,15 @@ In that moment of profound vulnerability, Chloé had looked at Alex, at the man 
 
 A slow, brilliant, tearful smile had spread across Alex's face. He had reached for his device, his fingers moving with a speed born of months of pent-up emotion.
 
-CHLOÉ. I AM SO IN LOVE WITH YOU, his device had voiced, the words a perfect, joyous echo of her own. I HAVE BEEN... SINCE THAT NIGHT IN THE SPORTS BAR IN MONTRÉAL. WHEN I LOST THE BET.
+<aac>Chloé. I am so in love with you,</aac> his device had voiced, the words a perfect, joyous echo of her own. <aac>I have been... since that night in the sports bar in Montréal. When I lost the bet.</aac>
 
 Chloé had stared, her heart swelling. "Since then? Why didn't you say anything?"
 
-BECAUSE I WAS SCARED, he had typed honestly. I WASN'T SURE IF YOU FELT THE SAME. BUT THAT NIGHT... I REALIZED I WAS COMPLETELY SAFE WITH YOU. SAFE ENOUGH FOR ANYTHING. A playful glint had entered his eyes. EVEN SAFE ENOUGH TO WEAR THAT UNIFORM OF SHAME. AND THAT RED AND WHITE BEANIE... IT'S A REALLY GOOD HAT.
+<aac>Because I was scared,</aac> he had typed honestly. <aac>I wasn't sure if you felt the same. But that night... I realized I was completely safe with you. Safe enough for anything.</aac> A playful glint had entered his eyes. <aac>Even safe enough to wear that uniform of shame. And that red and white beanie... it's a really good hat.</aac>
 
 Chloé’s tearful, emotional expression had instantly morphed into one of mock, theatrical horror. "A what?"
 
-A BEANIE, his device had repeated, the synthesized voice now dripping with a playful, deliberate tease. IT'S A GREAT BEANIE.
+<aac>A beanie,</aac> his device had repeated, the synthesized voice now dripping with a playful, deliberate tease. <aac>It's a great beanie.</aac>
 
 "It is a TOQUE, you uncivilized American!" she had declared, a weak but genuine laugh bubbling up out of her.
 
@@ -11649,7 +11791,7 @@ The nurse, a woman with a kind face and a familiar, lilting accent who had been 
 
 Alex, Chloé, and Megan had all looked at the nurse, then at each other, and burst into a shared, happy laugh.
 
-He had just grinned, his heart soaring. He had reached out and taken Chloé's hand again. I LOVE YOU, CHLOÉ. MY WIFE. MY BEST FRIEND. MY GIRLFRIEND.
+He had just grinned, his heart soaring. He had reached out and taken Chloé's hand again. <aac>I love you, Chloé. My wife. My best friend. My girlfriend.</aac>
 
 "I love you too, Alex," she had whispered, her own laughter mixing with happy tears. "My husband. My best friend. My boyfriend."
 
@@ -11661,6 +11803,8 @@ The last boundary was gone. The final, lingering shadow of Vera's attempt to poi
 
 ### The Blueprint of Home & A Border of Our Own
 
+**Date:** 2010-05-15 at 14:00 America/Los_Angeles
+
 #### The Blueprint of Home
 
 The aftermath of their winter trip to Quebec lingered in their Lynnwood apartment, not in the form of a humiliating Canadian hockey jersey (which had been ceremoniously folded and stored away), but in a renewed sense of purpose.
@@ -11669,19 +11813,19 @@ It was a quiet Sunday afternoon. The 3D printer was silent, and Chloé’s grant
 
 Chloé, a pen tucked behind her ear, was pacing the small room, her mind buzzing with ideas. "Okay," she began, "I was thinking. This place can't just be a generic shelter. It has to be *us*. It has to tell our story."
 
-Alex looked up from the paper, intrigued. WHAT DO YOU MEAN? his AAC device asked.
+Alex looked up from the paper, intrigued. <aac>What do you mean?</aac> his AAC device asked.
 
 "I mean it should be a fusion of all the places that are important to us," she explained, her passion growing. "It should feel like the Pacific Northwest, obviously, because this is our home now. But it should also have a piece of where I'm from, and where you're from. A piece of Virginia, where we all grew up together."
 
 She began to sketch on the paper. "Imagine a section modeled after the Eastern Townships, with a grove of maple and birch trees for rescued birds. We could have a small, rocky shoreline exhibit that looks just like the banks of Lake Memphremagog."
 
-Alex caught her vision immediately, his own excitement building. He began to type, adding to the brainstorm. A VIRGINIA PIEDMONT HABITAT. FOR RESCUED TURTLES AND FOXES. LIKE THE WOODS BEHIND OUR OLD HOUSES.
+Alex caught her vision immediately, his own excitement building. He began to type, adding to the brainstorm. <aac>A Virginia Piedmont habitat. For rescued turtles and foxes. Like the woods behind our old houses.</aac>
 
 "Yes! Exactly!" Chloé exclaimed.
 
 For the next hour, they were lost in the creative storm, their shared history pouring out onto the paper in the form of habitats and exhibits. But as the page filled with sketches of different ecosystems from across the continent, Megan, who had been listening with a fond but practical smile, gently brought them back to earth.
 
-"Okay, you two dreamers," she said, her voice a calm, strategic anchor. "I love this. All of it. But Alex is right." She pointed to a note he had just typed. THIS IS HUGE. A ZOO. IT WOULD BE INCREDIBLY EXPENSIVE.
+"Okay, you two dreamers," she said, her voice a calm, strategic anchor. "I love this. All of it. But Alex is right." She pointed to a note he had just typed. <aac>This is huge. A zoo. It would be incredibly expensive.</aac>
 
 "He's right," Megan continued. "This is a twenty-year plan, not a five-year one. We have to focus. What's the most logical, achievable first step?"
 
@@ -11717,7 +11861,7 @@ Chloé and Alex looked at her, intrigued.
 
 A slow, brilliant smile spread across Alex's face. This was it. This was the idea that tied everything together. Their personal history wasn't a "back burner" idea; it was the very soul of their mission. They would build their own version of Derby Line and Stanstead, a place where the border was a line of connection, not division.
 
-ONE ECOSYSTEM. TWO COUNTRIES, his AAC device voiced, the words a perfect summary of their new mission statement. IT'S OUR STORY.
+<aac>One ecosystem. Two countries,</aac> his AAC device voiced, the words a perfect summary of their new mission statement. <aac>It's our story.</aac>
 
 "It's our story," Chloé echoed, her voice full of a quiet, powerful conviction.
 
@@ -11729,7 +11873,9 @@ The Lynnwood Discovery and Care Center now had its unique identity. It wouldn't 
 
 ### The Peace Arch Crossing & The Peak of the City
 
-**Date:** 2026-07-13
+**Date:** 2010-06-19 at 07:30 America/Vancouver
+
+![On the golden-hour timber observation deck atop Summit Peak overlooking Vancouver's harbor, skyline, snow-dusted mountains, and red aerial Summit Tram cable cars, Alex Miller sits in his matte-black motorized power wheelchair flanked warmly by Chloé and Megan.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_vancouver_summit_peak_overlook.jpg)
 
 #### The Peace Arch Crossing
 
@@ -11743,13 +11889,13 @@ Chloé’s eyes lit up. It was the invitation she always looked for outside of Q
 
 She handed over her credentials: her Canadian Passport, her NEXUS card, and her Washington State Enhanced Driver's License. Alex and Megan, following her lead, presented their U.S. Passports, their NEXUS cards, and their state IDs.
 
-The officer, a bit surprised but pleased by her fluent French, took the offered documents and switched languages as well. "*Merci. Alors, le but de votre visite aujourd'hui?*" (Thank you. So, the purpose of your visit today?)
+The officer, a bit surprised but pleased by her fluent French, took the offered documents and switched languages as well. "<lang="fr-CA" trans="Thank you. So, the purpose of your visit today?">Merci. Alors, le but de votre visite aujourd'hui?</lang>"
 
 "*Juste un petit week-end touristique à Vancouver,*" Chloé explained, before seamlessly switching to English for Megan's benefit. "And a bit of research for a project."
 
-The officer nodded, processing their documents. Alex, using his AAC device, added in perfect Québécois French, NOUS ALLONS VOIR LES HABITATS DES ANIMAUX AU PARC STANLEY ET AU SOMMET SUMMIT. (We're going to see the animal habitats at Stanley Park and Summit Peak.)
+The officer nodded, processing their documents. Alex, using his AAC device, added in perfect Québécois French, <aac><lang="fr-CA" trans="We're going to see the animal habitats at Stanley Park and Summit Peak.">Nous allons voir les habitats des animaux au parc Stanley et au sommet Summit.</lang></aac>
 
-"*Ah, pour un projet? Très intéressant,*" the officer said, his curiosity piqued. He asked a few more standard questions, and then handed back their documents with a genuine smile. "*Eh bien, profitez bien de votre fin de semaine. Bienvenue au Canada.*" (Well, enjoy your weekend. Welcome to Canada.)
+"*Ah, pour un projet? Très intéressant,*" the officer said, his curiosity piqued. He asked a few more standard questions, and then handed back their documents with a genuine smile. "<lang="fr-CA" trans="Well, enjoy your weekend. Welcome to Canada.">Eh bien, profitez bien de votre fin de semaine. Bienvenue au Canada.</lang>"
 
 After clearing customs, they drove the short distance to the park-and-ride, left their van, and walked to the elevated platform of the Scott Road SkyLink station. For the first time, they were about to explore the Canadian side of their Pacific Northwest home, not just as tourists, but as a three-person team of dreamers, gathering blueprints for their future. The sleek, automated SkyLink train pulled into the station, its doors hissing open, ready to carry them into the heart of the city.
 
@@ -11773,13 +11919,13 @@ As the afternoon began to wane, they took the Summit Tram back down the mountain
 
 They joined the line of cars for the U.S. border, the queue moving slowly through the manicured lawns and flowerbeds of Peace Arch Park. As they waited, Alex looked out the window at the grand white arch and the people strolling freely across the invisible border line within the park's boundaries.
 
-WE DROVE RIGHT THROUGH A PARK TO GET TO THE BORDER, his AAC device commented.
+<aac>We drove right through a park to get to the border,</aac> his AAC device commented.
 
 "I know," Chloé said, a note of wonder in her voice. "It's the Peace Arch International Park. We should make a separate trip just to come here sometime. We could have a picnic with one foot in Canada and one in the U.S."
 
 "I am so in for that," Megan added.
 
-I’D LIKE THAT, Alex voiced, and they all smiled at the thought of a future, simpler adventure.
+<aac>I’d like that,</aac> Alex voiced, and they all smiled at the thought of a future, simpler adventure.
 
 When they finally pulled up to the U.S. CBP booth, the officer was professional and efficient. As required, all three of them presented their U.S. passports and NEXUS cards. The officer asked them what they were bringing back from Canada.
 
@@ -11792,6 +11938,8 @@ The officer just nodded, the declaration of smoked salmon being a common one at 
 ## The Vow, Revisited
 
 ### The Proposition & The Family Announcement
+
+**Date:** 2010-08-18 at 20:00 America/Los_Angeles
 
 #### The Proposition
 
@@ -11815,11 +11963,11 @@ Alex stared at Chloé, the implications of her suggestion washing over him. A we
 
 A slow, brilliant smile spread across his face. He reached for his Quantum Communicator Pro X, his fingers moving with a new, joyful energy.
 
-YES, his device voiced, the tone clear and full of a profound, happy certainty. A REAL WEDDING. FOR US. IN STANSTEAD. I WANT THAT. I WANT THAT VERY MUCH.
+<aac>Yes,</aac> his device voiced, the tone clear and full of a profound, happy certainty. <aac>A real wedding. For us. In Stanstead. I want that. I want that very much.</aac>
 
 "Really?" Chloé breathed, a tear of pure joy slipping down her cheek.
 
-YES, he repeated. He then looked at his cousin. BUT ONLY IF MY BEST WOMAN IS AVAILABLE.
+<aac>Yes,</aac> he repeated. He then looked at his cousin. <aac>But only if my Best Woman is available.</aac>
 
 Megan let out a happy, tearful laugh. "Are you kidding me, cuz?" she said, her voice thick with emotion. "You try having that party without me. Just try."
 
@@ -11837,17 +11985,17 @@ A chorus of affirmative "*Oui, ma belle!*" and "Loud and clear, honey!" echoed f
 
 Alex and Chloé, sitting in the middle with Megan as their steadfast anchor, made the announcement together. "We have some news," Chloé began, a radiant smile on her face.
 
-WE'VE DECIDED WE WANT TO HAVE A REAL WEDDING, Alex's device continued, its voice clear and full of a joy that was unmistakable. FOR US. A CELEBRATION.
+<aac>We've decided we want to have a real wedding,</aac> Alex's device continued, its voice clear and full of a joy that was unmistakable. <aac>For us. A celebration.</aac>
 
 "And," Chloé added, her eyes shining, "we want to have it in Stanstead."
 
-The reaction was an immediate, joyous, and tearful explosion of happiness from all three screens. "Oh, my darlings! Of course! That's wonderful!" Emily cried from her living room. From Stanstead, Uncle David's booming voice was pure triumph. "*Formidable! C'est la meilleure idée!*" (Wonderful! That's the best idea!)
+The reaction was an immediate, joyous, and tearful explosion of happiness from all three screens. "Oh, my darlings! Of course! That's wonderful!" Emily cried from her living room. From Stanstead, Uncle David's booming voice was pure triumph. "<lang="fr-CA" trans="Wonderful! That's the best idea!">Formidable! C'est la meilleure idée!</lang>"
 
 "We just want a beautiful, secular ceremony at a nice events venue, and then a big, fun party with all the people we love," Chloé explained, her gaze sweeping across the faces on the screen.
 
 After the initial wave of excitement, Alex had one more important piece of business. He made sure the camera was focused on him and Megan.
 
-MEGAN, his device voiced, its tone full of a deep, heartfelt affection. YOU WERE MY BEST WOMAN FOR THE LEGAL PART. I WAS WONDERING... IF YOU WOULD DO IT AGAIN. FOR THE REAL THING.
+<aac>Megan,</aac> his device voiced, its tone full of a deep, heartfelt affection. <aac>You were my Best Woman for the legal part. I was wondering... if you would do it again. For the real thing.</aac>
 
 Megan, who had been beaming with pride from her spot on the sofa, now had tears streaming down her face. She leaned over and pulled her cousin into a fierce hug. "Are you kidding me, cuz?" she said, her voice thick with emotion, loud enough for the microphone to pick up. "There's no one else I would rather stand next to. A thousand times, yes!"
 
@@ -11857,6 +12005,8 @@ A fresh wave of happy, tearful cheers erupted from the laptop speakers. The chap
 
 ### Part 1: Boots on the Ground & A Brand is Born
 
+**Date:** 2010-08-28 at 09:00 America/Los_Angeles
+
 #### Boots on the Ground
 
 The week following their joyful announcement was a whirlwind of happy, chaotic, and completely overwhelming preliminary planning. The first official "Wedding Summit" took place on a Saturday morning, a massive, multi-window video call connecting the Lynnwood apartment to the Miller and Carter households in Virginia and the Leclerc kitchen in Stanstead.
@@ -11865,17 +12015,17 @@ The energy was beautiful, but the logistics were a nightmare.
 
 "I found a place online called the 'Auberge des Érables,'" Emily Miller said excitedly from her living room, holding a printed photo up to her webcam. "It looks gorgeous, right on the water!"
 
-"*Oui, c'est très beau,*" Aunt Geneviève's voice came from the Stanstead window, her tone a little hesitant. "But the main hall has three steps down to the dance floor, and the bathrooms are tiny. It is not possible for Alex." (Yes, it's very beautiful.)
+"<lang="fr-CA" trans="Yes, it's very beautiful.">Oui, c'est très beau,</lang>" Aunt Geneviève's voice came from the Stanstead window, her tone a little hesitant. "But the main hall has three steps down to the dance floor, and the bathrooms are tiny. It is not possible for Alex."
 
 "What about that lovely events hall in Magog?" Sophie chimed in.
 
-"The old one? The one with the beautiful view?" Uncle David's voice boomed. "*Absolument pas!* Their ramp is so steep, you would need a tow truck to get Alex up it!" (Absolutely not!)
+"The old one? The one with the beautiful view?" Uncle David's voice boomed. "<lang="fr-CA" trans="Absolutely not!">Absolument pas!</lang> Their ramp is so steep, you would need a tow truck to get Alex up it!"
 
 For an hour, the conversation spun in circles. The American contingent, full of love and enthusiasm, would suggest beautiful-looking venues they had found online, completely unaware of the practical, on-the-ground accessibility issues. The Canadian contingent, equally loving, struggled to grasp the specific, non-negotiable needs of Alex's power chair from three thousand miles away.
 
 Finally, Geneviève Leclerc, a woman of action and a master of cutting through chaos, held up her hands, a gesture that commanded silence across all four screens.
 
-"*Bon, c'est assez,*" she declared, her voice a calm, authoritative force. "This is not working. We cannot plan a wedding from a computer screen. We need boots on the ground. *My* boots." (Okay, that's enough!)
+"<lang="fr-CA" trans="Okay, that's enough!">Bon, c'est assez,</lang>" she declared, her voice a calm, authoritative force. "This is not working. We cannot plan a wedding from a computer screen. We need boots on the ground. *My* boots."
 
 A profound sense of relief settled over the call. General Geneviève was taking command.
 
@@ -11891,7 +12041,7 @@ The call ended not with a jumble of conflicting ideas, but with a clear, actiona
 
 After the call ended, Alex, Chloé, and Megan sat in the quiet of their office for a long moment.
 
-YOUR AUNT, Alex's device finally voiced, a note of profound, almost terrified respect in its tone, IS A FORCE OF NATURE.
+<aac>Your aunt,</aac> Alex's device finally voiced, a note of profound, almost terrified respect in its tone, <aac>is a force of nature.</aac>
 
 Chloé and Megan looked at each other and burst into a shared, happy laugh. "You have no idea," Chloé said, a grin on her face. "Operation: Stanstead Wedding is officially underway.
 
@@ -11957,7 +12107,7 @@ The prompt was a key, perfectly designed for the intricate lock of Alex's mind. 
 
 He didn't write flowery prose. He wrote a series of simple, powerful, and deeply true statements.
 
-CHLOÉ IS MY ANCHOR. WHEN THE WORLD IS TOO LOUD, SHE IS MY QUIET. SHE IS MY TRANSLATOR. SHE SPEAKS MY SILENCE. SHE IS MY COURAGE. SHE TAUGHT ME HOW TO BE BRAVE. BEFORE CHLOÉ, I WAS ALONE. WITH CHLOÉ, I AM HOME.
+<aac>Chloé is my anchor. When the world is too loud, she is my quiet. She is my translator. She speaks my silence. She is my courage. She taught me how to be brave. Before Chloé, I was alone. With Chloé, I am home.</aac>
 
 Chloé watched the words appear on his screen, and a fresh wave of tears streamed down her face. She looked at Megan, a look of profound, sisterly gratitude passing between them. Megan had done it again. She had been the one to gently unlock his heart.
 
@@ -11973,13 +12123,13 @@ Megan, who had been quietly working on her own projects, looked over, her curios
 
 "Whatcha building now, cuz?" she asked, recognizing the tell-tale signs of one of his deep-focus projects.
 
-A SCRIPT, his Quantum Design Studio voiced. FOR THE VOWS. TO AUTOMATE THE BILINGUAL DELIVERY. THE TIMING MUST BE FLAWLESS.
+<aac>A script,</aac> his Quantum Design Studio voiced. <aac>For the vows. To automate the bilingual delivery. The timing must be flawless.</aac>
 
 Chloé looked over, a look of profound, loving awe on her face. Of course. This is how he would perfect his promise.
 
 Megan wheeled her office chair closer, her eyes scanning the lines of KeyScript code appearing on his screen. She saw him define variables for the French and English text, create a reusable function, and then she saw him start to build a clever loop to pause the script.
 
-"Wait a second," she said, her voice full of a coder's genuine appreciation. "Is that a pixel check? You're not using a fixed delay, you're having the script actually <aac>watch</aac> the AAC's 'speaking' icon to know when it's done?" She let out a low whistle. "Alex, that's brilliant. That's so much more elegant and reliable than just guessing the timing."
+"Wait a second," she said, her voice full of a coder's genuine appreciation. "Is that a pixel check? You're not using a fixed delay, you're having the script actually *watch* the AAC's 'speaking' icon to know when it's done?" She let out a low whistle. "Alex, that's brilliant. That's so much more elegant and reliable than just guessing the timing."
 
 He looked up at her and grinned, a look of shared, nerdy pride passing between them.
 
@@ -12007,13 +12157,13 @@ He opened it. On the screen, the familiar, clean Quantum Sharp code from his old
 
 Chloé, noticing his sudden, intense focus on a different project, wheeled her chair over. "What's that, my love?" she asked, her voice full of curiosity. "Taking a trip down memory lane?"
 
-THIS IS MY CAPSTONE PROJECT, his device voiced. He turned to Chloé and Megan, a new, different kind of excitement in his eyes. THIS SCRIPT FOR THE VOWS... IT WORKS. BUT IT IS A HACK. THE SOFTWARE SHOULDN'T NEED AN EXTERNAL TOOL WATCHING A PIXEL ON THE SCREEN.
+<aac>This is my capstone project,</aac> his device voiced. He turned to Chloé and Megan, a new, different kind of excitement in his eyes. <aac>This script for the vows... it works. But it is a hack. The software shouldn't need an external tool watching a pixel on the screen.</aac>
 
-He turned back to the old code, his fingers beginning to move, updating the syntax to be compatible with the current version of Quantum Studio. A REAL AAC INTERFACE SHOULD HAVE ITS OWN SCRIPTING ENGINE. IT SHOULD BE ABLE TO ACCEPT NATIVE COMMANDS. IT SHOULD HAVE CALLBACKS TO PROPER API FUNCTIONS.
+He turned back to the old code, his fingers beginning to move, updating the syntax to be compatible with the current version of Quantum Studio. <aac>A real AAC interface should have its own scripting engine. It should be able to accept native commands. It should have callbacks to proper API functions.</aac>
 
 Megan, with her own growing knowledge of code, understood exactly what he was saying. Her eyes widened with a dawning awe at the scale of his ambition. "You're not just talking about a script, cuz," she said, her voice a quiet whisper. "You're talking about... building a better voice."
 
-YES, he typed, a proud, happy smile on his face. I THINK I CAN DO IT. I CAN START WITH THIS.
+<aac>Yes,</aac> he typed, a proud, happy smile on his face. <aac>I think I can do it. I can start with this.</aac>
 
 Rome wasn't going to be built in a day, and he wasn't going to write a full AAC interface overnight. But as Chloé and Megan watched, completely captivated, he began to brainstorm, sketching out new, prototype functions in the old code. The wedding was in a few weeks. But in the quiet of their Lynnwood apartment, Alex Miller had just, with a single, brilliant spark of inspiration, laid the first cornerstone of his entire professional future.
 
@@ -12025,13 +12175,13 @@ The next day, the quiet, focused energy in their shared office was palpable. Ale
 
 By late afternoon, he had a working prototype. He called Chloé and Megan over to his desk. On his screen was a simple interface.
 
-THE MAIN APPLICATION IS WRITTEN IN QUANTUM SHARP, he explained. BUT I'VE EMBEDDED A LUA SCRIPTING ENGINE.
+<aac>The main application is written in Quantum Sharp,</aac> he explained. <aac>But I've embedded a Lua scripting engine.</aac>
 
 He executed a small script, and his device seamlessly switched between its Québécois and American voices, speaking a line from his vows. The transition was instantaneous and elegant.
 
 Megan let out a low whistle, her own programmer's mind completely blown. "Alex," she said, her voice full of awe, "you just built a basic scripting API for the Quantum OS voice system in less than a day. Do you have any idea how brilliant that is?"
 
-IT'S JUST A PROTOTYPE, he typed, but the proud, happy smile on his face told the real story.
+<aac>It's just a prototype,</aac> he typed, but the proud, happy smile on his face told the real story.
 
 After they had marveled at his creation, Chloé and Megan went to start dinner. Alex, however, wasn't done. The direct-input script was a success, but it was messy. A real system needed to be more organized.
 
@@ -12051,19 +12201,19 @@ VOICE: EN-US
 
 SPEAK: Chloé. When Megan asked me to describe you, I made a list. Today, I want to give that list to you.
 
-NOW, INSTEAD OF TYPING THE SCRIPT DIRECTLY, MY PROGRAM READS AND EXECUTES THIS FILE, he explained. IT'S CLEANER. MORE ORGANIZED.
+<aac>Now, instead of typing the script directly, my program reads and executes this file,</aac> he explained. <aac>It's cleaner. More organized.</aac>
 
 "That's incredible, Alex," Chloé said, deeply impressed.
 
-"But wait," he typed, a final, brilliant flourish. "It's just plain text. It's hard to read."
+<aac>But wait,</aac> he typed, a final, brilliant flourish. <aac>It's just plain text. It's hard to read.</aac>
 
 He opened another program, "CodeWrite++," his favorite text editor. Then, he opened a user-defined language file he had just finished writing. He applied it to the .vps file.
 
-Instantly, the plain text was transformed. The commands VOICE: and SPEAK: were now a bold blue. The voice names like <aac>Fr-can</aac> were a distinct purple. The comments were a soft green. He had created his own syntax highlighting.
+Instantly, the plain text was transformed. The commands VOICE: and SPEAK: were now a bold blue. The voice names like *FR-CAN* were a distinct purple. The comments were a soft green. He had created his own syntax highlighting.
 
 Megan just stared, her jaw slightly agape. This was a level of thoroughness that went beyond a simple project. This was professional-grade software development. He hadn't just built a tool; he had built an entire, elegant, and user-friendly system for that tool.
 
-IT'S BETTER, he typed, a look of profound satisfaction on his face. BUT IT'S STILL NOT PERFECT. A REAL SYSTEM SHOULDN'T NEED TO READ A FILE. IT SHOULD HAVE CALLBACKS TO PROPER API FUNCTIONS. BUT... IT'S A START.
+<aac>It's better,</aac> he typed, a look of profound satisfaction on his face. <aac>But it's still not perfect. A real system shouldn't need to read a file. It should have callbacks to proper API functions. But... it's a start.</aac>
 
 Chloé and Megan looked at each other, a shared, silent understanding passing between them. This wasn't just a passion project anymore. This was the beginning of his life's work.
 
@@ -12079,7 +12229,7 @@ An hour later, when Chloé and Megan came back into the office, Alex had somethi
 
 "What's this?" Chloé asked, her voice full of curiosity.
 
-MY BRAND, his device voiced, a new, profound sense of ownership in the words. THE SOFTWARE... IT'S CALLED AXON. ECHO BRIDGE AXON.
+<aac>My brand,</aac> his device voiced, a new, profound sense of ownership in the words. <aac>The software... it's called Axon. Echo Bridge Axon.</aac>
 
 "Oh, Alex," Chloé breathed, her hand going to her heart. "That's perfect. It's exactly what you're building."
 
@@ -12093,6 +12243,8 @@ He was not just renaming his project; he was rebuilding it from the ground up, t
 
 ### Part 2: The Art Director & The Point of No Return
 
+**Date:** 2010-09-15 at 19:00 America/Los_Angeles
+
 #### The Art Director
 
 The three of them sat in their shared office, a quiet, profound sense of accomplishment in the air. The "Echo Bridge Axon" project now had a name, a brand, and a functional, elegant system. Alex turned his screen to show Chloé and Megan the simple but powerful logo he had designed in a basic graphics program: a stylized image of soundwaves forming a bridge.
@@ -12101,7 +12253,7 @@ The three of them sat in their shared office, a quiet, profound sense of accompl
 
 Megan nodded in complete agreement, but her professional designer's eye, honed by her work at Quantum, saw its potential. "The concept is brilliant, cuz," she said, her voice a perfect blend of genuine praise and gentle, constructive critique. "It's a fantastic first draft. But..."
 
-BUT? Alex's device voiced, a hint of his old defensiveness in the tone.
+<aac>But?</aac> Alex's device voiced, a hint of his old defensiveness in the tone.
 
 "But it's just a draft," Megan continued, her tone warm and encouraging. "A logo needs to be more than just a picture. It needs to be a vector graphic, so it can be scaled to any size without losing quality. The file you made here is a bitmap. It'll get all pixelated if we try to make it bigger."
 
@@ -12115,7 +12267,7 @@ For the next hour, she worked with the speed and precision of a true professiona
 
 "See?" she explained, her passion for design evident in her voice. "It's all about the little details. The kerning between the letters, the weight of the lines. It's your idea, Alex. I'm just giving it a professional voice."
 
-She worked collaboratively, asking for their input at every step. I LIKE THAT FONT, he would type. CAN WE MAKE THE BRIDGE A LITTLE THICKER?
+She worked collaboratively, asking for their input at every step. <aac>I like that font,</aac> he would type. <aac>Can we make the bridge a little thicker?</aac>
 
 "I agree," Chloé would chime in. "That one feels more welcoming, more hopeful."
 
@@ -12143,13 +12295,13 @@ She pulled up a series of photos. It was a beautiful, elegant country manor. "It
 
 Alex, Chloé, and Megan looked at each other, a silent, perfect communication passing between them. This was it.
 
-IT'S PERFECT, Alex's Quantum Design Studio voiced, the words full of a quiet, happy certainty.
+<aac>It's perfect,</aac> Alex's Quantum Design Studio voiced, the words full of a quiet, happy certainty.
 
 "It really is," Chloé breathed, her own eyes shining. "Tante Geneviève, you are a miracle worker."
 
 "I am simply a woman with a measuring tape and a mission," Geneviève replied with a proud, happy laugh. "So, it is decided? We book Le Manoir Massawippi?"
 
-YES, Alex typed. "Yes!" Chloé and Megan said in unison.
+<aac>Yes,</aac> Alex typed. "Yes!" Chloé and Megan said in unison.
 
 The decision was made. Thanks to the tireless, loving work of their "boots on the ground" in Québec, they had found the perfect place to begin the rest of their lives.
 
@@ -12161,7 +12313,7 @@ The week after Geneviève's triumphant report was a flurry of logistical activit
 
 It all started with the venue. On a Tuesday evening, the three of them gathered around the laptop for a video call with Aunt Geneviève and a representative from Le Manoir Massawippi. After a final walkthrough of the accessibility features via webcam, Chloé took a deep, steadying breath. "It's perfect," she said, looking at Alex and Megan. "Should we do it?"
 
-YES, Alex's device voiced, a note of profound, happy certainty in its tone.
+<aac>Yes,</aac> Alex's device voiced, a note of profound, happy certainty in its tone.
 
 "A thousand times, yes," Megan added, grinning.
 
@@ -12171,7 +12323,7 @@ The next phase was a massive, coordinated, cross-border travel-planning operatio
 
 In their Lynnwood office, Megan, a master of travel websites, took the lead. "Okay," she announced, "I've found a good block of seats on a direct Gateway Airlines flight from Norfolk (ORF) to Montréal (YUL) for the Thursday before the wedding. It gets everyone in with plenty of time."
 
-The screen was filled with a complex seating chart. WE NEED TO MAKE SURE GRANDMA AND GRANDPA ARE IN AN AISLE SEAT, Alex typed, his mind already working through the accessibility logistics for his grandparents.
+The screen was filled with a complex seating chart. <aac>We need to make sure Grandma and Grandpa are in an aisle seat,</aac> Alex typed, his mind already working through the accessibility logistics for his grandparents.
 
 "Already on it," Megan confirmed, her fingers flying across the keyboard. "And I've booked three rental minivans to be picked up at Trudeau. That should be enough to shuttle the entire Carter-Miller circus into the Eastern Townships."
 
@@ -12188,6 +12340,8 @@ The last summer in Virginia felt like a lifetime ago. They weren't just a group 
 ## The Homecoming
 
 ### The Journey East & The Journey North
+
+**Date:** 2010-10-05 at 08:00 America/Toronto
 
 #### The Journey East
 
@@ -12223,7 +12377,7 @@ Chloé and Megan, who had been instinctively monitoring him from across the room
 
 "Okay, I think we're going to steal him for a minute," Megan announced to the room, her voice a calm, cheerful knife cutting through the chaos. "He needs to show us the latest updates to his Axon project."
 
-It was a perfect, plausible excuse. Chloé was already at his side, her hand a firm, grounding pressure on his shoulder. "*Respirez, mon amour,*" she whispered in their safe language. "*On s'en va. Je te tiens.*" (Breathe, my love. We're leaving. I've got you.)
+It was a perfect, plausible excuse. Chloé was already at his side, her hand a firm, grounding pressure on his shoulder. "<lang="fr-CA" trans="Breathe, my love.">Respirez, mon amour,</lang>" she whispered in their safe language. "<lang="fr-CA" trans="We're leaving. I've got you.">On s'en va. Je te tiens.</lang>"
 
 The two of them seamlessly guided his wheelchair out of the loud living room and down the hall to the quiet, familiar sanctuary of his old bedroom, closing the door behind them. The overwhelming noise of the party instantly softened to a distant, manageable hum.
 
@@ -12281,17 +12435,17 @@ The real test came after they landed at Montréal-Trudeau International Airport 
 
 When their turn came, a professional, bilingual CBSA officer greeted them from his booth. "Good afternoon, welcome to Canada," he said in clear English.
 
-Chloé immediately stepped forward, a calm, happy confidence on her face. "*Bonjour, Monsieur,*" she said, her Québécois French flawless. "*Nous sommes citoyens canadiens et américains. Nous préférerions continuer en français, s'il vous plaît.*" (Hello, sir. We are Canadian and American citizens. We would prefer to continue in French, please.)
+Chloé immediately stepped forward, a calm, happy confidence on her face. "<lang="fr-CA" trans="Hello, sir.">Bonjour, Monsieur,</lang>" she said, her Québécois French flawless. "<lang="fr-CA" trans="We are Canadian and American citizens. We would prefer to continue in French, please.">Nous sommes citoyens canadiens et américains. Nous préférerions continuer en français, s'il vous plaît.</lang>"
 
-The officer, as was Chloé’s right under Canadian law, switched seamlessly. "*Absolument, Madame. Vos passeports, s'il vous plaît.*" (Absolutely, Ma'am. Your passports, please.)
+The officer, as was Chloé’s right under Canadian law, switched seamlessly. "<lang="fr-CA" trans="Absolutely, Ma'am. Your passports, please.">Absolument, Madame. Vos passeports, s'il vous plaît.</lang>"
 
 The process was smooth and flawless. One by one, the family members presented their documents. When it was Alex's turn, the officer asked him the standard questions in French about the purpose and length of his stay. Alex, using his Echo Bridge Axon software, responded with perfect, fluent Québécois. The officer then turned to Megan.
 
-"Et vous, Mademoiselle?" (And you, Miss?)
+"<lang="fr-CA" trans="And you, Miss?">Et vous, Mademoiselle?</lang>"
 
-Megan, drawing on the years of immersion and Chloé's dedicated tutoring, answered with a confidence that surprised everyone but her two best friends. "*Je suis ici pour le mariage de mon cousin,*" she replied, her accent good, her grammar perfect. "*Je suis sa 'Best Woman'.*" (I am here for my cousin's wedding. I am his 'Best Woman'.)
+Megan, drawing on the years of immersion and Chloé's dedicated tutoring, answered with a confidence that surprised everyone but her two best friends. "<lang="fr-CA" trans="I am here for my cousin's wedding.">Je suis ici pour le mariage de mon cousin,</lang>" she replied, her accent good, her grammar perfect. "<lang="fr-CA" trans="I am his 'Best Woman'.">Je suis sa 'Best Woman'.</lang>"
 
-The CBSA officer's professional demeanor cracked for just a second, a small, impressed smile touching his lips as he stamped their passports. "*Bienvenue au Canada, et félicitations à vous tous,*" he said. (Welcome to Canada, and congratulations to you all.)
+The CBSA officer's professional demeanor cracked for just a second, a small, impressed smile touching his lips as he stamped their passports. "<lang="fr-CA" trans="Welcome to Canada, and congratulations to you all.">Bienvenue au Canada, et félicitations à vous tous,</lang>" he said.
 
 After collecting their luggage and picking up their three pre-booked rental minivans, the American contingent began the final leg of their journey, a beautiful drive from the city into the rolling hills of the Eastern Townships.
 
@@ -12309,13 +12463,17 @@ In the quiet of the Leclerc house, the three of them found their familiar rhythm
 
 ### Part 1: Les Préparatifs & Special Dances
 
+**Date:** 2010-10-08 at 09:00 America/Toronto
+
+![Inside the warm string-lit stone-and-timber ballroom of Le Manoir Massawippi overlooking twilight Lake Memphremagog, Alex Miller in a bespoke charcoal tuxedo stands tall in the motorized upright standing mode of his power wheelchair dancing eye-to-eye with Chloé in her ivory lace wedding gown while Best Woman Megan applauds in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg)
+
 #### Les Préparatifs
 
 The day of their wedding dawned bright and clear over the Eastern Townships, the surface of Lake Massawippi a glittering sheet of glass. At Le Manoir Massawippi, the atmosphere was a quiet hum of joyful, nervous energy.
 
 In the bridal suite, a beautiful, sun-drenched room overlooking the gardens, a scene of loving, feminine chaos was unfolding. The room was a symphony of soft Québécois French, laughter, and the scent of hairspray and fresh flowers. Chloé sat in a tall chair, a professional stylist putting the finishing touches on her hair, while her mother, Sophie, knelt beside her, a look of profound, tearful pride on her face.
 
-Her Tante Geneviève, a whirlwind of practical, efficient energy, was directing the final preparations. "*Isabelle, ma chérie, va chercher de l'eau pour ta cousine. Jessica, est-ce que les robes sont prêtes?*" (Isabelle, my dear, go get some water for your cousin. Jessica, are the dresses ready?)
+Her Tante Geneviève, a whirlwind of practical, efficient energy, was directing the final preparations. "<lang="fr-CA" trans="Isabelle, my dear, go get some water for your cousin. Jessica, are the dresses ready?">Isabelle, ma chérie, va chercher de l'eau pour ta cousine. Jessica, est-ce que les robes sont prêtes?</lang>"
 
 Her cousins, Isabelle and a now-married Jessica, were carefully steaming the bridesmaids' dresses, their own faces a mixture of excitement and sisterly affection. Mémère Madeleine, the undisputed matriarch, sat in a comfortable armchair by the window, a proud, tearful observer overseeing the entire operation.
 
@@ -12325,7 +12483,7 @@ Finally, it was time. With the help of her mother and her aunt, she stepped into
 
 The woman staring back at her was a bride. The simple, graceful dress, the delicate lace, her hair swept up in a soft, romantic style—it was all perfect. A quiet, profound sense of peace settled over her, chasing away the last of the nervous jitters. This wasn't just a party; it was the public declaration of a love that had been the quiet, steady anchor of her entire life.
 
-"*Oh, ma belle,*" Sophie whispered, her own tears now flowing freely as she gently fixed Chloé's veil. "*Tu es si belle.*" (Oh, my sweet, you are so beautiful.)
+"<lang="fr-CA" trans="Oh, my sweet,">Oh, ma belle,</lang>" Sophie whispered, her own tears now flowing freely as she gently fixed Chloé's veil. "<lang="fr-CA" trans="You are so beautiful.">Tu es si belle.</lang>"
 
 Chloé just looked at her mom in the mirror, her own eyes shining. The room was full of the most important women in her life, a fortress of love and support. She was ready.
 
@@ -12369,7 +12527,7 @@ His Quantum Design Studio device came to life. The voice that emerged was a perf
 
 Chloé and Megan stared, their faces a mask of pure, stunned, and dawning awe. They realized in that instant what he had done. This wasn't a hack. This was his creation. This was Echo Bridge Axon.
 
-He finished his vows, the final, powerful "I am forever yours" echoing in the quiet air.
+He finished his vows, the final, powerful <aac>I am forever yours</aac> echoing in the quiet air.
 
 "You may now kiss your bride," the celebrant said, her own eyes shining.
 
@@ -12397,11 +12555,11 @@ The reception was delayed by fifteen minutes, a small pause that went unnoticed 
 
 He sat in his power chair, a glass of cold water in his hand, flanked by his two anchors. Chloé was gently dabbing his tear-streaked face with a napkin, while Megan was murmuring a low, funny, and completely ridiculous story about one of her college professors. It was a perfect, two-pronged approach of gentle care and humorous distraction.
 
-"Okay," Alex's Quantum Design Studio voiced, his tone finally steady. "I'm good. I'm ready."
+<aac>Okay,</aac> Alex's Quantum Design Studio voiced, his tone finally steady. <aac>I'm good. I'm ready.</aac>
 
 "You sure?" Chloé asked softly.
 
-He gave her a firm, confident nod. YES. LET'S GO HAVE A PARTY.
+He gave her a firm, confident nod. <aac>Yes. Let's go have a party.</aac>
 
 When the three of them finally made their entrance, a warm, welcoming cheer went up from the assembled guests. The band struck up a lively tune, and the reception officially began. The room was a beautiful, chaotic, and perfect fusion of their two worlds.
 
@@ -12479,7 +12637,7 @@ Megan felt the shift instantly, the sudden rigidity in his arms, the shudder tha
 
 They met him in the center of the dance floor, a perfect, practiced two-person team. The music faltered as the bandleader saw what was happening. A confused, worried murmur went through the crowd.
 
-Chloé and Megan didn't panic. They flanked him, their hands a firm, grounding pressure on his shoulders. "*On t'a, mon amour. On est là,*" Chloé whispered in his ear. (We've got you, my love. We're here.)
+Chloé and Megan didn't panic. They flanked him, their hands a firm, grounding pressure on his shoulders. "<lang="fr-CA" trans="We've got you, my love. We're here.">On t'a, mon amour. On est là,</lang>" Chloé whispered in his ear.
 
 "It's okay, cuz," Megan murmured on his other side. "It's just too much. We're getting you somewhere quiet."
 
@@ -12493,6 +12651,8 @@ Chloé and Megan were there, a fortress of unconditional love, one kneeling in f
 
 ### Part 2: L'Unité Inséparable & La Fin de la Soirée
 
+**Date:** 2010-10-08 at 19:30 America/Toronto
+
 #### L'Unité Inséparable
 
 Fifteen minutes later, the door to the small, quiet safe room opened. Alex emerged, Chloé on one side and Megan on the other, their presence a silent, unwavering fortress of support. He was calm, the last of the emotional storm having passed, leaving a profound sense of peace in its wake. He was ready to rejoin his own wedding.
@@ -12503,7 +12663,7 @@ For the rest of the night, they were a single, indivisible unit. When it was tim
 
 Later in the evening, Chloé leaned over to her two companions. "Okay," she whispered, "I think after that last glass of Orchard Crest Sparkling Blush, I need to find the restroom."
 
-Without a word, Megan stood up, and Alex turned his chair. The three of them began to make their way across the ballroom together. Aunt Geneviève, seeing them all moving in a group, looked a little confused. "*Tout va bien, mes chéris?*" she asked. (Is everything alright, my dears?)
+Without a word, Megan stood up, and Alex turned his chair. The three of them began to make their way across the ballroom together. Aunt Geneviève, seeing them all moving in a group, looked a little confused. "<lang="fr-CA" trans="Is everything alright, my dears?">Tout va bien, mes chéris?</lang>" she asked.
 
 "Everything's perfect, Tante," Chloé said with a warm, reassuring smile. "We're just going to the restroom."
 
@@ -12519,9 +12679,7 @@ As the evening deepened and the dance floor pulsed with a happy, bilingual energ
 
 The first to speak was the bride's father, Thomas Mason. He stood, a glass of Orchard Crest Sparkling Blush held high, his expression one of profound, paternal love. He spoke entirely in his warm, native Québécois French.
 
-"Mes amis, ma famille," he began, his voice thick with emotion. "Aujourd'hui, je n'ai pas perdu une fille, j'ai officiellement gagné un fils. Alex, depuis le premier jour où tu as franchi notre pelouse, nous avons vu la joie que tu apportais à notre Chloé. Nous avons vu ta force, ton intelligence, et ton cœur immense. Te voir aujourd'hui, debout et fier à côté d'elle, c'est le plus beau cadeau qu'un père puisse demander. À Chloé et Alex! À une vie de bonheur! Santé!"
-
-(My friends, my family. Today, I have not lost a daughter; I have officially gained a son. Alex, from the very first day you crossed our lawn, we saw the joy you brought to our Chloé. We saw your strength, your intelligence, and your immense heart. To see you today, standing tall and proud beside her, is the greatest gift a father could ask for. To Chloé and Alex! To a life of happiness! Cheers!)
+"<lang="fr-CA" trans="My friends, my family.">Mes amis, ma famille,</lang>" he began, his voice thick with emotion. "<lang="fr-CA" trans="Today, I have not lost a daughter; I have officially gained a son. Alex, from the very first day you crossed our lawn, we saw the joy you brought to our Chloé. We saw your strength, your intelligence, and your immense heart. To see you today, standing tall and proud beside her, is the greatest gift a father could ask for. To Chloé and Alex! To a life of happiness! Cheers!">Aujourd'hui, je n'ai pas perdu une fille, j'ai officiellement gagné un fils. Alex, depuis le premier jour où tu as franchi notre pelouse, nous avons vu la joie que tu apportais à notre Chloé. Nous avons vu ta force, ton intelligence, et ton cœur immense. Te voir aujourd'hui, debout et fier à côté d'elle, c'est le plus beau cadeau qu'un père puisse demander. À Chloé et Alex! À une vie de bonheur! Santé!</lang>"
 
 Next, James Miller stood, his own eyes shining. He spoke in clear, heartfelt English. "I have to agree with my good friend Thomas, though I'm not even going to try to say it as elegantly as he did," he said, a warm laugh rippling through the American guests. "When our son Alex met Chloé, it was like a light turned on in his world. She taught him how to be brave. She showed him a world of friendship he had never known. And then, she saved his life. Chloé, you are more than a daughter-in-law to us; you are our daughter in every way that matters. To Alex and Chloé, my son and my new daughter. I love you both."
 
@@ -12565,11 +12723,11 @@ As the band struck up another lively tune and the catering staff began to serve 
 
 As the catering staff began to serve the beautiful, three-tiered wedding cake, Alex looked at Chloé and Megan, a look of profound, almost mischievous satisfaction on his face. He had enjoyed the cake, but it wasn't the meal he had truly been waiting for. He typed on his Quantum Design Studio, his voice clear and full of a quiet, triumphant demand.
 
-NOW, the device stated. IT IS TIME. THE CELEBRATORY POUTINE.
+<aac>Now,</aac> the device stated. <aac>It is time. The celebratory poutine.</aac>
 
 Chloé and Megan looked at each other and burst into a shared, knowing, and deeply happy laugh. They understood.
 
-Uncle David, who had been waiting for this exact moment, threw his hands up in triumph. "*Enfin!*" he roared. (Finally!) "A man of taste! I told you he was a true Canadian at heart! Your wish, my boy, is my command!"
+Uncle David, who had been waiting for this exact moment, threw his hands up in triumph. "<lang="fr-CA" trans="Finally!">Enfin!</lang>" he roared. "A man of taste! I told you he was a true Canadian at heart! Your wish, my boy, is my command!"
 
 He gestured dramatically to the far side of the ballroom. On his cue, a curtain was pulled back with a theatrical flourish, revealing a surprise he had arranged with the caterers: a full, glorious poutine bar.
 
@@ -12651,6 +12809,8 @@ He was flanked, held, and protected by his two most favorite women in the world,
 
 ### Part 3: Bonus Scene: A View from Portsmouth
 
+**Date:** 2010-10-08 at 17:00 America/New_York
+
 In a small, dimly lit apartment in Portsmouth, Virginia, the glow of a laptop screen cast long shadows on the wall. Vera Kowalski, now in her late thirties, sat hunched forward, a look of grim, obsessive focus on her face. She had found the link to the wedding livestream through a third-hand connection. She had been watching for hours, a sour knot of envy and impotent rage tightening in her gut.
 
 She watched the beautiful ceremony, the stunning lakeside venue, the happy, well-dressed guests. It was all a nauseating performance, a lie. She saw Chloé, looking smug and victorious. She saw Megan, the cousin, standing there like a guard dog. And she saw Alex. *Her* Alex. Sitting in his chair.
@@ -12687,6 +12847,8 @@ She watched the three of them in their "unbreakable circle of love" and felt not
 
 ### The Morning After & The Departure
 
+**Date:** 2010-10-09 at 09:00 America/Toronto
+
 #### The Morning After
 
 The morning after their wedding was a picture of quiet, blissful domesticity. The three of them woke up slowly, tangled together in the massive, comfortable king-sized bed at the Leclerc house, the morning sun streaming through the window. The house was already filled with the rich, comforting aroma of coffee and baking croissants.
@@ -12701,11 +12863,11 @@ He looked around the warm, crowded kitchen, and a new, profound thought began to
 
 After a long, lazy breakfast, the question of the day arose. They had one full, perfect day left before their flight home to Seattle.
 
-"*Alors, mes chéris,*" Tante Geneviève said, her eyes twinkling. "*Qu'est-ce qu'on fait aujourd'hui?*" (So, my dears, what are we doing today?)
+"<lang="fr-CA" trans="So, my dears,">Alors, mes chéris,</lang>" Tante Geneviève said, her eyes twinkling. "<lang="fr-CA" trans="What are we doing today?">Qu'est-ce qu'on fait aujourd'hui?</lang>"
 
 Chloé looked at Alex, who was sipping his hot chocolate, a new, thoughtful expression on his face. He had just had a glimpse of a possible future, and now, he wanted to see it more clearly.
 
-I WANT TO SEE THE VIEW, his device voiced. THE ONE FROM THE PAINTING.
+<aac>I want to see the view,</aac> his device voiced. <aac>The one from the painting.</aac>
 
 The request was a simple, perfect one. The painting of Lake Memphremagog that had hung in their Virginia apartment for years was a window into Chloé's world. Now, for the first time, he wanted to see if it could be a window into his own, as well.
 
@@ -12733,13 +12895,13 @@ The two uncivilized Americans had won. They had outmaneuvered her in her own cou
 
 She just shook her head, a look of pure, unadulterated love on her face.
 
-IT'S A BEANIE, Alex's device stated, a final, quiet, and absolutely victorious declaration.
+<aac>It's a beanie,</aac> Alex's device stated, a final, quiet, and absolutely victorious declaration.
 
 Megan then leaned forward, a look of playful, serious concern on her face. "And besides, Chloé," she said, her voice full of mock sincerity, "we're a little worried about you. You were born in Vermont. You're an American. It's really time you started cheering for the correct team."
 
 The entire Leclerc clan erupted in a chorus of good-natured, theatrical boos. Chloé just gasped, a hand flying to her chest in a gesture of pure, mock horror.
 
-"It was an accident of geography!" she declared to the laughing crowd. <aac>It is a toque, you two uncivilized americans!</aac>
+"It was an accident of geography!" she declared to the laughing crowd. "*It is a toque, you two uncivilized Americans!*"
 
 ***
 
@@ -12751,7 +12913,7 @@ Later that night, back in their shared room at the Leclerc house, a quiet, conte
 
 They were all settled in their big, comfortable king-sized bed, the house finally quiet around them. Alex, flanked by his two favorite women in the world, had been silent for a long time, a thoughtful expression on his face.
 
-CHLOÉ? MEGAN? his Quantum Design Studio voiced softly in the dark.
+<aac>Chloé? Megan?</aac> his Quantum Design Studio voiced softly in the dark.
 
 "Yeah, my love?" Chloé murmured, her head resting on his shoulder.
 
@@ -12759,7 +12921,7 @@ CHLOÉ? MEGAN? his Quantum Design Studio voiced softly in the dark.
 
 He was quiet for another moment, gathering his thoughts, formulating a new and profound idea that had been taking root in his heart all day.
 
-I WAS THINKING, he began, his synthesized voice a quiet, serious current in the stillness of the room. I AM HAPPIEST... WHEN I AM HERE. WITH YOUR FAMILY. IN THIS PLACE. He paused, the weight of his next words enormous. I KNOW OUR PLAN IS WASHINGTON. AND OUR CAREERS. BUT... SOMEDAY... IF IT WAS EVER IN THE CARDS... I WOULD REALLY LIKE TO LIVE HERE. WITH YOU. FOR GOOD.
+<aac>I was thinking,</aac> he began, his synthesized voice a quiet, serious current in the stillness of the room. <aac>I am happiest... when I am here. With your family. In this place.</aac> He paused, the weight of his next words enormous. <aac>I know our plan is Washington. And our careers. But... someday... if it was ever in the cards... I would really like to live here. With you. For good.</aac>
 
 A profound, breathless silence filled the room. The idea was so huge, so unexpected, and so beautiful that for a moment, neither Chloé nor Megan could speak.
 
@@ -12779,7 +12941,7 @@ The day after their beautiful wedding was a day of profound, quiet peace. The la
 
 That evening, after a simple dinner of leftovers from the reception, a quiet, unspoken question hung in the air. This was their "wedding night," their last night in Canada, the traditional start of a honeymoon.
 
-Aunt Geneviève, with a knowing, delicate tact, tried to create an opening for the newlyweds. "*Megan, ma belle,*" she said, "*il y a un bon film qui joue à la télévision dans le salon, si tu veux te relaxer.*" (Megan, my sweet, there's a good movie playing on the television in the living room, if you want to relax.)
+Aunt Geneviève, with a knowing, delicate tact, tried to create an opening for the newlyweds. "<lang="fr-CA" trans="Megan, my sweet,">Megan, ma belle,</lang>" she said, "<lang="fr-CA" trans="there's a good movie playing on the television in the living room, if you want to relax.">il y a un bon film qui joue à la télévision dans le salon, si tu veux te relaxer.</lang>"
 
 It was a gentle, loving suggestion for her to give the couple some space. Megan smiled, understanding the gesture. "Thanks, Tante, maybe in a little..."
 
@@ -12815,7 +12977,7 @@ They approached the CBP officer's booth as a large, sprawling family unit. The o
 
 The officer began to process their documents, her stamps making a steady, rhythmic *thunk, thunk, thunk*. When she got to Alex, Chloé, and Megan, she paused, a small, almost imperceptible smile on her face. "I heard about you three," she said, her voice a low, amused murmur. "The happy couple and the Best Woman. I was working the arrivals desk when you came in. The whole team was talking about you. Congratulations."
 
-Chloé blushed, a happy, surprised laugh escaping her. THANK YOU, Alex's device voiced, a note of genuine warmth in its tone.
+Chloé blushed, a happy, surprised laugh escaping her. <aac>Thank you,</aac> Alex's device voiced, a note of genuine warmth in its tone.
 
 With their documents all in order, the officer stamped the final passport and waved them through. "Welcome to the United States," she said with a genuine smile. "Have a safe flight home."
 
@@ -12837,11 +12999,15 @@ He looked over at Chloé, who was already leaning her head on one of his shoulde
 
 His home, he knew, was wherever they were. He sat there, in the middle, a quiet, solid anchor flanked on both sides by the two most important people in his world. He was so happy, so profoundly grateful to have two women at his side who were both so willing to be physically affectionate towards him, completely and utterly without a hint of jealousy towards the other. He knew, with a quiet and absolute certainty that settled deep in his heart, that he couldn't wait to come back to this place—the place that, so far in his young life, he had enjoyed the most.
 
-# Needs a Name
+# Black, Gold & Beanies
 
 ## The Revenge of the Brawlers
 
 ### The Boston Showdown & Breakfast with the Enemy
+
+**Date:** 2011-10-15 at 18:30 America/New_York
+
+![On a sunlit downtown Boston brick sidewalk surrounded by cheering black-and-gold hockey fans and drifting golden confetti in Fall 2011, Chloé blushes and laughs in an oversized black-and-gold jersey and Brawlers beanie while Alex grins from his matte-black motorized power wheelchair high-fiving Megan.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_boston_brawlers_parade_beanie_payback.jpg)
 
 #### The Boston Showdown
 
@@ -12851,7 +13017,7 @@ This time, the tables were turned. Alex, Megan, and their parents were on home t
 
 Before the game, in the bustling concourse, Alex and Megan, a unified front of mischievous energy, laid down the challenge.
 
-CHLOÉ, Alex's AAC device announced, its voice clear over the arena noise. THE ULTIMATE BET. A REMATCH.
+<aac>Chloé,</aac> Alex's AAC device announced, its voice clear over the arena noise. <aac>The ultimate bet. A rematch.</aac>
 
 "That's right, Mason," Megan added, a wicked grin on her face. "Loser wears the winner's colors for the rest of the trip. The *full* uniform."
 
@@ -12863,7 +13029,7 @@ This time, it was Chloé, Sophie, and Thomas who slumped in their seats in stunn
 
 A triumphant, almost feral grin spread across Alex's face. He turned to Chloé, who looked utterly devastated. He typed a single, perfect, merciless sentence.
 
-TIME TO PAY UP, MRS. MILLER.
+<aac>Time to pay up, Mrs. Miller.</aac>
 
 James and Megan, a look of pure, unadulterated glee on their faces, both reached under their seats and pulled out large, full bags from the pro shop. "I believe this is for you, Chloé," James said, his voice dripping with satisfaction.
 
@@ -12881,7 +13047,7 @@ Chloé sighed theatrically. With the entire section now watching, she slowly, pa
 
 Alex and Megan were already there with their phones, snapping pictures to immortalize her "surrender." They leaned in for a photo, two victorious Americans flanking their newly-Brawlerized Canadian, their faces masks of pure victory.
 
-"It looks good on you," Alex's device deadpanned.
+<aac>It looks good on you,</aac> Alex's device deadpanned.
 
 As they made their way out of the arena, a group of celebrating Brawlers fans saw Chloé and cheered. "Alright! New fan!" one of them yelled.
 
@@ -12893,7 +13059,7 @@ The Brawlers fans roared with a new level of appreciative, merciless laughter. C
 
 "I'm from Vermont, technically!" she protested, trying to find a loophole.
 
-Alex, savoring his victory, typed a quick, devastating rebuttal. YOU DIDN'T SEEM VERY 'VERMONT' IN THAT MONTRÉAL SPORTS BAR LAST YEAR WHEN YOU WERE YELLING AT US IN FRENCH.
+Alex, savoring his victory, typed a quick, devastating rebuttal. <aac>You didn't seem very 'Vermont' in that Montréal sports bar last year when you were yelling at us in French.</aac>
 
 The crowd howled. Chloé was beaten. She had no defense. She buried her face in Alex's shoulder, laughing despite her humiliation. The rivalry had come full circle. It was her turn to endure the teasing, to wear the uniform of shame, and to be, for one night, the most devoted-looking Boston Brawlers fan in the entire city.
 
@@ -12903,7 +13069,7 @@ The crowd howled. Chloé was beaten. She had no defense. She buried her face in 
 
 The morning after the championship win, the city of Boston was a triumphant sea of black and gold. In their hotel room, Chloé Miller stared at the Brawlers uniform of shame, laid out on a chair. "I can't believe I have to wear this in public," she groaned.
 
-"A bet's a bet, my love," Alex's device chirped from across the room, its synthesized voice dripping with feigned sympathy.
+<aac>A bet's a bet, my love,</aac> Alex's device chirped from across the room, its synthesized voice dripping with feigned sympathy.
 
 Megan, already proudly wearing her own Brawlers beanie, just grinned. "It's a good look for you, Chloé. It really brings out the color of your eyes."
 
@@ -12925,7 +13091,7 @@ A fresh wave of appreciative, merciless laughter erupted from the crowd each tim
 
 Alex, savoring his victory, just grinned. Chloé saw his thumb move to the main screen of his AAC device and press a single, custom-made icon he had clearly programmed the night before just for this occasion. A look of amused annoyance crossed her face as she realized his revenge was pre-meditated. A moment later, his device delivered the devastating, pre-recorded rebuttal.
 
-YOU DIDN'T SEEM VERY 'VERMONT' IN THAT MONTRÉAL SPORTS BAR LAST YEAR WHEN YOU WERE YELLING AT US IN FRENCH.
+<aac>You didn't seem very 'Vermont' in that Montréal sports bar last year when you were yelling at us in French.</aac>
 
 The fans who were close enough to hear his device howled with laughter. Megan, who had been laughing so hard she was crying, gave her cousin a triumphant high-five. Chloé was beaten. She had no defense. She buried her face in Alex's shoulder, laughing despite her humiliation. The rivalry had come full circle. She had endured the ultimate good-natured punishment: being forced to celebrate her most hated rival's greatest victory, surrounded by their most passionate fans, while dressed as one of them.
 
@@ -12937,9 +13103,9 @@ The morning after the victory parade was a study in contrasts. Alex, Megan, and 
 
 "Do I really have to wear it in the car?" she asked, her voice a low grumble.
 
-"A bet's a bet, Mrs. Miller," Alex's device chirped from its charging station. The synthesized voice was cheerful. Too cheerful.
+<aac>A bet's a bet, Mrs. Miller,</aac> Alex's device chirped from its charging station. The synthesized voice was cheerful. Too cheerful.
 
-With a final, profound sigh, she pulled on the uniform of shame. In the hotel lobby, they met Thomas and Sophie. Thomas, a loyal Voyageurs fan to his core, just shook his head with a pained smile. "Ma pauvre fille," he murmured, patting her on the back. (My poor girl.)
+With a final, profound sigh, she pulled on the uniform of shame. In the hotel lobby, they met Thomas and Sophie. Thomas, a loyal Voyageurs fan to his core, just shook his head with a pained smile. "<lang="fr-CA" trans="My poor girl.">Ma pauvre fille,</lang>" he murmured, patting her on the back.
 
 The drive out of Boston was slow, but the mood in the two-car convoy was light. As they finally left the city traffic behind, merging from I-93 onto the straight shot of State Route 24, Megan, who was co-piloting for her father in the lead car, picked up the walkie-talkie.
 
@@ -12957,7 +13123,7 @@ True to their practical nature, they pulled into the parking lot of a clean, una
 
 Alex, who was maneuvering his power chair out of the van nearby, had his Quantum Note in hand. He'd heard her perfectly. He simply typed one word, the small device's robotic voice a final, perfect jab.
 
-BEANIE.
+<aac>Beanie.</aac>
 
 Chloé just shot him a look of pure, loving, and utterly defeated annoyance. The Boston leg of the trip was officially over, but the victory tour, it seemed, was just getting started.
 
@@ -12993,21 +13159,23 @@ Chloé, sensing his shift, instinctively moved a little closer, her presence a q
 
 A few minutes later, as the noise subsided, a quiet moment settled between Alex and Chloé. He reached out under the table and took her hand. She looked at him, her expression a mixture of mock annoyance and deep affection. He gave her a slow, brilliant smile, and his AAC device voiced a new message, quiet and just for her.
 
-I WOULDN'T TRADE YOU FOR THE WORLD, CHLOÉ. EVEN IF YOU CHEER FOR THE WRONG TEAM.
+<aac>I wouldn't trade you for the world, Chloé. Even if you cheer for the wrong team.</aac>
 
 A genuine, warm smile finally broke through her theatrical misery. She squeezed his hand. "I love you too, you big jerk," she whispered. "But for the record, it's still a toque."
 
-BEANIE, his device voiced, a final, perfect jab.
+<aac>Beanie,</aac> his device voiced, a final, perfect jab.
 
 "He's right, you know," Megan added, her voice full of a triumphant, loving grin. "It's a beanie."
 
 The three of them burst into a shared, happy laugh. The sensory overload from a few minutes ago was already a distant memory, chased away by the familiar, comforting rhythm of their favorite argument.
 
-# COVID
+# When the World Stopped
 
 ## The Great Unraveling
 
 ### Part 1: The World Shuts Down & The Cross-Country Problem
+
+**Date:** 2020-03-20 at 15:00 America/Toronto
 
 #### The World Shuts Down
 
@@ -13017,7 +13185,7 @@ On the afternoon of March 20th, 2020, they were all gathered, watching the news.
 
 For a moment, there was just stunned silence.
 
-"*C'est pas possible,*" Aunt Geneviève whispered, her hand going to her mouth. (It's not possible.)
+"<lang="fr-CA" trans="It's not possible.">C'est pas possible,</lang>" Aunt Geneviève whispered, her hand going to her mouth.
 
 The implications crashed down on all three of them in a tidal wave of panic. Their flight home to Seattle was booked out of Montréal in three days. They had a Canadian rental car. And the world was shutting down around them, trapping them on the wrong side of a suddenly hardened border.
 
@@ -13055,7 +13223,7 @@ For the next twenty minutes, Chloé and Megan worked their phones in a frantic, 
 
 Every hotel, every motel, every bed and breakfast was a logjam of other panicked travelers. There were no rooms. Anywhere.
 
-CHLOÉ? MEGAN? Alex's device voiced from the back of the van, his tone calm but the question heavy with their shared, unspoken terror. WHAT DO WE DO?
+<aac>Chloé? Megan?</aac> Alex's device voiced from the back of the van, his tone calm but the question heavy with their shared, unspoken terror. <aac>What do we do?</aac>
 
 Chloé took a deep, shuddering breath. "Okay," she said again, the word now a fragile mantra. "Okay. New plan." She pulled the rental agreement from the glove compartment. "Megan, you try the 1-800 number. My battery is about to die."
 
@@ -13073,7 +13241,7 @@ Chloé dropped her dead phone into her lap and finally let out a single, choked 
 
 Alex reached forward and placed his hand on Chloé's arm, his grip firm and steady.
 
-WE CAN DO THIS, his device stated, its voice a beacon of calm in their sea of uncertainty. TOGETHER. WE DRIVE TO BURLINGTON.
+<aac>We can do this,</aac> his device stated, its voice a beacon of calm in their sea of uncertainty. <aac>Together. We drive to Burlington.</aac>
 
 Chloé looked at him, at his unwavering, trusting face, and found a new reserve of strength. She nodded, wiping her eyes. "You're right," she said, her voice shaking but resolute. "We drive to Burlington."
 
@@ -13095,7 +13263,7 @@ A cold, hard knot of fear tightened in Chloé's stomach. They were well and trul
 
 Alex, watching the same sold-out flights blink on his own screen, looked at Chloé. His usual calm was beginning to fray, replaced by a look of genuine fear. His hands stilled on his keyboard.
 
-CHLOÉ, his device voiced, the single word hanging in the vast, empty terminal. WE ARE OUT OF OPTIONS.
+<aac>Chloé,</aac> his device voiced, the single word hanging in the vast, empty terminal. <aac>We are out of options.</aac>
 
 Megan, who had been methodically and silently working on her own laptop, looked up. While Alex and Chloé had been focused on the flights, she had been treating this like a complex logistical problem, exploring every possible contingency: rental cars (all sold out), trains from the nearby station (also sold out), and flights from other, larger airports (a sea of cancellations). The situation was dire, but her expression was not one of defeat. It was a mask of pure, fierce determination.
 
@@ -13149,7 +13317,7 @@ As they stepped inside the Millers' house, the immediate crisis was over. But a 
 
 Emily, seeing the exhaustion on their faces, began to make a plan. "Okay, Chloé, you can take your old room. Megan, you can have the guest room here..."
 
-"No," Alex's Quantum Design Studio voiced, the single word quiet but absolute. He looked from his mother to Chloé and Megan, a look of profound, non-negotiable need in his eyes. WE STAY TOGETHER.
+<aac>No,</aac> Alex's Quantum Design Studio voiced, the single word quiet but absolute. He looked from his mother to Chloé and Megan, a look of profound, non-negotiable need in his eyes. <aac>We stay together.</aac>
 
 The three of them were a single, indivisible unit, forged by years of love and now tempered by the fire of this shared crisis. The idea of being separated, even by a few feet of hallway, was unbearable.
 
@@ -13173,7 +13341,7 @@ One of their first priorities was to reassure their family in Canada. The seven 
 
 Megan, sitting on the other side of Alex, chimed in, a warm, steadying smile on her face. "It was a crazy trip, but we're all here now. Safe and sound. The parents are taking amazing care of us."
 
-WE ARE OKAY, Alex's device voiced, the simple words a profound comfort to the worried faces on the screen. WE ARE ALL TOGETHER.
+<aac>We are okay,</aac> Alex's device voiced, the simple words a profound comfort to the worried faces on the screen. <aac>We are all together.</aac>
 
 The daily routine in the Miller house quickly adapted to their new reality. While the parents handled the cooking and the difficult logistics of no-contact grocery pickups, the three younger adults focused on their own teamwork. With Alex's routine disrupted by the travel and stress, his care needs were a priority. Chloé and Megan fell into a seamless, supportive partnership. Helping Alex with his daily bathing and toileting needs became a two-person job, their combined efforts a quiet, efficient ballet of care. There was no awkwardness, just the practical, loving work of ensuring their third member was safe, clean, and comfortable.
 
@@ -13210,6 +13378,8 @@ The idea was daunting. A cross-country road trip in the middle of a pandemic. A 
 A new, even more ambitious plan began to form. A plan that would require one more incredible act of family solidarity to get their children, and their dream, safely home.
 
 ### Part 2: The Long Road Home & A Full House
+
+**Date:** 2020-04-05 at 08:00 America/Los_Angeles
 
 #### The Long Road Home
 
@@ -13255,7 +13425,7 @@ That evening, the seven of them gathered around the small dining table. The mood
 
 Alex looked around the table at the faces of his four parents, their love a tangible, protective shield. He then looked at Chloé, and finally at Megan. He typed on his AAC.
 
-THIS IS A DIFFERENT KIND OF CELEBRATION, his device voiced. BUT IT IS A GOOD ONE. THANK YOU FOR BEING HERE. FOR EVERYTHING. He then turned his chair slightly to face his cousin. AND... A VERY HAPPY BELATED BIRTHDAY TO YOU, MEGAN.
+<aac>This is a different kind of celebration,</aac> his device voiced. <aac>But it is a good one. Thank you for being here. For everything.</aac> He then turned his chair slightly to face his cousin. <aac>And... a very happy belated birthday to you, Megan.</aac>
 
 A quiet, almost guilty silence fell over the room for a half-second as the parents realized the truth in his words. Megan's own birthday, back on March 21st, had been completely lost in the chaos of their frantic cross-country rescue mission.
 
@@ -13265,7 +13435,7 @@ Megan’s eyes welled up with tears, a look of profound, grateful surprise on he
 
 "Happy birthday, honey!" a chorus of loving voices came from the four parents, their own faces a mixture of love and gentle remorse for having forgotten.
 
-<aac>I...</aac> Megan started, her voice thick with emotion. "I didn't even think about it. I was just so worried about you guys. Thank you."
+"I..." Megan started, her voice thick with emotion. "I didn't even think about it. I was just so worried about you guys. Thank you."
 
 Chloé looked at Alex, her hand finding his under the table. "The land will still be there when this is all over," she said, her voice a quiet promise, meant for all three of them but heard by everyone. "The dream isn't cancelled. It's just... on pause."
 
@@ -13293,13 +13463,15 @@ With the repairs underway, the end of their strange, forced family vacation was 
 
 "You call us," Emily said, pulling Alex into a tight hug. "Every day. Let us know you're alright."
 
-Sophie hugged Chloé fiercely. "*Prenez soin les uns des autres, mes amours,*" she whispered. (Take care of each other, my loves.)
+Sophie hugged Chloé fiercely. "<lang="fr-CA" trans="Take care of each other, my loves.">Prenez soin les uns des autres, mes amours,</lang>" she whispered.
 
 Alex, Chloé, and Megan stood on the sidewalk and watched as the four people who had driven across a continent to rescue them piled back into the weary SUV to begin the long journey home. As the car turned out of the parking lot and disappeared down the street, a profound quiet settled over them. The adventure was truly over. They were back in their own lives, in their own home, just the three of them again, left to navigate the strange new reality of a world in lockdown, together.
 
 ## The Longest Two Weeks
 
 ### The First Sign & The Fever Breaks
+
+**Date:** 2020-04-21 at 09:30 America/Los_Angeles
 
 #### The First Sign
 
@@ -13309,11 +13481,11 @@ The rhythm broke on a quiet Tuesday morning.
 
 It started with a cough. It wasn't dramatic, just a dry, persistent tickle in Alex's throat.
 
-ALLERGIES, his AAC device stated with a hint of annoyance after a particularly stubborn coughing fit. THE POLLEN COUNT MUST BE HIGH TODAY.
+<aac>Allergies,</aac> his AAC device stated with a hint of annoyance after a particularly stubborn coughing fit. <aac>The pollen count must be high today.</aac>
 
 Chloé looked over from her laptop, a flicker of concern in her eyes. "You think so? It sounds a little rough."
 
-ALWAYS GETS LIKE THIS IN APRIL, he typed, waving off her concern.
+<aac>Always gets like this in April,</aac> he typed, waving off her concern.
 
 Megan, however, looked up from her own screen, a different, more analytical kind of concern on her face. "I don't know, cuz," she said, her voice quiet but firm. "I was just reading the new CDC bulletin. A persistent dry cough is one of the big ones."
 
@@ -13389,15 +13561,15 @@ Chloé stared, a surge of pure, incredulous fury washing over her. She didn't mo
 
 That evening, their only connection to the outside world came through a laptop screen. They held their nightly family video conference with the Millers, the Masons, and the Leclercs. Chloé had set up the laptop in the bedroom doorway so a pale, exhausted Alex and Megan, propped up on pillows, could be part of the call.
 
-"*Comment vont-ils aujourd'hui, ma chérie?*" Sophie asked, her voice tight with a grandmotherly fear. (How are they today, my dear?)
+"<lang="fr-CA" trans="How are they today, my dear?">Comment vont-ils aujourd'hui, ma chérie?</lang>" Sophie asked, her voice tight with a grandmotherly fear.
 
 "His fever was a little lower this afternoon," Chloé reported, her voice tired but steady. "And Megan's headache is a bit better. They both ate some soup." She took a shaky breath, the composure she had maintained all day finally cracking. The memory of the man at the door came flooding back, and with it, all her pent-up fear and frustration. Her Québécois French came out in a torrent of sharp, angry words.
 
-"J'peux pas croire le culot du monde!" she burst out, her voice trembling with rage. "On est en pleine pandémie, ils sont malades comme des chiens, et y'a un esti de sans-dessein qui vient cogner à notre porte, sans masque, pour essayer de me vendre le salut! Ostie de mangeux d'marde!" (Translation for the reader: "I can't believe the nerve of some people! We're in the middle of a pandemic, they are sick as dogs, and there's a goddamn loser who comes knocking on our door, with no mask, trying to sell me salvation! Fucking shit-eater!")
+"<lang="fr-CA" trans="I can't believe the nerve of some people!">J'peux pas croire le culot du monde!</lang>" she burst out, her voice trembling with rage. "<lang="fr-CA" trans="We're in the middle of a pandemic, they are sick as dogs, and there's a goddamn loser who comes knocking on our door, with no mask, trying to sell me salvation! Fucking shit-eater!">On est en pleine pandémie, ils sont malades comme des chiens, et y'a un esti de sans-dessein qui vient cogner à notre porte, sans masque, pour essayer de me vendre le salut! Ostie de mangeux d'marde!</lang>"
 
 A stunned silence came from the three other video windows. The parents looked at each other, a mixture of shock at the man's audacity and deep concern for Chloé's fraying nerves.
 
-It was Uncle David who finally spoke, his voice a low, angry growl. "*Quel trou de cul,*" he muttered. (What an asshole.)
+It was Uncle David who finally spoke, his voice a low, angry growl. "<lang="fr-CA" trans="What an asshole.">Quel trou de cul,</lang>" he muttered.
 
 "Chloé, sweetheart," Emily Miller said gently, her voice full of a mother's concern. "You just ignore people like that. You are doing an amazing job. You're keeping them both safe. That's all that matters."
 
@@ -13435,7 +13607,7 @@ He looked at her, then seemed to take stock of his own body. The crushing, bone-
 
 He reached a shaky hand towards his AAC device. It was the first time he’d had the strength or the clarity of mind to even think about it. Chloé helped him, and he slowly typed a single, perfect word.
 
-HUNGRY.
+<aac>Hungry.</aac>
 
 Chloé let out a sound that was half-laugh, half-sob. "Hungry," she repeated, the word the most beautiful music she had ever heard. "Okay. Yes. I can do hungry."
 
@@ -13448,6 +13620,8 @@ They had faced the virus, and they had won. They had been through the fire, and 
 ## A World Reopened
 
 ### The New Normal & The First Venture Out
+
+**Date:** 2020-05-16 at 11:30 America/Los_Angeles
 
 #### The New Normal
 
@@ -13495,6 +13669,8 @@ When they finally pulled back into their own apartment complex, a sense of profo
 
 ### The Leap of Faith & The Grant
 
+**Date:** 2022-04-19 at 21:00 America/Los_Angeles
+
 #### The Leap of Faith
 
 The two years after the global pandemic were a period of intense, focused rebuilding. The dream of the Lynnwood Discovery and Care Center was no longer on pause; it was the consuming, central project of their lives. Their small apartment had become a dedicated command center, every spare inch of space and every spare moment of time dedicated to the mission.
@@ -13509,7 +13685,7 @@ Chloé let out a long, weary sigh and rubbed her tired eyes, the words on the sc
 
 He looked over at Chloé, at the slump of her shoulders, and then at Megan, at the sheer exhaustion etched on her face. He knew he felt the same. They were burning the candle at both ends, and the flame was beginning to flicker. He typed a slow, simple, and heavy sentence on his AAC.
 
-I CAN'T KEEP DOING BOTH.
+<aac>I can't keep doing both.</aac>
 
 Chloé looked up, her expression a mirror of his own weariness. "I know," she said, her voice quiet. "Me neither. I feel like I'm giving my day job 80 percent, and the LDCC 80 percent, which means I'm running at 160 percent and failing at both."
 
@@ -13521,7 +13697,7 @@ They were at a crossroads. The dream was too real to be a side project. It deman
 
 Alex maneuvered his chair over to the table and took her hand. He looked at Megan, who finally looked up from her laptop, her own expression a mixture of fear and profound, unwavering resolve. He took a deep breath.
 
-WE WON'T FAIL, his device voiced, the tone clear and certain. NOT TOGETHER. IT'S TIME.
+<aac>We won't fail,</aac> his device voiced, the tone clear and certain. <aac>Not together. It's time.</aac>
 
 Chloé looked at him, at the unwavering confidence in his eyes. She looked at Megan, who gave a single, firm, and decisive nod. The fear receded, replaced by a surge of adrenaline. He was right. It was time.
 
@@ -13545,7 +13721,7 @@ And Megan, the project manager and editor-in-chief, was the one who brought it a
 
 "Okay, team," Megan announced from her desk, her expression one of focused intensity. "Final checklist. Chloé, I need the final version of the community impact statement by three o'clock." She then turned to Alex. "And cuz, I need the final projected water usage numbers for the river otter habitat's filtration system. For the environmental impact infographic."
 
-Alex pulled up a complex spreadsheet. SENDING IT TO YOU NOW, his device replied. IT INCLUDES THE RECIRCULATION EFFICIENCY STATS. WE'RE AT 98% WATER RECLAMATION.
+Alex pulled up a complex spreadsheet. <aac>Sending it to you now,</aac> his device replied. <aac>It includes the recirculation efficiency stats. We're at 98% water reclamation.</aac>
 
 "Perfect," Megan murmured, already dropping the numbers into a beautiful, easy-to-read chart she had designed.
 
@@ -13560,6 +13736,8 @@ A profound silence fell over the room. They had done everything they could. Now,
 ## A Winter Homecoming
 
 ### A Much-Needed Breather & Return to Lynnwood
+
+**Date:** 2022-12-10 at 19:30 America/Toronto
 
 #### A Much-Needed Breather
 
@@ -13577,11 +13755,11 @@ The idea was a lifeline. A trip. A real break, their first since quitting their 
 
 "We'd love that," Chloé said, a genuine smile returning to her face for the first time in weeks.
 
-As they were making plans, Uncle David boomed, "*Et bien sûr, vous resterez pour le Boxing Day!*" (And of course, you'll stay for Boxing Day!)
+As they were making plans, Uncle David boomed, "<lang="fr-CA" trans="And of course, you'll stay for Boxing Day!">Et bien sûr, vous resterez pour le Boxing Day!</lang>"
 
 Megan looked up, a confused expression on her face. "Boxing Day? What's that? Like... a boxing match?"
 
-A delighted laugh erupted from the Canadian contingent on the screen. "*Non, non, ma nièce américaine!*" Uncle David roared. "It is the biggest shopping day of the year! The sales! The crowds! It is a national sport, yes, but not that kind!" (No, no, my American niece!)
+A delighted laugh erupted from the Canadian contingent on the screen. "<lang="fr-CA" trans="No, no, my American niece!">Non, non, ma nièce américaine!</lang>" Uncle David roared. "It is the biggest shopping day of the year! The sales! The crowds! It is a national sport, yes, but not that kind!"
 
 "He's right," Chloé explained, a mischievous glint in her eye as she looked at both Alex and Megan. "It's like Black Friday, but after Christmas. It's a Canadian institution. Oh, you two have to experience it. It's chaos. You'll love it."
 
@@ -13597,7 +13775,7 @@ Upon arriving at Montréal-Trudeau International Airport (YUL), they collected t
 
 When they pulled into the Leclercs' familiar driveway, the front door flew open before they had even come to a complete stop. Aunt Geneviève and Uncle David rushed out, their faces beaming. The reunion on the snowy walkway was a joyful, emotional affair of tight hugs and happy, overlapping chatter in Québécois French.
 
-"*Mes amours! Vous êtes enfin arrivés!*" Geneviève cried, enveloping Chloé in a fierce, loving hug. David clapped a happy hand on Alex's shoulder. "It is so good to see you, my boy." Then he turned to Megan, a huge, welcoming grin on his face. "*Et notre nièce américaine! Bienvenue au Canada, Megan! Pour de vrai, cette fois!*" (And our American niece! Welcome to Canada, Megan! For real, this time!)
+"*Mes amours! Vous êtes enfin arrivés!*" Geneviève cried, enveloping Chloé in a fierce, loving hug. David clapped a happy hand on Alex's shoulder. "It is so good to see you, my boy." Then he turned to Megan, a huge, welcoming grin on his face. "<lang="fr-CA" trans="And our American niece! Welcome to Canada, Megan! For real, this time!">Et notre nièce américaine! Bienvenue au Canada, Megan! Pour de vrai, cette fois!</lang>"
 
 Inside, the house was warm and smelled of cinnamon and baking *tourtière*. After settling their bags, they all gathered in the cozy living room, mugs of hot chocolate in hand.
 
@@ -13605,7 +13783,7 @@ Inside, the house was warm and smelled of cinnamon and baking *tourtière*. Afte
 
 Alex, with a few commands on his AAC device, connected it to the Leclercs' large television. A moment later, the screen was filled with a stunning, photorealistic architectural rendering of a beautiful, modern building nestled amongst tall evergreen trees.
 
-THE LYNNWOOD DISCOVERY AND CARE CENTER, his device announced, the synthesized voice full of a quiet, profound pride.
+<aac>The Lynnwood Discovery and Care Center,</aac> his device announced, the synthesized voice full of a quiet, profound pride.
 
 He, Chloé, and Megan took turns presenting, a seamless, three-person team. Alex navigated through the 3D animated walkthrough of the main building and its habitats. Chloé explained the non-profit and educational mission. And Megan, the project manager, detailed their meticulous five-year budget and fundraising strategy.
 
@@ -13613,7 +13791,7 @@ Geneviève and David stared at the screen, completely captivated. "*Oh, mes amou
 
 "It's all ready to go," Chloé confirmed, her own voice full of a nervous hope. "We've submitted the grant application to the Cascade Family Trust. If it's approved, this is what we will build."
 
-David leaned forward, studying an intricate design for a rescued river otter habitat. "*C'est incroyable, Alex,*" he said with genuine admiration. (That's incredible, Alex.) "The work of a true engineer."
+David leaned forward, studying an intricate design for a rescued river otter habitat. "<lang="fr-CA" trans="That's incredible, Alex.">C'est incroyable, Alex,</lang>" he said with genuine admiration. "The work of a true engineer."
 
 They spent the next hour looking at the plans, answering the Leclercs' excited, insightful questions. It was the first time they had been able to share the full, tangible vision of their life's dream with their Canadian family in person. The years of planning, of saving, of enduring a global pandemic—it had all led to this. They were no longer just dreaming; they were building the final blueprint.
 
@@ -13625,7 +13803,7 @@ Christmas Day was a quiet, relaxed affair of leftovers, old movies, and peaceful
 
 "Okay, you two," Chloé said to Alex and Megan, a mischievous glint in her eye as she handed them steaming mugs of coffee. "Are you prepared for your first Boxing Day? The most important holiday of the Canadian Christmas season."
 
-MORE IMPORTANT THAN CHRISTMAS? Alex's device asked, confused.
+<aac>More important than Christmas?</aac> Alex's device asked, confused.
 
 Megan looked equally baffled. "What is it, like a second Thanksgiving with more boxes?"
 
@@ -13653,7 +13831,7 @@ Uncle David, mid-fry, looked up with a proud grin. "Different how? Better, yes?"
 
 Alex, who had been quietly observing the family dynamic with a small smile, finished typing a message on his device. The calm, synthesized voice cut cleanly through the chatter.
 
-IT WAS VERY CIVILIZED. ESPECIALLY SINCE YOU'VE BEEN PRACTICING.
+<aac>It was very civilized. Especially since you've been practicing.</aac>
 
 David paused, his fry halfway to his mouth. "Practicing? What is this?"
 
@@ -13669,7 +13847,7 @@ A few of the younger cousins chuckled, and Isabelle shot David a look. For a sec
 
 Alex smiled and typed one last response, the voice sounding genuinely content.
 
-THE HUNT WAS A SUCCESS. BUT THE POUTINE IS THE REAL TROPHY.
+<aac>The hunt was a success. But the poutine is the real trophy.</aac>
 
 David laughed again, "See? He gets it! He is one of us now!"
 
@@ -13703,7 +13881,7 @@ Chloé and Megan, seeing the look of profound, quiet victory on his face, were o
 
 That evening, at the Leclerc dinner table, Alex, now speaking exclusively through his own Echo Bridge Axon software, gave his aunt and uncle a full demonstration. He showed them the context-aware predictions, the seamless bilingual scripting, the elegant interface.
 
-Uncle David, who had been listening with a look of profound, almost reverent awe, shook his head. "*Mon Dieu, Alex,*" he said, his voice full of a deep, heartfelt respect. "*C'est... c'est une révolution.*" (My God, Alex. That's... that's a revolution.)
+Uncle David, who had been listening with a look of profound, almost reverent awe, shook his head. "<lang="fr-CA" trans="My God, Alex.">Mon Dieu, Alex,</lang>" he said, his voice full of a deep, heartfelt respect. "<lang="fr-CA" trans="That's... that's a revolution.">C'est... c'est une révolution.</lang>"
 
 "We were a little worried," Chloé admitted to her aunt and uncle, "that with the LDCC planning being so intense, he might have to put Echo Bridge on the back burner."
 
@@ -13717,7 +13895,7 @@ Later that evening, after the triumphant dinner and the demonstration of his sof
 
 Alex had been quiet for a long time, watching the flames, a thoughtful expression on his face. He finally turned to Chloé and Megan.
 
-I WAS THINKING, his Echo Bridge Axon software voiced, the sound of his own creation filling the quiet, familiar room. I AM HAPPIEST... WHEN I AM HERE. WITH YOUR FAMILY. IN THIS PLACE. He paused, the weight of his next words enormous, now spoken with the voice he had built himself. SOMEDAY... I WOULD REALLY LIKE TO LIVE HERE. WITH YOU. FOR GOOD.
+<aac>I was thinking,</aac> his Echo Bridge Axon software voiced, the sound of his own creation filling the quiet, familiar room. <aac>I am happiest... when I am here. With your family. In this place.</aac> He paused, the weight of his next words enormous, now spoken with the voice he had built himself. <aac>Someday... I would really like to live here. With you. For good.</aac>
 
 Hearing that profound, heartfelt declaration spoken in Québécois French, through a voice synthesizer he had personally coded, was an incredibly powerful moment for both Chloé and Megan. It wasn't just a statement; it was a testament to his love, his dedication, and his genius.
 
@@ -13737,15 +13915,15 @@ For the next hour, the three of them huddled around a laptop, their excitement p
 
 "For now, it'll just be your personal portfolio," Megan strategized. "A place to showcase what you can do."
 
-THE BEAGLE CART, Alex typed, his own excitement growing. AND THE PROSTHETIC FOR THE CAT. WE CAN PUT THE 3D MODELS UP.
+<aac>The beagle cart,</aac> Alex typed, his own excitement growing. <aac>And the prosthetic for the cat. We can put the 3D models up.</aac>
 
 "Perfect," Chloé added. "And we have to include the mission statement for the Lynnwood Discovery and Care Center. The big dream."
 
-AND AXON, Alex insisted. A PAGE ABOUT AXON. ABOUT THE WHY. ABOUT MAKING COMMUNICATION MORE... HUMAN.
+<aac>And Axon,</aac> Alex insisted. <aac>A page about Axon. About the why. About making communication more... human.</aac>
 
 "And a profile of you," Megan finished, looking at him with a proud, sisterly affection. "A proper 'About the Founder' page."
 
-YES, Alex typed, a new, firm resolve in his words. AND MAKE SURE IT SAYS I AM BILINGUAL. IN AMERICAN ENGLISH... He paused, looking at Chloé, a profound, loving smile on his face. AND QUÉBÉCOIS FRENCH. IT IS MY WIFE'S HEART LANGUAGE. AND MY SAFE LANGUAGE.
+<aac>Yes,</aac> Alex typed, a new, firm resolve in his words. <aac>And make sure it says I am bilingual. In American English...</aac> He paused, looking at Chloé, a profound, loving smile on his face. <aac>And Québécois French. It is my wife's heart language. And my safe language.</aac>
 
 The plan was set. The trip to Canada had started as a much-needed break. It was ending with a new, powerful, and public mission. The work of building their future, their brand, and their legacy had just taken its most important step forward.
 
@@ -13755,7 +13933,7 @@ The plan was set. The trip to Canada had started as a much-needed break. It was 
 
 The morning of their departure was a flurry of heartfelt, bilingual goodbyes. The entire Leclerc clan gathered at the house to see them off, a chaotic, loving convoy of hugs and last-minute gifts of maple syrup and homemade jam.
 
-"You come back soon, you hear?" Uncle David said, giving each of them a fierce, bone-crushing hug. "*On vous aime, les enfants.*" (We love you, kids.)
+"You come back soon, you hear?" Uncle David said, giving each of them a fierce, bone-crushing hug. "<lang="fr-CA" trans="We love you, kids.">On vous aime, les enfants.</lang>"
 
 The drive from Stanstead to the Montréal-Trudeau International Airport was quiet and reflective. The two-week vacation had been more than just a break; it had been a profound and necessary reset. They had arrived frayed and burned out, and they were leaving with a new, unified vision for their future.
 
@@ -13767,9 +13945,11 @@ The vacation was over. The work had already begun.
 
 When they finally landed in Seattle and made their way back to their Lynnwood apartment, the space felt different. It was no longer just a home where they worked on a dream; it was the official, full-time headquarters of a mission that was now fully underway. The quiet hum of the 3D printer, the stacks of non-profit law textbooks, the whiteboards covered in code—it was all a testament to their shared, unwavering purpose. They were no longer just dreaming. They were building. And they were ready for whatever came next.
 
-## The Great Focus
+## Breaking Ground
 
 ### The Call and the Land & From Blueprint to Reality
+
+**Date:** 2023-03-07 at 10:00 America/Los_Angeles
 
 #### The Call and the Land
 
@@ -13791,7 +13971,7 @@ The grant didn't just give them money; it gave them the power to act. The first 
 
 Chloé held up her phone, a map of the TAPS system glowing on the screen. She pointed to a cluster of bus stop icons just a short, accessible walk from their new property line. "There it is," she said, her voice full of a quiet, triumphant satisfaction. "TAPS Route 112. And the TAPS Orange Rapid Line. It took us two years of searching to find land this perfect that was this close to the Transit Center, but it was non-negotiable."
 
-IT HAS TO BE ACCESSIBLE, Alex's device voiced. FOR EVERYONE. THE VOLUNTEERS, THE STAFF... THE KIDS WHO COME TO VISIT.
+<aac>It has to be accessible,</aac> Alex's device voiced. <aac>For everyone. The volunteers, the staff... the kids who come to visit.</aac>
 
 "Exactly," Chloé agreed.
 
@@ -13799,7 +13979,7 @@ That evening, back in their apartment, the celebration continued, but it was a q
 
 He opened the control panel for his Echo Bridge website. With a new, profound sense of confidence, he uploaded a new file. A moment later, he pushed the update live.
 
-IT'S DONE, he announced, his voice pulling Chloé and Megan's attention from their call.
+<aac>It's done,</aac> he announced, his voice pulling Chloé and Megan's attention from their call.
 
 They came over to his desk. On the "Projects" page of his website, under the description for Echo Bridge Axon, there was a new, bold hyperlink:
 
@@ -13817,21 +13997,21 @@ The euphoria of securing the grant and the land lasted for a glorious week. Then
 
 Their first step was to hire a local, well-respected architectural firm. The initial meetings were a perfect demonstration of their three-person partnership. Chloé, armed with her binders and budgets, was the project manager, handling contracts, timelines, and financial oversight for the LDCC.
 
-Alex, however, was the lead designer and accessibility consultant. He would sit in on meetings, his "Quantum Design Studio" connected to the large screen, pulling up his own intricate 3D models. He would point out subtle but crucial flaws in the initial blueprints that only a full-time wheelchair user would notice. THE SENSORY ROOM NEEDS INDIRECT, DIMMABLE LIGHTING, NOT FLUORESCENTS, his device would state, and the architects would nod, immediately adjusting the plans.
+Alex, however, was the lead designer and accessibility consultant. He would sit in on meetings, his "Quantum Design Studio" connected to the large screen, pulling up his own intricate 3D models. He would point out subtle but crucial flaws in the initial blueprints that only a full-time wheelchair user would notice. <aac>The sensory room needs indirect, dimmable lighting, not fluorescents,</aac> his device would state, and the architects would nod, immediately adjusting the plans.
 
 While the LDCC was moving from a dream to architectural plans, Alex was quietly bringing his other dream to life. One afternoon, Chloé and Megan found him in their office, a look of profound, nervous excitement on his face. He turned his screen towards them. It was a formal legal document.
 
-IT'S OFFICIAL, his device voiced. ECHO BRIDGE IS NOW A REGISTERED LLC.
+<aac>It's official,</aac> his device voiced. <aac>Echo Bridge is now a registered LLC.</aac>
 
 A whoop of pure, triumphant joy erupted from Megan. "Yes! You did it, cuz! You're a CEO!"
 
-"That's not all," Alex typed, his fingers flying. He navigated to the Echo Bridge website. It was no longer just a simple portfolio. It was a full, professional-looking product page. He clicked a link, and a new window popped up, powered by a secure, in-universe payment processor called "NexusPay."
+<aac>That's not all,</aac> Alex typed, his fingers flying. He navigated to the Echo Bridge website. It was no longer just a simple portfolio. It was a full, professional-looking product page. He clicked a link, and a new window popped up, powered by a secure, in-universe payment processor called "NexusPay."
 
 On the screen, in clean, elegant text, were the words: Echo Bridge Axon v1.0 - Available Now.
 
 Chloé stared, her heart swelling with a pride so intense it almost took her breath away. "You released it," she whispered. "The full version. It's real."
 
-I TOOK OUT A FEW SMALL ADS ON SOCIAL MEDIA, he typed, a humble admission for a monumental achievement.
+<aac>I took out a few small ads on social media,</aac> he typed, a humble admission for a monumental achievement.
 
 The two dreams, once separate, were now happening, in parallel, in the same small room. While Chloé and Megan were on a video call discussing the LDCC's construction timeline, a small notification popped up on Alex's screen: a sales receipt from NexusPay. Their first customer, a complete stranger from Ohio, had just purchased a license for Echo Bridge Axon 1.0.
 
@@ -13840,6 +14020,8 @@ Alex looked at Chloé, and then at Megan. He didn't need to say a thing. They we
 ## Echoes and Reunions
 
 ### The 20-Year Reunion & The Flight Home
+
+**Date:** 2023-10-14 at 19:00 America/New_York
 
 #### The 20-Year Reunion
 
@@ -13883,9 +14065,9 @@ The blood drained from Josh’s face. "N-no, Mrs. DeMarco," he mumbled. "Underst
 
 Later, as the three of them were preparing to leave, Mrs. DeMarco approached them. Her earlier sternness was replaced by a genuine warmth.
 
-"*Monsieur Miller, Madame Miller,*" she said, her Parisian French as flawless as ever. "*C'est un réel plaisir de vous voir. Et vous aussi, Mademoiselle Carter.*" (Mr. Miller, Mrs. Miller, it's a real pleasure to see you. And you as well, Miss Carter.) "*J'ai entendu parler du travail merveilleux que vous faites à Lynnwood. C'est un délice de voir comment 'mes enfants' ont prospéré.*" (I've heard about the wonderful work you're doing in Lynnwood. It's a delight to see how 'my kids' have flourished.)
+"<lang="fr-FR" trans="Mr. Miller, Mrs. Miller,">Monsieur Miller, Madame Miller,</lang>" she said, her Parisian French as flawless as ever. "<lang="fr-FR" trans="It's a real pleasure to see you. And you as well, Miss Carter.">C'est un réel plaisir de vous voir. Et vous aussi, Mademoiselle Carter.</lang>" "<lang="fr-FR" trans="I've heard about the wonderful work you're doing in Lynnwood. It's a delight to see how 'my kids' have flourished.">J'ai entendu parler du travail merveilleux que vous faites à Lynnwood. C'est un délice de voir comment 'mes enfants' ont prospéré.</lang>"
 
-Chloé smiled, replying in her own fluent French, "*Merci, Madame DeMarco. C'était merveilleux de vous revoir aussi.*" (Thank you, Mrs. DeMarco. It was wonderful to see you too.)
+Chloé smiled, replying in her own fluent French, "<lang="fr-CA" trans="Thank you, Mrs. DeMarco. It was wonderful to see you too.">Merci, Madame DeMarco. C'était merveilleux de vous revoir aussi.</lang>"
 
 Megan, who had been listening with a warm, respectful smile, added in English, "It really was, Mrs. DeMarco. Thank you for… well, for still being you."
 
@@ -13901,7 +14083,7 @@ A profound, stunned silence fell over their small group. Alex, Chloé, and Megan
 
 Alex was completely overwhelmed. He looked at Chloé, at Megan, his own eyes shining with tears. He had known, in an abstract sense, that his software was helping people. But to see it here, in this person, his legendary, formidable, multilingual cafeteria guardian, was a validation so profound it was almost too much to bear.
 
-He typed, his fingers moving with a shaky, emotional speed. MRS. DEMARCO. YOU ARE STILL A LEGEND. THANK YOU. FOR EVERYTHING. ALWAYS.
+He typed, his fingers moving with a shaky, emotional speed. <aac>Mrs. DeMarco. You are still a legend. Thank you. For everything. Always.</aac>
 
 Mrs. DeMarco actually chuckled, a warm, genuine sound. "One does what one can, Mr. Miller. And some lessons, it seems, bear repeating across the decades." She gave them a knowing wink. "Safe travels back to Lynnwood. And keep building bridges."
 
@@ -13949,7 +14131,7 @@ Alex, who had been listening with a quiet, contented smile, looked at Megan. She
 
 He took a deep breath and began to type on his Quantum Design Studio.
 
-IT'S GOING WELL, his device voiced. AXON 1.0 IS STABLE. THE PUBLIC BETA WENT BETTER THAN I EVER EXPECTED. AND... WE MADE OUR FIRST SALE.
+<aac>It's going well,</aac> his device voiced. <aac>Axon 1.0 is stable. The public beta went better than I ever expected. And... we made our first sale.</aac>
 
 A collective, joyous gasp went through the parents. "Oh, Alex, that's wonderful!" Sophie cried, clapping her hands together.
 
@@ -13957,7 +14139,7 @@ A collective, joyous gasp went through the parents. "Oh, Alex, that's wonderful!
 
 Alex looked at Chloé, then at Megan, a slow, brilliant, and slightly mischievous smile spreading across his face. He typed his reply, savoring the moment.
 
-NO, his device stated, the single word hanging in the air with a perfect, dramatic pause. IT WAS A WOMAN FROM OHIO. NAMED SARAH SCHMIDT. He let that name sink in for a moment, then delivered the final, beautiful punchline. HER MAIDEN NAME... WAS DEMARCO.
+<aac>No,</aac> his device stated, the single word hanging in the air with a perfect, dramatic pause. <aac>It was a woman from Ohio. Named Sarah Schmidt.</aac> He let that name sink in for a moment, then delivered the final, beautiful punchline. <aac>Her maiden name... was DeMarco.</aac>
 
 A profound, stunned silence fell over the room. The four parents just stared, their minds struggling to connect the impossible, beautiful dots.
 
@@ -13983,11 +14165,11 @@ A new, powerful, and incredibly exciting idea began to form in his mind. Axon wa
 
 He wheeled over to his father, his eyes shining with a new kind of creative fire.
 
-DAD, his Quantum Design Studio voiced, its tone full of a sudden, urgent energy. THAT IS A MAGNABYTE MPAD, RIGHT? THE NEW ONE?
+<aac>Dad,</aac> his Quantum Design Studio voiced, its tone full of a sudden, urgent energy. <aac>That is a MagnaByte mPad, right? The new one?</aac>
 
 "That's right, son," James said, a little surprised by his sudden interest. "It's your cousin's. Pretty neat, huh?"
 
-I THINK... I THINK I CAN MAKE AXON RUN ON THAT, Alex typed, the idea taking shape as he said it. NOT JUST ON A DEDICATED DEVICE. AN APP. AN MPAD APP. IT WOULD BE... CHEAPER. MORE ACCESSIBLE TO MORE PEOPLE.
+<aac>I think... I think I can make Axon run on that,</aac> Alex typed, the idea taking shape as he said it. <aac>Not just on a dedicated device. An app. An mPad app. It would be... cheaper. More accessible to more people.</aac>
 
 A profound, appreciative silence fell over the room as the parents and Megan processed the sheer, brilliant simplicity of his idea.
 
@@ -14015,7 +14197,7 @@ As they headed to the gate for their flight, Chloé looked at their boarding pas
 
 When it was time to pre-board, they made their way onto the plane. They had a full three-seat row to themselves. Chloé started to head for the middle seat out of habit, but Alex gently stopped her, a quiet, determined look on his face. He gestured for her to take the window seat.
 
-I WILL TAKE THE MIDDLE, his Quantum Design Studio voiced, its tone completely non-negotiable.
+<aac>I will take the middle,</aac> his Quantum Design Studio voiced, its tone completely non-negotiable.
 
 Chloé and Megan exchanged a small, knowing, and deeply loving smile. They understood. This was his new rule, a simple but profound declaration of his needs. He would never take a window or an aisle seat on a flight again. To do so would mean having to choose between hugging Chloé *or* Megan. The middle seat was the only one that allowed him to be hugged by both.
 
@@ -14029,6 +14211,8 @@ They landed in Seattle late that evening, tired from the long day of travel but 
 
 ### A Cross-Platform Future & The First Prototype
 
+**Date:** 2023-10-17 at 09:00 America/Los_Angeles
+
 #### A Cross-Platform Future
 
 The morning after their return from the whirlwind reunion trip to Virginia, the shared office in their Lynnwood apartment was a hive of quiet, focused energy. The elegant white boxes of Alex's new MagnaByte laptop and mPad sat on his desk like monoliths from another world.
@@ -14041,13 +14225,13 @@ The moment the new, vibrant desktop appeared on the screen, Alex didn't explore 
 
 "What are you doing?" Chloé asked, curious.
 
-BUYING THE VIRTUALIZATION SOFTWARE, his device voiced. I NEED TO RUN QUANTUM OS ON THIS MACHINE.
+<aac>Buying the virtualization software,</aac> his device voiced. <aac>I need to run Quantum OS on this machine.</aac>
 
 Megan grinned. Of course. A true developer's first step. "You want Continuum Virtualizer," she said, pointing to the correct link. "It's the best one. Most stable."
 
 With the purchase made, the download for Continuum began. Alex, a master of multitasking, immediately opened another browser tab.
 
-NOW I NEED THE DEVELOPMENT TOOLS, he typed. He navigated to the MagnaByte developer portal and initiated the massive download for "MagnaCode Studio".
+<aac>Now I need the development tools,</aac> he typed. He navigated to the MagnaByte developer portal and initiated the massive download for "MagnaCode Studio".
 
 While the two large files downloaded in parallel, the Continuum Virtualizer finished first. With Megan's help, he installed it. He then opened a new browser tab and navigated to the internal Quantum developer network, a site he had access to as a software engineer. A few clicks later, he was downloading the official ISO image for Quantum OS 11 Pro.
 
@@ -14071,7 +14255,7 @@ He worked with a speed and intensity that was breathtaking to watch. He wasn't j
 
 By late in the evening, after a full day of non-stop work, he was ready.
 
-COME LOOK, his Quantum Design Studio voiced, the tone quiet but electric with a triumphant energy.
+<aac>Come look,</aac> his Quantum Design Studio voiced, the tone quiet but electric with a triumphant energy.
 
 Chloé and Megan, who had been quietly reading on the sofa, came and stood behind his chair. On the large, vibrant screen of his new MagnaByte laptop was the MagnaCode Studio development environment. In the center of it was a window that looked exactly like a brand-new mPad. It was the simulator.
 
@@ -14085,7 +14269,7 @@ Alex just grinned, a profound, weary, and incredibly proud satisfaction on his f
 
 ### Part 1: A Montage of Progress & A New Horizon
 
-**Date:** 2026-07-13
+**Date:** 2024-10-15 at 09:00 America/Los_Angeles
 
 #### A Montage of Progress
 
@@ -14113,7 +14297,7 @@ And with the launch of Axon 2.0 for Quantum OS, Alex achieved his next great mil
 
 One evening, after a long day on the muddy construction site, the three of them were in their office, a quiet, focused energy in the room. Alex had just put the finishing touches on a crucial piece of the new Axon software.
 
-COME LOOK, his device voiced, a note of profound, triumphant excitement in its tone.
+<aac>Come look,</aac> his device voiced, a note of profound, triumphant excitement in its tone.
 
 Chloé and Megan wheeled their chairs over to his desk. On his main Quantum OS monitor was a simple script editor.
 
@@ -14121,7 +14305,7 @@ Chloé and Megan wheeled their chairs over to his desk. On his main Quantum OS m
 
 print("Hello, new world.")
 
-IT'S A LUA SCRIPT, he explained. MY SCRIPTS ARE DESIGNED TO BE UNIVERSAL. THEY ARE NOT TIED TO ONE OPERATING SYSTEM.
+<aac>It's a Lua script,</aac> he explained. <aac>My scripts are designed to be universal. They are not tied to one operating system.</aac>
 
 He executed the script. The console window on his Quantum OS machine immediately displayed the text: Hello, new world.
 
@@ -14187,7 +14371,7 @@ One evening, after a particularly grueling fourteen-hour workday, Chloé found h
 
 "Alex," she said softly. "It's almost midnight. You need to rest."
 
-ONE MORE BUG, his device voiced, its tone flat and tired. I CAN FIND IT.
+<aac>One more bug,</aac> his device voiced, its tone flat and tired. <aac>I can find it.</aac>
 
 She came and stood behind him, her hands gently massaging his tense shoulders. Megan appeared in the doorway, her own face a mask of quiet, sisterly concern.
 
@@ -14211,7 +14395,7 @@ The company was a runaway success. The two enterprise contracts had given them a
 
 "Cuz," Megan said one evening, looking over at Alex's desk, which was littered with schematics for a new hardware project. "You're buried. We have the money now. You need to hire another developer, at least a part-timer, to help you with bug fixes and customer support. You can't do it all yourself."
 
-I CAN DO IT, his Quantum Design Studio voiced, its tone firm and completely non-negotiable. AXON IS MY CODE. I KNOW THE SYSTEM. IT IS MORE EFFICIENT IF I DO IT MYSELF.
+<aac>I can do it,</aac> his Quantum Design Studio voiced, its tone firm and completely non-negotiable. <aac>Axon is my code. I know the system. It is more efficient if I do it myself.</aac>
 
 Megan and Chloé exchanged a long, worried look over his head. They saw what he couldn't, or wouldn't, see. They saw the new, deeper lines of exhaustion etched around his eyes. They saw the way he would have to stop typing, wincing as he flexed his cramping hands. They saw the sheer, punishing hours he was putting in—a full day of LDCC design and consultation, followed by a full night of coding for Echo Bridge.
 
@@ -14231,7 +14415,7 @@ But Megan noticed. She had been watching him from his left side, her expression 
 
 "Cuz," she said, her voice a soft but unignorable anchor in the quiet room. "You need to stop."
 
-Alex looked at her, a flicker of his old, stubborn defensiveness in his eyes. I'M FINE, he started to type with his other hand.
+Alex looked at her, a flicker of his old, stubborn defensiveness in his eyes. <aac>I'm fine,</aac> he started to type with his other hand.
 
 "No, you're not," she said, her voice firm but full of a deep, aching love. "I see it. The way your hands are cramping all the time now. The way you're holding your shoulders. You're in pain, Alex. And you're trying to hide it from us."
 
@@ -14241,7 +14425,7 @@ The gentle, unified, and completely undeniable truth from his two protectors was
 
 A long, shuddering sigh escaped him. He let his head fall back against the sofa cushions, a look of profound, weary defeat on his face.
 
-IT'S GETTING HARDER, his Quantum Design Studio voiced, the words a quiet, heartbreaking confession. THE KEYBOARD. THE MOUSE. MY HANDS... THEY JUST CAN'T KEEP UP WITH MY BRAIN ANYMORE. I'M SO... TIRED.
+<aac>It's getting harder,</aac> his Quantum Design Studio voiced, the words a quiet, heartbreaking confession. <aac>The keyboard. The mouse. My hands... they just can't keep up with my brain anymore. I'm so... tired.</aac>
 
 Chloé and Megan immediately enveloped him in a three-person hug, a fortress of unconditional love and support.
 
@@ -14269,15 +14453,15 @@ Alex, however, wasn't angry. He wasn't even surprised. He just looked at the let
 
 He turned to his two partners, his eyes shining with a new, liberating clarity.
 
-IT'S OKAY, his Quantum Design Studio voiced, its tone calm and completely certain. WE'RE NOT GOING TO APPEAL. WE'RE NOT EVEN GOING TO ACCEPT.
+<aac>It's okay,</aac> his Quantum Design Studio voiced, its tone calm and completely certain. <aac>We're not going to appeal. We're not even going to accept.</aac>
 
 Chloé and Megan looked at him, completely bewildered. "What?" Chloé asked. "Not accept? But Alex, it's something. We could use it for..."
 
-NO, he typed, his smile widening into a triumphant grin. WE DON'T NEED THEIR MONEY. WE DON'T WANT THEIR MONEY. He paused, a lifetime of frustration and struggle giving way to a final, powerful declaration. WE'RE PAYING FOR IT OURSELVES.
+<aac>No,</aac> he typed, his smile widening into a triumphant grin. <aac>We don't need their money. We don't want their money.</aac> He paused, a lifetime of frustration and struggle giving way to a final, powerful declaration. <aac>We're paying for it ourselves.</aac>
 
 He swiveled his chair to his computer and pulled up a browser window, navigating to the official website for Articulate Solutions. "What are you doing?" Chloé asked, a new, exciting hope dawning in her eyes.
 
-I'M GOING SHOPPING, he typed.
+<aac>I'm going shopping,</aac> he typed.
 
 With Chloé and Megan looking over his shoulder, he began to build his new machine. The cost would be funded entirely by the company he had built with his own two hands: Echo Bridge, LLC.
 
@@ -14289,6 +14473,8 @@ He clicked "Purchase." The order confirmation appeared on the screen. A new, mor
 
 ### Part 2: The Rejection & The Rejection Letter
 
+**Date:** 2028-07-18 at 14:00 America/Los_Angeles
+
 #### The Rejection
 
 A few months after Alex’s new "Quantum Design Studio Pro" arrived, the three of them were in their shared office at the LDCC, a space now buzzing with the energy of a real, functioning enterprise. The initial enterprise contracts had given Echo Bridge a solid financial footing, and new individual sales of Axon were coming in every day.
@@ -14299,7 +14485,7 @@ Megan, who handled all the initial business inquiries, was sorting through a new
 
 Chloé and Alex looked up from their own work. "What is it?" Chloé asked.
 
-Megan just turned her monitor so they could both see. It was an email from a Vice President of Procurement at a major national health insurance company. The name was instantly, sickeningly familiar. It was the same company that had spent of Alex’s life fighting them, the same company that had deemed a standing function "not medically necessary," the same company that had finally, grudgingly offered him an mPad bolted onto a power chair.
+Megan just turned her monitor so they could both see. It was an email from Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance—a major national health insurance carrier whose name was instantly, sickeningly familiar. It was the same company that had spent half of Alex’s life fighting them, the same company that had deemed a standing function "not medically necessary," the same company that had finally, grudgingly offered him an mPad bolted onto a power chair.
 
 The email was full of cheerful, corporate jargon. They were "impressed with the innovative scripting solutions of the Axon platform" and were "interested in exploring an enterprise-wide licensing agreement" for their own clients who required AAC devices.
 
@@ -14307,7 +14493,7 @@ A profound, dead silence filled the office.
 
 Then, a low, guttural sound of pure, unadulterated rage, a sound he hadn't made in years, was torn from Alex's chest. His hands flew to his keyboard, his movements sharp and furious. The words appearing on his screen were not a polite business reply; they were a torrent of raw, white-hot fury.
 
-ARE YOU KIDDING ME? THE SAME COMPANY THAT SAID I DIDN'T DESERVE A REAL VOICE NOW WANTS TO BUY MINE? THE SAME COMPANY THAT TRIED TO SCREW ME OVER NOW WANTS TO PROFIT FROM MY WORK? HELL NO. TELL THEM TO GO TO HELL.
+<aac>Are you kidding me? The same company that said I didn't deserve a real voice now wants to buy mine? The same company that tried to screw me over now wants to profit from my work? Hell no. Tell them to go to hell.</aac>
 
 He was about to hit "Send."
 
@@ -14335,35 +14521,41 @@ They worked on it together, a perfect fusion of their skills. Alex provided the 
 
 After an hour of careful work, they had their final draft. Megan read it aloud for one last review.
 
-To: \[VP of Procurement's Name\] From: Megan Carter, COO, Echo Bridge, LLC Subject: Re: Enterprise Licensing Inquiry
-
-Dear \[VP's Name\],
-
-Thank you for your interest in the Echo Bridge Axon software suite. We have received and reviewed your inquiry regarding a potential enterprise-wide licensing agreement.
-
-Echo Bridge, LLC has a foundational mission to partner with organizations that demonstrate a consistent, proactive, and client-centered approach to providing truly accessible solutions for the disabled community. This is a core value from which we do not deviate.
-
-Unfortunately, our founder's past direct experiences with your company's durable medical equipment approval process do not align with these core values. The initial denial of medically necessary equipment, and the subsequent offer of a substandard and inappropriate alternative, demonstrated a fundamental misunderstanding of the needs of the community we are committed to serving.
-
-Therefore, we cannot in good conscience enter into a partnership that would implicitly endorse those past practices. We believe our users deserve to be supported by a network of providers who share our unwavering commitment to providing the best possible care and technology, without compromise.
-
-We wish you the best in finding a solution that meets the needs of your clients.
-
-Sincerely,
-
-Megan Carter Chief Operating Officer Echo Bridge, LLC
+> **From:** Megan Carter, COO, Echo Bridge, LLC<br>
+> **To:** Richard Sterling, VP of Procurement, Pinnacle Health Assurance<br>
+> **Subject:** Re: Enterprise Licensing Inquiry
+>
+> Dear Mr. Sterling,
+>
+> Thank you for your interest in the Echo Bridge Axon software suite. We have received and reviewed your inquiry regarding a potential enterprise-wide licensing agreement.
+>
+> Echo Bridge, LLC has a foundational mission to partner with organizations that demonstrate a consistent, proactive, and client-centered approach to providing truly accessible solutions for the disabled community. This is a core value from which we do not deviate.
+>
+> Unfortunately, our founder's past direct experiences with your company's durable medical equipment approval process do not align with these core values. The initial denial of medically necessary equipment, and the subsequent offer of a substandard and inappropriate alternative, demonstrated a fundamental misunderstanding of the needs of the community we are committed to serving.
+>
+> Therefore, we cannot in good conscience enter into a partnership that would implicitly endorse those past practices. We believe our users deserve to be supported by a network of providers who share our unwavering commitment to providing the best possible care and technology, without compromise.
+>
+> We wish you the best in finding a solution that meets the needs of your clients.
+>
+> Sincerely,
+>
+> Megan Carter<br>
+> Chief Operating Officer<br>
+> Echo Bridge, LLC
 
 A profound, satisfied silence filled the room after she finished reading. It was perfect. It was polite. It was professional. And it was an absolute, ice-cold takedown.
 
 Alex looked at Chloé, and then at Megan. He gave a single, firm, and deeply satisfied nod.
 
-SEND IT, his Quantum Design Studio Pro voiced.
+<aac>Send it,</aac> his Quantum Design Studio Pro voiced.
 
 With a final, decisive click of the mouse, Megan sent the email. The ghost of their last great battle had been met not with a scream of rage, but with a quiet, powerful, and definitive closing of a door. They were done with the past. It was time to build the future.
 
 ## Bridges of Understanding
 
 ### An Unexpected Encounter & The Directors’ Work
+
+**Date:** 2029-07-14 at 09:00 America/Los_Angeles
 
 #### An Unexpected Encounter
 
@@ -14381,7 +14573,7 @@ She pointed to "Thompson, Noah" on the booking. "It might be her—Lily, Vera's 
 
 The mention of his own recently discovered family pierced through Alex’s initial terror. This Lily Kowalski was Ethan’s half-sister. Kicking them out felt… complicated. But the fear of Vera was a powerful force.
 
-He took a shaky breath. He typed on his sleek, modern "Quantum Design Studio Pro," running his own Echo Bridge Axon software. WE NEED TO SPEAK WITH HER. LILY KOWALSKI. DISCREETLY. THE MULTIPURPOSE ROOM. BEFORE THEY ENTER.
+He took a shaky breath. He typed on his sleek, modern "Quantum Design Studio Pro," running his own Echo Bridge Axon software. <aac>We need to speak with her. Lily Kowalski. Discreetly. The multipurpose room. Before they enter.</aac>
 
 Chloé nodded. Megan, already in project manager mode, picked up the internal radio. "We'll face this together," Chloé said, squeezing his hand. "All three of us."
 
@@ -14395,11 +14587,11 @@ Soon, the door opened, and Lily Kowalski, now a young woman of 24, entered, her 
 
 Lily nodded, her gaze darting to Alex, then quickly away. Alex took a breath. He forced himself to type.
 
-LILY. MY NAME IS ALEX MILLER. YOUR MOTHER… VERA KOWALSKI… WE KNEW EACH OTHER. A LONG TIME AGO. Each word felt like dredging up poison.
+<aac>Lily. My name is Alex Miller. Your mother… Vera Kowalski… we knew each other. A long time ago.</aac> Each word felt like dredging up poison.
 
 Lily’s breath hitched. Her eyes met Alex's, and he saw not malice, but a reflection of his own haunted look. "Mr. Miller… Alex," she began, her voice trembling slightly. "I… I know who you are. My Nana Robyn told me about… about what my mother did to you. Years ago. I am so, so incredibly sorry for the pain she caused you."
 
-Alex listened, his expression unreadable. He glanced at Chloé and Megan, who both offered tiny, almost imperceptible nods of encouragement. He typed, WHAT. EXACTLY. DID YOUR NANA. TELL YOU?
+Alex listened, his expression unreadable. He glanced at Chloé and Megan, who both offered tiny, almost imperceptible nods of encouragement. He typed, <aac>What. Exactly. Did your Nana. Tell you?</aac>
 
 Lily took a deep breath. "She told me… everything, Alex. About how my mother pursued you when you were just eighteen. About your disabilities, your autism, and how Vera exploited your kindness. She told me about the... the awful bus trip to Kent, how Vera neglected your medical needs, how she nearly… nearly killed you. And how Chloé had to rescue you." Tears welled in Lily’s eyes. "And she told me that my mother then lied, saying I was your child, even though she knew you're infertile. Nana explained what that meant too, and about the Cease and Desist letter Vera got."
 
@@ -14409,15 +14601,15 @@ Lily continued, her voice gaining strength. "Vera has no part in my life. She ha
 
 Noah added calmly, "That’s true, Alex. Lily made her choice. Vera is completely out of her life. Vera doesn't even know Lily is in Washington."
 
-Alex processed this. The sincerity in Lily’s voice, the directness of her knowledge… it was hard to dismiss. His initial fear still lingered, but a new emotion was beginning to surface: a hesitant empathy. He typed, his synthesized voice softer now. LILY. VERA’S ACTIONS… THEY WERE… VERY DAMAGING. He paused, then looked directly at her. YOU ARE NOT YOUR MOTHER. YOU ARE ETHAN’S SISTER.
+Alex processed this. The sincerity in Lily’s voice, the directness of her knowledge… it was hard to dismiss. His initial fear still lingered, but a new emotion was beginning to surface: a hesitant empathy. He typed, his synthesized voice softer now. <aac>Lily. Vera’s actions… they were… very damaging.</aac> He paused, then looked directly at her. <aac>You are not your mother. You are Ethan’s sister.</aac>
 
 Lily nodded, tears streaming freely now. "I know I can't change what she did. But I needed you to hear from me… that I know. And I'm sorry."
 
-A long silence filled the room. The wall of fear around Alex’s heart began to show a crack. She was right; she wasn't responsible for Vera. And she was family. Slowly, he typed his next words. LILY. HEARING YOUR TRUTH… AND KNOWING VERA IS TRULY GONE FROM YOUR LIFE… IT MEANS… A LOT. He took another breath, the decision forming. I… I ACCEPT YOU, LILY. AS ETHAN’S SISTER. AS PART OF MY EXTENDED FAMILY. WELCOME.
+A long silence filled the room. The wall of fear around Alex’s heart began to show a crack. She was right; she wasn't responsible for Vera. And she was family. Slowly, he typed his next words. <aac>Lily. Hearing your truth… and knowing Vera is truly gone from your life… it means… a lot.</aac> He took another breath, the decision forming. <aac>I… I accept you, Lily. As Ethan’s sister. As part of my extended family. Welcome.</aac>
 
 A watery, tremulous smile broke through Lily’s tears. "Thank you, Alex," she whispered. Noah put a comforting arm around her shoulders. Chloé and Megan, on either side of Alex, both reached out to briefly touch his hand, their eyes shining.
 
-Alex, feeling a surprising lightness, a release of tension he hadn’t realized he was carrying so tightly, looked at his partners. He typed again. CHLOÉ. MEGAN. OUR VISITORS. THEY ARE WAITING. PERHAPS… WE COULD OFFER THE ENTIRE FAMILY A SPECIAL TOUR? BEHIND THE SCENES?
+Alex, feeling a surprising lightness, a release of tension he hadn’t realized he was carrying so tightly, looked at his partners. He typed again. <aac>Chloé. Megan. Our visitors. They are waiting. Perhaps… we could offer the entire family a special tour? Behind the scenes?</aac>
 
 Chloé’s smile widened. Megan’s was just as bright. "Alex, that’s a wonderful idea," Chloé said. She turned to Lily and Noah. "What do you say? Would your family like a private, behind-the-scenes tour of the Lynnwood Discovery and Care Center, led by its founders? You'll get to see some of the amazing custom Echo Bridge prosthetics my husband has designed. And afterwards," she added, a twinkle in her eye, "perhaps a 10% discount at our gift shop and cafe, on the house?"
 
@@ -14439,7 +14631,7 @@ Chloé, stepping into her role as director and host, took the lead, her voice cl
 
 A ripple of understanding passed through the group. Alex watched them, seeing not suspicion, but genuine concern for Lily. He positioned himself beside Chloé and Megan, his Quantum Design Studio Pro ready, its Echo Bridge Axon software running flawlessly.
 
-LILY HAS EXPLAINED EVERYTHING, his device voiced, its tone calm. WE UNDERSTAND THE SITUATION COMPLETELY. LILY, YOU ARE WELCOME HERE. AND AS ETHAN’S SISTER, AND A COUSIN TO MY FAMILY, YOU ARE FAMILY. He then broadened his focus to include the entire group. ALL OF YOU. AS LILY’S FAMILY, YOU ARE ALL VERY WELCOME HERE TODAY.
+<aac>Lily has explained everything,</aac> his device voiced, its tone calm. <aac>We understand the situation completely. Lily, you are welcome here. And as Ethan’s sister, and a cousin to my family, you are family.</aac> He then broadened his focus to include the entire group. <aac>All of you. As Lily’s family, you are all very welcome here today.</aac>
 
 He saw the gratitude on their faces. The tension was gone.
 
@@ -14475,11 +14667,15 @@ Meanwhile, Alex moved to his own large, accessible workstation, his focus turnin
 
 As the late afternoon sun streamed into their office, they worked in a comfortable, practiced silence, each engrossed in their own domain but deeply aware of the others' presence. They were a perfect team. Chloé was the voice, the planner, who kept their dream connected to the outside world. Megan was the operational engine, the logistical genius who made sure the dream actually worked on a day-to-day basis. And Alex was the heart, the builder, the technical visionary who ensured their mission of care and innovation was executed with precision and compassion. The emotional events of the morning had been a powerful reminder of their past, but this quiet, dedicated work was the tangible proof of the beautiful, shared future they had built together.
 
-# The Long Quiet *(Working Title)*
+# The Long Quiet
 
 ## A Future in the Townships
 
 ### A Quiet Question
+
+**Date:** 2030-08-20 at 15:00 America/Toronto
+
+![On the wide wooden back porch of the Leclerc farmhouse in Stanstead overlooking rolling green Eastern Townships hills in late summer 2030, forty-five-year-old Alex Miller sits in his sleek matte-black eye-gaze motorized power wheelchair smiling tenderly between astonished, tear-shining Chloé and Megan.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg)
 
 The late summer of 2030 found Alex, Chloé, and Megan, now in their mid-forties, taking a rare and much-needed vacation. They were back in the Eastern Townships of Québec, staying with Chloé's cousins, Mathieu and Isabelle, in Stanstead. The Lynnwood Discovery and Care Center and Echo Bridge, LLC were in the capable hands of their senior staff, allowing them this brief respite.
 
@@ -14489,11 +14685,11 @@ Alex had been quiet for a while, a thoughtful, almost pensive expression on his 
 
 He turned to Chloé, who was sitting beside him, her hand resting comfortably on his. Megan was on his other side, a quiet, steady presence. He used his eye-gaze system to type, his AAC device voicing the words, the synthesized English calm and thoughtful.
 
-CHLOÉ. MEGAN. I'VE BEEN THINKING. ABOUT... THE FUTURE. OUR FUTURE.
+<aac>Chloé. Megan. I've been thinking. About... the future. Our future.</aac>
 
 They both turned to him, their expressions full of their usual, unwavering attention. "Okay," Chloé said softly. "What are you thinking about?"
 
-THIS PLACE, he typed, gesturing with a slight nod towards the landscape. I'VE ALWAYS LOVED IT HERE. IT'S... QUIET. PEACEFUL. IT FEELS LIKE HOME. He paused, then continued, his next words full of a quiet vulnerability. MY BODY... IT'S GETTING HARDER. THE WORK AT THE CENTER IS GOOD, BUT IT'S DEMANDING. SOMEDAY... I'D LIKE TO RETIRE. WITH BOTH OF YOU. SOMEWHERE LIKE THIS.
+<aac>This place,</aac> he typed, gesturing with a slight nod towards the landscape. <aac>I've always loved it here. It's... quiet. Peaceful. It feels like home.</aac> He paused, then continued, his next words full of a quiet vulnerability. <aac>My body... it's getting harder. The work at the Center is good, but it's demanding. Someday... I'd like to retire. With both of you. Somewhere like this.</aac>
 
 Chloé’s heart ached with a familiar, loving empathy. "I'd like that too, Alex," she said, her voice full of a deep sincerity. "More than anything. Retiring here, with you... it would be like coming home for good."
 
@@ -14503,7 +14699,7 @@ Alex looked at her, his expression unreadable for a moment. Then, a slow, almost
 
 The voice that spoke next was the perfect, fluent, and deeply familiar Québécois French Chloé knew so well, the language Megan had spent years mastering.
 
-"Chloé, ma chérie. Megan, ma chère," the device said, the synthesized voice warm and full of a love that needed no translation. "Pensez-vous vraiment qu'après trente ans avec vous, avec votre famille, que je n'aurais pas appris? Je vous écoute. J'ai toujours écouté. J'aurais probablement pu passer ces examens-là quand j'étais encore au lycée." (Translation for the reader: "Chloé, my darling. Megan, my dear. Do you really think that after thirty years with you, with your family, that I wouldn't have learned? I listen to you. I have always been listening. I probably could have passed those exams when I was still in high school.")
+<aac><lang="fr-CA" trans="Chloé, my darling. Megan, my dear.">Chloé, ma chérie. Megan, ma chère,</lang></aac> the device said, the synthesized voice warm and full of a love that needed no translation. <aac><lang="fr-CA" trans="Do you really think that after thirty years with you, with your family, that I wouldn't have learned? I listen to you. I have always been listening. I probably could have passed those exams when I was still in high school.">Pensez-vous vraiment qu'après trente ans avec vous, avec votre famille, que je n'aurais pas appris? Je vous écoute. J'ai toujours écouté. J'aurais probablement pu passer ces examens-là quand j'étais encore au lycée.</lang></aac>
 
 Chloé and Megan stared at him, their jaws slightly agape, tears instantly welling in their eyes. The surprise wasn't that he was fluent; they had known that for decades. The shock was the depth of his mastery, the quiet confidence with which he claimed he could have passed those impossible exams as a teenager. It meant that all these years, his fluency wasn't just a passive skill. It was something he had actively, secretly, perfected to a level they had never suspected, all in quiet preparation for a future they hadn't even known they were planning yet.
 
@@ -14515,6 +14711,8 @@ It was the most romantic, most profound declaration of love he had ever made.
 
 ### Part 1: A Conscious Goodbye & The Last Guardian
 
+**Date:** 2057-01-24 at 08:30 America/Toronto
+
 #### A Conscious Goodbye
 
 The winter of 2057 settled over the Eastern Townships of Québec like a soft, white blanket. In their quiet, accessible home in the small town of Magog, overlooking the frozen expanse of Lake Memphremagog, Alex Miller and Chloé Miller, both now 72, and Megan Carter, now 75, lived a life of peaceful, contented retirement.
@@ -14523,11 +14721,11 @@ In the third week of January, Alex caught a simple cold. It was a minor ailment,
 
 One morning, Chloé was helping him with his coffee. Megan sat in the armchair beside his bed, a quiet, steady presence, her own face etched with a profound, loving sorrow. Alex looked from his wife to his cousin, his gaze clear and full of a profound, gentle peace.
 
-CHLOÉ. MEGAN, his AAC device voiced softly from its stand by his bed. I THINK... THIS IS IT. MY BODY IS TIRED. I'M READY.
+<aac>Chloé. Megan,</aac> his AAC device voiced softly from its stand by his bed. <aac>I think... this is it. My body is tired. I'm ready.</aac>
 
 Chloé’s heart ached with a sorrow she had been preparing for but could never truly be ready for. She sat on the edge of his bed and took one of his hands. Megan took the other. "Are you scared?" Chloé whispered.
 
-NO, he typed, his gaze unwavering. NOT SCARED. JUST... READY. I'VE LIVED A WONDERFUL LIFE. WITH BOTH OF YOU. He squeezed their hands. I WANT TO STAY HERE. AT HOME. WITH YOU. WITH OUR FAMILY. NO HOSPITALS. PLEASE.
+<aac>No,</aac> he typed, his gaze unwavering. <aac>Not scared. Just... ready. I've lived a wonderful life. With both of you.</aac> He squeezed their hands. <aac>I want to stay here. At home. With you. With our family. No hospitals. Please.</aac>
 
 "Of course, Alex," Chloé promised, her voice thick with tears she refused to let fall. "Of course. Right here. With us. Always."
 
@@ -14541,7 +14739,7 @@ Megan, in her role as the Center's Co-Founder and COO, took over for the logisti
 
 On the screen, Lily's eyes were already full of tears, but she nodded. "Of course, Megan. We'll handle everything here. You just... you just be with him."
 
-Mathieu, his own voice choked with emotion, added, "*On arrive. On sera là dans une heure.*" (We're coming. We'll be there in an hour.)
+Mathieu, his own voice choked with emotion, added, "<lang="fr-CA" trans="We're coming. We'll be there in an hour.">On arrive. On sera là dans une heure.</lang>"
 
 The calls were made. The final phase of their life's plan was set in motion. The two incredible institutions they had built would temporarily close their doors, a quiet, global testament to the man who had dreamed them into being, allowing his extended family of colleagues and friends to come and say goodbye.
 
@@ -14551,7 +14749,7 @@ The calls were made. The final phase of their life's plan was set in motion. The
 
 The final days were a study in profound peace. Alex was in their bed, weak but lucid, the winter light soft in the room. Chloé and Megan were his constant, unwavering presences, a two-woman fortress of quiet, loving care. One afternoon, as they were all holding hands, Alex turned his head on the pillow to look at them, his gaze clear and full of a quiet, purposeful love.
 
-CHLOÉ. MEGAN, his AAC device voiced softly from the nightstand. WE NEED TO TALK. ABOUT THE FUTURE. AFTER.
+<aac>Chloé. Megan,</aac> his AAC device voiced softly from the nightstand. <aac>We need to talk. About the future. After.</aac>
 
 Chloé’s heart ached, but she met his gaze with the same unwavering strength she had shown him their entire lives. "Okay, Alex," she whispered. "Let's talk."
 
@@ -14559,11 +14757,11 @@ He laid out his final wishes for the Discovery and Care Centers, ensuring their 
 
 He was quiet for a long moment, then a small, faint smile touched his lips. He typed again, his request simple and unexpected.
 
-CHLOÉ... MY BEANIE. THE RED AND WHITE ONE. FROM 2010. COULD YOU GET IT FOR ME? I'D LIKE TO WEAR IT.
+<aac>Chloé... my beanie. The red and white one. From 2010. Could you get it for me? I'd like to wear it.</aac>
 
 Chloé’s eyes filled with tears, but she smiled, a watery, loving smile. "Your... beanie?" she whispered, her voice catching on the word.
 
-YES. MY BEANIE, his device confirmed, the synthesized voice carrying a gentle, final tease.
+<aac>Yes. My beanie,</aac> his device confirmed, the synthesized voice carrying a gentle, final tease.
 
 She nodded, understanding completely. She went to the old cedar chest at the foot of their bed and carefully lifted out the red and white knit hat. It was old, the fabric softened with age, but it had been lovingly preserved.
 
@@ -14575,7 +14773,7 @@ He just smiled, his eyes full of a love that spanned a lifetime. It was the hat 
 
 He then looked past Chloé, his gaze finding Megan. He typed one final message.
 
-TELL HER, MEGAN.
+<aac>Tell her, Megan.</aac>
 
 Megan’s own face was wet with tears, but a small, fierce, and deeply loving smile broke through. "One second, cuz," she whispered.
 
@@ -14603,7 +14801,7 @@ Isabelle's daughter carefully assembled the tiny toy inside the capsule, holding
 
 He looked at his grandniece, at his beloved cousins, and finally, his gaze settled on Chloé and Megan. He gave their hands a gentle squeeze, then, with a final, deliberate effort, he reached for his AAC. His fingers moved slowly, typing one last, perfect, loving declaration.
 
-IT'S A BEANIE.
+<aac>It's a beanie.</aac>
 
 The synthesized voice, quiet in the room, was his final word. He gave Chloé's hand one last, gentle squeeze. At the same time, his other hand, held firmly by Megan, gave a final, faint pressure in return. As he began to slip away, the world outside the warmth of their touch faded.
 
@@ -14619,7 +14817,7 @@ At 10:32 AM, with Chloé holding one hand and Megan holding the other, Alex pass
 
 In the days that followed Alex's passing, Chloé was serene but profoundly changed. She was not hysterical or outwardly grieving; she was simply… completing her journey. Megan never left her side, a quiet, constant, and deeply loving presence. Surrounded by her family, Chloé shared stories of her life with Alex, her voice full of a deep, quiet love.
 
-"It's okay," she told a tearful Isabelle, her own eyes clear. "*Il est en paix. Il était prêt.*" (He is at peace. He was ready.)
+"It's okay," she told a tearful Isabelle, her own eyes clear. "<lang="fr-CA" trans="He is at peace. He was ready.">Il est en paix. Il était prêt.</lang>"
 
 The day after Alex's passing, she gathered Mathieu and Isabelle in the quiet living room, with Megan sitting beside her, holding her hand. She shared her final wishes, her face calm and full of love. "Alex and I... we talked," she began. "We want you two, together, to take over the leadership of Le Centre here in the East. To be its guardians." She looked at them, her gaze direct and full of a lifetime of affection. "Will you promise me you'll always, always remember the animals come first?"
 
@@ -14629,7 +14827,7 @@ Mathieu was on the phone with a funeral director. "Yes, for Alex Miller... we we
 
 As he spoke, Chloé looked down at the hat. A small, sad, but incredibly fond smile touched her lips. She held it up, looking at it one last time.
 
-"*C'est une tuque,*" she whispered, the words soft but firm, her very last. (It's a toque.)
+"<lang="fr-CA" trans="It's a toque.">C'est une tuque,</lang>" she whispered, the words soft but firm, her very last.
 
 Her life's mission was complete. She had been his anchor, his partner, his wife, and his heart, and she had seen him safely to the end of his journey. She then leaned her head back against the chair, gave Megan's hand a final, gentle squeeze, closed her eyes, and with a soft, final sigh, she simply left to be with him.
 
@@ -14641,7 +14839,7 @@ Megan, her own face now a mask of profound, aching grief, just squeezed Chloé's
 
 #### The Last Guardian
 
-The Leclerc family, who had been standing in a quiet, respectful vigil, now gathered around, their own sorrow a tangible, palpable thing. Mathieu, now a grown man with streaks of grey in his own hair, was the first to reach Megan, wrapping her in a fierce, loving hug. "*Et toi, ma belle Megan,*" he sobbed quietly. "*Qu'est-ce qu'on va faire sans eux?*" (And you, my beautiful Megan. What will we do without them?)
+The Leclerc family, who had been standing in a quiet, respectful vigil, now gathered around, their own sorrow a tangible, palpable thing. Mathieu, now a grown man with streaks of grey in his own hair, was the first to reach Megan, wrapping her in a fierce, loving hug. "<lang="fr-CA" trans="And you, my beautiful Megan.">Et toi, ma belle Megan,</lang>" he sobbed quietly. "<lang="fr-CA" trans="What will we do without them?">Qu'est-ce qu'on va faire sans eux?</lang>"
 
 Megan, for a moment, allowed herself to be held, to feel the full, crushing weight of a grief that was seventy years deep. She had lost her cousin, her best friend, the boy she had protected her entire life. And she had lost the woman who had become her sister in every way that mattered.
 
@@ -14663,6 +14861,8 @@ She leaned her head back against the armchair, closed her eyes, and with a soft,
 
 ### Part 2: A Service for Three
 
+**Date:** 2057-02-03 at 14:00 America/Toronto
+
 The large, sunlit multipurpose room of *Le Centre de Découverte et de Soin des Cantons-de-l’Est* was filled to capacity. Through the large windows, the snow-covered shores of Lake Memphremagog sparkled, a peaceful, natural backdrop to the gathering.
 
 At the front of the room, on a simple table draped in velvet, sat three elegant urns, side-by-side. The display was a perfect, silent testament to their unique and beautiful life together. On the far left, beside Chloé's urn, rested her beloved Montréal Voyageurs toque. In the middle, between Chloé's urn and Alex's, was the red and white Canada "beanie" he had won in their legendary 2010 bet. On the other side, between Alex's urn and Megan's, was the matching Canada "beanie" she had also been forced to wear. And finally, on the far right, beside Megan's urn, sat her own well-worn, black Boston Brawlers beanie.
@@ -14683,7 +14883,7 @@ She shared the story of the 2011 championship game in Boston, of Chloé's defeat
 
 "To Alex and Megan," she concluded, her voice full of a deep, loving affection, "that was, and always will be, a beanie."
 
-From his seat in the front row, Mathieu's voice, though thick with his own tears, called out in a playful, reflexive correction that was pure love. "*Pardon, ma chère, mais c'est une tuque!*" (Excuse me, my dear, but it's a toque!)
+From his seat in the front row, Mathieu's voice, though thick with his own tears, called out in a playful, reflexive correction that was pure love. "<lang="fr-CA" trans="Excuse me, my dear, but it's a toque!">Pardon, ma chère, mais c'est une tuque!</lang>"
 
 A wave of soft, watery, and deeply understanding laughter rippled through the room.
 
@@ -14739,14 +14939,6 @@ Chloé stared at him, the sound of his voice, the perfect, playful stubbornness 
 "It is a TOQUE, you stubborn, uncivilized American man!" she cried, her own voice full of more joy than she had ever known.
 
 Just then, Megan, her own eyes shining with happy, triumphant tears, held up her own black hat. "Sorry, Chloé," she said, her own voice a perfect, loving echo of a lifelong allegiance. "I'm with him on this one. It's a beanie."
-
-
-He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chloé's hands and placed it on his own head. "Nope," he said. "Beanie."
-
-Megan, standing right beside them with a triumphant, loving grin, chimed in, her voice a perfect, unwavering echo of a lifelong allegiance. "He's right, you know. It's a beanie."
-
-Alex then pulled them both into a massive, final hug. "And we have all of eternity to argue about it." And Chloé knew, with the absolute, joyous certainty of a woman who was happily and forever outvoted, that they would.
-
 
 He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chloé's hands and placed it on his own head. "Nope," he said. "Beanie."
 
