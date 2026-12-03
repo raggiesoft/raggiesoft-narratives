@@ -13649,7 +13649,7 @@ They had faced the virus, and they had won. They had been through the fire, and 
 
 **Date:** 2020-05-16 at 11:30 America/Los_Angeles
 
-![Driving along a sunlit Snohomish County country road past green pastures and grazing horses in May 2020 with the minivan windows rolled down, Chloé Mason smiles from the driver's seat while Alex Miller in his motorized power wheelchair rests peacefully against Megan Carter's shoulder.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2020_snohomish_country_drive_open_windows.jpg)
+![Driving along a sunlit Snohomish County country road past green pastures and grazing horses in May 2020 with the minivan windows rolled down, Chloé Mason smiles from the U.S. left-hand driver's seat while Alex Miller in his motorized power wheelchair rests peacefully beside Megan Carter in the accessible second row.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2020_snohomish_country_drive_open_windows.jpg)
 
 #### The New Normal
 
