@@ -10,11 +10,11 @@ In Seondu, the physical Dojang floor during a testing cycle is considered sacred
 
 ## Level 2: The Emissary Override (The Voice of Korea)
 
-- The moment a *Sunhoe Sabomnim* (Emissary) steps onto the testing floor, standard Dan rankings are immediately nullified. The Emissary legally and spiritually acts as the living proxy of Seoul.
+- The moment a *Sunhoe Sabomnim* (Emissary) steps onto a sanctioned testing floor, standard non-Emissary *Dan* rankings are immediately superseded. Holding the *Sunhoe Sabomnim* credential **automatically means you outrank ANY proctor in a sanctioned testing environment**—acting directly as the living proxy of Seoul.
 
-- Regardless of their actual Dan rank, the Emissary completely outranks whoever normally administers the testing.
+- Only **two** authorities can outrank a *Sunhoe Sabomnim* on a sanctioned testing floor: (1) a sitting Grandmaster of the *Choego Pyeong-uihoe* or the 10th Dan (*Doju*) himself (Level 3 below), OR (2) **another *Sunhoe Sabomnim* holding a higher *Dan* degree** on that same floor.
 
-- Example: Even though Master Scott is a 7th Dan, he must formally yield the floor, bow, and surrender total administrative control to Master April, a 22-year-old 4th Dan, because she wears the silver thread. Because testing is conducted bracket by bracket on the gymnastics spring floor (each color belt class and belt-with-stripe class testing as a class, followed by each individual *Poom* candidate, and then each individual *Dan* candidate), whoever is in charge of the test (Master Scott) must repeat the formal *Gwonhan* announcement before every single color belt class, every *Poom* candidate, and every *Dan* candidate presented throughout the day. Scott cannot issue a final grade; he can only offer his assessment and formally defer to her for the verdict. All official verdicts must then be rendered in Korean.
+- Example: Even though Master Scott is a 7th Dan Regional Director, he must formally yield the floor, bow, and surrender testing command (*Gwonhan*) to Master April Morgan, a 22-year-old 4th Dan, because she wears the silver thread. Because testing is conducted bracket by bracket on the gymnastics spring floor (each color belt class and belt-with-stripe class testing as a class, followed by each individual *Poom* candidate, and then each individual *Dan* candidate), Master Scott repeats the formal *Gwonhan* announcement before every single color belt class, every *Poom* candidate, and every *Dan* candidate presented throughout the day. Scott cannot issue a final grade; he defers to her for the verdict (*Pangyeol*), rendered formally in Korean.
 
 ## Level 3: The Supreme Council (The Grandmasters)
 

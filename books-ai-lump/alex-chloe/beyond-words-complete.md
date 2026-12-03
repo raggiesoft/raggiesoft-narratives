@@ -11159,7 +11159,7 @@ Alex reached up and placed his hand over hers on his shoulder. YES. A BREAK. THE
 
 "Exactly," Chloé whispered, her own resolve hardening as she looked back at her mountain of paperwork. The trip wasn't an escape; it was a refueling stop on the long, difficult, but wonderful road they had chosen to travel, together.
 
-# Canada Winter Games
+# Winter Ice & Gold
 
 ## A House Divided
 
@@ -11167,7 +11167,7 @@ Alex reached up and placed his hand over hers on his shoulder. YES. A BREAK. THE
 
 #### The Matchup is Set
 
-The living room of the Leclerc house in Stanstead was a sanctuary of nervous, hopeful energy. It was Megan Carter's second trip to Canada, and she was getting a full immersion into the most sacred of Québécois traditions: hockey. The entire extended family—Alex, Chloé, her parents, the Leclercs, and Megan—were gathered to watch the men's hockey semi-final games of the 2010 Vancouver Winter Games.
+The living room of the Leclerc house in Stanstead was a sanctuary of nervous, hopeful energy. It was Megan Carter's second trip to Canada, and she was getting a full immersion into the most sacred of Québécois traditions: hockey. The entire extended family—Alex, Chloé, her parents, the Leclercs, and Megan—were gathered to watch the men's hockey semifinal matchups of the 2010 international winter hockey tournament in Vancouver.
 
 The first game, USA vs. Finland, was a decisive American victory. Alex and Megan, a two-person island of patriotic pride, watched with a quiet, intense focus. When the final horn sounded, they exchanged a triumphant, fist-bumping "Go USA!" The rest of the room offered polite, reserved applause; they were impressed, but they were saving their true passion for the main event.
 

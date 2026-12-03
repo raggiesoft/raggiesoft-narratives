@@ -4,23 +4,11 @@
 
 - **Subject:** Regional Transit Consolidation & Infrastructure
 
-## The Real-World Counterparts
+## Regional Consolidation Architecture
 
-In reality, the Central Puget Sound transit grid is heavily fragmented across multiple county and municipal jurisdictions. It encompasses five distinct, independently operated agencies:
+Across the Central Puget Sound corridor—spanning King County, Pierce County, Snohomish County, Everett, and inter-county commuter rail and express lines—all regional transit divisions operate under a single unified governing authority: **TAPS (Transit Authority of the Puget Sound)**.
 
-- King County Metro
-
-- Sound Transit (Regional Express buses and rail)
-
-- Community Transit (Snohomish County)
-
-- Everett Transit
-
-- Pierce Transit
-
-## The In-Universe Consolidation (TAPS)
-
-Within this narrative universe, the bureaucratic divisions between these five real-world agencies do not exist. They are entirely merged into a single, unified governing body known as **TAPS** (Transit Authority of the Puget Sound). TAPS holds absolute jurisdiction over the entire regional network, operating everything from the local neighborhood feeder lines to the massive, multi-county express routes.
+Rather than splitting neighborhood feeder buses, regional highway coaches, and commuter trains across five competing county and municipal agencies, TAPS holds unified jurisdiction across the entire network.
 
 ## The Logistical & Narrative Purpose
 

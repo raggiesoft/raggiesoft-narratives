@@ -8,7 +8,7 @@
 
 ## 1. The Timeline of the Split
 
-April had seen the toxic culture brewing under Ray and Curtis for a long time. She had already secured the commercial lease in Lynnhaven and had been secretly petitioning the Grandmasters in Korea to grant her independent testing authority. The assault on Thursday wasn't the *start* of her leaving; it was the catastrophic event that proved she was right to leave.
+April had seen the ego-driven conditioning creeping into Curtis's classes after he rotated onto the Chesapeake schedule ahead of his 3rd Dan exam. She had already quietly secured a commercial lease in Lynnhaven and petitioned the Grandmasters in Korea for direct independent testing authority detached from the Pinnacle Mastery franchise. The assault on Thursday wasn't the *start* of her planning an independent sanctuary; it was the catastrophic breach that proved why commercial franchise blind spots could never be trusted again.
 
 ## 2. The Founding Students
 

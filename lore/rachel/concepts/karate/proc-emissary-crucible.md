@@ -3,7 +3,7 @@ title: The Emissary's Crucible
 type: procedure
 jurisdiction: The Seonduwon (Seoul)
 success_rate: Astronomically Low
-candidates: ["[[char-003-april-mercer]]"]
+candidates: ["[[char-003-april-morgan]]"]
 ---
 
 *   **The Prerequisite:** A practitioner must already hold the rank of Master (4th Dan or higher).

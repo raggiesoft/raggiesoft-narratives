@@ -741,7 +741,7 @@ Beside me, as the sun slanted across the water jets of the circular fountain, Ra
 
 **Date:** 1995-08-11 at 16:55 America/New_York
 
-![Master April Mercer kneeling on colorful foam puzzle mats in her Lynnhaven garage dojang to guide ten-year-old Michael and eight-year-old Rachel as they hold hands, with ten-year-old Ashley Raybourn watching warmly.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b002/aprils_garage_open_gym_1995.jpg)
+![Master April Morgan kneeling on colorful foam puzzle mats in her Lynnhaven garage dojang to guide ten-year-old Michael and eight-year-old Rachel as they hold hands, with ten-year-old Ashley Raybourn watching warmly.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b002/aprils_garage_open_gym_1995.jpg)
 
 #### 4:55 PM — The Safe Harbor
 
@@ -1109,9 +1109,9 @@ The perimeter was locked tight, and the pack was safe.
 
 **Date:** 1995-08-12 at 09:00 America/New_York
 
-![On the blue gymnastics spring floor at Tidewater Tumblers beneath the second-floor observation deck bleachers, 7th Dan Regional Director Master Scott formally yields the Gwonhan to 22-year-old Sunhoe Sabomnim Master April Mercer as ten-year-old Michael and eight-year-old Rachel test for their Brown Belts.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b002/brown_belt_testing_1995.jpg)
+![On the blue gymnastics spring floor at Tidewater Tumblers beneath the second-floor observation deck bleachers, 7th Dan Regional Director Master Scott formally yields the Gwonhan to 22-year-old Sunhoe Sabomnim Master April Morgan as ten-year-old Michael and eight-year-old Rachel test for their Brown Belts.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b002/brown_belt_testing_1995.jpg)
 
-![On the blue gymnastics spring floor at Tidewater Tumblers beneath the second-floor observation deck bleachers, 7th Dan Regional Director Master Scott formally yields the Gwonhan to 22-year-old Sunhoe Sabomnim Master April Mercer as ten-year-old Michael and eight-year-old Rachel test for their Brown Belts.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b002/master_april_hugging_michael_and_rachel.jpg)
+![On the blue gymnastics spring floor at Tidewater Tumblers beneath the second-floor observation deck bleachers, 7th Dan Regional Director Master Scott formally yields the Gwonhan to 22-year-old Sunhoe Sabomnim Master April Morgan as ten-year-old Michael and eight-year-old Rachel test for their Brown Belts.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b002/master_april_hugging_michael_and_rachel.jpg)
 
 #### 9:00 AM — The Inventory
 
@@ -1387,7 +1387,7 @@ Curtis stared at Rachel’s dark, quiet eyes, watching her safely holding her br
 
 A cold, dark promise settled into Curtis's chest. He couldn't touch them today. He couldn't override Master Scott, and he certainly couldn't defy the Voice of Korea while she was standing in the room.
 
-But Scott would eventually board a plane back to headquarters. April would leave and go back to her own academy. And eventually, Master Ray would retreat to his office, leaving Curtis completely alone on the floor to teach the advanced curriculum.
+But Scott would eventually board a plane back to headquarters. April wasn't scheduled at the Chesapeake studio on Thursdays. And Thursdays were Master Ray's regular day off, leaving Curtis completely unsupervised on the floor behind the lobby blinds to teach the afternoon class.
 
 *Basic Form V requires core strength,* Curtis thought, his eyes dropping from their linked hands to the children's stomachs, remembering the exact word Scott had yelled at him. *It requires Tongje. They think they are safe because the Grandmasters' pet lets them hold hands and gave them a piece of colored tape.*
 
@@ -3815,7 +3815,7 @@ April closed her eyes, took a deep, shuddering breath, and manually locked her g
 
 **Date:** 1995-08-18 at 18:45 America/New_York
 
-![Master April Mercer in a soft blue t-shirt, dark denim jeans, and glasses bowing deeply in respect at the foot of Michael and Rachel's adjacent hospital beds as they hold hands across the gap and Tom and Ellen Ragsdale watch with gratitude.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b002/hospital_sabomnim_bow_1995.jpg)
+![Master April Morgan in a soft blue t-shirt, dark denim jeans, and glasses bowing deeply in respect at the foot of Michael and Rachel's adjacent hospital beds as they hold hands across the gap and Tom and Ellen Ragsdale watch with gratitude.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b002/hospital_sabomnim_bow_1995.jpg)
 
 #### 6:45 PM — The Ultimate Bow
 
@@ -4935,7 +4935,7 @@ The pack was holding the line.
 
 **Date:** 1995-08-21 at 07:00 America/New_York
 
-![Tom Ragsdale, Master April Mercer, and Dr. Allison Evans sitting shoulder-to-shoulder in the front row of the Chesapeake Courthouse gallery while Master Ray Shackford bows his head in remorse from the prosecution witness side.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b003/chesapeake_courthouse_gavel_1995.jpg)
+![Tom Ragsdale, Master April Morgan, and Dr. Allison Evans sitting shoulder-to-shoulder in the front row of the Chesapeake Courthouse gallery while Master Ray Shackford bows his head in remorse from the prosecution witness side.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b003/chesapeake_courthouse_gavel_1995.jpg)
 
 #### 7:00 AM — The Weight of September
 
@@ -5143,7 +5143,7 @@ Mom closed her eyes, a massive wave of relief washing over her face. She looked 
 
 Mom hung up the phone and looked across the table at her mother. The criminal justice system was doing its job. Curtis Maddox was locked in a concrete cell. Now, it was time to go after the commercial liability insurance policy of Tidewater Tumblers and make sure that facility was shut down forever.
 
-"Alright," Grandma Loretta stated, pulling a thick, yellow telephone directory onto the table. "Even if Ray Shackford is cooperating, his insurance company's lawyers won't hand over a two-million-dollar policy without a fight. We don't want a settler, Ellen. We want a shark."
+"Alright," Grandma Loretta stated, pulling a thick, yellow telephone directory onto the table. "Even if Ray Shackford is cooperating, his insurance company's lawyers won't hand over a million-dollar policy without a fight. We don't want a settler, Ellen. We want a shark."
 
 "I'm calling Drew's mother first," Mom said, picking up the receiver again and dialing the number she had exchanged in the Children's Hospital waiting room on Friday.
 
@@ -6857,7 +6857,7 @@ The first day of fifth grade was in the books. The tutor was safe. The system wo
 
 **Date:** 1995-09-05 at 12:10 America/New_York
 
-![Master April Mercer sitting in street clothes at the foot of the living room sofa bed reading from The Way of Seondu to Michael, Rachel, Jessica, and Janette.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b003/way_of_seondu_lesson_1995.jpg)
+![Master April Morgan sitting in street clothes at the foot of the living room sofa bed reading from Seondu: Tradition and Form in Korean Karate to Michael, Rachel, Jessica, and Janette.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b003/way_of_seondu_lesson_1995.jpg)
 
 #### 12:10 PM — The Afternoon Rest
 
@@ -7371,7 +7371,7 @@ The adults stayed in the dining room. The acoustic bleed continued to drift over
 
 **Date:** 1995-10-20 at 16:30 America/New_York
 
-![Master April Mercer in her new midnight-blue Lynnhaven Academy of Seondu dobok guiding Michael and Rachel through seated upper-body martial arts blocks on the living room sofa bed.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b003/midnight_blue_shield_shadow_arts_1995.jpg)
+![Master April Morgan in her new midnight-blue Lynnhaven Academy of Seondu dobok guiding Michael and Rachel through seated upper-body martial arts blocks on the living room sofa bed.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b003/midnight_blue_shield_shadow_arts_1995.jpg)
 
 #### 4:30 PM — The Midnight Blue Shield
 
@@ -28607,13 +28607,13 @@ Rachel’s eyes widened. "But we can't spar. The doctors said—"
 
 "I know exactly what the doctors said," April interrupted gently, her voice an absolute, unyielding shield. "I know you will never be medically cleared for contact sports. But *Seondu* isn't a sport. It's an art. I will continue to modify the curriculum for you, just like I did in the garage."
 
-April tilted her head, her analytical brain already running the training schedule. "Where did you both leave off before the custody arrangement separated you in 2001?"
+April tilted her head, her analytical brain already running the training schedule. "Where did you both leave off on the mats?"
 
-"Red belt," I answered immediately, the memory of our last rank burned into my brain. "Red belt with a solid black stripe. We were right on the edge."
+"Brown belt," I answered immediately, the memory of our August 1995 test burned into my brain. "Second Geup."
 
 April’s eyes lit up with a fierce, brilliant spark.
 
-"Then we have an Il-Dan test to prepare for," April declared quietly, making a solemn, unbreakable vow right there in the grocery store aisle. "No sparring. No physical contact. Just Jeongsin and Tongje. You are going to earn your Nam-saek tti."
+"Then when you step onto my mats, I will evaluate you first to see where your bodies and forms are," April stated warmly, establishing the exact honest standard we respected. "No shortcuts and no free passes to First Geup or First Dan—a belt in Seondu only means something because you earn every inch of it. And down the road, when the day comes to prepare for your Il-Dan test—no sparring, no physical contact, just Jeongsin and Tongje—you are going to earn your Nam-saek tti."
 
 Rachel reached over and grabbed my hand, squeezing it with bruising force. The trauma of the Dojang was permanently dead. We were going back to the mats, and we were finally going to finish what we started.
 
@@ -28789,7 +28789,7 @@ April listened intently, her eyes reflecting a profound, validating respect. We 
 
 "And what about you, Sabomnim?" I asked. "You said the Academy is thriving?"
 
-April smiled, her posture straightening with quiet pride. "It is. I finally broke completely away from Master Ray's shadow years ago. I built the Lynnhaven Academy of Seondu on the exact principles we talked about in the garage. No ego. No blunt-force conditioning. Just pure biomechanics, internal control, and protecting the spirit."
+April smiled, her posture straightening with quiet pride. "It is. I finally broke completely away from the Pinnacle Mastery franchise shadow twelve years ago. I built the Lynnhaven Academy of Seondu on the exact principles we talked about in the garage. No ego. No blunt-force conditioning. Just pure biomechanics, internal control, and protecting the spirit."
 
 She looked at both of us, her gaze intense and focused.
 
@@ -28839,13 +28839,13 @@ It was the anti-Tumblers. The floors were covered wall-to-wall in thick, forgivi
 
 I stood perfectly still as April measured my shoulders, chest, and leg inseam, jotting the numbers down on a clipboard. She moved to Rachel, executing the measurements with gentle, predictable movements that kept Rachel's sensory alarms completely quiet.
 
-"Now, for the ranks," April said, resting her hands on her hips. "You both left off at solid Brown Belt. I am officially ordering you brown ttis to match your returning rank."
+"Now, for the ranks," April said, resting her hands on her hips. "You both earned Second Geup—solid Brown Belt—on that Saturday before everything collapsed. On Saturday evening, I am going to put you through an honest diagnostic evaluation on the mats to see where your forms and stances actually are. There are no free passes to First Geup or Il-Dan here—assuming your fundamentals hold, I will officially order your Second-Geup brown ttis so you pick right back up where you left off."
 
-"When we test for our next rank, will the stripe be black tape?" Rachel asked quietly, her brow furrowing slightly at the memory of the cheap electrical tape Master Ray and Master Curtis used to signify belt progression.
+"When we test for stripes down the road, will the stripe be black tape?" Rachel asked quietly, her brow furrowing slightly at the memory of the cheap electrical tape the franchise used to signify belt progression.
 
 April’s expression hardened with a sudden, fierce pride.
 
-"No," April stated, her voice carrying the absolute authority of the Sunhoe Sabomnim. "In my academy, we do not use cheap electrical tape wrapped around the width of a belt. A rank is a commitment. It is earned through blood, sweat, and spirit, and it deserves to be woven into the fabric of your journey."
+"No," April stated, her voice carrying the absolute authority of the Sunhoe Sabomnim. "In my academy, we do not use cheap electrical tape wrapped around the width of a belt. A rank is a commitment. It is earned through sweat, discipline, and spirit, and it deserves to be woven into the fabric of your journey."
 
 She walked over to a display case and pulled out a sample belt to show us.
 
@@ -28853,11 +28853,11 @@ She walked over to a display case and pulled out a sample belt to show us.
 
 I stared at the high-quality craftsmanship, a massive wave of validation washing over me. It wasn't a cheap, strip-mall shortcut. It was pure, unadulterated tradition.
 
-"You will start exactly where you left off," April promised, looking back and forth between Rachel and me. Her tone softened, dropping into a protective, medical reality. "I know your internal architecture is permanently changed. I know about the scar tissue in your core, Michael, and the fragility of your spleen, Rachel. Your bodies do not need to be punished anymore. You are safe on my mats."
+"You will pick right back up honestly at Second Geup and earn every rank forward," April promised, looking back and forth between Rachel and me. Her tone softened, dropping into a protective, medical reality. "I know your internal architecture is permanently changed. I know about the scar tissue in your core, Michael, and the fragility of your spleen, Rachel. Your bodies do not need to be punished anymore. You are safe on my mats."
 
 April stepped forward, resting a warm, anchoring hand on both of our shoulders. Her eyes lit up with a fierce, brilliant spark.
 
-"Then we have an Il-Dan test to prepare for," April declared quietly, making a solemn, unbreakable vow right there in the sanctuary she had built. "No sparring. No physical contact. Just Jeongsin and Tongje. I am going to help you earn your Nam-saek tti exactly as you are."
+"Take it one honest Geup at a time," April declared quietly, making a solemn, unbreakable vow right there in the sanctuary she had built. "No sparring. No physical contact. Just Jeongsin and Tongje. And when the day finally comes that you earn your Il-Dan, those Nam-saek ttis will belong to you completely."
 
 Rachel reached over and grabbed my hand, squeezing it with bruising force. The trauma of the Dojang was permanently dead. We were going back to the mats, and we were finally going to finish what we started.
 
@@ -28871,7 +28871,7 @@ Rachel reached over and grabbed my hand, squeezing it with bruising force. The t
 
 The administrative office of the Lynnhaven Academy of Seondu was quiet and meticulously organized. We stood near April's polished desk, still wearing our sneakers. Here in the lobby and office areas, street shoes were perfectly acceptable, but we all knew the iron-clad rule: the absolute second we crossed the threshold into the Dojang itself, we would be barefoot out of respect for the sacred ground.
 
-April pulled a heavy, leather-bound ledger from her desk drawer to log our measurements for the Nam-saek tti registration. As she reached into her purse to retrieve her official instructor credential to copy down her registration number, her wallet slipped. A thick, heavy plastic card tumbled out, landing face-up on the glass desktop.
+April pulled a heavy, leather-bound ledger from her desk drawer to prepare our Seonduwon diagnostic evaluation sheets before putting us through our paces on the floor. As she reached into her purse to retrieve her official instructor credential to copy down her registration number, her wallet slipped. A thick, heavy plastic card tumbled out, landing face-up on the glass desktop.
 
 I looked down, my analytical brain instantly snagging on the visual data.
 
@@ -28893,11 +28893,11 @@ We sat down, perfectly synchronized.
 
 Looking across the desk, I suddenly felt a bizarre sense of cognitive dissonance. All throughout our childhood, the only way Rachel and I had ever known April was barefoot, wearing a crisp white *dobok*, sweating on the puzzle mats. Seeing her standing behind a polished desk in a sharp, dark executive blazer felt completely alien. It was going to take some serious getting used to.
 
-"The name you know me by—April Morgan—is my civilian anchor," April explained, her voice steady and deliberate. "It is the grounded, localized identity I use to navigate everyday suburban life, to pay my lease, and to exist in Virginia Beach."
+"The name you know me by—April Morgan—is my real American birth name," April explained, her voice steady and deliberate. "I am still a United States citizen, and it is the honest everyday identity on my Virginia driver's license, my academy lease, and my life here in Virginia Beach."
 
 She looked down at the blue-bordered card.
 
-"But the moment the Supreme Council in Seoul cast their unanimous vote to grant me the Sunhoe Sabomnim credential, my civilian identity was legally and spiritually severed from the testing floor," April continued. "To accept the silver thread, I had to formally renounce my United States citizenship. I underwent a naming ceremony and was formally adopted into the philosophical bloodline of the Creator, 10th Dan Grandmaster Lee Dong-won. He bestowed his own surname upon me, and the Ministry officially granted me citizenship in the Republic of Korea."
+"But the moment the Supreme Council in Seoul cast their unanimous vote to grant me the Sunhoe Sabomnim credential, I also received a second, statutory identity on the testing floor," April continued. "I underwent a formal naming ceremony and was adopted into the philosophical lineage of the Creator, 10th Dan Grandmaster Lee Dong-won, who bestowed his own surname upon me. Under South Korea's Special Meritorious Naturalization statute for extraordinary guardians of Korean cultural heritage, the Republic of Korea granted me full ROK citizenship and a Republic of Korea Diplomatic Passport without requiring me to surrender my American birthright."
 
 Rachel gasped softly, her hands flying to her mouth.
 
@@ -28905,7 +28905,7 @@ Rachel gasped softly, her hands flying to her mouth.
 
 April flipped the card over. The back was printed in dense, black, authoritative text.
 
-"Because the Seonduwon operates as a federal Ministry of the Republic of Korea, this is a legally binding, state-sanctioned identity. I am a federally protected diplomat with an A-1 Visa and full, unquestionable criminal and civil immunity. The text on the back is a direct legal threat to any law enforcement officer who attempts to interfere with me, backed by the Vienna Convention."
+"Because the Seonduwon is chartered nationally under South Korea's Ministry of Traditional Seondu Preservation, I am registered with the U.S. Department of State under a bilateral U.S.–ROK cultural heritage protocol and the Vienna Convention," April said quietly. "In my official capacity as Lee Hae-jin, I carry official-acts immunity and special diplomatic courier status—meaning every Seonduwon decree I render and every wax-sealed Diplomatic Pouch I carry is sovereign, inviolable government property. The text on the back warns any law enforcement officer that interfering with my Ministry duties or touching my pouch is a federal offense."
 
 She tapped the 24-hour toll-free Diplomatic Security Service (DSS) hotline printed at the bottom of the card. "There are only twelve of us globally. There are only three in the United States, and I am the only one in Virginia."
 
@@ -29027,7 +29027,7 @@ For the next twenty minutes, we ran through the curriculum. There was no pressur
 
 We bowed deeply to our Sabomnim, formally closing the session.
 
-"Not bad for a couple of adults who haven't been on a mat in a decade," April laughed, the rigid hierarchy instantly vanishing as she clapped her hands together. "You're going to be ready for those Nam-saek ttis before you know it."
+"Not bad for a couple of adults who haven't stepped on a mat since 1995," April laughed, the rigid hierarchy instantly vanishing as she clapped her hands together. "Second Geup officially stands—you two are picking right back up in your Brown Belts on Friday night, and we are going to earn every single stripe from here."
 
 We walked back to the lobby, our legs pleasantly exhausted, and pulled our socks and sneakers back on.
 
@@ -29345,11 +29345,11 @@ Rachel rolled her chair six inches to the right until her knee pressed against m
 
 "Nobody is coming through the door, Bear," Rachel whispered. "We can just breathe."
 
-### Part 2: The Three-Room Geometry, The Open-Door Policy, & The Midnight Blue Belts
+### Part 2: The Three-Room Geometry, The Open-Door Policy, & The Second-Geup Brown Belts
 
 **Date:** 2007-04-06 at 15:30 America/New_York
 
-![Michael and Rachel in their Midnight Blue Belts at the Lynnhaven Academy of Seondu]({{CDN}}/raggiesoft-books/images/scenes/rachel/b018/adult_michael_and_rachel_lynnhaven_dojang.jpg)
+![Michael and Rachel in crisp white Lynnhaven Academy of Seondu doboks and Second-Geup Brown Belts]({{CDN}}/raggiesoft-books/images/scenes/rachel/b018/adult_michael_and_rachel_lynnhaven_dojang.jpg)
 
 #### 3:30 PM — The Three-Room Geometry
 
@@ -29378,17 +29378,17 @@ In our townhouse, no interior door was ever closed. The doors to the master bedr
 
 ***
 
-#### 7:30 PM — The Midnight Blue Belts
+#### 7:30 PM — The Second-Geup Brown Belts
 
 That Friday night, after Rachel finished her afternoon shift at *The Spot* over on Holland Road, we rode with Master April in her blue sedan to the *Lynnhaven Academy of Seondu* for our first official Friday night closed-door adult alumni session.
 
-Stepping onto the thick foam puzzle mats in crisp, freshly pressed white *doboks* felt like reclaiming a piece of our souls that had been [stolen in August 1995](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check).
+Stepping onto the thick foam puzzle mats in crisp, freshly pressed white *doboks* bearing the direct *Lynnhaven Academy of Seondu* crest felt like reclaiming a piece of our souls that had been [stolen in August 1995](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check).
 
-Before April called the floor to attention, she walked over to the wooden belt rack holding two thick, newly embroidered Midnight Blue Belts (*Nam-saek tti*)—our fourth *Gup* rank, officially registered with the *Seonduwon* in Seoul under her seal as *Sunhoe Sabomnim* Lee Hae-jin.
+Before April called the floor to attention, she walked over to the wooden belt rack holding two thick, newly arrived Brown Belts (*Galsaek tti*)—our honest Second *Geup* rank, confirmed on the mats during Saturday evening's diagnostic evaluation and officially logged with the *Seonduwon* in Seoul under her seal as *Sunhoe Sabomnim* Lee Hae-jin. There were no unearned shortcuts and no free passes to First *Geup* or *Il-Dan*; we were picking right back up where we had stood at ten and eight years old.
 
-"Twelve years ago, two cowards tried to convince you that your bodies were liabilities on this floor," April said quietly, handing one deep midnight-blue belt to Rachel and the other to me. "Tonight, the registry reflects the truth. Tie your belts."
+"Twelve years ago, a coward tried to convince you that your bodies were liabilities on this floor," April said quietly, handing one heavy brown belt to Rachel and the other to me. "Tonight, the registry reflects the rank you earned—and every step forward from here will be earned the exact same way. Tie your belts."
 
-Our fingers remembered the exact folding geometry of the knot. Wrapping the heavy midnight-blue cotton around my waist—carefully positioning the knot just above the old surgical scar tissue in my abdominal fascia—sent a wave of quiet pride through my chest. Beside me, Rachel smoothed the ends of her belt, her dark eyes shining.
+Our fingers remembered the exact folding geometry of the knot. Wrapping the heavy brown cotton around my waist—carefully positioning the knot just above the old surgical scar tissue in my abdominal fascia—sent a wave of quiet pride through my chest. Beside me, Rachel smoothed the ends of her belt, her dark eyes shining.
 
 For the next hour, there were no screaming children, no freezing linoleum tiles, and zero fear of impact. April tailored every single drill around *Tongje*—absolute biomechanical control—and our specific cerebral palsy neurology. When we practiced *Poomsae* (forms), she emphasized slow, deep stances that stretched our high-tone calves and hamstrings without triggering a spastic lock. When Rachel executed her final *Momtong Jireugi* (middle punch), her *Kihap* rang off the rafters with fearless, resonant power.
 
@@ -29438,7 +29438,7 @@ After everything Delores and Brandi had put me through in Washington, Rachel kne
 
 The midday August heat shimmered off the asphalt of Buckner Boulevard as Rachel and I crossed from our townhouse on Canadian Arch onto the quiet concrete bay of the Community College of Hampton Roads transit loop.
 
-Five months of uninterrupted peace inside our end-unit sanctuary had done what no hospital or courtroom ever could: it had given my sister and me room to breathe again. All through the spring and summer of 2007, our days had run on a steady, self-contained clock. Back on May 25, we had celebrated a quiet, alcohol-free twenty-first birthday for Rachel at the townhouse with Mom and Master April. During the week, Rachel walked ten minutes down the road to work her daytime shifts at *The Spot* while I rebuilt my physical stamina and worked through programming exercises at our twin oak desks in the upstairs Command Center. Every Friday evening, we stepped barefoot onto the puzzle mats at the Lynnhaven Academy of Seondu in our Midnight Blue Belts under April's watchful eye. And every night, with every interior door in the townhouse standing wide open, Rachel and I changed together and slept fully undressed in the center of the king bed—letting direct skin-to-skin contact keep us from overheating in the sticky Tidewater summer while calming the spastic tone in our legs.
+Five months of uninterrupted peace inside our end-unit sanctuary had done what no hospital or courtroom ever could: it had given my sister and me room to breathe again. All through the spring and summer of 2007, our days had run on a steady, self-contained clock. Back on May 25, we had celebrated a quiet, alcohol-free twenty-first birthday for Rachel at the townhouse with Mom and Master April. During the week, Rachel walked ten minutes down the road to work her daytime shifts at *The Spot* while I rebuilt my physical stamina and worked through programming exercises at our twin oak desks in the upstairs Command Center. Every Friday evening, we stepped barefoot onto the puzzle mats at the Lynnhaven Academy of Seondu in our Second-Geup Brown Belts under April's watchful eye. And every night, with every interior door in the townhouse standing wide open, Rachel and I changed together and slept fully undressed in the center of the king bed—letting direct skin-to-skin contact keep us from overheating in the sticky Tidewater summer while calming the spastic tone in our legs.
 
 Because neither of us drove, the Coastal Virginia Transit Authority buses were our lifeline across Virginia Beach. With my Fall semester classes at CCHR scheduled to start the next morning and Rachel enjoying a Thursday afternoon off from *The Spot*, we had walked over to the campus loop just before noon to catch Route 25 inbound toward the intersection of Princess Anne Road and Baxter Road for lunch at Penny's.
 
@@ -31454,7 +31454,7 @@ The Base Camp was secure.
 
 By eight-thirty that evening, the heavy emotional tide of Dr. Harrison's clinical diagnosis had settled into a warm, luminous calm across our townhouse on Canadian Arch.
 
-Downstairs, Jessica was at the dining table reviewing the foundation blueprints for the newly cleared Moosewood Drive lot, while upstairs, every bedroom doorway stood wide open under our [Open-Door Policy](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts). Rachel and Ashley were sitting together on the edge of the Master King bed, folding fresh forest green sheets, their voices humming in a quiet, relaxed cadence.
+Downstairs, Jessica was at the dining table reviewing the foundation blueprints for the newly cleared Moosewood Drive lot, while upstairs, every bedroom doorway stood wide open under our [Open-Door Policy](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts). Rachel and Ashley were sitting together on the edge of the Master King bed, folding fresh forest green sheets, their voices humming in a quiet, relaxed cadence.
 
 Across the hall in the Command Center, Kristin was standing by the window overlooking Buckner Boulevard and the distant lights of the CCHR campus, holding a mug of herbal tea.
 
@@ -31861,7 +31861,7 @@ For the next two hours, the four of us worked in the easy, practiced rhythm of o
 
 ![Michael and Rachel holding hands inside the living room of their ground-floor 2 Bed / 2 Bath apartment in Building 2 with Bedroom 1 open on the left wall and Bedroom 2 open on the right wall]({{CDN}}/raggiesoft-books/images/scenes/rachel/b021_vdu_gih_achilles_2015_2016/aug_2015_vdu_gih_pilot_upperclass_apartment_move_in.jpg)
 
-Following our lifelong [Open-Door Policy](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts), Rachel and I propped the doors of Bedroom 1, Bedroom 2, and both en-suite bathrooms wide open so there wasn't a single closed barrier anywhere inside our perimeter. Then we kicked off our shoes and stood barefoot in the center of the living room in our matching royal-blue VDU t-shirts, lacing our fingers together and grinning from ear to ear.
+Following our lifelong [Open-Door Policy](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts), Rachel and I propped the doors of Bedroom 1, Bedroom 2, and both en-suite bathrooms wide open so there wasn't a single closed barrier anywhere inside our perimeter. Then we kicked off our shoes and stood barefoot in the center of the living room in our matching royal-blue VDU t-shirts, lacing our fingers together and grinning from ear to ear.
 
 Just as we had silently agreed at the Housing counter back in May, neither of us had the slightest intention of sleeping in separate bedrooms.
 
@@ -32536,7 +32536,7 @@ We booked a ground-floor room with a single Queen bed.
 
 At thirty and twenty-eight years old, after everything the two of us had survived together since [Delaney Street](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement), neither Rachel nor I cared one bit what the outside world considered proper. We only cared about our sanctuary and each other.
 
-The moment I clicked the deadbolt and flipped the brass security latch across the door, our motel room off U.S. Route 211 operated by the exact same unbroken baseline we lived by at home. Under our [open-door policy](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts), the bathroom door stayed propped wide open as we washed up and brushed our teeth so neither of us ever lost our visual or acoustic line of sight. Between Bear and Bug, there was zero privacy and zero need to ever turn away from each other while getting ready for bed.
+The moment I clicked the deadbolt and flipped the brass security latch across the door, our motel room off U.S. Route 211 operated by the exact same unbroken baseline we lived by at home. Under our [open-door policy](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts), the bathroom door stayed propped wide open as we washed up and brushed our teeth so neither of us ever lost our visual or acoustic line of sight. Between Bear and Bug, there was zero privacy and zero need to ever turn away from each other while getting ready for bed.
 
 Outside the window, the Page Valley temperature dipped into the crisp twenties, and we climbed beneath the heavy motel comforter and blankets to sleep skin-to-skin in the center of the single Queen mattress, letting the continuous warmth and deep pressure quiet our minds after the long highway drive.
 

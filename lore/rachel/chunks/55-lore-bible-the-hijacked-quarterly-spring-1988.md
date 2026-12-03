@@ -8,9 +8,7 @@
 
 ## 2. The Audit of the Prodigy
 
-- Grandmaster Lee Dong-won read the report. He did not initiate Protocol III to bless the Tidewater Tumblers franchise, nor did he come to evaluate the general American curriculum.
-
-- He crossed the globe with one singular, highly specific objective: to audit Master Scott’s claim. He needed to look the teenager in the eye and see for himself if she possessed true *Jeongsin* (Spirit), or if she was just another physically gifted but philosophically empty American athlete.
+- Grandmaster Lee Dong-won read the report while preparing for his **first official diplomatic tour of the United States** in Spring 1988—part of South Korea's global cultural diplomacy push ahead of Seoul welcoming the world's athletes that autumn. Seeing that a sanctioned quarterly test was already scheduled on the Chesapeake calendar, he did not come to flatter the Tidewater Tumblers franchise—he came with one objective: to personally oversee the testing day and see for himself if the fifteen-year-old possessed true *Jeongsin* (Spirit).
 
 ## 3. The Hijacked Schedule
 

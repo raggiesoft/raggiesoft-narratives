@@ -5,11 +5,11 @@ category: "The Rachel Narrative — Behind the Scenes"
 property: "books"
 date: "2007-04-15"
 location: "Canadian Arch & Lynnhaven District, Virginia Beach, Virginia"
-relatedBookUrl: "https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts"
-relatedBookLabel: "Episode 18, Chapter 4, Part 2: The Three-Room Geometry, The Open-Door Policy, & The Midnight Blue Belts"
+relatedBookUrl: "https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts"
+relatedBookLabel: "Episode 18, Chapter 4, Part 2: The Three-Room Geometry, The Open-Door Policy, & The Second-Geup Brown Belts"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b018/adult_michael_and_rachel_lynnhaven_dojang.jpg"
-imageAlt: "Adult Michael and Rachel standing side by side on the blue martial arts mat inside Master April's independent Lynnhaven Academy of Seondu wearing crisp midnight-blue doboks and holding hands with quiet confidence."
-summary: "Inside the neurodivergent architecture of the Canadian Arch townhouse in Virginia Beach—retrofitting the first-floor bath for Jessica's wheelchair, the Open-Door Sanctuary Policy, the Deep-Pressure Anchor Rotation prior to Michael and Rachel's 2008 autism diagnosis, and reclaiming their Midnight Blue belts at Lynnhaven Academy of Seondu."
+imageAlt: "Adult Michael and Rachel standing side by side inside Master April's independent Lynnhaven Academy of Seondu wearing crisp white Lynnhaven doboks and their Second-Geup Brown Belts."
+summary: "Inside the neurodivergent architecture of the Canadian Arch townhouse in Virginia Beach—retrofitting the first-floor bath for Jessica's wheelchair, the Open-Door Sanctuary Policy, the Deep-Pressure Anchor Rotation prior to Michael and Rachel's 2008 autism diagnosis, and picking back up honestly at Second-Geup Brown Belt at Lynnhaven Academy of Seondu."
 ---
 
 When **Ellen Ragsdale** hands Michael and Rachel the keys to the two-story townhouse on **Canadian Arch** under a `$1.00` family lease in [***Episode 18, Chapter 4: "The Open-Door Sanctuary"***](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-1-the-keys-to-canadian-arch-the-dollar-lease), it marks the first time in their adult lives that **Bear and Bug** control every square inch of their own walls, locks, and routines.
@@ -44,9 +44,9 @@ Twelve years earlier—even before the August 17, 1995 assault at *Tidewater Tum
 
 When April visited ten-year-old Michael and eight-year-old Rachel in the hospital in street clothes in August 1995 and promised them, *"You don't ever have to go back to that building,"* she had already designated **Michael Ragsdale**, **Rachel Ragsdale**, and **Drew** on paper as **Founding Students `#001`, `#002`, and `#003`** of the independent ***Lynnhaven Academy of Seondu***.
 
-Returning to April's Lynnhaven *dojang* as adults in [***Episode 18, Chapter 4, Part 2***](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts):
+Returning to April's Lynnhaven *dojang* as adults in [***Episode 18, Chapter 4, Part 2***](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts):
 
-* **Zero Corporate Patches:** No *Pinnacle Mastery* crest ever crossed the threshold. Every student wore the crisp **Midnight Blue *dobok*** bearing the direct Seoul-sanctioned crest of the **Lynnhaven Academy of Seondu**, while April's own black belt carried the single **iridescent silver thread** of a *Sunhoe Sabomnim*.
+* **Zero Corporate Patches & Honest Second-Geup Placement:** No *Pinnacle Mastery* crest ever crossed the threshold. Every color-belt student wore a crisp **white *dobok*** bearing the direct Seoul-sanctioned crest of the **Lynnhaven Academy of Seondu**, while April wore her Master's **Midnight Blue *dobok*** with the vertical **silver thread** of a *Sunhoe Sabomnim*. Rather than handing out unearned shortcuts to `1st Geup` or `1st Dan`, April evaluated Michael and Rachel on the mats first and placed them honestly right back at **Second *Geup* (Brown Belt, *Galsaek tti*)**—where they had left off in August 1995—so every future stripe and their eventual adult *Il-Dan* (*Nam-saek tti*) would be earned 100% on merit.
 * **The Grounding Exception on the Mat:** Under April's **Alumni Protocol**, adult Michael and Rachel were never forced to mimic rigid eye contact or suppress sibling hand-holding at the edge of the mat—transforming martial arts from a memory of terror back into disciplined, joyful strength.
 
 ---
@@ -54,5 +54,5 @@ Returning to April's Lynnhaven *dojang* as adults in [***Episode 18, Chapter 4, 
 ## Companion Chapters in *The Rachel Narrative*
 
 * [**Episode 18, Chapter 4, Part 1: *The Keys to Canadian Arch & The Dollar Lease* (`Spring 2007`)**](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-1-the-keys-to-canadian-arch-the-dollar-lease) — Ellen welcomes Michael and Rachel home to Virginia Beach with the keys to the retrofitted Canadian Arch townhouse.
-* [**Episode 18, Chapter 4, Part 2: *The Three-Room Geometry, The Open-Door Policy, & The Midnight Blue Belts***](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts) — Mapping out the three upstairs rooms on Canadian Arch and stepping onto Master April's mat at the Lynnhaven Academy of Seondu.
+* [**Episode 18, Chapter 4, Part 2: *The Three-Room Geometry, The Open-Door Policy, & The Second-Geup Brown Belts***](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts) — Mapping out the three upstairs rooms on Canadian Arch and stepping back onto Master April's mat in their Second-Geup Brown Belts.
 * [**Episode 19, Chapter 1, Part 3: *The Legal Definition & The Weight of the Anchor* (`May 2009`)**](https://books.raggiesoft.com/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor) — Bringing Ashley home into the permanent safety of the pack after the Blackwater Extraction.

@@ -1,32 +1,26 @@
 # Lore Bible: The Diplomatic Mandate (The Emissary Visa)
 
-## 1. The Federal Ministry
+## 1. The Statutory National Ministry
 
-- The *Seonduwon* is not a private corporation or a franchise. It operates federally as the Ministry of Traditional Seondu Preservation (전통 선두 보존부 - *Jeontong Seondu Bojonbu*).
+- The *Seonduwon* is not a private corporation or commercial franchise. It is chartered by national statute of the unitary Republic of Korea under the **Ministry of Traditional Seondu Preservation** (전통 선두 보존부 - *Jeontong Seondu Bojonbu*).
 
-- Because South Korea views traditional *Seondu* as a protected cultural export and a matter of national heritage, the Grandmasters are not just martial artists; they are highly ranked government officials.
+- Because South Korea treats traditional *Seondu* as protected intangible national heritage, the Grandmasters hold statutory cultural authority recognized by the Korean state.
 
-## 2. The State Agent Status
+## 2. Cultural Emissary Status
 
-- When April was granted the title of *Sunhoe Sabomnim*, she ceased being a private citizen on the testing mat.
+- When April was granted the title of *Sunhoe Sabomnim*, she ceased being a private instructor on a sanctioned testing mat.
 
-- By unanimous vote of the Supreme Council, she became an officially recognized, state-backed agent of the Republic of Korea.
+- By unanimous vote of the Supreme Council, she became an officially commissioned Cultural Emissary of the Republic of Korea.
 
-- When she renders a verdict (like failing Curtis or passing Rachel), it is not a personal opinion; it is a legally binding decree recognized by the South Korean government.
+- When she renders a verdict on a sanctioned floor (failing Curtis or passing Rachel), it is not a personal opinion—it is an official decree of the *Seonduwon* in Seoul.
 
-## 3. The Diplomatic Clearance (The A-1 Visa and Citizenship)
+## 3. Statutory Dual Citizenship (*Teukbyeol Gwihwa*) & Bilateral State Department Credential
 
-- **The Universal Mandate:** The profound sacrifice April made is not unique to her; it is a mandatory legal requirement for all twelve *Sunhoe Sabomnim* operating globally. In order to hold the geopolitical authority of an Emissary and possess absolute criminal and civil immunity under the Vienna Convention, **every single Emissary must formally renounce their native citizenship.**
+- **Special Meritorious Naturalization (Zero Renunciation Required):** Under South Korea's statutory **Special Meritorious Naturalization (*Teukbyeol Gwihwa*, Nationality Act Art. 7)** for extraordinary foreign guardians of Korean cultural heritage, all foreign-born *Sunhoe Sabomnim* are granted full **Republic of Korea citizenship** and an **ROK Diplomatic/Official Passport** under their bestowed *Seondu* lineage name (**Lee Hae-jin**) **without surrendering their native birth citizenship**.
 
-- As part of their naming ceremonies, the South Korean government invokes a special federal decree to grant them full citizenship in the Republic of Korea. Thus, all twelve Emissaries are exclusively ROK citizens, regardless of where they were born or where they operate.
+- **Honest Civilian Life & Courtroom Standing:** Because April retains her American birth citizenship as **April Morgan**, she lawfully holds her regular Commonwealth of Virginia driver's license, signs her own commercial lease for the Lynnhaven Academy without aliases, and testifies freely as an American citizen for the prosecution in Chesapeake Circuit Court without needing an ambassadorial immunity waiver.
 
-- For April (*Lee Hae-jin*), this meant surrendering her United States citizenship. Legally, she is a foreign diplomat stationed in the country she was born in.
-
-- Her "civilian" identity as April Morgan is a carefully managed, federally recognized alias that allows her to rent property and run a business. But her true legal identity holds a Republic of Korea passport and a legitimate **U.S. Department of State A-1 Diplomatic Visa**.
-
-- **The OFM Diplomatic Driver's License:** Because she is a foreign diplomat with full immunity, she is legally forbidden from holding a standard Commonwealth of Virginia driver's license. Instead, she carries a federally issued Diplomatic Driver's License from the U.S. Department of State's Office of Foreign Missions (OFM). However, because she possesses absolute *Tongje* (Control) and considers her title a profound honor, she never abuses this immunity. She obeys every local traffic law flawlessly, ensuring her federal ID remains a symbol of silent, disciplined power rather than reckless rebellion.
-
-- In the eyes of international law, she enjoys absolute, blanket diplomatic immunity. An attack on her is legally classified as an attack on a foreign sovereign official.
+- **Bilateral State Department Official-Acts & Courier Credential:** Registered with the U.S. Department of State under a bilateral U.S.–ROK cultural heritage protocol and **Articles 27(5) and 38(1) of the Vienna Convention on Diplomatic Relations**, April carries a blue-bordered State Department **Official-Acts & Special Diplomatic Courier Identification Card** (with the 24-hour **DSS** verification hotline on the reverse). All official *Seonduwon* testing/tribunal actions carry sovereign official-acts immunity, and her wax-sealed Ministry portfolio is an inviolable **Diplomatic Pouch (*Valise Diplomatique*)** that local police, corporate lawyers, FAA airport screeners, and U.S. Customs cannot open, seize, or detain.
 
 ## 4. The Irony of the Iron Shirt
 

@@ -14,7 +14,7 @@
 
 - **The Express Lines:** To commute from Renton up to Quantum's headquarters in Redmond, Jessica boards the regional TAPS 564 or 565 express routes.
 
-- **The Final Mile:** These routes drop her at the Overlake Transit Center. From there, she boards a hydraulic-equipped Quantum employee shuttle that takes her directly onto the 1 Microsoft Way corporate campus.
+- **The Final Mile:** These routes drop her at the Overlake Transit Center. From there, she boards a hydraulic-equipped Quantum employee shuttle that takes her directly onto the 1 Quantum Way corporate campus.
 
 ## The Extraction Route (SEA-TAC)
 

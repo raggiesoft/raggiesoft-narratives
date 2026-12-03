@@ -18,13 +18,13 @@ The moment the *Choego Pyeong-uihoe* (Supreme Council) casts their unanimous vot
 
 ## III. The Legal and Geopolitical Mechanics
 
-Because the *Seonduwon* operates as a federal Ministry of the Republic of Korea, the bestowed name is not just a ceremonial title—it is a legally binding, state-sanctioned identity.
+Because the *Seonduwon* is chartered nationally under the Republic of Korea's Ministry of Traditional Seondu Preservation, the bestowed name is not just a ceremonial title—it is a legally binding, state-sanctioned dual identity.
 
-- **The ROK Citizenship:** Upon being named *Sunhoe Sabomnim*, Lee Hae-jin is instantly granted full, fast-tracked citizenship by the Republic of Korea. Because South Korea has strict dual-citizenship laws, a highly classified federal exception is made specifically for agents of the Ministry of Traditional Seondu Preservation, allowing her to retain her American citizenship simultaneously.
+- **Special Meritorious Naturalization (*Teukbyeol Gwihwa*):** Upon being named *Sunhoe Sabomnim*, Lee Hae-jin is granted full Republic of Korea citizenship under South Korea's statutory Special Meritorious Naturalization provision for extraordinary foreign guardians of Korean cultural heritage—allowing her to hold full ROK citizenship **without renouncing her United States birth citizenship**.
 
-- **The State Documents:** She is issued an official South Korean passport, a Resident Registration Card (Jumin Deungnok Jeung), and her A-1 Diplomatic Visa.
+- **The State Documents:** While keeping her real American citizenship, Virginia driver's license, and commercial lease honestly under **April Morgan**, she is issued a Republic of Korea Diplomatic/Official Passport, a Resident Registration Card (*Jumin Deungnok Jeung*), and a blue-bordered **U.S. Department of State Official-Acts & Special Diplomatic Courier Identification Card** under a bilateral U.S.–ROK cultural heritage protocol and Vienna Convention Articles 27(5) and 38(1).
 
-- **The Travel Manifests:** None of her official state documents read "April Morgan." In the eyes of the South Korean government, international customs, and the global martial arts registry, April Morgan does not exist. When she boards her flights to Seoul, the diplomatic manifest officially logs the transport of **Lee Hae-jin, State Agent of the ROK**.
+- **The Travel Manifests:** When traveling on *Seonduwon* business to Seoul, her ROK diplomatic travel documents record **Lee Hae-jin, Cultural Emissary of the Republic of Korea**, while her American citizenship remains intact for her everyday life and courtroom testimony in Virginia.
 
 ## IV. The Irony of the Dojang
 

@@ -2,19 +2,19 @@
 
 ## I. The State Department Credential
 
-- While April possesses a Virginia driver's license for civilian convenience, her ultimate trump card is her **U.S. Department of State Diplomatic Identification Card**.
+- Alongside her lawful Virginia driver's license as American citizen April Morgan, her ultimate institutional shield on *Seonduwon* business is her blue-bordered **U.S. Department of State Official-Acts & Special Diplomatic Courier Identification Card**.
 
-- Because she is officially registered as Lee Hae-jin, an agent of the ROK Ministry of Traditional Seondu Preservation, she falls under the protection of the Vienna Convention on Diplomatic Relations.
+- Registered under a bilateral U.S.–ROK cultural heritage protocol as **Lee Hae-jin** of the ROK Ministry of Traditional Seondu Preservation, her official Ministry acts and records are protected under **Title 22** and **Articles 27(5) and 38(1) of the Vienna Convention on Diplomatic Relations**.
 
-- **The Immunity:** She possesses full criminal and civil immunity. She cannot be arrested, detained, or prosecuted by local, state, or federal American law enforcement. Her property, residence, and vehicle are considered sovereign extensions of the ROK and cannot be searched without explicit permission from the South Korean Ambassador.
+- **Official-Acts & Courier Inviolability:** She enjoys sovereign official-acts immunity over all *Seonduwon* examinations, charters, and tribunals, and cannot be detained or interfered with while carrying out Ministry courier duties—while retaining her full rights as a U.S. citizen to sign local leases and testify voluntarily in Virginia criminal court without needing an ambassadorial waiver.
 
 ## II. The Diplomatic Pouch (*Valise Diplomatique*)
 
-- Under international law, a Diplomatic Pouch is completely inviolable. It cannot be opened, x-rayed, detained, or searched by TSA, U.S. Customs, or any law enforcement agency under any circumstances.
+- Under international law (Vienna Convention Article 27), a Diplomatic Pouch is completely inviolable. It cannot be opened, x-rayed, detained, or searched by FAA airport security, U.S. Customs, corporate attorneys, or local law enforcement under any circumstances.
 
-- **The Application:** When April travels out of Norfolk International Airport (ORF) or Washington-Dulles (IAD), she carries a specific, wax-sealed leather portfolio stamped with the seal of the ROK.
+- **The Application:** When April travels out of Norfolk International Airport (ORF) or Washington-Dulles (IAD), she carries a wax-sealed leather portfolio stamped with the official seal of the Republic of Korea.
 
-- **The Contents:** This is how she transports the sacred texts, official Ministry decrees, and—most importantly—the **testing dossiers and disciplinary reports**. When she writes her report failing Curtis (and eventually the report excommunicating both him and Ray), she places it in this pouch. The U.S. Government literally cannot intercept or read it.
+- **The Contents:** This is how she transports sacred texts, official Ministry decrees, and **testing dossiers and tribunal petitions**—including the dossier recommending *Pamyun* (total excommunication) for Curtis Maddox and *Gyun-chaek* (charter retirement, sparing personal *Dan* erasure) for Master Ray Shackford.
 
 ## III. The Law Enforcement Override (DSS Jurisdiction)
 

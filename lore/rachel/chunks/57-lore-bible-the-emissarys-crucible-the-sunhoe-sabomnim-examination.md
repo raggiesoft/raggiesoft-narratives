@@ -16,7 +16,7 @@
 
 ## II. The Threshold of the Seonduwon
 
-- **The Ministry:** Candidates are driven directly to the World Seondu Institute (세계 선두원 - *Segye Seonduwon*), which operates federally as the Ministry of Traditional Seondu Preservation (전통 선두 보존부 - *Jeontong Seondu Bojonbu*). It is a sprawling, traditional compound of heavy wooden beams and curved tile roofs, functioning with the quiet, intense hum of a government building.
+- **The Ministry:** Candidates are driven directly to the World Seondu Institute (세계 선두원 - *Segye Seonduwon*), which is chartered nationally under South Korea's statutory Ministry of Traditional Seondu Preservation (전통 선두 보존부 - *Jeontong Seondu Bojonbu*). It is a sprawling, traditional compound of heavy wooden beams and curved tile roofs, functioning with the quiet, intense hum of a national ministry.
 
 - **The Supreme Council of Elders (Choego Pyeong-uihoe):** The candidate is ushered into the grand testing hall. Waiting for them is the **Choego Pyeong-uihoe** (최고 평의회)—the Supreme Council of Elders. It is a formidable, silent row of 7th, 8th, and 9th Dan Grandmasters, acting as the ultimate *Wonnohoe* (Council of Elders). Seated at the absolute center, presiding over the tribunal, is the leader of the Seonduwon, 10th Dan Grandmaster Lee Dong-won.
 
@@ -26,7 +26,7 @@
 
 - **The Scholar First:** The crucible does not begin with physical violence; it begins with the mind. A *Sunhoe Sabomnim* must be a scholar of the art before they can be its Emissary.
 
-- **The Sacred Text:** For hours, the Grandmasters grill the candidate entirely in Korean. The candidate must vocally defend the dissertations they submitted on *Seondu: Tradition and Form in Korean Karate* (선두: 한국 가라테의 전통과 형식).
+- **The Sacred Text:** For hours, the Grandmasters grill the candidate entirely in Korean. The candidate must vocally defend the dissertations they submitted on **선두교본: 전통 무예의 형과 정신** (*Seondu Gyobon: Forms and Spirit of the Traditional Martial Art* — known in Lee Dong-won's self-translated English edition as *Seondu: Tradition and Form in Korean Karate*).
 
 - **The Art vs. The Martial:** The council sets complex philosophical and ethical traps. They present hypothetical scenarios involving weak students, insubordinate lower-ranking Masters, and the application of force. The candidate must prove, often by quoting Grandmaster Lee Dong-won’s text from memory, that their ego will never override their discipline, and that the true purpose of *Seondu* is to protect the spirit, not to destroy the opponent.
 

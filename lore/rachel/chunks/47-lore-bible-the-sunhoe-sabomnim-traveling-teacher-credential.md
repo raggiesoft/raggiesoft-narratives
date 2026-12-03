@@ -16,15 +16,15 @@
 
 - **The Belt (Tti):** Her midnight blue belt features the standard four gold bars denoting her 4th Dan rank on one end. However, on the opposite end, alongside her embroidered name, the title *Sunhoe Sabomnim* is stitched in bright silver thread (contrasting the standard gold). When lower ranks bow to her, that silver thread is the first thing they see, demanding absolute respect.
 
-## Hierarchy and Tie-Breaking
+## Hierarchy, Automatic Proctor Override, & Tie-Breaking
 
-- **The Tie-Breaker Rule:** The credential acts as an absolute tie-breaker. If two Masters hold the exact same Dan rank (e.g., two 4th Dans), but one holds the *Sunhoe Sabomnim* credential, the Traveling Teacher automatically and unquestionably outranks the other.
+- **Automatic Proctor Override on Sanctioned Testing Floors:** Holding the *Sunhoe Sabomnim* credential **automatically means you outrank ANY proctor in a sanctioned testing environment**, regardless of *Dan* gap. Even a 7th Dan Regional Director like Master Scott must formally bow and yield the *Gwonhan* (testing-floor jurisdiction) to a 4th Dan *Sunhoe Sabomnim*.
 
-- **The Absolute Dan Rule (The Scott Exception):** While the credential grants immense operational and judicial power, it does not override a massive gap in core rank. Master Scott is a 7th Dan. Even though he does not hold the Traveling Teacher credential, his 7th Dan status mathematically and traditionally crushes a 4th Dan. Therefore, April still respectfully bows to Master Scott, and he retains regional administrative authority.
+- **The Only Two Testing-Floor Overrides:** Only two authorities can outrank a *Sunhoe Sabomnim* on a sanctioned testing mat: (1) a sitting 7th–9th Dan Grandmaster of the Seoul *Choego Pyeong-uihoe* or the 10th Dan (*Doju*) himself (Protocol III), OR (2) **another *Sunhoe Sabomnim* holding a higher *Dan* degree** on that same floor (between two *Sunhoe Sabomnim*, *Dan* rank breaks the tie). Outside of testing or disciplinary matters, April still extends elder administrative courtesy to 7th Dan Master Scott as North American franchise director.
 
 ## The History: April and Curtis
 
-- **The Instructor Dynamic:** Because April earned her Junior Black Belt (*Poom*) at age 14 and automatically converted to an adult 3rd Dan at age 18, she was already a high-ranking Master while Curtis was still wearing a color belt.
+- **The Instructor Dynamic:** Because April began at age 5.5, earned her 1st *Poom* Junior Black Belt at age 9, earned her 4th *Poom* at age 15 before the 10th Dan in Spring 1988, and automatically converted to an adult 4th *Dan* at age 18, she was already a high-ranking Master while Curtis was still working through the lower ranks.
 
 - **The Humiliation:** During Curtis’s formative years in the martial arts, April was actively one of his instructors at Pinnacle Mastery School of Karate. He had to stand in line, as a grown man in his late twenties, and take orders from a teenage girl.
 

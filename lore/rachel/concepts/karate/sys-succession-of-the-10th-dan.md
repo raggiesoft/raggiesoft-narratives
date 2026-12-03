@@ -3,7 +3,7 @@ title: The Succession of the 10th Dan (The Papal Model)
 type: system-mechanic
 jurisdiction: The Seonduwon (Seoul)
 current_doju: "[[char-lee-dong-won]]"
-future_doju: "[[char-003-april-mercer]]"
+future_doju: "[[char-003-april-morgan]]"
 ---
 
 *   **The Absolute Limit:** The rank of 10th Dan is never held by two people simultaneously. It is a singular, absolute mantle.

@@ -1,43 +1,37 @@
 # Lore Bible: The 4th Poom Anomaly (The Diplomatic Fortress)
 
 
-## The Financial Loophole (Tuition & Accessibility)
+## The Non-Profit Cultural Charter (Tuition & Accessibility)
 
-Because the Lynnhaven Academy of Seondu operates under the Vienna Convention as a non-profit cultural and educational outpost of the Republic of Korea—and not a commercial American LLC—it is legally prohibited from generating personal profit. 
+Because the Lynnhaven Academy of Seondu operates as a direct Seoul-chartered non-profit cultural and educational sanctuary rather than a commercial franchise, April sets tuition solely to cover the commercial lease, utilities, and puzzle-mat maintenance rather than extracting franchise royalties.
 
-This legal restriction creates a massive, localized financial anomaly: the tuition at the Lynnhaven Academy is significantly cheaper than surrounding martial arts franchises (like Curtis's 'McDojos'). April only needs to collect enough tuition to exactly break even on the commercial lease, utilities, and gear. This structural loophole allows ordinary, working-class suburban kids to receive elite, world-class instruction from a 6th Dan *Sunhoe Sabomnim* that would otherwise be completely unaffordable.
+This structural design creates a remarkable local advantage: tuition at the Lynnhaven Academy is significantly more affordable than surrounding commercial martial arts franchises, allowing ordinary working-class families to receive world-class, trauma-informed instruction from a *Sunhoe Sabomnim*.
 
 
 
-## The "Dojang" Trademark & Legal Protection
+## Certification Marks ("Seondu" & "Certified Seondu Dojang")
 
-In the Raggiesoft universe, the word **"Dojang"** is a highly protected, internationally recognized trademark—much like the word "Olympics." 
+While the common Korean noun *dojang* (`도장`, "training hall") exists across many Korean disciplines, the name **"Seondu" (`선두`)**, the title **"Certified Seondu Dojang"**, and the **Seonduwon Seal** are strictly enforced federal certification marks in the United States under the Lanham Act (`15 U.S.C. § 1054`).
 
-You cannot legally put the word "Dojang" on your storefront, your website, or your marketing materials unless your facility is actively and officially certified by the Ministry of Traditional Seondu Preservation in Seoul. If an uncertified American martial arts school attempts to use the word, they will be hit with immediate, crushing cease-and-desist orders from international corporate lawyers representing the ROK. 
-
-This is exactly why unregulated, strip-mall martial arts businesses are forced to use generic terms like "Academy," "Studio," or even the Japanese term "Dojo." They literally cannot use the correct Korean terminology without risking federal trademark lawsuits. 
+No school may place "Seondu" or "Certified Seondu Dojang" on its storefront, uniforms, website, or rank certificates unless actively chartered by the Ministry of Traditional Seondu Preservation in Seoul; uncertified strip-mall schools attempting to invoke the lineage face immediate federal Lanham Act injunctions.
 
 **Tidewater Tumblers vs. Lynnhaven Academy:**
-Before its downfall, Tidewater Tumblers *was* a legally certified Dojang. The critical difference on paper was ownership status: Ray was an American businessman holding a commercial franchise license from the Ministry. April's facility, the Lynnhaven Academy, is fundamentally different—it is a direct cultural outpost operated by a sovereign citizen of the ROK holding an A-1 Diplomatic Visa. While both were legally allowed to use the word "Dojang," one was a profit-driven franchise, and the other is an untouchable embassy of the art itself.
+Prior to November 1995, Tidewater Tumblers held an active commercial franchise charter under Pinnacle Mastery. After the August 17, 1995 assault, owner Master Ray Shackford cooperated fully with police, paid six-year-old Drew's initial emergency-room costs out of pocket, testified for the prosecution against Curtis Maddox, dissolved the business, and honorably accepted Seoul's permanent retirement of Tidewater Tumblers' charter (*Gyun-chaek*). April's independent **Lynnhaven Academy of Seondu**, by contrast, holds a direct non-franchise charter from Seoul under her seal as *Sunhoe Sabomnim* Lee Hae-jin.
 
 
-## The Origin of the Fortress (The Fall of Tidewater Tumblers)
+## The Origin of the Fortress (Autumn 1995)
 
-The Lynnhaven Academy of Seondu was never originally part of April’s plan. It was born out of absolute, protective necessity following the criminal collapse of Tidewater Tumblers in August 1995.
+Having quietly scouted commercial space in Virginia Beach's Lynnhaven corridor while running her sensory-friendly Friday Open Gym in her garage, April accelerated her independent launch immediately following the August 17, 1995 assault at Tidewater Tumblers.
 
-April had grown up training at Tidewater Tumblers. Because it was an officially certified Ministry franchise at the time, she would have been perfectly content to simply use their floor and their infrastructure to teach and test her own pupils as an Emissary. She had no desire to deal with commercial leases, utility bills, or marketing. 
+When Curtis Maddox was arrested for felony child abuse and Tidewater Tumblers permanently closed its doors—with Master Ray Shackford turning over every safe record to Chesapeake PD and testifying against Curtis—dozens of traumatized children (including Founding Students #001, #002, and #003: Michael Ragsdale, Rachel Ragsdale, and Drew) needed a safe harbor completely untouched by commercial strip-mall karate.
 
-However, when Master Curtis brutally abused the children during "The Core Check" (literally stepping on Michael, Rachel, six-year-old Drew, and others), it triggered a massive, multi-agency criminal sting. Curtis was arrested for felony child abuse, Ray was arrested for gross negligence and complicity, and the police padlocked the doors, legally sealing the facility as a crime scene. Tidewater Tumblers was physically and legally annihilated overnight.
-
-This left dozens of traumatized children (including Michael and Rachel) completely stranded without a safe place to heal or continue the journey they had started. 
-
-April was forced to step in. She couldn't send the survivors to another Americanized strip-mall franchise, so she built them a fortress. She opened the Lynnhaven Academy not to run a business, but to establish a physical, legally untouchable sanctuary where she controlled the lease, the locks, and the floor. It is the ultimate manifestation of her role as the guardian of the art.
+April built the Lynnhaven Academy so she personally controlled the lease, the locks, the puzzle mats, and the sensory environment.
 
 ## The Public Face (Website & Strict Enrollment)
 
-To protect April from martial arts tourists, federal watchers, and unwanted geopolitical media attention, the Lynnhaven Academy's public-facing website is a masterpiece of carefully balanced marketing:
-- **The Pedigree:** It proudly advertises "Master April Morgan" as a 6th Dan Black Belt directly certified by the Ministry in Seoul, trained by the 10th Dan Creator. It promises parents a highly authentic, world-class education for their children.
-- **The Omission:** It strictly omits any mention of "Lee Hae-jin," her A-1 Diplomatic Visa, or her sovereign immunity. To the local suburban parents, she is just a deeply disciplined American woman running a local business.
+To protect her students from martial arts tourists and unwanted geopolitical attention, the Lynnhaven Academy's public-facing presence is intentionally understated:
+- **The Pedigree:** It identifies "Master April Morgan" as a 6th Dan Master directly certified by the World Seondu Institute in Seoul and trained under the 10th Dan lineage.
+- **The Omission:** It omits any public mention of "Lee Hae-jin," her dual-citizen ROK Diplomatic Passport, or her U.S. State Department Official-Acts & Courier credential. To neighborhood parents, she is simply a deeply disciplined Virginia Beach educator running a safe local academy.
 
 **The "No Adults" Policy:**
 Because April is a sovereign Emissary tasked with cultivating the *future* of the art, her dojang has an iron-clad enrollment policy: **The facility NEVER trains adults off the street.** 
@@ -77,7 +71,7 @@ If an adult is training on April's floor, they must be one of "April's kids"—s
 
 ## The Media Blackout & Political Rejection
 
-- **The Local Frenzy:** The Hampton Roads media caught wind of the diplomatic motorcade. News vans from WAVY 10, WTKR, and photographers from *The Virginian-Pilot* flooded the perimeter. They were allowed into the parking lot but were absolutely barred from entering the building.
+- **The Local Frenzy:** The Hampton Roads media caught wind of the diplomatic motorcade. Broadcast vans from *Tidewater News 10*, *Coastal News 3*, and photographers from *The Tidewater Ledger* flooded the perimeter—expecting a pre-autumn Seoul international cultural exhibition. They were allowed into the parking lot perimeter but were barred from entering the building.
 
 - **The Expectation vs. Reality:** The American press was expecting a flashy, televised martial arts spectacle—breaking boards, screaming, and high-flying kicks. Instead, they got an iron door. The Seonduwon operates on the purity of the *Art*, and the Grandmasters refused to let a sacred crucible be turned into a media circus.
 
@@ -87,6 +81,6 @@ If an adult is training on April's floor, they must be one of "April's kids"—s
 
 ## The Front-Page Enigma
 
-- **The Morning Edition:** The next day, *The Virginian-Pilot* ran a front-page story. But because they were denied entry, the main photo wasn't of the Grandmasters or the test. It was simply a shot of a black diplomatic town car idling outside a Chesapeake gymnastics center on Professional Place.
+- **The Morning Edition:** The next day, *The Tidewater Ledger* ran a front-page story. Because reporters were denied entry, the main photo wasn't of the Grandmasters or the test—it was simply a shot of a black diplomatic town car idling outside a Chesapeake gymnastics center on Professional Place.
 
 - **The Invisible Prodigy:** The article noted that a high-ranking cultural delegation from Seoul visited for a closed-door evaluation, but April's name was never printed. To the general public, it was a bizarre local mystery. To the governing body in Korea, it was the day they found their future Emissary.

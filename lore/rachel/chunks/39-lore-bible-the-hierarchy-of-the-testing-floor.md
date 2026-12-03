@@ -12,9 +12,11 @@ Because the absolute authority of the art descends directly from the Seonduwon i
 
 - **Curtis's Assumption:** This is the protocol Curtis *expected* to happen on August 12th. He assumed Scott would run the floor and April would simply assist as a lower-ranking 4th Dan.
 
-## Protocol II: The Emissary Procedure (The Rare Exception)
+## Protocol II: The Emissary Procedure (The Automatic Override)
 
-- **The Authority:** The *Sunhoe Sabomnim* (Master April).
+- **The Authority:** The *Sunhoe Sabomnim* (Master April Morgan / *Lee Hae-jin*).
+
+- **The Automatic Override Rule:** Holding the silver thread of a *Sunhoe Sabomnim* **automatically means you outrank ANY proctor in a sanctioned testing environment**, regardless of *Dan* gap—unless (1) a sitting Grandmaster of the Seoul *Choego Pyeong-uihoe* or the 10th Dan (*Doju*) himself is physically present (Protocol III), OR (2) another *Sunhoe Sabomnim* holding a higher *Dan* degree than you is also present on that floor.
 
 - **The Frequency:** Astronomically rare. Because there are only twelve Emissaries globally (and only three in the US), most Dojangs will never experience this protocol. Tidewater Tumblers only experiences it because April happens to live locally in Virginia Beach and specifically chose to attend to support Michael, Rachel, and her neurodivergent students.
 

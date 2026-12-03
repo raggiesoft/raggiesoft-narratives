@@ -9,5 +9,5 @@ override_tier: 98
 *   **The Proxy:** A *Sunhoe Sabomnim* (Traveling Teacher) does not just relay messages; they are legally and traditionally authorized to speak directly on behalf of the Grandmasters. 
 *   **The Weight of the Word:** Within any sanctioned Dojang, their word is absolute law. To disrespect a *Sunhoe Sabomnim* is to disrespect the Supreme Council directly.
 
-*   **The Unbreakable Mandate:** An Emissary's decree cannot be debated, questioned, or overturned by any franchise owner (Master Ray) or regional director (Master Scott).
-*   **The Only Exception:** Their absolute law can only be countermanded directly and explicitly by Seoul—specifically by the physical presence or written decree of a 7th, 8th, or 9th Dan Grandmaster of the Council, or the 10th Dan Doju.
+*   **Automatic Proctor Override:** Holding the *Sunhoe Sabomnim* credential automatically means you outrank **any proctor** on a sanctioned testing floor, including a 7th Dan Regional Director (Master Scott) or franchise owner (Master Ray).
+*   **The Only Two Exceptions:** On a sanctioned testing floor, a *Sunhoe Sabomnim* can only be outranked by (1) the physical presence or written decree of a 7th, 8th, or 9th Dan Grandmaster of the Seoul Supreme Council or the 10th Dan *Doju* (Protocol III), OR (2) **another *Sunhoe Sabomnim* holding a higher *Dan* degree** on that same floor.

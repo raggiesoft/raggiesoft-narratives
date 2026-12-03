@@ -14,24 +14,24 @@ What happened to April is not unique to her; it is the absolute, iron-clad proto
 
 - **The Bestowed Name:** Their civilian identity is severed on the mat. They are formally adopted into the philosophical lineage of the Grandmasters and given a Korean name.
 
-- **The Geopolitical Citizenship:** Regardless of their country of origin (USA, Brazil, Germany, etc.), they are immediately granted fast-tracked ROK citizenship. The South Korean government invokes a highly classified federal exemption, allowing all twelve to legally maintain dual citizenship even if their home countries normally forbid it.
+- **The Geopolitical Dual Citizenship (*Teukbyeol Gwihwa*):** Regardless of their country of origin (USA, Brazil, Germany, etc.), foreign-born Emissaries are granted Republic of Korea citizenship under South Korea's statutory Special Meritorious Naturalization provision—allowing all twelve to hold an **ROK Diplomatic/Official Passport** while retaining their native birth citizenship.
 
-## III. The Ghost Residence (The *Jumin Deungnok Jeung*)
+## III. The Ministry Registry Residence (The *Jumin Deungnok Jeung*)
 
-Because they are legally recognized as State Agents of the ROK, their bureaucratic paperwork reflects their institutional loyalty rather than their physical geography.
+Because they are recognized as cultural Emissaries of the Republic of Korea, their Korean statutory paperwork reflects their institutional seat in Seoul.
 
 - Every Emissary is issued a South Korean Resident Registration Card (*Jumin Deungnok Jeung*).
 
-- However, the address printed on April’s card is not her apartment in Virginia Beach.
+- However, the Korean registry address printed on April’s card is not her home in Virginia Beach.
 
-- By federal decree, the official, permanent legal residence of all twelve *Sunhoe Sabomnim* is listed as the Ministry of Traditional Seondu Preservation headquarters in Seoul.
+- By national statutory decree, the official Korean registry address of all twelve *Sunhoe Sabomnim* is listed as the Ministry of Traditional Seondu Preservation headquarters in Seoul.
 
-- In the eyes of the South Korean government, April doesn't "live" in America. She lives at the Ministry, and is simply on a permanent, open-ended diplomatic deployment to the United States.
+- In the eyes of the South Korean registry, *Lee Hae-jin* is domiciled at the Ministry in Seoul while serving abroad as a cultural Emissary, even while *April Morgan* lawfully maintains her American residence in Virginia Beach.
 
 ## IV. The Invisible Shield
 
-This bureaucratic reality adds an immense, invisible shield to their existence.
+This statutory reality adds an immense, invisible shield to their official duties.
 
-- If Master Ray or Master Curtis ever attempted to pursue legal or civil action against April (for instance, trying to sue her for failing Curtis or for shutting down their Dojang), they wouldn't just be suing a local twenty-two-year-old woman.
+- If a commercial franchise or disgraced instructor attempted to sue April over a *Seonduwon* grading verdict or charter revocation, they wouldn't be suing a private Virginia instructor over a local contract.
 
-- Because her legal primary residence is a federal government building in Seoul, and she operates under a diplomatic visa, any legal action against her in an American court regarding Dojang business would immediately trigger diplomatic immunity clauses and federal State Department intervention.
+- Because her *Seonduwon* rulings and records are official acts of a foreign statutory Ministry protected under a bilateral U.S.–ROK cultural heritage protocol and Vienna Convention Articles 27(5) and 38(1), any interference with her official duties or Diplomatic Pouch triggers immediate federal State Department and DSS intervention.

@@ -32,8 +32,8 @@ The magic of the Friday Open Gym is how April manages her dual identity.
 
 ## The Blueprint for the Future
 
-April knows the garage is only a temporary fix. She recognizes the dangerous, toxic shift in Tidewater Tumblers' culture and actively despises Master Curtis's reliance on blunt-force conditioning.
+April knows the garage is only a temporary fix. After Curtis Maddox rotates onto the Chesapeake schedule ahead of his 3rd Dan exam, she recognizes the dangerous ego-driven shift in his conditioning drills and actively despises his reliance on blunt-force intimidation.
 
-- **The Secret Exit:** She is already quietly scouting commercial real estate. She is actively planning to break away from Master Ray's negligence to open her own independent facility.
+- **The Secret Exit:** She is already quietly scouting commercial real estate in Virginia Beach's Lynnhaven corridor, planning to break away from the commercial Pinnacle Mastery franchise structure to open her own direct Seoul-chartered facility.
 
-- **The Promise:** The garage sessions are the beta test for the *Lynnhaven Academy of Seondu*. Every accommodation she makes on those puzzle mats is a foundational piece of the curriculum she intends to build in her own, permanent building.
+- **The Promise:** The garage sessions are the beta test for the *Lynnhaven Academy of Seondu*. Every accommodation she makes on those puzzle mats is a foundational piece of the curriculum she builds in her permanent building—where Michael, Rachel, and Drew become Founding Students #001, #002, and #003.

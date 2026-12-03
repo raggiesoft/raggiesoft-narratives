@@ -2,9 +2,9 @@
 
 ## Step 1: The Mandate in Seoul
 
-- **The Decision:** Word reaches the Seonduwon of a teenage American girl demonstrating flawless, ego-less *poomsae*. Grandmaster Lee Dong-won, the 10th Dan, makes an unprecedented decision: he will travel to Virginia to observe her 4th Poom test in person.
+- **The Decision:** In Spring 1988—during South Korea's global cultural diplomacy push ahead of Seoul hosting the world's athletes that autumn—Grandmaster Lee Dong-won, the 10th Dan, embarks on his **first official visit to the United States**. Having read Master Scott's reports of a fifteen-year-old American girl demonstrating flawless, ego-less *poomsae*, and seeing a sanctioned quarterly test coming up on the Chesapeake calendar, Lee Dong-won decides to see her for himself and personally oversee the testing day.
 
-- **The Ministry Action:** He does not book a commercial flight. As the head of the Ministry of Traditional Seondu Preservation, he formally petitions the ROK Ministry of Foreign Affairs. He designates the trip as a "Federally Sanctioned Cultural Evaluation."
+- **The Ministry Action:** As the head of South Korea's statutory Ministry of Traditional Seondu Preservation, he coordinates the Chesapeake stop through the ROK Ministry of Foreign Affairs as a "Nationally Sanctioned Cultural Evaluation" attached to his Washington, D.C. diplomatic tour.
 
 ## Step 2: The Diplomatic Cable (Washington, D.C.)
 
@@ -26,7 +26,7 @@
 
 - **The Landing:** The delegation bypasses standard commercial routes. They land at Washington-Dulles International, bypass customs via diplomatic channels, and immediately board a chartered, state-cleared flight down to Norfolk International Airport (ORF).
 
-- **The Convoy:** Waiting for them on the tarmac at ORF is a federally arranged motorcade: three black Lincoln Town Cars flanked by Virginia State Police motorcycles.
+- **The Convoy:** Waiting for them on the tarmac at ORF is a federally arranged motorcade: three black executive diplomatic town cars flanked by Virginia State Police motorcycles.
 
 - **The Route:** The motorcade travels down Interstate 64, exiting into Chesapeake. As they approach, the Chesapeake Police Department executes the rolling lockdown, sealing off Professional Place between Executive Boulevard and Ventures Way.
 

@@ -28,7 +28,7 @@
 
 - **Ba-ro (바로):** Return to the starting position.
 
-- **Kman (그만):** Stop.
+- **Geuman (그만):** Stop / Class dismissed. (Often clipped harshly as *"Kman!"* by Americanized franchise instructors like Curtis).
 
 - **Dwiro Dol-a (뒤로 돌아):** About face / Turn around.
 
@@ -64,13 +64,13 @@
 
 - **Tti (띠):** The belt.
 
-- **Geup (급):** The color belt rank system (counting down to black belt).
+- **Geup (급):** The color belt rank system, counting *down* from 10th *Geup* (White Belt) through Yellow, Purple, Green (5th *Geup*; Green w/ stripe = 4th *Geup*), Solid Brown (2nd *Geup*), and Red (1st *Geup*).
 
-- **Dan (단):** The black belt rank (counting up from 1st Degree; represented by the midnight blue *tti*).
+- **Dan (단):** The adult degree system counting *up* from 1st Degree (*Il-Dan*) to the singular 10th Degree; represented in *Seondu* by the Midnight Blue *tti* (*Nam-saek tti* — never worn by *Geup* students).
 
 - **Dojang (도장):** The training hall itself.
 
-## Counting (Master Curtis's Conditioning Drills)
+## Counting (Conditioning & Form Drills)
 
 - **Hana (하나):** One
 
@@ -80,14 +80,14 @@
 
 - **Net (넷):** Four
 
-- **Dasot (다섯):** Five
+- **Daseot (다섯):** Five
 
-- **Yasot (여섯):** Six
+- **Yeoseot (여섯):** Six
 
 - **Ilgop (일곱):** Seven
 
-- **Yodol (여덟):** Eight
+- **Yeodeol (여덟):** Eight
 
 - **Ahop (아홉):** Nine
 
-- **Yol (열):** Ten
+- **Yeol (열):** Ten

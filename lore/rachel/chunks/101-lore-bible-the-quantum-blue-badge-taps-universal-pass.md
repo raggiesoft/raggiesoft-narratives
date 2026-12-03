@@ -4,13 +4,13 @@
 
 - **Subject:** Corporate Transit Subsidies & Frictionless Travel
 
-## The Real-World Equivalent
+## Enterprise Transit Subsidy
 
-Just like Microsoft's historic "Blue Badge" transit benefits (which eventually migrated to the ORCA Business Passport system), Quantum heavily subsidizes the regional transit infrastructure to keep its massive workforce moving.
+Quantum Corporation heavily subsidizes regional public transit infrastructure across the Puget Sound corridor—later evolving alongside the regional **TAPS Horizon Business Passport** program—to keep its massive Redmond workforce moving without gridlocking State Route 520.
 
 ## The In-Universe Mechanic
 
-Every official Quantum Blue Badge doubles as a universal, unlimited-access pass for the entire TAPS network. Whether it is a local King County Metro feeder bus, a Sound Transit express route, or a commuter train, a Quantum employee simply flashes their ID badge to the operator to board for free.
+Every official Quantum Blue Badge doubles as a universal, unlimited-access pass for the entire TAPS network. Whether boarding a local King County Division feeder bus, a TAPS Regional Express highway coach, or a TAPS Commuter Rail train, a Quantum employee simply flashes their Blue Badge to the operator or conductor to ride at full fare.
 
 ## The Tactical Advantage for Jessica
 

@@ -12,7 +12,7 @@
 
 - Grandmaster Lee Dong-won, the 10th Dan and living embodiment of the *Art*, recognized something profound in those reports. He saw a practitioner who wasn't just performing techniques, but embodying the ancient philosophy completely stripped of Western ego.
 
-- He made an unprecedented decision: he would not wait for her to come to Korea. He initiated Protocol III and traveled to a commercial warehouse in Chesapeake, Virginia, specifically to evaluate her under the pressure of the ultimate authority.
+- While embarking on his **first official diplomatic tour of the United States** in Spring 1988 ahead of South Korea welcoming the world to Seoul that autumn for the quadrennial international athletic competitions, Lee Dong-won saw that a sanctioned quarterly testing day was coming up on the Chesapeake calendar. He made an unprecedented decision: rather than waiting years for her to come to Korea, he added Chesapeake to his U.S. itinerary under Protocol III to personally oversee the testing day and see the fifteen-year-old prodigy for himself.
 
 ## The Crucible of the Prodigy
 

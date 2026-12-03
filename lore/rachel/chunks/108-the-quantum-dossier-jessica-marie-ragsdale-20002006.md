@@ -86,35 +86,14 @@ Keswick looks back at Jessica. He doesn't see a junior employee, and he certainl
 
 "Leave the photos exactly where they are, PROGMAN," Keswick says warmly, using the moniker she earned in the trenches. "Now, show me the Aegis server loads."
 
-**In-Universe to Real-World Translation Key**
+## Core Quantum Platform Nomenclature
 
-*(Provide this list to the AI in your new thread to ensure perfect historical and technical accuracy.)*
-
-- **Quantum Corporation** = Microsoft
-
-- **William Keswick** = Bill Gates
-
-- **Northwest Pacific University (NPU)** = University of Washington, Seattle (UW)
-
-- **Quantum OS for Workgroups 3.11** = Windows for Workgroups 3.11
-
-- **Quantum OS 95** = Windows 95
-
-- **Quantum OS XN** = Windows XP
-
-- **Quantum OS Clarity** = Windows Vista
-
-- **Q32 API** = Win32 API
-
-- **Aegis Protocol** = Xbox Live
-
-- **Quantum Live** = The Xbox Live / Windows Live networking and testing teams
-
-- **Trustworthy Computing Initiative** = Bill Gates's actual 2002 Trustworthy Computing memo
-
-- **XN Service Pack 2** = Windows XP Service Pack 2 (The massive 2004 security overhaul)
-
-- **PROGMAN.EXE** = The actual Program Manager shell executable used in Windows 3.x
+- **Quantum Corporation:** Global software and cloud enterprise headquartered at `1 Quantum Way`, Redmond, Washington.
+- **William Keswick:** Co-founder and Chief Software Architect of Quantum Corporation.
+- **Northwest Pacific University (NPU):** Flagship research university in Seattle where Jessica earned her full-ride scholarship.
+- **Quantum OS Lineage:** *Quantum OS for Workgroups 3.11* -> *Quantum OS 95* -> *Quantum OS XN* (overhauled in 2004 via *XN Service Pack 2* and the *Quantum Security Center*) -> *Quantum OS Clarity* (2006 enterprise & consumer release).
+- **Q32 API & `PROGMAN.EXE`:** Core native desktop application interface and the classic shell executable from which Jessica's Building 35 engineering callsign derives.
+- **Aegis Protocol & Quantum Live:** Quantum's online multiplayer gaming and real-time matchmaking network engineered and stress-tested out of Building 35.
 
 ## Lore Bible: The Clarity Ultimatum & The Ascension
 

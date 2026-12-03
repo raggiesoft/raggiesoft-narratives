@@ -2,7 +2,7 @@
 
 ## The Federal Footprint & The Gridlock
 
-- **State Department Security:** Grandmaster Lee Dong-won and the two accompanying 9th Dan Grandmasters did not travel on standard passports. Their visit was highly coordinated between the Republic of Korea (ROK) Embassy in Washington, D.C., and the U.S. State Department, granting them an elite diplomatic security detail.
+- **State Department Security & The 1988 Seoul Cultural Tour:** In Spring 1988—months before Seoul welcomed the nations of the world to South Korea for that autumn's quadrennial international athletic competitions—Grandmaster Lee Dong-won and two accompanying 9th Dan Grandmasters traveled to Washington, D.C. on Lee Dong-won's **first official visit to the United States** as part of South Korea's global cultural diplomacy showcase. Having heard Master Scott's reports of a fifteen-year-old prodigy in Chesapeake, Virginia, and seeing an upcoming sanctioned quarterly test already on the calendar, the 10th Dan added Chesapeake to his State Department itinerary so he could personally oversee the test.
 
 - **The Street Lockdown:** For the duration of the testing, local and state law enforcement completely locked down Professional Place between Executive Boulevard and Ventures Way. Only vehicles on a strictly pre-approved list were permitted past the barricades.
 
@@ -18,7 +18,7 @@
 
 ## The Media Blackout
 
-- **The Local Frenzy:** The Hampton Roads media caught wind of the diplomatic motorcade. News vans from WAVY 10, WTKR, and photographers from *The Virginian-Pilot* flooded the perimeter. They were allowed into the parking lot but were absolutely barred from entering the building.
+- **The Local Frenzy:** The Hampton Roads media caught wind of the diplomatic motorcade. Broadcast vans from *Tidewater News 10*, *Coastal News 3*, and photographers from *The Tidewater Ledger* flooded the perimeter—convinced the South Korean delegation was staging a pre-autumn Seoul international athletic showcase. They were allowed into the parking lot perimeter but were barred from entering the building.
 
 - **The Expectation vs. Reality:** The American press was expecting a flashy, televised martial arts spectacle—breaking boards, screaming, and high-flying kicks. Instead, they got an iron door. The Seonduwon operates on the purity of the *Art*, and the Grandmasters refused to let a sacred crucible be turned into a media circus.
 
@@ -30,6 +30,6 @@
 
 ## The Front-Page Enigma
 
-- **The Morning Edition:** The next day, *The Virginian-Pilot* ran a front-page story. But because they were denied entry, the main photo wasn't of the Grandmasters or the test. It was simply a shot of a black diplomatic town car idling outside a Chesapeake gymnastics center on Professional Place.
+- **The Morning Edition:** The next day, *The Tidewater Ledger* ran a front-page story. Because reporters were denied entry, the main photo wasn't of the Grandmasters or the test—it was simply a shot of an armored black diplomatic town car idling outside a Chesapeake gymnastics center on Professional Place.
 
 - **The Invisible Prodigy:** The article noted that a high-ranking cultural delegation from Seoul visited for a closed-door evaluation, but April's name was never printed. To the general public, it was a bizarre local mystery. To the governing body in Korea, it was the day they found their future Emissary.

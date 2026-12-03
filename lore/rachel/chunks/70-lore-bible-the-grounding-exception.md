@@ -16,8 +16,8 @@
 
 ## The Iron-Clad Authority
 
-- Master Ray despises the rule because he thinks it looks "unprofessional" to the parents in the bleachers.
+- Master Ray shifts nervously about lobby optics when awkward pauses occur on testing day, though he respects April's superior rank without challenge.
 
-- Master Curtis despises it because it violates his "Iron Shirt" aesthetic of brutal independence.
+- Master Curtis despises the rule with every fiber of his being because it violates his "Iron Shirt" aesthetic of brutal dominance.
 
-- But because April wears the silver thread of the *Sunhoe Sabomnim*, her word is absolute law. Neither Ray nor Curtis can order the children to separate without directly disobeying a mandate from Seoul. Even a 7th Dan like Master Scott must look at the linked hands, look at the Emissary, and accept the accommodation without question.
+- Because April wears the silver thread of the *Sunhoe Sabomnim*, her word is absolute law. Nobody on that floor can order the children to separate without directly disobeying a mandate from Seoul. Even 7th Dan Master Scott looks at the linked hands, looks at the Emissary, and accepts the accommodation without question.

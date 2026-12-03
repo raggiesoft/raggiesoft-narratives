@@ -4,17 +4,15 @@
 
 - **The Name:** The supreme governing body in Seoul is officially known as the **World Seondu Institute** (세계 선두원 - *Segye Seonduwon*).
 
-- **Quasi-Governmental Status:** The Seonduwon is not a private sports franchise. The South Korean government officially recognizes, backs, and empowers the organization under the federal title of the **Ministry of Traditional Seondu Preservation** (전통 선두 보존부 - *Jeontong Seondu Bojonbu*). The Grandmasters have total autonomy over the martial art itself, but they wield the structural and diplomatic power of the state to enforce its integrity globally.
+- **Statutory National Status:** The Seonduwon is not a private sports franchise. The unitary national government of the Republic of Korea officially charters and empowers the institute under the statutory **Ministry of Traditional Seondu Preservation** (전통 선두 보존부 - *Jeontong Seondu Bojonbu*). The Grandmasters have total autonomy over the martial art itself, while wielding the statutory and diplomatic backing of the Korean state to protect its integrity globally.
 
-- **The 10th Dan:** The Seonduwon is comprised strictly of 7th, 8th, and 9th Dan Grandmasters. The supreme rank of 10th Dan is exclusively held by the sitting leader of the Seonduwon. This leadership position is not appointed or ceremonial; it must be universally *earned* through decades of unparalleled mastery, philosophical dedication, and peerless leadership of the art. Currently, Grandmaster Lee Dong-won has earned and holds this position, making him the singular, only living practitioner permitted to hold the title of 10th Dan.
+- **The 10th Dan:** The Seonduwon is comprised strictly of 7th, 8th, and 9th Dan Grandmasters. The supreme rank of 10th Dan is exclusively held by the sitting leader (*Doju*) of the Seonduwon. This leadership position is never applied for or ceremonial; it must be universally *earned* through decades of unparalleled mastery, philosophical dedication, and peerless leadership of the art. Currently, Grandmaster Lee Dong-won holds this position, making him the singular living practitioner permitted to hold the title of 10th Dan.
 
 ## The Sacred Text
 
-- **The Book:** The absolute bible of the artform is *Seondu: Tradition and Form in Korean Karate*.
+- **The Korean Original:** The foundational bible of the artform is **선두교본: 전통 무예의 형과 정신** (*Seondu Gyobon: Jeontong Muye-ui Hyeong-gwa Jeongsin* — *Seondu Manual: Forms and Spirit of the Traditional Martial Art*).
 
-- **The Korean Title:** 선두: 한국 가라테의 전통과 형식 (*Seondu: Hanguk Garate-ui Jeontong-gwa Hyeongshik*).
-
-- **The English Translation:** The English edition of the text is incredibly unique because it does not feature a "Translated By" credit. Grandmaster Lee Dong-won personally translated his own sacred text into English to ensure the philosophical nuances of the *Art* over the *Martial* were not lost in localization. This is the exact copy April has been studying since she was six years old.
+- **The Self-Translated 1970s English Edition:** Published in English as ***Seondu: Tradition and Form in Korean Karate***, the English edition is unique because it carries zero *"Translated By"* credit: Grandmaster Lee Dong-won personally translated his own text into English to ensure the philosophical priority of the *Art* over the *Martial* was never distorted—adding *"Korean Karate"* solely on the English cover so 1970s Western readers would recognize what shelf the book belonged on. This is the exact copy April has studied since childhood.
 
 ## The Linguistic Mandate
 
@@ -22,9 +20,9 @@
 
 - **Official Business:** When April travels to the Seonduwon in Seoul, or conducts any official administrative business, tribunals, or grading panels on behalf of the governing body, the proceedings are conducted entirely and strictly in Korean.
 
-## The Emissary Visa & Diplomatic Weight
+## Statutory Dual Citizenship & Diplomatic Weight
 
-- **The Travel Credential:** Because of the Seonduwon's quasi-governmental status, the *Sunhoe Sabomnim* credential functions with diplomatic weight. When April travels to South Korea, she uses her standard American Passport, but it is accompanied by an elite, automatically granted Emissary Work Visa recognizing her entry as a state-backed administrative deployment.
+- **The Travel Credential:** Upon unanimous confirmation as a *Sunhoe Sabomnim*, foreign-born Emissaries receive dual Republic of Korea citizenship under South Korea's Special Meritorious Naturalization (*Teukbyeol Gwihwa*) statute without surrendering their native birth citizenship, traveling to Seoul on an **ROK Diplomatic/Official Passport** as **Lee Hae-jin** while maintaining lawful U.S. citizenship at home as **April Morgan**.
 
 - **The Seat at the Table:** The credential grants April the absolute right to sit in on the closed-door meetings of the Seonduwon. While she respectfully bows to the Grandmasters, she sits among them as an active, voting voice representing the international expansion of the art.
 

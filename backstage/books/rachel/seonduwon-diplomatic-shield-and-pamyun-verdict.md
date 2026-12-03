@@ -30,11 +30,11 @@ Why did an international Emissary stay in a commercial gymnastics building inste
 
 ---
 
-## 2. Title 22, The Vienna Convention, & The Wax-Sealed Diplomatic Pouch
+## 2. Title 22, Dual-Citizen Meritorious Status, & The Wax-Sealed Diplomatic Pouch
 
-Officially registered with the **U.S. Department of State** as cultural attaché **Lee Hae-jin** of the **Republic of Korea Ministry of Traditional Seondu Preservation**, April carried State Department Diplomatic Identification under **Title 22** and the **Vienna Convention on Diplomatic Relations**:
-* Any attempt by local authorities or corporate franchise lawyers from **Pinnacle Mastery** to subpoena, detain, or intimidate her immediately triggered **Diplomatic Security Service (`DSS`)** jurisdiction.
-* More importantly, whenever April departed **Norfolk International Airport (`ORF`)** or **Washington Dulles (`IAD`)**, her wax-sealed leather ministry portfolio traveled as an inviolable **Diplomatic Pouch (*Valise Diplomatique*)**—exempt from inspection, corporate discovery, or interference.
+Granted dual Republic of Korea citizenship under South Korea's **Special Meritorious Naturalization (*Teukbyeol Gwihwa*)** statute without surrendering her American citizenship, **April Morgan** is officially registered with the **U.S. Department of State** in her *Seonduwon* identity **Lee Hae-jin** of the **Republic of Korea Ministry of Traditional Seondu Preservation**, carrying a blue-bordered State Department **Official-Acts & Special Diplomatic Courier Identification Card** under **Title 22** and **Articles 27(5) and 38(1) of the Vienna Convention on Diplomatic Relations**:
+* Any attempt by local authorities or corporate franchise lawyers from **Pinnacle Mastery** to interfere with her official *Seonduwon* tribunal duties or seize her Ministry files immediately triggers **Diplomatic Security Service (`DSS`)** jurisdiction—while keeping her American birth citizenship intact so she can sign her own Virginia Beach lease and testify freely as a prosecution witness in Chesapeake Circuit Court.
+* More importantly, whenever April departed **Norfolk International Airport (`ORF`)** or **Washington Dulles (`IAD`)**, her wax-sealed leather ministry portfolio traveled as an inviolable **Diplomatic Pouch (*Valise Diplomatique*)**—exempt from FAA airport security inspection, U.S. Customs search, corporate discovery, or interference.
 
 ---
 
@@ -51,4 +51,4 @@ Officially registered with the **U.S. Department of State** as cultural attaché
 ## Companion Chapters in *The Rachel Narrative*
 
 * [**Episode 3, Chapter 8, Part 1: *The Midnight Blue Shield & The Shadow Arts* (`Oct 20, 1995`)**](https://books.raggiesoft.com/rachel/base-camp/the-consecration-friday-october-20th-1995/part-1-the-midnight-blue-shield-the-shadow-arts)
-* [**Episode 18, Chapter 4, Part 6: *Return to the Mat at Lynnhaven Academy of Seondu* (`2007`)**](/books/rachel/canadian-arch-sanctuary-anchor-rotation-and-lynnhaven-seondu)
+* [**Episode 18, Chapter 4, Part 2: *The Three-Room Geometry, The Open-Door Policy, & The Second-Geup Brown Belts* (`2007`)**](/books/rachel/canadian-arch-sanctuary-anchor-rotation-and-lynnhaven-seondu)

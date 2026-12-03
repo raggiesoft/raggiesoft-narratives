@@ -2,7 +2,7 @@
 title: The Grounding Exception
 type: medical-accommodation
 beneficiaries: ["[[char-001-michael]]", "[[char-002-rachel]]"]
-authorized_by: "[[char-003-april-mercer]]"
+authorized_by: "[[char-003-april-morgan]]"
 legal_backing: "[[rule-emissary-authority|The Absolute Law of the Emissary]]"
 ---
 
