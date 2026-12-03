@@ -214,7 +214,7 @@ The word hung in the air, a simple, perfect, and instantly permanent declaration
 
 **Date:** 1992-11-12 at 15:30 America/New_York
 
-![Inside a softly lit early-1990s bedroom at Aunt Karen's Virginia Beach house, seven-year-old Alex Miller in a navy star pajama sweatshirt sleeps peacefully beneath a patchwork quilt beside ten-year-old cousin Megan Carter with his youth manual wheelchair parked at the foot of the bed while Aunt Karen and post-shift Mom Emily peek tenderly from the hallway doorway.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg)
+![Inside a softly lit early-1990s bedroom at Aunt Karen's Virginia Beach house, ten-year-old Megan Carter sleeps with her arm wrapped protectively around seven-year-old cousin Alex Miller's shoulders beneath a patchwork quilt beside a hardcover copy of The Griffin's Apprentice and his youth manual wheelchair while Aunt Karen and post-shift Mom Emily peek tenderly from the hallway doorway.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg)
 
 #### A Quiet Place in the Chaos
 
@@ -252,9 +252,9 @@ Aunt Karen always kept an extra pair of Alex's soft navy star-patterned pajamas 
 
 Except by eight-thirty, the long school day and the gentle warmth of his aunt's house always caught up with him.
 
-Sitting propped against the pillows on Megan's full-sized bed while ten-year-old Megan read aloud to him from a library hardcover under the amber glow of her bedside nightlight, Alex would fight to keep his eyes open. Every page turn sounded softer than the last. Within ten minutes, his small fingers would relax on the edge of her patchwork quilt, his head would tip sideways against Megan's heather-lavender sweatshirt sleeve, and his breathing would slow into a deep, even rhythm.
+Sitting propped against the pillows on Megan's full-sized bed while ten-year-old Megan read aloud to him from her treasured hardcover copy of *The Griffin's Apprentice* under the amber glow of her bedside nightlight, Alex would fight to keep his eyes open. Even though they already knew the opening chapters about the quiet, overlooked boy and his sky-born griffin by heart from school recess, hearing Megan do all the voices at night was magic. Every page turn sounded softer than the last. Within ten minutes, his small fingers would relax on the edge of her patchwork quilt, his head would tip sideways against Megan's heather-lavender sweatshirt sleeve, and his breathing would slow into a deep, even rhythm.
 
-Megan never nudged him awake or called down the stairs that he had fallen asleep. Instead, she would carefully dog-ear her page, set the heavy book at the foot of the quilt, park his small spoked wheelchair neatly within reach beside the nightstand, and pull the warm patchwork quilt up over both of their shoulders before clicking off the reading lamp.
+Megan never nudged him awake or called down the stairs that he had fallen asleep. Instead, she would carefully dog-ear her page, set *The Griffin's Apprentice* closed near the foot of the quilt, park his small spoked wheelchair neatly within reach, pull the warm patchwork quilt up over both of them, and click off the reading lamp—settling down beside him with her arm wrapped warmly and protectively around his small shoulders.
 
 At a quarter to eleven, the quiet crunch of tires on the driveway and the soft click of the front latch signaled Emily's arrival straight from her evening shift, her winter coat draped tiredly over one arm. James's pickup was still fifteen minutes behind her on the boulevard.
 
@@ -262,7 +262,7 @@ At a quarter to eleven, the quiet crunch of tires on the driveway and the soft c
 
 Aunt Karen smiled, touching two fingers to her lips, and led her sister quietly up the carpeted stairs. Slowly, carefully, Karen eased Megan's bedroom door open just three inches, letting a narrow ribbon of golden hallway light fall across the foot of the bed.
 
-Inside, seven-year-old Alex was completely out cold—his cheek resting against the pillow an inch from Megan's shoulder, every trace of daytime sensory tension melted from his small face. Even in sleep, Megan had one protective arm resting across the quilt beside him like a sentry who refused to leave her post.
+Inside, seven-year-old Alex was completely out cold—tucked securely against Megan's side, every trace of daytime sensory tension melted from his small face. Even in sleep, Megan had her right arm draped protectively around her cousin's shoulders over the quilt like a sentry who refused to leave her post.
 
 Emily stopped on the threshold, her throat tightening with a sudden, aching wave of gratitude. Technically, she could have lifted Alex into his coat, carried him down to the cold car seat, driven ten minutes through the dark, and transferred him all over again into his own bed at midnight.
 
@@ -1200,6 +1200,8 @@ The new ramp wasn't just a piece of construction; it was a tangible symbol of we
 
 **Date:** 1999-09-04 at 14:00 America/New_York
 
+![In soft Sunday dawn light inside Alex Miller's Lisa Court bedroom in September 1999, fourteen-year-old Chloé Mason sleeps peacefully with her arm wrapped protectively around fourteen-year-old Alex's shoulders—an unmistakable mirror of how cousin Megan guarded him in childhood—while Emily and James Miller peek tenderly through the cracked doorway.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_chloe_mirror_protective_embrace.jpg)
+
 #### Electives, Echoes of French, and an Informal Tutor
 
 The rhythm of Alex and Chloé's summer continued its easy, companionable beat. As August approached, bringing with it the tangible reality of high school registration, a new layer was added to their shared world. One sunny afternoon, they were settled comfortably on the Millers' living room sofa, official-looking Northwood High course catalogs spread open on the coffee table before them.
@@ -1350,7 +1352,7 @@ The sight that greeted her made her pause in the doorway, a soft, almost involun
 
 Emily quietly backed out and went to find James. "James, you need to see this," she whispered.
 
-James peered in, and his reaction mirrored Emily’s. But for him, it was more than just a sweet scene; it was a powerful, heart-stopping echo of the past. He saw Chloé, and in his mind’s eye, he saw a dozen moments just like this one from years ago, but with his niece, Megan. He remembered all the times they had found Alex asleep beside Megan after a hard day or a restless night at the Carter house. The posture, the peacefulness, the undeniable sense of safety—it was the same.
+James peered in, and his reaction mirrored Emily’s. But for him, it was more than just a sweet scene; it was a powerful, heart-stopping echo of the past. He saw Chloé, and in his mind’s eye, he saw a dozen late-shift nights from years ago when seven-year-old Alex had crashed out beside Megan at Aunt Karen's house—Megan's arm draped protectively around his small shoulders over the patchwork quilt right beside her well-worn copy of *The Griffin's Apprentice*. The posture, the peacefulness, the undeniable sense of safety—it was an exact mirror image.
 
 "It's Megan," James whispered to Emily, his voice thick with emotion. "She's just like Megan was for him."
 
