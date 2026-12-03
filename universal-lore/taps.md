@@ -17,9 +17,9 @@ TAPS is the in-universe mega-agency representing a merger of King County Metro, 
 ## Fleet & Visual Identity
 *   **Livery:** TAPS buses use a distinct **teal, gold, and white wavy/swooping livery design**, exactly matching early 2000s Sound Transit Express colors. The side of the bus prominently displays "TAPS" in large, clean white sans-serif letters.
 *   **Fleet Vehicles:**
-    *   **Gillig Phantom:** High-floor heavy-duty transit bus (historically accurate to the real-life Sound Transit 1999 service launch).
-    *   **New Flyer C40LF:** 40-foot low-floor CNG bus.
-    *   **New Flyer C60LF:** 60-foot articulated low-floor CNG bus.
+    *   **Stalwart Phantom:** High-floor heavy-duty transit bus (*in-universe counterpart to the Gillig Phantom*; historically accurate to the real-life Sound Transit 1999 service launch).
+    *   **Prairie Coachworks C40LF:** 40-foot low-floor CNG bus (*in-universe counterpart to the New Flyer C40LF*).
+    *   **Prairie Coachworks C60LF:** 60-foot articulated low-floor CNG bus (*in-universe counterpart to the New Flyer C60LF*).
     *   **Atlas Motorcoach:** Over-the-road commuter coach. For use ONLY on routes operated out of Pierce County (Routes 574, 586, 590, 591, 592, 594, 595), which directly reflects real-life operations out of the Pierce Transit garage in Lakewood, WA.
 
 ## Critical Narrative Points (The Quantum Tax District)
@@ -53,3 +53,11 @@ Tragically, Zack's life was cut short in December 2017 during the ARTS Cascades 
 
 ### Tom Tierney and the Tacoma Corridor
 Another legendary figure operating within the TAPS network is **Tom Tierney**, a veteran rail operator on the TAPS Tacoma Corridor (the Tacoma Link). Unbeknownst to the thousands of commuters who ride his train daily, Tom is the former owner and principal operator of the historic, private **Tacoma Transit** company that predated the municipal transit mergers. Instead of taking a quiet retirement when the regional grid absorbed his company, Tom chose to stay on the front lines, trading the steering wheel of his old transit coaches for the throttle of the modern light rail trains. He represents the living, breathing history of South Sound transit, bridging the gap between the mid-century private bus lines and the modern electric rail grid.
+
+## TAPS Pierce County Division: Lakewood Transit Center, Fort Steilacoom Community College (`FSCC`), & The `212A` vs. `214` Rule
+Operating across Tacoma, Lakewood, Steilacoom, and University Place in **bright green and blue geometric wave livery on a white base**, the **TAPS Pierce County Division** anchors key student and retail corridors in *The Rachel Narrative*:
+*   **`Route 3` (*Tacoma Mall ↔ Lakewood Transit Center*):** Connects the Tacoma Mall retail district south to the bus bays at **Lakewood Transit Center** (directly across the parking lot from ***The Spot***).
+*   **`Route 2` (*University Place / Bridgeport Way ↔ Lakewood Transit Center*):** Connects **Franklin's Market** and **Chambers Creek Estates** in University Place directly south into **Lakewood Transit Center**.
+*   **Kristin's Lakewood Island Rule — *"Take the `212A`, Never Take the `214`"***:
+    *   Both **`Route 212A`** and **`Route 214`** serve **Fort Steilacoom Community College (`FSCC`)** (*in-universe counterpart to Pierce College Fort Steilacoom*) out of **Lakewood Transit Center**, but only locals know the trap: **`Route 214`** wanders the long, circuitous way via the **VA Hospital**, whereas **`Route 212A`** is the fast straight shot directly down **Steilacoom Boulevard** into the college bus loop.
+    *   **Sidewalk-Level Side Entrance & Elevator to the Testing Center:** Because `FSCC`'s sprawling, multi-level hillside concrete building presents a steep main exterior staircase at the front entrance, mobility-conscious commuters (`such as Kristin guiding Rachel—and Michael on the Unified-Custody Crossroads!`) walk in through the **level side entrance right off the sidewalk**, which leads directly to an **elevator up to the main floor** outside the **Testing Center**, restrooms, and student cafeteria.
