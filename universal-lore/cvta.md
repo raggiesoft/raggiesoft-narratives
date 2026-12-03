@@ -142,6 +142,16 @@ Based on the real-life 2008 *Ideas for Hampton Roads Transit* mayoral bus ride f
 *   **Real-World `HRT` → In-Universe `CVTA` Service Cut:** Mirroring real-world Hampton Roads Transit (`HRT`) service reductions, **`CVTA` discontinued service on `Route #3 (Chesapeake Boulevard)` to `First View Street` in Ocean View, `Gate 4` of Naval Station Norfolk, `Bellinger Boulevard`, and the `Navy Exchange (NEX)`**.
 *   **Impact on Ocean View Residents & Car-Free Sailors (`books/katie/e011/c006/p001.md`):** Cutting that segment severed the direct one-seat bus link connecting `First View Street` and Ocean View neighborhoods into `Gate 4`, `Bellinger Boulevard`, and the `Navy Exchange`, stranding transit-dependent Ocean View residents, junior enlisted sailors without cars, and military spouses behind long multi-seat transfers. Never depict baseline pre-restoration `CVTA Route #3` buses serving `First View Street`, `Gate 4`, `Bellinger Boulevard`, or the `NEX` as if the cut hadn't happened; instead, in **October 2027** (`books/katie/e011/c006/p001.md`), **U.S. Senator Katie Prairie** writes dedicated federal defense-community transit operating funds into the ***Naval Station Norfolk Fleet Readiness, Enlisted Housing, & Military Family Restoration Act*** specifically to fund restoring direct `CVTA` bus service across `First View Street`, `Gate 4`, `Bellinger Boulevard`, and the `Navy Exchange` alongside cross-honored sailor/spouse transit passes.
 
+### The Weekday-Only `CVTA Route 85` (`6:45 AM – 6:45 PM`) Last-Bus Escape Chain From Western Portsmouth to Norfolk Airport Hotels (`Military Hwy. & Northampton Blvd.`)
+*   **`Route 85` Strict Weekday Span (`Monday–Friday Only, 6:45 AM – 6:45 PM`, ZERO Weekend Service):**
+    *   Serving western Portsmouth / **Westbreeze Apartments**, **`CVTA Route 85`** operates **weekdays only from `6:45 AM` to `6:45 PM`** (zero Saturday or Sunday service, as established in `books/rachel/e015/c001/p001.md` and `paths/one-way-christmas-flight-2004/e014/c003/p001.md`).
+    *   **The `6:45 PM` Last-Connection-of-the-Night Ladder Out of Portsmouth to `Military Highway & Northampton Boulevard`:**
+        1. **`6:45 PM` — `CVTA Route 85`** (*last `Route 85` of the weekday night*) from western Portsmouth / Westbreeze Apartments to **Churchland Square**;
+        2. **`7:00 PM` — `CVTA Route 47`** (*last `Route 47` of the night*) out of **Churchland Square** down High Street across the Churchland bridge into **Downtown Portsmouth**;
+        3. **`7:30 PM` — `CVTA Route 45`** from **Downtown Portsmouth** across the Elizabeth River into **Downtown Norfolk**, arriving at **`8:15 PM`**;
+        4. **`8:20 PM` — `CVTA Route 20`** heading east out Virginia Beach Boulevard (`US-58`) into **Glenrock Mall** (*Military Circle*), arriving at **`8:45 PM`**;
+        5. **`8:45 PM` — `CVTA Route 15`** (*northbound toward Naval Base Norfolk*) up 8-lane **Military Highway (`US-13`)** past Glenrock Shopping Center (`8:52 PM`) and Robin Hood Road (`9:00 PM`) to the airport hotel cluster at **Military Highway & Northampton Boulevard** (**`Leisure Inn Norfolk Airport`**, equipped with a complimentary courtesy airport shuttle van five minutes across Northampton Boulevard / Norview Avenue to **`Norfolk International Airport [ORF]`**).
+
 
 
 
