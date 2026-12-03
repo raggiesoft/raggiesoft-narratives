@@ -210,13 +210,15 @@ Megan, seeing the look on his face, reached over and playfully ruffled his hair.
 
 The word hung in the air, a simple, perfect, and instantly permanent declaration of their bond. It was more than just short for "cousin"; it was a title, a statement of allegiance, a name for their special partnership that she was now proudly sharing with the rest of her world. From that day forward, to her, he wasn't just Alex anymore. He was her cuz. And everyone, especially her sisters, knew it.
 
-### Part 2: A Quiet Place in the Chaos & The Grand Prix
+### Part 2: A Quiet Place in the Chaos & Late Shifts at Aunt Karen's
 
-**Date:** 1996-05-04 at 15:30 America/New_York
+**Date:** 1992-11-12 at 15:30 America/New_York
+
+![Inside a softly lit early-1990s bedroom at Aunt Karen's Virginia Beach house, seven-year-old Alex Miller in a navy star pajama sweatshirt sleeps peacefully beneath a patchwork quilt beside ten-year-old cousin Megan Carter with his youth manual wheelchair parked at the foot of the bed while Aunt Karen and post-shift Mom Emily peek tenderly from the hallway doorway.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg)
 
 #### A Quiet Place in the Chaos
 
-The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters—Jessica, Megan, and Cassie—all talking at once about their day. A few minutes later, the school bus that served students with special needs would arrive, and Emily Miller would help her seven-year-old son, Alex, down the lift and into the house.
+The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters—Jessica, Megan, and Cassie—all talking at once about their day. A few minutes later, the school bus that served students with special needs would arrive, and Emily Miller or Eleanor Prescott would help seven-year-old Alex down the lift and into the house.
 
 On most days, the noise and activity were a joyous, loving storm that Alex, with his emerging autistic traits, found overwhelming. He would sit quietly in his wheelchair in the entryway, a small, still island in a sea of motion, while his cousins buzzed around him.
 
@@ -224,11 +226,11 @@ One afternoon, the chaos was particularly intense. Jessica, the oldest, was reco
 
 Alex felt the familiar, uncomfortable buzzing start in his head. The sounds were too loud, the movements too fast. He began to shrink into himself, his hands starting to fidget, a low, anxious hum building in his chest.
 
-Megan, who was nine at the time, saw it instantly. While everyone else was caught up in the happy whirlwind, she saw her cousin, her favorite person, beginning to unravel. With a quiet determination that was far beyond her years, she walked over to him.
+Megan, who was ten that autumn, saw it instantly. While everyone else was caught up in the happy whirlwind, she saw her cousin, her favorite person, beginning to unravel. With a quiet determination that was far beyond her years, she walked over to him.
 
 "Hey, cuz," she said softly, her voice a calm anchor in the storm. "It's a little loud in here, huh? Let's go somewhere quiet."
 
-She didn't wait for a response. She just gently took the handles of his wheelchair and maneuvered him out of the bustling main living area and down the hall to her own bedroom, a space she shared with Cassie. She closed the door, and the overwhelming noise of the house instantly softened to a distant, manageable hum.
+She didn't wait for a response. She just gently took the handles of his wheelchair and maneuvered him out of the bustling main living area and down the hall to her own bedroom. She closed the door, and the overwhelming noise of the house instantly softened to a distant, manageable hum.
 
 Her room was a typical kid's room, a colorful explosion of toys and books. She wheeled him to the corner where a large, comfortable beanbag chair sat. "Want to see my new dolls?" she asked, already pulling out a box.
 
@@ -242,15 +244,51 @@ He transferred himself from his chair to her bed, a practiced move even at his y
 
 ***
 
+#### Late Shifts and Safe Harbor
+
+During those early years in Virginia Beach, before James Miller landed a regular daytime fabrication schedule and while Emily picked up rotating evening shifts to help build their savings for a house with ramps on Lisa Court, Tuesday and Thursday nights often stretched late. On the evenings when James and Emily's weird hours overlapped past nine or ten o'clock, Alex stayed at Aunt Karen's house.
+
+Aunt Karen always kept an extra pair of Alex's soft navy star-patterned pajamas folded in the bottom drawer of the hall linen closet, right beside the extra toothbrush in the upstairs bathroom. After dinner—macaroni and cheese or pot roast around the noisy Carter dining table—the house would gradually wind down. Jessica would vanish behind her closed bedroom door with her cassette player, little Cassie would curl up in her twin bed across the hall with her stuffed rabbit, and Aunt Karen would help seven-year-old Alex get washed up and changed into his warm, long-sleeved pajamas so he would be ready whenever Emily or James pulled into the driveway off shift.
+
+Except by eight-thirty, the long school day and the gentle warmth of his aunt's house always caught up with him.
+
+Sitting propped against the pillows on Megan's full-sized bed while ten-year-old Megan read aloud to him from a library hardcover under the amber glow of her bedside nightlight, Alex would fight to keep his eyes open. Every page turn sounded softer than the last. Within ten minutes, his small fingers would relax on the edge of her patchwork quilt, his head would tip sideways against Megan's heather-lavender sweatshirt sleeve, and his breathing would slow into a deep, even rhythm.
+
+Megan never nudged him awake or called down the stairs that he had fallen asleep. Instead, she would carefully dog-ear her page, set the heavy book at the foot of the quilt, park his small spoked wheelchair neatly within reach beside the nightstand, and pull the warm patchwork quilt up over both of their shoulders before clicking off the reading lamp.
+
+At a quarter to eleven, the quiet crunch of tires on the driveway and the soft click of the front latch signaled Emily's arrival straight from her evening shift, her winter coat draped tiredly over one arm. James's pickup was still fifteen minutes behind her on the boulevard.
+
+"How was he tonight?" Emily whispered in the foyer, already unbuckling her purse to carry her sleeping son out into the chilly November night.
+
+Aunt Karen smiled, touching two fingers to her lips, and led her sister quietly up the carpeted stairs. Slowly, carefully, Karen eased Megan's bedroom door open just three inches, letting a narrow ribbon of golden hallway light fall across the foot of the bed.
+
+Inside, seven-year-old Alex was completely out cold—his cheek resting against the pillow an inch from Megan's shoulder, every trace of daytime sensory tension melted from his small face. Even in sleep, Megan had one protective arm resting across the quilt beside him like a sentry who refused to leave her post.
+
+Emily stopped on the threshold, her throat tightening with a sudden, aching wave of gratitude. Technically, she could have lifted Alex into his coat, carried him down to the cold car seat, driven ten minutes through the dark, and transferred him all over again into his own bed at midnight.
+
+Aunt Karen leaned close and murmured what they both already knew. "Leave him be, Em. Look at him. It's late, you're exhausted, and he hasn't slept that deeply all week. Let him stay right where he is—we'll feed him pancakes before the morning bus."
+
+Emily lingered in the doorway for one long, tender breath, watching her son sleep in the absolute safety of his aunt's house beside the cousin he trusted above everyone else. Smiling softly, she nodded, let Karen click the latch quietly shut, and drove home knowing her little boy was anchored in the safest harbor on earth.
+
+When morning sunlight slanted through Megan's blinds seven hours later, Alex woke slowly, warm from head to toe, to the smell of Aunt Karen's griddle downstairs and the quiet sound of Megan turning pages beside him.
+
+"Morning, sleepyhead," Megan whispered, grinning down at him as he blinked awake. "Your mom came by super late, so Mom told her you were crashing with me. Ready for blueberry pancakes?"
+
+Alex didn't need words to answer. He just smiled—a wide, unguarded, wholly rested smile—and leaned his forehead happily against his cousin's arm. Going home could always wait until morning when his most favorite woman in the whole wide world was letting him sleep soundly right beside her.
+
+### Part 3: The Grand Prix
+
+**Date:** 1996-05-04 at 10:00 America/New_York
+
 #### The Grand Prix
 
-In the spring of 1996, the annual Community Grand Prix was the biggest event of the season for the kids in Virginia Beach. It was a classic soap box derby-style race down the steep, grassy slope of the city's most famous landmark: The Twin Barrows. For ten-year-old Alex Miller, it was the ultimate design challenge.
+In the spring of 1996, the annual Community Grand Prix was the biggest event of the season for the kids in Virginia Beach. It was a classic soap box derby-style race down the steep, grassy slope of the city's most famous landmark: The Twin Barrows. For eleven-year-old Alex Miller, it was the ultimate design challenge.
 
 The project began not in the garage, but in the quiet, focused sanctuary of Alex's bedroom. He spent weeks on his Quantum OS computer, working in a simple 2D CAD program called "Quantum Draft." He wasn't designing a small, pine-wood block. He was engineering a full-sized, two-seater gravity racer, complete with a unique, hand-operated steering and braking system he could control from the passenger seat.
 
 When he was finally satisfied, he printed out a detailed, multi-page blueprint and called his team to the garage.
 
-James Miller, a loving and practical father, knew his role. He was not the designer; he was the fabricator. Megan Carter, now a savvy and responsible thirteen-year-old, was the project manager and designated co-pilot.
+James Miller, a loving and practical father whose steady daytime fabrication schedule now left his weekends wide open for his son's inventions, knew his role. He was not the designer; he was the fabricator. Megan Carter, now a savvy and responsible fourteen-year-old, was the project manager and designated co-pilot.
 
 "Okay, chief," James said, a proud, happy grin on his face as he studied the incredibly detailed blueprints his son had created. "Where do we start?"
 
@@ -4408,24 +4446,536 @@ Alex's own fear was a roaring in his ears. His fingers flew across his AAC keypa
 
 "It will be hard," Emily acknowledged, her eyes full of empathy. "Incredibly hard. But you two... you are stronger than any distance."
 
-Across the coffee table, Chloé's fingers brushed the edge of her canvas backpack, where a folded set of Tidewater university brochures sat tucked beside her French binder, unspoken. Alex looked from Chloé's wide hazel eyes down to his glowing keypad, feeling the entire shape of their next four years balanced on a knife-edge between two coasts and one home.
+Across the coffee table, Chloé's jaw set with sudden, protective resolve as her fingers rested beside her canvas backpack, where both CCHR registration forms and Virginia Dominion University commuter brochures sat tucked beside her French binder. Looking at her best friend's stricken face, Chloé knew him better than anyone outside his own family—and Alex looked from her fierce hazel eyes down to his glowing keypad, feeling the entire shape of their next four years balanced on a knife-edge.
 
 ***
 
-#### Story Crossroads — The 'What's Next?' Meeting: Keep the Team Together in Tidewater or Try Two Years Across a Continent? {#crossroads-senior-college-fork-2002}
+#### Story Crossroads — The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts? {#crossroads-senior-college-fork-2002}
 
-*All four parents have just laid out a practical two-step college plan that sends Chloé three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Inside Chloé's canvas backpack sits a folded set of brochures for Virginia Dominion University in Norfolk—twenty minutes down the interstate, where cousin Megan is already an upperclassman.*
+*All four parents have just laid out a two-step college plan sending Chloé three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chloé knows Alex better than anyone outside his family—she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Pitch the Tidewater Trio Plan: VDU & CCHR Side by Side**](#crossroads-path-virginia-dominion-trio) — Pull the Virginia Dominion University brochures from Chloé's backpack right now—enrolling Chloé in Applied Linguistics at VDU Monarch Commons alongside Megan while Alex dual-enrolls between CCHR and VDU, keeping the three musketeers unbroken on the East Coast until they drive west together.
-2. [**Accept the Two-Year Plan: Chloé to Seattle, Alex at CCHR**](#crossroads-path-two-coast-plan-mainline) — Promise daily video calls and every holiday break home while Chloé establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.
+1. [**Stubbornly Inseparable: Chloé Refuses to Leave & Enrolls Beside Alex at CCHR**](#crossroads-path-chloe-stays-at-cchr-together) — Refuse any campus separation flat-out—enrolling side by side at CCHR Virginia Beach ten minutes from Lisa Court, claiming the chair right beside Alex on Day One so Vera never gets a foothold, and waiting until both of them are ready for a four-year university together.
+2. [**Both Enroll Directly at VDU: Lisa Court Commuters & Alex's OEA Car Exemption**](#crossroads-path-both-enroll-at-vdu-together) — Apply together as freshmen to Virginia Dominion University under the local Tidewater commuter exemption—with Megan canceling her dorm contract to move into Lisa Court's spare bedroom, OEA issuing Alex a disability freshman car exemption, and Megan and Chloé taking turns driving.
+3. [**Tidewater Split-Campus Trio: Chloé at VDU (Megan Driving) & Alex at CCHR**](#crossroads-path-virginia-dominion-trio) — Keep Chloé on Lisa Court under VDU's local commuter exemption while Alex starts at CCHR—with Megan canceling on-campus housing before the deadline to move into the Lisa Court spare bedroom and drive freshman Chloé to VDU.
+4. [**Accept the Two-Year Plan: Chloé to NPU in Seattle, Alex at CCHR**](#crossroads-path-two-coast-plan-mainline) — Promise daily video calls and every holiday break home while Chloé establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.
 
 ***
 
-# Story Path: Pitch the Tidewater Trio Plan: VDU & CCHR Side by Side {#crossroads-path-virginia-dominion-trio}
+# Story Path: Stubbornly Inseparable: Chloé Refuses to Leave & Enrolls Beside Alex at CCHR {#crossroads-path-chloe-stays-at-cchr-together}
 
-*Pull the Virginia Dominion University brochures from Chloé's backpack right now—enrolling Chloé in Applied Linguistics at VDU Monarch Commons alongside Megan while Alex dual-enrolls between CCHR and VDU, keeping the three musketeers unbroken on the East Coast until they drive west together.*
+*Refuse any campus separation flat-out—enrolling side by side at CCHR Virginia Beach ten minutes from Lisa Court, claiming the chair right beside Alex on Day One so Vera never gets a foothold, and waiting until both of them are ready for a four-year university together.*
+
+*[← Return to the Story Crossroads](#crossroads-senior-college-fork-2002)*
+
+# Seniors Rule the School
+
+## Not One Mile Apart & Our Virginia Pact
+
+### Refusing the Separation & Sticking Together No Matter What
+
+**Date:** 2002-10-27 at 19:15 America/New_York
+
+#### Not One Mile Apart
+
+The synthesized echo of Alex's question hung in the quiet of the Millers' living room, raw enough to make the lamplight feel suddenly cold.
+
+Emily Miller opened her mouth to offer gentle comfort about how fast freshman semesters flew by once classes started. Across the coffee table, Thomas Mason reached for his legal pad to sketch out Thanksgiving airfare budgets.
+
+Chloé didn't look at the legal pad. She was looking exclusively at Alex.
+
+Outside of James, Emily, and Megan, nobody on the face of the earth knew how to read Alex Miller's silences the way Chloé Mason did. To anyone else, he was simply sitting very still in his spoked manual wheelchair. To Chloé, every alarm bell was ringing at once: the chalky pallor draining the warmth from his cheeks, the white-knuckled lock of his left hand on the padded armrest, the shallow hitch in his breathing that always preceded a full sensory shutdown when the world grew too loud and frightening to bear.
+
+Four years of shared Northwood High hallways, shared locker combinations, whispered Québécois jokes in third-period French, and quiet evenings side by side on this exact sofa flashed behind her eyes. Two years apart across three thousand miles wouldn't toughen them up. It would tear the heart clean out of the boy sitting beside her—and out of her own chest right along with him.
+
+With all the quiet, immovable Québécois stubbornness she had inherited from three generations of Stanstead women, Chloé reached over, covered Alex's clenched hand firmly with both of hers, and looked straight up at their four parents.
+
+"We don't do that," Chloé said clearly. "Because I'm not going."
+
+A startled hush fell over the armchairs.
+
+"Chloé, *ma belle*," Sophie Mason breathed, leaning forward with wide, concerned eyes, "<lang="fr-CA" trans="what are you saying? Your application to North Pacific University—you worked since ninth grade for those grades!">qu'est-ce que tu dis là? Ta demande à North Pacific University—tu travailles depuis la neuvième année pour ces notes-là!</lang>"
+
+"<lang="fr-CA" trans="I worked for those grades so we would have choices, Maman—not so a university admissions office could split us onto opposite sides of the continent,">J'ai travaillé pour ces notes-là pour qu'on ait des choix, Maman—pas pour qu'un bureau d'admission nous sépare d'un bout à l'autre du continent,</lang>" Chloé answered steadily, before switching back to clear, unshakeable English so James and Emily heard every word. "Seattle isn't going anywhere, Maman. Mount Rainier isn't going to melt if we don't show up at eighteen. The two of us stick together no matter what."
+
+Beside her, Alex's head snapped around so fast his glasses slid fractionally down the bridge of his nose, his dark eyes wide with stunned disbelief.
+
+Thomas held up both palms gently, his practical fatherly instincts kicking in. "Sweetheart, we love how fiercely you care about Alex—all four of us do. Nobody wants to separate you two for fun. We just don't want you sacrificing your education out of fear—"
+
+"I'm not sacrificing anything, Papa," Chloé said, her voice calm, bright, and completely immovable. "Mr. Miller just said it five minutes ago: the Community College of Hampton Roads is ten minutes down the road from Lisa Court. It has accredited honors transfer tracks in humanities, languages, calculus, and sciences. There's no freshman dorm requirement forcing me off Lisa Court, no freshman car ban keeping my Horizon Avalon out of the parking lot, and zero tuition debt eating up our savings. Alex and I drive over together every morning, take our general-education core side by side in the exact same classrooms, come home to our own beds every night, and wait until *both* of us—if and when Alex feels completely ready—decide where we want to transfer for junior and senior year. Together."
+
+Silence stretched across the living room rug for four full seconds.
+
+Slowly, the terrible chalk-white tension melted out of Alex's jaw. His shoulders dropped two inches back against his upholstery. Lifting his right hand from beneath Chloé's warm fingers, he tapped the keys of his Quantum Communicator XT, his gaze never leaving her face.
+
+<aac><lang="fr-CA" trans="Chloé. Are you sure? I never want to hold you back.">Chloé. Es-tu certaine? Je ne veux jamais te retenir.</lang></aac>
+
+"Hold me back?" Chloé let out a soft, fierce laugh that glistened at the corners of her hazel eyes. "Alex Miller, you're the smartest study partner in Virginia Beach. Half the reason my GPA is what it is comes from you quizzing me across your bedroom desk for four years! Walking onto a campus three thousand miles away without my best friend wouldn't be flying—it would be missing half my wings."
+
+Emily Miller pressed a folded tissue to her mouth, tears spilling openly down her cheeks as James reached over and squeezed his wife's hand. Across from them, Sophie looked at Thomas—seeing the unmistakable, rock-solid set of their daughter's chin—and let out a long, tender breath that turned into a proud smile.
+
+"Wait until Megan hears this," James murmured, shaking his head in quiet awe.
+
+"Let's tell her right now," Chloé grinned, pulling her flip phone out of her cardigan pocket and dialing Megan's number at Virginia Dominion University on speakerphone.
+
+When twenty-year-old Megan Carter picked up in Norfolk and heard Chloé's verdict, the tiny speaker practically rattled against the coffee table with Megan's triumphant whoop.
+
+"Oh, thank God somebody in that living room has common sense!" Megan cheered. "No offense to the parental brain trust, Uncle James, Aunt Sophie, seriously—but splitting up Alex and Chloé right after high school would have been like trying to run half a motherboard in Virginia and the other half in Washington! You two are going to own CCHR, I'm twenty minutes away in Norfolk whenever we want Friday pizza, and nobody cries at an airport gate in August!"
+
+Looking from his parents' misty, relieved smiles to Chloé's hand laced securely back into his own, Alex tapped two quiet words onto his screen that summed up his entire universe.
+
+<aac>Team intact.</aac>
+
+Half an hour later, while the four parents migrated into the Millers' kitchen to brew decaf coffee and slice Emily's pound cake, Alex and Chloé lingered alone for a quiet moment beside the bay window overlooking Lisa Court's streetlight-dappled cul-de-sac. Outside, autumn oak leaves drifted lazily across the twin driveways that had connected their lives since childhood.
+
+Alex unlocked one brake, angled his spoked chair slightly toward her on the sofa, and typed softly so only the two of them could hear.
+
+<aac>You could have gone anywhere in the country, Chloé. Every guidance counselor at Northwood knows it.</aac>
+
+Chloé bumped her knee gently against his footrest, her expression fierce and tender all at once. "Guidance counselors grade transcripts, Alex—they don't live inside my life. Do you remember ninth grade outside Mrs. DeMarco's cafeteria line when we promised nobody got left behind in the hallway? That didn't come with an expiration date at graduation." She tapped the top of his communicator screen lightly with one fingertip. "<lang="fr-CA" trans="Two years at CCHR, straight A's side by side, and zero nights wondering how the other one is doing. Deal?">Deux ans à CCHR, des A partout côte à côte, et zéro nuit à se demander comment va l'autre. Marché conclu?</lang>"
+
+Alex's shoulders settled completely, the last cold knot in his stomach vanishing into warm lamplight. <aac><lang="fr-CA" trans="Deal.">Marché conclu.</lang></aac>
+
+***
+
+#### Caps in the Air & Sun on Lake Memphremagog
+
+Instead of spending the summer of 2003 counting down dreaded days on a wall calendar like a ticking clock, June, July, and August unfolded as the brightest, freest summer of their eighteen-year-old lives.
+
+On a sun-drenched Saturday morning in June inside Virginia Beach's packed municipal arena, Chloé Mason and Alex Miller crossed the Northwood High School commencement stage back-to-back in alphabetical harmony—Mason followed seconds later by Miller—rolling down the accessible side ramp into a joyful ambush of camera flashes from James, Emily, Thomas, Sophie, and Megan before tossing their navy mortarboards skyward outside in the sunshine.
+
+Their dual CCHR Virginia Beach Fall 2003 schedules were already printed and pinned to the corkboard above Alex's desk: identical Monday-Wednesday-Friday morning blocks, identical Tuesday-Thursday afternoon labs, and a commuter parking sticker already pressed neatly onto the windshield of Chloé's faithful Horizon Avalon.
+
+With zero cross-country dorm move eating up July, the two families pooled their summer vacation week for a celebratory northern road caravan up Interstate 91 across the Vermont border into Stanstead, Québec—bringing twenty-one-year-old Megan along for her very first taste of Chloé's ancestral homeland.
+
+Late one golden July afternoon on the wide wrap-around porch of the Leclerc family house overlooking the sparkling blue waters of Lake Memphremagog, Mémère Madeleine set down a platter of warm maple butter tarts beside three tall glasses of cold milk and lemonade while Uncle David, Aunt Geneviève, Mathieu, and Isabelle argued cheerfully over horseshoes on the lawn below.
+
+Mémère Madeleine rested one gnarled, affectionate hand on Chloé's shoulder and the other over Alex's wrist beside his portable Quantum Note. "<lang="fr-CA" trans="When Sophie told me on the telephone in October that you refused to go off alone to the other ocean, my girl,">Quand Sophie m'a dit au téléphone en octobre que tu avais refusé de partir toute seule vers l'autre océan, ma fille,</lang>" her grandmother said warmly, eyes twinkling behind her spectacles, "<lang="fr-CA" trans="I told her right away: that one knows what real wealth is. Diplomas you can earn anywhere. A partner of the heart, you guard with both hands.">je lui ai dit tout de suite: celle-là sait ce que c'est, la vraie richesse. Des diplômes, ça se gagne partout. Un partenaire de cœur, ça se garde à deux mains.</lang>"
+
+Beside the porch railing, Megan stretched her sneakers out in the cool Canadian breeze and raised her glass toward the lake. "Here's to August twenty-fifth at CCHR," Megan grinned. "Zero goodbyes, zero jet lag, and woe to any professor who tries grading you two on a curve."
+
+Alex looked across the sunlit porch table at Chloé—her hair gilded by the late Québec sun, zero shadow of parting anywhere in her eyes—and typed with a full, peaceful heart.
+
+<aac><lang="fr-CA" trans="Wherever we go next, we go together.">Peu importe où nous irons ensuite, nous irons ensemble.</lang></aac>
+
+Chloé clinked her glass softly against his and smiled, ready for freshman autumn ten minutes from home.
+
+# Side by Side at CCHR
+
+## That Seat Is Taken, Kempsville Lunches & Our Courthouse Pact
+
+### That Seat Is Taken, Sarah's Study Table & Our Practical Covenant
+
+**Date:** 2003-08-25 at 09:50 America/New_York
+
+![Inside a sunlit CCHR Virginia Beach classroom on the first morning of Fall 2003, eighteen-year-old Alex Miller sits in his spoked manual wheelchair with his Quantum Communicator XT angled toward his eyes while Chloé Mason sits proudly right beside him holding his hand over their matching schedules as an older classmate pauses in the aisle realizing the seat is taken.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg)
+
+#### That Seat Is Taken
+
+Ten minutes before ten o'clock on the first Monday morning of the Fall 2003 semester, morning sunshine slanted through the tall blinds of Room 118 at the Community College of Hampton Roads, glinting off the polished oak top of the accessible front-row seminar table.
+
+Getting onto campus had been effortless. At nine-fifteen, Chloé had backed her Horizon Avalon out of the Mason driveway on Lisa Court with Alex riding shotgun and his ultralight spoked manual wheelchair tucked neatly in the trunk; by nine-twenty-six, they were parked in CCHR's wide-open student commuter lot fifty yards from the automatic doors, rolling side by side down the flat hallway without a single breathless rush.
+
+Now Alex sat docked cleanly at the left end of the front table with his Quantum Communicator XT angled toward his eyes, while Chloé sat proudly in the chair right beside his right wheel, her spiral notebook lined up next to his and her left hand resting naturally over his knuckles atop their matching printed course schedules.
+
+"<lang="fr-CA" trans="Three classes down, one orientation seminar to go, Monsieur Miller,">Trois cours à venir, un séminaire d'orientation pour commencer, Monsieur Miller,</lang>" Chloé murmured happily, tapping their identical section codes with her pen tip. "<lang="fr-CA" trans="Easiest first day since seventh grade.">La rentrée la plus facile depuis la septième année.</lang>"
+
+Alex grinned, about to type a teasing reply about Calculus I at eleven, when crisp heels clicked down the center aisle and paused right beside their table.
+
+Looking up, they saw an attractive woman of about twenty-three in a fitted burgundy cardigan carrying a leather tote bag. She had been scanning the room since walking through the doorway, her gaze zeroing straight in on the quiet eighteen-year-old in the wheelchair—wearing a practiced, honey-warm smile clearly primed to ask *Is this seat taken?*
+
+Halfway through opening her mouth, her eyes dropped from Alex's face to the petite brunette already seated flush beside him—and specifically to their intertwined hands resting squarely over twin copies of the exact same fifteen-credit schedule.
+
+For half a heartbeat, the older student's smile flickered at the edges.
+
+"Good morning!" Chloé greeted her brightly, polite as sunshine yet radiating an unmistakable, thousand-watt solidarity that left zero ambiguity in the air. "Sorry, this seat's taken—there's an open table right across the aisle, though!"
+
+"Oh. Right. Sure," the woman—whose name Dr. Albright read off the attendance roster five minutes later as Vera Kowalski—muttered, smoothing her expression quickly as she pivoted to the far side of the room.
+
+Alex squeezed Chloé's fingers lightly and typed a silent chuckle onto his screen just for her eyes: <aac>Fastest shield in Virginia Beach.</aac>
+
+Even so, Vera Kowalski tried her luck exactly once more.
+
+On the second Friday of September, right after Dr. Albright dismissed Student Development five minutes early, Chloé ducked inside the CCHR library foyer for ninety seconds to slide a reserve linguistics reader through the return slot while Alex waited in the warm sunshine beside the brick courtyard planter.
+
+Before the glass doors had even hissed shut behind Chloé, Vera stepped briskly out of the walkway crowd directly in front of Alex's front casters.
+
+"Finally caught you without your shadow for two seconds, Alex," Vera said with a conspiratorial wink, stepping around to curl uninvited fingers over his left push-handle while waving dismissively over his Quantum Communicator XT as he raised his hands to type. "Don't bother typing on that little machine—let me walk you over to the student union for coffee so you can actually meet new people instead of clinging to—"
+
+"Excuse me," Chloé's voice rang out crisp as January ice as the automatic library doors slid open.
+
+Stepping straight down the ramp onto the courtyard bricks came Chloé, flanked on her left by VDU senior Megan Carter—who had driven down Interstate 264 on her Friday afternoon break to take them both to lunch—and on her right by Megan's childhood best friend Sarah Jenkins, who shared Tuesday-Thursday Introductory Psychology with Alex and Chloé.
+
+Vera jerked her hand off Alex's push-handle as Megan fixed her with the exact razor-sharp stare that had scattered playground bullies for thirteen years, while Sarah folded her arms calmly beside Chloé.
+
+Alex didn't need anyone else to speak for him. Clicking both manual wheel locks shut, he typed deliberately and hit speak at full courtyard volume.
+
+<aac>Chloé is not my shadow, Vera—she is my partner,</aac> his Quantum Communicator XT stated clearly. <aac>Never grab my wheelchair again, and never talk over my communicator while I am speaking. Please stay away from our table.</aac>
+
+Flushing crimson under the combined gaze of all four of them plus passing students, Vera turned on her heel and hurried toward the parking lot. Five minutes later, after Alex and Chloé calmly logged the boundary incident with Dr. Albright to establish a clean faculty paper trail, Vera quietly transferred out of their Friday section—vanishing completely from their freshman autumn.
+
+***
+
+#### Kempsville Lunches, Le Réveillon & Our Practical Covenant
+
+From that sunny Friday onward, Fall 2003 at CCHR Virginia Beach unfolded like a masterclass in what college could be when Alex's circle stood whole.
+
+Every Tuesday and Thursday at noon, Alex, Chloé, and Sarah Jenkins claimed the wide corner booth inside the Kempsville Building campus café, trading psychology flash cards over turkey wraps and frosty cartons of chocolate milk while stumped freshmen already began tracking Alex down between classes whenever a term-paper disk refused to mount.
+
+"Okay, honest confession," Sarah laughed one rainy October Tuesday, setting her tray down across from the two of them and peeling the straw wrapper off her iced tea. "When I saw both of your names on the Introductory Psychology roster in August, I texted Megan in class just to celebrate. Half the couples from Northwood High broke up before Labor Day trying to do long-distance dorm drama, and meanwhile you two have color-coded lab binders and matching travel mugs."
+
+"Hey, the travel mugs were Aunt Emily's idea," Chloé grinned, passing Alex a napkin before taking a bite of her apple slices, "though I take full credit for making sure neither of us ever signed up for an eight o'clock Friday lecture."
+
+<aac>Smartest scheduling rule in higher education,</aac> Alex chimed in cheerfully from his Quantum Communicator XT. <aac>Even Mrs. DeMarco would approve.</aac>
+
+Sarah snorted with laughter at the mention of Northwood High's legendary multilingual cafeteria guardian. "If Mrs. DeMarco ran CCHR registration, nobody would dare show up late to lab for four years straight."
+
+On Friday evenings, Megan drove down from Norfolk with hot pizza or hosted the two of them up at VDU's Monarch Commons courtyard so they could laugh over terrible sci-fi movies and cheer on the Boston Brawlers.
+
+When Christmas Eve arrived on December 24, 2003, the Mason house on Lisa Court glowed from curb to rafters with Québécois holiday magic as Mémère Madeleine, Uncle David, Aunt Geneviève, Mathieu, and Isabelle flew south from Québec. Over steaming wedges of Mémère's spiced *tourtière*, Emily's green bean casserole, and décimated plates of sugar pie, the living room roared with bilingual friendly fire as the Montréal Voyageurs battled Alex and Megan's beloved Brawlers on television—culminating at midnight with silver-framed candid photos of Alex and Chloé laughing side by side at CCHR.
+
+Ten days later, on a clear, frosty Sunday afternoon in the first week of January 2004, James, Emily, Thomas, and Sophie gathered the three young adults around the Millers' dining table with a folder of adult health-coverage and hospital proxy documents.
+
+"You two just finished your first college semester with straight A's side by side," James said warmly, looking from his son to Chloé. "Right now my plan covers Alex while he's a full-time student, and of course all four of us live right here on Lisa Court. Still, as adults—both here in Virginia and whenever the three of you eventually spread your wings—hospital emergency rooms and corporate insurance carriers only recognize legal spouses automatically. We wanted to ask how you two would feel about signing a practical civil marriage license while the whole family is together."
+
+Without a single traumatic shadow anywhere near the table, Chloé looked across at Alex, her hazel eyes shining with the exact same steady certainty she had shown in October 2002.
+
+"<lang="fr-CA" trans="We already chose 'stick together no matter what,' mon cher,">On a déjà choisi 'rester ensemble coûte que coûte,' mon cher,</lang>" Chloé smiled softly, lacing her fingers through his. "Making it official at the courthouse just means the law finally catches up with us."
+
+Alex grinned, turning slightly in his spoked chair toward Megan. <aac>Best Woman duties are yours, Meg. And tell Sarah she gets a front-row seat.</aac>
+
+Megan beamed through sudden happy tears and bumped his shoulder. "Count on it, cuz."
+
+At nine-thirty the next morning, Monday, January 5, 2004, inside a sunlit room at the Virginia Beach Circuit Courthouse with Megan presenting two slender gold rings and Sarah Jenkins cheering right beside the Millers, Masons, and Leclercs, Alex and Chloé stepped into Spring 2004 as Mr. and Mrs. Miller—unbroken from day one.
+
+Over a boisterous bilingual celebratory lunch at a family restaurant down Laskin Road an hour later, Uncle David Leclerc clinked his spoon against his water glass and enveloped Alex's shoulders in a booming, careful bear hug. "<lang="fr-CA" trans="Welcome to the family officially, my boy—though between us, you've been one of ours since middle school!">Bienvenue officiellement dans la famille, mon garçon—même si entre nous, tu fais partie de la gang depuis l'école secondaire!</lang>" Watching Chloé twist her slender new gold band thoughtfully around her left ring finger with a quiet, radiant smile, Alex knew no title he ever earned would matter more.
+
+# Buckner Boulevard & Fighting for Standing Tall
+
+## Paper Armor, Buckner Boulevard & The Silver Wayfarer
+
+### Crushed on Paper, Buckner Boulevard & Rolling Up the Ramp
+
+**Date:** 2004-06-12 at 14:00 America/New_York
+
+#### Paper Armor & Three Desks on Buckner Boulevard
+
+"Okay, nobody breathe on it—tell me if Lake Memphremagog is dead level!" Megan Carter called out from two steps up on the kitchen stepstool, holding the framed Québec landscape painting against the freshly painted living-room wall of their ground-floor Buckner Boulevard apartment.
+
+Docked side by side near the hallway arch, nineteen-year-old Alex Miller tilted his head critically beside Chloé, then tapped two crisp words onto his Quantum Communicator XT.
+
+<aac>Half-inch right on the left corner. Perfect.</aac>
+
+Megan tapped the picture hook home, hopped lightly down onto the rug, and dusted off her palms with a triumphant grin. "Ladies and gentleman, our first independent headquarters is officially open for business."
+
+Looking around the bright, step-free two-bedroom apartment directly across Buckner Boulevard from the CCHR Virginia Beach campus, Chloé slipped an arm happily around Alex's shoulders. Every square foot reflected two full semesters of unhurried, rock-solid momentum. After sweeping the Spring 2004 Dean's List together—with Chloé staffing the CCHR library circulation counter while Alex ran diagnostics twenty paces away inside the glass-walled computer lab and Sarah Jenkins joined them twice a week for sunny café lunches—all four parents plus Alex and Chloé had cheered Megan across the stage *Magna Cum Laude* at Virginia Dominion University in May. Five days after Megan started her new full-time corporate technical-writing position, all three musketeers had signed their joint Buckner Boulevard lease and arranged three matching oak desks into a U-shaped collaboration hub in the spare room.
+
+What struck both Chloé and Megan most deeply that spring was how effortlessly Alex owned every room he entered when he didn't have to burn half his energy guarding his back. Inside the glass-walled CCHR computer lab on Tuesday and Thursday afternoons, word had spread across three academic departments that the quiet nineteen-year-old in the spoked manual chair could resurrect dead flash drives that made everyone else weep. Only a week before finals, when a frantic graphic-design sophomore brought him a corrupted midterm portfolio ten minutes before submission, Alex had calmly opened a hex utility, rebuilt the broken file header line by line while pop-up browser clutter flashed harmlessly across the corner of the lab monitor without stirring a single bad memory in his chest, and handed back every recovered image with four minutes to spare. Watching through the interior glass from the circulation counter, Chloé had caught his eye and beamed with pure, unshadowed pride.
+
+Even evenings at home carried that same easy, unshakeable joy. On their very first Sunday night on Buckner Boulevard, after unpacking their signature blue, green, and yellow ceramic mugs onto the counter, Chloé carried three tall frosty glasses of cold milk and a giant bowl of buttered popcorn into the living room while Megan groaned theatrical protests over Alex cueing up *Galaxy Marauders 3* with English closed captions enabled on Megan's MagnaByte laptop.
+
+"Two semesters of honors calculus between you two," Megan teased, settling comfortably against Alex's right shoulder while Chloé curled up against his left, "and we're still christening our new living room with rubber space lizards."
+
+<aac>Tradition is load-bearing, Meg,</aac> Alex typed dryly, earning a dual burst of laughter that made the freshly painted walls feel instantly like home.
+
+Not even Vera Kowalski's bizarre, desperate springtime stunt had managed to rattle their stride for more than twenty minutes.
+
+Back on a breezy April afternoon—nearly seven months after Vera had dropped out of their Friday seminar without ever once spending five minutes alone with Alex—a certified envelope from Portsmouth had landed in the Lisa Court mail slot. Co-signed by Vera and her mother Robyn Kowalski, the letter absurdly alleged that Alex was the father of Vera's unborn child and threatened campus embarrassment unless the Millers agreed to quiet financial payments.
+
+Sitting around the Lisa Court kitchen table that evening, Chloé hadn't even needed to raise her voice; she had simply burst out laughing at the calendar math while James Miller picked up the phone to his downtown Norfolk family-law attorney.
+
+Within seventy-two hours, their Norfolk counsel buried the extortion attempt under an avalanche of cold, irrefutable paper: certified medical documentation from Alex's urology specialist confirming congenital azoospermia—complete biological infertility—paired with sworn September 2003 eyewitness statements from Chloé, Megan, and Sarah Jenkins plus Dr. Albright's faculty log proving Vera had never once been off campus with Alex in her life. Served with a formal demand for court-supervised DNA testing and a blistering Cease and Desist notice promising immediate criminal fraud prosecution should either woman ever contact the Millers or Masons again, Vera's Portsmouth lawyer withdrew immediately, sealing Portsmouth out of their lives forever.
+
+Now, as James, Emily, Thomas, and Sophie arrived through the open Buckner Boulevard patio slider carrying iced tea and bakery boxes, the real campaign of Summer 2004 spread across their new dining table: durable-medical-equipment forms for Pinnacle Health Assurance.
+
+Alex's five-year-old Quantum Communicator XT—grateful though he was for the fresh replacement battery James had ordered—still crawled along on an obsolete USB 1.1 port with no DVD drive, while four semesters of propelling his spoked manual chair across sprawling campus walkways were wearing steadily on his shoulders.
+
+"Let Pinnacle rubber-stamp their standard round-one denial in ninety days if they want to," Megan said briskly, opening her new work laptop beside Chloé's color-coded daily equipment log. "Between Aunt Em's care records, Uncle James's policy citations, Chloé's classroom access notes, and my technical-writing keyboard, we're not stopping until Alex rolls out of here in a standing Quantum Glide with a brand-new Quantum Communicator Pro V."
+
+<aac>Pinnacle doesn't stand a chance,</aac> Alex voiced warmly, raising his blue ceramic mug against Chloé's green mug and Megan's yellow one in unified salute.
+
+For three solid hours around the sunlit dining table, the seven of them worked like a seasoned engineering firm—James translating cryptic durable-medical-equipment billing codes, Emily noting shoulder-strain prevention benchmarks from Alex's childhood physical therapists, Thomas organizing duplicate exhibit tabs, Sophie refilling everyone's iced tea, Chloé documenting classroom power-outlet bottlenecks sentence by sentence, and Megan shaping every paragraph into clinical, undeniable regulatory prose. When James sealed the thick certified-mail packet at five o'clock, nobody in the room looked tired; they looked unstoppable.
+
+***
+
+#### Rolling Up the Curbside Ramp
+
+Autumn painted the Tidewater oaks amber and crimson by the crisp Saturday morning in late October 2004 when Mark, lead conversion specialist at Accessible Mobility Solutions in Chesapeake, rolled open the wide shop bay door to reveal a gleaming metallic-silver Holt Wayfarer minivan parked along the sunlit right-hand shop curb.
+
+Gathered on the concrete apron—James, Emily, Thomas, Sophie, Megan beside her own sedan, and Chloé clutching the trade-in paperwork for her trusty old Horizon Avalon—the entire family watched hush-voiced as Mark pressed the remote button on the heavy keyfob.
+
+A quiet hydraulic motor purred. Smoothly, automatically, the right-side curbside sliding passenger door glided rearward, the rear suspension knelt gently toward the concrete, and a wide, non-slip aluminum fold-out ramp extended cleanly down to the pavement.
+
+"Lowered cabin floor front to back, power four-point floor securement right in the co-pilot bay or mid-cabin," Mark smiled, gesturing toward the open doorway. "Whenever you're ready, Mr. Miller—take her aboard."
+
+Alex felt his throat tighten with sudden, fierce emotion. Every single road trip since toddlerhood had required Chloé, Megan, or his father to lift his body across a passenger threshold and break his spoked wheels apart to stuff his frame into a trunk. Looking from Chloé's shining hazel eyes to Megan's two-thumbs-up grin, Alex set both hands to his push-rims and rolled smoothly forward.
+
+Up the curbside ramp he glided—steady, unhurried, and one hundred percent under his own power—turning cleanly inside the spacious interior until the automatic floor tie-downs clicked home beneath his frame with an unmistakable metallic lock.
+
+Sitting upright in his own chair at full window height right beside the driver's seat, Alex looked out across the hood as Chloé climbed behind the steering wheel with happy tears sparkling on her lashes and Megan slid into the middle captain's chair behind them.
+
+"How's the view from the co-pilot seat, *mon cœur*?" Chloé whispered, resting her fingers briefly over his on the center console before turning the ignition key. "<lang="fr-CA" trans="Two years ago on Lisa Court we promised we'd never let a mile come between us—and now even the highway has to make room for both of us.">Il y a deux ans sur Lisa Court on s'est promis de ne jamais laisser un mille nous séparer—et maintenant même l'autoroute doit nous faire de la place à tous les deux.</lang>"
+
+<aac>Like freedom,</aac> Alex's communicator answered clearly over the smooth hum of the engine. <aac>Keep fighting Pinnacle—next October, I am standing tall too.</aac>
+
+From the middle captain's seat behind them, Megan leaned forward between their headrests with a fierce, affectionate grin, tapping both of their shoulders at once. "First official road trip rule for the Wayfarer: road-trip snacks stay stocked in the center console, Boston Brawlers AM radio gets priority during hockey season, and the day we finish our CCHR transfer credits, this exact van is leading our convoy all the way across Snoqualmie Pass into Washington."
+
+Pulling smoothly out onto the sunlit Chesapeake highway with their parents following behind, the three of them rode home toward Buckner Boulevard in unbroken partnership—ready for every appeal brief still ahead and the triumphant dawn of Delivery Day.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e010-c001-p001) • [← Return to the Story Crossroads](#crossroads-senior-college-fork-2002)*
+
+# Story Path: Both Enroll Directly at VDU: Lisa Court Commuters & Alex's OEA Car Exemption {#crossroads-path-both-enroll-at-vdu-together}
+
+*Apply together as freshmen to Virginia Dominion University under the local Tidewater commuter exemption—with Megan canceling her dorm contract to move into Lisa Court's spare bedroom, OEA issuing Alex a disability freshman car exemption, and Megan and Chloé taking turns driving.*
+
+*[← Return to the Story Crossroads](#crossroads-senior-college-fork-2002)*
+
+# Seniors Rule the School
+
+## Three Admirals on Lisa Court & Carefree Puget Sound
+
+### Both Enrolling at VDU, The OEA Exemption & Carefree Puget Sound
+
+**Date:** 2002-10-27 at 19:15 America/New_York
+
+#### Three Admirals on Lisa Court & The OEA Exemption
+
+The synthesized ache of Alex's question lingered in the warm lamplight of the Millers' living room, making the three thousand miles between Virginia Beach and Seattle feel like an ocean neither seventeen-year-old knew how to cross alone.
+
+Across the coffee table, James and Emily exchanged a heavy, sympathetic glance, while Sophie reached gently toward her daughter's knee. "We know two years sounds long right now, *mes chéris*—"
+
+"Actually, Mrs. Miller, Maman," Chloé spoke up, sitting straight up on the sofa cushions beside Alex's spoked manual wheelchair as color rushed back into her cheeks, "what if nobody goes three thousand miles away next August—and nobody splits onto two separate local campuses either?"
+
+Alex's fingers lifted eagerly to his keypad, giving Chloé a quick nod that told everyone in the room the two of them had already spent late nights comparing course catalogs across his bedroom desk. Unzipping her Northwood High backpack, Chloé laid two thick, highlighter-tabbed admissions packets side by side on the coffee table, both stamped with the silver-and-navy Admiral crest of Virginia Dominion University in Norfolk.
+
+"Direct four-year freshman admission for *both* of us at VDU," Chloé announced clearly. "Bachelor of Arts in Applied Linguistics and Francophone Studies for me in Dominion Arts and Letters, and Bachelor of Science in Computer Science for Alex right across the quad in the College of Engineering and Computational Sciences—twenty minutes up Interstate 264."
+
+Thomas Mason leaned forward, picking up the top packet with sudden interest before a practical frown creased his forehead. "Hold on a second, kids. Alex certainly has the SAT math scores and coding portfolio to get straight into VDU Engineering, no question there. Still, I remember when Megan started at VDU three years ago—doesn't VDU mandate that all first-year freshmen live on campus in the Norfolk dorms?"
+
+<aac>Read page fourteen, Mr. Mason,</aac> Alex's Quantum Communicator XT chimed in with quiet, unmistakable pride. <aac>Local Tidewater Commuter Freshman Exemption. Any freshman living at home with their parents inside the Hampton Roads commuter radius is one hundred percent exempt from the dorm mandate. Both of us stay right here on Lisa Court. Zero nights apart.</aac>
+
+Emily blinked in delight, looking down at the highlighted paragraph—until James raised one thoughtful finger.
+
+"Okay, that solves housing," James said carefully, "except VDU has an ironclad freshman car ban, even for local Tidewater commuters. First-year students aren't permitted to buy a commuter parking pass or bring a vehicle onto campus at all. How are two freshmen supposed to get from Lisa Court up to Hampton Boulevard and back every day?"
+
+Chloé grinned, reached into her pocket for her flip phone, dialed Megan's number on speaker, and set the phone beside the catalog.
+
+"Evening, family council!" twenty-year-old Megan Carter's cheerful voice filled the living room on the second ring. "Did we reach the parking question yet?"
+
+"Right on cue, Meg," Emily laughed softly. "Don't tell me you rewrote university parking regulations too."
+
+"Even better, Aunt Em—we hit them from two angles at once," Megan said briskly from her junior suite in Norfolk. "Angle One: before VDU's spring on-campus housing cancellation deadline hits in March, I'm officially canceling my senior-year Dominion Village housing contract and—assuming Uncle James and Aunt Em haven't turned the spare bedroom into a sewing room—moving into Lisa Court for my senior year! All three Admirals under one umbrella, zero wasted dorm rent, and I already hold a full VDU senior commuter parking permit!"
+
+"That spare room has your name on it tonight, kiddo," James said warmly, grinning at Emily—before asking, "Wait. What happens on mornings when Megan has an internship or a late afternoon seminar and you two have eight o'clock labs?"
+
+Alex reached into the side pouch of his backpack and slid one final crisp letterhead sheet onto the center of the coffee table, bearing the header of Virginia Dominion University's Office of Educational Accessibility.
+
+<aac>Angle Two,</aac> Alex voiced triumphantly. <aac>Megan walked me through calling the Office of Educational Accessibility on Friday. Under ADA medical guidelines, OEA grants a formal Freshman Car Exemption to any student with a documented mobility disability. My vehicle registration gets an OEA accessible permit valid in every handicapped stall right beside Computational Sciences and Monarch Commons—specifically in case Megan isn't on campus for whatever reason. And Megan and Chloé take turns driving.</aac>
+
+For five stunned seconds, all four parents stared at the OEA confirmation letter, then at Chloé's beaming face, and finally at Alex sitting tall and radiant in his chair. Every logistical wall they had spent weeks worrying over had just been dismantled with surgical Tidewater precision.
+
+Sophie let out a delighted laugh in rapid Québécois French, clapping her hands softly together. "<lang="fr-CA" trans="Thomas, surrender your legal pad—these three could run a cabinet ministry!">Thomas, rends ton bloc-notes—ces trois-là pourraient diriger un ministère!</lang>"
+
+Thomas laughed aloud, tossing his pen lightly onto the pad in unconditional surrender. "Four debt-free years of Norfolk tuition, all three of you sleeping safe on Lisa Court, and Seattle waiting right where you left it once you hold two VDU diplomas in your hands? Motion carried unanimously."
+
+"And in July," Megan added gleefully over the speakerphone, "we celebrate Northwood graduation by flying out to Puget Sound for a long weekend anyway—just three tourists scouting the future with zero August goodbyes!"
+
+Across the sofa cushion, Chloé laced her fingers tightly through Alex's, her eyes bright with relief and triumph. Nobody was getting left behind.
+
+Before hanging up from Norfolk, Megan enthusiastically walked the four parents through the exact ground-level layout she had scouted all week along Hampton Boulevard. "Seriously, Aunt Em, wait until you see it in person at spring orientation," Megan said warmly through the speakerphone. "Right behind the blue-tinted glass atrium of Engineering and Computational Sciences, there's a dedicated paved bay of extra-wide OEA accessible stalls with hash-marked loading lanes wide enough to assemble Alex's chair without ever stepping into traffic. From that curb cut, it's flat light-gray concrete all the way across Dominion Mall past the circular fountain straight to Dominion Arts and Letters and Monarch Commons. Zero steep grades, zero Colonial brick steps—just wide-open modern campus."
+
+<aac>And on days when Meg and Chloé both have afternoon classes while I finish lab at noon,</aac> Alex typed eagerly, already visualizing the independent routine, <aac>the University Library sits dead center between both buildings with elevator access to every floor.</aac>
+
+Emily reached across the coffee table to pat both of their linked hands, her eyes shining with quiet wonder at how thoroughly the three of them had engineered their own future. "Three Admirals commuting out of Lisa Court," Emily murmured, smiling up at James. "I think I'm going to need a bigger coffee pot by August."
+
+"Buy the twelve-cup commercial brewer, Aunt Em," Megan laughed over the line. "With two computer-science and linguistics freshmen plus a senior finance major under one roof, we're going through a pound of French roast a week!"
+
+***
+
+#### Carefree Ferry Across Elliott Bay
+
+Salt spray glittered like spun glass in the July 2003 sunshine as the broad green-and-white Evergreen Marine ferry plowed smoothly across Elliott Bay toward downtown Seattle, cool Pacific wind whipping Chloé's ponytail across her navy Virginia Dominion University t-shirt.
+
+Back home in Virginia Beach, Megan's bookshelves and senior business binders were already unpacked inside the Millers' spare bedroom on Lisa Court, twin freshman VDU Dominion Pass ID cards sat tucked in Alex's and Chloé's wallets, and Alex's official OEA freshman vehicle exemption packet was already approved and filed for late August.
+
+Standing on the open forward passenger deck with zero ticking countdown clock between them, the three of them leaned side by side along the white steel rail—watching the futuristic saucer of the Century Spire gleam above the steep waterfront hills while snow-dusted peaks framed the blue horizon behind them.
+
+"Alright, I'll give you guys credit," twenty-one-year-old Megan declared, sipping hot cocoa from a paper galley cup after their laughing morning expedition through the bustling flower stalls, flying fish counters, and warm cinnamon-apple pastries of Babushka's at Pioneer Public Market. "When all three of us come back out here with VDU degrees in our pockets, this town is going to make a ridiculously good headquarters."
+
+"Did you see Alex's face when that fishmonger threw a twelve-pound salmon right over the counter toward us?" Chloé giggled, warming both hands around her steaming cup in the brisk bay breeze. "Even in Québec we keep the fish *inside* the ice case until somebody pays for it!"
+
+<aac>Impressive aerodynamics, questionable food-safety protocol,</aac> Alex deadpanned on his Quantum Note, sending both young women into fresh peals of laughter beside the rail while tourists nearby grinned along with their unmistakable joy.
+
+Chloé leaned warmly against the side of Alex's spoked manual wheelchair, tucking a stray lock of hair behind her ear as seagulls wheeled effortlessly alongside the upper deck. "<lang="fr-CA" trans="Just think—next month we're crossing Hampton Boulevard together instead of counting time zones on a webcam,">Pense donc—le mois prochain on traverse Hampton Boulevard ensemble au lieu de compter les fuseaux horaires sur une caméra,</lang>" she murmured happily to Alex before grinning at Megan. "And fair warning, cousin: Tuesday-Thursday mornings at eight, I claim driver's shift."
+
+Alex tapped the keys of his portable Quantum Note resting securely in his lap, a wide, sun-warmed grin crinkling his eyes behind his glasses.
+
+<aac>Three Admirals on Lisa Court first,</aac> his compact speaker rang out clearly over the hum of the engines. <aac>Cascadia second. Together for both.</aac>
+
+Raising three paper cocoa cups toward the approaching Seattle piers as the deep ferry horn echoed across the bay, the trio rolled down the wide gangway side by side—carrying the promise of Puget Sound home in their pockets without a single goodbye in sight.
+
+# Three Admirals on Hampton Boulevard
+
+## The OEA Hangtag, Taking Turns at the Wheel & Our Courthouse Pact
+
+### Morning Commutes From Lisa Court, Shutting Down Vera & Our Practical Covenant
+
+**Date:** 2003-09-08 at 08:00 America/New_York
+
+![On a sunlit late-August morning on the Lisa Court driveway in Virginia Beach, eighteen-year-old Alex Miller in his spoked manual wheelchair holds his blue-and-silver Office of Educational Accessibility parking permit hangtag beside Chloé Mason and cousin Megan Carter before their morning commute to Virginia Dominion University.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg)
+
+#### The OEA Hangtag & Taking Turns on Interstate 264
+
+Morning sunlight gilded the oak tree on Lisa Court at eight o'clock sharp as the front door of the Miller house swung open and twenty-one-year-old Megan Carter stepped out from her new home in the spare bedroom balancing three stainless travel mugs of French-roast coffee in the crooks of her arms.
+
+Out on the concrete driveway beside Chloé's freshly washed Horizon Avalon, eighteen-year-old Alex Miller sat poised in his spoked manual wheelchair holding up a thick laminated blue-and-silver placard stamped with the seal of Virginia Dominion University's Office of Educational Accessibility.
+
+"Behold the most envied piece of plastic in Norfolk," Megan grinned, handing one travel mug to Chloé and slotting Alex's spill-proof tumbler into his side cup holder. "Every other freshman at VDU is hoofing it half a mile from the residence halls on foot because of the freshman car ban, and my cousin legally parks thirty feet from the Engineering elevators."
+
+<aac>Perks of reading the OEA handbook,</aac> Alex's Quantum Communicator XT replied briskly as he passed the blue-and-silver hangtag up to Chloé to hook over the rearview mirror. <aac>Monday-Wednesday-Friday, Senior Carter drives. Tuesday-Thursday when Meg only has afternoon finance seminar, Freshman Mason drives. Zero missed labs.</aac>
+
+"<lang="fr-CA" trans="And best playlist privileges belong to whoever is behind the wheel,">Et le privilège de choisir la musique appartient à celle qui conduit,</lang>" Chloé laughed, popping the trunk so she and Megan could stow Alex's ultralight frame in a smooth ten-second team motion they had already perfected during late-August orientation.
+
+Having moved into the Millers' spare bedroom right after canceling her Dominion Village dorm contract before VDU's spring housing deadline, Megan had turned Lisa Court into a lively, laughter-filled three-student command post. Every evening after dinner, calculus problem sets, French phonetics charts, and senior business case studies covered the dining room table; every weekday morning, Interstate 264 West carried them straight onto Hampton Boulevard's flat, wide light-gray concrete pedestrian plazas beneath VDU's crape myrtles and live oaks.
+
+Even on Tuesday and Thursday mornings when Megan slept in before her two o'clock Vance College of Business seminar, the OEA medical freshman parking exemption worked like clockwork—Chloé pulling smoothly into the reserved accessible stall right beside the blue-tinted glass curtain wall of Engineering and Computational Sciences, walking Alex to his nine o'clock programming lab, and strolling three minutes across Dominion Mall to Dominion Arts and Letters for Applied Linguistics.
+
+Better still, having that blue-and-silver OEA hangtag dangling from the mirror gave both eighteen-year-olds a delicious streak of freshman pride every single Tuesday morning. On their second week of classes, as Chloé eased the Horizon Avalon smoothly past the gate arm of Lot 7 beside Engineering while a pair of upperclassman teaching assistants waited for the crosswalk, the campus parking attendant glanced at Chloé's youthful face, squinted at the crisp OEA medical permit serial number matched to Alex's Dominion Pass in the passenger window, and tipped two fingers cheerfully to his cap to wave them straight into Stall A-1.
+
+"<lang="fr-CA" trans="VIP service thirty-two steps from your compiler lab, Monsieur l'Ingénieur,">Service VIP à trente-deux pas de ton laboratoire d'informatique, Monsieur l'Ingénieur,</lang>" Chloé sang out cheerfully, popping the trunk in the wide striped access aisle and clicking Alex's spoked wheels onto his frame in eight seconds flat while crisp September breeze rustled the crape myrtles along Hampton Boulevard.
+
+<aac>Thirty-one steps if I cut the corner by the fountain,</aac> Alex teased back through his Quantum Communicator XT as he transferred smoothly into his seat. <aac>Meet you outside Monarch Commons at noon—and bring your phonetics flashcards so I can test the new Québécois vowel macros I wrote last night.</aac>
+
+Sure enough, every weekday noon when Megan's morning corporate-strategy lecture wrapped up across the plaza, all three Admirals converged on their favorite sunlit outdoor table outside Monarch Commons—spreading deli wraps, kettle chips, open MagnaByte laptops, and French syntax charts across the bricks in an unbreakable three-way study circle that drew friendly waves from half their professors walking past.
+
+That unbroken rhythm meant that when twenty-three-year-old Vera Kowalski—a non-degree continuing-education student taking an afternoon Interdisciplinary University Foundations elective inside Monarch Commons—tried to separate Alex from his pack in the third week of September, she hit solid granite on her very first swing.
+
+Chloé had stepped forty feet across the sunlit Monarch Commons atrium to pick up two iced teas from the espresso counter while Alex waited beside a courtyard window reviewing C++ pointers on his Quantum Communicator XT. Sliding smoothly out of the corridor crowd, Vera flashed a syrupy, overly familiar smile, stepped right beside his spoked wheel, and laid an uninvited hand on his left push-handle while waving dismissively over his screen as he began to type.
+
+"Don't bother pecking all that out on your little gadget, sweetie," Vera purred, trying to pivot his front casters toward the side exit. "Let me walk you somewhere quieter over off Hampton Boulevard where—"
+
+Click. Click.
+
+Alex snapped both manual wheel locks shut so sharply the rubber tires chirped against the terrazzo, halting her cold before Chloé—striding swiftly back with two iced teas—and Megan Carter, emerging right down the main Monarch Commons staircase from her senior study group, closed in on both sides of his chair inside four seconds.
+
+"Hands off the chair, right now," Megan said, her voice quiet steel that turned six nearby tables' heads at once, while Chloé stepped calmly to Alex's right side without spilling a drop.
+
+Vera jerked her fingers back, flushing scarlet with sudden resentment. "I was only offering a classmate some fresh air without a whole entourage hovering over him!"
+
+Alex didn't let anyone answer for him. Looking straight up into Vera's face, he finished typing and hit speak clearly across the bright atrium.
+
+<aac>My cousin and my partner are not an entourage, Vera,</aac> his Quantum Communicator XT rang out crisply. <aac>Never touch my wheelchair without asking, and never talk over my communicator. Stay away from me.</aac>
+
+Mortified under the stares of twenty VDU students, Vera spun and marched straight out the side doors. Ten minutes later, Alex and Chloé logged the incident cleanly with both their foundations instructor and the director over at the Office of Educational Accessibility—and Vera withdrew from the section before Friday arrived.
+
+Out on the sunlit patio outside Monarch Commons afterward, Megan clinked her iced-coffee cup against Alex's tumbler and grinned proudly across their open textbooks. "Four seconds flat on those wheel locks, cuz. Between your reflexes, Chloé's death stare, and OEA keeping receipts on file, I almost feel sorry for anybody foolish enough to underestimate this table."
+
+<aac>Almost,</aac> Alex typed dryly, earning a bright laugh from both women as golden oak leaves drifted across their notes.
+
+***
+
+#### Le Réveillon, Courthouse Rings & Paper Armor
+
+Winter Break on Lisa Court felt twice as festive with Megan already living down the hallway and zero airport luggage tags anywhere in sight.
+
+On Christmas Eve, December 24, 2003, with Mémère Madeleine, Uncle David, Aunt Geneviève, Mathieu, and Isabelle visiting from Stanstead, both neighboring houses echoed with clinking glasses, hot *tourtières*, and fierce Voyageurs-versus-Brawlers hockey banter—Alex and Megan defending Boston's honor in matching black-and-gold knit caps while Chloé cheered every Montréal rush in rapid-fire Québécois French.
+
+In the calm, sunlit quiet of New Year's weekend, James, Emily, Thomas, and Sophie sat down with all three VDU Admirals around the dining table to discuss adult medical advocacy and future spousal health-insurance protection. Unburdened by a single ounce of fear or sorrow, Alex and Chloé smiled at each other across their matching navy VDU binders and said yes on the spot. On Monday morning, January 5, 2004, inside the Virginia Beach Circuit Courthouse with Best Woman Megan holding two slender gold bands and Mémère Madeleine beaming proudly in the front row, Chloé Mason joyfully became Chloé Miller—returning to VDU's Spring Semester with matching gold rings glinting beside their Dominion Pass lanyards.
+
+And when a desperate, pregnant Vera Kowalski and her mother Robyn mailed a brazen paternity-extortion letter from Portsmouth to Lisa Court that April—gambling blindly that a suburban family would pay hush money despite Vera never once having gotten Alex outside Monarch Commons—James Miller's downtown Norfolk family-law attorney obliterated the lie in forty-eight hours flat.
+
+Sitting around the Lisa Court kitchen island when Megan carried the mail in after her Thursday seminar, all three students had stared at Vera's absurd letter in disbelief before Megan burst out laughing so hard she nearly spilled her iced tea.
+
+"Wait—she literally grabbed his push-handle for four seconds in the Monarch Commons lobby in front of twenty witnesses in September, never spoke to him again, and thinks Uncle James doesn't own a calendar?" Megan gasped, shaking her head at the sheer audacity.
+
+<aac>Or a doctor's chart,</aac> Alex added coolly without a flicker of fear, tapping his keypad while Chloé rested a steady, amused hand on his shoulder.
+
+Confronted forty-eight hours later with Alex's documented medical urology chart confirming congenital azoospermia, sworn VDU eyewitness affidavits from Chloé and Megan backed by the September OEA log, and a formal Cease and Desist order threatening immediate criminal fraud charges, Portsmouth went silent forever—leaving the three Admirals completely free to chase honors cords and summer horizons.
+
+# Standing Tall at VDU & Bound for Cascadia
+
+## The Silver Wayfarer, Quantum Glide & Twin VDU Degrees
+
+### The Silver Wayfarer, First Standing Hug & VDU Commencement
+
+**Date:** 2006-05-14 at 14:00 America/New_York
+
+#### Rolling Up the Ramp & First Standing Hug
+
+Sunlight gleamed off metallic-silver paint outside their ground-floor two-bedroom apartment at two o'clock on Sunday afternoon as Chloé pressed the remote button on her keychain and the right-side curbside sliding passenger door of their Holt Wayfarer glided smoothly open.
+
+With a gentle hydraulic kneel, the wide aluminum ramp unfolded onto the pavement, and twenty-one-year-old Alex Miller rolled effortlessly down onto the sidewalk under his own power—still marveling, even after months of road trips up and down Interstate 264 to Virginia Dominion University, at the quiet dignity of riding at full window height beside his wife without anyone ever lifting his body or breaking his spoked wheels down into a trunk.
+
+"Delivery van's already parked by the courtyard!" twenty-three-year-old Megan Carter called excitedly, locking her own Holt sedan one space over with a stack of VDU Commencement programs tucked under her arm.
+
+Since Megan's *Magna Cum Laude* graduation from VDU's Vance College of Business in May 2004—when the trio had graduated from their cozy year under the Lisa Court umbrella into their own accessible two-bedroom Tidewater apartment with three oak desks arranged in a U-shape—none of the three had taken their foot off the gas. While Megan launched her full-time career as a sharp-eyed technical writer, Alex and Chloé had combined their Northwood High AP credits with two consecutive VDU summer sessions to complete their full one-hundred-twenty-credit Virginia Dominion Bachelor's degrees on an accelerated three-year honors track—already accepted into North Pacific University's advanced honors and graduate research fellowships in Seattle for Autumn 2006.
+
+First, though, came the victory they had spent nearly twelve months prying out of Pinnacle Health Assurance's hands.
+
+Inside their sunlit living room—where James, Emily, Thomas, and Sophie rose from the sofa beside the kitchen counter holding their signature blue, green, and yellow ceramic mugs—mobility specialist Dave stepped back from a sleek matte-black Quantum Glide motorized wheelchair paired with a brand-new Quantum Communicator Pro V running Quantum OS XN Professional and multilingual English and Québécois French voices.
+
+When Pinnacle had rejected their first durable-medical-equipment submission the previous summer as "not medically necessary," Megan had marshaled every clinical citation in her technical-writing arsenal alongside Chloé's relentless campus logs and James's policy records until Pinnacle reversed every single denial line.
+
+"Right-side toggle, Mr. Miller," Dave smiled, gathering his tool bag to step discreetly into the outer hallway. "Whenever you're ready to stand."
+
+Heart pounding steady and bright against his ribs, Alex looked from Megan's shining eyes to Chloé's clasped hands—and eased the toggle forward.
+
+Quiet, powerful electric actuators hummed beneath the frame. Smoothly, fluidly, the Quantum Glide lifted Alex upward until he stood at his full, unbent height in the center of their living room—looking straight across, eye to eye for the very first time in his life, into Chloé's tear-wet hazel gaze.
+
+"Oh, Alex," Chloé breathed, stepping forward to loop both arms tenderly around his neck as Alex wrapped his arms securely around her waist in a balanced, two-feet-on-the-ground embrace. Pulling back just far enough to reach his blazing-fast new screen, Alex typed five quiet words.
+
+<aac>Chloé... I can see your eyes,</aac> his natural new voice spoke softly.
+
+Smiling through happy tears, Alex kept Chloé's hand laced in his right and opened his left arm wide for Megan, drawing his lifelong guardian cousin and his wife together into a fierce three-person standing embrace while all four parents wept openly with joy behind them. That evening, standing tall at the kitchen counter himself to reach the top shelf, Alex poured three tall, frosty glasses of cold milk before cuing up *Galaxy Marauders 3* with crisp closed captions on his bright new 12.1-inch display.
+
+Even sweeter was Monday morning's quiet victory lap across Hampton Boulevard before finals week officially closed. Rolling smoothly off the Holt Wayfarer's curbside passenger ramp in Lot 7 and gliding untethered into VDU's four-story University Library alongside Chloé, Alex steered away from the wall-outlet pillars that had chained his dying five-year-old communicator for two years and headed straight into the narrow upper-floor computer-science reference stacks. Stopping before a heavy volume on distributed operating-system kernels shelved six feet above the carpet, he waved off Chloé's instinctive reflex to grab it for him with a proud, mischievous grin.
+
+<aac>Watch this,</aac> his Quantum Communicator Pro V murmured softly.
+
+With a whisper-quiet hum of actuators, Alex rose smoothly to full standing height right between the bookshelves, slid the thick hardcover off the upper tier with his own steady fingers, lowered back to seated cruise height with the book resting squarely in his lap, and rolled out to a sun-drenched center window table fifty feet from the nearest wall socket—just an independent VDU senior finishing his final honors citation beside his best friend.
+
+"<lang="fr-CA" trans="Show-off,">Frimeur,</lang>" Chloé whispered fondly across their sunlit table, squeezing his hand with shining eyes before opening her own MagnaByte laptop beside his.
+
+And the next morning at dawn, waking before either Chloé or Megan's alarm clocks chimed, Alex quietly transferred into his Quantum Glide, rolled into the kitchen, rose to counter height to take down his blue mug, Chloé's green mug, and Megan's yellow mug from the top cupboard himself, and greeted both women twenty minutes later with steaming Koko-Kapsels hot chocolate and freshly flipped pancakes made with Megan's steady hand resting lightly beside his at the griddle.
+
+***
+
+#### Side by Side Across the VDU Stage, Stanstead & Cedar Park
+
+Forty-eight hours later inside Norfolk's roaring commencement arena, Virginia Dominion University witnessed a graduation walk nobody in the stands would ever forget.
+
+Because the university seated degree candidates by college—Dominion Arts and Letters across the left aisle, Engineering and Computational Sciences across the right—the Office of Educational Accessibility had arranged one quiet ceremonial courtesy at the base of the stage ramp so the campus's most inseparable married scholars could cross together as dual *Summa Cum Laude* marshals.
+
+When the provost read *Chloé Angélique Miller, Bachelor of Arts in Applied Linguistics* followed immediately by *Alexander James Miller, Bachelor of Science in Computer Science*, Chloé walked up the wide carpeted ramp right beside Alex's silent matte-black Quantum Glide. At the center lectern before the university president, Alex paused, engaged his standing toggle, and rose smoothly to his full height in his navy regalia and gold honors stole—shaking the president's hand eye-to-eye right beside his beaming wife as ten thousand Admirals fans, led by Megan and all four parents in section four, blew the roof off the arena.
+
+In early July 2006, before pointing their compasses permanently west, the three graduates loaded their luggage into the spacious lowered bay of their silver Holt Wayfarer and drove north through Vermont across the border into Stanstead and Montréal, Québec. For ten unforgettable summer days, Alex glided effortlessly onto the Leclerc porch, trading jokes in fluent Québécois French with Mémère Madeleine, Uncle David, Aunt Geneviève, Mathieu, and Isabelle—coming home across the Derby Line border with Sophie and Thomas's cherished housewarming gift wrapped safely in blankets: a serene oil painting of sunlight over Lake Memphremagog.
+
+One quiet twilight along the rocky Stanstead shoreline before their return drive south, while Megan skipped flat slate stones across the glass-calm water fifty yards down the beach, Alex parked his Quantum Glide beside Chloé on the wooden dock and engaged his standing function so the two of them stood shoulder to shoulder watching the first stars prick through the violet Québec sky.
+
+"<lang="fr-CA" trans="Four years ago in your parents' living room, you thought going straight into a four-year university might be too steep a hill,">Il y a quatre ans dans le salon de tes parents, tu pensais qu'entrer directement dans une université de quatre ans serait une côte trop raide,</lang>" Chloé murmured softly, resting her cheek against his upper arm while the evening breeze smelled of pine resin and cold lake water. "Look at you now, Mr. Summa Cum Laude."
+
+Alex rested his warm hand steadily over hers on the dock rail, tapping a quiet reply onto his luminous screen.
+
+<aac>The hill wasn't steep once the three of us climbed it together,</aac> his voice answered gently across the water. <aac>And now we get to see what awaits us on the other side of the Cascades.</aac>
+
+By mid-August 2006, surrounded by taped moving cartons stacked neatly in their living room, all three signed their names across the overnight courier lease for a step-free ground-floor corner two-bedroom apartment at Cedar Park in Lynnwood, Washington—ten minutes from the Lynnwood Transit Center's express TAPS buses into NPU and twenty minutes across Lake Washington from Megan's newly accepted senior technical-writing post at Quantum Corporation in Redmond.
+
+Checking the five-day cross-country itinerary glowing on his Quantum World-Trekker map software on Sunday night before their dawn launch from Lisa Court, Alex looked at Chloé and Megan and tapped his screen with quiet joy.
+
+<aac>Three Admirals in Tidewater. Three Pioneers in Cascadia. Five-thirty sharp tomorrow morning.</aac>
+
+Linking hands over their taped boxes, the trio turned out the lights for the last night on the East Coast—ready to answer the open western road together.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e011-c001-p001) • [← Return to the Story Crossroads](#crossroads-senior-college-fork-2002)*
+
+# Story Path: Tidewater Split-Campus Trio: Chloé at VDU (Megan Driving) & Alex at CCHR {#crossroads-path-virginia-dominion-trio}
+
+*Keep Chloé on Lisa Court under VDU's local commuter exemption while Alex starts at CCHR—with Megan canceling on-campus housing before the deadline to move into the Lisa Court spare bedroom and drive freshman Chloé to VDU.*
 
 *[← Return to the Story Crossroads](#crossroads-senior-college-fork-2002)*
 
@@ -4461,15 +5011,17 @@ Alex's breath caught. He leaned closer to the table, his dark eyes scanning the 
 
 <aac>Same metro area,</aac> his Quantum Communicator XT voiced, a sudden spark of wonder warming the synthesized cadence. <aac>No time zones. No airports. Both of us sleeping in our own beds every night.</aac>
 
-"Hold on," Chloé added, pulling her flip phone from her jeans pocket and pressing speed-dial three. "I already checked our math with an expert."
+Thomas studied the housing section near the front of the catalog, his brow creasing with a practical question. "Wait a minute, Chloé. Doesn't Virginia Dominion require all first-year freshmen to live on campus in the Norfolk dorms? And even if you qualify for their Local Tidewater Commuter Freshman Exemption by living right next door with us on Lisa Court inside the Hampton Roads commuter radius, VDU still has a strict freshman car ban. First-year students aren't allowed to register or park a car on campus at all. How would you get up and down Interstate 264 every day?"
+
+"Hold on," Chloé grinned, pulling her flip phone from her jeans pocket and pressing speed-dial three. "That's why I checked our math with a rising senior who actually reads the fine print."
 
 She pressed the speaker button and set the phone beside Emily's saucer. On the second ring, the line clicked open against the faint background hum of a college study lounge.
 
 "Talk to me, Mason," twenty-year-old Megan Carter's brisk, unmistakable voice rang out into the living room. "Am I on speaker with the parental council?"
 
-"Loud and clear, Meg," James Miller said, an involuntary smile tugging at the corner of his mouth despite the gravity of the evening. "Did you put these two up to an ambush?"
+"Loud and clear, Meg," James Miller said, an involuntary smile tugging at the corner of his mouth despite the gravity of the evening. "Thomas just pointed out VDU's freshman car ban. Did you two cook up a workaround for that too?"
 
-"I plead the fifth, Uncle James, I merely supplied reconnaissance," Megan replied brightly from her junior-year suite at Dominion Village. "Seriously, Aunt Em, Uncle Thomas, Aunt Sophie—hear them out. I walked the entire VDU pedestrian spine from Monarch Commons to the Engineering and Computational Sciences building last Tuesday between classes just to check every automatic door opener, elevator cab, and curb cut on Hampton Boulevard. It's flat as a pancake, Tidewater brick and wide gray concrete plazas the whole way, with zero steep hills. My advisor in the Vance College of Business even introduced me to the coordinator over in Disability Services. Plus, I'm right here on campus all next year for my senior year! Chloé and I can grab lunch between blocks at Monarch Commons, and the second Alex takes his hybrid labs on the Norfolk side, he's got both of us within five hundred yards."
+"Better than a workaround, Uncle James—an upgrade," Megan replied brightly from her junior-year suite at Dominion Village. "If Aunt Em and Uncle James will have me, I'm filing the paperwork before VDU's spring on-campus housing cancellation deadline to cancel my senior-year Dominion Village contract and move into your spare bedroom on Lisa Court! Think about it: Chloé files the Local Tidewater Commuter Freshman Exemption so she stays right next door with zero nights apart from Alex, I save an entire year of overpriced campus housing, and as a VDU senior I qualify for a full upperclassman commuter parking pass! Chloé rides up and down Interstate 264 with me in my car every single morning, Alex rolls ten minutes over to CCHR Virginia Beach, and the second Alex takes hybrid labs or wants lunch at Monarch Commons on the Norfolk side, I've already checked every automatic door opener, elevator cab, and flat gray concrete plaza along Hampton Boulevard."
 
 Emily pressed two fingers to her lips, her eyes glistening as she looked from the speakerphone to her son's transformed face. A minute ago, Alex had looked as though someone were reading him a prison sentence. Now he was sitting straight up in his manual chair, nodding so hard his glasses slipped slightly down his nose.
 
@@ -4547,7 +5099,7 @@ Alex braked cleanly and brought his right hand up to his keypad, already typing 
 
 Vera's head snapped up, her fingers jerking off the rubber grip as if it had turned red-hot.
 
-Walking side by side up the library ramp from the visitor drop-off lane were eighteen-year-old Chloé Mason—fresh off Interstate 264 in a navy Virginia Dominion University sweatshirt with her linguistics satchel slung across her chest—and twenty-one-year-old Megan in tailored senior-seminar slacks, joined two paces to the right by Sarah Jenkins hugging her Introductory Psychology binder.
+Walking side by side up the library ramp from Megan's parked Holt sedan in the visitor lane were eighteen-year-old Chloé Mason—wearing a navy Virginia Dominion University sweatshirt with her linguistics satchel slung across her chest—and twenty-one-year-old Megan in tailored senior-seminar slacks, joined two paces to the right by Sarah Jenkins hugging her Introductory Psychology binder. True to her October promise, Megan had canceled her Dominion Village dorm contract well before VDU's spring deadline and moved into the Millers' spare bedroom on Lisa Court for her senior year, using her VDU senior commuter parking hangtag to chauffeur car-barred freshman Chloé up and down Interstate 264 every weekday before swinging by CCHR on Fridays to collect Alex.
 
 "Excuse me?" Vera blinked, her syrupy smile stiffening at the corners as Chloé stepped effortlessly to Alex's right wheel and rested two fingers lightly, respectfully against her own wrist until Alex looked up and smiled at her in unmistakable relief.
 
@@ -4561,7 +5113,7 @@ Alex didn't flinch, and he didn't look down. Having his entire circle standing i
 
 A couple of passing students glanced over at the unmistakable firmness of the synthesized dismissal. Color surged up Vera's neck. For half a second she opened her mouth as if to argue with Chloé instead, caught the twin wall of ice in Chloé's hazel eyes and Megan's folded arms, and spun on her heel toward Lot B without another word.
 
-Megan let out a slow whistle under her breath. "Remind me to buy Sarah an extra basket of fries," Megan murmured, bumping Sarah's shoulder gratefully. "When Sarah mentioned at midweek study group that somebody in Student Development was getting weird and territorial, she wasn't exaggerating."
+Megan let out a slow whistle under her breath. "Remind me to buy Sarah an extra iced mocha," Megan murmured, bumping Sarah's shoulder gratefully. "When Sarah mentioned at midweek study group that somebody in Student Development was getting weird and territorial, she wasn't exaggerating."
 
 <aac>Wait two minutes,</aac> Alex typed calmly, pivoting his chair back toward the faculty wing. <aac>Letting Dr. Albright know I want a different table group starting Monday. Paper trail first. Lunch second.</aac>
 
@@ -4609,7 +5161,7 @@ The final, pathetic postscript from Vera Kowalski arrived in the Millers' mailbo
 
 Alex and Chloé were across town studying in the CCHR computer lab when James Miller slit the envelope open at the kitchen counter. Inside was a two-page demand letter co-signed by Vera and her mother, Robyn Kowalski, claiming Vera was pregnant from the previous autumn and threatening public humiliation unless the Miller family agreed to immediate financial support.
 
-When Alex, Chloé, and Megan rolled through the front door at five o'clock and read the letter around the kitchen island, Megan actually stared at the page in stunned, incredulous silence before bursting into a sharp bark of laughter.
+When Alex, Chloé, and Megan came home together at five o'clock—Megan pulling her Holt sedan into the Lisa Court driveway after their afternoon campus run—and read the letter around the Millers' kitchen island, Megan actually stared at the page in stunned, incredulous silence before bursting into a sharp bark of laughter.
 
 "Wait a second," Megan said, pointing at the date Vera had cited. "She never even got Alex out of the CCHR courtyard! Does she seriously not know that four witnesses watched him shut her down in broad daylight outside the library—or is she just banking on Uncle James writing a hush-money check out of embarrassment?"
 
@@ -4635,7 +5187,7 @@ With a whisper-quiet hydraulic whirr, the sliding passenger door of their silver
 
 Inside the lowered cabin, twenty-one-year-old Alex Miller released his floor tie-downs with the press of a console switch and rolled effortlessly down the ramp onto the sidewalk—no disassembled wheels, no lifted frame in the trunk of Chloé's retired Horizon Avalon, just clean, unassisted motion from curb to doorway.
 
-"Every single time that ramp folds down, I feel like cheering," Chloé laughed, locking the minivan with a chirp of her keyring while Megan hopped out of the passenger seat carrying a bakery box tied in blue twine. Since Megan's Magna Cum Laude graduation from Virginia Dominion University two Mays earlier and her move into their accessible two-bedroom Virginia Beach apartment, the three of them had turned their spare room's U-shaped trio of desks into a powerhouse household—Chloé finishing her upper-division linguistics thesis, Alex acing his cross-enrolled VDU systems courses, and Megan working full-time as a sharp-eyed technical writer.
+"Every single time that ramp folds down, I feel like cheering," Chloé laughed, locking the minivan with a chirp of her keyring—now adorned with her own upperclassman VDU commuter parking permit—while Megan hopped out of the passenger seat carrying a bakery box tied in blue twine. After spending the entire 2003–2004 academic year happily quartered together under the Lisa Court umbrella while Megan lived in the Millers' spare bedroom, Megan's Magna Cum Laude graduation from Virginia Dominion University two Mays earlier had launched all three of them into their accessible two-bedroom Buckner Boulevard apartment, turning their spare room's U-shaped trio of desks into a powerhouse household—Chloé finishing her upper-division linguistics thesis, Alex acing his cross-enrolled VDU systems courses, and Megan working full-time as a sharp-eyed technical writer.
 
 Better still, parked two spaces down from their gleaming Wayfarer sat the tall white commercial sprinter van they had fought eleven relentless months to bring to their curb.
 
@@ -4699,7 +5251,7 @@ Chloé slipped the signed Cedar Park lease into its return courier sleeve, seale
 
 *Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e011-c001-p001) • [← Return to the Story Crossroads](#crossroads-senior-college-fork-2002)*
 
-# Story Path: Accept the Two-Year Plan: Chloé to Seattle, Alex at CCHR {#crossroads-path-two-coast-plan-mainline}
+# Story Path: Accept the Two-Year Plan: Chloé to NPU in Seattle, Alex at CCHR {#crossroads-path-two-coast-plan-mainline}
 
 *Promise daily video calls and every holiday break home while Chloé establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.*
 
@@ -6903,13 +7455,17 @@ After a few minutes, he gave her hand a gentle squeeze back and let go. She help
 
 #### A Safe Place to Land
 
-After Megan helped him out of the bathroom, clean and in his pajamas, she gestured towards her neatly made full-sized bed. Alex, however, stopped his chair, a look of quiet uncertainty on his face. He gestured towards the living room.
+After Megan helped him out of the bathroom, clean and in his pajamas, Alex rolled into her bedroom and paused beside her neatly made full-sized bed.
 
-<aac>Shouldn't I take the sofa?</aac> his Quantum Communicator XT voiced. <aac>I don't want to crowd you.</aac>
+For a long heartbeat, looking at the warm lamplight across the quilt, an old, unmistakable memory rose up from childhood—all those late weeknights at Aunt Karen's house when he was six and seven years old and his parents were working weird, overlapping evening shifts. Back then, he could have gone home whenever his mom or dad finally got off work near eleven o'clock, yet by nine he would already be crashed out fast asleep under Megan's patchwork quilt, safe in his aunt's house beside his favorite person on earth until blueberry pancakes the next morning.
 
-Megan’s expression softened. She walked over and placed a gentle hand on his shoulder. "Don't be silly, cuz," she said, her voice firm but full of warmth. "It's just easier this way. The bathroom is right here if you need to get up in the middle of the night, and I'm right here to help. The sofa is out. You're staying in here with me."
+Reaching down to the Quantum Communicator XT resting on his lap, Alex typed a quiet, vulnerable question.
 
-Her stated reason was pure practicality, but her unspoken motive ran much deeper. As Alex transferred from his chair and climbed into the bed, she knew her mission for the weekend was far from over. She wanted him to snuggle up with her, to feel the simple, uncomplicated warmth of a safe embrace. She wanted to continue the slow, gentle process of reprogramming his autistic mind, to overwrite the toxic, possessive version of "affection" he was enduring with Vera and remind him that *this*—the safe, unconditional comfort offered by her, by Chloé, by his family—was what real love felt like.
+<aac>Megan? Instead of the sofa... would it be okay if you let me crash in here beside you, like we used to at Aunt Karen's when Mom and Dad worked late?</aac>
+
+Megan’s expression melted with instant, aching tenderness. She walked over and placed a gentle hand on his shoulder. "Don't even think about the sofa, cuz," she said, her voice firm and full of warmth. "Not only is the bathroom right here if you need anything in the middle of the night, you never have to ask twice for your spot. Come on up—you're staying right here with me."
+
+Her practical point about the bathroom was real, yet her unspoken motive ran even deeper. As Alex transferred from his chair and climbed onto the mattress just as naturally as that seven-year-old boy in star pajamas once had, she knew her mission for the weekend was far from over. She wanted him to feel the simple, uncomplicated warmth of a safe embrace—to overwrite the tense, conditional version of affection he had been enduring with Vera and remind every corner of his heart that *this*—the unconditional harbor offered by her, by Chloé, and by his family—was what real love felt like.
 
 She slid into bed beside him and, without a word, wrapped an arm around him, pulling him into a gentle, secure cuddle.
 
@@ -10681,6 +11237,12 @@ His fingers, for once, were still on his keyboard. He didn't need his device for
 
 Chloé was beside him in an instant, her arms wrapping around him in a fierce, celebratory hug. Megan was on his other side, her own arms joining the embrace. Their parents closed in around them, a loving, protective circle. The battle was over. The new equipment was on its way. Their future, a future where Alex could stand tall and speak with a voice that wasn't chained to a wall, was about to begin.
 
+***
+
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e010-c001-p001}
+
+***
+
 # Young Adults, New Worlds
 
 ## Standing Tall
@@ -10751,7 +11313,7 @@ He navigated to the refrigerator, opened it from a standing position, and took o
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 He navigated to the refrigerator, opened it from a standing position, and took out the carton of milk. At the counter, Megan came to stand beside him, knowing how much he loved making morning cocoa for the people he cherished and knowing that his hands, due to his Cerebral Palsy, could be shaky.
 
@@ -10804,7 +11366,7 @@ Megan just smiled. As much as she teased them about their questionable taste in 
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 Megan just smiled. As much as she teased them about their questionable taste in bad sci-fi, she wouldn't miss this for the world. It wasn't about the movie. It was about seeing her cousin smile, hearing him laugh, and watching him stand fully in his own independence. She settled onto the sofa on Alex's other side as Chloé returned from the kitchen with a big bowl of popcorn and three tall glasses of ice-cold milk.
 
@@ -10955,6 +11517,10 @@ The CCHR café in the Kempsville Building was packed with the lunchtime rush, a 
 
 "Of course you do, you weirdo," Chloé teased, bumping his shoulder with hers. "Some of us prefer the chaotic beauty of English literature."
 
+*[If continuing from Story Path: Chloe Stays At Cchr Together:]*
+
+Their easy, back-and-forth rapport was a source of constant joy for Sarah. Having shared CCHR study tables and Kempsville café lunches with both Alex and Chloé ever since their very first week as freshmen in Fall 2003, she had watched Megan's quiet cousin blossom into one of the most confident, respected minds on campus—never once separated from the partner who knew his heart best.
+
 *[If continuing from Story Path: Accept Sarah Cchr Anchor:]*
 
 Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a psychology major, she still remembered that September afternoon in the library carrel when Alex had trusted her enough to stay instead of rushing back to Vera—and all the sunlit autumn lunches and study tables they had shared until Chloé came home at Christmas. Seeing him now, standing tall and so obviously cherished, filled her with quiet pride.
@@ -10978,9 +11544,9 @@ Chloé, who had seen the whole exchange, didn't have a problem with it at all. S
 
 * * *
 
-*[If continuing from Story Path: Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
-Chloé, who had seen the whole exchange, didn't have a problem with it at all. She was smiling, a warm, genuine expression of happiness on her face. To her, this wasn't an act of betrayal; it was a beautiful sign of how deeply Alex trusted the loyal friends who had stood beside him when she was three thousand miles away. The idea of being jealous was absurd. This was family.
+Chloé, who had seen the whole exchange, didn't have a problem with it at all. She was smiling, a warm, genuine expression of happiness on her face. To her, this wasn't an act of betrayal; it was a beautiful sign of how deeply Alex trusted the loyal friends who had stood beside them from the very beginning. The idea of being jealous was absurd. This was family.
 
 
 After hugging Sarah, Alex turned to Chloé, his arm wrapping around her shoulders in a familiar, effortless gesture, pulling her close. She leaned her head against his, a perfect, silent affirmation of their bond.
@@ -11027,7 +11593,7 @@ The moment the organ began to play the opening notes of "Pomp and Circumstance,"
 
 * * *
 
-*[If continuing from Story Path: Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 The moment the organ began to play the opening notes of "Pomp and Circumstance," the ceremony's emotional weight hit Alex like a physical force. It wasn't just the sound; it was the overwhelming tidal wave of everything it represented: the pride of standing on his own terms, the joy of having his family whole around him, and the victory of this shared achievement with Chloé. It was all too much.
 
@@ -12004,7 +12570,7 @@ The Medication: Every eight hours, like clockwork, Chloé’s phone alarm would 
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 This journey was an operation of meticulous, loving care, planned down to the last mile by a family that left nothing to chance.
 
@@ -12025,7 +12591,7 @@ This trip wasn't just a physical journey from one coast to the other. It was a h
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 This trip wasn't just a physical journey from one coast to the other. It was the fulfillment of a promise they had carried ever since their first summer glimpse of Puget Sound. With every mile they traveled west, he wasn't just relocating—he was a young man, a husband, a cousin, a son, setting out on the greatest adventure of his life, surrounded on all sides by an unbreakable fortress of love. They were going home.
 
@@ -12809,7 +13375,7 @@ He looked at Chloé, at her laughing, triumphant face, and the last of the walls
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 He looked at Chloé, at her laughing, triumphant face, and the last of the cautious walls around his heart, built over years of quiet social anxiety and fear of messing up the most precious bond in his life, simply crumbled. He had always loved Chloé, his best friend, his anchor. But this feeling, this profound sense of absolute safety that allowed him to be vulnerable, to be the "loser," to be teased without fear... it was more than just platonic love.
 
@@ -13100,7 +13666,7 @@ He looked at the simple gold band on his own finger. The last, lingering shadow 
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 He looked at the simple gold band on his own finger, grateful down to his bones for their parents' quiet foresight back in 2004, replaced by a wave of pure, unadulterated gratitude. *This,* he thought, his gaze shifting to Megan, his steadfast guardian, *this is why we did it. This is what it's really for.*
 
@@ -13246,7 +13812,7 @@ The last boundary was gone. The final, lingering shadow of Vera's attempt to poi
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 The last boundary was gone. Every ounce of hesitation that had ever held him back was swept away for good. Their platonic marriage, born of practicality and friendship, had just, in the quiet of a hospital recovery room, and with the full, loving blessing of their third musketeer, blossomed into a love story.
 
@@ -13550,7 +14116,7 @@ But Alex was frozen. He sat before his Quantum Communicator Pro X, the blank scr
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 But Alex was frozen. He sat before his Quantum Communicator Pro X, the blank screen of the word processor a terrifying, white void. It wasn't a lack of love; it was an excess of it. How could he possibly distill a lifetime of friendship, of shared secrets, of unconditional devotion, of this profound, all-encompassing love into a few simple sentences? The pressure was immense.
 
@@ -14089,9 +14655,9 @@ She then turned her gaze to Megan, her expression one of deep, unwavering, and s
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
-She then turned her gaze to Megan, her expression one of deep, unwavering, and sisterly love. "Megan," she said, her voice now thick with emotion. "From a playground oak tree in Rhode Island to a Virginia Beach driveway and across a continent, you have been his protector, his first friend, and his unwavering shield."
+She then turned her gaze to Megan, her expression one of deep, unwavering, and sisterly love. "Megan," she said, her voice now thick with emotion. "From a playground oak tree in Virginia Beach to late-shift sleepovers and across a continent, you have been his protector, his first friend, and his unwavering shield."
 
 
 Tears were now streaming freely down Chloé's face. "You didn't just save my best friend," she said, her voice a raw, grateful whisper. "You saved my husband. You saved my entire world. There is no 'us' without you. And there is no way I can ever thank you enough for that."
@@ -14108,7 +14674,7 @@ As they swayed gently, the full, profound weight of the last seven years crashed
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 As they swayed gently, the full, profound weight of twenty-five years crashed down on Alex—from five-year-old panic in a noisy kindergarten classroom to standing tall on his own feet in a Québec ballroom, held up at every single turn by the cousin who had never once let him face the world alone.
 
@@ -14305,9 +14871,9 @@ Alex's chair, the one he had been sitting in, began to transform. It rose, lifti
 
 Vera stared, her mind a blank, white static of pure shock. *Standing?* The eighteen-year-old Alex she had targeted in that community-college classroom, the quiet boy who had ended things in the campus courtyard with Megan Carter's meddling best friend standing beside him, couldn't do that. Her entire bitter narrative of him as a helpless, dependent boy who needed *her* had been built on the foundation of that manual chair. To see him standing, tall and confident, was a direct, physical refutation of everything she had told herself for seven years. Her first thought was a surge of pure, venomous rage: *He was faking it. He was never that bad.*
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Megan Intercepts Vera:]*
 
-Vera stared, her mind a blank, white static of pure shock. *Standing?* The eighteen-year-old Alex she had targeted in that community-college classroom, the quiet boy whose meddling cousin and red-haired shadow had humiliated her in front of everyone, couldn't do that. Her entire bitter narrative of him as a helpless, dependent boy who needed *her* had been built on the foundation of that manual chair. To see him standing, tall and confident, was a direct, physical refutation of everything she had told herself for seven years. Her first thought was a surge of pure, venomous rage: *He was faking it. He was never that bad.*
+Vera stared, her mind a blank, white static of pure shock. *Standing?* The eighteen-year-old Alex she had targeted in college, the quiet boy whose meddling cousin and red-haired shadow had humiliated her in front of everyone, couldn't do that. Her entire bitter narrative of him as a helpless, dependent boy who needed *her* had been built on the foundation of that manual chair. To see him standing, tall and confident, was a direct, physical refutation of everything she had told herself for seven years. Her first thought was a surge of pure, venomous rage: *He was faking it. He was never that bad.*
 
 Vera stared, her mind a blank, white static of pure shock. *Standing?* The Alex she knew, the Alex she had "cared for," couldn't do that. Her entire narrative of him as a helpless, dependent boy she had rescued was built on the foundation of that chair. To see him standing, tall and confident, was a direct, physical refutation of her entire history. Her first thought was a surge of pure, venomous rage: *He was faking it. He was never that bad. He was just using me.*
 
@@ -16286,7 +16852,7 @@ Alex listened, his expression unreadable. He glanced at Chloé and Megan, who bo
 
 Lily took a deep breath. "She told me… everything, Alex. About how my mother targeted you in college when you were just eighteen, trying to isolate you from your family and speak over your voice until your friend Sarah stood beside you on campus and you ended things yourself. And she told me that my mother then lied the next spring, claiming I was your child to extort your family, even though you're medically infertile. Nana explained what that meant too, and about the Cease and Desist letter Vera got."
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Megan Intercepts Vera:]*
 
 Lily took a deep breath. "She told me… everything, Alex. About how my mother targeted you in college when you were just eighteen, trying to isolate you from your family and speak over your voice until your cousin and Chloé shut her down. And she told me that my mother then lied the next spring, claiming I was your child to extort your family, even though you're medically infertile. Nana explained what that meant too, and about the Cease and Desist letter Vera got."
 
