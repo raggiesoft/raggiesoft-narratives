@@ -96,7 +96,7 @@ Alex just gave her a small, tired smile. The morning, as new and overwhelming as
 
 The Carter house was unusually quiet. Jessica was at Northwood High, and Cassie was at her own afternoon kindergarten session. For a few precious hours, the house belonged just to Alex and his grandmother. This was their time. The routine was always the same. Eleanor would wheel him into the kitchen and make him lunch—usually a simple grilled cheese sandwich, cut into perfect, crustless triangles, with a side of apple slices.
 
-After lunch, they would settle in the living room for their shared ritual: watching an episode of "Bookworm Adventures." It was the perfect show for Alex. It was calm, it was quiet, and it was about the one thing in the world he loved most: stories. He would sit in his chair, completely captivated by Mr. Andre's gentle voice.
+After lunch, they would settle in the living room for their shared ritual: watching an episode of "Storybook Horizon." It was the perfect show for Alex. It was calm, it was quiet, and it was about the one thing in the world he loved most: stories. He would sit in his chair, completely captivated by Mr. Andre's gentle voice.
 
 Around 2:45 PM, the front door would open, and Jessica, the oldest cousin, would arrive home from the high school bus. She'd usually just offer a quick "Hey, Alex," before disappearing into her room with the phone.
 
@@ -566,11 +566,11 @@ He had found his quiet place in the middle of the storm, and it was right here, 
 
 ***
 
-#### The Resonance Cascade
+#### Dimensional Breach
 
 The glow of a large CRT monitor was the only light in Alex's otherwise dark room. The sounds were a tense, atmospheric mix of humming fluorescent lights, distant, unearthly screams, and the sharp, percussive blast of a shotgun.
 
-He and Megan were deep in the Argos Science & Technology Division, the setting for the groundbreaking new game, "Resonance Cascade."
+He and Megan were deep in the Argos Science & Technology Division, the setting for the groundbreaking new game, "Dimensional Breach."
 
 The game was a single-player masterpiece. But that wasn't good enough for Alex. In a feat of programming genius far beyond his thirteen years, he had spent weeks painstakingly writing a mod that allowed for a crude but functional two-player cooperative mode. It was their secret project, their own private version of the game.
 
@@ -580,7 +580,7 @@ Their control scheme was a perfect, unspoken metaphor for their entire relations
 
 A horrifying, gurgling moan echoed from around the corner.
 
-"Nope, nope, bad hallway," Megan said, instinctively making their character backpedal. "That sounds like a Cascade Husk."
+"Nope, nope, bad hallway," Megan said, instinctively making their character backpedal. "That sounds like a Rift Husk."
 
 IT'S JUST ONE, Alex typed quickly into a small chat window on the screen. I CAN TAKE IT. GO FORWARD.
 
@@ -860,7 +860,7 @@ He spent the next half-hour giving her a full, enthusiastic demonstration, showi
 
 Then, with the technical demonstration complete, it was time for their real shared passion.
 
-RESONANCE CASCADE? Alex typed, a hopeful, mischievous glint in his eye.
+DIMENSIONAL BREACH? Alex typed, a hopeful, mischievous glint in his eye.
 
 Megan's face broke into a huge grin. "Oh, you are so on. I've been dying to see if we can beat that new level."
 
@@ -870,7 +870,7 @@ For the next two hours, they were a perfect, symbiotic team, deep in the alien-i
 
 On "three," she would strafe them out into the open, and Alex, with a single, precise click of the mouse, would blast the creature out of the air before it even had a chance to drop. Their teamwork was a beautiful, efficient, and deeply nerdy ballet.
 
-They were in the middle of an intense firefight with a group of Cascade Husks when the doorbell rang. Chloé had arrived. Alex, with a final, perfect shotgun blast, cleared the room.
+They were in the middle of an intense firefight with a group of Rift Husks when the doorbell rang. Chloé had arrived. Alex, with a final, perfect shotgun blast, cleared the room.
 
 SAVED BY THE BELL, he typed, a triumphant grin on his face.
 
@@ -1196,7 +1196,7 @@ This informal immersion became another layer of their bond. Québécois French w
 
 #### The Architect of The Codex
 
-A few weeks into their inseparable summer, on a lazy, hazy August afternoon, Alex's bedroom had been transformed into a high-tech design studio. His new obsession wasn't just playing "Resonance Cascade"; it was building it. The game had shipped with a powerful but complex level editor, a tool called "The Crucible," and Alex was determined to master it.
+A few weeks into their inseparable summer, on a lazy, hazy August afternoon, Alex's bedroom had been transformed into a high-tech design studio. His new obsession wasn't just playing "Dimensional Breach"; it was building it. The game had shipped with a powerful but complex level editor, a tool called "The Crucible," and Alex was determined to master it.
 
 His goal was ambitious: he wanted to recreate the most iconic scene from their new favorite movie, "The Codex"—the epic final shootout in the grand, marble-pillared lobby.
 
@@ -2870,7 +2870,7 @@ Chloé beamed, her heart swelling with pride for her strange, wonderful hometown
 
 #### The Montréal Rule
 
-The next morning dawned bright and clear at the Derby Line Inn. A palpable sense of excitement buzzed among the six of them as they gathered after breakfast. The plan for the day was their most ambitious yet: a day trip to Montréal. For the Millers, it was a chance to see a world-class city they'd never visited. For Alex, it was an adventure into the heart of the French-speaking world he was just beginning to explore.
+The next morning dawned bright and clear at the Canusa Border Inn. A palpable sense of excitement buzzed among the six of them as they gathered after breakfast. The plan for the day was their most ambitious yet: a day trip to Montréal. For the Millers, it was a chance to see a world-class city they'd never visited. For Alex, it was an adventure into the heart of the French-speaking world he was just beginning to explore.
 
 "Alright," James Miller said with a laugh as they all piled into the Mason minivan. "Should I even bother asking if we need our passports at this point?"
 
@@ -2996,7 +2996,7 @@ With that, they were back in the United States. As they drove towards the hotel,
 
 #### A Lesson in Chocolate and Law
 
-Back in the quiet comfort of their adjoining hotel rooms at the Derby Line Inn, a contented exhaustion had settled over the two families. The four parents were in one room, chatting softly as they wound down from the long, exciting day. In the connecting room, Alex and Chloé were settled in for the night, the door between the rooms propped open. Chloé was already in her pajamas, sitting cross-legged on the bed, while Alex was positioned in his wheelchair beside her, having just returned from using the bathroom.
+Back in the quiet comfort of their adjoining hotel rooms at the Canusa Border Inn, a contented exhaustion had settled over the two families. The four parents were in one room, chatting softly as they wound down from the long, exciting day. In the connecting room, Alex and Chloé were settled in for the night, the door between the rooms propped open. Chloé was already in her pajamas, sitting cross-legged on the bed, while Alex was positioned in his wheelchair beside her, having just returned from using the bathroom.
 
 The memory of the border crossing, and the strange inside joke between her father and the customs officer, was still fresh in his mind. He turned to Chloé, his expression serious and curious, and typed on his AAC.
 
@@ -3032,7 +3032,7 @@ Alex stared at her, processing the sheer absurdity of it. A law so strict it cou
 
 ### Part 3: The Forbidden Fruit
 
-The morning after their grand Montréal adventure, a relaxed, happy energy filled the two adjoining rooms at the Derby Line Inn. There was no pre-dawn rush today, no long drive home to prepare for. Instead, the day held the promise of a different kind of excitement: the Leclerc family reunion.
+The morning after their grand Montréal adventure, a relaxed, happy energy filled the two adjoining rooms at the Canusa Border Inn. There was no pre-dawn rush today, no long drive home to prepare for. Instead, the day held the promise of a different kind of excitement: the Leclerc family reunion.
 
 "Alright everyone," Sophie announced after breakfast, clapping her hands together. "The party at Geneviève's starts this afternoon. I promised her I would bring the famous sausages we bought, and it simply wouldn't be a proper Québec reunion without fresh cheese curds and ketchup chips. We must make a supply run to the *dépanneur*!"
 
@@ -3212,7 +3212,7 @@ For the final time on their trip, they made the short drive from Stanstead to th
 
 "You too, Beth," Thomas said, and with a final, friendly wave, they were back in the United States.
 
-A few minutes later, they arrived at the Derby Line Inn. The check-in was simple, and soon they were back in their adjoining rooms. The four parents congregated in the room with the two queen beds, talking in low, tired voices about the wonderful day.
+A few minutes later, they arrived at the Canusa Border Inn. The check-in was simple, and soon they were back in their adjoining rooms. The four parents congregated in the room with the two queen beds, talking in low, tired voices about the wonderful day.
 
 In the connecting room, Alex and Chloé were already getting ready for bed. The day had been incredible, but also incredibly draining for Alex. Chloé, knowing this, helped him get a glass of water and made sure his AAC was charging on the nightstand.
 
@@ -3902,9 +3902,9 @@ They showed her the remnants of their lasagna experiment and the DVD evidence of
 
 "And because my main device will be offline for a few hours," Alex's Quantum Communicator XT added. I WILL HAVE NO VOICE.
 
-Megan didn't hesitate. She immediately unzipped her own backpack and pulled out her sleek MagnaByte laptop. "Problem solved," she said, placing it on the desk next to his communicator. "It doesn't have your fancy software, but it's got MagnaWorks Suite. You can type in PageWrite, and we can be your voice. The three of us are a team."
+Megan didn't hesitate. She immediately unzipped her own backpack and pulled out her sleek MagnaByte laptop. "Problem solved," she said, placing it on the desk next to his communicator. "It doesn't have your fancy software, but it's got MagnaSuite. You can type in MagnaWriter, and we can be your voice. The three of us are a team."
 
-For the next three hours, the office was a hub of high-stakes, collaborative focus. Alex, the lead surgeon, performed the delicate digital operation. Chloé and Megan acted as his nurses, reading steps from the manual and handing him disks. For communication, Alex would type his thoughts into a blank PageWrite document, and one of the two women would read his words aloud, their voices a seamless, collaborative extension of his own.
+For the next three hours, the office was a hub of high-stakes, collaborative focus. Alex, the lead surgeon, performed the delicate digital operation. Chloé and Megan acted as his nurses, reading steps from the manual and handing him disks. For communication, Alex would type his thoughts into a blank MagnaWriter document, and one of the two women would read his words aloud, their voices a seamless, collaborative extension of his own.
 
 Part of the complex installation involved a special, secondary disc. Megan picked it up, her expression curious. "What's this one?"
 
@@ -4272,7 +4272,7 @@ Mr. Davies watched Alex with a quiet, professional curiosity. The device on his 
 
 He woke his AAC device up from sleep. But instead of the familiar, modern startup chime of Quantum OS XN, a different, much older sound suddenly echoed through the quiet lab—a tinny, digital, but iconic fanfare.
 
-TADA.WAV
+FANFARE.WAV
 
 Mr. Davies stopped mid-sentence. His head snapped up, a look of pure, baffled recognition on his face. He scanned the room, his eyes finally landing on Alex's workstation. Alex, for his part, looked the picture of innocence, as if the sound had come from somewhere else entirely.
 
@@ -5820,7 +5820,7 @@ She knew the neighborhood like the back of her hand. She made a quick left back 
 
 #### A Safe Harbor
 
-The drive to Virginia Dominion University was a peaceful, liberating journey. The tension of the confrontation with Vera slowly dissipated, replaced by the easy, familiar comfort of just being with Megan. When they arrived at her apartment-style dorm, Dominion Commons, she parked in a visitor spot and led him to the main front office.
+The drive to Virginia Dominion University was a peaceful, liberating journey. The tension of the confrontation with Vera slowly dissipated, replaced by the easy, familiar comfort of just being with Megan. When they arrived at her apartment-style dorm, Dominion Village, she parked in a visitor spot and led him to the main front office.
 
 Inside, she checked him in with the resident advisor on duty, officially documenting him as her overnight guest for the weekend. Once the paperwork was done, they exited the office and walked around the outside of the brick building to a quieter, residential entrance that was closer to her unit. The building had no central lobby, just long, anonymous hallways.
 
@@ -6010,9 +6010,9 @@ The insistent blare of an alarm clock cut through the quiet darkness of Megan’
 
 "Good morning, Alex," she whispered. "Time to get up. We've got a big day."
 
-The morning routine was a quiet dance of familiar, supportive choreography. Megan helped Alex with his morning needs, her movements efficient and completely devoid of the awkwardness or resentment he had grown used to. She helped him get dressed in a comfortable pair of jeans and a VDU sweatshirt she had bought for him the previous year. Once he was settled in his chair, she quickly got herself ready. By 6:10 AM, they were both ready to go, a full twenty minutes ahead of Megan’s self-imposed deadline to get from her apartment to the Sinclair Center for the 7:00 AM check-in.
+The morning routine was a quiet dance of familiar, supportive choreography. Megan helped Alex with his morning needs, her movements efficient and completely devoid of the awkwardness or resentment he had grown used to. She helped him get dressed in a comfortable pair of jeans and a VDU sweatshirt she had bought for him the previous year. Once he was settled in his chair, she quickly got herself ready. By 6:10 AM, they were both ready to go, a full twenty minutes ahead of Megan’s self-imposed deadline to get from her apartment to Monarch Commons for the 7:00 AM check-in.
 
-The VDU campus was quiet at this early hour, the air cool and crisp. They made their way to the Sinclair University Center, the bustling hub for the day's events. A long table draped in a VDU banner was set up for check-in, staffed by cheerful student volunteers.
+The VDU campus was quiet at this early hour, the air cool and crisp. They made their way to Monarch Commons, the bustling hub for the day's events. A long table draped in a VDU banner was set up for check-in, staffed by cheerful student volunteers.
 
 Megan wheeled Alex up to the table, her own smile bright and proud. "Good morning!" she said to the young woman holding a clipboard. "We're here for the Open House. I'm Megan Carter, a senior here," she explained, "and I'm showing my cousin, Alex Miller, around. He's a prospective student, and I thought the open house would be a great way for him to see the campus."
 
@@ -6026,7 +6026,7 @@ She led Alex into the large ballroom, where long tables were laden with pastries
 
 #### Opening Remarks
 
-At eight o'clock sharp, the low hum of conversation in the Sinclair Center ballroom quieted as a distinguished-looking woman in a VDU-blue blazer stepped up to the podium on stage.
+At eight o'clock sharp, the low hum of conversation in the Monarch Commons ballroom quieted as a distinguished-looking woman in a VDU-blue blazer stepped up to the podium on stage.
 
 "Good morning, everyone, and welcome to Virginia Dominion University!" she began, her voice warm and commanding. "My name is Dr. Evelyn Reed, and I have the distinct honor of serving as the President of this wonderful institution. On behalf of our entire faculty, staff, and student body, thank you so much for spending your Saturday with us."
 
@@ -6034,13 +6034,13 @@ Megan leaned over to Alex. "Dr. Reed is great," she whispered. "She actually kno
 
 Dr. Reed continued, her speech hitting all the familiar, comforting beats of an academic welcome. She acknowledged the importance of the college decision process for the families in the room. She spoke glowingly of VDU's mission to provide "a practical, hands-on education for the leaders and innovators of tomorrow."
 
-She highlighted a few points of pride—the brand-new Engineering and Computational Sciences building, the success of their "Griffins" basketball team in the previous year's tournament, and a recent grant awarded to the marine biology department.
+She highlighted a few points of pride—the brand-new Engineering and Computational Sciences building, the success of their "Admirals" basketball team in the previous year's tournament, and a recent grant awarded to the marine biology department.
 
 "Today is all about discovery," Dr. Reed said, gesturing to the crowd with an open, welcoming hand. "We want you to explore our beautiful campus, to visit our academic fair and speak with our world-class faculty. We want you to talk to our incredible students—they're the real heart of VDU, and they'll give you the real story."
 
 She gave them a quick overview of the day's schedule—campus tours first, then the residential life tour and lunch, followed by the academic fair in the afternoon.
 
-"So please," she concluded, her smile genuine and inviting, "be curious. Ask tough questions. And most importantly, try to picture yourself here, as part of the VDU family. We are so excited to see what the next generation of Griffins will achieve. Welcome to VDU, and have a fantastic day!"
+"So please," she concluded, her smile genuine and inviting, "be curious. Ask tough questions. And most importantly, try to picture yourself here, as part of the VDU family. We are so excited to see what the next generation of Admirals will achieve. Welcome to VDU, and have a fantastic day!"
 
 A wave of enthusiastic applause filled the ballroom. As the crowd began to organize into smaller tour groups, Megan turned to Alex. "Alright, cuz," she said with a grin. "Ready to see the sights?"
 
@@ -6048,7 +6048,7 @@ A wave of enthusiastic applause filled the ballroom. As the crowd began to organ
 
 #### The Campus Tour
 
-After the opening remarks from Dr. Reed, the large crowd in the Sinclair University Center was divided into smaller groups for the official campus tours. A cheerful sophomore named Emily, their designated tour guide, gathered their group near the main entrance.
+After the opening remarks from Dr. Reed, the large crowd in Monarch Commons was divided into smaller groups for the official campus tours. A cheerful sophomore named Emily, their designated tour guide, gathered their group near the main entrance.
 
 Megan wheeled Alex forward and introduced them with a proud, confident smile. "Hi, Emily. I'm Megan Carter, a senior here. This is my cousin, Alex Miller. He's a prospective student, and I told him the open house was the best way to really see the campus."
 
@@ -6060,7 +6060,7 @@ For Alex, the real tour was the one happening in quiet asides. As they passed th
 
 Her quiet, personal commentary transformed the generic tour into a rich, lived-in experience, a glimpse into the life she had built here.
 
-They eventually returned to the Sinclair Center, the tour having come to an end. Before the next event, the residential tour, was scheduled to begin, Alex knew he needed to use the restroom. The main restrooms in the bustling lobby were large, multi-stall affairs, completely impractical for his needs.
+They eventually returned to Monarch Commons, the tour having come to an end. Before the next event, the residential tour, was scheduled to begin, Alex knew he needed to use the restroom. The main restrooms in the bustling lobby were large, multi-stall affairs, completely impractical for his needs.
 
 He gave Megan a quick, knowing look. She understood immediately.
 
@@ -6070,7 +6070,7 @@ She led him away from the main lobby and down a quiet, little-used back hallway 
 
 Without a second thought, Megan took him into the women's restroom, locking the door behind them for privacy. She helped him with his toileting needs with the same familiar, easy confidence she had shown the night before. While she was in there, she took care of her own business. When they were both done, she washed her hands, helped him wash his, and unlocked the door.
 
-The entire process was a seamless, private act of care and practicality. They emerged back into the bustling Sinclair lobby just as the groups were forming for the next part of the day, their brief, necessary detour completely unnoticed by anyone else.
+The entire process was a seamless, private act of care and practicality. They emerged back into the bustling Monarch Commons lobby just as the groups were forming for the next part of the day, their brief, necessary detour completely unnoticed by anyone else.
 
 ### Part 3: The Residential Tour & The Second Video Call
 
@@ -6170,13 +6170,13 @@ Alex, who was meticulously de-boning a chicken thigh, just nodded, a look of pro
 
 #### Practicing for the Future
 
-After their restorative lunch of Hendy's famous fried chicken, the open house was moving into its final phase: the academic fair back at the Sinclair Center. Jefferson Hall was on the far edge of the VDU campus, a long and difficult push for a manual wheelchair. Fortunately, the university had pressed several of its student shuttle vans into service for the day, ferrying guests back and forth.
+After their restorative lunch of Hendy's famous fried chicken, the open house was moving into its final phase: the academic fair back at Monarch Commons. Jefferson Hall was on the far edge of the VDU campus, a long and difficult push for a manual wheelchair. Fortunately, the university had pressed several of its student shuttle vans into service for the day, ferrying guests back and forth.
 
 They boarded a small, accessible shuttle for the short ride. Inside, Megan leaned over to Alex, her voice a low, encouraging murmur. "Okay, so next up is the academic fair. I know your heart is set on NPU with Chloé—that's the plan, and it's a perfect one. But today... today is practice. It's a chance for you to talk to professors, to ask questions, to be a prospective student without any pressure. It's about remembering what it feels like to be excited about your own future, okay?"
 
 Alex understood completely. This wasn't about VDU. This was about healing. It was about reclaiming a part of himself that Vera's constant negativity and control had tried to extinguish. He gave her a firm, grateful nod.
 
-The ballroom in the Sinclair Center had been transformed. Dozens of tables were set up, each one draped in a VDU banner, representing a different academic department. It was a bustling, energetic marketplace of ideas.
+The ballroom in Monarch Commons had been transformed. Dozens of tables were set up, each one draped in a VDU banner, representing a different academic department. It was a bustling, energetic marketplace of ideas.
 
 With Megan by his side as a quiet, supportive presence, Alex navigated the crowd. He went directly to the two tables that mattered most to him.
 
@@ -6192,7 +6192,7 @@ The entire experience was a profound, confidence-building exercise. He was not t
 
 After the adrenaline of the elevator rescue and the comfort of a good meal, the open house officially concluded. The crowds of prospective students and their families began to disperse. Megan, however, had one more stop in mind.
 
-"I still have a ton of homework to do for my senior seminar," she explained as they left the Sinclair Center. "How about we go find a quiet corner in the library? It'll be a good way to decompress after... well, all of that."
+"I still have a ton of homework to do for my senior seminar," she explained as they left Monarch Commons. "How about we go find a quiet corner in the library? It'll be a good way to decompress after... well, all of that."
 
 The VDU library was a vast, modern building, its quiet, scholarly atmosphere a stark contrast to the boisterous energy of the open house. Just inside the entrance was a small, cozy coffee shop.
 
@@ -6210,7 +6210,7 @@ They found a perfect table in a quiet section of the library, nestled convenient
 
 For the first time in what felt like an eternity, Alex was able to open his CCHR homework files in a peaceful, public space without fear. There was no Vera looking over his shoulder, questioning his methods, interrupting his focus, or demanding his attention. There was just the quiet, companionable tapping of two keyboards, the occasional sip of hot chocolate, and the profound, wonderful sense of academic and emotional safety.
 
-Megan, noticing his focused calm, leaned over. "You know, you could probably get a whole week's worth of homework done right now," she whispered with a grin. "I'll make you a deal. You work ahead, and afterward, I'll treat you to dinner at that new chicken tender place in Griffin Square."
+Megan, noticing his focused calm, leaned over. "You know, you could probably get a whole week's worth of homework done right now," she whispered with a grin. "I'll make you a deal. You work ahead, and afterward, I'll treat you to dinner at that new chicken tender place in Admiral Square."
 
 Alex looked up from his screen, a look of pure, unadulterated contentment on his face. He was safe. He was productive. He was with his favorite person. He gave her a grateful nod and turned back to his work, feeling more like himself than he had in months.
 
@@ -6222,7 +6222,7 @@ After a few solid hours of uninterrupted work, Alex had not only caught up on hi
 
 Megan, true to her word, was impressed. "See?" she said, packing up her own books. "I told you that you were a genius. You've earned a reward."
 
-They left the library and took a short walk to Griffin Square, the bustling commercial hub adjacent to the campus. The sun was beginning to set, and the area was alive with the happy chatter of college students. Megan led him to a brightly lit, popular restaurant called "The Tender Shack." The air inside smelled incredible, a mouth-watering aroma of fried chicken and warm bread.
+They left the library and took a short walk to Admiral Square, the bustling commercial hub adjacent to the campus. The sun was beginning to set, and the area was alive with the happy chatter of college students. Megan led him to a brightly lit, popular restaurant called "The Tender Shack." The air inside smelled incredible, a mouth-watering aroma of fried chicken and warm bread.
 
 They ordered at the counter and found a small, accessible table. A few minutes later, their food arrived. Alex had ordered the sandwich combo. He took his first bite of the chicken tender sandwich and his eyes widened in surprise. It was delicious. But it was the other items on his plate that were a true revelation.
 
@@ -7633,7 +7633,7 @@ DAD, WERE THE BRAWLERS SUPPOSED TO WIN? ARE THEY A GOOD TEAM?
 
 James Miller's face lit up. It was the opening he'd been waiting for his entire life as a father and a fan. Before he could even launch into his speech, Megan jumped in from across the table, her own eyes alight with the passion of a true Boston fan.
 
-"Supposed to win?" Megan exclaimed. "Alex, they're one of the 'Original Six' teams. They're legends."
+"Supposed to win?" Megan exclaimed. "Alex, they're one of the 'Founding Six' teams. They're legends."
 
 "She's right, son," James said, taking over. "They're tough, they're gritty... they don't play that fancy, flashy game like some other teams," he said, pointedly not looking at Thomas or David. "They play hard-nosed, working-man's hockey. That's our team. The team of New England."
 
@@ -10499,7 +10499,7 @@ Alex was the lead analyst. His new Quantum Communicator Pro V, with its fast pro
 
 "Okay," Megan said, pointing to a promising-looking apartment complex on the map in Tacoma. "This one's in Pierce County. It's a nice building, and the rent is a little cheaper."
 
-Alex's fingers flew across his keyboard. He pulled up the bus schedule. PIERCE COUNTY IS AN OPTION, his device voiced. SOUND TRANSIT ROUTE 586 RUNS FROM THE TACOMA DOME STATION EXPRESS TO THE NPU CAMPUS. BUT... THE TRIP IS OVER AN HOUR EACH WAY IN RUSH HOUR TRAFFIC.
+Alex's fingers flew across his keyboard. He pulled up the bus schedule. PIERCE COUNTY IS AN OPTION, his device voiced. TAPS ROUTE 586 RUNS FROM THE TACOMA DOME STATION EXPRESS TO THE NPU CAMPUS. BUT... THE TRIP IS OVER AN HOUR EACH WAY IN RUSH HOUR TRAFFIC.
 
 "An hour on a bus, twice a day?" Chloé said, shaking her head. "That's a lot of lost study time. What about closer, in King County?"
 
@@ -10571,7 +10571,7 @@ Megan then leaned in. "Alex, can you check one more thing for me? What's the com
 
 Alex's fingers flew across his keyboard, a second window already open with the Transit Authority of the Puget Sound map. A moment later, he looked up, a slow, triumphant grin spreading across his face.
 
-SOUND TRANSIT ROUTE 535, his device stated. IT'S AN EXPRESS BUS. IT LEAVES FROM THE LYNNWOOD TRANSIT CENTER AND GOES DIRECTLY TO THE OVERLAKE TRANSIT CENTER IN REDMOND, RIGHT NEXT TO THE QUANTUM CAMPUS.
+TAPS ROUTE 535, his device stated. IT'S AN EXPRESS BUS. IT LEAVES FROM THE LYNNWOOD TRANSIT CENTER AND GOES DIRECTLY TO THE OVERLAKE TRANSIT CENTER IN REDMOND, RIGHT NEXT TO THE QUANTUM CAMPUS.
 
 It was a perfect trifecta. An apartment that was accessible for Alex, with an easy commute to NPU for him and Chloé, and an equally easy commute to Quantum for Megan.
 
@@ -10853,9 +10853,9 @@ As the bus pulled away from the station and merged onto the freeway, heading sou
 
 #### A Day in the City
 
-The TAPS Route 511 express bus dropped them off in the heart of downtown Seattle, directly in front of Midtown Plaza, a bustling, modern shopping center. The energy of the city was a vibrant, chaotic symphony, and the three of them stood on the corner for a moment, tourists in their new home, figuring out a plan.
+The TAPS Route 511 express bus dropped them off in the heart of downtown Seattle, directly in front of Westlake Plaza, a bustling, modern shopping center. The energy of the city was a vibrant, chaotic symphony, and the three of them stood on the corner for a moment, tourists in their new home, figuring out a plan.
 
-Their first stop was a short, flat walk away: The Harbor Market. It was a glorious assault on the senses—the vibrant colors of flower bouquets, the shouts of fishmongers, the smell of fresh-baked pastries and the salty brine of the sea. They navigated the crowded aisles, Megan buying a small, handcrafted souvenir, and all three of them marveling at the sheer, chaotic energy of the place.
+Their first stop was a short, flat walk away: Pioneer Public Market. It was a glorious assault on the senses—the vibrant colors of flower bouquets, the shouts of fishmongers, the smell of fresh-baked pastries and the salty brine of the sea. They navigated the crowded aisles, Megan buying a small, handcrafted souvenir, and all three of them marveling at the sheer, chaotic energy of the place.
 
 From there, Chloé, the designated navigator, had a plan. "Okay," she said, looking at a city map on her phone. "The next stop is up the hill. A very, *very* big hill." She pointed up the impossibly steep incline of a nearby street, a legacy of the infamous Denny Regrade that had flattened some parts of the city while leaving others as near-cliffs. "There is no way we're trying to push Alex's chair up that. It's too steep even for the power assist."
 
@@ -10863,7 +10863,7 @@ AGREED, Alex's device voiced. EVEN MY CHAIR HAS LIMITS. THAT IS A WALL, NOT A HI
 
 "Exactly," Chloé said. "So, we take the scenic route."
 
-She led them to the nearby station for the SkyLink, the city's elevated monorail. The ride itself was an adventure, a futuristic glide high above the city streets, offering breathtaking views. It dropped them off just a few blocks from their next destination: The Sky Spire.
+She led them to the nearby station for the SkyLink, the city's elevated monorail. The ride itself was an adventure, a futuristic glide high above the city streets, offering breathtaking views. It dropped them off just a few blocks from their next destination: the Century Spire.
 
 They ascended the iconic tower in a glass elevator, the city shrinking below them. From the observation deck, the view was staggering—a 360-degree panorama of the city, the deep blue of Puget Sound, and the distant, snow-capped peak of Tahoma.
 
@@ -11231,7 +11231,7 @@ Alex and Megan exchanged a look of pure, competitive fire. He grinned. YOU’RE 
 
 "Hope you like wearing stars and stripes, Chloé!" Megan added, her own voice full of a confident, teasing challenge.
 
-The game went to sudden-death overtime. The tension was now a religious fervor. Two minutes in, a Canadian forward streaked down the side, took a pass, and fired the "Golden Goal."
+The game went to sudden-death overtime. The tension was now a religious fervor. Two minutes in, a Canadian forward streaked down the side, took a pass, and fired the sudden-death golden goal.
 
 The silence didn't just break; it exploded. The bar erupted into a single, deafening roar of pure, cathartic joy. Chloé was screaming, jumping, completely lost in the moment, hugging her aunt and uncle.
 
@@ -11279,7 +11279,7 @@ Alex and Megan exchanged a look of dawning horror. WHAT ELSE? Alex's AAC device 
 
 "*C'est les couleurs du gagnant pour le reste du voyage. Entièrement,*" Chloé declared, her eyes sparkling. (It's the winner's colors for the rest of the trip. Entirely.)
 
-Uncle David, who had overheard, let out a booming laugh. "She is right! You cannot wear your American pants with those glorious jerseys! It is a crime against hockey! There is a National Sports Co. on the way out of the city, we must stop!"
+Uncle David, who had overheard, let out a booming laugh. "She is right! You cannot wear your American pants with those glorious jerseys! It is a crime against hockey! There is a Northern Athletics Outfitter on the way out of the city, we must stop!"
 
 The decision was, of course, unanimous among the Canadians. A short drive later, they pulled into the packed parking lot of the sporting goods store. The moment Alex and Megan wheeled/walked inside, wearing the Canadian jerseys, they were met with knowing grins and a chorus of "Go Canada!" from the staff and other celebrating shoppers. It was a fresh wave of good-natured humiliation.
 
@@ -11311,7 +11311,7 @@ Alex and Megan endured the indignity of having the red fleece pants held up agai
 
 He and Mathieu presented Alex and Megan each with a classic, bright red and white toque, the word <aac>Canada</aac> knitted across the front. Chloé gleefully paid for the two new, complete "wardrobes of shame."
 
-Back in the van, they sat in the back, now fully decked out in Canadian colors from head to toe. The drive back to the hotel in Stanstead was filled with the family's triumphant rehashing of every great save, every brilliant pass, and, of course, the legendary "Golden Goal." For Alex and Megan, it was a long, quiet, and deeply painful ninety-minute drive.
+Back in the van, they sat in the back, now fully decked out in Canadian colors from head to toe. The drive back to the hotel in Stanstead was filled with the family's triumphant rehashing of every great save, every brilliant pass, and, of course, the legendary golden goal. For Alex and Megan, it was a long, quiet, and deeply painful ninety-minute drive.
 
 When they finally got back to their hotel room, Alex and Megan looked at their reflections in the mirror. Two people they barely recognized, draped in the colors of the rival nation, stared back. They had made a bet, and they had lost. And they both knew, with a sinking heart, that they would have to wake up and put on this uniform of defeat all over again tomorrow.
 
@@ -11347,7 +11347,7 @@ Alex, flanked by his two favorite women in the whole wide world, a warm, safe, a
 
 #### The Uniform of Defeat
 
-The morning after the Golden Goal, Alex Miller and Megan Carter woke in their Stanstead hotel room to the sight of two bright red piles of fleece and polyester lying on two chairs. Their sentences.
+The morning after the overtime golden goal, Alex Miller and Megan Carter woke in their Stanstead hotel room to the sight of two bright red piles of fleece and polyester lying on two chairs. Their sentences.
 
 With deep, theatrical sighs of condemned prisoners, they began the process of dressing. The slightly-too-large Canadian jerseys were first, followed by the ridiculously bright red fleece pants. They pulled on the maple leaf socks. The final piece for both was the red and white headwear.
 
@@ -11747,7 +11747,7 @@ The officer, a bit surprised but pleased by her fluent French, took the offered 
 
 "*Juste un petit week-end touristique à Vancouver,*" Chloé explained, before seamlessly switching to English for Megan's benefit. "And a bit of research for a project."
 
-The officer nodded, processing their documents. Alex, using his AAC device, added in perfect Québécois French, NOUS ALLONS VOIR LES HABITATS DES ANIMAUX AU PARC STANLEY ET À LA MONTAGNE GROUSE. (We're going to see the animal habitats at Stanley Park and Grouse Mountain.)
+The officer nodded, processing their documents. Alex, using his AAC device, added in perfect Québécois French, NOUS ALLONS VOIR LES HABITATS DES ANIMAUX AU PARC STANLEY ET AU SOMMET SUMMIT. (We're going to see the animal habitats at Stanley Park and Summit Peak.)
 
 "*Ah, pour un projet? Très intéressant,*" the officer said, his curiosity piqued. He asked a few more standard questions, and then handed back their documents with a genuine smile. "*Eh bien, profitez bien de votre fin de semaine. Bienvenue au Canada.*" (Well, enjoy your weekend. Welcome to Canada.)
 
@@ -11757,19 +11757,19 @@ After clearing customs, they drove the short distance to the park-and-ride, left
 
 #### The Peak of the City
 
-Sunday morning began with a smooth, practiced efficiency. The three of them checked out of their Surrey hotel, loaded their weekend bags into the van, and drove the short distance back to the Scott Road SkyLink Station. After parking their car for the day, they were back on the MVTA system, ready for a day focused on the mountains that form a majestic backdrop to the city.
+Sunday morning began with a smooth, practiced efficiency. The three of them checked out of their Surrey hotel, loaded their weekend bags into the van, and drove the short distance back to the Scott Road SkyLink Station. After parking their car for the day, they were back on the PacificLink system, ready for a day focused on the mountains that form a majestic backdrop to the city.
 
-Their journey was a multi-stage transit adventure. They took the SkyLink to the bustling, fully accessible Waterfront Station, then followed the signs for the Harbour Ferry. The ferry, a wide, stable catamaran, offered them a stunning view of the city skyline and the iconic sails of Canada Place as it zipped across the Burrard Inlet.
+Their journey was a multi-stage transit adventure. They took the SkyLink to the bustling, fully accessible Waterfront Station, then followed the signs for the Harbour Ferry. The ferry, a wide, stable catamaran, offered them a stunning view of the city skyline and the iconic white sails of the Waterfront Pavilion as it zipped across the Burrard Inlet.
 
 "This is way better than driving," Megan said, her face pressed against the window like an excited tourist. "Look at that view!"
 
 On the other side, at Lonsdale Quay, they made a seamless transfer to an accessible bus that wound its way up through the hills of North Vancouver. Their first stop was the "Lynn Canyon Salmon Hatchery." They spent an hour there, fascinated. It was a perfect research opportunity. Alex took dozens of photos, his mind already designing a potential salmon run exhibit for their own future centre.
 
-Their final destination was the main event. The bus dropped them at the base of "Summit Peak." They boarded the Skyride, a large aerial tramway that offered a breathtaking, panoramic journey up the steep mountainside. Below them, the dense green of the Douglas firs stretched out, and the city and ocean grew smaller and more spectacular with every foot they climbed.
+Their final destination was the main event. The bus dropped them at the base of "Summit Peak." They boarded the Summit Tram, a large aerial tramway that offered a breathtaking, panoramic journey up the steep mountainside. Below them, the dense green of the Douglas firs stretched out, and the city and ocean grew smaller and more spectacular with every foot they climbed.
 
-At the summit, the air was crisp and cool. The view was even more stunning than from Mount Royal in Montréal. But their main goal was the Grizzly Bear Refuge. In a large, protected, and naturalistic habitat, they watched two massive grizzly bears, Grinder and Coola, foraging and playing. They stood for a long time, observing the bears and studying the design of the ethical enclosure. It was direct, powerful inspiration for the kind of large-scale, respectful habitats they dreamed of building.
+At the summit, the air was crisp and cool. The view was even more stunning than from Mount Royal in Montréal. But their main goal was the Grizzly Bear Refuge. In a large, protected, and naturalistic habitat, they watched two massive grizzly bears, Kodiak and Sitka, foraging and playing. They stood for a long time, observing the bears and studying the design of the ethical enclosure. It was direct, powerful inspiration for the kind of large-scale, respectful habitats they dreamed of building.
 
-As the afternoon began to wane, they took the Skyride back down the mountain, their minds buzzing with new ideas. They retraced their path—bus, Harbour Ferry, SkyLink—arriving back at their car in Surrey as the sun began to dip towards the horizon.
+As the afternoon began to wane, they took the Summit Tram back down the mountain, their minds buzzing with new ideas. They retraced their path—bus, Harbour Ferry, SkyLink—arriving back at their car in Surrey as the sun began to dip towards the horizon.
 
 They joined the line of cars for the U.S. border, the queue moving slowly through the manicured lawns and flowerbeds of Peace Arch Park. As they waited, Alex looked out the window at the grand white arch and the people strolling freely across the invisible border line within the park's boundaries.
 
@@ -11783,7 +11783,7 @@ I’D LIKE THAT, Alex voiced, and they all smiled at the thought of a future, si
 
 When they finally pulled up to the U.S. CBP booth, the officer was professional and efficient. As required, all three of them presented their U.S. passports and NEXUS cards. The officer asked them what they were bringing back from Canada.
 
-"Just some smoked salmon we bought at the Granville Island Market," Chloé replied, "and about a thousand ideas."
+"Just some smoked salmon we bought at the False Creek Public Market," Chloé replied, "and about a thousand ideas."
 
 The officer just nodded, the declaration of smoked salmon being a common one at this particular crossing. He waved them through. They drove south on I-5, back towards Lynnwood, the successful weekend trip a solid, foundational pillar for the new, shared dream they were now more determined than ever to build.
 
@@ -11863,7 +11863,7 @@ The week following their joyful announcement was a whirlwind of happy, chaotic, 
 
 The energy was beautiful, but the logistics were a nightmare.
 
-"I found a place online called the 'Auberge du Lac,'" Emily Miller said excitedly from her living room, holding a printed photo up to her webcam. "It looks gorgeous, right on the water!"
+"I found a place online called the 'Auberge des Érables,'" Emily Miller said excitedly from her living room, holding a printed photo up to her webcam. "It looks gorgeous, right on the water!"
 
 "*Oui, c'est très beau,*" Aunt Geneviève's voice came from the Stanstead window, her tone a little hesitant. "But the main hall has three steps down to the dance floor, and the bathrooms are tiny. It is not possible for Alex." (Yes, it's very beautiful.)
 
@@ -11977,7 +11977,7 @@ A SCRIPT, his Quantum Design Studio voiced. FOR THE VOWS. TO AUTOMATE THE BILING
 
 Chloé looked over, a look of profound, loving awe on her face. Of course. This is how he would perfect his promise.
 
-Megan wheeled her office chair closer, her eyes scanning the lines of AutoHotkey code appearing on his screen. She saw him define variables for the French and English text, create a reusable function, and then she saw him start to build a clever loop to pause the script.
+Megan wheeled her office chair closer, her eyes scanning the lines of KeyScript code appearing on his screen. She saw him define variables for the French and English text, create a reusable function, and then she saw him start to build a clever loop to pause the script.
 
 "Wait a second," she said, her voice full of a coder's genuine appreciation. "Is that a pixel check? You're not using a fixed delay, you're having the script actually <aac>watch</aac> the AAC's 'speaking' icon to know when it's done?" She let out a low whistle. "Alex, that's brilliant. That's so much more elegant and reliable than just guessing the timing."
 
@@ -11993,7 +11993,7 @@ Chloé, watching them, her own heart full to bursting, couldn't have agreed more
 
 #### The Birth of an Idea
 
-The emotional high from his Vow Script still lingered in the small office. Chloé and Megan were still talking about it, their voices a happy, admiring hum. But Alex, while pleased with their reaction, was already bothered. He looked at the AutoHotkey script on his screen, a quiet, professional dissatisfaction settling in.
+The emotional high from his Vow Script still lingered in the small office. Chloé and Megan were still talking about it, their voices a happy, admiring hum. But Alex, while pleased with their reaction, was already bothered. He looked at the KeyScript script on his screen, a quiet, professional dissatisfaction settling in.
 
 The pixel check was a clever solution, a neat trick. But it was a hack. It was an external tool looking in, guessing at the state of the software. It was not an elegant or robust solution. A proper system, a *real* system, wouldn't need a hack. It would have the functionality built right in.
 
@@ -12109,7 +12109,7 @@ She saw a flicker of disappointment in his eyes and immediately softened her app
 
 Alex, trusting her completely, gave a small nod.
 
-Megan opened her own MagnaByte laptop and launched her copy of "VectorForge," a powerful, professional-grade vector graphics program known for being a direct and user-friendly competitor to the bloated and, in her opinion, user-hostile Aura Creative Suite. She took a quick digital photo of Alex's logo concept and imported it into the program.
+Megan opened her own MagnaByte laptop and launched her copy of "CanvasVector," a powerful, professional-grade vector graphics program known for being a direct and user-friendly competitor to the bloated and, in her opinion, user-hostile Vertex Creative Studio. She took a quick digital photo of Alex's logo concept and imported it into the program.
 
 For the next hour, she worked with the speed and precision of a true professional, with Alex and Chloé watching, completely captivated. She wasn't changing his idea; she was elevating it. She used the bezier tool to trace his rough lines, creating perfectly smooth, scalable curves. She experimented with different font pairings for the "Echo Bridge" text, showing him how a serif font could convey tradition and trust, while a sans-serif felt more modern and innovative.
 
@@ -12131,13 +12131,13 @@ The weekend after the "Echo Bridge" project was born, it was time to get back to
 
 For the next hour, she was a master of logistics. She had created a detailed digital presentation, complete with photos, floor plans she had sketched herself, and precise measurements she had taken with her own tape measure.
 
-"First," she began, sharing her screen, "is the Auberge du Lac. The view is magnificent, as your mother said. However," she pulled up a photo of three stone steps, "there is no ramp to the main dining hall. They say they can build a temporary wooden one, but I do not trust it. The bathrooms are also too small. It is beautiful, but it is not safe. It is out."
+"First," she began, sharing her screen, "is the Auberge des Érables. The view is magnificent, as your mother said. However," she pulled up a photo of three stone steps, "there is no ramp to the main dining hall. They say they can build a temporary wooden one, but I do not trust it. The bathrooms are also too small. It is beautiful, but it is not safe. It is out."
 
 She moved to the next option, a historic hall in Magog. "*Absolument pas,*" Uncle David boomed from beside her. "The ramp to the entrance is a mountain! I almost fell just walking up it!"
 
 Alex, Chloé, and Megan watched, a mixture of gratitude and profound respect on their faces. Geneviève wasn't just looking at venues; she was seeing them through Alex's eyes, anticipating every potential barrier with a fierce, protective love.
 
-"And finally," Geneviève said, a triumphant smile on her face, "we have the winner. Le Manoir Hovey, on the shores of Lake Massawippi."
+"And finally," Geneviève said, a triumphant smile on her face, "we have the winner. Le Manoir Massawippi, on the shores of Lake Massawippi."
 
 She pulled up a series of photos. It was a beautiful, elegant country manor. "It is perfect," she declared. "There is a smooth, stone ramp to the main entrance. The ballroom is on the first floor, no stairs. They have a massive, fully accessible bathroom on the same level. And the gardens..." She showed them a photo of a beautiful, wide, flagstone terrace overlooking the lake. "You can have the ceremony right here. It is private, it is beautiful, and it is completely accessible."
 
@@ -12147,7 +12147,7 @@ IT'S PERFECT, Alex's Quantum Design Studio voiced, the words full of a quiet, ha
 
 "It really is," Chloé breathed, her own eyes shining. "Tante Geneviève, you are a miracle worker."
 
-"I am simply a woman with a measuring tape and a mission," Geneviève replied with a proud, happy laugh. "So, it is decided? We book Le Manoir?"
+"I am simply a woman with a measuring tape and a mission," Geneviève replied with a proud, happy laugh. "So, it is decided? We book Le Manoir Massawippi?"
 
 YES, Alex typed. "Yes!" Chloé and Megan said in unison.
 
@@ -12159,7 +12159,7 @@ The decision was made. Thanks to the tireless, loving work of their "boots on th
 
 The week after Geneviève's triumphant report was a flurry of logistical activity. The mission: to turn the plan into a series of non-refundable confirmations. The Lynnwood apartment was once again a command center, but this time, the energy was one of joyful, irreversible momentum.
 
-It all started with the venue. On a Tuesday evening, the three of them gathered around the laptop for a video call with Aunt Geneviève and a representative from Le Manoir Hovey. After a final walkthrough of the accessibility features via webcam, Chloé took a deep, steadying breath. "It's perfect," she said, looking at Alex and Megan. "Should we do it?"
+It all started with the venue. On a Tuesday evening, the three of them gathered around the laptop for a video call with Aunt Geneviève and a representative from Le Manoir Massawippi. After a final walkthrough of the accessibility features via webcam, Chloé took a deep, steadying breath. "It's perfect," she said, looking at Alex and Megan. "Should we do it?"
 
 YES, Alex's device voiced, a note of profound, happy certainty in its tone.
 
@@ -12249,11 +12249,11 @@ Across the lawn, the Mason house was the hub for "Team Logistics." James, Thomas
 
 And in the quiet sanctuary of his old bedroom on Lisa Court, Alex Miller was at the Groom's Command Center. The happy, chaotic sounds of "Team Attire" and "Team Logistics" were a distant, comforting hum. Here, in his own space, he was not just a passenger in the operation; he was a key player.
 
-He finished his video call with the events manager at Le Manoir Hovey, having used his Quantum Design Studio to meticulously review the final accessibility plan for the venue, confirming ramp gradients and doorway clearances with the precision of an engineer. After the call, a quiet, profound sense of focus settled over him. He turned to the most important task of the day.
+He finished his video call with the events manager at Le Manoir Massawippi, having used his Quantum Design Studio to meticulously review the final accessibility plan for the venue, confirming ramp gradients and doorway clearances with the precision of an engineer. After the call, a quiet, profound sense of focus settled over him. He turned to the most important task of the day.
 
 He didn't open a third-party application. He launched his own software, Echo Bridge Axon. The elegant interface, with the logo Megan had perfected, filled the screen. This was his creation, born from a moment of inspiration just a few weeks ago, and now it was the vessel for the most important words of his life.
 
-He loaded the .axs (Axon Script) file for his wedding vows. The initial, clever AutoHotkey script he had first written was a good "hack," but this was a real solution. This was *his* solution. He clicked "Run Diagnostic." The software whirred for a moment, then a small window popped up: System Check Complete. All Voice Synthesizers and Scripting Commands Operating at 100% Efficiency.
+He loaded the .axs (Axon Script) file for his wedding vows. The initial, clever KeyScript macro he had first written was a good "hack," but this was a real solution. This was *his* solution. He clicked "Run Diagnostic." The software whirred for a moment, then a small window popped up: System Check Complete. All Voice Synthesizers and Scripting Commands Operating at 100% Efficiency.
 
 He took a deep, steadying breath and executed the full script as a final test.
 
@@ -12311,7 +12311,7 @@ In the quiet of the Leclerc house, the three of them found their familiar rhythm
 
 #### Les Préparatifs
 
-The day of their wedding dawned bright and clear over the Eastern Townships, the surface of Lake Massawippi a glittering sheet of glass. At Le Manoir Hovey, the atmosphere was a quiet hum of joyful, nervous energy.
+The day of their wedding dawned bright and clear over the Eastern Townships, the surface of Lake Massawippi a glittering sheet of glass. At Le Manoir Massawippi, the atmosphere was a quiet hum of joyful, nervous energy.
 
 In the bridal suite, a beautiful, sun-drenched room overlooking the gardens, a scene of loving, feminine chaos was unfolding. The room was a symphony of soft Québécois French, laughter, and the scent of hairspray and fresh flowers. Chloé sat in a tall chair, a professional stylist putting the finishing touches on her hair, while her mother, Sophie, knelt beside her, a look of profound, tearful pride on her face.
 
@@ -12349,7 +12349,7 @@ He held on for a long moment, drawing on her strength. He was terrified. But he 
 
 #### La Cérémonie
 
-The late afternoon sun cast a golden, shimmering light across Lake Massawippi. On the flagstone terrace of Le Manoir Hovey, guests were seated, a happy, bilingual murmur filling the air. At the front, under a simple, elegant floral arch, a secular celebrant stood smiling, ready to begin.
+The late afternoon sun cast a golden, shimmering light across Lake Massawippi. On the flagstone terrace of Le Manoir Massawippi, guests were seated, a happy, bilingual murmur filling the air. At the front, under a simple, elegant floral arch, a secular celebrant stood smiling, ready to begin.
 
 The music began. Megan Carter, the proud Best Woman, walked down the aisle first, her expression a perfect blend of joy and sisterly pride. Then came Chloé, on the arm of her father, Thomas. She was radiant, her simple, elegant dress catching the light, her eyes fixed on one person and one person only.
 
@@ -12363,7 +12363,7 @@ Chloé went first. Her voice, thick with emotion but steady and clear, recited t
 
 Then, it was Alex's turn.
 
-A profound, expectant silence fell over the terrace. Chloé and Megan looked at him, their expressions full of love, expecting him to bring out the AutoHotkey script they had seen him practice. Instead, he simply took a deep breath.
+A profound, expectant silence fell over the terrace. Chloé and Megan looked at him, their expressions full of love, expecting him to bring out the KeyScript script they had seen him practice. Instead, he simply took a deep breath.
 
 His Quantum Design Studio device came to life. The voice that emerged was a perfect, seamless, and flawless bilingual delivery of his vows. It spoke in heartfelt Québécois French, paused for a beat, and then delivered the perfect English translation. There were no clicks, no awkward pauses, no external scripts. It was just his voice, speaking his promises, perfectly.
 
@@ -12393,7 +12393,7 @@ He looked at them, at his wife and his Best Woman, his two anchors, and slowly, 
 
 #### La Réception
 
-The reception was delayed by fifteen minutes, a small pause that went unnoticed by the guests who were happily mingling and enjoying mocktails in the grand ballroom of Le Manoir Hovey. In the small, quiet "safe room" just off the main hall, the final aftershocks of Alex's emotional overload were subsiding.
+The reception was delayed by fifteen minutes, a small pause that went unnoticed by the guests who were happily mingling and enjoying mocktails in the grand ballroom of Le Manoir Massawippi. In the small, quiet "safe room" just off the main hall, the final aftershocks of Alex's emotional overload were subsiding.
 
 He sat in his power chair, a glass of cold water in his hand, flanked by his two anchors. Chloé was gently dabbing his tear-streaked face with a napkin, while Megan was murmuring a low, funny, and completely ridiculous story about one of her college professors. It was a perfect, two-pronged approach of gentle care and humorous distraction.
 
@@ -12917,7 +12917,7 @@ Reluctantly, she pulled on the black and gold fleece pants, the socks, the sligh
 
 They took The B to the parade route, which was already packed shoulder-to-shoulder with thousands of ecstatic fans. The moment Chloé, in her full Voyageurs-fan-in-Brawlers-clothing glory, stepped onto the street, the good-natured teasing began. A group of college kids started a "Let's Go Brawlahs!" chant in her direction. Chloé just smiled a tight, pained smile and endured it.
 
-They found a spot with a good view of the street. As the duck boats carrying the victorious players rolled by, the crowd's roar was deafening. James, in his element, made sure everyone around them knew the story.
+They found a spot with a good view of the street. As the open-top amphibious parade boats carrying the victorious players rolled by, the crowd's roar was deafening. James, in his element, made sure everyone around them knew the story.
 
 "See her?" he'd yell to a group of nearby fans, pointing a proud thumb at Chloé. "She's a die-hard Montréal Voyageurs fan! All the way from Québec! She lost a very important bet last night!"
 
@@ -12965,7 +12965,7 @@ Chloé just shot him a look of pure, loving, and utterly defeated annoyance. The
 
 #### Breakfast with the Enemy
 
-The next morning, the family convoy set out for a Rhode Island institution: BayView Creamery. They went to Store Number 1, the original location in Middletown, a place James Miller had been going to his entire life.
+The next morning, the family convoy set out for a Rhode Island institution: BayFront Creamery. They went to Store Number 1, the original location in Middletown, a place James Miller had been going to his entire life.
 
 "Ah, out in the country," James said with a nostalgic sigh as they pulled into the parking lot. "This was all farmland when I was a kid. You came out here for an ice cream, it felt like a real trip."
 
@@ -12975,7 +12975,7 @@ The waitress, a cheerful woman with a thick local accent, came over. "Well now, 
 
 "Just coffee, please. Black," Chloé managed, her smile tight and pained.
 
-James, Megan, and Alex all ordered the restaurant's signature platter, the "BayView Bovine Breakfast," and with it, a regional delicacy. "And we'll all have a Coffee Milk," James added.
+James, Megan, and Alex all ordered the restaurant's signature platter, the "BayFront Bovine Breakfast," and with it, a regional delicacy. "And we'll all have a Coffee Milk," James added.
 
 Sophie Mason, seated next to her husband Thomas, looked curious. "Coffee Milk? What is that?"
 
@@ -13789,7 +13789,7 @@ The sound that escaped Alex was a raw, guttural cry of pure, explosive joy. Mega
 
 The grant didn't just give them money; it gave them the power to act. The first call they made was to a real estate agent. A week later, the three of them were standing on a beautiful, wooded 10-acre plot of land in Lynnwood. The air was cool and smelled of damp earth and pine. They had just signed the papers. It was theirs.
 
-Chloé held up her phone, a map of the TAPS system glowing on the screen. She pointed to a cluster of bus stop icons just a short, accessible walk from their new property line. "There it is," she said, her voice full of a quiet, triumphant satisfaction. "Route 112. And the Swift Orange Line. It took us two years of searching to find land this perfect that was this close to the Transit Center, but it was non-negotiable."
+Chloé held up her phone, a map of the TAPS system glowing on the screen. She pointed to a cluster of bus stop icons just a short, accessible walk from their new property line. "There it is," she said, her voice full of a quiet, triumphant satisfaction. "TAPS Route 112. And the TAPS Orange Rapid Line. It took us two years of searching to find land this perfect that was this close to the Transit Center, but it was non-negotiable."
 
 IT HAS TO BE ACCESSIBLE, Alex's device voiced. FOR EVERYONE. THE VOLUNTEERS, THE STAFF... THE KIDS WHO COME TO VISIT.
 
@@ -14037,7 +14037,7 @@ Megan, the resident MagnaByte expert, took the lead. "Alright, cuz," she said, a
 
 She guided him through the sleek, user-friendly MagnaByte setup process. Chloé sat nearby, a cup of coffee in her hand, a look of fond, amused pride on her face as she watched the two tech geniuses in her life bond over a new piece of hardware.
 
-The moment the new, vibrant desktop appeared on the screen, Alex didn't explore the pre-installed creative software. He had a single, clear, and immediate mission. He opened the SafariQuest browser and, with a few deft keystrokes, navigated to a developer's website.
+The moment the new, vibrant desktop appeared on the screen, Alex didn't explore the pre-installed creative software. He had a single, clear, and immediate mission. He opened the MagnaWeb browser and, with a few deft keystrokes, navigated to a developer's website.
 
 "What are you doing?" Chloé asked, curious.
 
@@ -14109,7 +14109,7 @@ Seamless Cloud Syncing: A user's custom dictionary and scripts, once created on 
 
 A Smarter Predictive Engine: The software had moved beyond simple word prediction and could now suggest entire, context-appropriate phrases.
 
-And with the launch of Axon 2.0 for Quantum OS, Alex achieved his next great milestone: the official, public release of Echo Bridge Axon for mOS and mPadOS. His dream was now officially cross-platform. He had even begun the early, difficult work of planning a version for the complex magnaOS.
+And with the launch of Axon 2.0 for Quantum OS, Alex achieved his next great milestone: the official, public release of Echo Bridge Axon for mOS and mPadOS. His dream was now officially cross-platform. He had even begun the early, difficult work of planning a version for the complex MagnaOS.
 
 One evening, after a long day on the muddy construction site, the three of them were in their office, a quiet, focused energy in the room. Alex had just put the finishing touches on a crucial piece of the new Axon software.
 
@@ -14137,7 +14137,7 @@ Chloé and Megan just stared, a look of pure, unadulterated awe on their faces. 
 
 The year 2025 was a blur of concrete, code, and contracts. While the physical structure of the Lynnwood Discovery and Care Center was taking shape, Alex was deep in the digital architecture of its future. His primary focus was refining and improving Echo Bridge Axon, but a new, fascinating side project had captured his imagination.
 
-In his downtime, he had become obsessed with the challenge of porting his software to a completely different ecosystem. He would spend hours on his MagnaByte laptop, which was running the latest version of MagnaCode Studio, meticulously rewriting his Quantum Sharp codebase and redesigning his interface for the elegant world of magnaOS. He already had a rough, but functional, alpha-quality prototype that he could compile and run natively on the machine. It was a personal challenge, a puzzle he was determined to solve.
+In his downtime, he had become obsessed with the challenge of porting his software to a completely different ecosystem. He would spend hours on his MagnaByte laptop, which was running the latest version of MagnaCode Studio, meticulously rewriting his Quantum Sharp codebase and redesigning his interface for the elegant world of MagnaOS. He already had a rough, but functional, alpha-quality prototype that he could compile and run natively on the machine. It was a personal challenge, a puzzle he was determined to solve.
 
 He had no idea that this quiet passion project was about to become the key to their future.
 
@@ -14175,7 +14175,7 @@ Alex found the perfect space: a small, accessible office suite for rent in a mod
 
 Their second move was to find a home for themselves. With their financial future suddenly secure, they began the exciting, daunting process of house hunting in the hyper-competitive Pacific Northwest market, looking for a single-family home that was close to the new office, the future LDCC site, and the transit center.
 
-In the midst of all this, Alex was on a creative and professional tear. He officially completed and shipped the polished, final version of Echo Bridge Axon for magnaOS to Innovate Solutions, a massive achievement that solidified his reputation as a brilliant cross-platform developer. He didn't take a day off. He immediately began architecting the next great leap forward: Axon 3.0, a complete overhaul for the Quantum OS platform that would incorporate everything he had learned from his MagnaByte development.
+In the midst of all this, Alex was on a creative and professional tear. He officially completed and shipped the polished, final version of Echo Bridge Axon for MagnaOS to Innovate Solutions, a massive achievement that solidified his reputation as a brilliant cross-platform developer. He didn't take a day off. He immediately began architecting the next great leap forward: Axon 3.0, a complete overhaul for the Quantum OS platform that would incorporate everything he had learned from his MagnaByte development.
 
 He was also still working tirelessly on his portion of the LDCC, refining the complex, 3D habitat designs and consulting with the architectural firm. His days were a relentless cycle of coding, designing, and problem-solving.
 
