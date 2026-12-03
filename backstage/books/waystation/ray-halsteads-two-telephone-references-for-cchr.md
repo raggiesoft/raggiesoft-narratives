@@ -8,7 +8,7 @@ time: "14:10 EST"
 location: "Martin Building IT Office at CCHR Norfolk Campus & Ray Halstead's Desk / Living Room in Chesapeake, Virginia"
 sender: "RaggieSoft Backstage Narrative POV & Workplace Canon Notes"
 recipient: "Readers of The Uncharted Waystation & Visitors to backstage.raggiesoft.com"
-relatedBookUrl: "https://books.raggiesoft.com/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby"
+relatedBookUrl: "https://books.raggiesoft.com/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby"
 relatedBookLabel: "The Uncharted Waystation — Chapter 1, Part 15: Clocking Out Together, One Car Ride Home, and Crimson Red Outside the Lobby"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
 imageAlt: "Inside the quiet employee breakroom of the Emerald Creek Blue Tech electronics store in Chesapeake, twenty-three-year-old Nolan Lennox sits in his manual wheelchair talking Quantum OS diagnostics across a laminate corner table with Computers Shift Supervisor Mallory Walsh."
@@ -26,7 +26,7 @@ Because the novel never leaves Nolan's perspective, readers never sit inside **C
 ## Version 1: Mainline Norfolk & Gate Four Routes (`February 2002` — *Store #421 Back-Office Line*)
 ### *Context: Nolan Broke Up With Tammy in Norfolk and Never Missed a Single Shift*
 
-On both the **Norfolk Terminal Route** ([**Chapter 1, Part 17**](https://books.raggiesoft.com/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby)) and the **Gate Four Route**, Nolan escaped Tammy at the Norfolk Pathfinder station on Tuesday morning, August 21, 2001 without ever missing a shift. By February 2002, Nolan has worked **twenty-eight consecutive spotless months** at *Blue Tech* and only applies to `CCHR` because commuting from Norfolk's `Studio 205` back to Chesapeake in winter sleet takes three buses and nearly four hours round-trip for post-holiday four-hour shifts.
+On both the **Norfolk Terminal Route** ([**Chapter 1, Part 17**](https://books.raggiesoft.com/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby)) and the **Gate Four Route**, Nolan escaped Tammy at the Norfolk Pathfinder station on Tuesday morning, August 21, 2001 without ever missing a shift. By February 2002, Nolan has worked **twenty-eight consecutive spotless months** at *Blue Tech* and only applies to `CCHR` because commuting from Norfolk's `Studio 205` back to Chesapeake in winter sleet takes three buses and nearly four hours round-trip for post-holiday four-hour shifts.
 
 When CCHR IT Director Marcus Brennan dials Store #421's main number at `2:10 PM` and asks for Home Theater & Floor Supervisor Ray Halstead, Ray closes his office door with zero need to guard against corporate HR flags:
 

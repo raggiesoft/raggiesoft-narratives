@@ -8,14 +8,14 @@ time: "07:45 PDT"
 location: "1961 Norfolk Pathfinder Terminal on Monticello Avenue Across the Continent to Pasco & Downtown Seattle, Washington"
 sender: "RaggieSoft Backstage Narrative POV, Transit Architecture & Legal Notes"
 recipient: "Readers of The Uncharted Waystation & Visitors to backstage.raggiesoft.com"
-relatedBookUrl: "https://books.raggiesoft.com/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello"
+relatedBookUrl: "https://books.raggiesoft.com/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello"
 relatedBookLabel: "The Uncharted Waystation — Chapter 1, Part 9: Route 13, Forty-Eight Hours' Notice, and the Locker Alcove on Monticello"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p009_norfolk_alcove_sightline.jpg"
 imageAlt: "Inside the recessed steel coin-locker and payphone vestibule alcove leading to the separate MEN and WOMEN restrooms of the 1961 mid-century Norfolk Pathfinder Terminal on Monticello Avenue, petite five-foot-tall Tammy stands directly in front of twenty-three-year-old Nolan Lennox's manual wheelchair holding the unzipped panels of her pastel baby-blue fleece cardigan open like side blinders over her white ribbed shelf-bra camisole."
 summary: "Because The Uncharted Waystation stays locked inside Nolan Lennox's first-person point of view, neither Nolan nor the novel reader ever sees Tammy's quiet Pinecrest Court lease non-renewal before departure, why Pasco was the first station with a locking family bathroom, or why Tammy kept saying 'I' instead of 'we' on the Seattle payphone to her cousin Travis."
 ---
 
-Across both the mainline Norfolk breakup ([**Chapter 1, Part 11**](https://books.raggiesoft.com/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello)) and the **Seattle Pathfinder Exodus** Story Crossroads routes of [***The Uncharted Waystation***](https://books.raggiesoft.com/waystation), the narrative camera stays locked strictly inside twenty-three-year-old **Nolan Lennox's** first-person point of view.
+Across both the mainline Norfolk breakup ([**Chapter 1, Part 11**](https://books.raggiesoft.com/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello)) and the **Seattle Pathfinder Exodus** Story Crossroads routes of [***The Uncharted Waystation***](https://books.raggiesoft.com/waystation), the narrative camera stays locked strictly inside twenty-three-year-old **Nolan Lennox's** first-person point of view.
 
 From Nolan's wheelchair, two moments three thousand miles apart appear unrelated at first glance:
 1. At **`9:48 AM` on Tuesday, August 21, 2001**, inside the **Norfolk Pathfinder Terminal** on the seven-hundred block of Monticello Avenue, **Tammy** wheels Nolan behind a concrete structural column into a recessed steel coin-locker alcove, shields both sides with her unzipped pastel-blue cardigan, and flashes him for two silent seconds beneath her braless shelf-bra camisole.

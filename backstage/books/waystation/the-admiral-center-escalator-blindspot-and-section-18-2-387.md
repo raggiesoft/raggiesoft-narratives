@@ -8,14 +8,14 @@ time: "12:14 EDT"
 location: "Third-Floor Food Court Escalator Well, The Admiral Center, Downtown Norfolk, Virginia"
 sender: "RaggieSoft Backstage Narrative POV & Legal Notes"
 recipient: "Readers of The Uncharted Waystation & Visitors to backstage.raggiesoft.com"
-relatedBookUrl: "https://books.raggiesoft.com/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
+relatedBookUrl: "https://books.raggiesoft.com/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
 relatedBookLabel: "The Uncharted Waystation — Chapter 1, Part 19: Third-Floor Food Court, Laced Fingers, and Nothing Left to Weaponize"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p016_admiral_center_food_court_tammy.jpg"
 imageAlt: "Beneath the vaulted glass skylights of the third-floor food court at The Admiral Center in Downtown Norfolk, Mallory Walsh laces her fingers firmly over Nolan Lennox's hand on the tabletop alongside Gwen Lennox in her manual wheelchair while petite five-foot-tall ex-girlfriend Tammy stands speechless on the left with her arms crossed over her unzipped baby-blue cardigan."
 summary: "Because Chapter 1, Part 19 stays locked inside Nolan Lennox's first-person point of view across every Story Crossroads route, Nolan only sees Tammy step up to the planter rail already boiling with jealousy. Go behind the camera to learn what Tammy was preparing to do thirty seconds earlier on the escalator, why she had zero idea Washington police were hunting her on the Seattle rescue route, and how the long arm of the law catches up to her nine days later."
 ---
 
-In [***The Uncharted Waystation* — Chapter 1, Part 19**](https://books.raggiesoft.com/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize), the narrative camera stays locked one hundred percent inside twenty-four-year-old **Nolan Lennox's** first-person point of view at a sunlit corner table on the third-floor food court of **The Admiral Center** in Downtown Norfolk.
+In [***The Uncharted Waystation* — Chapter 1, Part 19**](https://books.raggiesoft.com/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize), the narrative camera stays locked one hundred percent inside twenty-four-year-old **Nolan Lennox's** first-person point of view at a sunlit corner table on the third-floor food court of **The Admiral Center** in Downtown Norfolk.
 
 From Nolan's seat, his ex-girlfriend **Tammy** simply materializes three feet to the left of the brass planter rail with her arms crossed tightly over her ribs, already blotchy-pink with spite and ready to attack **Mallory Walsh**.
 
