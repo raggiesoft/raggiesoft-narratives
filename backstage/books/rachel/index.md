@@ -1,6 +1,6 @@
 ---
 title: "The Rachel Narrative: Bonus Features & Behind-the-Scenes Archive"
-subtitle: "Eleven Archival Dossiers Revealing What Happened Outside Michael's First-Person Point of View (1995–2026)"
+subtitle: "Twelve Archival Dossiers Revealing What Happened Outside Michael's First-Person Point of View & Behind the Artwork (1995–2026)"
 category: "The Rachel Narrative — Behind the Scenes"
 property: "books"
 date: "2026-10-02"
@@ -45,7 +45,9 @@ Because [***The Rachel Narrative***](https://books.raggiesoft.com/rachel) unfold
    Chronicles **Jessica's** Pacific Northwest rise from **Northwest Pacific University** scholarship winner to **Building 35** executive at **Quantum Corporation**: dismantling senior engineers from her manual wheelchair during the **`Quantum OS XN Service Pack 2`** whiteboard showdown, earning the **`PROGMAN.EXE`** moniker, **CEO William Keswick** blessing the framed photos of Michael and Rachel on her desk, and delivering ***The Clarity Ultimatum*** (*"The perimeter is two-way, or the OS does not ship"*) to vault to **Director of Defense Integration**.
 9. [**Nov 2004 – Dec 2006 — Building 35 Perimeter Alert: Guardian Rank, The Five-Foot-Seven Hoodie Tripwire, & The Kent Extraction**](/books/rachel/building-35-perimeter-alert-and-the-kent-extraction)
    Inside **Jessica's** unseen contingency engineering across all four **RaggieSoft Story Crossroads** signposts in *The Rachel Narrative*—from **Thanksgiving 2004** guardian authority in Portsmouth and the canceled **Christmas 2004** solo flight, to the **Christmas 2005** five-foot-seven Rachel hoodie-size SMS tripwire and West Exchange Street refuge in Providence, to the **November 2006** full-blast Kent shower, three-zone rail-to-`545` transfer, **`QUANTUM_GUEST`** VLAN, and **Nigel's** `$40` QEFCU quarter rolls.
-10. [**Apr 2007 – Jun 2009 — The Canadian Arch Sanctuary, Deep-Pressure Anchor Rotation, & Returning to the Mat at Lynnhaven**](/books/rachel/canadian-arch-sanctuary-anchor-rotation-and-lynnhaven-seondu)
+10. [**Nov 17, 2006 — The Evolution of Kristin's Safe Hug: From Summer Concept Art to the Renton Sanctuary**](/books/rachel/the-evolution-of-kristins-safe-hug)
+    Preserves the original Gemini-on-the-Web summer concept sketch (envisioned alone in University Place) side by side with the final `16:9` November 2006 Renton living-room frames—tracing why the first non-sister embrace after Delores moved to **Jessica's** warm Renton apartment during Rachel and Kristin's unpaid retail days off, under **Rachel's** unbroken line-of-sight tether and **Jessica's** silent watch.
+11. [**Apr 2007 – Jun 2009 — The Canadian Arch Sanctuary, Deep-Pressure Anchor Rotation, & Returning to the Mat at Lynnhaven**](/books/rachel/canadian-arch-sanctuary-anchor-rotation-and-lynnhaven-seondu)
     Inside the three-room neurodivergent architecture of the **Canadian Arch** townhouse in Virginia Beach—expanding the first-floor bath for Jessica's wheelchair, the **Open-Door Policy**, Rachel's pre-diagnostic sensory tether and the **Deep-Pressure Anchor Rotation**, and reclaiming their **Midnight Blue belts** at Master April's independent ***Lynnhaven Academy of Seondu***.
-11. [**Mar 13, 2024 – Oct 2, 2026 — *Code Susquehanna*, The Identical-Twin Scan Firewall, & Why Only Rachel Holds the Vault**](/books/rachel/code-susquehanna-and-the-bear-and-bug-vault)
+12. [**Mar 13, 2024 – Oct 2, 2026 — *Code Susquehanna*, The Identical-Twin Scan Firewall, & Why Only Rachel Holds the Vault**](/books/rachel/code-susquehanna-and-the-bear-and-bug-vault)
     Why **Heather Bouchard (`Twin A`, Charlottesville)** rarely scans into the **Fairlawn Recreation Center** while her identical twin **Hailey (`Twin B`, Susquehanna Drive)** lives five minutes up the road, how Michael engineered the **`Scan Before Speech` ("Corporate We")** and **Québécois phonetic** firewalls, and why across seventeen years **only Rachel** holds the secret vault of his grief.
