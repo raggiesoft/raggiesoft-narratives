@@ -8,7 +8,7 @@ time: "09:30 PDT"
 location: "Lynnwood, Washington (Echo Bridge, LLC Workshop at the Lynnwood Discovery and Care Center)"
 sender: "RaggieSoft Backstage Engineering & Accessibility Dossier"
 recipient: "Readers of Beyond Words (Eras 1, 10, 14, 17 & 18)"
-relatedBookUrl: "https://books.raggiesoft.com/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-rejection-the-rejection-letter"
+relatedBookUrl: "https://books.raggiesoft.com/alex-chloe/a-dream-built/from-the-ground-up/part-3-the-rejection-letter"
 relatedBookLabel: "Beyond Words — Era 17, Chapter 6, Part 2: The Rejection & The Rejection Letter"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg"
 imageAlt: "On a golden-hour Stanstead porch overlooking the rolling green hills of the Eastern Townships, forty-five-year-old Alex Miller sits in his sleek matte-black eye-gaze motorized power wheelchair sharing a warm smile between Chloé and Megan."
@@ -49,6 +49,6 @@ By stepping in with calm executive solidarity, **Megan** and **Chloé** protect 
 
 ## 3. Thirty Years of Listening: The Stanstead Porch Reveal (2030, Era 18)
 
-Perhaps the most moving payoff of Alex's thirty-year relationship with synthesized speech arrives quietly on the Leclerc back porch in Stanstead ([*Era 18, Chapter 1*](https://books.raggiesoft.com/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question)).
+Perhaps the most moving payoff of Alex's thirty-year relationship with synthesized speech arrives quietly on the Leclerc back porch in Stanstead ([*Era 18, Chapter 1*](https://books.raggiesoft.com/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question)).
 
 When Megan gently cautions that retiring permanently to Québec will require months of grueling study to pass formal government French grammar exams, Alex doesn't argue in English. With three flicks of his eyes across **Axon**, he switches to native Québécois French and delivers flawless, idiomatic literary syntax—revealing that the quiet boy who never interrupted conversations had spent **three decades** listening, absorbing, and secretly perfecting Chloé's mother tongue so that whenever the day came to go home to the Townships, he was already ready.
