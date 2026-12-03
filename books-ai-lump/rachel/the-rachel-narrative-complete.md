@@ -13547,6 +13547,285 @@ We gave each other one last, fierce hug in the center of the mattress. I leaned 
 
 I closed my eyes, letting the safety of the perimeter finally pull my exhausted processor into the dark.
 
+***
+
+#### Story Crossroads — Before the Separation Papers Dry: Lock In Non-Severable Sibling Custody or Trust the 'Across Town' Assumption? {#crossroads-delaney-custody-clause-2001}
+
+*Camping out together in Ashley's giant bed on Rich Court after surviving their parents' band-camp blowup, sixteen-year-old Michael and fourteen-year-old Rachel know they have to pedal home tomorrow to face the legal separation agreement. When Ellen reviews the draft paperwork at the dining room table—assuming Tom's 'suitable housing' clause just means an apartment ten minutes across Virginia Beach—do Michael, Rachel, and Ellen spot the missing Newport, Rhode Island geographic loophole and lock both siblings permanently together under one roof, or sign the one-and-one split?*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody**](#crossroads-path-keep-siblings-together-2001) — Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, accepting Jessica's 2005 invitation to Puget Sound, and meeting Kristin on Route 212A.
+2. [**Assume Dad Will Just Rent an Apartment Across Town & Sign the Split Agreement**](#crossroads-path-accept-across-town-assumption-2001) — Trust the quiet lawyer's-office assumption that 'suitable housing' means staying in Virginia Beach—leading into the two-week August reprieve, Dad's sudden Vancouver call, and the mainline journey.
+
+***
+
+# Story Path: Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody {#crossroads-path-keep-siblings-together-2001}
+
+*Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, accepting Jessica's 2005 invitation to Puget Sound, and meeting Kristin on Route 212A.*
+
+*[← Return to the Story Crossroads](#crossroads-delaney-custody-clause-2001)*
+
+# Unbroken Perimeter
+
+## The Newport Loophole & Four Tidewater Years
+
+### Part 1: The Newport Loophole, Non-Severable Custody, & Dad's Solo Call
+
+**Date:** 2001-08-14 at 18:15 America/New_York
+
+#### 6:15 PM, August 14 — The Missing Parameter
+
+Ice cubes clinked softly against three tall glasses of water on the Delaney Street dining room table while the late-afternoon Virginia humidity pressed against the closed kitchen blinds.
+
+Rachel and I were still wearing our sweat-salted white Northwood band camp shirts from our second day in the front ensemble, our bike helmets resting side by side near the pantry door. Down by our sneakers, Baby lay stretched across the cool linoleum like a graying black-furred speed bump while Archie rested his chin over Rachel's ankle, his one milky-blue eye tracking the staple-bound stack of legal paper sitting in front of our mother.
+
+Mom rubbed two fingers across the bridge of her nose, looking ten years older than she had back in June.
+
+"Your father is moving his things into a rented room on Thursday," Mom said quietly, tapping the third page of the draft separation agreement her attorney had couriered over that afternoon. "Before I sign this on Thursday morning and fly out to San Francisco on Friday for training, I don't want any secrets in this house. Your father wouldn't budge on the support math unless we split residential custody on paper—you staying here with me, Michael, and Rachel going to his place once he secures suitable housing."
+
+Beside me, Rachel's entire body went rigid. Her fingers clamped around my left forearm hard enough to leave white crescents in my skin.
+
+"No," Rachel rasped, her voice shaking with instant panic. "Mom, no. I'm not leaving Michael."
+
+"Honey, breathe—he's only renting a single room right now, and even when he finds an apartment, he works ten minutes down the road," Mom said quickly, reaching across the oak tabletop as if she were trying to convince herself just as much as us. "Suitable housing just means a two-bedroom apartment somewhere across town here in Virginia Beach. You'll still ride the exact same bus to Northwood High every morning, and you'll still play marimba right next to your brother every afternoon."
+
+My eyes dropped from Mom's exhausted face to the black serif text printed across Page Three.
+
+For six years since Curtis Maddox had broken both of us on a dojo floor, my autistic brain had survived by refusing to accept vague adult promises at face value. Whenever someone handed me a rule, I read the literal parameters—and right there under Section Four, a massive, terrifying variable was completely undefined.
+
+"Mom," I said, sliding the stapled packet two inches closer to my glasses and pointing at the paragraph. "Where on this page does it say Virginia Beach?"
+
+Mom blinked, leaning forward. "What do you mean? Your father's job is here."
+
+"His job is managing shifts at Baja Taco and looking at self-storage listings," I said, keeping my voice clinical even as my heart hammered against my ribs. "That paper just says *once Father secures suitable two-bedroom housing*. There's no city boundary, no Northwood High school-zone rule, and no mileage limit anywhere in that sentence."
+
+Mom frowned, pulling the packet back toward her reading glasses. "Michael, where on earth would your father go? He doesn't have the money to lease a luxury apartment, let alone move somewhere else."
+
+"That's the exact point," I pressed, locking eyes with her across the table. "What happens in October if a week-to-week rented room maxes out his credit cards and he runs out of money? Uncle Eddie would never take him in, Mom—Eddie's *your* brother. The one free roof Dad has anywhere on the East Coast is Grandma Helen's house in Newport, Rhode Island."
+
+The dining room went dead silent. Even Archie lifted his head off Rachel's shoe.
+
+Mom knew Newport inside and out because Uncle Eddie lived right up on Aquidneck Island too. Five hundred and fifty miles of Interstate 95 and coastal bridges weren't an abstract hypothetical to her; she knew to the exact exit sign how fast a proud, cornered man could pack his pickup truck in the middle of the night and drive home to his mother's spare bedrooms in Rhode Island—carrying a signed Virginia Beach custody agreement in his glove compartment that nobody could legally stop at the state line.
+
+"If Dad runs home to Grandma Helen's," Rachel whispered fiercely, tears spilling hot behind her glasses as her grip tightened on my arm, "he takes me five hundred miles away from Michael. I'll lose the band. I'll lose *The Mountain Melodies*. Mom, you remember the living room wedges after the warehouse. You know what happens to us when people pull us apart."
+
+Looking from Rachel's trembling shoulders to my white-knuckled hand covering hers, every ounce of wishful thinking drained out of our mother's face, replaced by the cold, surgical resolve I hadn't seen since Grandma Loretta opened the Yellow Pages in August of 1995.
+
+Mom picked up her red ballpoint pen and drew two heavy diagonal slashes straight through Section Four.
+
+"You're right," Mom said, her voice dropping an octave into pure steel. "I was letting exhaustion make me sloppy, and you caught it before the ink dried. Your father doesn't actually want to raise a teenager on his own—he just doesn't want a court garnishing his paycheck for two kids."
+
+Standing up from the oak chair, Mom carried the crossed-out packet straight to the kitchen wall phone and pulled her attorney's business card out of her purse.
+
+"Neither of you is going anywhere," Mom promised us before lifting the receiver. "Tomorrow morning I'm having my lawyer rewrite this from scratch: non-severable primary physical custody of both of you together under my roof, locked to the Northwood High attendance zone, and your father can keep every dime of back support if he signs by Thursday noon. If he refuses, we walk six years of medical and IEP files in front of a Virginia Beach Juvenile and Domestic Relations judge and let him explain why two siblings who survived a kidnapping together should ever be split up."
+
+Dad couldn't afford a contested custody retainer, and he couldn't bear the thought of sitting under oath in front of a judge who would read Jessica's wheelchair expenses and our 1995 hospital records out loud. By eleven-thirty Thursday morning, before his pickup left our driveway for his rented room, he signed every page of Mom's revised agreement without changing a comma.
+
+***
+
+#### 1:00 PM, August 18 — Cereal, Photo Strips, & A One-Seat Flight West
+
+On Saturday afternoon—twenty-six hours after Rachel and I had dropped Mom off at Norfolk International Airport for San Francisco, blown twenty dollars at Emerald Creek Mall on root beer floats, *Redline* arcade tokens, and a four-frame unmasked photo-booth strip celebrating our intact perimeter beneath Bobby Vanguard's *Moving Up the Escalator*, and fallen asleep curled under a patchwork quilt on the unfolded living-room sofa bed after *Journey to the Sunlit Valley*—the shrill ring of the kitchen landline cut across our cartoon marathon.
+
+Rachel flinched slightly beside me on the mattress, lowering her cereal spoon.
+
+"I've got it," I said calmly, pausing the VCR and padding barefoot across the cool linoleum to lift the cordless handset off its cradle. "Hello?"
+
+"Michael. It's Dad."
+
+Instead of his usual defensive bark, his voice carried a strange, brittle cheerfulness—like a man who had just found an emergency exit door at the back of a burning theater.
+
+"I'm just calling so you and your sister know where to reach me," Dad said without asking how band camp had gone. "I'm not staying in this rented room after next week. I met someone. Her name is Cathy, and she lives out in Vancouver, Washington. I need to get three thousand miles away from your mother and start fresh—so once the airlines clear my ticket next month, I'm heading out west."
+
+Standing beside the refrigerator while Baby snored peacefully on the living-room rug, a chill of pure, dizzying validation ran straight down my spine.
+
+Mom hadn't even guessed half of it. Dad wasn't bolting five hundred and fifty miles north to Grandma Helen's porch in Newport—he was bolting clear across the continent to the Pacific time zone with a stranger none of us had ever met. And if we hadn't crossed out Section Four at that dining table forty-eight hours before Thursday's notary stamp, Rachel would have been legally chained to his passenger seat.
+
+"Okay, Dad," I answered evenly, keeping my voice flat and polite. "Safe travels out there."
+
+"Tell Rachel I'll call once I get settled in Clark County," Dad muttered, catching the lack of panic on the line and finding nothing left to push against before hanging up.
+
+Walking back into the dim, air-conditioned living room, I set the handset onto the coffee table and slid back under the heavy quilt beside my fourteen-year-old sister.
+
+"Was that Mom?" Rachel asked, tilting her head against my shoulder.
+
+"Dad," I said quietly, wrapping my arm securely around her shoulders and giving her ribs a steady, grounding squeeze. "He met someone named Cathy out in Vancouver, Washington. He's moving across the country next month—by himself."
+
+Rachel stared at me for three silent seconds behind her glasses, processing the sheer scale of the bullet that had just whistled harmlessly past our closed living-room blinds. Slowly, she let out a long, shuddering breath and tucked her forehead squarely against my collarbone, hooking her fingers into the hem of my oversized pajama shirt.
+
+"Just him," Rachel murmured.
+
+"Just him, Bug," I promised, reaching for the VCR remote as Archie thumped his tail happily against the side of the mattress. "You and I aren't going anywhere. Pass the cereal."
+
+### Part 2: Unbroken Tidewater Seasons & Brother-Sister Night at the Roper
+
+**Date:** 2004-09-02 at 18:45 America/New_York
+
+#### 6:45 PM — The Lobby Line on Granby Street
+
+Warm early-September air spilled in through the brass-trimmed front doors of the CCHR Roper Performing Arts Center as Friday evening's crowd packed the historic Downtown Norfolk lobby wall to wall.
+
+Standing near the back of the student line with my canvas laptop bag slung across my shoulder, I felt the familiar buzz of two hundred overlapping conversations begin to press against my ears—and then, half a second later, the solid, grounding weight of seventeen-year-old Rachel leaning her shoulder squarely against my left arm.
+
+"Ten more minutes until they open the inner doors, Bear," Rachel murmured calmly beside me, adjusting her wire-rimmed glasses with her free hand while keeping her other arm linked through mine. "Then it's dark velvet seats and cold air conditioning."
+
+"Good math," I smiled, feeling my pulse settle right back to baseline.
+
+Three full years had passed since our father had flown out to Washington State alone, and keeping our Tidewater perimeter intact had changed every single season between sixteen and nineteen. Rachel had played every measure of *The Mountain Melodies* right beside Ashley and me on the Northwood High sideline in the autumn of 2001, never losing a single marimba rehearsal or sleeping behind a broken doorknob. When I graduated in June of 2003 and Mom began spending weekends with her boyfriend Greg over in Ghent, one Saturday afternoon look at Greg's cramped Baldwin Avenue staircase condo had convinced Mom to hold onto Delaney Street until Rachel walked across the Northwood High graduation stage with the Class of 2005.
+
+Because Rachel and I still ran our household routines side by side every morning and evening, we had never had to split up our dogs; senior Baby and one-eyed Archie were both waiting happily back at the house right now with Mom, my handwritten notebook of phone numbers sat safe on my desk with Ashley Raybourn's Shenandoah Valley University dorm line underlined at the top, and whenever Friday classes wrapped up at the Martin Building a block away, Rachel rode CVTA Route 2 downtown after school so we could grab burgers at The Orbit Diner upstairs in The Admiral Center and catch free campus screenings together.
+
+Right in front of us, the line stalled again beside the velvet stanchions. An older woman in a patterned blouse shifted her weight, glanced briefly over her shoulder at us, and gave the young woman standing beside her—a girl around my age—a small, encouraging nudge with her elbow.
+
+The girl turned around with a casual, slightly exasperated smile.
+
+"Are they ever going to let us in?" she asked, looking mainly at me. "I swear we've been standing on this exact square of carpet for ten minutes."
+
+My standard waiting-in-line social script engaged cleanly. "It doesn't open until seven," I explained politely. "The Roper is an active classroom space during the day, so we're just waiting on the drama majors to clear their gear out."
+
+She nodded, glancing toward the double doors before her mother leaned in and whispered something else near her ear. Turning back around with a quick laugh, she held out her hand toward me.
+
+"Where are my manners," she said warmly. "I'm Delores. Delores Mahone."
+
+"And I'm her mother, Robyn Peterson," the older woman added with a bright, welcoming smile.
+
+"Michael Ragsdale," I said with a polite nod, gesturing half an inch to my left where my little sister kept her hand tucked securely in the crook of my elbow. "And this is my sister, Rachel."
+
+Rachel offered a brief, polite nod without unlinking her arm from mine—her quiet, lifelong boundary signaling effortlessly that while small talk in a crowded lobby was fine, her spot on my left flank was spoken for.
+
+Up at the front of the foyer, a cheer rippled through the students as the heavy wooden auditorium doors swung wide open. Moving forward with the crowd, Delores and I both flashed our plastic CCHR student ID cards while Rachel showed her Northwood High student card alongside Robyn's one-dollar guest ticket, and all four of us stepped down the sloped, carpeted center aisle under the warm chandelier glow of the restored theater.
+
+Halfway down the center section, Robyn paused beside an open row and patted Delores lightly on the shoulder.
+
+"Why don't you two sit together?" Robyn suggested smoothly, gesturing toward a pair of open velvet seats near the aisle as she looked squarely at me and Delores, before pointing one row back. "Rachel and I can grab seats right behind you."
+
+Before my literal, conflict-avoidant processor could even start parsing the seating geometry, Rachel stepped half an inch closer to my side and answered first.
+
+"No thank you," Rachel said—her voice completely polite, steady, and unhurried, carrying zero edge and zero hostility. "Tonight is brother-sister night. Have a good show, though."
+
+Robyn blinked once, her practiced smile freezing for half a beat before recovering into a stiff nod. "Oh—of course. Enjoy the movie."
+
+"Nice meeting you both," I added cheerfully, following Rachel's lead without a second thought as she guided me three rows further down on the opposite side of the aisle, sliding into two quiet seats buffered cleanly against the side wall.
+
+Settling into the cushioned seat beside my sister as the house lights dimmed and the opening montage of *Celsius 9/11* flickered across the giant screen, neither Rachel nor I gave the mother and daughter three rows behind us another second of thought. To us, they were simply two polite strangers we had stood behind for six minutes in a theater lobby before sitting together the way we always did. Neither of us had the faintest earthly clue what kind of storm had just passed three rows behind our backs—only that the air conditioning was cool, Rachel's shoulder rested warm and solid against mine in the dark, and at nine-fifteen we would catch the outbound Route 2 bus back home in complete peace.
+
+## Invited West, Route 212A, & The Clarity Command Center
+
+### Part 1: Invited West by Jessica, Route 212A, & The Side-Door Elevator
+
+**Date:** 2005-09-12 at 09:40 America/Los_Angeles
+
+#### 9:40 AM — The Lakewood Island Rule
+
+Crisp September mist drifted past the towering Douglas firs bordering Lakewood Transit Center while TAPS Pierce County buses rolled around the concrete sawtooth bays in bright green-and-blue geometric wave paint.
+
+Across the wet parking lot rose the red signage of *The Spot*, where eighteen-year-old Rachel had already picked up her fall customer-service orientation packet twenty minutes earlier. Standing beside her under the glass transit shelter with my hands tucked into my windbreaker pockets and my fresh TAPS Pass resting cleanly in my wallet, I scanned the printed route map bolted to the steel post—and immediately hit a two-route ambiguity.
+
+"Both the 212A and the 214 list Fort Steilacoom Community College," I murmured, squinting through my glasses at the fine print. "If we pick the slow loop, we're going to cut our Testing Center check-in window way too close."
+
+Everything about standing on a Washington State transit platform felt light, unhurried, and completely ours. Three months earlier in Virginia Beach, the week after Rachel walked across the graduation stage at Northwood High with the Class of 2005 and Mom finalized her plans to downsize with Greg, twenty-four-year-old Jessica had called a three-way sibling summit from her corner office in Quantum's Building 35. Instead of anyone being dragged west by a bitter custody fight or a toxic relationship, our big sister had invited both of us out to Puget Sound on First Class tickets so the three of us could finally live together during her last two Redmond engineering years before Quantum stood up its East Coast defense integration command back in Norfolk.
+
+Stepping off the jetbridge at SeaTac into Jessica's waiting arms had fulfilled the quiet promise I had made to myself on Dominion Mall back in high school: our pack was whole again before either Rachel or I ever set foot inside a four-year university. Over July and August, Jessica had walked us across the pine-shaded Overlake paths to meet Nigel at the Quantum Employees Federal Credit Union, shown off her ground-floor Renton base on Edmonds Avenue, and helped us map out transferable Pierce and King County community college credits that would carry straight back to Virginia in 2007.
+
+Turning toward three commuters waiting near Bay Four with college backpacks, I cleared my throat politely. "Excuse me—which bus is better for getting over to the college for placement testing?"
+
+Two of the riders grinned and pointed straight down the concrete island toward a tall, five-foot-nine young woman with blonde hair and a canvas messenger bag slung across her sweater.
+
+"Ask her," the older commuter chuckled. "She rides out there every morning."
+
+Hearing us, she turned around immediately with an easy, unguarded smile, walking two steps closer so we didn't have to shout over an idling diesel engine.
+
+"Heading to Fort Steilacoom?" she asked warmly, looking from me to Rachel. "I'm heading straight there right now—if you're looking for the Testing Center, you can ride out with me and I'll walk you right to the door."
+
+"Seriously? Thank you," I said, feeling my shoulders drop an inch as Rachel stepped comfortably into our conversation circle beside me. "We couldn't tell whether to grab the 212A or the 214."
+
+"Oh, take the 212A—never take the 214," she advised immediately, holding up one finger with local transit certainty just as a white-and-green coach rounded the corner into the bay with *212A STEILACOOM* glowing in amber LEDs above the windshield. "The 214 wanders the long way all the way out past the VA Hospital before it ever doubles back to campus. The 212A is the straight shot right down Steilacoom Boulevard—ten minutes and you're there. Come on, that's us."
+
+***
+
+#### 9:55 AM — Skipping the Front Stairs
+
+Sliding onto the blue fabric bench seats near the middle doors of the 212A as the coach merged smoothly onto Steilacoom Boulevard, we traded introductions over the low hum of the tires.
+
+"I'm Kristin," she said, offering a relaxed wave across the aisle that respected Rachel's personal space without crowding her.
+
+"Michael," I replied, "and this is my sister, Rachel. We moved out from Virginia Beach this summer to stay with our older sister up in Renton—Rachel's starting over at *The Spot* across from the transit center next week."
+
+"No way—I work right up Route 2 at Franklin's Market in University Place!" Kristin lit up, looking straight at Rachel with genuine camaraderie instead of treating my quieter sister like an afterthought. "You picked the best bus hub in the county. Wait until you see the main building on campus, though—it's built into a giant hillside like a concrete fortress, and first-timers always get lost between the split levels."
+
+Leaning forward slightly as the wooded shore of Waughop Lake came into view across the road, Kristin gave us the layout before the driver even pulled the stop cord—and without staring once at the stiff, unmistakable Cerebral Palsy tension in my calves when I braced against the bus turn, she quietly solved the hardest part of the morning before we even stood up.
+
+"When we hop off at the campus loop, everybody follows the crowd toward that giant main staircase out front," Kristin said conversationally, as natural as telling us where the coffee cart was. "Skip those front stairs completely. Come around the side walkway with me—there's a level side entrance right off the sidewalk that leads straight into an elevator up to the main floor. Drops you right down the hall from the Testing Center, the restrooms, and the cafeteria."
+
+Beside me, Rachel's dark eyes flicked sideways behind her glasses, studying Kristin with sudden, unmistakable warmth.
+
+For ten straight years, my little sister had watched standard-hardware strangers either drag me obliviously toward flights of concrete steps or make an awkward,loud spectacle out of my gait. Watching a complete stranger quietly clock the terrain, route around the stairs with zero condescension, and treat both of us like ordinary college classmates tripped every green light in Rachel's protective radar at once.
+
+True to her word, when the pneumatic doors hissed open at the hillside campus loop, Kristin bypassed the steep concrete front steps entirely, led us thirty paces along the level concrete walk through the side entrance doors, and rode the elevator with us straight up to the main floor—pointing out the restrooms and the sunny cafeteria seating overlooking the trees before stopping right outside the glass doors of the Testing Center.
+
+"Knock 'em dead on the math section," Kristin smiled, adjusting her messenger strap. "I catch the morning 212A out of Lakewood almost every Monday and Wednesday—hope I run into you two again!"
+
+"Count on it," Rachel spoke up—her raspy voice clear, unhurried, and genuinely smiling at a stranger on the very first try. "Thank you, Kristin."
+
+As Kristin waved and headed down the corridor toward her ten o'clock lecture, Rachel nudged my elbow lightly outside the Testing Center door.
+
+"I really like her, Bear," Rachel whispered.
+
+"Yeah," I grinned, reaching for the door handle with zero spasms in my legs and a wide-open Pacific Northwest semester ahead of us. "Me too."
+
+### Part 2: Chambers Creek Estates, Monday Night War, & The Early Clarity Rig
+
+**Date:** 2006-11-25 at 05:00 America/Los_Angeles
+
+#### 5:00 AM — Cocoa in University Place
+
+Steam curled up from two ceramic mugs of hot cocoa inside the quiet ground-floor kitchen of Chambers Creek Estates while pre-dawn November mist hung low over University Place outside the patio glass.
+
+Fourteen months after showing us the side-door elevator at Fort Steilacoom Community College, Kristin wasn't a friendly stranger from the 212A anymore—she was permanent family. Within weeks of that first placement test, she and Rachel had started timing their Lakewood Transit Center transfers together like clockwork, and when Rachel wanted a Pierce County home base five minutes from *The Spot* and campus rather than riding inter-county express coaches down from Renton before dawn, Rachel and Kristin had leased this quiet ground-floor two-bedroom apartment right across Bridgeport Way from Kristin's shifts at Franklin's Market.
+
+Splitting my week seamlessly between my home desk at Jessica's wheelchair-accessible Edmonds Avenue apartment in Renton—where I rode the 565 up to Redmond's Building 35 to test early scripts on *QUANTUM_GUEST* and grab Cafe 34 BLT lunches with Trevor—and long weekends down here in Pierce County had turned the entire Puget Sound corridor into our playground. Just six days ago, with Jessica gladly covering Rachel and Kristin's unpaid retail days off so the four of us could travel as an unbroken unit, we had ridden the ARTS train down to Portland's Rose Quarter to cheer ourselves hoarse from accessible floor seats at AWE *Monday Night War*, coming back north for a loud, joyful four-person Thanksgiving feast in Renton.
+
+Leaning back against the laminate counter in her slate-blue Franklin's loungewear tee while Rachel slept peacefully down the short hallway, Kristin wrapped both hands around her warm mug and looked across at me with quiet, unmistakable sincerity.
+
+"Can I put something on the table before the holiday rush takes over, Bear?" Kristin asked softly, using the pack nickname only after Rachel and Jessica had explicitly welcomed her inside the inner circle months ago.
+
+"Always," I said, resting my mug beside the toaster.
+
+"In four months, our lease here wraps up," Kristin said gently, keeping her voice calm and completely free of pressure. "You and Rachel are heading back home to Virginia Beach in March to set up the townhouse your mom found near CCHR, and I've got two transfer years left here in Washington to finish my bachelor's degree on in-state tuition while Jess wraps up her East Coast defense transition."
+
+My chest gave a small, honest tug at the calendar math. Unlike leaving a place we hated, the thought of flying east in the spring actually carried a real bittersweet ache—because from the afternoon Jessica met us at SeaTac, Washington State had treated us wonderfully, and Kristin was half the reason why.
+
+"Whether you want us to stay best friends across three time zones while you and Rachel get settled at CCHR, or a protective shield whenever I fly out with Jess to visit, or—once Jess and I relocate permanently to Virginia Beach after I graduate—an actual girlfriend when all of us are finally living on the same coast for good," Kristin continued, meeting my eyes steadily in the soft stove light, "you get to set the pace one hundred percent. Zero rush, zero ultimatums."
+
+Looking up at her warm five-foot-nine frame—remembering how effortlessly she had steered us past those Fort Steilacoom stairs on Day One and how fiercely she guarded my little sister every single shift—a quiet, settled warmth filled my chest.
+
+"When the day finally comes that all five of us—counting Ashley back home—are together on the same grid and my processor is ready for that upgrade," I promised quietly, reaching across the counter to squeeze her hand, "I'm holding you to that."
+
+"Deal," Kristin smiled, clinking her cocoa mug lightly against mine. "When that day comes, I'll still be right here."
+
+***
+
+#### December 20, 2006 — The Early Clarity Command Center
+
+Three weeks later back up in Renton, as steady mid-December rain drummed against the cedar trees outside Edmonds Avenue, the front door swung open and Jessica rolled inside pushing a heavy folding hand-truck stacked chest-high with matte-black retail boxes from Building 35's employee store.
+
+Rachel—who had ridden the 565 north from Lakewood with Kristin for our pre-Christmas week—looked up from the sofa beside me with wide eyes as I hurried over to help steady the boxes: a brushed-aluminum full-tower chassis, dual widescreen flat-panel monitors, top-bin processor and graphics hardware, a piano-black seventeen-inch portable developer workstation loaded with *Quantum Developer Suite Enterprise* and *Vertex Creative Studio*, and an unmarked manila sleeve holding a gold-foil internal Release-to-Manufacturing disc of *Quantum OS Clarity* months ahead of retail launch.
+
+"Merry early Christmas, little brother," Jessica grinned behind her rose-amber glasses, locking her manual wheelchair brakes beside the coffee table. "You've spent five straight years keeping Bug's flank rock-solid from Northwood High all the way out to Puget Sound while teaching yourself clean system architecture on old hardware. Let's get this built tonight so you have a proper command center humming before we pack for Virginia in March."
+
+By Christmas Eve afternoon, with the new dual-monitor *Clarity* rig purring whisper-quiet in the corner of the living room and all four of us warm, rested, and laughing under one roof, we bundled into our winter coats to hop five minutes up Sunset Boulevard NE for last-minute holiday bargains.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e017-c006-p001) • [← Return to the Story Crossroads](#crossroads-delaney-custody-clause-2001)*
+
+# Story Path: Assume Dad Will Just Rent an Apartment Across Town & Sign the Split Agreement {#crossroads-path-accept-across-town-assumption-2001}
+
+*Trust the quiet lawyer's-office assumption that 'suitable housing' means staying in Virginia Beach—leading into the two-week August reprieve, Dad's sudden Vancouver call, and the mainline journey.*
+
+*[← Return to the Story Crossroads](#crossroads-delaney-custody-clause-2001)*
+
 # The Divorce Reprieve
 
 ## The Mall
@@ -28247,6 +28526,10 @@ My boots slowed to a stop beside a pallet of canned peaches.
 
 Even five minutes later I wouldn't have been able to recite the DJ's exact words back verbatim—the specific sentences dissolved almost immediately into the low hum of the dairy coolers and the rattle of shopping cart wheels one aisle over. Yet the *impact* of that quiet human voice hit the center of my chest like sunlight breaking through three weeks of Puget Sound overcast.
 
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+Five summers earlier at the Delaney Street dining room table, catching a missing geographic parameter before our mother signed a custody agreement had kept Rachel and me side by side through every measure of high school, steered us effortlessly past two strangers in a Norfolk theater lobby on brother-sister movie night, and brought us west at Jessica's open-hearted invitation—turning Puget Sound into eighteen joyful months of Route 212A campus rides with Kristin, Rose Quarter wrestling seats, and our brand-new dual-monitor *Quantum OS Clarity* command center humming faithfully back in Renton.
+
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004:]*
 
 Two full years earlier, sitting frozen on a Portsmouth sofa while an eleven-week relationship crossed an unthinkable line in front of seventeen-year-old Rachel, I had come terrifyingly close to letting fear of conflict trap me on the East Coast. Instead, Jessica had pulled rank as Rachel's guardian before the turkey ever touched the oven, packed me onto a plane to SeaTac, and given me twenty-five unbroken months of calm mornings, real milk, credit-union independence, and a brand-new piano-black Quantum OS Clarity command center humming faithfully back in Renton.
@@ -28284,7 +28567,16 @@ Nobody in this kitchen had paraded around trying to shock anyone, nobody had rat
 
 Over on the small countertop radio, KSEA-FM rolled smoothly into the chiming church bells and brisk snare cadence of The Royal Squadron's 1967 single *The Red Baron's Christmas Truce*—recounting the 1914 Christmas Eve ceasefire across no-man's-land when the guns fell silent in the snow and two opposing pilots raised a holiday toast before parting ways in peace.
 
+*[On other Story Paths:]*
+
 Listening to the chorus hum beneath Kristin's easy laughter and Jessica's dry transit commentary, my analytical brain logged the distinction cleanly. Peace didn't mean making a truce with Delores—she was permanently locked outside our firewall on the other side of the continent, never to be invited back across our perimeter. The truce was inside my own head. Every muscle that had spent months coiled for the next argument was finally allowed to rest.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+Listening to the chorus hum beneath Kristin's easy laughter and Jessica's dry transit commentary, a deep, quiet gratitude settled across my chest. None of us had ever been forced around this table by crisis or fear; we had chosen Puget Sound together, built a second home from Renton down to University Place, and earned a holiday where every single chair inside our perimeter felt effortless and whole.
+
 
 Under the table, Rachel shifted her chair half an inch closer until her knee rested solidly against mine, reaching over with her left hand to give my forearm one steady, grounding squeeze.
 
@@ -28310,15 +28602,15 @@ As the massive jet engines roared into reverse thrust, pressing us firmly agains
 
 "We’re home," I whispered, the words feeling dry in my throat as the plane began its slow taxi toward the gate.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-Now that the cross-country flight was officially over, the geographic reality was finally starting to sink in. We were back on the East Coast. The suffocating, toxic nightmare of Kent was permanently behind me, and I was free. But as the adrenaline of the escape faded, a hollow, pulling ache settled deep in my chest. Part of me desperately wanted to turn the plane around. I wanted to be standing back in the damp Seattle air, pulling Jessica and Kristin into a massive, three-way pack hug.
-
-* * *
+Now that the cross-country flight was officially over, the geographic reality was finally starting to sink in. After nearly two wonderful, chosen years exploring the Puget Sound grid together at Jessica's invitation, we were back on the East Coast to start our next chapter. Yet as the aircraft slowed along the taxiway, a genuine, bittersweet ache settled deep in my chest—already missing the evergreen Seattle air and wishing I could pull Jessica and Kristin into one more four-way pack hug right there on the concourse.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 Now that the cross-country flight was officially over, the geographic reality was finally starting to sink in. We were back on the East Coast. Delores was permanently in our rearview mirror, and after peaceful seasons rebuilding on the Puget Sound grid, we were returning home on our own terms. Yet as the aircraft slowed along the taxiway, a quiet, pulling ache settled deep in my chest—already missing the damp Seattle air and wishing I could pull Jessica and Kristin into a massive pack hug right there on the concourse.
+
+Now that the cross-country flight was officially over, the geographic reality was finally starting to sink in. We were back on the East Coast. The suffocating, toxic nightmare of Kent was permanently behind me, and I was free. But as the adrenaline of the escape faded, a hollow, pulling ache settled deep in my chest. Part of me desperately wanted to turn the plane around. I wanted to be standing back in the damp Seattle air, pulling Jessica and Kristin into a massive, three-way pack hug.
 
 
 "You’re torn," Rachel commented softly.
@@ -28331,9 +28623,18 @@ I let out a slow, shaky breath, leaning my weight into her grounding pressure. "
 
 On one hand, the relief of being back in Virginia—where the air smelled like salt and the geography made sense to my brain—was immense. But the fracture of our pack was agonizing. The memory of standing at the SeaTac security checkpoint twelve hours earlier was still burning in my mind. I had completely broken down, crying into Kristin’s shoulder while Jessica held my hand, terrified to sever the physical tether that had saved my life. They had both promised to keep in touch every single day, but the distance felt insurmountable.
 
+*[On other Story Paths:]*
+
 Kristin and Rachel's lease down in Lakewood was up. Kristin was preparing for her new life at a public university in Washington, and I desperately needed to reset my life on familiar ground. I had never truly belonged in the Pacific Northwest; it had always been a temporary bunker.
 
 My mind kept reminding me of the mathematical truth: Virginia Beach was my home. That’s where I was. I was home.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+Kristin and Rachel's lease at Chambers Creek Estates was up, Kristin was preparing for her junior transfer year at a public university in Washington, and Rachel and I were ready to set up our permanent Virginia Beach base beside CCHR while Jessica finished transitioning her defense portfolio East. Unlike a refugee bunker, Puget Sound had become a true second home to both of us—even as my compass reminded me of the foundational truth: Virginia Beach was where our roots lived.
+
 
 By the time we navigated the crowded terminal and claimed our heavy suitcases from the baggage carousel, the exhaustion was absolute. We pushed through the sliding glass doors into the chilly, damp March night air.
 
@@ -28369,7 +28670,16 @@ The quiet of the hallway was a massive relief. I dropped my bag on the carpet of
 
 "Could we sleep together?" I asked, my face flushing slightly as a wave of anxiety hit me.
 
+*[On other Story Paths:]*
+
 I wasn't blushing out of romance; I was blushing out of the deeply ingrained, humiliating fear of neurotypical judgment. We were adults now. The outside world—and our mother—expected twenty-two and twenty-year-old siblings to demand strict, separate privacy. But my nervous system was still completely frayed from the Delores nightmare. I was terrified of being alone in the dark, and I desperately needed the heavy, continuous deep-pressure of my sister's proximity to keep my brain from spiraling into a panic attack.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+I wasn't blushing out of romance; I was blushing out of the deeply ingrained, exhausting awareness of neurotypical judgment. We were twenty-two and twenty years old now, and the outside world—including our mother down the hall—expected adult siblings to demand separate rooms. Yet after twelve exhausting hours crossing two bustling airports and three time zones, my sensory battery was completely redlined, and nothing regulated both of our nervous systems like the continuous deep-pressure anchor we had shared since childhood.
+
 
 Rachel understood the anxiety instantly. She knew exactly what I was asking, and why I felt guilty for needing it.
 
@@ -28409,7 +28719,7 @@ We pulled each other into a heavy, final hug, the agonizing stress of the last t
 
 * * *
 
-*[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 We pulled each other into a heavy, final hug, the long cross-country travel fatigue bleeding quietly out into the mattress. The perimeter was locked, our future was plotted, and as we drifted off to sleep, the Virginia night felt entirely safe.
 
@@ -29131,7 +29441,16 @@ I blinked my eyes open, staring up at the unfamiliar ceiling of the spare bedroo
 
 But inside the walls of this house, the concept of a prank was strictly, absolutely forbidden.
 
+*[On other Story Paths:]*
+
 My nervous system was still entirely frayed from the psychological torture I had endured in Kent with Delores. The mere thought of a sudden loud noise, a hidden trap, or an unexpected shift in my environment was enough to make my chest seize in a blind panic. Rachel knew this intimately. Mom knew it, too. The house was locked down into a zero-surprise zone. We needed absolute, mathematical predictability to survive the weekend.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+Between three hours of cross-country jet lag and our lifelong sensory wiring since 1995, the mere thought of a sudden loud noise or an unannounced surprise shift in our environment was enough to spike our static through the roof. Rachel knew this intimately, and Mom knew it, too. The house was locked down into a zero-surprise zone so we had clean, mathematical predictability for the weekend.
+
 
 I shifted my weight on the cramped, full-sized mattress. Beside me, Rachel groaned softly, her face pressed against my shoulder. Sleeping in our birthday suits had been the perfect countermeasure to the suffocating heat of the upstairs room the night before. Without the restrictive, heavy friction of pajamas, the pure, skin-to-skin deep pressure of her weight against my side had grounded my processing perfectly.
 
@@ -29289,7 +29608,16 @@ I turned my head toward the main staircase. Bolted securely to the wall alongsid
 
 "Why, yes, it is," Mom replied smoothly, her tone radiating pure, practical logic. She crossed her arms, looking incredibly pleased with the layout. "If your sister ever comes to visit from Washington—or if Quantum ever transfers her back to the East Coast—she needs to be able to have a comfortable, safe place to stay, right?"
 
+*[On other Story Paths:]*
+
 Mom turned to Rachel, raising a knowing eyebrow. "Besides, Rachel, remember the massive hassle of needing to book a hotel when Jessica tried to visit you in Vancouver? Just because your father selfishly decided to rent a second-floor walk-up apartment? I wasn't going to let that happen to my properties. Whenever she flies out here, she has full access to the entire house."
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+Mom glanced warmly from Rachel to me, raising a knowing eyebrow. "Remember how cramped Grandma Loretta's hallway always was for Jessica's chair on holidays, or how hard it is finding true zero-step townhomes in Hampton Roads? I wasn't going to let architectural shortcuts happen on my watch. Whenever your sister flies home—or moves East for good—she has full access to every floor of this house."
+
 
 The logic was absolutely flawless. Mom was a master of logistics, and her preemptive strike against architectural barriers made perfect, mathematical sense. Even across three thousand miles, she was making sure the entire pack could be together under one roof without any of the humiliating friction Jessica usually had to deal with.
 
@@ -29365,6 +29693,10 @@ And in the third bedroom—our tactical decoy and secondary anchor—sat the bra
 
 There was one final, non-negotiable rule that governed the entire second floor: the Open-Door Policy.
 
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+In our townhouse, no interior door was ever closed. The doors to the master bedroom, the Command Center, the decoy room, and the upstairs bathroom remained permanently swung wide open against their stops. Closed doors belonged to anxious childhood hallways after August 1995 where silence could hide an unseen threat; keeping every doorway open meant an unbroken line of sight and an unbroken acoustic corridor across our entire sanctuary.
+
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 In our townhouse, no interior door was ever closed. The doors to the master bedroom, the Command Center, the decoy room, and the upstairs bathroom remained permanently swung wide open against their stops. Closed doors belonged to the houses that had hurt us—to isolating bedrooms in Portsmouth and [childhood hallways where silence hid a threat](https://books.raggiesoft.com/rachel/the-divorce/the-broken-door/rachel-s-fury-the-push-button-lock). Keeping every doorway open meant an unbroken line of sight and an unbroken acoustic corridor across the entire sanctuary.
@@ -29415,6 +29747,10 @@ The relief was immediate and profound. Without a single layer of fabric between 
 I lay in the dark, listening to the gentle whir of the ceiling fan and feeling the slow, rhythmic rise and fall of Rachel's ribs against mine.
 
 With Kristin and Jessica still three thousand miles away on the West Coast, it was just the two of us back home in Virginia Beach now. And without ever needing to make a grand speech about it, I understood what my little sister was doing for me.
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+While Kristin finished her bachelor's degree out in Washington and Ashley stayed busy upstate, Rachel knew neither of us had any interest in noisy civilian dating games—wearing a simple silver wedding band on her left ring finger whenever we stepped outside to deflect unwanted retail chatter while holding our home, this bed, and our routines completely steady as I started full-time classes across the street at CCHR.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
@@ -29490,15 +29826,15 @@ When our eyes met for a split second, she offered a tiny, polite half-smile befo
 
 The clatter of plastic trays and the echo of two hundred freshman conversations bounced off the linoleum floor of the CCHR campus cafeteria as I stood in line near the grill counter, keeping my eyes fixed on the overhead menu board.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-Rachel had kissed me goodbye at seven-forty-five that Friday morning before walking ten minutes down the road to her daytime shift at *The Spot*, leaving me to navigate the opening-day crowds of the Fall semester on my own. Inside our townhouse on Canadian Arch, my nervous system was completely regulated. Outside our townhouse, however, my social confidence was still a cratered battlefield. Apart from Rachel, Jessica, Kristin, Mom, and Master April, my processor still treated unfamiliar people in the civilian world with deep, reflexive caution. After what Delores and Brandi had done to me nine months earlier, standing alone in a loud, crowded building full of strangers made a low phantom static hum behind my ribs.
-
-* * *
+Rachel had kissed me goodbye at seven-forty-five that Friday morning before walking ten minutes down the road to her daytime shift at *The Spot*, leaving me to navigate the opening-day crowds of the Fall semester on my own. Inside our townhouse on Canadian Arch, my nervous system was completely regulated. Outside our townhouse, however, apart from Rachel, Jessica, Kristin, Ashley, Mom, and Master April, standing solo inside a loud, echoing cafeteria packed with two hundred unfamiliar freshmen still made a quiet static hum behind my ribs.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
 
 Rachel had kissed me goodbye at seven-forty-five that Friday morning before walking ten minutes down the road to her daytime shift at *The Spot*, leaving me to navigate the opening-day crowds of the Fall semester on my own. Inside our townhouse on Canadian Arch, my nervous system was completely regulated. Outside our townhouse, however, my social confidence was still guarded. Apart from Rachel, Jessica, Kristin, Mom, and Master April, my processor still treated unfamiliar people in the civilian world with reflexive caution. After how badly trusting Delores on my own had burned me, standing alone in a loud, crowded building full of strangers made a low phantom static hum behind my ribs.
+
+Rachel had kissed me goodbye at seven-forty-five that Friday morning before walking ten minutes down the road to her daytime shift at *The Spot*, leaving me to navigate the opening-day crowds of the Fall semester on my own. Inside our townhouse on Canadian Arch, my nervous system was completely regulated. Outside our townhouse, however, my social confidence was still a cratered battlefield. Apart from Rachel, Jessica, Kristin, Mom, and Master April, my processor still treated unfamiliar people in the civilian world with deep, reflexive caution. After what Delores and Brandi had done to me nine months earlier, standing alone in a loud, crowded building full of strangers made a low phantom static hum behind my ribs.
 
 
 "Excuse me?" a quiet, friendly voice asked right behind my shoulder.
@@ -29557,7 +29893,16 @@ Heather didn't flinch or hesitate. Her smile softened, and she stepped right int
 
 I wrapped both arms around her shoulders and pulled her into a tight, deep-pressure embrace. The instant my arms locked around her and I felt her hug me back just as warmly, a swarm of butterflies erupted in my stomach. My heart hammered against my ribs as an overwhelming wave of unsaid emotion poured silently into that embrace—emotion I kept locked completely inside my own chest because I barely knew her yet and had no way of knowing if I could truly trust her, yet every nerve in my healing body was fiercely hopeful.
 
+*[On other Story Paths:]*
+
 *Could I really be happy again after what Delores did to me?* I wondered silently as I held her close for three grounding seconds. *Will Heather treat me properly?*
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+*I actually made a campus friend completely on my own,* I marveled silently as I held her close for three grounding seconds. *No pack introduction needed.*
+
 
 When we finally stepped back and she waved goodbye toward the bus loop, I walked toward my afternoon Math lecture with my chest feeling lighter than it had in two years.
 
@@ -29569,20 +29914,26 @@ My afternoon Math class let out at two o'clock, and by two-fifteen I had walked 
 
 For the next hour, I paced between the kitchen, the living room, and the upstairs Command Center with Shadow trotting happily at my heels, practically vibrating with excitement as I waited for Rachel to finish her daytime shift at *The Spot*.
 
-Upstairs on my half of our side-by-side oak desks sat the seventeen-inch piano-black laptop that Jessica had bought for me in Washington, humming quietly in sleep mode. Jessica had loaded that machine with a massive arsenal of different software suites—*Quantum Developer Suite Enterprise*, *Quantum Expression Studio*, *Aura Studio Pro 6*, *Vertex Creative Studio – Master Collection*, *Flight Simulator*, and half a dozen other creative and engineering packages—specifically so I could experiment, try out different ideas, and figure out what I wanted to do with my future. Because the honest truth of August 2007 was that, at twenty-three years old, I was still trying to figure out what I wanted and who I even was after Delores had shattered my life.
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-*[On other Story Paths:]*
+Upstairs on my half of our side-by-side oak desks sat the seventeen-inch piano-black laptop that Jessica had bought for me in Washington, humming quietly in sleep mode. Jessica had loaded that machine with a massive arsenal of different software suites—*Quantum Developer Suite Enterprise*, *Quantum Expression Studio*, *Aura Studio Pro 6*, *Vertex Creative Studio – Master Collection*, *Flight Simulator*, and half a dozen other creative and engineering packages—so I could experiment, build tools, and map out my future academic track at twenty-two years old.
 
-Every previous female who had ever safely come into my life had been introduced and vetted by a trusted source inside my pack. Back in the eighth grade, Bonnie had been introduced to me by Ashley. Out in Washington, Kristin had been introduced to me by Rachel. Before today, the only girl who had ever entered my life without a trusted pack member introducing us first was Delores—when we struck up a conversation in the ticket line outside the Roper Performing Arts Center in Downtown Norfolk in September 2004—and that unvetted leap on my own had spiraled into a two-year nightmare that nearly destroyed me.
-
-* * *
+Every previous female friend in my life had entered through our pack first: back in eighth grade, Bonnie had been introduced by Ashley, and out at Lakewood Transit Center, Kristin had bonded with Rachel and me together. Today, for the very first time in my life, I had met a friend on a college campus completely solo without anyone running point for me.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
+Upstairs on my half of our side-by-side oak desks sat the seventeen-inch piano-black laptop that Jessica had bought for me in Washington, humming quietly in sleep mode. Jessica had loaded that machine with a massive arsenal of different software suites—*Quantum Developer Suite Enterprise*, *Quantum Expression Studio*, *Aura Studio Pro 6*, *Vertex Creative Studio – Master Collection*, *Flight Simulator*, and half a dozen other creative and engineering packages—specifically so I could experiment, try out different ideas, and figure out what I wanted to do with my future. Because the honest truth of August 2007 was that, at twenty-three years old, I was still trying to figure out what I wanted and who I even was after Delores had shattered my life.
+
 Every previous female who had ever safely come into my life had been introduced and vetted by a trusted source inside my pack. Back in the eighth grade, Bonnie had been introduced to me by Ashley. Out in Washington, Kristin had been introduced to me by Rachel. Before today, the only girl who had ever entered my life without a trusted pack member introducing us first was Delores—when we struck up a conversation in the ticket line outside the Roper Performing Arts Center in Downtown Norfolk in September 2004—and that unvetted leap on my own had turned into a controlling Portsmouth trap before Jessica stepped in to extract me.
 
+Now, for the very first time since that disaster, I had found a girl who might actually be interested in me completely on my own, without help from anyone.
+
+Upstairs on my half of our side-by-side oak desks sat the seventeen-inch piano-black laptop that Jessica had bought for me in Washington, humming quietly in sleep mode. Jessica had loaded that machine with a massive arsenal of different software suites—*Quantum Developer Suite Enterprise*, *Quantum Expression Studio*, *Aura Studio Pro 6*, *Vertex Creative Studio – Master Collection*, *Flight Simulator*, and half a dozen other creative and engineering packages—specifically so I could experiment, try out different ideas, and figure out what I wanted to do with my future. Because the honest truth of August 2007 was that, at twenty-three years old, I was still trying to figure out what I wanted and who I even was after Delores had shattered my life.
+
+Every previous female who had ever safely come into my life had been introduced and vetted by a trusted source inside my pack. Back in the eighth grade, Bonnie had been introduced to me by Ashley. Out in Washington, Kristin had been introduced to me by Rachel. Before today, the only girl who had ever entered my life without a trusted pack member introducing us first was Delores—when we struck up a conversation in the ticket line outside the Roper Performing Arts Center in Downtown Norfolk in September 2004—and that unvetted leap on my own had spiraled into a two-year nightmare that nearly destroyed me.
 
 Now, for the very first time since that disaster, I had found a girl who might actually be interested in me completely on my own, without help from anyone.
+
 
 At 3:13 PM—roughly an hour after I had gotten home—I heard Rachel's key turn in the deadbolt. The front door swung open, and my sister stepped into the foyer in her red *Spot* polo shirt and tan khakis, unclipping her nametag with a tired sigh that vanished the instant she saw the look on my face.
 
@@ -29598,7 +29949,16 @@ I pulled her into a quick, tight welcome-home hug right there in the living room
 
 "Her name is Heather—Heather Bouchard!" I said, still grinning from ear to ear. "She walked right up to me in the cafeteria line at lunch today because she recognized us from the bus yesterday. Nobody introduced us or set it up—we just started talking on our own! She got a burger and fries, saw me sitting by the window with my chicken tenders, and came right over to sit with me for the whole lunch hour. We compared schedules and found out we're in the exact same Monday-Wednesday-Friday English class starting Monday morning—and right before she left to catch the one o'clock bus and I went to Math, I offered her a hug outside the cafeteria and she hugged me right back!"
 
+*[On other Story Paths:]*
+
 Rachel leaned back against the kitchen counter, her warm dark eyes softening behind her glasses as she listened to every detail. She knew the history better than anyone on earth. She knew that Bonnie had been introduced by Ashley, that Kristin had been introduced by her, and that the last time I had met a girl on my own without a trusted source was Delores. After watching me spend months trying to piece my identity back together on the laptop Jessica bought me—and watching me flinch whenever a stranger got too close in public—seeing me standing in our kitchen grinning ear to ear because I had found a girl on my own made her smile widen with genuine pride.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+Rachel leaned back against the kitchen counter, her warm dark eyes softening behind her glasses as she listened to every detail. Knowing how rarely either of us ever opened up to strangers without the other sibling standing right beside us—Bonnie through Ashley in middle school, Kristin with both of us on Route 212A in Lakewood—watching me grin ear to ear because I had struck up a campus friendship on my own made her smile widen with genuine pride.
+
 
 "That's awesome, Bear," Rachel said warmly, reaching out to squeeze my forearm. "Seriously, I'm really happy for you. She sounds really sweet."
 
@@ -29690,19 +30050,28 @@ The reason I didn't understand the question was simple: whenever I was sitting w
 
 Because my nervous system relied so heavily on proprioceptive input to stay grounded under the harsh fluorescent lights and echoing hallways of CCHR, physical touch quickly became the anchor of our friendship. Between classes, and every afternoon after we hopped off Route 25 at Princess Anne and Susquehanna Drive and crossed the street together, Heather let me wrap my arms around her in long, tight, deep-pressure hugs.
 
+*[On other Story Paths:]*
+
 To my traumatized, pre-diagnostic brain, holding her tightly wasn't about seduction; it was pure sensory regulation. It functioned the exact same way a child holds onto a favorite stuffed animal—an immediate, warm somatic reset that quieted the buzzing static in my chest and proved I wasn't repulsive or broken after what Delores had done to me.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+To my pre-diagnostic brain, holding her tightly wasn't about seduction; it was pure sensory regulation. It functioned the exact same way a child holds onto a favorite stuffed animal—an immediate, warm somatic reset that quieted the buzzing static of crowded college hallways while Kristin and Jessica were still three time zones away.
+
 
 Yet beneath that warmth, our friendship operated inside a rigid, invisible architecture that I privately came to think of as the Shallow End—governed by three unspoken rules of engagement.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-The first rule was a spatial firewall. Our entire world existed strictly on the CCHR campus and the seats of Route 25 between Monday and Friday. Even after Rachel thoughtfully extended that very first invitation woman to woman over our Monday lunch to break the ice—and whenever I casually invited her afterward to walk five minutes across Buckner Boulevard to hang out on Canadian Arch—Heather always declined, keeping a strict separation between campus and home. I had no idea why she drew that line so firmly, only that she wasn't ready to visit my house, and that if I wanted to be her friend, I had to respect that boundary without question. At the time, I didn't realize how mercifully that firewall was protecting me too: after nearly drowning in Delores's suffocating, twenty-four-hour-a-day domestic trap in Norfolk and Kent, Heather's campus-only boundary kept me safely in the shallow end of the pool where my healing processor couldn't get overwhelmed.
-
-* * *
+The first rule was a spatial firewall. Our entire world existed strictly on the CCHR campus and the seats of Route 25 between Monday and Friday. Even after Rachel thoughtfully extended that very first invitation woman to woman over our Monday lunch to break the ice—and whenever I casually invited her afterward to walk five minutes across Buckner Boulevard to hang out on Canadian Arch—Heather always declined, keeping a strict separation between campus and home. I had no idea why she drew that line so firmly, only that she wasn't ready to visit my house, and that if I wanted to be her friend, I had to respect that boundary without question—keeping our routine predictably in the shallow end of the pool while our townhouse remained an undisturbed sibling sanctuary.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 The first rule was a spatial firewall. Our entire world existed strictly on the CCHR campus and the seats of Route 25 between Monday and Friday. Even after Rachel thoughtfully extended that very first invitation woman to woman over our Monday lunch to break the ice—and whenever I casually invited her afterward to walk five minutes across Buckner Boulevard to hang out on Canadian Arch—Heather always declined, keeping a strict separation between campus and home. I had no idea why she drew that line so firmly, only that she wasn't ready to visit my house, and that if I wanted to be her friend, I had to respect that boundary without question. At the time, I didn't realize how mercifully that firewall was protecting me too: after tasting Delores's suffocating, twenty-four-hour-a-day domestic trap in Portsmouth, Heather's campus-only boundary kept me safely in the shallow end of the pool where my processor couldn't get overwhelmed.
+
+The first rule was a spatial firewall. Our entire world existed strictly on the CCHR campus and the seats of Route 25 between Monday and Friday. Even after Rachel thoughtfully extended that very first invitation woman to woman over our Monday lunch to break the ice—and whenever I casually invited her afterward to walk five minutes across Buckner Boulevard to hang out on Canadian Arch—Heather always declined, keeping a strict separation between campus and home. I had no idea why she drew that line so firmly, only that she wasn't ready to visit my house, and that if I wanted to be her friend, I had to respect that boundary without question. At the time, I didn't realize how mercifully that firewall was protecting me too: after nearly drowning in Delores's suffocating, twenty-four-hour-a-day domestic trap in Norfolk and Kent, Heather's campus-only boundary kept me safely in the shallow end of the pool where my healing processor couldn't get overwhelmed.
 
 
 The second rule was a razor-thin touch tightrope. Deep-pressure hugs standing in the hallway or by the Susquehanna bus shelter were welcomed and reciprocated, but holding hands and cuddling were strictly off-limits. Every so often, if we were sitting side by side on a bench and a standard hug lingered a second too long or my arm rested at the wrong angle, Heather's posture would suddenly stiffen, her processor anxiously misinterpreting a hug as a cuddle. The instant I felt her tense up, I would immediately pull my arms back, give her six inches of air, and apologize so she knew her physical boundary was absolute law.
@@ -30035,6 +30404,8 @@ I didn't hesitate. I clicked the message open.
 >
 > *I searched for you on a whim. I saw Northwood High and CCHR listed on your profile, and when I clicked your page, I saw Rachel sitting right there in your #1 spot. You two are still together. You kept the pack together.*
 >
+*[On other Story Paths:]*
+
 > *I am so sorry I fell out of touch after the custody nightmare separated you guys. I made some massive mistakes. I married a man named David Lawson. I thought he was safe, but he's a monster, Michael. He's incredibly controlling, and I have undeniable, court-admissible proof that he has been cheating on me for months. I have the evidence to destroy him in a divorce, but I am completely trapped in this RV with him. I have nowhere to go. I saw your little green 'Online Now' dot glowing, and I knew you were sitting at your desk right now. I don't have a perimeter anymore. I don't have a Sentinel.*
 >
 > *I know it's been years, but... are you and Rachel still in Virginia? Please tell me you're close.*
@@ -30042,6 +30413,19 @@ I didn't hesitate. I clicked the message open.
 I stared at the screen, the glowing text burning into my retinas.
 
 Three days after a fair-weather campus friend had bolted at the first sign of her own stress, the girl who had [sat on the edge of the Delaney Street pull-out couch in 1995 and sworn to protect us](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-sanctuary-friday-august-11th-1995/part-2-the-perimeter-secured-the-core-pack)—the woman who had [given me my first safe baseline in the summer of 2004](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line)—was sitting somewhere in this exact city, terrified and calling for extraction.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+> *I am so sorry I fell out of touch while you guys were out in Washington and I finished school. I made some massive mistakes. I married a man named David Lawson. I thought he was safe, but he's a monster, Michael. He's incredibly controlling, and I have undeniable, court-admissible proof that he has been cheating on me for months. I have the evidence to destroy him in a divorce, but I am completely trapped in this RV with him. I have nowhere to go. I saw your little green 'Online Now' dot glowing, and I knew you were sitting at your desk right now. I don't have a perimeter anymore. I don't have a Sentinel.*
+>
+> *I know it's been years, but... are you and Rachel back in Virginia? Please tell me you're close.*
+
+I stared at the screen, the glowing text burning into my retinas.
+
+Three days after a fair-weather campus friend had bolted at the first sign of her own stress, the girl who had [sat on the edge of the Delaney Street pull-out couch in 1995 and sworn to protect us](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-sanctuary-friday-august-11th-1995/part-2-the-perimeter-secured-the-core-pack)—the woman who had given me my very first safe baseline back in the summer of 2004 before returning to Shenandoah Valley—was sitting somewhere in this exact city, terrified and calling for extraction.
+
 
 I didn't consult Rachel. I didn't need to. Our pack protocols had been hardwired into our neurology for over a decade. When a Sentinel calls for extraction, the perimeter opens. Period.
 
@@ -30319,9 +30703,20 @@ My processor stalled for a fraction of a second as the weight of her words regis
 
 Ashley looked up, locking her red, exhausted eyes directly onto mine.
 
+*[On other Story Paths:]*
+
 "I had to tell the doctor my medical history," she whispered, a tear finally spilling over her eyelashes. "You're the only one, Michael. You're the only person I've ever been with. My only baseline for intimacy is still the summer we spent in your studio apartment."
 
 A heavy, profound wave of relief washed through my chest. The [Summer of the Sentinel](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line)—our three-month, trauma-informed practicum where Ashley had shielded me from the terrifying expectations of the neurotypical dating world—remained entirely uncontaminated.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+"I had to tell the doctor my medical history," she whispered, a tear finally spilling over her eyelashes. "You're the only one, Michael. You're the only person I've ever been with. My only baseline for intimacy is still that summer we spent together before I went back to Shenandoah Valley."
+
+A heavy, profound wave of relief washed through my chest. Our Summer of the Sentinel—that quiet, trauma-informed summer practicum where Ashley had shielded me from the terrifying expectations of the neurotypical dating world—remained entirely uncontaminated.
+
 
 Rachel let out a quiet, raspy hum of approval, resting her hand on Ashley's knee. "That is an excellent data point, Ash," Rachel said, her voice entirely practical and deeply supportive. "He didn't contaminate your baseline. He didn't take that from you."
 
@@ -30373,6 +30768,10 @@ I was profoundly, overwhelmingly grateful that David hadn't touched her. I was g
 
 But her confession had inadvertently forced my brain to run a diagnostic on my own timeline.
 
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+Lying in the quiet dark of Jim Raybourn's house beside Ashley—seeing the dark bruises David Lawson had left on our childhood Sentinel's arm less than seventy-two hours after Heather Bouchard had suddenly shoved my arms away on Route 25 and erased me without a single word—every buried fear of sudden violence and unexplained abandonment collided inside my chest at once. Air vanished from my lungs, a cold sweat broke out across the back of my neck, and a silent panic attack clamped around my ribs. I couldn't move without waking Ashley.
+
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 Lying in the quiet dark of Jim Raybourn's house beside Ashley for the first time since Summer 2004, the memory of Portsmouth flashed behind my eyes—how quickly Delores had turned closed bedroom doors into coercive obligations where saying no meant facing cold rage or tears, and how Heather had just shoved my arms away on Route 25 seventy-two hours ago without a single word. Even though Jessica had stepped in back east and pulled me out before Delores could destroy my life, feeling the contrast between Ashley's pure, unguarded trust and those suffocating Portsmouth nights hit my nervous system all at once. Air vanished from my lungs, a cold sweat broke out across the back of my neck, and a silent panic attack clamped around my ribs. I couldn't move without waking Ashley.
@@ -30412,6 +30811,16 @@ I squeezed my eyes shut, fighting a desperate, losing battle to regulate my brea
 
 Suddenly, a hand reached across Ashley’s sleeping form.
 
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+Rachel’s fingers found my wrist in the dark. She didn't say a single word. Her hyper-observant radar had felt the sudden, rigid spike in my muscle tension and the shallow hitches in my breathing—knowing immediately that seeing Ashley hurt right on the heels of Friday's Route 25 shock had overloaded my processor.
+
+Rachel’s grip on my wrist was bruisingly tight. It was a massive, concentrated dose of deep pressure, a physical tether manually pulling me back to the present moment in Virginia Beach.
+
+She tapped a slow, methodical rhythm against my pulse point with her thumb. *One. Two. Three. Breathe.*
+
+I focused entirely on the heavy, anchoring pressure of my sister's hand. I forced my lungs to expand, matching the rhythm she was tapping into my skin until the static began to recede, replaced by the warm, safe reality of the childhood bed.
+
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 Rachel’s fingers found my wrist in the dark. She didn't say a single word. Her hyper-observant radar had felt the sudden, rigid spike in my muscle tension and the shallow hitches in my breathing—knowing immediately that Portsmouth memories and Friday's Route 25 shock had collided inside my processor.
@@ -30443,7 +30852,17 @@ I focused entirely on the heavy, anchoring pressure of my sister's hand. I force
 
 I opened my eyes, looking across the mattress. In the dark, I could just barely see the outline of Rachel's face. She was awake, watching me with a fierce, absolute, and deeply protective validation.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+*I'm right here,* her silence said. *You aren't losing any of us.*
+
+I swallowed hard, letting that certainty settle into a clean, permanent architectural boundary inside the home we had built on Canadian Arch.
+
+*[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
+
+*I'm right here,* her silence said. *She can never touch you again.*
+
+I swallowed hard, letting the cold anger settle into a clean, permanent architectural boundary: the ultimate victory over Delores wasn't giving her another second of space in my head—it was complete, permanent erasure inside the home we had built on Canadian Arch.
 
 *I know,* her silence said. *I know what they did to you.*
 
@@ -30457,14 +30876,6 @@ It had been months. Any physical, forensic evidence of the coercion and the slee
 
 The cost of engaging was infinitely higher than the value of the outcome. I didn't need a judge to validate my survival. The ultimate victory wasn't destroying them in a courtroom; the ultimate victory was complete, permanent erasure.
 
-* * *
-
-*[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
-
-*I'm right here,* her silence said. *She can never touch you again.*
-
-I swallowed hard, letting the cold anger settle into a clean, permanent architectural boundary: the ultimate victory over Delores wasn't giving her another second of space in my head—it was complete, permanent erasure inside the home we had built on Canadian Arch.
-
 
 I didn't have to fight a losing battle, and I didn't have to carry the burden alone anymore. My sister knew, and she was holding the perimeter.
 
@@ -30477,6 +30888,10 @@ I squeezed Rachel's hand back, accepting the anchor. I rested my chin gently aga
 I tried. I laid perfectly still, wrapped in the heavy, warm geometry of the pack, and desperately tried to let the exhaustion drag me into unconsciousness.
 
 But I couldn't sleep.
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+Even with Ashley safely out of Lawson's house, the raw sting of Friday's Route 25 rejection—combined with being separated from Rachel's direct contact across the middle of the mattress—refused to spin down on command. In the quiet dark, my nervous system kept replaying Heather's hands pushing against my chest until my breathing grew shallow and ragged, the dark Virginia Beach bedroom dissolving at the edges.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
@@ -30523,17 +30938,17 @@ My breathing slowed down. The frantic, redlining processor in my brain finally b
 
 With my sister acting as a human weighted blanket and our Sentinel holding the perimeter together, the tension bled completely out of my muscles. I held Rachel tightly. She held me tightly. And Ashley held both of us.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-I felt the heavy pull of sleep finally taking hold. And this time, I didn't fight it. I surrendered to the exhaustion, knowing with absolute certainty that if my brain dared to wander back to that dark, terrifying room in Kent, I wouldn't wake up to find Delores or Brandi on top of me, hurting me.
-
-I would wake up to find my kid sister on top of me, protecting me.
-
-* * *
+I felt the heavy pull of sleep finally taking hold. And this time, I didn't fight it—surrendering to the warmth, knowing with absolute certainty that whenever the outside world went sideways, I would wake up to find my kid sister holding the line right over my heart.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
 
 I felt the heavy pull of sleep finally taking hold. And this time, I didn't fight it—surrendering to the warmth, knowing with absolute certainty that Delores's cage was years in the past, and that whenever the dark felt heavy, I would wake up to find my kid sister holding the line right over my heart.
+
+I felt the heavy pull of sleep finally taking hold. And this time, I didn't fight it. I surrendered to the exhaustion, knowing with absolute certainty that if my brain dared to wander back to that dark, terrifying room in Kent, I wouldn't wake up to find Delores or Brandi on top of me, hurting me.
+
+I would wake up to find my kid sister on top of me, protecting me.
 
 ## The Fortress
 
@@ -30549,15 +30964,15 @@ My eyes blinked open slowly, my processor fighting through the heavy, lingering 
 
 Before my visual cortex could fully map the room, my nervous system registered the physical data. I couldn't move easily. There was a massive, solid weight pressing down across my entire chest and stomach, pinning me to the mattress.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-For a terrifying microsecond, the [ghost of Kent](https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-1-forced-exit) flared in my peripheral data. My chest tightened, bracing for the suffocating panic of Delores or Brandi.
-
-* * *
+For a sleepy microsecond, six-year-old muscle memory from the August 1995 dojo floor flickered across my peripheral data before my chest registered the warmth.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
 
 For a terrifying microsecond, the phantom reflex of closed Portsmouth doors flared in my peripheral data. My chest tightened, bracing for Delores's suffocating grip.
+
+For a terrifying microsecond, the [ghost of Kent](https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-1-forced-exit) flared in my peripheral data. My chest tightened, bracing for the suffocating panic of Delores or Brandi.
 
 
 But the geometry was completely wrong for a threat. The weight wasn't erratic or coercive; it was steady, warm, and perfectly distributed.
@@ -30570,9 +30985,18 @@ I reached up, wrapping my arms tightly around her back and shoulders, pulling he
 
 As I lay there, anchored to the childhood bed by my sister's weight, a profound, architectural realization clicked into place inside my brain.
 
+*[On other Story Paths:]*
+
 I remembered the exact moment Delores had looked at me and said she wanted to spend the rest of her life with me. Back then, it had felt like a trap—a heavy, suffocating weapon designed to enforce my isolation.
 
 But lying here with Rachel, the concept of a lifelong partnership didn't feel like a weapon. It felt like a shield.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+In the outside world, people talked about lifelong commitments like heavy chains or conditional contracts. Lying here with Rachel, the concept of a lifelong partnership didn't feel like a contract—it felt like a shield.
+
 
 The neurotypical world had endless, rigid rules about romance, boundaries, and biological separation, but none of those rules applied to the survival mechanics of our pack. Rachel was the center of my universe. She had been since I was a small boy. We understood each other's sensory needs, we communicated without speaking, and she was the only person who could manually override my trauma responses.
 
@@ -30996,15 +31420,15 @@ In the neurotypical civilian world, a milestone birthday in your early twenties 
 
 For our pack, that script wasn't just unappealing; it was a terrifying sensory and psychological nightmare.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-We absolutely despised the loss of control that came with alcohol. The ghost of Delores and her cousin Brandi, who had weaponized booze to fuel their unpredictable, violent mood swings and coercive assaults, was permanently locked out of our ecosystem. Sobriety wasn't just a preference for us; it was a fundamental pillar of our perimeter. We needed absolute, mathematical clarity to survive.
-
-* * *
+We absolutely despised the loss of control that came with alcohol. After seeing how David Lawson had operated around Ashley and knowing how fiercely our sensory systems depended on predictable baselines, sobriety wasn't just a preference for us; it was a fundamental pillar of our perimeter. We needed absolute, mathematical clarity to thrive.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
 
 We absolutely despised the loss of control that came with alcohol. After watching volatile, boundary-trampling chaos in Delores's orbit and seeing how David Lawson operated around Ashley, sobriety wasn't just a preference for us; it was a fundamental pillar of our perimeter. We needed absolute, mathematical clarity to survive.
+
+We absolutely despised the loss of control that came with alcohol. The ghost of Delores and her cousin Brandi, who had weaponized booze to fuel their unpredictable, violent mood swings and coercive assaults, was permanently locked out of our ecosystem. Sobriety wasn't just a preference for us; it was a fundamental pillar of our perimeter. We needed absolute, mathematical clarity to survive.
 
 
 So, for Rachel’s twenty-third birthday—the very first birthday where all five of us were finally united on the East Coast—the celebration was executed with flawless, trauma-informed precision.
@@ -31225,7 +31649,7 @@ She drafted a formal, legally binding purchase offer to the listing agent, struc
 
 * * *
 
-*[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 She drafted a formal, legally binding purchase offer to the listing agent, structuring the terms with absolute, predatory precision. For the purchase price, she put down a flat, non-negotiable offer of $115,000, backed by 100% liquid cash and a certified proof-of-funds letter from the Quantum Employees Federal Credit Union so there would be no mortgage contingency and no appraisal bottleneck—all locked to a ten-day expedited close.
 
@@ -31462,7 +31886,7 @@ I walked through the open doorway and stood beside her, looking out at the cross
 
 With Dr. Harrison's clinical vocabulary now installed in my processor, the entire timeline from November 2006 to June 2009 finally made mathematical sense.
 
-*[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 Back on that cold November morning in Lakewood two and a half years ago, when Kristin had handed me the keys to our relationship—offering to be my pretend girlfriend, my platonic best friend, or my actual girlfriend—my guarded processor had still needed the breathing room of [Canadian Arch with Rachel](https://books.raggiesoft.com/rachel/the-shallow-end/the-open-door-sanctuary/part-1-the-keys-to-canadian-arch-the-dollar-lease) and the ["Shallow End" at CCHR](https://books.raggiesoft.com/rachel/the-shallow-end/the-route-25-loop-the-shallow-end/part-3-monday-lunch-mask-what-mask-the-rules-of-the-shallow-end) to prove to myself that I could exist on a college campus on the East Coast again.
 
@@ -31489,7 +31913,7 @@ I looked down into Kristin's eyes, remembering the exact promise she had made to
 
 * * *
 
-*[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 I looked down into Kristin's eyes, remembering the exact promise she had made to me at 5:00 AM on November 25, 2006 in Chambers Creek Estates: *When the day finally comes that we're all together on the same grid and your processor is ready for the upgrade, I'll still be right here.*
 
@@ -31530,7 +31954,7 @@ It had been nearly five years since our pack had [demolished the rotting foreclo
 
 * * *
 
-*[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 It had been nearly five years since our pack had [demolished the rotting foreclosed house on Moosewood Drive](https://books.raggiesoft.com/rachel/the-director-s-perimeter/ground-zero/part-1-the-demolition-directive-the-intact-architecture) in Virginia Beach to build our permanent East Coast sanctuary, and over seven years since Jessica, Kristin, and I had packed up the Chambers Creek Estates house in Lakewood to bring our family home to Hampton Roads. Even though Jessica now commanded Quantum's East Coast Department of Defense integration from the twenty-first floor of the Armada Hoffler Tower and the SCIF vault at NAVSTA Norfolk, there was one corporate milestone on the West Coast she refused to watch over a remote video feed.
 
@@ -31547,7 +31971,7 @@ Jessica rolled smoothly down the bus ramp in her ultralight titanium manual whee
 
 * * *
 
-*[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 "Muscle memory doesn't expire, Kristin," Jessica said, glancing fondly toward the ground-floor entrance of Building 35—where her motorized, Blue Badge-triggered first-floor corner suite had served as our quiet refuge whenever I rode the 565 up from Renton. "Besides, Cassandra would never let me live it down if she found out I took a rental car onto her grid."
 
@@ -31701,6 +32125,10 @@ Then Kelly's voice dropped into a cold, trembling whisper.
 "Evan didn't stick me at the reception desk because he was overlooking my talent," Kelly said quietly. "He put me there because he wanted eye candy. He wasn't looking at my face when I spoke to him. He was looking at my breasts. That's all he ever saw."
 
 Dead silence fell over the wooden table.
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+For all of us—standing together around Ashley, who had survived David Lawson's degradation—Kelly's words hit like cold iron. At the table, Jessica Ragsdale's jaw tightened in fierce, visceral disgust behind her tinted glasses, while David and Liz Vance exchanged a look of pure protective fury.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
@@ -31967,30 +32395,43 @@ Without even needing to look down from her monitor, Rachel slid her left hand aw
 
 There was a deep, unshakable reason why Rachel and I shared every single class—and why I needed my sister right at my side as much as humanly possible whenever I set foot on a college campus. Even at twenty-seven years old, I was still haunted by my past.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-Twice in my twenties, I had stepped outside the protective perimeter of my family and trusted someone on my own. The first time had been back in September 2004, when I struck up a conversation alone in a ticket line in Downtown Norfolk with [Delores](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line)—an unvetted leap that had spiraled into two years of isolation, manipulation, and abuse across Norfolk and Washington State that nearly destroyed me before Jessica and Rachel pulled me out of the wreckage. The second time had started in August 2007, when I first enrolled at the [Community College of Hampton Roads](https://books.raggiesoft.com/rachel/the-shallow-end/the-route-25-loop-the-shallow-end/part-2-first-contact-the-first-embrace-the-route-25-equation) while Rachel was taking morning general-education classes on a separate schedule and working afternoon shifts at *The Spot*. Meeting Heather Bouchard on my own in the cafeteria line and in first-year English, I had built my entire weekday campus routine across four consecutive semesters around riding CVTA Route 25 beside her—until [the morning of Friday, May 8, 2009](https://books.raggiesoft.com/rachel/the-shallow-end/unhandled-exception-the-living-firewall/part-1-the-10-45-am-lineup-unhandled-exception), when she finished her last final exam, rode the ten-forty-five bus with me to Princess Anne Road and Susquehanna Drive, suddenly shoved my arms away when I reached for our routine goodbye hug, stepped off the bus without a single word of explanation, and erased me from her life forever.
+Back in August 2007, when I first returned to the [Community College of Hampton Roads](https://books.raggiesoft.com/rachel/the-shallow-end/the-route-25-loop-the-shallow-end/part-2-first-contact-the-first-embrace-the-route-25-equation) while Rachel was taking morning general-education classes on a separate schedule and working afternoon shifts at *The Spot*, I had stepped onto a college campus solo and trusted someone completely on my own. Meeting Heather Bouchard in the cafeteria line and in first-year English, I had built my entire weekday campus routine across four consecutive semesters around riding CVTA Route 25 beside her—until [the morning of Friday, May 8, 2009](https://books.raggiesoft.com/rachel/the-shallow-end/unhandled-exception-the-living-firewall/part-1-the-10-45-am-lineup-unhandled-exception), when she finished her last final exam, rode the ten-forty-five bus with me to Princess Anne Road and Susquehanna Drive, suddenly shoved my arms away when I reached for our routine goodbye hug, stepped off the bus without a single word of explanation, and erased me from her life forever.
 
-* * *
+After that Friday morning in May 2009, walking into a college lecture hall alone or having a stranger drop into an adjacent chair unannounced felt like stepping onto a live minefield. Every harsh slam of a classroom door made my nervous system flash back to the cold shock of Heather's hands shoving against my chest on Route 25.
+
+Looking back across my early twenties, I had woken up to the truth that had been standing right in front of me my entire life: the someone I needed beside me on campus had been right there from the very beginning.
+
+Rachel—my Bug—had been with me through every season. Back in August 1995, in the aftermath of the Thursday night horror at the dojo, [we were side-by-side on the living room sofa Base Camp together](https://books.raggiesoft.com/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-3-safe-harbor-the-art-of-letting-go), holding onto each other through the dark when neither of us could cross the room alone. All through our childhood and teenage years on Delaney Street, [we shared the lower bunk in Rachel and Jessica's bedroom more often than not](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement), stayed side by side from Northwood High out to Puget Sound and home again, and after Heather pushed me away and vanished, I had never walked onto a college campus without my little sister's hand within reach.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 Twice in my twenties, I had stepped outside the protective perimeter of my family and trusted someone on my own. The first time had been back in September 2004, when I struck up a conversation alone in a ticket line in Downtown Norfolk with [Delores](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line)—an unvetted leap that had quickly turned into manipulative isolation in Portsmouth before Jessica pulled rank and brought me west to safety. The second time had started in August 2007, when I first enrolled at the [Community College of Hampton Roads](https://books.raggiesoft.com/rachel/the-shallow-end/the-route-25-loop-the-shallow-end/part-2-first-contact-the-first-embrace-the-route-25-equation) while Rachel was taking morning general-education classes on a separate schedule and working afternoon shifts at *The Spot*. Meeting Heather Bouchard on my own in the cafeteria line and in first-year English, I had built my entire weekday campus routine across four consecutive semesters around riding CVTA Route 25 beside her—until [the morning of Friday, May 8, 2009](https://books.raggiesoft.com/rachel/the-shallow-end/unhandled-exception-the-living-firewall/part-1-the-10-45-am-lineup-unhandled-exception), when she finished her last final exam, rode the ten-forty-five bus with me to Princess Anne Road and Susquehanna Drive, suddenly shoved my arms away when I reached for our routine goodbye hug, stepped off the bus without a single word of explanation, and erased me from her life forever.
 
+After that Friday morning in May 2009, walking into a college lecture hall alone or having a stranger drop into an adjacent chair unannounced felt like stepping onto a live minefield. Every harsh slam of a classroom door made my nervous system flash back to Delores's suffocating grip and the cold shock of Heather's hands shoving against my chest on Route 25.
+
+Looking at the wreckage of those years, I had finally woken up to the truth that had been standing right in front of me my entire life. Every time I had gone searching out in the world for someone else to hold onto, I had ended up shattered—when the someone I had been searching for had been right there beside me from the very beginning.
+
+Rachel—my Bug—had been with me through all of it. Back in August 1995, in the aftermath of the Thursday night horror at the dojo, [we were side-by-side on the living room sofa Base Camp together](https://books.raggiesoft.com/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-3-safe-harbor-the-art-of-letting-go), holding onto each other through the dark when neither of us could cross the room alone. All through our childhood and teenage years on Delaney Street, [we shared the lower bunk in Rachel and Jessica's bedroom more often than not](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement), curling up together beneath the low wooden slats of the top bunk where the outside world couldn't reach us. And from the moment we were reunited in Washington after walking away from Delores—and especially after Heather pushed me away and vanished—I had never left my little sister's side for any reason.
+
+*[If continuing from Story Path: Board Train With Jessica 2006:]*
+
+Twice in my twenties, I had stepped outside the protective perimeter of my family and trusted someone on my own. The first time had been back in September 2004, when I struck up a conversation alone in a ticket line in Downtown Norfolk with [Delores](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line)—an unvetted leap that had spiraled into two years of isolation, manipulation, and abuse across Norfolk and Washington State that nearly destroyed me before Jessica and Rachel pulled me out of the wreckage. The second time had started in August 2007, when I first enrolled at the [Community College of Hampton Roads](https://books.raggiesoft.com/rachel/the-shallow-end/the-route-25-loop-the-shallow-end/part-2-first-contact-the-first-embrace-the-route-25-equation) while Rachel was taking morning general-education classes on a separate schedule and working afternoon shifts at *The Spot*. Meeting Heather Bouchard on my own in the cafeteria line and in first-year English, I had built my entire weekday campus routine across four consecutive semesters around riding CVTA Route 25 beside her—until [the morning of Friday, May 8, 2009](https://books.raggiesoft.com/rachel/the-shallow-end/unhandled-exception-the-living-firewall/part-1-the-10-45-am-lineup-unhandled-exception), when she finished her last final exam, rode the ten-forty-five bus with me to Princess Anne Road and Susquehanna Drive, suddenly shoved my arms away when I reached for our routine goodbye hug, stepped off the bus without a single word of explanation, and erased me from her life forever.
 
 After that Friday morning in May 2009, walking into a college lecture hall alone or having a stranger drop into an adjacent chair unannounced felt like stepping onto a live minefield. Every harsh slam of a classroom door made my nervous system flash back to Delores's suffocating grip and the cold shock of Heather's hands shoving against my chest on Route 25.
 
 Looking at the wreckage of those years, I had finally woken up to the truth that had been standing right in front of me my entire life. Every time I had gone searching out in the world for someone else to hold onto, I had ended up shattered—when the someone I had been searching for had been right there beside me from the very beginning.
 
-*[On other Story Paths:]*
+Rachel—my Bug—had been with me through all of it. Back in August 1995, in the aftermath of the Thursday night horror at the dojo, [we were side-by-side on the living room sofa Base Camp together](https://books.raggiesoft.com/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-3-safe-harbor-the-art-of-letting-go), holding onto each other through the dark when neither of us could cross the room alone. All through our childhood and teenage years on Delaney Street, [we shared the lower bunk in Rachel and Jessica's bedroom more often than not](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement), curling up together beneath the low wooden slats of the top bunk where the outside world couldn't reach us. And from the moment we were reunited in Washington after walking away from Delores—and especially after Heather pushed me away and vanished—I had never left my little sister's side for any reason.
+
+Twice in my twenties, I had stepped outside the protective perimeter of my family and trusted someone on my own. The first time had been back in September 2004, when I struck up a conversation alone in a ticket line in Downtown Norfolk with [Delores](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line)—an unvetted leap that had spiraled into two years of isolation, manipulation, and abuse across Norfolk and Washington State that nearly destroyed me before Jessica and Rachel pulled me out of the wreckage. The second time had started in August 2007, when I first enrolled at the [Community College of Hampton Roads](https://books.raggiesoft.com/rachel/the-shallow-end/the-route-25-loop-the-shallow-end/part-2-first-contact-the-first-embrace-the-route-25-equation) while Rachel was taking morning general-education classes on a separate schedule and working afternoon shifts at *The Spot*. Meeting Heather Bouchard on my own in the cafeteria line and in first-year English, I had built my entire weekday campus routine across four consecutive semesters around riding CVTA Route 25 beside her—until [the morning of Friday, May 8, 2009](https://books.raggiesoft.com/rachel/the-shallow-end/unhandled-exception-the-living-firewall/part-1-the-10-45-am-lineup-unhandled-exception), when she finished her last final exam, rode the ten-forty-five bus with me to Princess Anne Road and Susquehanna Drive, suddenly shoved my arms away when I reached for our routine goodbye hug, stepped off the bus without a single word of explanation, and erased me from her life forever.
+
+After that Friday morning in May 2009, walking into a college lecture hall alone or having a stranger drop into an adjacent chair unannounced felt like stepping onto a live minefield. Every harsh slam of a classroom door made my nervous system flash back to Delores's suffocating grip and the cold shock of Heather's hands shoving against my chest on Route 25.
+
+Looking at the wreckage of those years, I had finally woken up to the truth that had been standing right in front of me my entire life. Every time I had gone searching out in the world for someone else to hold onto, I had ended up shattered—when the someone I had been searching for had been right there beside me from the very beginning.
 
 Rachel—my Bug—had been with me through all of it. Back in August 1995, in the aftermath of the Thursday night horror at the dojo, [we were side-by-side on the living room sofa Base Camp together](https://books.raggiesoft.com/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-3-safe-harbor-the-art-of-letting-go), holding onto each other through the dark when neither of us could cross the room alone. All through our childhood and teenage years on Delaney Street, [we shared the lower bunk in Rachel and Jessica's bedroom more often than not](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement), curling up together beneath the low wooden slats of the top bunk where the outside world couldn't reach us. And from the moment we were reunited after Delores left me for dead in Washington—and especially after Heather pushed me away and vanished—I had never left my little sister's side for any reason.
-
-* * *
-
-*[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
-
-Rachel—my Bug—had been with me through all of it. Back in August 1995, in the aftermath of the Thursday night horror at the dojo, [we were side-by-side on the living room sofa Base Camp together](https://books.raggiesoft.com/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-3-safe-harbor-the-art-of-letting-go), holding onto each other through the dark when neither of us could cross the room alone. All through our childhood and teenage years on Delaney Street, [we shared the lower bunk in Rachel and Jessica's bedroom more often than not](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement), curling up together beneath the low wooden slats of the top bunk where the outside world couldn't reach us. And from the moment we were reunited in Washington after walking away from Delores—and especially after Heather pushed me away and vanished—I had never left my little sister's side for any reason.
 
 
 I didn't want a girlfriend, and Rachel didn't want a boyfriend. Both of us had quietly, permanently decided that this was all we wanted: each other. I was choosing the one person who had never once let me go.
@@ -32015,7 +32456,16 @@ I grinned, squeezing her fingers between our keyboards. "I think I know who my c
 
 "Locked in through graduation, Bear," she smiled back.
 
+*[On other Story Paths:]*
+
 With Rachel sitting ten inches to my right—her shoulder brushing mine whenever we leaned in to compare a cloud-directory tree or a database entity diagram, and her hand anchored securely in mine—the ghosts of Delores and Heather couldn't touch me. Even better, our shared Information Systems and Technology coursework quickly spilled over into campus leadership. Six weeks into that Fall 2015 semester, when our fellow on-campus residents across Dominion Village and the VDU residence halls saw how effortlessly the two of us organized building feedback and structured hall council spreadsheets for our capstone project, they democratically elected me Director of Operations for the VDU Residence Hall Association and elected Rachel as RHA Secretary—setting the two of us up to represent VDU together at the SAACURC 2016 Regional Student Leadership Conference up at Commonwealth Polytechnic Institute in Blacksburg come February.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+With Rachel sitting ten inches to my right—her shoulder brushing mine whenever we leaned in to compare a cloud-directory tree or a database entity diagram, and her hand anchored securely in mine—old campus ghosts couldn't touch me. Even better, our shared Information Systems and Technology coursework quickly spilled over into campus leadership. Six weeks into that Fall 2015 semester, when our fellow on-campus residents across Dominion Village and the VDU residence halls saw how effortlessly the two of us organized building feedback and structured hall council spreadsheets for our capstone project, they democratically elected me Director of Operations for the VDU Residence Hall Association and elected Rachel as RHA Secretary—setting the two of us up to represent VDU together at the SAACURC 2016 Regional Student Leadership Conference up at Commonwealth Polytechnic Institute in Blacksburg come February.
+
 
 Before we could roll up into the Blue Ridge Mountains in February, however, there was one piece of long-overdue medical hardware maintenance my ankles needed first.
 
@@ -32167,17 +32617,21 @@ Looking down at my sister curled warm and safe against my chest in the soft ambe
 
 > *"I'm holding on, I'm holding tight / Don't let me go into the night..."*
 
-For so much of my twenties, haunted by the ghosts of Delores and Heather, I had wondered why every attempt to find someone out in the world had left me bleeding on the floor—until I finally opened my eyes and realized that the someone I had been searching for had been right here beside me since the very beginning.
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-*[On other Story Paths:]*
+Across my early twenties, haunted by the morning Heather had shoved my arms away and vanished at Susquehanna Drive, I had wondered why stepping onto a college campus solo had left my chest aching—when the someone who had never let me down had been right here beside me since the very beginning.
 
-We had been together on [the living room sofa Base Camp in August 1995](https://books.raggiesoft.com/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-3-safe-harbor-the-art-of-letting-go) when neither of us could walk across the room alone. We had shared [the lower bunk in Rachel and Jessica's room](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement) on Delaney Street more nights than not. And from the moment we were reunited after Delores left me for dead in Washington, I had never left my little sister's side for any reason. Now we lived together, we attended every single class together, we ran VDU's RHA documentation together, and the only hours we ever spent apart were when we clocked in at our respective jobs.
-
-* * *
+We had been together on [the living room sofa Base Camp in August 1995](https://books.raggiesoft.com/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-3-safe-harbor-the-art-of-letting-go) when neither of us could walk across the room alone. We had shared [the lower bunk in Rachel and Jessica's room](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement) on Delaney Street more nights than not, stayed side by side from Northwood High all the way out to Puget Sound and back, and after Heather pushed me away on Route 25, I had never left my little sister's side on a college campus again. Now we lived together, we attended every single class together, we ran VDU's RHA documentation together, and the only hours we ever spent apart were when we clocked in at our respective jobs.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
 
+For so much of my twenties, haunted by the ghosts of Delores and Heather, I had wondered why every attempt to find someone out in the world had left me bleeding on the floor—until I finally opened my eyes and realized that the someone I had been searching for had been right here beside me since the very beginning.
+
 We had been together on [the living room sofa Base Camp in August 1995](https://books.raggiesoft.com/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-3-safe-harbor-the-art-of-letting-go) when neither of us could walk across the room alone. We had shared [the lower bunk in Rachel and Jessica's room](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement) on Delaney Street more nights than not. And from the moment we were reunited in Washington after walking away from Delores, I had never left my little sister's side for any reason. Now we lived together, we attended every single class together, we ran VDU's RHA documentation together, and the only hours we ever spent apart were when we clocked in at our respective jobs.
+
+For so much of my twenties, haunted by the ghosts of Delores and Heather, I had wondered why every attempt to find someone out in the world had left me bleeding on the floor—until I finally opened my eyes and realized that the someone I had been searching for had been right here beside me since the very beginning.
+
+We had been together on [the living room sofa Base Camp in August 1995](https://books.raggiesoft.com/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-3-safe-harbor-the-art-of-letting-go) when neither of us could walk across the room alone. We had shared [the lower bunk in Rachel and Jessica's room](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement) on Delaney Street more nights than not. And from the moment we were reunited after Delores left me for dead in Washington, I had never left my little sister's side for any reason. Now we lived together, we attended every single class together, we ran VDU's RHA documentation together, and the only hours we ever spent apart were when we clocked in at our respective jobs.
 
 
 Lying here in Room 114 at The Hotel at Poly with our fingers laced together on the comforter and the second Queen bed sitting empty across the room, both of us knew in our bones that this was all we wanted: each other. Out of everyone in the world, I was choosing the one person who had been there since the start—my Bug.
@@ -32212,7 +32666,16 @@ While the main wave of the hundreds-strong conference crowd streamed through the
 
 "Can confirm," Rachel laughed, pulling out the chair right next to my wheelchair and reclaiming my hand across the table. "Flat Norfolk cannot come fast enough."
 
+*[On other Story Paths:]*
+
 Once the morning program blocks kicked off, [the Bachelor of Science in Information Systems & Technology (IST) curriculum](https://books.raggiesoft.com/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-4-our-shared-academic-track-information-systems-technology-haunted-by-the-past-sitting-side-by-side) that Rachel and I took side by side every day at VDU went into high gear. Because I was still haunted by what had happened to me years earlier when I tried to navigate the outside world without my pack—first with Delores, and then with Heather at the community college—Rachel and I never split up into separate breakout rooms at the conference. Wherever I rolled, my Bug walked right beside me. While our fellow VDU delegates fanned out across the second- and third-floor rooms of Kincaid Student Center, their session notes flowed in real time into the *SAACURC 2016 — Blacksburg* cloud-storage architecture and standardized relational templates that Rachel and I had built using our IST 301 and IST 340 coursework, ensuring that every dorm Hall Council back at VDU would receive a complete, cross-indexed briefing packet on Monday morning.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+Once the morning program blocks kicked off, [the Bachelor of Science in Information Systems & Technology (IST) curriculum](https://books.raggiesoft.com/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-4-our-shared-academic-track-information-systems-technology-haunted-by-the-past-sitting-side-by-side) that Rachel and I took side by side every day at VDU went into high gear. After how abruptly Heather had pushed me away at the community college years earlier when I tried navigating a campus routine without my sister beside me, Rachel and I never split up into separate breakout rooms at the conference. Wherever I rolled, my Bug walked right beside me. While our fellow VDU delegates fanned out across the second- and third-floor rooms of Kincaid Student Center, their session notes flowed in real time into the *SAACURC 2016 — Blacksburg* cloud-storage architecture and standardized relational templates that Rachel and I had built using our IST 301 and IST 340 coursework, ensuring that every dorm Hall Council back at VDU would receive a complete, cross-indexed briefing packet on Monday morning.
+
 
 When the noon lunch break arrived, all of the visiting delegations headed up to the second-floor Kincaid dining level using the temporary conference-encoded Poly Pass cards we had received in our registration packets—each pre-loaded with Forge Dollars meal credits so visiting students could swipe in for breakfast, lunch, and dinner at any CPI dining facility on campus. Riding the glass atrium elevator up from the first floor to the second floor was completely manageable for me as long as I kept one hand wrapped firmly around the brushed-steel interior handrail while looking out over the lobby. The second the elevator doors slid open onto the second-floor mezzanine, however, Rachel knew me by heart: because I have always been terrified of heights, she would never let me sit or park anywhere near the glass balcony railing overlooking the drop to the atrium floor. While part of the crowd filed through the side entrance into the all-you-care-to-eat Kincaid Commons cafeteria, Rachel steered us past the quick-service counters of the Ironstone Grill and Blue Ridge Bakery to a quiet cluster of interior tables set well back from the balcony railing, where we ate our burgers and fries side by side with our VDU delegation.
 
@@ -32728,7 +33191,7 @@ Rachel had spotted the exact bottleneck. Back in [November 2006](https://books.r
 
 * * *
 
-*[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005:]*
 
 Rachel had spotted the exact bottleneck. Back when Jessica had first walked us across the Overlake campus in Redmond to open our credit union accounts at QEFCU, having a Redmond-based institution had been effortless. Now that we lived permanently on the East Coast in Virginia Beach, however, QEFCU had zero brick-and-mortar branches anywhere in Virginia; our only ways to reach them were online banking, the mobile app, or dialing their 1-425 area code customer service line back in Washington State. If we walked onto a Virginia Beach dealership lot as cash buyers, we couldn't hand a finance manager a smartphone screen for twenty-six thousand dollars—we needed a local branch five minutes down the boulevard where a teller could print an official cashier's check on the spot once we had an exact Out-the-Door Buyer's Order in hand.
 
@@ -33155,15 +33618,15 @@ Rachel looked into my eyes and understood without needing me to explain another 
 
 I didn't trust anyone else on earth with that grief. I could never tell Kristin—or let her catch me crying over Heather—because I loved our life together on Moosewood Drive with every ounce of my soul, and I could not bear the thought of Kristin feeling even a microsecond of hurt that a scarred corner of my heart still ached for my old best friend. Whenever we rode together in the car and a heavy 2008-era synth-rock track came over the radio, Kristin—acting as my quiet Co-Administrator—didn't even press the mute button, because muting the audio left the song title glowing on the dashboard display; she simply changed the station to another channel without a word, and we never spoke Heather's name.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-And I could never tell Jessica or Ashley. If Jessica or Ashley found out that Heather had walked into my workplace and left me sobbing in my work uniform inside the Moosewood Drive sanctuary we had built together, their fiercely protective instincts would immediately classify her alongside [Delores](https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-1-forced-exit) or [Master Curtis](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check) and sound every alarm in the house. Yet Heather had never been a monster like Delores, and I didn't want anyone attacking her name.
-
-* * *
+And I could never tell Jessica or Ashley. If Jessica or Ashley found out that Heather had walked into my workplace and left me sobbing in my work uniform inside the Moosewood Drive sanctuary we had built together, their fiercely protective instincts would immediately classify her alongside [Master Curtis](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check) or David Lawson and sound every alarm in the house. Yet Heather had never been a monster, and I didn't want anyone attacking her name.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
 
 And I could never tell Jessica or Ashley. If Jessica or Ashley found out that Heather had walked into my workplace and left me sobbing in my work uniform inside the Moosewood Drive sanctuary we had built together, their fiercely protective instincts would immediately classify her alongside [Delores](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line) or [Master Curtis](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check) and sound every alarm in the house. Yet Heather had never been a monster like Delores, and I didn't want anyone attacking her name.
+
+And I could never tell Jessica or Ashley. If Jessica or Ashley found out that Heather had walked into my workplace and left me sobbing in my work uniform inside the Moosewood Drive sanctuary we had built together, their fiercely protective instincts would immediately classify her alongside [Delores](https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-1-forced-exit) or [Master Curtis](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check) and sound every alarm in the house. Yet Heather had never been a monster like Delores, and I didn't want anyone attacking her name.
 
 
 Only Rachel—my twin-in-spirit, my Bug, who had held me every time I cried out for Heather—understood how both truths could live inside my chest at the exact same time.
@@ -33238,7 +33701,16 @@ On his desk monitor, Anthony had pulled up the timestamped 17:31 overhead securi
 
 I paused, meeting Anthony's eyes with dead-serious clarity so he understood the exact line in my head.
 
+*[On other Story Paths:]*
+
 "Now," I added quietly, "if that had been [my *abuser* from 2005](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line) walking through those front doors? You, Ms. Susan, and I would be having a very, *very* different conversation right now."
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+"Now," I added quietly, "if that had been someone actually dangerous—like [the man who hurt my sister and me back in ninety-five](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check), or Ashley's ex-husband—walking through those front doors? You, Ms. Susan, and I would be having a very, *very* different conversation right now."
+
 
 Anthony nodded slowly, registering the distinction immediately. "Understood, Michael. My office door is always open if you ever need five minutes off the desk."
 
@@ -33386,7 +33858,16 @@ This time, the Code Susquehanna firewall held without a single dropped packet. M
 
 Twelve days after that came Thursday, September 3, 2026.
 
+*[On other Story Paths:]*
+
 In the internal calendar of my life, September 3 had always been a double-loaded date: it was the legacy date in 2004 when [I first met Delores in the ticket line at the Roper Theater](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line), and it was Heather and Hailey Bouchard's shared birthday—born September 3, 1988, turning nineteen the week after Heather and I first met at CCHR in 2007, and turning thirty-eight on September 3, 2026.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+In the internal calendar of my life, September 3 had always been a loaded date: Heather and Hailey Bouchard's shared birthday—born September 3, 1988, turning nineteen the week after Heather and I first met at CCHR in 2007, and turning thirty-eight on September 3, 2026.
+
 
 For the first time in seventeen years, September 3 arrived and passed with my internal threat board sitting at one-hundred-percent Status Green. Neither twin scanned into the building that Thursday, the calendar date carried zero sting in my chest, and when Rachel wrapped me up in a tight hug in the hallway outside our Command Center that night, I genuinely believed the firewall had retired the ghost for good.
 

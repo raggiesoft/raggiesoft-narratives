@@ -5439,7 +5439,7 @@ Meet her mother? Now? The thought sent a fresh wave of nervousness through Alex.
 
 He hesitated, the guilt about Chloé and the speed of everything vying with his desire to please Vera and solidify this new, exciting relationship.
 
-### Part 2: How I Met Her Mother & The Presentation and the Aftermath
+### Part 2: How I Met Her Mother & A Lifeline Offered
 
 **Date:** 2003-08-29 at 17:00 America/New_York
 
@@ -5525,11 +5525,296 @@ They pulled apart, and he gave her a small, watery, but genuine smile.
 
 "Anytime, Alex," she whispered back.
 
-He gathered his books with a new, lighter energy. <aac>I have to go,</aac> he typed. <aac>Vera is waiting for me.</aac>
+In his pocket, his cell phone buzzed once—Vera's check-in text from outside Student Development. Across the oak study carrel, Sarah Jenkins—Megan's best friend since elementary school, someone who had known him since he was five and deeply respected his bond with Megan and Chloé—sat waiting with quiet, unhurried warmth, leaving the next choice entirely in Alex's hands.
 
-As he said his goodbyes and wheeled himself out of the quiet sanctuary of the library, the warmth of the hug began to fade, replaced by a cold, creeping dread. *How would Vera feel about this?* he thought, his heart beginning to pound. *What would she say if she knew I had just hugged another girl? Especially Megan's best friend?*
+***
 
-The beautiful, healing moment with Sarah was already being tainted, twisted into a source of fear by the ghost of Vera's possessive jealousy. He had been offered a lifeline, and he had been brave enough to grab it, but he knew, with a sinking heart, that he was still being dragged back under by the toxic current of the life he was living.
+#### Story Crossroads — Sarah's Lifeline in the Library: Stay & Spend CCHR Days With Sarah, or Walk Back Out to Vera? {#crossroads-sarah-library-lifeline-2003}
+
+*Inside a quiet CCHR library carrel, Megan's childhood best friend Sarah Jenkins has just asked Alex if everything is really okay—hearing his honest 'No' and offering a warm, zero-drama friend hug and safe harbor whenever he needs it. As Vera's check-in text buzzes in his pocket, Alex knows Sarah has cherished his bond with Megan since kindergarten and wholeheartedly respects his devotion to Chloé.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Accept Sarah's Promise — Stay in the Carrel & Spend CCHR Days With Sarah**](#crossroads-path-accept-sarah-cchr-anchor) — Trust the friend who has known 'Team Megan' since age five—confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship until Chloé unveils her joyful Christmas surprise.
+2. [**Gather His Books — Hurry Out to Meet Vera & Keep the Peace**](#crossroads-path-walk-back-to-vera-mainline) — Thank Sarah quietly, pack up his backpack so Vera won't grow suspicious, and step back out into the gathering current toward next week's presentation and Friday afternoon's Portsmouth invitation.
+
+***
+
+# Story Path: Accept Sarah's Promise — Stay in the Carrel & Spend CCHR Days With Sarah {#crossroads-path-accept-sarah-cchr-anchor}
+
+*Trust the friend who has known 'Team Megan' since age five—confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship until Chloé unveils her joyful Christmas surprise.*
+
+*[← Return to the Story Crossroads](#crossroads-sarah-library-lifeline-2003)*
+
+# Separate Coasts, Trusted Harbor
+
+## A Community College Beginning
+
+### Part 3: Staying in the Carrel & Choosing His Own Ground
+
+**Date:** 2003-09-10 at 14:15 America/New_York
+
+![Inside a sunlit red-brick and oak study corner of the CCHR Virginia Beach library in September 2003, eighteen-year-old Alex Miller sits in his spoked manual wheelchair with a relieved smile, typing on his angled Quantum Communicator XT across the table from kind-faced twenty-one-year-old Sarah Jenkins in a sage-green cardigan.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg)
+
+#### Staying in the Carrel
+
+"Anytime, Alex," Sarah Jenkins whispered, stepping back from their hug with the same unhurried, uncomplicated warmth she had carried for as long as he could remember.
+
+Right on cue, the cell phone in Alex's front jeans pocket buzzed hard against his hip.
+
+His shoulders flinched before his brain even caught up. Pulling the small silver flip phone partway out, he didn't even need to open the hinge to read the preview banner glowing across the outer display: another impatient message from Vera Kowalski waiting outside the Student Development building across the quad, demanding to know what was taking him so long.
+
+Conditioned reflex took over first. Alex's left hand dropped automatically toward the canvas strap of his backpack beside his spoked manual wheelchair, ready to rush out and appease Vera before her smile turned brittle.
+
+Halfway to the zipper, his fingers stopped.
+
+Across the oak study table, slanted afternoon sunlight warmed red brick and quiet journals while twenty-one-year-old Sarah Jenkins stacked their note cards in her sage-green cardigan without once glancing at the clock.
+
+Looking at her steady, open face, thirteen years of history clicked into focus. This was Megan Carter's best friend since elementary school—the eight-year-old on the Carter sofa who had knelt beside five-year-old Alex's wooden block tower and called him a really good builder on the exact afternoon Megan coined *He's my cuz. We're a team*. This was the upperclassman who had snapped Ashley Parker down outside the mall family restroom, laced her fingers warmly with Alex's all the way to Cosmic Comics to show him what an uncomplicated friend hand-hold felt like, and marched home to lecture her younger sister Kim into leaving Ashley's cruel clique for good.
+
+Every single time Sarah Jenkins had offered safe harbor, she had meant it.
+
+Leaving his backpack untouched beside his spoked wheel, Alex silenced the phone, slid it back into his pocket, and brought both hands up to his Quantum Communicator XT.
+
+<aac>Actually... can I stay for a few minutes?</aac> his synthesized voice asked quietly. <aac>Vera is waiting outside, and I do not want to keep pretending everything is okay.</aac>
+
+Sarah set her pen down cleanly atop her notebook and met his eyes with calm, undivided attention. "Take all the time you want, Alex. Talk to me."
+
+Once Alex typed the first line, twelve days of bottled dread poured out across his keys. He told her about the hollow silence on Lisa Court the morning after Chloé flew to Seattle, and how flattering it had felt when twenty-three-year-old Vera singled him out after Dr. Albright's Student Development seminar—before pushing physical intimacy and pan-fried flounder with her mother Robyn in Portsmouth faster than he could catch his breath.
+
+<aac>Every day since then, the rules keep shrinking my world,</aac> Alex typed rapidly. <aac>She says my homework takes attention away from her. Her jaw gets tight whenever I mention Megan, and she acts wounded over my nightly video calls with Chloé. Last Tuesday in the cafeteria, she pulled a carton of milk off my tray and told the cashier I am lactose intolerant. I have drunk cold milk my whole life, Sarah.</aac>
+
+Sarah rested both forearms on the oak table, her gaze steady and protective. "Because it isn't about milk, Alex. It's a test to see if you'll let her rewrite facts about your own body just to keep the peace. Anybody who resents your schoolwork, Megan, and Chloé isn't trying to love you—she's trying to isolate you."
+
+<aac>Every time my phone buzzes, my stomach drops,</aac> he confessed.
+
+"Real affection makes your life bigger, never smaller," Sarah said gently. "Look how Chloé cheered when you told her you were making college friends. And you don't have to put up with Vera just so you aren't eating lunch alone at CCHR. I'm here Monday through Thursday every week. If you want a daily study partner right here, a lunch buddy in the Kempsville café, and a platonic Team Megan campus anchor with zero strings attached—consider the job filled."
+
+The fog of false guilt lifted cleanly out of Alex's chest. Straightening against his backrest, he typed with crisp resolve.
+
+<aac>I am going to end it right now, outside in the courtyard where it is public. Will you walk out with me so she cannot push my chair toward her car?</aac>
+
+Sarah slung her bookbag over her sage-green shoulder. "Right behind your right wheel, Alex. Your words, your pace."
+
+***
+
+#### Choosing His Own Ground
+
+Bright September sunshine warmed the red-brick courtyard outside the library as Alex propelled his spoked manual wheelchair onto the concrete apron, Sarah walking calmly two paces behind his right shoulder.
+
+Beside the brick crape-myrtle planter thirty feet ahead stood Vera Kowalski, arms folded tightly as she checked her watch. Her syrupy smile faltered the instant she registered Sarah behind him.
+
+"Finally!" Vera called, shooting Sarah a shooing glance. "Come on, sweetie, my car's in the west lot so we can beat tunnel traffic into Portsmouth."
+
+Six feet from the planter, in plain view of the sunny walkway, Alex stopped and clicked both wheel locks shut on his spoked tires.
+
+<aac>I am not going to Portsmouth today, Vera,</aac> his Quantum Communicator XT projected clearly. <aac>And I do not think we should keep seeing each other.</aac>
+
+All warmth vanished from Vera's face in two seconds. "Excuse me?" she snapped, glaring past him at Sarah. "Five hours ago everything was fine, and then Megan's little friend corners you in the library and tells you who you're allowed to date?"
+
+"I haven't said a word, Vera," Sarah answered evenly. "Alex is speaking to you."
+
+Flushing blotchy pink, Vera stepped close and hissed down at Alex, "Stop being ridiculous. Let's go sit in my car where you don't have to peck everything out on that clumsy little machine—"
+
+She reached down to grab his wrist and brake lever. Before her fingers touched him, Alex flicked both brakes open, pulled half a crisp turn backward on his spoked rims, and locked his wheels again four feet clear.
+
+<aac>Do not touch my wrist or my wheelchair, Vera, and do not insult my voice,</aac> his communicator rang out steadily enough that two passing students glanced over. <aac>My bond with Chloé, Megan, and my friends is non-negotiable, and we are not right for each other. My decision is final.</aac>
+
+Outnumbered by sunlight, distance, and a calm witness who refused to blink, Vera yanked her purse onto her shoulder. "Have fun clinging to your babysitters and a girl three thousand miles away!" she spat, spinning away toward the west parking lot.
+
+Listening to her heels fade beneath the breeze in the crape myrtles, Alex felt zero panic—only clean, weightless air filling his lungs.
+
+Sarah stepped up beside him with an admiring grin. "Megan Carter is going to be so proud of you she might do a cartwheel across VDU. How do you feel?"
+
+Alex looked up with a real, unshadowed smile and tapped his keys.
+
+<aac>Like celebrating,</aac> his device announced. <aac>Kempsville café is open till four—two cold cartons of chocolate milk, my treat.</aac>
+
+Unlocking his brakes, Alex rolled side by side with Sarah toward the Kempsville Building, whole and standing firmly on his own ground.
+
+Inside the bright, glass-fronted Kempsville Building campus café five minutes later, the mid-afternoon lull hummed with espresso steam and the quiet murmur of commuter students reviewing lab binders. True to his word, Alex steered straight to the refrigerated dairy reach-in at eye level with his seated reach, plucked out two frosty half-pint cartons of rich chocolate milk, paid the cashier with two crisp dollar bills from his wallet, and rolled over to a sunlit low-top table by the courtyard window.
+
+Sarah popped open the cardboard spout of her carton, folded it back neatly, and held it out across the tabletop. "To Team Megan, Team Chloé—and most of all, Team Alex Miller," she toasted warmly.
+
+Alex clinked his cold carton gently against hers and took a long, unapologetic swallow. It was just cafeteria chocolate milk, yet after twelve days of second-guessing every bite, every text chime, and every word he typed, it tasted like pure oxygen.
+
+Setting his carton down beside his Quantum Communicator XT, he looked out through the glass across the sunny red-brick quad—where an hour ago he had been dreading a car ride across the tunnel—and felt the quiet certainty settle deep into his chest. Missing Chloé across three thousand miles would still ache some evenings, of course; four years of growing up side by side didn't stop mattering overnight. Yet missing someone who loved him honestly was worlds better than shrinking himself to fit someone who didn't.
+
+"Alright, partner," Sarah said easily, pulling out their yellow Introductory Psychology syllabus and sliding it halfway between them without a trace of fuss. "Before my sister Kim steals my car tonight for band practice, want to knock out the outline for our October cognitive-load presentation so next week is smooth sailing?"
+
+Alex grinned, pulling his spiral notebook onto his lap tray and flexing his fingers lightly above his keys.
+
+<aac>Deal,</aac> his voice answered clearly. <aac>And tonight when Chloé calls from Seattle, I actually get to tell her good news.</aac>
+
+Across the sunlit table, Sarah smiled and uncapped her highlighter, anchoring a freshman autumn that finally belonged to Alex again.
+
+## Campus Days With Sarah & Christmas Eve on Lisa Court
+
+### Autumn Anchor at CCHR, VDU Weekends & Chloé's Joyful Secret
+
+**Date:** 2003-10-17 at 11:30 America/New_York
+
+#### Calm at the Podium & Friday Night at Monarch Commons
+
+<aac>And when cognitive load rises under time pressure, working-memory recall drops by nearly thirty-eight percent across both test groups,</aac> Alex's Quantum Communicator XT projected clearly across Room 204 of the Kempsville Building while forty Introductory Psychology classmates scribbled notes and Professor Reynolds nodded appreciatively from the back row.
+
+Beside the accessible lectern, twenty-one-year-old Sarah Jenkins tapped the spacebar on the classroom computer to advance to their final bar graph, picking up the spoken transition without half a second's seam between his synthesized cadence and her calm contralto.
+
+Not once during the entire fifteen-minute presentation had eighteen-year-old Alex glanced toward the narrow rectangular glass window set into the hallway door.
+
+Five weeks earlier, before their quiet talk in the library study carrel, the mere thought of standing at the front of a lecture hall beside another young woman would have sent icy adrenaline surging through his chest in case Vera Kowalski walked past the corridor glass. Today, his shoulders rested loose and square against the backrest of his spoked manual wheelchair. By the third Friday of September—after Dr. Albright quietly reassigned seminar discussion tables and Vera realized that Alex arrived at the library with Sarah every morning, ate lunch with Sarah and two calculus labmates in the Kempsville café at noon, and left campus without ever glancing toward Lot B—Vera had silently dropped the Friday Student Development section altogether. Without isolation to feed on, she had simply vanished from his week.
+
+Warm applause filled the lecture room as their bibliography slide appeared.
+
+"Outstanding empirical breakdown, Mr. Miller and Ms. Jenkins," Professor Reynolds called from the aisle, marking twin A-pluses on his clipboard. "That's how a research partnership is supposed to look."
+
+Out in the sunlit October hallway five minutes later, Sarah held up her palm and Alex slapped a crisp, grinning high-five against hers before tapping his keypad.
+
+<aac>Told you the color-coded chart would seal the A. Still good to drive up to Norfolk at five?</aac>
+
+"Are you kidding? Megan promised extra-cheese Sicilian slices from that spot off Hampton Boulevard if I deliver her favorite cousin on time," Sarah laughed, adjusting the strap of her psychology bag. "Meet you at the library turnaround after my two o'clock stats lab."
+
+True to her word, by quarter to six that crisp autumn evening, Sarah parked her clean silver four-door Holt sedan in the visitor lot at Virginia Dominion University, lifted Alex's ultralight spoked frame out of the trunk with smooth, respectful ease he never had to apologize for, and walked beside him across the wide light-gray concrete plaza outside Monarch Commons beneath rustling live oaks.
+
+Spotting them from the outdoor patio tables beside a steaming pizza box, VDU senior Megan Carter practically vaulted over a concrete bench. She hugged Alex first—dropping a loud kiss onto the side of his temple—and then turned and swept her lifelong best friend clear off her sneakers in a fierce bear hug.
+
+"Put me down, Carter, you're crushing my ribs!" Sarah gasped, laughing so hard tears squeezed into the corners of her eyes.
+
+"Never!" Megan declared, setting Sarah back on the pavers while beaming from ear to ear. "Do you have any idea how much easier senior corporate finance is when I know my cuz has the best wingwoman in Virginia Beach watching his six four days a week? Look at him—he's glowing, he's acing psych, and he hasn't let me win a single round of trivia all month!"
+
+<aac>Get faster at history categories, Meg,</aac> Alex typed smugly, helping himself to a hot corner slice of pizza while both twenty-one-year-olds groaned and clinked paper cola cups with him in the golden dusk.
+
+What made Sarah's anchor so effortless was how wholeheartedly she honored the center of Alex's world rather than competing with it. At nine o'clock that same night back on Lisa Court—right before Megan and Sarah headed into the Millers' kitchen for Emily's warm peach cobbler—both young women leaned playfully over the back of Alex's chair as his nine-fifteen video call connected to Lynnwood, Washington.
+
+On the glowing desktop monitor, eighteen-year-old Chloé Mason's face lit up like sunrise beneath her cozy desk lamp.
+
+"<lang="fr-CA" trans="Look at my three favorite East Coasters!">Regardez mes trois gens préférés de la côte Est!</lang>" Chloé cheered, waving both hands at the webcam before switching smoothly to English with a huge grin for Sarah. "Sarah! Alex told me you two crushed the memory-recall presentation today! Honestly, thank you for keeping him caffeinated and out of trouble while I'm stuck conjugating Middle French verbs in the rain."
+
+"Please, he's the one rescuing my standard-deviation formulas in the library," Sarah smiled warmly into the camera. "And don't let him fool you, Chloé—ten minutes before nine every single night he starts checking his watch like an air-traffic controller waiting for Seattle to call. Megan and I are officially vacating the premises for cobbler so you two have the room."
+
+"<lang="fr-CA" trans="Goodnight, girls—save Alex a piece!">Bonne nuit, les filles—gardez un morceau pour Alex!</lang>" Chloé laughed fondly as Megan flashed a two-finger salute and pulled the bedroom door gently shut behind them, leaving Alex and Chloé in the warm, unshadowed quiet of their nightly sanctuary across three thousand miles—where Chloé's hazel eyes held a bright, secret sparkle she could barely keep behind her teeth with Christmas only nine weeks away.
+
+***
+
+#### Christmas Eve Joy & Courthouse Sunshine
+
+Pine garlands, baking spices, and bilingual laughter spilled across both neighboring yards on Lisa Court by late afternoon on Christmas Eve, December 24, 2003. Next door in the Mason kitchen, Mémère Madeleine stood guard over four golden-crusted *tourtières* cooling beside Aunt Geneviève's sugar pies while Uncle David Leclerc and cousins Mathieu and Isabelle debated tonight's Montréal Voyageurs versus Boston Brawlers broadcast with James and Thomas.
+
+Inside Alex's quiet bedroom across the lawn, though, Chloé—whose Gateway Airlines flight from Sea-Tac had landed in Norfolk late the night before—sat cross-legged on the edge of his bed holding a crisp white envelope tied in simple red baker's twine.
+
+"Okay, I know Mémère's rule says nobody opens their one Christmas Eve present until after the *tourtière*," Chloé said, her voice trembling slightly with pure, irrepressible excitement as Alex rolled close beside his desk, "but I've been sitting on this envelope since November fourth and if I wait four more hours I'm actually going to combust."
+
+Smiling in curious amusement, Alex took the envelope from her fingers, slipped off the red twine, and unfolded two laser-printed sheets bearing the official seal of the Community College of Hampton Roads.
+
+Page one was an unconditional Spring 2004 admission letter addressed to Chloé Angélique Mason. Page two was her paid, finalized fifteen-credit Virginia Beach Campus class schedule—Calculus I, English Composition II, General Biology with Lab, and Archival Foundations—matching Alex's own spring timetable down to the exact room numbers and thirty-minute lunch breaks.
+
+Alex's breath caught completely in his throat. Looking up from the crisp black ink to Chloé's shining, expectant face, he brought trembling fingers to his Quantum Communicator XT.
+
+<aac><lang="fr-CA" trans="Chloé... you withdrew from NPU? For good?">Chloé... tu t'es retirée de NPU? Pour de bon?</lang></aac>
+
+Chloé slid off the edge of the mattress onto her knees right beside his spoked wheel, resting both warm palms over his hands on the armrest. "<lang="fr-CA" trans="All autumn, every night when we hung up our video call, I realized the exact same thing,">Tout l'automne, chaque soir quand on raccrochait notre appel vidéo, je réalisais exactement la même chose,</lang>" she whispered, happy tears brightening her lashes. "<lang="fr-CA" trans="Seattle is gorgeous, Alex, and someday when we're ready, we'll go back out there together. But my dream school isn't a zip code or a fancy building—it's sitting right beside you.">Seattle est magnifique, Alex, et un jour quand on sera prêts, on y retournera ensemble. Mais mon école de rêve, ce n'est pas un code postal ou un bel édifice—c'est d'être assise juste à côté de toi.</lang>"
+
+Switching to English with a radiant, watery laugh, she tapped the schedule sheet on his lap. "Besides, I heard from a very reliable psychology partner that the Kempsville café has pretty great chocolate milk, and I refuse to miss another semester of it. Merry Christmas, partner. I'm home."
+
+Unclouded joy—pure, sunlit, and untouched by a single ounce of fear—rushed through Alex's chest as he pulled Chloé into a tight, fierce embrace right before the two of them rolled next door into the noisy warmth of *Le Réveillon* to break the news to a cheering roomful of Millers, Masons, and Leclercs.
+
+Ten days later, around the Millers' Sunday dining table in the first week of January 2004, James, Emily, Thomas, and Sophie laid out one thoughtful, forward-looking proposal before the spring semester began: a practical civil marriage of convenience so that as eighteen-year-old adults—now in Virginia and someday out west—Chloé would permanently hold indisputable hospital next-of-kin authority and spousal health-insurance eligibility to protect Alex.
+
+With zero shadow tainting the word, Alex and Chloé agreed with bright, steady smiles in less than five minutes. On Monday morning, January 5, 2004, inside a sunlit chamber at the Virginia Beach Circuit Courthouse, Chloé wore a simple sky-blue dress, Best Woman Megan Carter proudly handed over two slender gold bands, and right beside the beaming Millers, Masons, and Leclercs on the front oak bench sat Sarah Jenkins in her sage-green coat—applauding wholeheartedly for the two best friends whose harbor had stayed unbroken.
+
+# Three at the Study Table & Our Virginia Sanctuary
+
+## Paper Armor, Buckner Boulevard & The Silver Wayfarer
+
+### Three at the Kempsville Booth, Paper Armor & Rolling Up the Ramp
+
+**Date:** 2004-06-12 at 13:30 America/New_York
+
+#### Three at the Kempsville Booth & Paper Armor
+
+"Alright, official summer housewarming ruling," Sarah Jenkins announced at one-thirty on Saturday afternoon, setting a houseplant in a glazed terracotta pot squarely on the sunlit kitchen pass-through of the brand-new ground-floor apartment on Buckner Boulevard. "Whoever picked an apartment literally three hundred yards across the crosswalk from the Kempsville Building café deserves an honorary doctorate in logistics."
+
+From the open doorway of the spare bedroom—where three matching oak desks now stood bolted into a neat, wide U-shape with generous turning clearance in the middle—nineteen-year-old Alex Miller grinned behind his frames and tapped the keys of his Quantum Communicator XT, newly fitted with a fresh factory battery pack from his father.
+
+<aac>Chloé spotted the leasing sign between our library shifts in April,</aac> his synthesized voice replied brightly. <aac>And Megan measured every doorway with a steel tape before the landlord even finished his sentence.</aac>
+
+"Hey, technical writers verify specifications before signing contracts," newly graduated twenty-two-year-old Megan Carter called cheerfully from under her desk as she plugged surge protectors into the baseboard outlet, wearing an old Virginia Dominion University intramural t-shirt three weeks after walking across VDU's commencement stage *Magna Cum Laude*.
+
+In the kitchen, Chloé Angélique Miller poured four tall glasses of cold lemonade, her simple gold courthouse wedding band catching the June light as she passed one to Sarah with an affectionate bump of her hip. "<lang="fr-CA" trans="Besides, Sarah, our corner booth in Kempsville is reserved for fall semester too—you're stuck with both of us until graduation,">En plus, Sarah, notre banquette du coin à Kempsville est réservée pour la session d'automne aussi—t'es prise avec nous deux jusqu'à la graduation,</lang>" she teased warmly before repeating the promise in English.
+
+All spring semester at CCHR Virginia Beach, the three of them had fallen into one of the happiest, easiest rhythms on campus. Every Tuesday and Thursday between Calculus I and General Biology lab, Chloé and Alex claimed the wide accessible corner table in the Kempsville Building café ten minutes before Sarah arrived from her upper-level developmental psychology seminar with a fistful of neon highlighters and campus gossip. Where Vera had once seen every friend in Alex's orbit as a rival to be driven off, Chloé and Sarah had clicked like sisters inside ten minutes on the very first morning of January classes—trading study mnemonics, quizzing Alex in rapid English and Québécois French across baskets of pretzel twists, and saving seats for one another whenever morning rain slowed campus traffic.
+
+On Monday and Wednesday afternoons, their work-study schedules interlocked like clockwork inside the CCHR library: Chloé greeting patrons with effortless warmth at the main circulation counter, Alex diagnosing corrupted student flash drives and stubborn operating-system bugs twenty paces away inside the glass-walled computer lab, and Sarah tucked into their original oak corner carrel running statistical tables until all three rolled out into the late-afternoon sunshine together. Without a single dark memory haunting the computer lab or the campus bus loop, Alex's confidence as a programmer and troubleshooter blossomed week after week—professors stopping by his glass booth by name, classmates thanking him for saving corrupted midterm graphics, and Chloé flashing him proud, conspiratorial grins across the quiet reading room whenever he solved an impossible driver conflict in three keystrokes.
+
+Even when Vera and Robyn Kowalski attempted one last, brazen shakedown out of Portsmouth in early April, the threat had bounced off their lives like hail off a slate roof.
+
+Seven months after Alex had ended their brief two-week acquaintance in front of Sarah in the library courtyard, a certified envelope from a cautious Portsmouth attorney had arrived on Lisa Court claiming Vera was expecting Alex's child from late August 2003 and demanding immediate financial support.
+
+Nobody panicked, nobody raised their voice, and Alex never once had to set foot near a tunnel or courtroom. Within forty-eight hours of consulting James Miller's sharp downtown Norfolk family-law counsel, Alex completed a calm, dignified clinical urology and fertility evaluation confirming congenital azoospermia—complete biological inability to father a child, mirroring Chloé's own long-known medical history—while Sarah Jenkins gladly signed a crisp, notarized witness affidavit documenting the exact September 10 afternoon Alex had ended all contact with Vera in public. Confronted with certified medical proof of Alex's congenital infertility, a formal demand for court-supervised prenatal DNA exclusion testing, and an ironclad Cease and Desist notice promising immediate criminal fraud charges if either Kowalski ever contacted the Miller or Mason families again, Vera's attorney dropped her as a client on the spot.
+
+"Speaking of paperwork fortresses," James Miller said warmly as he walked through the open patio slider with Thomas Mason behind him carrying a toolbox for picture-hanging, "I brought the master copies of the durable-medical-equipment clinical packet so Megan and Chloé can work their magic before Monday's certified mail drop."
+
+Megan popped upright from behind her desk, rubbing her palms together with the gleeful focus of a chess player spotting mate in four. "Bring it to the dining table, Uncle James! If Pinnacle Health Assurance thinks they're brushing off my cousin with some rubber-stamped form letter about his five-year-old USB 1.1 port being 'adequate,' they're about to meet forty pages of peer-reviewed educational-access documentation."
+
+***
+
+#### Friday Pizza on Buckner Boulevard & Rolling Up the Ramp
+
+That Friday evening, with the Lake Memphremagog oil painting hanging level above their sofa and three ceramic mugs—Alex's blue, Chloé's green, and Megan's yellow—standing guard beside the coffee maker, the Buckner Boulevard sanctuary hosted its inaugural housewarming dinner.
+
+True to her September promise in the library carrel, Sarah Jenkins arrived at six-thirty bearing two piping-hot extra-large pizzas—half pepperoni and mushroom, half roasted garlic veggie—alongside two cold half-gallons of whole and chocolate milk from the corner market.
+
+"No paper cups tonight," Chloé declared proudly, setting four tall glass tumblers onto the coffee table before curling up on Alex's left side while Megan claimed his right and Sarah stretched out comfortably in the armchair with a slice balanced on a ceramic plate.
+
+"Alright, Miller," Sarah grinned around a bite of crust as Alex navigated the menu on Megan's MagnaByte laptop propped on the coffee table and clicked *Closed Captions — English ON* so he wouldn't miss a word beneath the cheesy synthesizer explosions, "Megan has warned me since ninth grade about *Galaxy Marauders 3*. Is the rubber alien costume genuinely held together with silver duct tape in scene four?"
+
+<aac>Artistic silver adhesive,</aac> Alex corrected solemnly through his communicator, lifting his tall frosty glass of milk in toast while all three young women dissolved into helpless laughter. <aac>Pay respect to a classic.</aac>
+
+"Wait until Act Two when the cardboard asteroid bounces off the boom mic," Megan warned gravely, passing the pizza cutter across the coffee table while Chloé tucked her legs cozily underneath her and leaned her head against Alex's left shoulder.
+
+"Honestly, watching you three together makes total sense out of everything Megan used to brag about in elementary school," Sarah said warmly between slices, looking from the framed Lake Memphremagog painting above the couch to the effortless way Chloé and Megan left wide, natural turning lanes around every rug in the room. "This place doesn't feel like a college rental at all. It feels like home base."
+
+<aac>Always an extra chair at the table whenever psych labs run late, Sarah,</aac> Alex typed gratefully, and meant every syllable.
+
+Through the warm Tidewater summer of 2004 and into the crisp golden months that followed, that unshakeable circle carried them straight through every bureaucratic trench Pinnacle Health Assurance tried to dig. When Pinnacle issued its predictable ninety-day initial denial in September—claiming a motorized standing wheelchair feature wasn't medically necessary—nobody in the apartment flinched. Around their dining table, James decoded the insurer's internal policy numbers, Emily documented the daily physical toll on Alex's shoulders, Chloé logged every mid-lecture battery failure of his aging Communicator XT, and Megan weaponized her professional technical-writing training to turn Alex's physical-therapy evaluations into an unassailable second-level clinical appeal for both a matte-black Quantum Glide standing powerchair and a brand-new Quantum Communicator Pro V running Quantum OS XN.
+
+And on a bright Saturday morning that October—while their appeal marched steadily toward victory—Mark at Accessible Mobility Solutions in Chesapeake handed Chloé the remote keyfob to their gleaming metallic-silver Holt Wayfarer minivan.
+
+Parked beside the wide shop apron under clear autumn skies with James, Emily, Thomas, Sophie, and Megan watching proudly, Mark pressed the button. With a smooth hydraulic hum, the right-side curbside sliding passenger door glided open, the rear suspension knelt gently toward the pavement, and the sturdy aluminum ramp unfolded cleanly onto the concrete.
+
+Taking a single deep breath, Alex gripped the push-rims of his spoked manual wheelchair and rolled straight up the gentle incline under his own power—turning smoothly inside the lowered cabin until the automatic four-point floor lock clicked solidly around his frame right beside Chloé's driver's seat.
+
+Never again would anyone have to lift him over a car sill or wrestle detached wheels into a trunk. Looking across the center console at Chloé's tear-bright smile and back at Megan's triumphant thumbs-up, Alex tapped his keypad as the V6 engine purred to life.
+
+<aac>Van secured,</aac> his voice rang out warmly inside their rolling sanctuary. <aac>Next stop—standing eye to eye.</aac>
+
+As Chloé eased their silver Holt Wayfarer out into the sunlit right-hand lane toward Virginia Beach, every piece of their Tidewater foundation was locked into place—ready for October 2005 and the life-changing morning of Delivery Day.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e010-c001-p001) • [← Return to the Story Crossroads](#crossroads-sarah-library-lifeline-2003)*
+
+# Story Path: Gather His Books — Hurry Out to Meet Vera & Keep the Peace {#crossroads-path-walk-back-to-vera-mainline}
+
+*Thank Sarah quietly, pack up his backpack so Vera won't grow suspicious, and step back out into the gathering current toward next week's presentation and Friday afternoon's Portsmouth invitation.*
+
+*[← Return to the Story Crossroads](#crossroads-sarah-library-lifeline-2003)*
+
+# Separate Coast, Separate Lives
+
+## A Community College Beginning
+
+### Part 3: The Presentation and the Friday Invitation
+
+**Date:** 2003-09-19 at 13:30 America/New_York
+
+#### Walking Back Into the Current
+
+Conditioned caution won out over relief. Gathering his books from the library carrel, Alex typed quickly on his Quantum Communicator XT: <aac>I have to go. Vera is waiting for me.</aac>
+
+As he said his goodbyes and wheeled himself out of the quiet sanctuary of the library, the warmth of Sarah's hug began to fade, replaced by a cold, creeping dread. *How would Vera feel about this?* he thought, his heart beginning to pound. *What would she say if she knew I had just hugged another girl? Especially Megan's best friend?*
+
+The beautiful, healing moment with Sarah was already being tainted, twisted into a source of fear by the ghost of Vera's possessive jealousy. He had been offered a lifeline, and he had been brave enough to grab it for a heartbeat, yet he knew, with a sinking heart, that he was letting himself be pulled right back under by the current of the life he was living.
 
 ***
 
@@ -5543,7 +5828,7 @@ The moment it was over and they were back in their seats, a profound wave of rel
 
 He was too scared and too trapped to take Sarah up on her earlier offer to talk more, but the seed of doubt had been planted. For the first time, he had a concrete, real-world example of what a healthy relationship could look like, and it made his life with Vera feel even more suffocating.
 
-By Friday afternoon, that quiet suffocation reached a crossroads. Outside Student Development, Vera caught Alex's sleeve with a bright, conspiratorial smile—telling him her mother was visiting her sister out of town for the entire weekend and inviting him to pack an overnight bag so she could pick him up from Lisa Court at six-fifteen for a private night at her Portsmouth apartment. Thirty yards away across the sunny brick quad, Sarah Jenkins paused by the library steps with her flip phone open in her palm, staring at Megan Carter's number and wondering whether breaking a confidence to protect her best friend's cousin was worth the risk.
+By Friday afternoon, that quiet suffocation reached another crossroads. Outside Student Development, Vera caught Alex's sleeve with a bright, conspiratorial smile—telling him her mother was visiting her sister out of town for the entire weekend and inviting him to pack an overnight bag so she could pick him up from Lisa Court at six-fifteen for a private night at her Portsmouth apartment. Thirty yards away across the sunny brick quad, Sarah Jenkins paused by the library steps with her flip phone open in her palm, staring at Megan Carter's number and wondering whether breaking a confidence to protect her best friend's cousin was worth the risk.
 
 ***
 
@@ -10466,7 +10751,7 @@ He navigated to the refrigerator, opened it from a standing position, and took o
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 He navigated to the refrigerator, opened it from a standing position, and took out the carton of milk. At the counter, Megan came to stand beside him, knowing how much he loved making morning cocoa for the people he cherished and knowing that his hands, due to his Cerebral Palsy, could be shaky.
 
@@ -10519,7 +10804,7 @@ Megan just smiled. As much as she teased them about their questionable taste in 
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 Megan just smiled. As much as she teased them about their questionable taste in bad sci-fi, she wouldn't miss this for the world. It wasn't about the movie. It was about seeing her cousin smile, hearing him laugh, and watching him stand fully in his own independence. She settled onto the sofa on Alex's other side as Chloé returned from the kitchen with a big bowl of popcorn and three tall glasses of ice-cold milk.
 
@@ -10670,15 +10955,15 @@ The CCHR café in the Kempsville Building was packed with the lunchtime rush, a 
 
 "Of course you do, you weirdo," Chloé teased, bumping his shoulder with hers. "Some of us prefer the chaotic beauty of English literature."
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Accept Sarah Cchr Anchor:]*
 
-Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a psychology major, she had seen the shell of a young man Alex had been under Vera's thumb, and to see him now—confident, happy, and so obviously cherished—was a profound relief.
-
-* * *
+Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a psychology major, she still remembered that September afternoon in the library carrel when Alex had trusted her enough to stay instead of rushing back to Vera—and all the sunlit autumn lunches and study tables they had shared until Chloé came home at Christmas. Seeing him now, standing tall and so obviously cherished, filled her with quiet pride.
 
 *[If continuing from Story Path: Megan Intercepts Vera:]*
 
 Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a psychology major, she still remembered that tense September afternoon in the library before Megan had driven down to Lisa Court and shut Vera down for good, and to see Alex now—confident, happy, and so obviously cherished—was a profound relief.
+
+Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a psychology major, she had seen the shell of a young man Alex had been under Vera's thumb, and to see him now—confident, happy, and so obviously cherished—was a profound relief.
 
 
 As they were finishing their meal, the conversation turned back to the previous semester. "I just want to say one more time, Alex," Sarah said, her expression turning serious and sincere. "I'm so glad you're okay. I was genuinely worried about you."
@@ -10693,7 +10978,7 @@ Chloé, who had seen the whole exchange, didn't have a problem with it at all. S
 
 * * *
 
-*[If continuing from Story Path: Megan Intercepts Vera:]*
+*[If continuing from Story Path: Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 Chloé, who had seen the whole exchange, didn't have a problem with it at all. She was smiling, a warm, genuine expression of happiness on her face. To her, this wasn't an act of betrayal; it was a beautiful sign of how deeply Alex trusted the loyal friends who had stood beside him when she was three thousand miles away. The idea of being jealous was absurd. This was family.
 
@@ -10742,7 +11027,7 @@ The moment the organ began to play the opening notes of "Pomp and Circumstance,"
 
 * * *
 
-*[If continuing from Story Path: Megan Intercepts Vera:]*
+*[If continuing from Story Path: Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 The moment the organ began to play the opening notes of "Pomp and Circumstance," the ceremony's emotional weight hit Alex like a physical force. It wasn't just the sound; it was the overwhelming tidal wave of everything it represented: the pride of standing on his own terms, the joy of having his family whole around him, and the victory of this shared achievement with Chloé. It was all too much.
 
@@ -11719,7 +12004,7 @@ The Medication: Every eight hours, like clockwork, Chloé’s phone alarm would 
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 This journey was an operation of meticulous, loving care, planned down to the last mile by a family that left nothing to chance.
 
@@ -11740,7 +12025,7 @@ This trip wasn't just a physical journey from one coast to the other. It was a h
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 This trip wasn't just a physical journey from one coast to the other. It was the fulfillment of a promise they had carried ever since their first summer glimpse of Puget Sound. With every mile they traveled west, he wasn't just relocating—he was a young man, a husband, a cousin, a son, setting out on the greatest adventure of his life, surrounded on all sides by an unbreakable fortress of love. They were going home.
 
@@ -12524,7 +12809,7 @@ He looked at Chloé, at her laughing, triumphant face, and the last of the walls
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 He looked at Chloé, at her laughing, triumphant face, and the last of the cautious walls around his heart, built over years of quiet social anxiety and fear of messing up the most precious bond in his life, simply crumbled. He had always loved Chloé, his best friend, his anchor. But this feeling, this profound sense of absolute safety that allowed him to be vulnerable, to be the "loser," to be teased without fear... it was more than just platonic love.
 
@@ -12815,7 +13100,7 @@ He looked at the simple gold band on his own finger. The last, lingering shadow 
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 He looked at the simple gold band on his own finger, grateful down to his bones for their parents' quiet foresight back in 2004, replaced by a wave of pure, unadulterated gratitude. *This,* he thought, his gaze shifting to Megan, his steadfast guardian, *this is why we did it. This is what it's really for.*
 
@@ -12961,7 +13246,7 @@ The last boundary was gone. The final, lingering shadow of Vera's attempt to poi
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 The last boundary was gone. Every ounce of hesitation that had ever held him back was swept away for good. Their platonic marriage, born of practicality and friendship, had just, in the quiet of a hospital recovery room, and with the full, loving blessing of their third musketeer, blossomed into a love story.
 
@@ -13265,7 +13550,7 @@ But Alex was frozen. He sat before his Quantum Communicator Pro X, the blank scr
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 But Alex was frozen. He sat before his Quantum Communicator Pro X, the blank screen of the word processor a terrifying, white void. It wasn't a lack of love; it was an excess of it. How could he possibly distill a lifetime of friendship, of shared secrets, of unconditional devotion, of this profound, all-encompassing love into a few simple sentences? The pressure was immense.
 
@@ -13804,7 +14089,7 @@ She then turned her gaze to Megan, her expression one of deep, unwavering, and s
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 She then turned her gaze to Megan, her expression one of deep, unwavering, and sisterly love. "Megan," she said, her voice now thick with emotion. "From a playground oak tree in Rhode Island to a Virginia Beach driveway and across a continent, you have been his protector, his first friend, and his unwavering shield."
 
@@ -13823,7 +14108,7 @@ As they swayed gently, the full, profound weight of the last seven years crashed
 
 * * *
 
-*[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
 As they swayed gently, the full, profound weight of twenty-five years crashed down on Alex—from five-year-old panic in a noisy kindergarten classroom to standing tall on his own feet in a Québec ballroom, held up at every single turn by the cousin who had never once let him face the world alone.
 
@@ -14016,15 +14301,15 @@ Then came the dances. She watched, disgusted, as Chloé and her father, and then
 
 Alex's chair, the one he had been sitting in, began to transform. It rose, lifting him smoothly, securely, until he was standing.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Accept Sarah Cchr Anchor:]*
 
-Vera stared, her mind a blank, white static of pure shock. *Standing?* The Alex she knew, the Alex she had "cared for," couldn't do that. Her entire narrative of him as a helpless, dependent boy she had rescued was built on the foundation of that chair. To see him standing, tall and confident, was a direct, physical refutation of her entire history. Her first thought was a surge of pure, venomous rage: *He was faking it. He was never that bad. He was just using me.*
-
-* * *
+Vera stared, her mind a blank, white static of pure shock. *Standing?* The eighteen-year-old Alex she had targeted in that community-college classroom, the quiet boy who had ended things in the campus courtyard with Megan Carter's meddling best friend standing beside him, couldn't do that. Her entire bitter narrative of him as a helpless, dependent boy who needed *her* had been built on the foundation of that manual chair. To see him standing, tall and confident, was a direct, physical refutation of everything she had told herself for seven years. Her first thought was a surge of pure, venomous rage: *He was faking it. He was never that bad.*
 
 *[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
 
 Vera stared, her mind a blank, white static of pure shock. *Standing?* The eighteen-year-old Alex she had targeted in that community-college classroom, the quiet boy whose meddling cousin and red-haired shadow had humiliated her in front of everyone, couldn't do that. Her entire bitter narrative of him as a helpless, dependent boy who needed *her* had been built on the foundation of that manual chair. To see him standing, tall and confident, was a direct, physical refutation of everything she had told herself for seven years. Her first thought was a surge of pure, venomous rage: *He was faking it. He was never that bad.*
+
+Vera stared, her mind a blank, white static of pure shock. *Standing?* The Alex she knew, the Alex she had "cared for," couldn't do that. Her entire narrative of him as a helpless, dependent boy she had rescued was built on the foundation of that chair. To see him standing, tall and confident, was a direct, physical refutation of her entire history. Her first thought was a surge of pure, venomous rage: *He was faking it. He was never that bad. He was just using me.*
 
 
 The sight was a personal, profound betrayal. He had never stood for her.
@@ -15997,15 +16282,15 @@ Lily’s breath hitched. Her eyes met Alex's, and he saw not malice, but a refle
 
 Alex listened, his expression unreadable. He glanced at Chloé and Megan, who both offered tiny, almost imperceptible nods of encouragement. He typed, <aac>What. Exactly. Did your Nana. Tell you?</aac>
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Accept Sarah Cchr Anchor:]*
 
-Lily took a deep breath. "She told me… everything, Alex. About how my mother pursued you when you were just eighteen. About your disabilities, your autism, and how Vera exploited your kindness. She told me about the... the awful bus trip to Kent, how Vera neglected your medical needs, how she nearly… nearly killed you. And how Chloé had to rescue you." Tears welled in Lily’s eyes. "And she told me that my mother then lied, saying I was your child, even though she knew you're infertile. Nana explained what that meant too, and about the Cease and Desist letter Vera got."
-
-* * *
+Lily took a deep breath. "She told me… everything, Alex. About how my mother targeted you in college when you were just eighteen, trying to isolate you from your family and speak over your voice until your friend Sarah stood beside you on campus and you ended things yourself. And she told me that my mother then lied the next spring, claiming I was your child to extort your family, even though you're medically infertile. Nana explained what that meant too, and about the Cease and Desist letter Vera got."
 
 *[If continuing from Story Path: Virginia Dominion Trio, Megan Intercepts Vera:]*
 
 Lily took a deep breath. "She told me… everything, Alex. About how my mother targeted you in college when you were just eighteen, trying to isolate you from your family and speak over your voice until your cousin and Chloé shut her down. And she told me that my mother then lied the next spring, claiming I was your child to extort your family, even though you're medically infertile. Nana explained what that meant too, and about the Cease and Desist letter Vera got."
+
+Lily took a deep breath. "She told me… everything, Alex. About how my mother pursued you when you were just eighteen. About your disabilities, your autism, and how Vera exploited your kindness. She told me about the... the awful bus trip to Kent, how Vera neglected your medical needs, how she nearly… nearly killed you. And how Chloé had to rescue you." Tears welled in Lily’s eyes. "And she told me that my mother then lied, saying I was your child, even though she knew you're infertile. Nana explained what that meant too, and about the Cease and Desist letter Vera got."
 
 
 Alex felt a tremor run through him. *She knows.* He looked at Chloé, then at Megan. *This might not be a trick after all.*
