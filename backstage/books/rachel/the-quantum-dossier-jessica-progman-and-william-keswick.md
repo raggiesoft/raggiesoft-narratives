@@ -5,14 +5,14 @@ category: "The Rachel Narrative — Behind the Scenes"
 property: "books"
 date: "2005-11-14"
 location: "Seattle & Quantum Campus Building 35, Redmond, Washington"
-relatedBookUrl: "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-4-the-clarity-upgrade"
+relatedBookUrl: "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-2-the-clarity-upgrade"
 relatedBookLabel: "Episode 15, Chapter 7, Part 4: The Clarity Upgrade"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg"
 imageAlt: "Inside her corner executive suite in Building 35 on the Quantum Campus in Redmond, Jessica Ragsdale sits at her desk in her custom manual wheelchair surrounded by framed photographs of Michael and Rachel."
 summary: "Chronicles Jessica Ragsdale's Pacific Northwest ascent from Northwest Pacific University scholarship winner to Building 35 executive at Quantum Corporation: dominating the Quantum OS XN Service Pack 2 war room, earning the PROGMAN.EXE moniker, CEO William Keswick blessing the framed photos of Michael and Rachel, and delivering The Clarity Ultimatum."
 ---
 
-When Michael and Rachel arrive in Washington State in `2006`—and when **Jessica Marie Ragsdale** hands Michael an early flagship workstation running **Quantum OS Clarity** in [***Episode 15, Chapter 7, Part 4: "The Clarity Upgrade"***](https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-4-the-clarity-upgrade)—Jessica already commands a corner suite in **Building 35** on the **Quantum Campus** in Redmond, an army of loyal systems engineers who affectionately call her **`PROGMAN.EXE`**, and the personal backing of **Quantum CEO William Keswick**.
+When Michael and Rachel arrive in Washington State in `2006`—and when **Jessica Marie Ragsdale** hands Michael an early flagship workstation running **Quantum OS Clarity** in [***Episode 15, Chapter 8, Part 2: "The Clarity Upgrade"***](https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-2-the-clarity-upgrade)—Jessica already commands a corner suite in **Building 35** on the **Quantum Campus** in Redmond, an army of loyal systems engineers who affectionately call her **`PROGMAN.EXE`**, and the personal backing of **Quantum CEO William Keswick**.
 
 Because Jessica moved across the continent to Seattle at age nineteen while Michael and Rachel were still teenagers back on Delaney Street, every battle she fought to build that fortress happened 2,800 miles outside Michael's point of view. This archival dossier preserves her six-year ascent.
 
@@ -92,5 +92,5 @@ Adopted overnight by Quantum's kernel and security divisions as the defining doc
 
 ## Companion Chapters in *The Rachel Narrative*
 
-* [**Episode 15, Chapter 7, Part 4: *The Clarity Upgrade* (`November 16, 2006`)**](https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-4-the-clarity-upgrade) — Freshly extracted from Virginia to Jessica's Pacific Northwest sanctuary, Michael boots up the sleek piano-black laptop pre-loaded with **Quantum OS Clarity** that his sister built to protect the world.
+* [**Episode 15, Chapter 8, Part 2: *The Clarity Upgrade* (`November 16, 2006`)**](https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-2-the-clarity-upgrade) — Freshly extracted from Virginia to Jessica's Pacific Northwest sanctuary, Michael boots up the sleek piano-black laptop pre-loaded with **Quantum OS Clarity** that his sister built to protect the world.
 * [**Episode 20, Chapter 5, Part 1: *The Building 35 Pipeline, The Rotor Wash, & The Floorboards Speech* (`February 14, 2014`)**](https://books.raggiesoft.com/rachel/the-director-s-perimeter/the-courtyard-ceo-the-zero-proof-pavilion-2014/part-1-the-building-35-pipeline-the-rotor-wash-the-floorboards-speech) — Eight years later, Jessica, Michael, Rachel, Kristin, and Ashley return to Redmond as **William Keswick** hands the brass master key of **Building 33** to incoming CEO **Cassandra Vance**.

@@ -14037,14 +14037,14 @@ I closed my eyes, letting the safety of the perimeter finally pull my exhausted 
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody**](#crossroads-path-keep-siblings-together-2001) — Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, accepting Jessica's 2005 invitation to Puget Sound, and meeting Kristin on Route 212A.
+1. [**Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody**](#crossroads-path-keep-siblings-together-2001) — Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, and welcoming Ashley straight from SVU commencement into a five-person Moosewood Drive sanctuary.
 2. [**Assume Dad Will Just Rent an Apartment Across Town & Sign the Split Agreement**](#crossroads-path-accept-across-town-assumption-2001) — Trust the quiet lawyer's-office assumption that 'suitable housing' means staying in Virginia Beach—leading into the two-week August reprieve, Dad's sudden Vancouver call, and the mainline journey.
 
 ***
 
 # Story Path: Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody {#crossroads-path-keep-siblings-together-2001}
 
-*Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, accepting Jessica's 2005 invitation to Puget Sound, and meeting Kristin on Route 212A.*
+*Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, and welcoming Ashley straight from SVU commencement into a five-person Moosewood Drive sanctuary.*
 
 *[← Return to the Story Crossroads](#crossroads-delaney-custody-clause-2001)*
 
@@ -14298,9 +14298,33 @@ Rachel—who had ridden the 565 north from Lakewood with Kristin for our pre-Chr
 
 By Christmas Eve afternoon, with the new dual-monitor *Clarity* rig purring whisper-quiet in the corner of the living room and all four of us warm, rested, and laughing under one roof, we bundled into our winter coats to hop five minutes up Sunset Boulevard NE for last-minute holiday bargains.
 
+### Part 3: Sound Bargain Market, Five Chairs on Moosewood Drive, & An Unbroken Horizon
+
+**Date:** 2006-12-24 at 14:15 America/Los_Angeles
+
+#### December 24, 2006 — Sound Bargain Market & The Acorn Trio
+
+Fluorescent tubes hummed softly above the high cardboard pallets of Sound Bargain Market up on Sunset Boulevard NE in the Renton Highlands, where closeout holiday cookie tins sat stacked beside discounted cranberry sauce five minutes up the Route 105 hill from Jessica's apartment.
+
+Rachel walked half a step to my left with her gloved hand hooked comfortably around my elbow as I pushed the metal cart down Aisle Four behind Kristin and Jessica. Up in the acoustic ceiling speakers, KSEA-FM's commercial-free *Christmas on the FM Dial* marathon faded from a quiet afternoon DJ reflection straight into the jaunty piano-and-woodwind waltz of Dave Saville & The Acorn Trio's *The Acorn Trio Song (Christmas Don't Be Late)*—culminating in the third sped-up harmony voice piping up for a hula-hoop and drawing a booming *"ALBIE!"* across the grocery store.
+
+A genuine laugh escaped my throat right beside the canned peaches, and Rachel's dark eyes crinkled warmly behind her wire-rimmed glasses.
+
+"He really wants that hula-hoop, Bug," I grinned, before pulling my flip phone from my coat pocket out by the snowy curb to return a holiday voicemail from Virginia: Ashley Raybourn calling from her parents' house on Rich Court while home on winter break before her final semester at Shenandoah Valley University, putting Jim, Joan, Mom, and one-eyed Archie on speakerphone to wish all four of us a Merry Christmas.
+
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e017-c006-p001) • [← Return to the Story Crossroads](#crossroads-delaney-custody-clause-2001)*
+#### Spring 2007 to 2016 — Five Chairs Under One Roof
+
+Because nobody in our circle had ever been cut off from their anchors or driven into a desperate rebound to escape loneliness, the spring of 2007 unfolded like a master blueprint clicking cleanly into place.
+
+In March, Rachel and I flew east to Virginia Beach to move into the accessible end-unit townhouse Mom had secured right across Buckner Boulevard from the Community College of Hampton Roads—walking ten minutes over to Master April's new Seondu Martial Arts studio on day two to earn back our mats side by side. Eight weeks later in May, Rachel, Mom, and I drove west up Interstate 64 and Interstate 81 to Harrisonburg to cheer from the bleachers as twenty-one-year-old Ashley crossed the commencement stage at Shenandoah Valley University, helping pack her apartment cleanly and bringing our original childhood Sentinel straight home to Virginia Beach without a single detour through anyone else's cage.
+
+When Kristin finished her Washington bachelor's degree and Jessica completed her East Coast defense portfolio transfer—acquiring and rebuilding a quiet, zero-barrier five-person sanctuary on Moosewood Drive equipped with a residential platform lift, acoustic insulation, an open-door upper floor, and twin oak desks in our Command Center—all five of us finally stood on the same coast for good. True to the unhurried promise Kristin had made over five-o'clock cocoa in Chambers Creek Estates and the unbroken trust Ashley and I had carried forward from home, Ashley and Kristin welcomed each other as co-Sentinels without an ounce of rivalry, while Rachel and I transferred together from CCHR into Virginia Dominion University's Information Systems & Technology program—walking side by side across the exact Dominion Mall concrete where our childhood summer-camp map had started it all.
+
+***
+
+*End of Story Path: Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody. [← Return to the Story Crossroads](#crossroads-delaney-custody-clause-2001)*
 
 # Story Path: Assume Dad Will Just Rent an Apartment Across Town & Sign the Split Agreement {#crossroads-path-accept-across-town-assumption-2001}
 
@@ -18204,14 +18228,14 @@ Delores clapped her hands, looking over at me with a bright, energized smile. Th
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home**](#crossroads-path-decline-delores-roper-2004) — Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Unit A5 and Ashley's anchor intact, flying west at Jessica's holiday invitation with Ashley's blessing, and meeting Kristin on Route 212A.
+1. [**Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home**](#crossroads-path-decline-delores-roper-2004) — Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, and building a five-person Moosewood Drive home free of David Lawson or Route 25 heartbreak.
 2. [**Trade Phone Numbers & Accept Robyn's Minivan Ride Through the Midtown Tunnel**](#crossroads-path-trade-numbers-roper-2004) — Treat the invitation as harmless classmate etiquette and a convenient logistical bypass for tired legs—leading to Greenway Court's deep-pressure hug, Friday morning's call, and Portsmouth.
 
 ***
 
 # Story Path: Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home {#crossroads-path-decline-delores-roper-2004}
 
-*Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Unit A5 and Ashley's anchor intact, flying west at Jessica's holiday invitation with Ashley's blessing, and meeting Kristin on Route 212A.*
+*Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, and building a five-person Moosewood Drive home free of David Lawson or Route 25 heartbreak.*
 
 *[← Return to the Story Crossroads](#crossroads-roper-phone-number-2004)*
 
@@ -18281,7 +18305,7 @@ On Saturday afternoon of Thanksgiving weekend, sitting beside me on Mom's back p
 
 Before giving Jessica my answer, I walked out onto the quiet cul-de-sac and called Ashley in Harrisonburg so we could run the math honestly together.
 
-True to every instinct that had made her our Sentinel since Delaney Street, Ashley didn't hesitate for half a second. With two more years of upper-division lectures, labs, and campus commitments still anchoring her in the Shenandoah Valley—and knowing better than anyone on earth how badly my nervous system missed having Rachel and Jessica within arm's reach—she told me warmly and unequivocally to get on that December plane. We agreed without a trace of bitterness not to chain each other to an impossible three-thousand-mile long-distance expectation while she finished her degree in Virginia and I reunited with my sisters in Puget Sound; even when junior- and senior-year workloads eventually caused us to drift out of regular touch over the next two years, the safe, unpressured baseline we had built together on Greenway Court remained completely untarnished.
+True to every instinct that had made her our Sentinel since Delaney Street, Ashley didn't hesitate for half a second. With two more years of upper-division lectures, labs, and campus commitments still anchoring her in the Shenandoah Valley—and knowing better than anyone on earth how badly my nervous system missed having Rachel and Jessica within arm's reach—she told me warmly and unequivocally to get on that December plane. Instead of letting distance turn into a trap or losing each other's numbers, we kept an unbroken weekly rhythm of Sunday phone calls, instant-messenger check-ins, and Virginia Beach holiday visits while she finished her degree in Harrisonburg and I reunited with my sisters in Puget Sound.
 
 Landing at Seattle-Tacoma International Airport that December at Jessica's invitation—with Mom helping close out my Greenway Court studio cleanly back in Norfolk—meant Washington never felt like an exile. Within my first two weeks in Renton, Jessica helped me set up a local 425 cellular line and walked Rachel and me across Quantum's forested Overlake campus in Redmond, where Nigel at the Quantum Employees Federal Credit Union next door to Building 35 opened our independent Share Savings and checking accounts.
 
@@ -18301,9 +18325,29 @@ At five o'clock on the dark Saturday morning of November 25, 2006 inside that qu
 
 Three weeks later in Renton, Jessica wheeled through the front door pushing a folding cart stacked high with matte-black component boxes and an internal Release-to-Manufacturing disc of *Quantum OS Clarity*, helping me assemble a whisper-quiet twin-monitor workstation in the living room corner just in time for all four of us to ride five minutes up Sunset Boulevard NE together on Christmas Eve afternoon.
 
+### Part 3: Sound Bargain Market, Commencement in Harrisonburg, & Five Chairs Home
+
+**Date:** 2006-12-24 at 14:15 America/Los_Angeles
+
+#### December 24, 2006 — Sound Bargain Market & A Call From Rich Court
+
+Fluorescent tubes buzzed softly above the stacked holiday pallets of Sound Bargain Market on Sunset Boulevard NE in the Renton Highlands as Rachel walked beside me with her gloved hand resting comfortably on my forearm behind Kristin and Jessica.
+
+Overhead on KSEA-FM's commercial-free *Christmas on the FM Dial* broadcast, a warm afternoon DJ reflection gave way to the bright piano waltz of Dave Saville & The Acorn Trio's *The Acorn Trio Song (Christmas Don't Be Late)*—right up to the stubborn third harmony voice begging for a hula-hoop and drawing an exasperated *"ALBIE!"* down Aisle Four. Laughing out loud beside my little sister, I realized how effortlessly the last two years had run simply because I had kept my phone number in my pocket inside the Roper Performing Arts Center out of quiet respect for the woman who already held my trust.
+
+That evening back on Edmonds Avenue, while snow dusted the cedar branches outside Jessica's window and roast turkey warmed the apartment, my 425 flip phone rang on the first chime of our weekly East Coast check-in. Sitting on Rich Court during her senior winter break from Shenandoah Valley University, Ashley laughed warmly over speakerphone with Jessica, Rachel, and Kristin—who had already become fast friends with Ashley over a year of shared calls—counting down the five remaining months until May commencement brought us back onto the same grid.
+
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e017-c006-p001) • [← Return to the Story Crossroads](#crossroads-roper-phone-number-2004)*
+#### May 2007 & Beyond — The Unbroken Sentinel Perimeter
+
+When Rachel and I flew home to Virginia Beach at the end of March 2007 to unlock our end-unit townhouse across from the Community College of Hampton Roads and step back onto Master April's mats, Ashley drove down Interstate 81 the very next weekend—wrapping both Rachel and me into a crushing, three-way Sentinel hug in the open Command Center before a single moving box was even unpacked.
+
+Because our tether had never snapped in the autumn of 2004, Ashley never spent a single day isolated or searching for safety in the wrong person's orbit. In May 2007, Rachel and I sat front and center in Harrisonburg as Ashley earned her degree at Shenandoah Valley University and moved straight home into our Virginia Beach perimeter. Two years later, when Kristin completed her university degree in Washington and Jessica transferred her defense architecture east to build our custom, step-free five-person home on Moosewood Drive—complete with an open-door upper floor, twin Command Center desks, and zero rivalry between Ashley and Kristin—Rachel and I walked side by side from CCHR across Dominion Mall at Virginia Dominion University with every single person we loved safe under one roof.
+
+***
+
+*End of Story Path: Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home. [← Return to the Story Crossroads](#crossroads-roper-phone-number-2004)*
 
 # Story Path: Trade Phone Numbers & Accept Robyn's Minivan Ride Through the Midtown Tunnel {#crossroads-path-trade-numbers-roper-2004}
 
@@ -18590,7 +18634,7 @@ Before Delores could pivot from tears back into a screaming fury, I walked brisk
 
 #### 6:15 PM — Real Milk, Intact Anchors, & Three Tickets West
 
-Instead of enduring a silent, radioactive meal in Portsmouth, we had the cab swing first by my studio in West Ghent—where I packed my desktop drives, my battered laptop, and my complete physical notebook of phone numbers and addresses, keeping Ashley Raybourn's contact details and every piece of my history completely intact before anyone could ever pressure me to erase them—and then out to Virginia Beach.
+Instead of enduring a silent, radioactive meal in Portsmouth, we had the cab carry all three of us straight across the Elizabeth River and out to Mom's house in Virginia Beach—leaving behind the cramped Portsmouth apartment for good, even though the phone notebook I had lost during my hurried autumn move out of West Ghent meant Ashley Raybourn and I had already drifted out of reach while she was away at college.
 
 When Mom opened her front door to find all three of us standing on her porch with our luggage four hours early, Jessica explained the Portsmouth kitchen stunt in two crisp sentences. Ellen didn't argue for a second; she pulled all three of us straight into her warm dining room, poured tall glasses of cold milk alongside leftover roast turkey and stuffing, and agreed immediately to help close out the remaining logistics back east once I got settled.
 
@@ -20593,7 +20637,7 @@ Feeding crisp QEFCU quarters into the northbound 574 farebox ten minutes later, 
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e015-c007-p003) • [← Return to the Story Crossroads](#crossroads-kent-station-delores-pitch-2006)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e015-c008-p001) • [← Return to the Story Crossroads](#crossroads-kent-station-delores-pitch-2006)*
 
 # Story Path: Fold to Delores's Tears & Stay Behind on the Platform {#crossroads-path-fold-to-delores-pitch-2006}
 
@@ -21649,15 +21693,15 @@ The nightmare was over. I was officially single again.
 
 ***
 
-#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e015-c007-p003}
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e015-c008-p001}
 
 ***
 
 # The End of Hell
 
-## Morning Hell
+## The Clarity Command Center
 
-### Part 3: The Broil's Run & The Corporate Perimeter
+### Part 1: The Broil's Run & The Corporate Perimeter
 
 **Date:** 2006-11-16 at 12:15 America/Los_Angeles
 
@@ -21877,7 +21921,7 @@ The bus merged onto the highway, carrying us swiftly south down Interstate 405. 
 
 When the bus finally pulled into the Renton Transit Center, we didn't miss a beat, boarding the local Route 105 up Edmonds Avenue. Stepping back inside her warm ground-floor apartment after twelve hours of restorative sleep and an afternoon at Broil's, my entire system was buzzing with pure excitement for the hardware upgrade waiting in my backpack.
 
-### Part 4: The Clarity Upgrade
+### Part 2: The Clarity Upgrade
 
 **Date:** 2006-11-16 at 14:30 America/Los_Angeles
 
@@ -22024,9 +22068,17 @@ The horrific, suffocating squalor of Kent was gone. Delores was locked out of my
 
 Rachel and Kristin were on their way.
 
+*[On other Story Paths:]*
+
 The trauma of the morning had been completely overwritten by the flawless logistics of my older sister. I watched the final system configurations settle into place, my chest feeling lighter than it had in two years, absolutely desperate for my baby sister to walk through that front door so the pack could finally be whole again.
 
-### Part 5: The Software Payload & The Physical Evidence
+* * *
+
+*[If continuing from Story Path: Board Train With Jessica 2006:]*
+
+Yesterday's narrow escape on the Kent Station platform had given way to pure, effortless momentum inside my older sister's perimeter. I watched the final system configurations settle into place, my chest feeling lighter than it had in two years, eagerly counting down the minutes until Rachel and Kristin knocked on that front door for our four-day weekend together.
+
+### Part 3: The Software Payload & Welcome Home
 
 **Date:** 2006-11-16 at 15:00 America/Los_Angeles
 
@@ -22082,9 +22134,20 @@ And yet, here was my older sister, casually dropping seven thousand dollars of h
 
 "Why?" I sobbed, my shoulders shaking violently. "Why would you spend that much on me?"
 
+*[On other Story Paths:]*
+
 "Because you are my brother," Jessica stated fiercely, reaching out to grip my forearm. "And because I needed a golden carrot. I needed a machine with so much gravitational pull that you couldn't possibly say no to leaving her. I wanted you to look at this screen, look at the music and the code you could create, and realize that your future is worth infinitely more than whatever miserable existence Delores was offering you."
 
 I wiped my eyes with the back of my sleeve, nodding slowly. "I get it. I see the exit now, Jess. I really do."
+
+* * *
+
+*[If continuing from Story Path: Board Train With Jessica 2006:]*
+
+"Because you are my brother," Jessica stated fiercely, reaching out to grip my forearm. "And because I wanted a machine with so much gravitational pull that the second you stepped off that commuter train out of Delores's orbit, you would never once look back. I wanted you to look at this screen, look at the music and the code you could create, and see that your future is worth infinitely more than whatever miserable existence she was offering you."
+
+I wiped my eyes with the back of my sleeve, nodding firmly. "I'm never looking back, Jess. Not once."
+
 
 "Good," she smiled gently, letting go of my arm. "Now, tear the plastic off those boxes. Let's load the armory."
 
@@ -22293,7 +22356,16 @@ As we ate our dinner in the quiet sanctuary of the bedroom, Jessica began outlin
 
 "Tomorrow is a strict decompression day," Jessica instructed. "No long transit rides, and absolutely no stress. I want you to explore the new computer, rest, and get your bearings right here in Renton."
 
+*[On other Story Paths:]*
+
 "But we do need to make one trip," Jessica added, looking at the oversized sweatpants I was wearing. "I am going to buy you some decent clothes. You need a completely fresh start. Kristin, do you mind if I use your employee discount at Franklin's Market?"
+
+* * *
+
+*[If continuing from Story Path: Board Train With Jessica 2006:]*
+
+"But we do need to make one trip," Jessica added, glancing at my travel backpack by the desk. "All your winter clothes were left behind when we walked onto that Kent Station platform yesterday morning. I am going to buy you a complete, fresh wardrobe. Kristin, do you mind if I use your employee discount at Franklin's Market?"
+
 
 "That won’t be a problem at all," Kristin confirmed instantly, "as long as I’m the one physically paying at the register."
 
@@ -22303,7 +22375,7 @@ As we ate our dinner in the quiet sanctuary of the bedroom, Jessica began outlin
 
 Jessica collected our empty plates and mugs onto her tray. She looked back at the three of us, her eyes heavy with a shared exhaustion. "Now, we all need our sleep. It’s been a very, very rough day for all of us."
 
-### Part 6: The Pack Secures the Perimeter
+### Part 4: The Pack Secures the Perimeter
 
 **Date:** 2006-11-16 at 18:30 America/Los_Angeles
 
@@ -22319,7 +22391,16 @@ When Kristin returned to the bedroom, dressed in a set of comfortable flannel pa
 
 We walked down the short hallway together, practically joined at the hip. We stepped into the small bathroom, and Rachel reached behind us, clicking the door shut.
 
+*[On other Story Paths:]*
+
 Normally, two adult opposite gender siblings sharing a bathroom at the exact same time would be an awkward breach of privacy. But normal didn't exist anymore. Kent had burned normal to the ground. My sister was in a state of absolute psychological emergency, and her need to physically ensure my existence superseded everything else.
+
+* * *
+
+*[If continuing from Story Path: Board Train With Jessica 2006:]*
+
+Normally, two adult opposite gender siblings sharing a bathroom at the exact same time would be an awkward breach of privacy. After twenty-six months of Delores walling me off three thousand miles away on the East Coast, however, standard social scripts meant nothing inside our Base Camp. Even after hugging me at Guest Services in Lakewood this morning, my sister wasn't letting a closed bathroom door put two inches of drywall between us tonight.
+
 
 "I'm not waiting in the hall," Rachel stated, her voice trembling slightly as she dropped the duffel bag onto the linoleum. "I am not letting you out of my sight. Not even for a minute."
 
@@ -22580,7 +22661,16 @@ I forced my eyes away from the southbound traffic and looked down at her.
 
 "Do not apologize for surviving," Jessica stated firmly, rolling up alongside us. "Your threat-detection system is just hyperactive right now. It kept you alive, but we are your perimeter today. Let us do the scanning. You just focus on moving."
 
+*[On other Story Paths:]*
+
 But as the adrenaline from the parking lot panic began to recede, the physical toll of the last forty-eight hours finally caught up with me. The severe lack of sleep, the violent stress, and the sheer exertion of the escape caused a sudden, uncontrollable flare-up in my muscles. My legs felt like lead, and painful, spastic tremors began to shoot through my calves and thighs, making it incredibly difficult to stand upright.
+
+* * *
+
+*[If continuing from Story Path: Board Train With Jessica 2006:]*
+
+But as the adrenaline from the parking lot panic began to recede, four cramped cross-country days folded into stiff Pathfinder coach seats—combined with that sudden cortisol spike out on Rainier Avenue—finally caught up with my legs. My calves felt like lead, and painful, spastic tremors began shooting up through my thighs, making it hard to keep walking upright.
+
 
 We crossed the threshold into the bright, cavernous expanse of Franklin's Market, and Kristin immediately noticed my agonizing limp. She didn't say a word; she just power-walked over to the customer service desk and grabbed the key for one of the store's motorized shopping carts, driving it smoothly over to our perimeter.
 
@@ -23717,7 +23807,16 @@ I let out a long breath, the phantom tension of a Tom Ragsdale encounter leaving
 
 The geography of the universe suddenly aligned with absolute, breathtaking perfection.
 
+*[On other Story Paths:]*
+
 Rachel had been holding a single, empty front-row ticket to her sanctuary for eleven days. And at 4:00 AM on Friday morning, Delores had violently evicted me, initiating the extraction that sent me directly to Washington State.
+
+* * *
+
+*[If continuing from Story Path: Board Train With Jessica 2006:]*
+
+Rachel had been holding a single, empty front-row ticket to her sanctuary for eleven days. And on Wednesday morning on the Kent Station platform, I had pried free of Delores's grip and stepped onto Jessica's commuter train—clearing the exact weekend schedule required to put me right beside my little sister in Portland.
+
 
 The fourth ticket was never a spare. It was never an extra. It was a holding pattern.
 
@@ -28191,7 +28290,7 @@ My mind kept reminding me of the mathematical truth: Virginia Beach was my home.
 
 * * *
 
-*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004, Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
 
 Kristin and Rachel's lease at Chambers Creek Estates was up, Kristin was preparing for her junior transfer year at a public university in Washington, and Rachel and I were ready to set up our permanent Virginia Beach base beside CCHR while Jessica finished transitioning her defense portfolio East. Unlike a refugee bunker, Puget Sound had become a true second home to both of us—even as my compass reminded me of the foundational truth: Virginia Beach was where our roots lived.
 
@@ -28236,7 +28335,7 @@ I wasn't blushing out of romance; I was blushing out of the deeply ingrained, hu
 
 * * *
 
-*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004, Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
 
 I wasn't blushing out of romance; I was blushing out of the deeply ingrained, exhausting awareness of neurotypical judgment. We were twenty-two and twenty years old now, and the outside world—including our mother down the hall—expected adult siblings to demand separate rooms. Yet after twelve exhausting hours crossing two bustling airports and three time zones, my sensory battery was completely redlined, and nothing regulated both of our nervous systems like the continuous deep-pressure anchor we had shared since childhood.
 
@@ -29007,7 +29106,7 @@ My nervous system was still entirely frayed from the psychological torture I had
 
 * * *
 
-*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004, Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
 
 Between three hours of cross-country jet lag and our lifelong sensory wiring since 1995, the mere thought of a sudden loud noise or an unannounced surprise shift in our environment was enough to spike our static through the roof. Rachel knew this intimately, and Mom knew it, too. The house was locked down into a zero-surprise zone so we had clean, mathematical predictability for the weekend.
 
@@ -31286,7 +31385,16 @@ Kristin stood on my right, her fingers laced firmly through mine. She wasn't wat
 
 "It's the best noise I've ever heard, Bug," I replied, the corners of my mouth turning up into a fierce smile.
 
+*[On other Story Paths:]*
+
 We had spent the last two years running from monsters. We had cowered behind locked doors, fled across the country on buses and trains, and relied on legal injunctions just to stay alive. We had spent our entire lives adapting to a world that violently refused to accommodate us.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004, Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
+
+Across so many chapters of our lives—from childhood trauma at the old dojo, to Portsmouth, to pulling Ashley out of David Lawson's locked RV last month and securing legal injunctions—we had spent years adapting to spaces that violently refused to accommodate how our brains and bodies actually worked.
+
 
 But as the heavy diesel engine roared and the roof of the foreclosed house completely caved in on itself, the physics of our universe permanently shifted. We weren't running anymore.
 
@@ -31527,7 +31635,7 @@ Jessica rolled smoothly down the bus ramp in her ultralight titanium manual whee
 
 *[On other Story Paths:]*
 
-"Muscle memory doesn't expire, Kristin," Jessica said, glancing fondly toward the ground-floor entrance of Building 35—where her [motorized, Blue Badge-triggered first-floor corner suite](https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-3-the-broil-s-run-the-corporate-perimeter) had served as our sanctuary during the darkest week of November 2006. "Besides, Cassandra would never let me live it down if she found out I took a rental car onto her grid."
+"Muscle memory doesn't expire, Kristin," Jessica said, glancing fondly toward the ground-floor entrance of Building 35—where her [motorized, Blue Badge-triggered first-floor corner suite](https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-1-the-broil-s-run-the-corporate-perimeter) had served as our sanctuary during the darkest week of November 2006. "Besides, Cassandra would never let me live it down if she found out I took a rental car onto her grid."
 
 * * *
 
@@ -33261,15 +33369,15 @@ On his desk monitor, Anthony had pulled up the timestamped 17:31 overhead securi
 
 I paused, meeting Anthony's eyes with dead-serious clarity so he understood the exact line in my head.
 
-*[On other Story Paths:]*
-
-"Now," I added quietly, "if that had been [my *abuser* from 2005](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line) walking through those front doors? You, Ms. Susan, and I would be having a very, *very* different conversation right now."
-
-* * *
-
 *[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
 "Now," I added quietly, "if that had been someone actually dangerous—like [the man who hurt my sister and me back in ninety-five](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check), or Ashley's ex-husband—walking through those front doors? You, Ms. Susan, and I would be having a very, *very* different conversation right now."
+
+*[If continuing from Story Path: Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004:]*
+
+"Now," I added quietly, "if that had been [my controlling ex from Portsmouth back in 2004](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line), or Ashley's ex-husband, walking through those front doors? You, Ms. Susan, and I would be having a very, *very* different conversation right now."
+
+"Now," I added quietly, "if that had been [my *abuser* from 2005](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line) walking through those front doors? You, Ms. Susan, and I would be having a very, *very* different conversation right now."
 
 
 Anthony nodded slowly, registering the distinction immediately. "Understood, Michael. My office door is always open if you ever need five minutes off the desk."
