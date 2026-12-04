@@ -2901,7 +2901,7 @@ Behind his wire-rimmed glasses, Michael's eyes went wide with genuine shock, and
 
 "We just moved in at the start of the month!" Katie beamed, lifting a hand in a friendly wave from her armrest—since neither she nor I ever liked being touched by anyone outside the two of us and our dad—as she smiled at Michael and at Ashley Raybourn, whom we recognized from Northwood High. "Our dad rented A6 for the two of us so we'd have our own place near the Route 2 bus line! Don't tell me you just moved into A5, Michael?!"
 
-"He literally got the key from Deb yesterday," Ashley laughed, a huge, relieved smile breaking across her face as she looked from Katie and me to our dad—having come over for the morning with her parents' permission to help Michael get settled in. "We were just heading outside across the street to the grassy field so we could get three bars of cell service to call Michael's mom before the moving truck gets here at nine."
+"[He literally got the key from Deb yesterday](https://books.raggiesoft.com/rachel/michael-s-senior-year/familiar-neighbors-across-the-hall-eighteen-at-summer-s-end/part-1-one-bar-behind-red-brick-apartment-a6-across-the-hall-quantum-os-xn)," Ashley laughed, a huge, relieved smile breaking across her face as she looked from Katie and me to our dad—having come over for the morning with her parents' permission to help Michael get settled in. "We were just heading outside across the street to the grassy field so we could get three bars of cell service to call Michael's mom before the moving truck gets here at nine."
 
 "That's the exact reason we were rolling outside right now!" I grinned, holding up my flip phone with its lone, stubborn bar of signal. "The brick walls in the back of the building eat every cell signal alive!"
 
@@ -3215,7 +3215,7 @@ Even behind his glasses, you could see how sad and hollowed-out Michael looked w
 
 Katie reached her right hand across the gap between our wheelchairs and laced her fingers tightly through my left hand. Both my sister and I felt a quiet, genuine ache in our chests for our old Delaney Street and summer-camp neighbor—yet both of us also knew there was nothing we could do to help him. Neither Katie nor I could go over and give someone a hug without our own sensory wiring locking up, and even if we could have, we knew that nobody in the hallway could replace the safe person he was missing.
 
-"Hey, Nathaniel. Hey, Katie, Mr. Prairie," [Michael said quietly, shifting the strap of his backpack](https://books.raggiesoft.com/rachel/michaels-senior-year/hurricane-isabel-the-three-bus-evacuation/three-buses-to-kemps-river-drive-crown-burger-sharing-cousin-marias-twin-bed). "Are you guys heading out to your dad's house in Virginia Beach before the wind picks up?"
+"Hey, Nathaniel. Hey, Katie, Mr. Prairie," [Michael said quietly, shifting the strap of his backpack](https://books.raggiesoft.com/rachel/michael-s-senior-year/hurricane-isabel-the-three-bus-evacuation/three-buses-to-kemps-river-drive-crown-burger-sharing-cousin-maria-s-twin-bed). "Are you guys heading out to your dad's house in Virginia Beach before the wind picks up?"
 
 "Just locked up A6 and lifted the computer onto the bed," I told him warmly from my chair while Katie gave him a gentle, sympathetic wave with her free hand from her armrest. "Dad's taking us over to Arvin Road for the storm. Are you getting out of West Ghent before CVTA shuts the buses down tonight?"
 

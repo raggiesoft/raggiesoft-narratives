@@ -280,6 +280,8 @@ Alex didn't need words to answer. He just smiled—a wide, unguarded, wholly res
 
 **Date:** 1996-05-04 at 10:00 America/New_York
 
+![Outside the sunlit Miller garage in spring 1996, eleven-year-old Alex Miller sits in his spoked manual wheelchair holding his CAD blueprint angled toward his eyes while his father James crouches proudly beside a custom blue-and-aluminum two-seater gravity racer and fourteen-year-old cousin Megan Carter laughs with a wooden sanding block.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1996_twin_barrows_gravity_racer_blueprint.jpg)
+
 #### The Grand Prix
 
 In the spring of 1996, the annual Community Grand Prix was the biggest event of the season for the kids in Virginia Beach. It was a classic soap box derby-style race down the steep, grassy slope of the city's most famous landmark: The Twin Barrows. For eleven-year-old Alex Miller, it was the ultimate design challenge.
@@ -305,6 +307,8 @@ By the end of the weekend, it was complete. The two-seater car sat on the garage
 ### Part 1: The Dare and The Setup & The Fizzle
 
 **Date:** 1998-10-06 at 12:00 America/New_York
+
+![Inside the dimly lit accessible middle row of Riverbend Plaza Cinemas in October 1998, thirteen-year-old Alex Miller sits quietly in his spoked manual wheelchair with his beige communicator resting on his lap beside a mortified, blushing Jennifer Thompson, while Ashley Parker and two eighth-grade friends whisper dismissively down the row.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_riverbend_cinema_accessible_row_date_disaster.jpg)
 
 #### The Dare and The Setup
 
@@ -474,11 +478,11 @@ The "date" was another of Ashley Parker's ideas. She and her friends had dragged
 
 Suddenly, a familiar, cheerful voice cut through the noise. "Hey, you two."
 
-It was Megan Carter, a welcome sight. She was at the mall with her own high school friends and had spotted her cousin. She came over to their table, her presence an immediate, calming force.
+It was Megan Carter, a welcome sight—and walking right beside her with a tray of sodas and a yellow plastic cup of brass arcade tokens was her lifelong best friend, Sarah Jenkins. Ever since Sarah had admired five-year-old Alex's block tower at Aunt Karen's kitchen table, she had been the one person outside his own family whom Alex instinctively trusted almost as much as he trusted Megan. Spotting her cousin across the crowded food court, Megan came straight over with Sarah right at her side, their presence an immediate, calming force.
 
-"Didn't expect to see you here, cuz," she said, and without a second thought, she wrapped an arm around Alex's shoulders, pulling him into a familiar, one-armed hug.
+"Didn't expect to see you here, cuz," Megan said, and without a second thought, she wrapped an arm around Alex's shoulders, pulling him into a familiar, one-armed hug while Sarah offered him a warm, uncomplicated smile and a quick wave.
 
-The effect on Alex was instantaneous. He visibly relaxed, leaning into his cousin's embrace, a look of pure, uncomplicated comfort on his face.
+The effect on Alex was instantaneous. He visibly relaxed, leaning into his cousin's embrace, the tight knot behind his ribs loosening the moment Megan and Sarah stepped into view.
 
 Across the table, Ashley Parker and her friends had been watching with narrowed, gossipy eyes. "Whoa, look at that!" Ashley said, her voice a loud, carrying whisper. "Guess we know who he *really* wants to cuddle with. Two-timing on Jennifer already, Miller?"
 
@@ -486,25 +490,29 @@ Another girl snickered. "Guess he likes older women."
 
 Alex tensed, the comfortable bubble of safety instantly popping.
 
-Megan's head snapped up, her expression shifting from warm affection to a look of pure, cold steel. "Are you talking to my cousin?" Megan asked, her voice dangerously quiet.
+Megan's head snapped up, her expression shifting from warm affection to a look of pure, cold steel, while Sarah's kind hazel eyes narrowed in instant disgust at Ashley's table. "Are you talking to my cousin?" Megan asked, her voice dangerously quiet.
 
-Ashley, for all her bravado, was still just a middle schooler. Being the direct target of a high school junior's ice-cold fury was a terrifying experience. "I... uh... we were just joking," she stammered.
+Ashley, for all her bravado, was still just a middle schooler. Being the direct target of two high school juniors' ice-cold glare was a terrifying experience. "I... uh... we were just joking," she stammered.
 
 "It wasn't funny," Megan stated, her voice leaving no room for argument. "This is my cousin. My family. It has nothing to do with you, and you will not make it into something ugly." She then made a decision. Her cousin was not going to spend one more second in this toxic environment.
 
-She looked at Alex, her expression softening instantly. "You know what, cuz?" she said, her voice bright and full of a sudden, wonderful energy. "My friends and I were just about to go check out the new arcade. You should come with us. It'll be way more fun than sitting here with... this."
+"Come on, Alex," Sarah chimed in warmly, holding up the cup of brass arcade tokens just for him, her voice effortless and completely free of pity or performance. "Megan keeps crashing our hover-car into the canyon wall downstairs, and we desperately need an actual pilot."
 
-Alex looked at Jennifer, who just gave him a small, sad, and deeply relieved nod. Then he looked back at Megan, his eyes full of a profound, grateful relief. He gave a single, firm nod of his own.
+Megan's expression softened instantly as she looked down at Alex. "She's not wrong, cuz," she grinned. "Come hang out with us at the arcade. It'll be way more fun than sitting here with... this."
 
-"Great," Megan said, her voice full of a final, cheerful authority. She stood up and began to guide his wheelchair away from the table. "Jennifer, it was nice to see you," she said over her shoulder, a clear and final dismissal.
+Alex looked at Jennifer, who just gave him a small, sad, and deeply relieved nod. Then he looked from Megan's fierce, protective grin to Sarah's steady, welcoming eyes—the two safest harbors in the entire building—and gave a single, firm nod of his own.
 
-Alex didn't look back. He allowed Megan to lead him across the food court to a different, larger table where her own friends were sitting. They greeted him with easy, uncomplicated smiles. They had all seen the rescue for what it was, and they welcomed him into their circle without a hint of awkwardness.
+"Great," Megan said, her voice full of a final, cheerful authority. She stood up and began to guide his wheelchair away from the table while Sarah walked right beside his left wheel, setting the cup of tokens onto his lap tray. "Jennifer, it was nice to see you," Megan added over her shoulder, a clear and final dismissal.
 
-For the rest of the afternoon, Alex was not a pawn in a cruel social game. He was just a kid, hanging out with his older cousin and her cool, genuinely nice friends. As he watched Jennifer and her group leave the food court and head downstairs a little while later, he knew, with a quiet and absolute certainty, that it was over. This whole, strange, uncomfortable experiment was done. He had just been shown what real, effortless friendship felt like, and he knew he would never settle for anything less again.
+![Inside the colorful neon arcade of Chesapeake Bay Mall in autumn 1998, thirteen-year-old Alex Miller grins in his spoked manual wheelchair in front of a retro Star Blaster space-shooter cabinet as sixteen-year-old cousin Megan Carter leans in beside him and lifelong friend Sarah Jenkins offers him a yellow cup of brass arcade tokens.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_chesapeake_mall_arcade_megan_sarah_rescue.jpg)
+
+Alex didn't look back. Downstairs inside the neon-lit arcade, surrounded by Megan, Sarah, and the rest of their high-school circle cheering as he steered their co-op starfighter through wave after wave of pixelated asteroids, Alex was no longer a pawn in a cruel social game. He was just a kid hanging out with his older cousin and the best friend he trusted like a second sister. As he spotted Jennifer and her group heading toward the exit doors a little while later, he knew with quiet certainty that the whole uncomfortable experiment was over—he had just been reminded what real, effortless friendship felt like, and he would never settle for anything less again.
 
 ### Part 2: A Better Kind of Friendship & The Aftermath at School
 
 **Date:** 1998-11-14 at 14:30 America/New_York
+
+![Walking down the sunlit concourse of Chesapeake Bay Mall outside Cosmic Comics in November 1998, sixteen-year-old Megan Carter guides thirteen-year-old Alex Miller's spoked manual wheelchair while her lifelong best friend Sarah Jenkins walks warmly beside Alex holding his left hand.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_chesapeake_mall_sarah_handhold_cosmic_comics.jpg)
 
 #### A Better Kind of Friendship
 
@@ -514,7 +522,7 @@ About an hour into their mall adventure, Alex gave Megan a subtle, familiar look
 
 "Hey, guys," she said to her friends, her tone casual. "We'll be right back. I just need to help my cuz with something."
 
-She started to wheel him in the direction of the family restroom near the department store. One of her friends, a kind-faced girl named Sarah Jenkins, asked, "Do you need any help?"
+She started to wheel him in the direction of the family restroom near the department store. Megan's lifelong best friend, Sarah Jenkins—who had known Alex since his five-year-old block-tower days at Aunt Karen's house and whom he instinctively trusted almost as much as Megan—asked warmly, "Do you need a hand, Meg?"
 
 "No, we're good," Megan said with an appreciative smile. "This is old hat for us."
 
@@ -542,7 +550,7 @@ As she pulled back, Sarah Jenkins stepped forward, her own expression kind and g
 
 The other girls in their group murmured their encouragement. "Yeah, Sarah, that's a great idea." "He should know what it's really like."
 
-Alex looked at Sarah, at her kind, open face, and he gave a small, trusting nod. She gently took his hand in hers. Her touch was warm, firm, and completely uncomplicated. She didn't just place her hand on top of his; she interlaced their fingers, a simple, powerful gesture of connection. "See?" she said softly. "No big deal. Just friends."
+Alex looked up at Sarah's open, familiar face—remembering ten years of easy afternoons around the Carter house where Sarah had never once treated his chair or his silence as strange—and gave a small, completely trusting nod. She gently took his hand in hers. Her touch was warm, firm, and completely uncomplicated. She didn't just place her hand on top of his; she interlaced their fingers, a simple, powerful gesture of connection. "See?" she said softly. "No big deal. Just friends."
 
 It felt nothing like the cold, awkward, and performative hand-hold he had endured with Jennifer. This was safe. This was real. He gave her hand a small, grateful squeeze.
 
@@ -588,11 +596,13 @@ Alex looked across the kitchen table at his cousin, at the fierce, unwavering lo
 
 **Date:** 1999-04-08 at 15:30 America/New_York
 
+![Inside sunlit Chesapeake Bay Mall outside Cosmic Comics in 1999, fourteen-year-old Alex Miller grins as he steers his gleaming ultralight titanium manual wheelchair with spoked rear wheels and an angled communicator around a terracotta ficus planter while seventeen-year-old Megan Carter points down the open concourse and Sarah Jenkins cheers him on with a stopwatch.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_chesapeake_mall_titanium_chair_training_montage.jpg)
+
 #### A Quiet Place in the Chaos
 
 The weeks following the disastrous movie theater "date" and the subsequent fizzle of his "relationship" with Jennifer Thompson were a period of quiet, necessary retreat for Alex. The experience had left a deep, painful bruise on his trust. He wanted nothing to do with his peers, especially girls. There was only one female peer whose company he actively sought, the one who had always been his safe harbor: Megan.
 
-A typical after-school scene at the Carter house in October was a perfect illustration of his new reality. Alex, now ten, was at the kitchen table, his focus entirely on his math homework. His mind, which had been so recently tormented by social anxieties, found a deep and satisfying peace in the predictable logic of equations.
+A typical after-school scene at the Carter house in October was a perfect illustration of his new reality. Alex, thirteen that autumn, was at the kitchen table, his focus entirely on his math homework. His mind, which had been so recently tormented by social anxieties, found a deep and satisfying peace in the predictable logic of equations.
 
 In the adjacent living room, the familiar, chaotic energy of the Carter sisters was in full swing. A loud and dramatic argument had erupted between Jessica and Cassie.
 
@@ -682,7 +692,7 @@ The deep, powerful connection forged that night, a bond built not just on love b
 
 #### The Declaration
 
-Back at the Carter house after the movie, the air was buzzing with the energy of "The Codex." As the family gathered in the kitchen for Alex's birthday cake and ice cream, the conversation was dominated by the film's mind-bending plot. Jessica and Cassie were still trying to make sense of it, asking confused questions that Megan and Alex would answer in a rapid, excited, and perfectly synchronized volley of explanations.
+Back at the Carter house after the movie, the air was buzzing with the energy of "The Codex." Sarah Jenkins had stopped by after her Saturday shift with a birthday card she had sketched a tiny cartoon starship inside for Alex, and as everyone gathered in the kitchen for birthday cake and ice cream, Sarah grinned and listened right alongside them while Jessica and Cassie peppered Megan and Alex with confused questions about the film's mind-bending plot.
 
 After the cake had been eaten, Alex and Megan found their usual quiet corner in the living room while the rest of the family chatted. The experience at the theater—the simple, safe act of holding her hand, the shared intellectual thrill of the movie, the stark contrast to the humiliating Jennifer ordeal—had settled in Alex's mind, cementing a profound and powerful truth.
 
@@ -732,15 +742,15 @@ He was still the same quiet, reserved boy. But as he sat there, in his sleek new
 
 The first few days with the new equipment were a strange mixture of exhilarating freedom and frustrating relearning. The new titanium wheelchair was so light and responsive that Alex kept oversteering. The new "Quantum Communicator XT," was a universe of new menus and features that felt both powerful and overwhelming.
 
-His primary training partner, as always, was Megan.
+His primary training partner, as always, was Megan—joined out in the field by her trusted right-hand co-coach, Sarah Jenkins.
 
-Their training sessions became the main event of the early summer afternoons. They started in the quiet, controlled environment of the Miller house, practicing on his AAC until the new word prediction felt like an extension of his own thoughts. Their next training ground was the real world. They took the new chair to the mall, a perfect, chaotic obstacle course. Megan didn't just push him; she acted as his coach.
+Their training sessions became the main event of the early summer afternoons. They started in the quiet, controlled environment of the Miller house, practicing on his AAC until the new word prediction felt like an extension of his own thoughts. Their next training ground was the real world. Megan and Sarah took him and the gleaming new titanium chair to Chesapeake Bay Mall, a perfect, bustling obstacle course. Megan refused to push him; she and Sarah acted as his pit crew.
 
-"Okay, cuz," she'd say, "we're going to go from the food court to the comic book store. Non-stop. You're driving. Don't hit any old ladies."
+"Okay, cuz," Megan announced by the fountain while Sarah held up her sports wristwatch with a grin, "time trial from the food court to Cosmic Comics. Non-stop. You're driving, Sarah's on the stopwatch, and bonus points if you don't clip any planters or startle any grandmas."
 
-His first few attempts were a series of jerky starts and sudden stops. But with Megan walking beside him, offering quiet words of encouragement and laughing with him every time he nearly took out a mannequin, his confidence grew. By the end of the afternoon, he was zipping through the mall with a new, joyful grace.
+His first two runs were a series of over-eager turns and sudden stops around the ficus planters. Yet with Megan striding beside his right wheel calling out clear lanes and Sarah cheering every smooth slalom and clicking split times like it was the Twin Barrows Grand Prix all over again, his confidence soared. By the end of the afternoon, he shaved twelve full seconds off his opening run, zipping up to the entrance of Cosmic Comics to a double high-five from Megan and Sarah.
 
-As Megan pulled her Holt sedan into the Miller driveway late that afternoon, a comfortable, triumphant silence filled the car. The training session had been a huge success. As she turned off the engine, her gaze drifted to the house next door, the one that had been empty for months.
+After dropping Sarah off at her house up the street, Megan pulled her Holt sedan into the Miller driveway late that afternoon as a comfortable, triumphant silence filled the car. The training session had been a huge success. As she turned off the engine, her gaze drifted to the house next door, the one that had been empty for months.
 
 "Hey, look at that," she said, pointing.
 
@@ -761,6 +771,8 @@ She hopped out of the car to help him with his chair. The sign next door was a s
 ### Part 1: An Instant Connection & Boardwalk Blasts & Budding Bonds
 
 **Date:** 1999-06-29 at 10:30 America/New_York
+
+![Under the dappled summer shade of a large oak tree on Lisa Court in June 1999, fourteen-year-old Alex Miller types on the angled communicator mounted to his spoked manual wheelchair while his new next-door neighbor Chloé Mason, with wavy coppery-red hair and light freckles, sits cross-legged on the sunny grass smiling warmly up at him.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_first_summer_meeting.jpg)
 
 #### An Instant Connection
 
@@ -1436,15 +1448,17 @@ After a quick breakfast, the two families coordinated their departure. It was de
 
 They set off, James and Emily in their sedan with Alex and Chloé in the back, and Thomas and Sophie following in their own car. As they drove eastward on I-264, Alex was practically vibrating with excitement to share the experience with Chloé.
 
-They pulled into the large municipal parking lot at 19th Street and Pacific Avenue, the salty tang of the ocean already in the air. A moment later, another car pulled in beside them, and Megan Carter hopped out, a wide, sunny grin on her face.
+They pulled into the large municipal parking lot at 19th Street and Pacific Avenue, the salty tang of the ocean already in the air. A moment later, another car pulled in beside them, and Megan Carter hopped out—with her lifelong best friend Sarah Jenkins stepping out of the passenger side carrying a striped beach umbrella and an extra cooler of sodas.
 
-"Couldn't let you guys have the last beach day of the summer without me!" she called out, immediately coming over to give Alex a big hug.
+"Couldn't let you guys have the last beach day of the summer without your senior pit crew!" Megan called out, immediately coming over to give Alex a big hug while Sarah offered Alex a warm, familiar fist-bump that instantly made his shoulders relax.
 
-Alex beamed, his own excitement spilling over. He immediately began typing on his Quantum Communicator XT. <aac>Megan! You're not going to believe it! Chloé stayed over last night! I had a nightmare, and she stayed in my bed with me and hugged me and I wasn't scared anymore!</aac>
+Alex beamed, his own excitement spilling over as he realized both Megan and Sarah—the two older girls he trusted most in the world—were about to spend the day with him and Chloé. He immediately began typing on his Quantum Communicator XT. <aac>Megan! Sarah! You're not going to believe it! Chloé stayed over last night! I had a nightmare, and she stayed in my bed with me and hugged me and I wasn't scared anymore!</aac>
 
-Megan’s smile softened, her eyes full of a deep, knowing affection. She looked at Chloé with a new level of respect and gratitude. "Oh, yeah?" she said, her voice warm. "Sounds like you've got another pro hugger on your team, cuz."
+Megan’s smile softened, her eyes full of a deep, knowing affection, while Sarah's kind face lit up with genuine delight as she turned to greet Chloé properly. "Chloé, I'm Sarah—Megan's partner in crime since third grade," Sarah said, wrapping Chloé in an easy, welcoming hug. "Any friend who has Alex grinning like this before ten in the morning is family in my book."
 
-Emily Miller, who had overheard, came over and put an arm around Chloé’s shoulders. "She was wonderful, Megan," Emily said, her voice thick with emotion. "She was just like you used to be with him when he was little. A fierce, protective older sister."
+"Sounds like you've officially got another pro hugger on your team, cuz," Megan added warmly.
+
+Emily Miller, who had overheard, came over and put an arm around Chloé’s shoulders. "She was wonderful, Megan, Sarah," Emily said, her voice thick with emotion. "She was just like Megan used to be with him when he was little. A fierce, protective older sister."
 
 The group, now complete, made their way to the 17th Street access to get one of the city's beach wheelchairs. With Alex comfortably settled in the wide-wheeled chair, they found the perfect spot on the packed sand near the water's edge.
 
@@ -1788,7 +1802,7 @@ As Josh trudged away from the school, the phantom smell of stale mystery meat an
 
 The second day of freshman year at Northwood High dawned with slightly less chaos than the first, though the hallways still buzzed with the energy of newly minted high schoolers. For Alex Miller and Chloé Mason, and for Luna and Leo Porter, the "unofficial orientation" from the upperclassmen and the very public takedown of Josh Riley by Mrs. DeMarco in the cafeteria for his "Penis Game" stunt were fresh, vivid memories. The legend of cafeteria justice was already proving potent.
 
-As Chloé and Alex were navigating the crowded corridor between first and second period, heading towards their shared accessible locker, Mark, the lanky upperclassman who had delivered much of the previous day's "real orientation," passed by with his friends, Sarah and Ben. Mark was in mid-sentence, complaining about an upcoming history test, when he suddenly stopped, his nose wrinkling in obvious distaste.
+As Chloé and Alex were navigating the crowded corridor between first and second period, heading towards their shared accessible locker, Mark, the lanky upperclassman who had delivered much of the previous day's "real orientation," passed by with Ben and Megan's best friend, senior Sarah Jenkins—who spotted Alex and Chloé by their locker and flashed them a warm, reassuring wave that instantly made the noisy hallway feel like friendly territory. Mark was in mid-sentence, complaining about an upcoming history test, when he suddenly stopped, his nose wrinkling in obvious distaste.
 
 "Whoa, dude, what is that smell?" he muttered, looking around for the source of the offensive odor. His gaze then fell upon a dejected-looking Josh Riley, who was trying to make himself invisible as he shuffled past, clutching his books, heading in the opposite direction. Even from several feet away, a faint but unmistakable aroma of… well, dumpster, with distinct undertones of stale mystery meat and something vaguely, unpleasantly organic, clung to Josh like a second, very unwelcome skin.
 
@@ -2115,6 +2129,8 @@ Morgan McAllister and Ben Carter watched Josh shuffle away, defeated and mutteri
 ### Part 6: Cafeteria Justice, Multilingual Edition & A Canadian Word
 
 **Date:** 1999-09-21 at 11:30 America/New_York
+
+![Inside the sunlit Northwood High School cafeteria in September 1999, freshmen Alex Miller in his spoked manual wheelchair with an angled communicator, coppery-haired Chloé Mason, and senior cousin Megan Carter smile together at a window lunch table while cafeteria supervisor Mrs. DeMarco stands with folded arms lecturing a sheepish Josh Riley.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_northwood_cafeteria_multilingual_justice.jpg)
 
 #### 11:30 AM — Cafeteria Justice, Multilingual Edition
 
@@ -5415,13 +5431,15 @@ Their bond, already unbreakable, had been tempered by this new, shared experienc
 
 **Date:** 2003-05-10 at 14:00 America/New_York
 
+![In the golden-hour spring sunshine of the Miller front garden on Lisa Court in May 2003, eighteen-year-old Alex Miller in a black tuxedo and sapphire-blue bow tie sits in his spoked manual wheelchair holding hands with coppery-haired Chloé Mason in a matching sapphire-blue prom gown while older cousin Megan Carter snaps an instant-camera photo beside lifelong friend Sarah Jenkins.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_senior_prom_sendoff_megan_sarah.jpg)
+
 #### The Decision
 
 The buzz around the Northwood High senior prom, a week away, was a low hum of excitement and anxiety. For Alex and Chloé, the question wasn't *who* they were going with, but *if* they were going at all.
 
 "It's just a dance," Chloé said one afternoon, a note of uncertainty in her voice as they sat in their usual library spot. "It's loud music, a crowded gym... it's kind of your worst nightmare."
 
-<aac>It is,</aac> Alex's Quantum Glide voiced, his tone serious. <aac>But... it is also our last high school dance. Ever.</aac> He paused, then looked at her, his expression clear and resolute. <aac>I will go. If you will go with me. As my best friend.</aac>
+<aac>It is,</aac> Alex's Quantum Communicator XT voiced, his tone serious. <aac>But... it is also our last high school dance. Ever.</aac> He paused, then looked at her, his expression clear and resolute. <aac>I will go. If you will go with me. As my best friend.</aac>
 
 Chloé's face broke into a radiant, relieved smile. "Are you kidding? I wouldn't go with anyone else."
 
@@ -5431,7 +5449,9 @@ And so, it was decided. They were going to the prom, not as a romantic couple, b
 
 #### The Sabotage
 
-The night of the prom, the gymnasium was a glittering, chaotic sea of taffeta and rented tuxedos. Alex and Chloé, looking elegant in their own simple, coordinated outfits, were having a surprisingly good time. They had found a quiet table with their friends, the Porter twins, and were enjoying the people-watching.
+Late Saturday afternoon on the sunlit front lawn of Lisa Court, twenty-one-year-old Megan Carter and Sarah Jenkins made a special trip down to play official photographers—Megan straightening Alex's black bow tie while Sarah laughed behind her instant camera, snapping warm keepsake photos of Alex in his classic tuxedo and Chloé radiant beside his chair in a modest emerald-teal gown before sending them off like royalty.
+
+An hour later inside the Northwood High gymnasium, the room was a glittering, chaotic sea of taffeta and rented tuxedos. Alex and Chloé, carrying the easy confidence of their send-off on Lisa Court, were having a surprisingly good time. They had found a quiet table with their friends, the Porter twins, and were enjoying the people-watching.
 
 Across the room, Josh Riley was seething. He had watched Alex and Chloé all night, and the sight of them, so happy and so obviously beloved by their friends, was a bitter pill to swallow. He couldn't stand it. He decided, in a final, petty act of high school villainy, to ruin their night.
 
@@ -10107,7 +10127,7 @@ They found their first class—General Biology with Dr. Sharma—and chose a spo
 
 "Alex! Oh my gosh, I am so happy to see you!" Sarah said, rushing over and taking the seat next to him. "Megan told me you were back. I was so worried. You just vanished last semester, and... well, that Vera girl was telling people you'd had some kind of breakdown. I knew it didn't sound right. I'm so, so glad you're okay."
 
-Before Alex could type, Chloé, who was in on the plan, reached out and offered her hand to Sarah. "Chloé Miller," she said, her voice full of warmth and gratitude for this girl who had clearly been an ally. "Thank you for being so kind to him last semester. Things were... very difficult."
+Before Alex could type, Chloé—who had remembered Sarah warmly ever since Labor Day at the Oceanfront and their senior-prom send-off on Lisa Court—stepped forward and wrapped Sarah in a fierce, grateful hug. "Chloé Miller now," she said, her voice thick with gratitude for this lifelong friend who had tried to throw Alex a lifeline in the dark. "Thank you for watching out for him last semester, Sarah. Truly."
 
 <aac>Sarah, it is really good to see you,</aac> Alex's device voiced, his tone conveying deep, genuine appreciation. <aac>Vera is gone. Chloé and I are married now. I am back for good.</aac>
 
@@ -10921,27 +10941,21 @@ He was flanked, held, and protected. The last lingering anxieties about the new 
 
 #### A New (Old) Trusted Friend
 
-A few months into their first semester back at CCHR, the small apartment across from the campus had become a true sanctuary. One evening in April, it was also a bustling study hall. The three of them—Alex, Chloé, and their new friend, Sarah Jenkins—were spread out around the living room, surrounded by textbooks and notebooks, preparing for their shared statistics final. The mood was one of comfortable, collaborative focus.
+A few months into their first semester back at CCHR, the small apartment across from the campus had become a true sanctuary. One evening in April, it was also a bustling study hall. The three of them—Alex, Chloé, and Megan's lifelong best friend, Sarah Jenkins—were spread out around the living room, surrounded by textbooks and notebooks, preparing for their shared statistics final. Having trusted Sarah almost as instinctively as he trusted Megan ever since elementary school, Alex felt completely unguarded with her at their table.
 
 Just after six, the front door opened, and Megan Carter walked in, looking tired but happy after a long in-office day at her new job.
 
-"Hey, team," she said, dropping her work bag by the door. "Smells like someone's been hitting the books hard. I brought pizza."
+"Hey, team—and hey, Jenkins!" Megan grinned, dropping her work bag by the door and lighting up at the sight of her childhood best friend cross-legged by the coffee table. "Tell me you're keeping these two honest on standard deviations. I brought pizza."
 
-"Megan, you're a lifesaver," Chloé said, looking up from her notes with a grateful smile. "We were just about to give up and order one ourselves."
+"Megan, you're a lifesaver," Sarah laughed, bouncing up to hug her oldest friend while Chloé cleared a spot for the warm boxes. "Your cousin has been humiliating both of us on probability curves for two hours straight."
 
-Alex’s face lit up the moment he saw his cousin. He wheeled over to her, and she met him halfway, leaning down to give him a big, familiar hug. As she pulled back, Alex’s gaze shifted to Sarah, who was watching the exchange with a warm, friendly smile.
+Alex’s face lit up as he wheeled over to hug Megan. As they pulled back, Alex looked from Megan to Chloé and then to Sarah. Months earlier, Vera had screamed in jealous rage when he dared call Megan his favorite woman in the world—making him feel ashamed of the purest, oldest loyalties in his life. Here in his own living room, surrounded by the three women who had stood in his corner since childhood, he felt an overwhelming urge to reclaim those words out loud.
 
-This was it. The moment. Alex looked at Sarah, then back at Megan. He knew, with a quiet, certain instinct, that this was the right time.
+<aac>Megan, Chloé, Sarah,</aac> his Quantum Communicator XT voiced, clear and steady. <aac>Vera tried to make me feel like having people who care about me was something wrong.</aac> He looked proudly at his cousin, his wife, and their lifelong friend. <aac>Megan is my favorite cousin in the whole wide world. Chloé is my partner in everything. And Sarah—thank you for always having our backs since we were kids.</aac>
 
-<aac>Sarah,</aac> his Quantum Communicator XT voiced, its tone clear and proud. <aac>I want you to meet someone. This is Megan Carter. She is my favorite cousin.</aac> He paused, his gaze full of a profound, uncomplicated love as he looked at Megan. <aac>And my most favorite woman in the whole wide world.</aac>
+Sarah's eyes glistened with immediate, heartfelt emotion. "Always, Alex," she said softly, squeezing his shoulder just as naturally as she had held his hand on the walk to Cosmic Comics back in eighth grade. "Team Megan and Team Alex for life—nobody ever gets between this crew again."
 
-Chloé watched the exchange, a quiet, knowing smile on her face. The test had been deployed.
-
-Sarah's smile didn't falter for a second. It widened, full of a genuine, heartfelt warmth. She stood up and extended a hand to Megan. "It is an absolute honor to finally meet you, Megan," she said, her voice full of sincere respect. "Anyone who holds that kind of place in this man's heart must be a truly extraordinary person. He's told me so much about you."
-
-Megan, in turn, looked at Sarah, at the pure, uncomplicated sincerity in her eyes, and she knew instantly. *She gets it*, Megan thought, a wave of profound relief and approval washing over her. She took Sarah's hand, her own grip firm and welcoming. "It's great to meet you, too, Sarah. Alex has told me a lot about you, too. All good things."
-
-The test had been passed with flying colors. The last, crucial piece of their new, healthy social life had just clicked into place. They spent the rest of the evening eating pizza on the floor, laughing and quizzing each other for their exam. Sarah Jenkins was officially in. She had been welcomed into the fortress, not as a threat, but as a trusted and valued new ally.
+Megan blinked back happy tears of her own, exchanging a warm, grateful look with Chloé over the open pizza boxes. Every lingering shadow of isolation had been swept out of the room. They spent the rest of the evening eating pepperoni pizza on the living-room rug, trading old Northwood High stories and quizzing one another for their exam—four lifelong allies safe inside the fortress they had built together.
 
 ## The Long Wait
 
@@ -14597,7 +14611,7 @@ When the three of them finally made their entrance, a warm, welcoming cheer went
 
 The master of ceremonies, a bilingual friend of the Leclerc family, stepped up to the microphone, his voice warm and celebratory. He announced them not as a new couple, but as a couple celebrating the public promises of their romantic love. The announcement perfectly captured the unique, beautiful journey of their relationship, and the party was ready to begin.
 
-The seating chart was a masterpiece of logistical diplomacy by Emily and Geneviève, with the Miller and Carter clan from Virginia intermingled with the Leclerc family from Québec, forcing a happy, bilingual mingling at every table.
+The seating chart was a masterpiece of logistical diplomacy by Emily and Geneviève, with the Miller and Carter clan from Virginia—including Megan's lifelong best friend Sarah Jenkins, who had flown north with Aunt Karen and Uncle Mark and was already swapping childhood Chesapeake Bay Mall stories with cousins Mathieu and Isabelle—intermingled with the Leclerc family from Québec, sparking a happy, bilingual mingling at every table.
 
 The food was a testament to their blended heritage. On one side of the buffet was a station serving classic Virginia-style pulled pork barbecue with all the fixings. On the other, a massive, steaming platter of authentic Québécois Tourtière, a savory, spiced meat pie that Uncle David had personally ensured was made from a treasured family recipe.
 
@@ -17302,7 +17316,7 @@ She leaned her head back against the armchair, closed her eyes, and with a soft,
 
 **Date:** 2057-02-03 at 14:00 America/Toronto
 
-![In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chloé Mason in her red-and-white Montréal Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg)
+#### A Service for Three
 
 The large, sunlit multipurpose room of *Le Centre de Découverte et de Soin des Cantons-de-l’Est* was filled to capacity. Through the large windows, the snow-covered shores of Lake Memphremagog sparkled, a peaceful, natural backdrop to the gathering.
 
@@ -17317,7 +17331,7 @@ At the front of the room, on a simple table draped in velvet, sat three elegant 
 At the front of the room, on a simple table draped in velvet, sat three elegant urns, side-by-side. The display was a perfect, silent testament to their unique and beautiful life together. On the far left, beside Chloé's urn, rested her beloved Montréal Voyageurs toque alongside the folded Stars-and-Stripes 2010 hat she had worn with such good-humored grace. In the middle, beside Alex's urn, rested the cherished red and white knit hat from that unforgettable 2010 Montréal trip when he first knew he was in love with her. And on the far right, beside Megan's urn, sat her own well-worn, black Boston Brawlers beanie.
 
 
-The memorial service was, like their lives, a bilingual and deeply personal affair. Their found family and their legacy was there: Lily, now the esteemed director of the Western Center, sat with her half-brother, Ethan. And their birth family, the Leclercs and the Carters, filled the front pews.
+The memorial service was, like their lives, a bilingual and deeply personal affair. Their found family and their legacy was there: Lily, now the esteemed director of the Western Center, sat with her half-brother, Ethan. And their birth family, the Leclercs and the Carters—joined in the front rows by lifelong Tidewater friends including Sarah Jenkins—filled the pews.
 
 Their cousin Mathieu, his own hair now grey, stood and walked to the podium. He looked out at the crowd, his eyes glistening.
 
@@ -17339,18 +17353,34 @@ A wave of soft, watery, and deeply understanding laughter rippled through the ro
 
 Lily smiled, her own eyes now overflowing. "And that," she said, her voice breaking with love, "that right there was their entire sixty-year life together in a nutshell."
 
-The service concluded. As the mourners filed out into the cold, bright Québec afternoon, the feeling was not one of crushing sadness, but of a story beautifully, completely told. They were Alex, Chloé, and Megan. A boy from Rhode Island and two girls, one from Vermont and one from Massachusetts. Two Americans and a Canadian. A husband, a wife, and a Best Woman. And, for all of eternity, two beanies and a toque.
+The service concluded. As the mourners filed out into the cold, bright Québec afternoon, the feeling was not one of crushing sadness, but of a story beautifully, completely told. They were Alex, Chloé, and Megan. A boy born in Rhode Island and two girls, one from Vermont and one from Virginia. Two Americans and a Canadian. A husband, a wife, and a Best Woman. And, for all of eternity, two beanies and a toque.
 
+### Part 3: Epilogue: The Timekeeper's Ledger
+
+**Date:** 2057-02-03 at 16:00 America/Toronto
+
+![In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chloé Mason in her red-and-white Montréal Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg)
+
+#### Checking In With the Timekeeper
 
 The world, if it could be called that, was a soft, warm, and gentle light. Alex stood, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt… light. But his heart was a hollow, aching void. He was alone.
 
-He had arrived and done as he was told, checking in with the lanky, long-limbed timekeeper who had greeted him with a kind, skeletal smile. The Timekeeper had consulted a large, cosmic-looking ledger.
+He had arrived and done as he was told, checking in with the lanky, long-limbed Timekeeper who had greeted him with a kind, skeletal smile. The Timekeeper had consulted a large, cosmic-looking ledger.
 
 "Alexander James Miller," he'd said, his voice the gentle rustle of old pages. "Welcome. We've been expecting you." He'd made a few notes. "Alright, my boy. For you, we're setting the clock to a very good year. You'll be twenty-five for the duration. Strong legs, clear voice, no more chair. And your home will be waiting for you in the Orchard District. It's an exact duplicate of that first apartment you three loved so much in Lynnwood."
 
 Alex had found the small, perfect house, but the vibrant, chaotic joy of The Great Beyond was a meaningless blur to him. He didn't want a new home; he wanted his team.
 
+*[On other Story Paths:]*
+
 For three long, eternal days, he was inconsolable. The terror of his new loneliness was a sharp, familiar pain, a perfect, agonizing echo of that day at the airport in 2003. His only focus became the Arrivals platform and the patient Timekeeper who managed it. "Is she here yet? Is it time?" he would ask, a dozen times a day.
+
+* * *
+
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio:]*
+
+For three long, eternal days, he was inconsolable. The terror of his sudden loneliness was a sharp, unfamiliar ache—the very first days in nearly sixty years that he and Chloé had ever spent apart. His only focus became the Arrivals platform and the patient Timekeeper who managed it. "Is she here yet? Is it time?" he would ask, a dozen times a day.
+
 
 And every single time, The Timekeeper, who knew with perfect certainty the exact minute Chloé was scheduled to arrive, would peer at his list. "Not yet, my boy," he would say. "Not yet. Be patient."
 
@@ -17388,11 +17418,64 @@ Chloé stared at him, the sound of his voice, the perfect, playful stubbornness 
 
 "It is a TOQUE, you stubborn, uncivilized American man!" she cried, her own voice full of more joy than she had ever known.
 
-Just then, Megan, her own eyes shining with happy, triumphant tears, held up her own black hat. "Sorry, Chloé," she said, her own voice a perfect, loving echo of a lifelong allegiance. "I'm with him on this one. It's a beanie."
+***
+
+#### Story Crossroads — Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition? {#crossroads-border-shelf-edition-2057}
+
+*Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Québec—where two identical, unmarked editions of Beyond Words sit side by side without telling you which is which—which side of the black line gets the very last word of eternity?*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Open the United States Edition (South of the Line — 'Beanie')**](#crossroads-path-united-states-edition-beanie) — Read the American edition where Alex pulls the red-and-white knit hat onto his head, Megan stands in Bostonian solidarity, and 'beanie' holds the final word for all eternity.
+2. [**Open the Canadian Edition (North of the Line — 'Toque')**](#crossroads-path-canadian-edition-toque) — Read the Canadian edition where—even after Alex and Megan outvote Chloé two-to-one—the narrator sets the record straight north of the 45th Parallel one last time.
+
+***
+
+# Story Path: Open the United States Edition (South of the Line — 'Beanie') {#crossroads-path-united-states-edition-beanie}
+
+*Read the American edition where Alex pulls the red-and-white knit hat onto his head, Megan stands in Bostonian solidarity, and 'beanie' holds the final word for all eternity.*
+
+*[← Return to the Story Crossroads](#crossroads-border-shelf-edition-2057)*
+
+# The Final Chapter
+
+## Forever Yours (United States Edition)
+
+### Part 4: The Final Word (United States Edition)
+
+**Date:** 2057-02-03 at 16:30 America/New_York
+
+#### The United States Edition
 
 He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chloé's hands and placed it on his own head. "Nope," he said. "Beanie."
 
-Megan, standing right beside them with a triumphant, loving grin, chimed in, her voice a perfect, unwavering echo of a lifelong allegiance. "He's right, you know. It's a beanie."
+Megan, standing right beside them with a triumphant, loving grin and her own black knit hat held high, chimed in, her voice a perfect, unwavering echo of a lifelong allegiance. "He's right, you know. It's a beanie."
+
+Alex then pulled them both into a massive, final hug. "And we have all of eternity to argue about it." And Chloé knew, with the absolute, joyous certainty of a woman who was happily and forever outvoted, that they would.
+
+***
+
+*End of Story Path: Open the United States Edition (South of the Line — 'Beanie'). [← Return to the Story Crossroads](#crossroads-border-shelf-edition-2057)*
+
+# Story Path: Open the Canadian Edition (North of the Line — 'Toque') {#crossroads-path-canadian-edition-toque}
+
+*Read the Canadian edition where—even after Alex and Megan outvote Chloé two-to-one—the narrator sets the record straight north of the 45th Parallel one last time.*
+
+*[← Return to the Story Crossroads](#crossroads-border-shelf-edition-2057)*
+
+# The Final Chapter
+
+## Forever Yours
+
+### Part 4: The Final Word (Canadian Edition)
+
+**Date:** 2057-02-03 at 16:30 America/Toronto
+
+#### The Canadian Edition
+
+He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chloé's hands and placed it on his own head. "Nope," he said. "Beanie."
+
+Megan, standing right beside them with a triumphant, loving grin and her own black knit hat held high, chimed in, her voice a perfect, unwavering echo of a lifelong allegiance. "He's right, you know. It's a beanie."
 
 Alex then pulled them both into a massive, final hug. "And we have all of eternity to argue about it." And Chloé knew, with the absolute, joyous certainty of a woman who was happily and forever outvoted, that they would.
 
@@ -17400,5 +17483,5 @@ But for the record, here in Canada, it was, and always will be, a toque.
 
 ***
 
-*[← Return to the Story Crossroads](#crossroads-townships-retirement-2030)*
+*[← Return to the Story Crossroads](#crossroads-border-shelf-edition-2057)*
 

@@ -14037,14 +14037,14 @@ I closed my eyes, letting the safety of the perimeter finally pull my exhausted 
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody**](#crossroads-path-keep-siblings-together-2001) — Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, and welcoming Ashley straight from SVU commencement into a five-person Moosewood Drive sanctuary.
+1. [**Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody**](#crossroads-path-keep-siblings-together-2001) — Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.
 2. [**Assume Dad Will Just Rent an Apartment Across Town & Sign the Split Agreement**](#crossroads-path-accept-across-town-assumption-2001) — Trust the quiet lawyer's-office assumption that 'suitable housing' means staying in Virginia Beach—leading into the two-week August reprieve, Dad's sudden Vancouver call, and the mainline journey.
 
 ***
 
 # Story Path: Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody {#crossroads-path-keep-siblings-together-2001}
 
-*Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, and welcoming Ashley straight from SVU commencement into a five-person Moosewood Drive sanctuary.*
+*Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.*
 
 *[← Return to the Story Crossroads](#crossroads-delaney-custody-clause-2001)*
 
@@ -14298,33 +14298,9 @@ Rachel—who had ridden the 565 north from Lakewood with Kristin for our pre-Chr
 
 By Christmas Eve afternoon, with the new dual-monitor *Clarity* rig purring whisper-quiet in the corner of the living room and all four of us warm, rested, and laughing under one roof, we bundled into our winter coats to hop five minutes up Sunset Boulevard NE for last-minute holiday bargains.
 
-### Part 3: Sound Bargain Market, Five Chairs on Moosewood Drive, & An Unbroken Horizon
-
-**Date:** 2006-12-24 at 14:15 America/Los_Angeles
-
-#### December 24, 2006 — Sound Bargain Market & The Acorn Trio
-
-Fluorescent tubes hummed softly above the high cardboard pallets of Sound Bargain Market up on Sunset Boulevard NE in the Renton Highlands, where closeout holiday cookie tins sat stacked beside discounted cranberry sauce five minutes up the Route 105 hill from Jessica's apartment.
-
-Rachel walked half a step to my left with her gloved hand hooked comfortably around my elbow as I pushed the metal cart down Aisle Four behind Kristin and Jessica. Up in the acoustic ceiling speakers, KSEA-FM's commercial-free *Christmas on the FM Dial* marathon faded from a quiet afternoon DJ reflection straight into the jaunty piano-and-woodwind waltz of Dave Saville & The Acorn Trio's *The Acorn Trio Song (Christmas Don't Be Late)*—culminating in the third sped-up harmony voice piping up for a hula-hoop and drawing a booming *"ALBIE!"* across the grocery store.
-
-A genuine laugh escaped my throat right beside the canned peaches, and Rachel's dark eyes crinkled warmly behind her wire-rimmed glasses.
-
-"He really wants that hula-hoop, Bug," I grinned, before pulling my flip phone from my coat pocket out by the snowy curb to return a holiday voicemail from Virginia: Ashley Raybourn calling from her parents' house on Rich Court while home on winter break before her final semester at Shenandoah Valley University, putting Jim, Joan, Mom, and one-eyed Archie on speakerphone to wish all four of us a Merry Christmas.
-
 ***
 
-#### Spring 2007 to 2016 — Five Chairs Under One Roof
-
-Because nobody in our circle had ever been cut off from their anchors or driven into a desperate rebound to escape loneliness, the spring of 2007 unfolded like a master blueprint clicking cleanly into place.
-
-In March, Rachel and I flew east to Virginia Beach to move into the accessible end-unit townhouse Mom had secured right across Buckner Boulevard from the Community College of Hampton Roads—walking ten minutes over to Master April's new Seondu Martial Arts studio on day two to earn back our mats side by side. Eight weeks later in May, Rachel, Mom, and I drove west up Interstate 64 and Interstate 81 to Harrisonburg to cheer from the bleachers as twenty-one-year-old Ashley crossed the commencement stage at Shenandoah Valley University, helping pack her apartment cleanly and bringing our original childhood Sentinel straight home to Virginia Beach without a single detour through anyone else's cage.
-
-When Kristin finished her Washington bachelor's degree and Jessica completed her East Coast defense portfolio transfer—acquiring and rebuilding a quiet, zero-barrier five-person sanctuary on Moosewood Drive equipped with a residential platform lift, acoustic insulation, an open-door upper floor, and twin oak desks in our Command Center—all five of us finally stood on the same coast for good. True to the unhurried promise Kristin had made over five-o'clock cocoa in Chambers Creek Estates and the unbroken trust Ashley and I had carried forward from home, Ashley and Kristin welcomed each other as co-Sentinels without an ounce of rivalry, while Rachel and I transferred together from CCHR into Virginia Dominion University's Information Systems & Technology program—walking side by side across the exact Dominion Mall concrete where our childhood summer-camp map had started it all.
-
-***
-
-*End of Story Path: Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody. [← Return to the Story Crossroads](#crossroads-delaney-custody-clause-2001)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e017-c006-p001) • [← Return to the Story Crossroads](#crossroads-delaney-custody-clause-2001)*
 
 # Story Path: Assume Dad Will Just Rent an Apartment Across Town & Sign the Split Agreement {#crossroads-path-accept-across-town-assumption-2001}
 
@@ -17920,6 +17896,336 @@ All around me, my classmates were peppering the VDU student ambassador with ques
 
 I nodded quietly, keeping my true calculation locked inside my chest. Even at seventeen, standing in the October sunlight of Norfolk while my sisters were on the far side of the country, I knew in my bones that I wasn't enrolling at a four-year university next fall—and I certainly wasn't moving onto a college campus alone. Before I ever started a university degree for real, I was going to reunite with my family first. And if the day ever came when I walked back across Dominion Mall to earn a bachelor's degree at Virginia Dominion University, I was only going to do it with Rachel walking right beside me.
 
+## The Empty Shell & The Baldwin Paradox
+
+### Part 1: The Rich Court Sofa Rule, The Final Sweep of Delaney Street, & Unit 2E
+
+**Date:** 2003-07-14 at 07:15 America/New_York
+
+#### 7:15 AM — The Rich Court Living-Room Sofa & Jim's Gentle Rule
+
+Morning sunlight slanted through the vertical blinds of the Rich Court living room, warming the folded navy-and-green plaid quilt tucked over my sweatpants and cotton t-shirt as the aroma of Joan Raybourn's fresh drip coffee drifted out from the kitchen.
+
+Sitting up on the long upholstered sofa cushions and reaching onto the end table for my wire-rimmed glasses, I flexed my stiff calves against the carpet until the overnight spasticity eased. Upstairs above the quiet foyer ceiling, the floorboards creaked softly as seventeen-year-old Ashley crossed from her bedroom to the upstairs hall bath to get ready for the morning.
+
+Twelve hours earlier—after Mom and I had finished loading the last heavy cartons out of Delaney Street ahead of today's real-estate closing—my literal, routine-bound processor had thrown a brief confusion error in the Raybourns' kitchen. Ever since we were kids hiding out from neighborhood chaos or camping across the mattress during [the week our parents' marriage split apart](https://books.raggiesoft.com/rachel/the-delaney-street-fracture/rachel-s-first-band-camp/part-3-the-afternoon-metronome-the-giant-bed), staying over on Rich Court had always meant piling upstairs with suitcases and sleeping bags in Ashley's room. When Jim had carried a spare pillow and folded quilt down to the living-room couch instead, I had stood by the dining chairs worried I had broken an unspoken house rule.
+
+Jim and Joan hadn't brushed the question off or made me feel small for asking. Setting two warm mugs of cocoa on the oak table, both of them had sat down right across from Ashley and me to translate the outside world's legal architecture into plain English.
+
+"Nobody did a single thing wrong, Michael—not you, and not Ash," Jim had told me gently, his steady voice carrying the exact immovable warmth I had trusted ever since [he carried Rachel and me down the hall in August 1995](https://books.raggiesoft.com/rachel/base-camp/the-marathon-tuesday-august-22-1995/part-1-the-transfer-of-trust-the-first-lift). "Joan and I trust the two of you with our eyes closed. Here is the only variable that changed: back on April eighth, you turned eighteen, which makes you a legal adult in the Commonwealth of Virginia, while Ashley stays seventeen until the end of August. Until her birthday gets here next month, the law draws a strict boundary between an eighteen-year-old and a seventeen-year-old—so whenever you stay under our roof this summer, you bunk right here on the living-room couch in your clothes and Ashley sleeps upstairs in her room. Fair enough?"
+
+"And so nobody gives either of you static while you're apartment-hunting or getting settled across the city line," Joan had added warmly, sliding a signed, dated sheet of stationery bearing both of their phone numbers across the placemats, "Jim and I wrote out formal parental permission for Ashley to ride over and visit you during daytime hours."
+
+Having the rule defined with zero ambiguity and zero anger had settled my chest immediately. A temporary six-week calendar boundary wasn't a punishment; it was perimeter shielding designed to protect both of us until late August.
+
+"Morning, Michael," Joan smiled now, stepping out of the kitchen with two toasted bagels wrapped in napkins as Ashley came down the carpeted stairs in jeans, sneakers, and a light-blue crew-neck t-shirt with a yellow disposable thirty-five-millimeter camera hooked around her wrist. "Your mom just called from Delaney Street. She's doing the final walkthrough before the nine-thirty title appointment if you two want to drive five minutes over and say goodbye to the house."
+
+***
+
+#### 8:30 AM — Four Plastic Figures & One Last Frame on Delaney Street
+
+Every footstep echoed twice as loud inside Delaney Street once the carpets were bare.
+
+Pale rectangles on the living-room drywall marked where framed school portraits had hung for a decade, and the wide indentation along the front wall still showed the exact footprint where [our green sleeper sofa Base Camp](https://books.raggiesoft.com/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-3-safe-harbor-the-art-of-letting-go) had anchored Rachel and me through the autumn of 1995 before movers hauled it into Mom's climate-controlled storage unit over the weekend. Down the hall in the bedroom where Rachel's and Jessica's bunk bed was waiting for the charity pickup van at ten, taped cardboard boxes sat stacked beneath the sunlit window blinds beside my unplugged beige desktop monitor.
+
+![On the sunlit final morning inside the Delaney Street house in July 2003, eighteen-year-old Michael and seventeen-year-old Ashley sit fully clothed side by side on the blue metal lower bunk frame surrounded by taped moving boxes, sharing a steady goodbye hug]({{CDN}}/raggiesoft-books/images/scenes/rachel/b013/last_morning_delaney_sentinel_hug_2003.jpg)
+
+Stopping beside the blue tubular steel frame of [the lower bunk where Rachel and I had weathered years of slammed doors](https://books.raggiesoft.com/rachel/the-delaney-street-years/the-lower-bunk/sanctuary-the-new-arrangement), the reality that nobody in our family would ever unlock this front door again hit the center of my sternum all at once. Jessica and Rachel were twenty-eight hundred miles west in Federal Way, I had walked across the graduation stage at Northwood High four weeks ago, and in sixty minutes the house where our sibling pack had been forged would belong to strangers.
+
+Sitting down on the corner of the navy-sheeted lower mattress, I let my forehead rest briefly against Ashley's shoulder as she sat squarely beside me and wrapped both arms firmly around my back in a steady, grounding Sentinel hug.
+
+"You aren't losing the pack just because the address changes, Michael," Ashley said quietly, holding on until my breathing leveled out. "Delaney Street was just the lumber and drywall. Rachel and Jessica are waiting on the phone tonight, and I've got your flank all day."
+
+When I straightened up and glanced into the open sliding closet to make sure no stray cables had rolled behind the baseboard, a flash of molded pastel plastic caught the morning light in the back corner.
+
+Kneeling carefully by the closet track, I reached in and slid out the small folding plastic dollhouse Rachel and Ashley used to set up on the rug when we were nine and seven years old—too scuffed for the yard sale, forgotten behind the winter boots. Inside the open plastic living room stood four tiny molded figures clustered together in a circle.
+
+Ashley knelt beside my knee, unhooked the yellow disposable camera from her wrist, wound the thumb wheel with a crisp plastic ratchet, and angled the viewfinder down toward our eyes to frame the four little figures standing together inside the empty closet before pressing the shutter.
+
+*Click.*
+
+"Proof that nobody got left behind," Ashley said softly, slipping the camera back into her pocket and helping me carefully set the little dollhouse into Mom's last open trunk box.
+
+Five minutes later on the sunlit front stoop, Mom pulled the front door shut, removed her spare house key to leave on the kitchen counter for the buyers' agent, and we rolled down the cul-de-sac for the last time.
+
+***
+
+#### 10:45 AM — Baldwin Avenue, Archie & Baby, & The Slick Tile Floor
+
+Twenty minutes west across the Norfolk city line in West Ghent, Mom eased her sedan to the curb along tree-shaded Baldwin Avenue outside a narrow three-story brick condominium building where her longtime acquaintance Greg Lawson owned a second-floor unit with a spare room.
+
+"Remember, Greg works irregular contractor hours and likes his place kept spotless," Mom reminded me as I lifted my overnight duffel out of the trunk while Ashley carried my backpack up the concrete front steps. "It's just a temporary bridge for a few weeks while you get a local job lined up near the Hampton Boulevard bus corridor."
+
+Before Mom even finished knocking on the door of Unit 2E on the second-floor landing, two happy barks sounded from inside. When sixty-year-old Greg pulled the door open in a tucked-in polo shirt and khakis, my one-eyed black Lab rescue Archie and our older family dog Baby—whom Greg had agreed to board temporarily between Mom's moving dates—trotted straight up to press their cold noses against my jeans.
+
+"Easy on the rug, Archie," Greg said briskly, gesturing toward a stack of coasters and a laminated list of kitchen rules magnet-pinned to the refrigerator before showing us down the narrow hallway. "Michael's room is on the left. Keep the door shut when the air conditioning cycles, wipe down the counter after every glass of water, and keep your job applications moving every afternoon."
+
+"Yes, sir," I said politely, setting my duffel down beside the narrow twin bed.
+
+Across the hall stood the guest bathroom door. Out of pure lifelong survival habit, my eyes scanned the threshold geometry first—and my stomach dropped half an inch.
+
+Instead of a tub ledge or a textured fiberglass floor, Greg had remodeled the small bath with glossy, mirror-smooth porcelain wall and floor tiles running flush into a curbless glass shower stall with zero grab bars and zero rubber mat. Testing the dry edge of the glaze with the rubber sole of my sneaker felt like stepping onto polished ice; once soap and hot water hit that surface, one involuntary Cerebral Palsy spasm in my right calf while standing alone would send my feet straight out from under me into the glass panel.
+
+Standing right behind my elbow in the doorway, Ashley followed my gaze straight down to the slick porcelain glaze and gave my sleeve one tiny, unmistakable tap—silently logging the hazard on the exact same wavelength before Greg turned back from the kitchen.
+
+### Part 2: The Sentinel Logbook, The Catch-22 Lecture, & Burned Garlic Bread
+
+**Date:** 2003-07-14 at 13:30 America/New_York
+
+#### 1:30 PM — CVTA Route 2 to Route 15 & The Spiral Sentinel Logbook
+
+Heat shimmered off the six lanes of Hampton Boulevard at one-thirty in the afternoon as a forty-foot Coastal Virginia Transit Authority gill-vented coach hissed to the curb beneath an amber header reading <led>2 | DOWNTOWN NORFOLK | via HAMPTON BLVD</led>.
+
+Climbing the front steps ahead of seventeen-year-old Ashley, I fed two crisp dollar bills into the farebox for an all-day GoPass while Ashley tapped a wide-ruled blue spiral notebook tucked beneath her elbow. Before we left Baldwin Avenue after lunch, she had printed *SENTINEL LOGBOOK — SUMMER 2003* across the inside cover in neat block letters, dividing the pages into clean columns for store names, hiring managers, bus route transfers, and walking distances from each curb stop so my calves wouldn't burn out crisscrossing sprawling parking lots blind.
+
+Transferring smoothly downtown onto an eastbound coach displaying <led>15 | GLENROCK MALL | MILITARY HWY</led>, we rode twenty-five air-conditioned minutes out to the Glenrock Mall transit shelter and walked straight inside to the glowing neon game racks of Pixel Stop.
+
+"Are you guys accepting applications for part-time floor associates?" I asked at the counter, keeping my posture upright and my voice steady just the way Ashley and I had rehearsed on the bus.
+
+The assistant manager behind the register glanced at the stack of thirty paper forms already rubber-banded beside the receipt printer, slid one blank sheet across the glass anyway, and told me honestly that fifty newly graduated high school seniors had applied since June, though I was welcome to leave my number. Over the next ninety minutes, we filled out three more paper applications cleanly at a mall booth—the bookstore next door, the music-and-DVD counter down the concourse, and the sporting-goods register—logging every manager's name and follow-up window inside Ashley's blue spiral notebook before catching the four-ten Route 15 back toward West Ghent so Joan could pick Ashley up well before supper.
+
+***
+
+#### 5:30 PM — Greg's Car-and-Job Paradox & Ellen's Magazine Pivot
+
+Before Joan's minivan even reached the corner of Baldwin Avenue at five-thirty, Greg looked up from wiping down his spotless kitchen granite and eyed the folded CVTA system map sticking out of my cargo-shorts pocket.
+
+"Tell me you didn't spend four hours riding city buses just to put paper applications in mall drop-boxes, Michael," Greg said, leaning both palms against the counter. "Nobody hires a kid off the bus for decent hours when ten other applicants have their own cars in the lot. You need reliable wheels if you expect to land a real job in this town."
+
+My processor ran his sentence forward and backward, hitting an immediate logical deadlock.
+
+"I don't have money to buy a car or pay auto insurance until I get hired somewhere first, sir," I answered literally, gesturing toward the transit map. "Route 2 runs every thirty minutes right down Hampton Boulevard."
+
+"And how are you going to buy a car working twelve hours a week on bus schedules?" Greg replied, shaking his head as if repeating the circle louder made the math balance. "Look, I told your mother you could bunk here short-term while you get rolling, not camp out all fall without wheels or forty hours on a timecard."
+
+Standing by the coat closet with her blue spiral notebook tucked against her arm as Joan tapped a polite horn outside on the street, Ashley didn't argue disrespectfully with an older homeowner in his own kitchen—yet her jaw set into an unmistakable protective line. Down on the front steps beside Joan's passenger door, she gripped my forearm firmly before climbing in.
+
+"Don't let his circular math get inside your head tonight, Bear," Ashley told me quietly through the open window. "I already told my mom about that ice-rink bathroom tile, and I'm calling Ellen the second we get back to Rich Court. See you tomorrow in daylight."
+
+Exactly two hours later at seven-thirty, while Greg was out at an evening home-improvement estimate, Mom knocked briskly on Unit 2E carrying a canvas bag of groceries and a thick, glossy newsprint booklet pulled fresh from a supermarket exit rack: *The Hampton Roads Apartment Locator*.
+
+Sitting beside me on the edge of the narrow guest bed while Archie rested his chin across my sneaker, Mom flipped straight to the Norfolk and West Ghent studio listings circled in red ink.
+
+"Joan called me at six, and she's completely right," Mom said in her sharpest real-estate problem-solving voice. "Between Greg lecturing you on Day One and a slick tile shower with nothing to hold onto, this arrangement isn't going to last seventy-two hours. You're eighteen now, Michael, and if I sign on as financial guarantor with your child-support savings reserve backing the lease, we can get you into a real ground-floor studio of your own right off the Route 2 corridor tomorrow afternoon."
+
+***
+
+#### 9:02 PM — Speakerphone Across Three Time Zones
+
+At two minutes past nine Eastern—six-oh-two in the evening out on Puget Sound, right after Jessica finished commuting down from Redmond to Federal Way—I shut the guest-room door quietly, propped my silver flip phone on the nightstand, and pressed speed-dial two.
+
+On the second ring, the line clicked open to the unmistakable clatter of plates and my sixteen-year-old sister's raspy laugh twenty-eight hundred miles away.
+
+*"Bear!"* Rachel's voice rang through the tiny speaker, instantly dropping my heart rate ten beats a minute. *"Hold on, Jess is waving a dish towel at the smoke detector—she burned the garlic bread again!"*
+
+*"I browned the edges strategically, Bug, there is a massive engineering distinction,"* twenty-two-year-old Jessica called back from the Federal Way kitchen before rolling closer to the counter microphone. *"How did closing morning go back home, Michael? Did you survive Delaney Street?"*
+
+Sitting cross-legged on the unfamiliar twin bedspread with one hand resting on Archie's warm black fur, I told them everything—how Jim and Joan had set me up on the Rich Court living-room couch under a plaid quilt until Ashley's eighteenth birthday at the end of August, how Ashley and I had photographed the four tiny plastic dollhouse figures inside the empty bedroom closet before Mom turned over the keys, how slick Greg's bathroom floor was, and how Mom had circled three ground-floor West Ghent studios to tour tomorrow.
+
+*"Listen to your mom and trust your footing radar, little brother,"* Jessica said firmly across the continent. *"Never live under a roof where you have to brace for a lecture every time you pour a glass of water—or where taking a shower solo puts you one muscle spasm away from an emergency room."*
+
+*"And keep that little dollhouse safe until we're back on the same coast, Bear,"* Rachel added softly. *"Love you. Call us the second you see the studios tomorrow."*
+
+"Love you both, too," I whispered, folding the flip phone shut once we said goodnight. Even with three time zones dark outside the window, hearing burned garlic bread in Federal Way kept the room completely steady until morning.
+
+## The Digital Mirage & Unit A5
+
+### Part 1: The Pyramid Ambush & Signing the Lease for Unit A5
+
+**Date:** 2003-07-15 at 12:45 America/New_York
+
+#### 12:45 PM — The Passive Principle Ambush Near Best Tech
+
+Fluorescent tubes buzzed above twenty folding metal chairs inside a rented second-tier office suite half a block behind the Best Tech electronics superstore off Military Highway, where a thirty-something guy in a shiny polyester tie was drawing concentric circles on a dry-erase board labeled *NEXAR / AMERI-WAY DISTRIBUTION TIERS*.
+
+Earlier that morning, a voicemail on my cell phone had promised an immediate twelve-forty-five entry-level retail merchandising interview based on a mall drop-box slip I had filled out yesterday. Because Mom was already picking up seventeen-year-old Ashley from Rich Court—with Joan and Jim's signed daytime permission note tucked neatly inside Mom's leather planner—so the three of us could tour West Ghent apartments at two o'clock, both of them had walked upstairs into the suite beside me to wait in the lobby.
+
+Within four minutes of sitting down, zero lobby existed—just twenty folding chairs facing a whiteboard and stacks of paperback booklets titled *The Passive Principle: Owning Your Downline*.
+
+"Traditional hourly paychecks are a trap for people without vision," the presenter announced brightly, tapping the top circle with his red marker as he passed around ninety-nine-dollar starter-kit order forms requiring a bank routing number or cash deposit today. "Instead of stocking shelves at Best Tech across the lot, every associate purchases an initial personal-care inventory bundle and recruits five friends from high school or college by Friday."
+
+To my literal eighteen-year-old processor—primed to assume an adult wearing a tie behind a podium was offering a legitimate job—my hand had already lifted my ballpoint pen over the top line before two shoes tapped simultaneously on either side of my chair.
+
+"Put the pen down, Bear," Ashley murmured under her breath, flipping open her blue spiral Sentinel Logbook to point at a crisp line she had written across the margin: *Legitimate employers pay you; you never pay them to start working.*
+
+Up front, the recruiter spotted Mom shaking her head and stepped down the center aisle with a practiced grin. "Looks like our young graduate brought his family cheering section! Ma'am, for less than a hundred dollars today, your son locks in regional ground-floor positioning—"
+
+"My son answered a voicemail claiming to be a retail stocking interview, not an unlicensed multi-level starter-kit pitch targeting teenagers fresh out of high school," Mom cut across him in a cool, surgical real-estate tone that turned six heads in the front row. Standing up smoothly from her folding chair while Ashley stood right beside my left elbow, Mom slid the blank order form straight back onto his clipboard. "Come on, Michael, Ashley. Real landlords keep two-o'clock appointments."
+
+Out in the bright July parking lot beside Mom's car, three other eighteen-year-olds in pressed button-downs came hurrying out the glass doors thirty seconds behind us, tearing up their own starter-kit slips on the walk to their cars.
+
+"One scam neutralized before lunch," Ashley grinned, drawing a clean single line through the Military Highway listing in her spiral notebook as we climbed into the air-conditioned sedan. "Let's go find you an actual Base Camp."
+
+***
+
+#### 2:15 PM — Three Rubber Steps, A High-Grip Shower Pan, & Dave and Deb
+
+Turning off Hampton Boulevard onto Redgate Avenue and then down quiet, tree-lined Greenway Court in West Ghent felt like somebody had reached over and turned the city's volume knob down by half.
+
+On one side of the narrow residential street sat a shaded open grassy field dotted with slatted wooden benches where neighbors walked their dogs beneath mature oaks. Directly opposite the grass stood a symmetrical, two-story, flat-roofed mid-century red-brick apartment building framed by manicured front lawns, white overhanging eaves, a decal-controlled front parking strip, and a black metal post lamp rising from a circular brick planter ring right in front of the recessed glass-and-aluminum entrance door.
+
+Waiting beside that locked front door with a brass master keyring in hand were Dave and Deb—a warm, plainspoken husband-and-wife couple in their fifties who owned and managed all twenty studio units themselves without a corporate call center in sight.
+
+"Notice this front door stays locked twenty-four hours a day, seven days a week," Dave pointed out, turning his brass key in the cylinder so we could step into the cool front lobby lined with locking metal mailboxes. "Nobody wanders off the street into this hallway unless they live here or you let them in yourself."
+
+Just past the mailboxes, three shallow interior steps led up to the ground-floor corridor. Before Mom even needed to ask, my eyes locked onto the treads: every inch of all three shallow steps was wrapped in thick, heavy-duty black industrial rubber embossed with raised circular traction grips, and right alongside them Dave had bolted down a short, nonslip aluminum modular ramp. Testing the rubber treads under my sneakers gave my stiff ankles rock-solid mechanical grip.
+
+Down at the back of the quiet first-floor hallway—where Units A1 through A10 lined the ground floor beneath Units B1 through B10 upstairs—Deb unlocked a solid wooden door with a heavy brass deadbolt marked *A5*.
+
+Inside opened a clean, sunlit, enlarged bedroom-style rectangular studio with fresh paint, a wide three-pane white-framed rear window fitted with mini-blinds above a humming through-wall air conditioner, a compact corner kitchenette with a four-burner stove, stainless sink, and under-the-counter refrigerator, and a square carpeted walk-in closet.
+
+Stepping straight through the second interior doorway into the separate bathroom, I looked down at the dedicated standing shower stall—and let out the breath I had been holding since yesterday morning on Baldwin Avenue.
+
+Instead of slick porcelain glaze, the standing shower was molded from a single piece of deeply textured, high-grip non-slip acrylic surrounded by solid framing within easy arm's reach. Pressing my sneaker sole hard against the dry pebbled floor surface didn't budge a millimeter. I could shower in here completely on my own every morning without risking a single fall.
+
+"And you're positive our one-eyed black Lab rescue Archie is allowed on the first floor?" I asked Dave as I stepped back into the main room. "He's gentle, housebroken, and barely barks."
+
+"An older rescue Lab with a grassy field ten yards out the front door?" Deb smiled warmly. "Archie is more than welcome here, Michael."
+
+At the small folding table Dave set up in the lobby, the legal paperwork stayed crystal clear and aboveboard. Because I was eighteen years old and Ashley was seventeen until late August, only two names went onto the residential lease for Unit A5: my signature on the tenant line as sole adult occupant, and Mom's signature right beside mine as financial guarantor—while Mom showed Deb the Raybourns' signed daytime note so Dave and Deb knew seventeen-year-old Ashley had her parents' blessing to visit during daylight hours and help me get the studio organized before she left for college at the end of August.
+
+"As soon as the security-deposit and pro-rated July rent check clears our bank—usually tomorrow morning—the brass keys are yours," Dave promised, shaking my hand firmly at the front walk.
+
+### Part 2: Mini-Storage Inventory, The On-Us Bank Override, & First Solo Base Camp
+
+**Date:** 2003-07-15 at 15:30 America/New_York
+
+#### 3:30 PM — Pulling the Delaney Street Sofa & Desktop Tower From Storage
+
+Corrugated steel rattled upward along greased aluminum tracks as Mom slid open the padlock on our Virginia Beach climate-controlled storage bay, letting a wave of cedar-and-cardboard air spill out into the concrete breezeway.
+
+Armed with a roll of bright green painter's tape and her blue spiral notebook, seventeen-year-old Ashley stepped inside beside me so we could tag the exact pieces Mom's local two-man moving crew would load onto their nine o'clock truck tomorrow morning for Unit A5.
+
+Standing front and center under a quilted moving blanket was the undisputed heart of our family history: the heavy, forest-green Delaney Street queen sleeper sofa where ten-year-old me and eight-year-old Rachel had lived side by side for four straight months in 1995. Pressing the first strip of green tape onto its wooden armrest frame felt like anchoring Unit A5 directly to Base Camp. Next to it we tagged my narrow oak dresser, my compact seventeen-inch CRT television/VCR/DVD combo unit, my computer desk, and the padded carton holding my seventeen-inch monitor and custom beige desktop tower.
+
+"Hey, when we hook your computer back up tomorrow morning," Ashley suggested, tapping the side of the tower box with her pen while Mom double-checked tomorrow's pickup window on her cell phone out in the sunlit aisle, "are you keeping your old hard-drive setup, or putting that clean student copy of *Quantum OS XN Professional* from Northwood's computer lab onto it?"
+
+"Clean install of *Quantum OS XN Professional*," I answered immediately, already picturing the partition table in my head. "Fresh apartment, fresh registry."
+
+"Awesome—set up two separate user accounts on that blue clickable Welcome Screen when it boots," Ashley grinned, jotting a quick reminder at the bottom of her checklist. "One account for *Michael* with all your code tools and transit spreadsheets, and a daytime visitor account with my name on it so whenever I ride over before college to help you type cover letters or check my Shenandoah Valley freshman orientation emails over dial-up, I don't mess up a single icon on your desktop."
+
+"Two Welcome Screen accounts—*Michael* and *Ashley*," I nodded, liking the clean symmetry of the idea immediately. "Consider it configured."
+
+Right as Mom lowered the corrugated steel door and snapped the brass padlock shut at four-forty-five, her cell phone rang against her hip.
+
+Mom answered on the second ring, listened for fifteen seconds with widening eyes, and broke into a triumphant smile.
+
+"That was Dave on Greenway Court," Mom told us as she clicked her phone shut. "When Deb drove over to deposit my check before five, the teller looked at the routing numbers and realized their LLC banks at the exact same regional institution I do. Dave ran an immediate 'on-us' same-bank funds verification at the counter—the check already cleared, and he wants to hand you your keys tonight so you don't have to spend one more evening walking on eggshells on Baldwin Avenue!"
+
+***
+
+#### 5:15 PM — Brass Keys at Dusk, The Microwave Cart, & First Night Solo
+
+By five-twenty on Greenway Court, Dave placed two freshly cut brass keys—one stamped for the twenty-four-hour glass lobby door and one for the heavy deadbolt of Unit A5—straight into the center of my palm.
+
+"Welcome to West Ghent, Michael," Dave smiled before heading home with Deb for supper.
+
+Because the moving truck wouldn't bring the Delaney Street sleeper sofa or Archie over until nine tomorrow morning, the three of us made a quick forty-five-minute provisioning sweep through the nearest MegaMart—picking up a plush twin air mattress and electric pump for tonight, a fresh pillow and sheet set, a compact round glass-top patio table with two padded folding chairs, a standalone two-shelf chrome rolling utility cart so a new countertop microwave and two-slice toaster wouldn't eat up Unit A5's single square of prep counter above the dorm refrigerator, and two boxes of frosted strawberry toaster pastries with a cold half-gallon of milk.
+
+By seven-fifteen, with the rolling microwave cart assembled neatly beside the kitchenette sink and the air mattress inflated beneath the cool breeze of the rear window's through-wall air conditioner, the summer sun was starting to dip golden-orange behind the shade trees across Greenway Court.
+
+Honoring Jim and Joan's daytime rule down to the minute, Ashley stood fully dressed in her light-blue t-shirt and jeans beside the open studio door while Mom waited by the lobby mailboxes with her car keys.
+
+"Not bad for thirty-six hours of work, right, Bear?" Ashley smiled, giving me a quick, warm one-armed squeeze at the threshold before stepping out into the corridor. "Joan's dropping me off around seven-thirty tomorrow morning on her commute so we can meet the movers at nine. Lock both bolts and call Rachel and Jess!"
+
+"Get home safe to Rich Court, Ash—and tell Jim and Joan thank you," I called down the hall, walking with them as far as the rubber-treaded lobby steps until the front glass door clicked securely shut behind them and Mom's sedan pulled out onto Greenway Court.
+
+Walking back down the quiet first-floor corridor into Unit A5, I turned the heavy brass deadbolt with a solid, echoing *thunk*.
+
+For the very first time in my eighteen years on earth, every square inch inside these four walls operated on my sensory baseline alone. Nobody was going to slam a bedroom door down the hall, nobody was going to lecture me over a glass of water, and ten steps away sat a textured acrylic shower floor where my legs wouldn't slip. Sitting cross-legged on the air mattress in my t-shirt and sweatpants with a cold glass of milk beside me, I flipped open my phone, dialed Federal Way to tell my sisters I was officially standing inside my own Base Camp, and slept nine unbroken hours through the Norfolk night.
+
+## Familiar Neighbors Across the Hall & Eighteen at Summer's End
+
+### Part 1: One Bar Behind Red Brick, Apartment A6 Across the Hall, & Quantum OS XN
+
+**Date:** 2003-07-16 at 07:45 America/New_York
+
+#### 7:45 AM — Crossing the Hall Into Katie, Nathaniel, & Mr. Prairie
+
+One stubborn black pixel of cellular signal blinked in the upper corner of my flip phone inside Unit A5 at a quarter to eight on Wednesday morning while seventeen-year-old Ashley—whom Joan had just dropped off at the front walk on her morning drive to work—finished sliding white shelf liner into the kitchenette cabinet above the dorm fridge.
+
+"The thick red brick back here eats cell towers alive," I noted, slipping my brass Greenway Court key ring onto my finger as I checked the wall clock ahead of Mom's nine o'clock moving truck. "Let's walk out across the street to that grassy field so I can get three bars and confirm Mom picked up Archie from Baldwin Avenue."
+
+"Lead the way," Ashley said, stepping beside my left elbow in her sneakers, jeans, and maroon Shenandoah Valley orientation tee to steady my stiff morning gait as I reached for the brass deadbolt of Unit A5.
+
+I twisted the heavy cylinder—sending a crisp metallic *thunk* into the quiet rear corridor—and pulled our wooden door inward.
+
+At that exact fraction of a second, the wooden door of Apartment A6 directly across the narrow back hallway stood open, and [eighteen-year-old fraternal twins Nathaniel and Katie Prairie rolled out into the corridor in their compact black SwiftChair power wheelchairs right behind their father, Mr. Prairie](https://books.raggiesoft.com/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour/apartment-a6-on-greenway-court-familiar-neighbors-across-the-hall/apartment-a6-on-greenway-court-dad-s-microwave-cart-across-the-hall-neighbors).
+
+For two full seconds, all four of us froze between Unit A5 and Apartment A6.
+
+My eyes went from the twin compact power chairs up to their matching platinum-blonde hair—instantly connecting nine years of memories from three doors down on Delaney Street, [our childhood two-week Youth Summer Camp on Dominion Mall at Virginia Dominion University](https://books.raggiesoft.com/rachel/the-delaney-street-years/summer-camp-at-virginia-dominion-university/dominion-mall-the-summer-camp-map-mapping-vdu-with-rachel-and-jessica), and walking across the graduation stage of Northwood High School last month.
+
+"Wait a second," Nathaniel blinked, his jaw dropping. "Michael? Michael Ragsdale?!"
+
+Every trace of unfamiliar-building tension vanished out of my shoulders in an instant.
+
+"Nathaniel? Katie?!" I grinned behind my glasses. "You two live in A6?!"
+
+"We just moved in at the start of the month!" Katie beamed, lifting a warm, friendly wave from her armrest—preserving the comfortable physical buffer she and her brother always kept with everyone outside the two of them and their dad—as she smiled at me and at Ashley from our Northwood graduating class. "Our dad rented A6 for the two of us so we'd have our own place near the Route 2 bus line! Don't tell me you just moved into A5, Michael?!"
+
+"He literally got the key from Deb yesterday," Ashley laughed, looking happily from Katie and Nathaniel to Mr. Prairie. "We were just heading outside across the street to the grassy field so we could get three bars of cell service to call Michael's mom before the moving truck gets here at nine."
+
+"That's the exact reason we were rolling outside right now!" Nathaniel grinned, holding up his own flip phone with its lone bar of reception. "The brick walls in the back of the building eat every cell signal alive!"
+
+After shaking Mr. Prairie's hand warmly in the corridor, all five of us headed up the hallway together—Katie and Nathaniel rolling smoothly down Dave's nonslip aluminum ramp while I stepped down the three rubber-treaded lobby stairs—and pushed out into the bright July sunshine. Once Mr. Prairie waved goodbye from his pickup truck in the decal-controlled lot to beat Interstate 264 commuter traffic, Katie and Nathaniel rolled across Greenway Court beside us and parked their power wheelchairs flush against both ends of a shaded wooden bench on the grassy field. For twenty easy minutes while neighborhood dogs trotted past on leashes, we caught up like old teammates—talking about Jessica and Rachel out in Washington, how Ashley was visiting during the day with her parents' blessing before turning eighteen at the end of August and heading up to Shenandoah Valley University, and how Katie and Nathaniel were riding the bus to start freshman classes together at the Community College of Hampton Roads.
+
+Realizing that the mirror-image studio directly across the narrow hallway belonged to two neurodivergent childhood neighbors who prized locked front doors, quiet evenings, and CVTA bus schedules every bit as much as I did made Greenway Court feel doubly fortified.
+
+***
+
+#### 9:15 AM — The Delaney Street Sofa, Archie's Blanket, & Two Icons on the Welcome Screen
+
+Promptly at nine-fifteen, Mom's sedan pulled up behind a white local moving box truck, and one-eyed black Lab rescue Archie bounded happily onto the front grass with his tail wagging like a metronome.
+
+Within forty minutes, the two movers guided the forest-green Delaney Street queen sleeper sofa cleanly up the modular lobby ramp and centered it along the main wall of Unit A5, flanked by my oak dresser, the TV/VCR/DVD stand, Archie's folded fleece dog blanket beneath the cool air-conditioner vent, and my computer workstation desk.
+
+Once Mom headed back across the river to her real-estate office for the afternoon, I slid my *Quantum OS XN Professional* installation disc into the optical drive of my desktop tower while Ashley sorted silverware and plates into the kitchenette drawer. Forty-five minutes later, the seventeen-inch CRT monitor chimed softly to life on the crisp royal-blue *Quantum OS XN* graphical Welcome Screen.
+
+Right in the center of the glowing blue screen sat two clickable square user tiles stacked neatly one above the other: *Michael* beside a silver astronaut icon, and *Ashley* beside a bright yellow sunflower icon.
+
+"Go ahead—click your name and test it out," I invited, rolling the desk chair six inches left so she could lean over and click the mouse.
+
+Ashley tapped the sunflower tile, watched her clean emerald-hill desktop load in three seconds flat, and gave my shoulder a proud pat. "Official daytime Sentinel workstation online," she declared before checking her wristwatch at five-fifteen as Joan's minivan turned onto Greenway Court outside to bring her home to Rich Court for dinner.
+
+### Part 2: Weekend Sofa Watch, Eighteen Candles on Rich Court, & Interstate 81
+
+**Date:** 2003-08-24 at 17:30 America/New_York
+
+#### 5:30 PM — Weekend Living-Room Sofa Watch & Eighteen Candles on Rich Court
+
+Eighteen tiny golden flames flickered across white buttercream frosting as Joan Raybourn carried a homemade vanilla-and-chocolate sheet cake out of the Rich Court kitchen into the dining room on the last Sunday evening of August.
+
+Sitting at the oak table in a clean navy polo shirt and jeans while Jim dimmed the overhead chandelier by half so the birthday candles glowed warm against the wood paneling, I joined Jim and Joan in singing *Happy Birthday* to Ashley—who sat beaming at the head of the table in a maroon Shenandoah Valley University t-shirt before blowing out all eighteen candles in a single breath.
+
+Across the six steady weeks between mid-July and tonight, the summer rhythm Jim and Joan had laid out for us had run without a single dropped gear. Monday through Friday in daylight, while I practiced riding CVTA Route 2 up and down Hampton Boulevard, stocked groceries from the corner market, walked Archie along the shaded field opposite Greenway Court, and registered for a light pair of introductory courses at the Community College of Hampton Roads so my mind stayed sharp while saving up to reunite with my sisters, Ashley had ridden over two or three afternoons a week with her blue spiral Sentinel Logbook—checking transit schedules, eating microwave mac-and-cheese at the round glass patio table, and clicking her yellow sunflower icon on my *Quantum OS XN* Welcome Screen to check her incoming freshman housing assignments before heading back to Virginia Beach well before dark.
+
+And whenever Mom or Jim brought Archie and me back to Virginia Beach on weekends so I didn't spend forty-eight quiet hours talking only to my dog, Jim's living-room sofa on Rich Court had waited for me with the exact same folded navy-and-green plaid quilt—me sleeping contentedly downstairs in my t-shirt and sweatpants while Ashley slept upstairs in her childhood room, zero rules bent and zero trust ever questioned.
+
+Setting a generous corner slice of birthday cake onto a paper plate in front of me, Jim rested his heavy, calloused hand warmly on my shoulder and winked across the table at Joan.
+
+"Told you back in July that the end of August would get here faster than you thought, Michael," Jim said warmly. "Eighteen and eighteen, fair and square—and neither one of you missed a beat all summer."
+
+"Best summer co-pilot in Tidewater," Ashley smiled, clinking her plastic fork lightly against mine across the corner of the table. "Even if the freshman residence hall rules up in Harrisonburg say I have to spend the next nine months sharing a cinderblock room on a girls' dorm floor instead of having a real apartment."
+
+My chest gave a quiet, honest squeeze at the reminder. Under Shenandoah Valley University's mandatory first-year residency policy, every incoming freshman outside Rockingham County had to live inside a traditional campus dormitory through May—meaning there was nowhere up in the mountains for me or Archie to follow even if we had wanted to, and Unit A5 on Greenway Court was about to get very quiet starting Tuesday afternoon.
+
+***
+
+#### August 26, 2003, 9:30 AM — Packing the Sedan for Shenandoah Valley University
+
+Two mornings later under a bright, cicada-loud Tuesday sky on Rich Court, Jim and I lifted the last lidded plastic storage bin of twin-extra-long sheets, desk lamps, and winter sweaters into the trunk of Ashley's compact sedan behind Joan's packed minivan.
+
+Standing on the sunlit concrete driveway fully dressed in cargo shorts, sneakers, and my glasses while Mom's sedan idled at the curb ready to drive Archie and me back through the Midtown Tunnel to Norfolk, I felt my throat tighten despite every effort to keep my face calm. First Rachel and Jessica had flown across the continent in 2001; now the last daily member of our childhood Delaney Street perimeter was pointing her bumper west toward Interstate 64 and Interstate 81.
+
+Ashley didn't pretend the distance was small, and she didn't rush the goodbye. Stepping straight up to me in front of both of our mothers and Jim, she wrapped both arms firmly around my shoulders in a long, steady, deep-pressure Sentinel hug right there in the driveway sunshine.
+
+"Keep that brass front lobby door latched, keep your sunflower user profile waiting for me on *Quantum OS XN* for Thanksgiving and summer break, and walk out to the grassy field by Katie and Nathaniel's bench whenever you only have one bar of signal and need to hear my voice," Ashley told me fiercely against my collar. "Freshman dorms only last two semesters, Bear. Once I survive dorm year and get a real off-campus place, nobody's keeping the pack apart."
+
+"Drive safe up Afton Mountain and Interstate 81, Ash," I said, holding on for three steady seconds before stepping back so she could hug Mom and climb behind the wheel.
+
+Watching the Raybourn two-car convoy turn off Rich Court toward the interstate ramp, I climbed into Mom's passenger seat with Archie resting his graying muzzle across my knee—heading back to hold Unit A5 on my own as August gave way to September.
+
 ## Hurricane Isabel & The Three-Bus Evacuation
 
 ### Three Buses to Kemps River Drive, Crown Burger, & Sharing Cousin Maria's Twin Bed
@@ -17946,7 +18252,7 @@ Both Katie and Nathaniel looked up at me at once.
 
 I didn't have to say a word about Ashley being gone. Both of them had seen Ashley leave at the end of August, and both of them knew what it meant to depend on one safe person to keep your nervous system from spinning out of control. As Katie reached her right hand across the gap between their wheelchairs and laced her fingers tightly through her brother's left hand, I could see the quiet, unmistakable sympathy in both of their faces.
 
-Just like me,Katie and Nathaniel operated on strict sensory boundaries. They never liked being touched by anyone they didn't know—they gladly held each other's hands, hugged each other, and felt completely comfortable when their father rested his hands on their wheelchair push-handles to help maneuver their chairs around tight corners, while keeping a polite physical buffer from everyone else. They couldn't fix the hollow ache in my chest over Ashley any more than I could have fixed it if the two of them had ever been separated.
+Just like me, Katie and Nathaniel operated on strict sensory boundaries. They never liked being touched by anyone they didn't know—they gladly held each other's hands, hugged each other, and felt completely comfortable when their father rested his hands on their wheelchair push-handles to help maneuver their chairs around tight corners, while keeping a polite physical buffer from everyone else. They couldn't fix the hollow ache in my chest over Ashley any more than I could have fixed it if the two of them had ever been separated.
 
 "Hey, Nathaniel. Hey, Katie, Mr. Prairie," I said quietly, shifting the strap of my backpack. "Are you guys heading out to your dad's house in Virginia Beach before the wind picks up?"
 
@@ -18228,14 +18534,14 @@ Delores clapped her hands, looking over at me with a bright, energized smile. Th
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home**](#crossroads-path-decline-delores-roper-2004) — Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, and building a five-person Moosewood Drive home free of David Lawson or Route 25 heartbreak.
+1. [**Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home**](#crossroads-path-decline-delores-roper-2004) — Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.
 2. [**Trade Phone Numbers & Accept Robyn's Minivan Ride Through the Midtown Tunnel**](#crossroads-path-trade-numbers-roper-2004) — Treat the invitation as harmless classmate etiquette and a convenient logistical bypass for tired legs—leading to Greenway Court's deep-pressure hug, Friday morning's call, and Portsmouth.
 
 ***
 
 # Story Path: Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home {#crossroads-path-decline-delores-roper-2004}
 
-*Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, and building a five-person Moosewood Drive home free of David Lawson or Route 25 heartbreak.*
+*Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.*
 
 *[← Return to the Story Crossroads](#crossroads-roper-phone-number-2004)*
 
@@ -18325,29 +18631,9 @@ At five o'clock on the dark Saturday morning of November 25, 2006 inside that qu
 
 Three weeks later in Renton, Jessica wheeled through the front door pushing a folding cart stacked high with matte-black component boxes and an internal Release-to-Manufacturing disc of *Quantum OS Clarity*, helping me assemble a whisper-quiet twin-monitor workstation in the living room corner just in time for all four of us to ride five minutes up Sunset Boulevard NE together on Christmas Eve afternoon.
 
-### Part 3: Sound Bargain Market, Commencement in Harrisonburg, & Five Chairs Home
-
-**Date:** 2006-12-24 at 14:15 America/Los_Angeles
-
-#### December 24, 2006 — Sound Bargain Market & A Call From Rich Court
-
-Fluorescent tubes buzzed softly above the stacked holiday pallets of Sound Bargain Market on Sunset Boulevard NE in the Renton Highlands as Rachel walked beside me with her gloved hand resting comfortably on my forearm behind Kristin and Jessica.
-
-Overhead on KSEA-FM's commercial-free *Christmas on the FM Dial* broadcast, a warm afternoon DJ reflection gave way to the bright piano waltz of Dave Saville & The Acorn Trio's *The Acorn Trio Song (Christmas Don't Be Late)*—right up to the stubborn third harmony voice begging for a hula-hoop and drawing an exasperated *"ALBIE!"* down Aisle Four. Laughing out loud beside my little sister, I realized how effortlessly the last two years had run simply because I had kept my phone number in my pocket inside the Roper Performing Arts Center out of quiet respect for the woman who already held my trust.
-
-That evening back on Edmonds Avenue, while snow dusted the cedar branches outside Jessica's window and roast turkey warmed the apartment, my 425 flip phone rang on the first chime of our weekly East Coast check-in. Sitting on Rich Court during her senior winter break from Shenandoah Valley University, Ashley laughed warmly over speakerphone with Jessica, Rachel, and Kristin—who had already become fast friends with Ashley over a year of shared calls—counting down the five remaining months until May commencement brought us back onto the same grid.
-
 ***
 
-#### May 2007 & Beyond — The Unbroken Sentinel Perimeter
-
-When Rachel and I flew home to Virginia Beach at the end of March 2007 to unlock our end-unit townhouse across from the Community College of Hampton Roads and step back onto Master April's mats, Ashley drove down Interstate 81 the very next weekend—wrapping both Rachel and me into a crushing, three-way Sentinel hug in the open Command Center before a single moving box was even unpacked.
-
-Because our tether had never snapped in the autumn of 2004, Ashley never spent a single day isolated or searching for safety in the wrong person's orbit. In May 2007, Rachel and I sat front and center in Harrisonburg as Ashley earned her degree at Shenandoah Valley University and moved straight home into our Virginia Beach perimeter. Two years later, when Kristin completed her university degree in Washington and Jessica transferred her defense architecture east to build our custom, step-free five-person home on Moosewood Drive—complete with an open-door upper floor, twin Command Center desks, and zero rivalry between Ashley and Kristin—Rachel and I walked side by side from CCHR across Dominion Mall at Virginia Dominion University with every single person we loved safe under one roof.
-
-***
-
-*End of Story Path: Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home. [← Return to the Story Crossroads](#crossroads-roper-phone-number-2004)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e017-c006-p001) • [← Return to the Story Crossroads](#crossroads-roper-phone-number-2004)*
 
 # Story Path: Trade Phone Numbers & Accept Robyn's Minivan Ride Through the Midtown Tunnel {#crossroads-path-trade-numbers-roper-2004}
 
@@ -28748,11 +29034,24 @@ Rachel and I sat shoulder-to-shoulder on the couch, our eyes tracking the archit
 
 April sat down in the armchair across from us, handing us the water.
 
+*[On other Story Paths:]*
+
 "It has been a very, very long time," April said quietly, her professional demeanor melting into the deep, maternal warmth she had always carried for us. "The last time I saw you, [Michael was driving you to the airport in 2001](https://books.raggiesoft.com/rachel/the-divorce/the-departure/the-bright-idea-the-calling-cards), and the world was falling apart."
 
 "It fell apart," I admitted, taking a sip of the cold water. "Rachel went to Washington to live with Jessica. I stayed here to finish high school. The divorce was..." I swallowed hard, the ghost of the yelling still an unpleasant memory. "It was bad."
 
 "But we survived it," Rachel added, her voice steady and proud. She reached out, lacing her fingers through mine. "[Jessica bought an apartment in Federal Way. She retrofitted it. And when Michael turned eighteen, he flew out.](https://books.raggiesoft.com/rachel/michael-s-new-life/a-new-tradition/part-2-the-escrow-anchor-the-regulated-sanctuary) We spent the last few years in Washington, building our own routines."
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+"It has been a very, very long time," April said quietly, her professional demeanor melting into the deep, maternal warmth she had always carried for us. "The last time I saw you two, your parents were splitting up back in 2001 before your father flew west."
+
+"It was chaotic for a bit," I admitted, taking a sip of the cold water. "Dad flew out to Washington on his own, and Mom kept Delaney Street steady so Rachel and I stayed together all the way through Northwood High."
+
+"And once I graduated in 2005, Jessica invited both of us out to Puget Sound," Rachel added, her voice steady and proud as she laced her fingers through mine. "We spent nearly two years exploring Washington with her and Kristin, building our own adult routines before coming home."
+
 
 April listened intently, her eyes reflecting a profound, validating respect. We spent the next two hours filling in the massive gaps. We told her about Jessica’s success at Quantum, the tactical brilliance of our older sister’s planning, and how we eventually realized that the Pacific Northwest would never truly feel like home. We explained the decision to return to the coast, to build our permanent perimeter right here in Virginia Beach.
 
@@ -30023,7 +30322,7 @@ Letting all the tension melt out of her posture, Rachel wrapped both of her arms
 
 **Date:** 2009-05-11 at 14:30 America/New_York
 
-![Three days after the Route 25 cutoff, Ashley reaches out with an emergency passcode and the pack executes the Blackwater Extraction.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b019/blackwater_reunion_pack_hug.jpg)
+![Michael, Rachel, and Ashley reuniting inside the foyer three days after the Route 25 cutoff.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b019/blackwater_reunion_pack_hug.jpg)
 
 #### 2:30 PM — The Passcode
 
@@ -30036,6 +30335,8 @@ On my monitor, the familiar blue-and-white interface of *Orbit* was open. I had 
 As I clicked the *Save Changes* button, a small, bright orange envelope icon flashed in the top right corner of my screen: a new friend request and private message.
 
 I clicked the icon, my brain instantly shifting into its defensive, analytical mode. After Friday afternoon's digital ambush, my firewall was on hair-trigger alert.
+
+*[On other Story Paths:]*
 
 The request was from a user named Ashley Lawson.
 
@@ -30063,8 +30364,6 @@ I didn't hesitate. I clicked the message open.
 >
 > *I searched for you on a whim. I saw Northwood High and CCHR listed on your profile, and when I clicked your page, I saw Rachel sitting right there in your #1 spot. You two are still together. You kept the pack together.*
 >
-*[On other Story Paths:]*
-
 > *I am so sorry I fell out of touch after the custody nightmare separated you guys. I made some massive mistakes. I married a man named David Lawson. I thought he was safe, but he's a monster, Michael. He's incredibly controlling, and I have undeniable, court-admissible proof that he has been cheating on me for months. I have the evidence to destroy him in a divorce, but I am completely trapped in this RV with him. I have nowhere to go. I saw your little green 'Online Now' dot glowing, and I knew you were sitting at your desk right now. I don't have a perimeter anymore. I don't have a Sentinel.*
 >
 > *I know it's been years, but... are you and Rachel still in Virginia? Please tell me you're close.*
@@ -30072,19 +30371,6 @@ I didn't hesitate. I clicked the message open.
 I stared at the screen, the glowing text burning into my retinas.
 
 Three days after a fair-weather campus friend had bolted at the first sign of her own stress, the girl who had [sat on the edge of the Delaney Street pull-out couch in 1995 and sworn to protect us](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-sanctuary-friday-august-11th-1995/part-2-the-perimeter-secured-the-core-pack)—the woman who had [given me my first safe baseline in the summer of 2004](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line)—was sitting somewhere in this exact city, terrified and calling for extraction.
-
-* * *
-
-*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
-
-> *I am so sorry I fell out of touch while you guys were out in Washington and I finished school. I made some massive mistakes. I married a man named David Lawson. I thought he was safe, but he's a monster, Michael. He's incredibly controlling, and I have undeniable, court-admissible proof that he has been cheating on me for months. I have the evidence to destroy him in a divorce, but I am completely trapped in this RV with him. I have nowhere to go. I saw your little green 'Online Now' dot glowing, and I knew you were sitting at your desk right now. I don't have a perimeter anymore. I don't have a Sentinel.*
->
-> *I know it's been years, but... are you and Rachel back in Virginia? Please tell me you're close.*
-
-I stared at the screen, the glowing text burning into my retinas.
-
-Three days after a fair-weather campus friend had bolted at the first sign of her own stress, the girl who had [sat on the edge of the Delaney Street pull-out couch in 1995 and sworn to protect us](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-sanctuary-friday-august-11th-1995/part-2-the-perimeter-secured-the-core-pack)—the woman who had given me my very first safe baseline back in the summer of 2004 before returning to Shenandoah Valley—was sitting somewhere in this exact city, terrified and calling for extraction.
-
 
 I didn't consult Rachel. I didn't need to. Our pack protocols had been hardwired into our neurology for over a decade. When a Sentinel calls for extraction, the perimeter opens. Period.
 
@@ -30166,11 +30452,109 @@ Rachel slid into the back seat, instantly claiming the enclosed, secure space di
 
 As we hit Buckner Boulevard and merged onto the main roads heading south toward the rural edge of the city, the silence in the car was heavy and entirely focused. We were thirty minutes away, and the Sentinel was standing on the wrong side of a locked gate, waiting for the pack to bring her home.
 
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+
+The message was from Ashley Raybourn—already locked cleanly into the number-four slot of my Top 8 right beside Kristin, her profile photo showing a sunlit autumn overlook above the Shenandoah Valley.
+
+Before I even clicked the envelope open, my eyes caught the subject line, and my breath caught hard behind my ribs.
+
+The subject line read: *[The Third Sister of the Blue Kicking Pads](https://books.raggiesoft.com/rachel/base-camp/the-consecration-friday-october-20th-1995/part-1-the-midnight-blue-shield-the-shadow-arts).*
+
+"Rachel," I called softly, my pulse jumping.
+
+My sister rolled her desk chair straight over to my elbow, leaning into my personal space to read the screen with me as I clicked the message open.
+
+> *Michael,*
+>
+> *Ever since Rachel called me Friday night and told me how that girl shoved your arms away at Susquehanna Drive and vanished without a word, I haven't been able to focus on a single spreadsheet up in Harrisonburg.*
+>
+> *My two-year post-graduation fellowship at Shenandoah Valley University wasn't supposed to wrap until the end of the month, but my director signed off on my final audit binder at nine o'clock this morning and cut me loose two weeks early. I packed every box I own into the trunk and back seat of my car, turned in my Harrisonburg apartment keys before lunch, and drove straight down I-81 and I-64.*
+>
+> *I literally just pulled into Mom and Dad's driveway on Rich Court five minutes ago. I am officially back in Virginia Beach for good, and my Sentinel post is active effective immediately. Tell me you and Bug are free this afternoon.*
+
+"Oh my god," Rachel breathed, a fierce, sudden grin breaking through three days of heavy quiet across our Command Center. "She moved home early."
+
+Three days after a weekday campus friend had bolted at the first sign of her own stress, the girl who had [sat on the edge of the Delaney Street pull-out couch in 1995 and sworn to protect us](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-sanctuary-friday-august-11th-1995/part-2-the-perimeter-secured-the-core-pack) hadn't waited for a holiday weekend—she had packed up her entire life in the mountains and driven three hours down the interstate to hold our flank in person.
+
+My fingers hit the keyboard immediately.
+
+> *Ashley,*
+>
+> *Stay right there on Rich Court and don't haul those heavy boxes upstairs alone. Neither Rachel nor I drive yet, so we are grabbing a ride right now to come welcome you home.*
+
+I hit send and looked at Rachel, who was already on her feet heading for the stairs.
+
+"Let's see if Master April is back from her run," Rachel said brightly. "Ashley's home."
+
+***
+
+#### 2:45 PM — Mobilizing to Rich Court
+
+Downstairs, Rachel twisted the brass deadbolt and pulled our front door open to the warm May afternoon air.
+
+Standing right on the concrete walkway dividing our end unit from hers was Master April in her running shorts and light athletic jacket, taking a long drink from her water bottle as she cooled down from her afternoon jog.
+
+"Hey, Rach—" April started, smiling as she lowered the bottle, then blinked at the unmistakable spark of energy on my sister's face as I hurried down the stairs behind her with my sneakers in hand. "Okay, what just happened upstairs? You two look like Christmas came seven months early."
+
+"Our childhood best friend Ashley just finished her post-grad contract up at Shenandoah Valley University two weeks early and drove all the way home to Rich Court," I explained, lacing my shoes on the bottom step. "She packed her whole apartment into her car the second she heard what happened on Friday, and we don't have a car to get across town before the afternoon bus transfers stack up."
+
+April didn't hesitate for half a second. The *Sunhoe Sabomnim* knew every piece of our history from 1995—including the fierce neighborhood girl who had helped guard Base Camp when we couldn't climb stairs.
+
+"Say no more," April grinned, reaching into her jacket pocket for her keys. "Lock your front door and hop in the blue car. Anybody who drives down out of the Blue Ridge to back up my Founding Students gets door-to-door service."
+
+Rachel slid into the back seat behind April while I climbed into the front passenger seat. As April backed smoothly out of Canadian Arch and turned down Buckner Boulevard toward Rich Court, the bruised, hollow quiet of the past seventy-two hours finally began to lift out of my chest. Our third sister was back inside city limits.
+
 ### Part 2: The Evasive Route & The Rich Court Perimeter
 
 **Date:** 2009-05-11 at 15:15 America/New_York
 
-![Michael and Rachel wrapping Ashley Raybourn in a fierce, grounding three-way pack hug inside the foyer after the Blackwater Extraction]({{CDN}}/raggiesoft-books/images/scenes/rachel/b019/blackwater_reunion_pack_hug.jpg)
+![Michael and Rachel wrapping Ashley Raybourn in a fierce, grounding three-way pack hug inside the foyer]({{CDN}}/raggiesoft-books/images/scenes/rachel/b019/blackwater_reunion_pack_hug.jpg)
+
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+
+#### 3:15 PM — Homecoming on Rich Court
+
+April steered her little blue car smoothly onto the quiet, familiar cul-de-sac of Rich Court, where Ashley's compact sedan sat parked beside Jim and Joan Raybourn's minivan with cardboard book boxes and neatly folded Shenandoah Valley University hoodies stacked almost to the rear headliner.
+
+Before April even shifted into park at the curb, the front door of the Raybourn house flew open and Ashley came bounding down the concrete steps in a faded maroon SVU sweatshirt and jeans, her blonde hair pulled back in a messy road-trip ponytail.
+
+Rachel and I piled out of the car together and met her halfway up the front walk, colliding right inside the open Rich Court foyer in a fierce, crushing, three-way pack hug.
+
+"I've got you, Bear," Ashley breathed fiercely, locking one arm tight around my shoulders and the other around Rachel's ribs while Joan beamed from the kitchen doorway and Jim stepped out onto the porch to shake Master April's hand. "Nobody shoves you away at a bus stop and leaves my favorite siblings hanging on my watch. I'm home for good."
+
+"Welcome home, Ash," Rachel rasped happily against her shoulder.
+
+After greeting Ashley warmly at the threshold and declining Joan's invitation to stay for supper only because she had Monday evening classes to prep at the Lynnhaven Academy of Seondu, April waved us inside with a proud smile. For the next two hours, the five of us formed an assembly line carrying Ashley's Harrisonburg boxes into the house before sitting down around Joan's dining table for baked ziti and garlic bread—sheltered once again under the steady, immovable roof of Jim Raybourn, the man who had [carried Rachel and me from our living room Base Camp to the bathroom in 1995](https://books.raggiesoft.com/rachel/base-camp/the-marathon-tuesday-august-22-1995/part-1-the-transfer-of-trust-the-first-lift) when neither of us could walk.
+
+***
+
+#### 8:00 PM — The Rich Court Perimeter
+
+When Joan insisted that Rachel and I stay over for a proper Rich Court sleepover before helping Ashley move her essentials over to Canadian Arch in the morning, nobody put up a token argument. After grabbing our overnight backpacks on a quick ten-minute run with Jim, the three of us climbed the carpeted stairs to Ashley's childhood bedroom—where the exact same oversized bed we had huddled on as kids still anchored the far wall.
+
+Rachel set her backpack beside the closet and sat down on the edge of the quilt while Ashley reached out, caught both of my sleeves, and looked straight up into my eyes with quiet, fiercely protective clarity.
+
+*[If continuing from Story Path: Keep Siblings Together 2001:]*
+
+"I meant every word I wrote on *Orbit*, Michael," Ashley said softly. "You and Bug stayed side by side all the way from Delaney Street to Puget Sound and back, and I didn't spend four years earning my degree and two years running campus budgets in Harrisonburg just to stay up in the mountains while my pack builds its permanent home down here. Whatever happened on Route 25 on Friday doesn't define you—you've got your sisters, you've got Kristin and Jess flying East soon, and you've got me right here in Virginia Beach."
+
+Rachel let out a quiet, raspy hum of approval, resting her hand on Ashley's knee. "The original Delaney Street trio is back on the same block."
+
+"Thank you for coming home, Ash," I said quietly, wrapping my arms around her shoulders and feeling three days of tightness loosen behind my sternum.
+
+*[If continuing from Story Path: Decline Delores Roper 2004:]*
+
+"I meant every word I wrote on *Orbit*, Michael," Ashley said softly, her blue eyes steady and warm. "Ever since that summer we spent together in Unit A5 before my sophomore year—and all through you flying out to Puget Sound with my blessing while I finished my degree and fellowship in Harrisonburg—you've been my safe harbor, and I'm yours. Whatever happened on Route 25 on Friday doesn't change our baseline by a single inch. I'm home in Virginia Beach now, and I'm not going anywhere."
+
+Rachel let out a quiet, raspy hum of approval, resting her hand on Ashley's knee. "Unbroken baseline from Greenway Court straight to Rich Court," Rachel said with calm satisfaction.
+
+"You gave me my very first baseline for safety, Ash," I told her quietly, pulling her into a deep, steady hug. "Having you home for good changes everything."
+
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+
+After Rachel and I took turns washing up down the hall and changing into soft cotton sleepwear, the three of us pulled back the heavy comforter on Ashley's childhood bed. Just to celebrate her first night back from the mountains, Rachel insisted Ashley take the center spot first—Rachel curling in on her left while I stretched out along her right, wrapping our returned Sentinel inside a warm, two-sided weighted blanket while Jim's steady footsteps made one final lock-check downstairs.
 
 #### 3:15 PM — The Evasive Route
 
@@ -30362,20 +30746,9 @@ My processor stalled for a fraction of a second as the weight of her words regis
 
 Ashley looked up, locking her red, exhausted eyes directly onto mine.
 
-*[On other Story Paths:]*
-
 "I had to tell the doctor my medical history," she whispered, a tear finally spilling over her eyelashes. "You're the only one, Michael. You're the only person I've ever been with. My only baseline for intimacy is still the summer we spent in your studio apartment."
 
 A heavy, profound wave of relief washed through my chest. The [Summer of the Sentinel](https://books.raggiesoft.com/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line)—our three-month, trauma-informed practicum where Ashley had shielded me from the terrifying expectations of the neurotypical dating world—remained entirely uncontaminated.
-
-* * *
-
-*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
-
-"I had to tell the doctor my medical history," she whispered, a tear finally spilling over her eyelashes. "You're the only one, Michael. You're the only person I've ever been with. My only baseline for intimacy is still that summer we spent together before I went back to Shenandoah Valley."
-
-A heavy, profound wave of relief washed through my chest. Our Summer of the Sentinel—that quiet, trauma-informed summer practicum where Ashley had shielded me from the terrifying expectations of the neurotypical dating world—remained entirely uncontaminated.
-
 
 Rachel let out a quiet, raspy hum of approval, resting her hand on Ashley's knee. "That is an excellent data point, Ash," Rachel said, her voice entirely practical and deeply supportive. "He didn't contaminate your baseline. He didn't take that from you."
 
@@ -30415,6 +30788,16 @@ The perimeter was completely sealed. Anchored in the center of her Pack, the Sen
 
 The room was completely dark, save for the faint, orange glow of the streetlight filtering through the blinds of the Rich Court bedroom.
 
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+
+In the center of the bed, Ashley’s breathing finally leveled out into the slow, rhythmic cadence of deep sleep after her three-hour highway haul down out of the mountains. Rachel lay perfectly still on Ashley's left side, her arm draped securely over our Sentinel's waist, radiating quiet, immovable stability.
+
+But on the right side of the bed, my processor was redlining.
+
+I stared up at the ceiling, my heart hammering a sudden, frantic rhythm against my ribs.
+
+Having Ashley back under Jim Raybourn's roof after two years of campus life had thrown the contrast of Friday morning into blinding relief. Less than seventy-two hours after Heather Bouchard had suddenly shoved my arms away at the Susquehanna Drive bus stop and erased two years of weekday friendship without a single word of explanation, every buried fear of sudden, unannounced abandonment collided inside my chest at once. Air vanished from my lungs, a cold sweat broke out across the back of my neck, and a silent panic attack clamped around my ribs. I couldn't move without waking Ashley.
+
 In the center of the bed, Ashley’s breathing finally leveled out into the slow, rhythmic cadence of deep sleep. The exhaustion of the extraction and the adrenaline crash had pulled her entirely under. Rachel lay perfectly still on Ashley's left side, her arm draped securely over the Sentinel's waist, radiating quiet, immovable stability.
 
 But on the right side of the bed, my processor was redlining.
@@ -30426,10 +30809,6 @@ Ashley’s words were caught in an infinite, echoing loop inside my head: *You'r
 I was profoundly, overwhelmingly grateful that David hadn't touched her. I was grateful that her baseline remained pure and anchored in the absolute, consensual safety we had built together in 2004.
 
 But her confession had inadvertently forced my brain to run a diagnostic on my own timeline.
-
-*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
-
-Lying in the quiet dark of Jim Raybourn's house beside Ashley—seeing the dark bruises David Lawson had left on our childhood Sentinel's arm less than seventy-two hours after Heather Bouchard had suddenly shoved my arms away on Route 25 and erased me without a single word—every buried fear of sudden violence and unexplained abandonment collided inside my chest at once. Air vanished from my lungs, a cold sweat broke out across the back of my neck, and a silent panic attack clamped around my ribs. I couldn't move without waking Ashley.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
 
@@ -30472,7 +30851,7 @@ Suddenly, a hand reached across Ashley’s sleeping form.
 
 *[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
-Rachel’s fingers found my wrist in the dark. She didn't say a single word. Her hyper-observant radar had felt the sudden, rigid spike in my muscle tension and the shallow hitches in my breathing—knowing immediately that seeing Ashley hurt right on the heels of Friday's Route 25 shock had overloaded my processor.
+Rachel’s fingers found my wrist in the dark. She didn't say a single word. Her hyper-observant radar had felt the sudden, rigid spike in my muscle tension and the shallow hitches in my breathing—knowing immediately that Friday's sudden Route 25 shock had overloaded my processor in the quiet dark.
 
 Rachel’s grip on my wrist was bruisingly tight. It was a massive, concentrated dose of deep pressure, a physical tether manually pulling me back to the present moment in Virginia Beach.
 
@@ -30550,7 +30929,7 @@ But I couldn't sleep.
 
 *[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
-Even with Ashley safely out of Lawson's house, the raw sting of Friday's Route 25 rejection—combined with being separated from Rachel's direct contact across the middle of the mattress—refused to spin down on command. In the quiet dark, my nervous system kept replaying Heather's hands pushing against my chest until my breathing grew shallow and ragged, the dark Virginia Beach bedroom dissolving at the edges.
+Even with Ashley safely home beside us on Rich Court, the raw sting of Friday's Route 25 rejection—combined with being separated from Rachel's direct contact across the middle of the mattress—refused to spin down on command. In the quiet dark, my nervous system kept replaying Heather's hands pushing against my chest until my breathing grew shallow and ragged, the dark Virginia Beach bedroom dissolving at the edges.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
 
@@ -30667,11 +31046,14 @@ Ashley Raybourn.
 
 Technically, she was still legally Ashley Raybourn Lawson. But we were going to fix that today.
 
+
 Suddenly, the digital alarm clock on the nightstand clicked. Instead of a harsh, blaring buzzer, the FM radio engaged.
 
 A massive, bright 1980s synthesizer riff poured out of the tiny speaker, instantly backed by a booming, gated-reverb snare drum. It was [*The Family*](https://music.raggiesoft.com/the-stardust-engine/1997-hard-reset?track=1-05-the-family) by [The Stardust Engine](https://music.raggiesoft.com/the-stardust-engine).
 
 I didn't reach over to turn it off. I let the music wash over the room, listening to Ryan and Cassidy sing the unapologetic anthem they had fought so hard to reclaim.
+
+*[On other Story Paths:]*
 
 Beside me, Rachel stirred, letting out a quiet, raspy hum as the 130 BPM rhythm woke her up. Ashley shifted, her red, exhausted eyes slowly opening as she squeezed Rachel's waist.
 
@@ -30837,11 +31219,55 @@ Ashley let out a soft, watery laugh, recognizing the lyrical callback to [*The S
 
 The rest of the drive back to Rich Court passed in a comfortable, healing silence. The legal machinery had been activated, the timeline was established, and the heavy, toxic label of her marriage was already marked for deletion. Ashley Elizabeth Raybourn was coming back online.
 
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+
+Beside me, Rachel stirred, letting out a quiet, raspy hum as the 130 BPM rhythm woke her up. Ashley shifted, her warm blue eyes blinking open in the morning light as she squeezed Rachel's waist.
+
+As we lay there in the tangled safety of the bed, the chorus blasted through the small radio speaker:
+
+*We built a fortress out of the fire!* *We took the engine and we pushed it higher!* *Through the static and the heavy weather* *We proved that family always sticks together!*
+
+That single line—*family always sticks together*—snapped another piece of my internal logic into place.
+
+I had always called Ashley my "honorary" sister because we didn't share blood. Yet looking at how she had packed up her entire life in Harrisonburg and driven three hours down out of the mountains the second she heard my heart had been bruised, the caveat felt completely unnecessary. She wasn't an honorary sister. She was my sister. Blood didn't build the fortress; loyalty did.
+
+"Time to get up," Rachel whispered, pushing herself up slightly so her weight shifted off my chest.
+
+"Yeah," Ashley smiled sleepily, stretching her arms overhead. "Mom promised childhood cereal before we load the van for Canadian Arch."
+
+We slowly untangled ourselves from the center of the bed, got dressed for the day in easy pack familiarity, and grabbed our backpacks.
+
+***
+
+#### 7:30 AM — Cereal on Rich Court & Loading the Convoy
+
+Downstairs in the sunlit Rich Court kitchen, the smell of freshly brewed coffee mixed with the nostalgia of three oversized ceramic bowls and brightly colored cereal boxes Joan had set out across the oak table while Jim checked the tie-down straps for the back of the minivan.
+
+"Eat up, you three," Joan smiled warmly, pouring cold milk for Rachel and me just like she had when we were ten and eight years old. "Once Ashley's boxes are transferred into the back of the van so she doesn't have to drive across town blind through her rearview mirror, Jim and I will follow her sedan straight over to Canadian Arch."
+
+Sitting shoulder-to-shoulder between Rachel and me at the breakfast table, Ashley looked genuinely lighter than she had in years of long-distance phone calls—home from Shenandoah Valley University with her degree and her two-year fellowship cleanly behind her, surrounded by every person she loved most on the Virginia coast.
+
+***
+
+#### 11:00 AM — Rolling Toward Canadian Arch
+
+By late morning, with the heaviest book cartons shifted into the cargo bay of the Raybourn minivan and our overnight bags stowed neatly beside them, Rachel and I rode with Jim and Joan right behind Ashley's compact sedan down Rosemont Road toward Buckner Boulevard.
+
+Over the van's FM tuner, a classic late-nineties synth-rock block rolled straight into [The Stardust Engine](https://music.raggiesoft.com/the-stardust-engine/1997-hard-reset), drawing a quiet, knowing grin from Rachel beside me.
+
+"It's a [brand new scene](https://music.raggiesoft.com/the-stardust-engine/1997-hard-reset?track=1-03-brand-new-scene)," Rachel said softly, bumping her knee against mine as we turned toward our neighborhood.
+
+No distance left on Interstate 81, no fractured schedules—Ashley Elizabeth Raybourn was officially home in Virginia Beach for good.
+
 ### Part 2: The Amended Dollar Lease
 
 **Date:** 2009-05-12 at 12:30 America/New_York
 
 ![Back on Canadian Arch, Ashley signs the amended one-dollar lease and officially moves into the townhouse sanctuary.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b019/rich_court_trio_anchor.jpg)
+
+*[On other Story Paths:]*
 
 Jim pulled the minivan back into the concrete driveway on Canadian Arch.
 
@@ -30885,6 +31311,39 @@ Ashley covered her face with her hands, letting out a choked, overwhelming sob o
 
 Rachel and I immediately stepped in, wrapping our arms around her in our standard, high-compression pack hug right there in the middle of the living room.
 
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+
+Jim pulled the minivan into our concrete driveway on Canadian Arch right beside Ashley's compact sedan.
+
+Warm midday May sunshine spilled across the quiet cul-de-sac as we carried Ashley's suitcases and Harrisonburg boxes over the threshold into the townhouse Rachel and I had spent the last two years turning into our home.
+
+Setting her overnight duffel down on the living room carpet, Ashley pulled her checkbook out of her shoulder bag with her practical Sentinel look firmly in place.
+
+"Okay, ground rules before we carry a single box upstairs," Ashley announced, looking squarely from Rachel to me. "I have my Harrisonburg fellowship savings to bridge me until my Virginia Beach interviews start next week, and I am not freeloading off you two or Ellen. Tell me what one-third of the monthly rent and utilities comes out to so I can write my share right now."
+
+Rachel didn't hesitate. She walked directly over to Ashley and stood squarely in front of her.
+
+"Put the checkbook away, Ash," Rachel rasped matter-of-factly. "We already locked in the sleeping geometry last night. You live here now, and you aren't writing a monthly check."
+
+Ashley blinked. "Rachel, your mom is the landlord—she bought this townhouse as an investment property. I can't ask Ellen to let me live here for free."
+
+I stepped up beside my sister, resting a steady hand on Ashley's shoulder.
+
+"Mom is a stickler for contract law, Ash," I grinned. "For a residential lease to be legally binding in the Commonwealth of Virginia, there has to be a documented exchange of consideration. So for the last two years, Rachel and I have each paid Mom exactly one dollar a year—covering rent, water, sewage, electricity, gas, and high-speed cable."
+
+Jim let out a sudden, booming laugh from the entryway while Joan covered her mouth, beaming.
+
+"One dollar?" Ashley repeated, staring at us in disbelief.
+
+"One dollar a year," I confirmed, holding up my silver flip phone. "I called Mom before we left Rich Court so she knew you were moving in with us permanently. She was thrilled you're back in town, and she's printing an amended three-tenant Dollar Lease at her office right now to sign with you tonight after work."
+
+Rachel reached out and tugged lightly on Ashley's sleeve. "Mom already considers you her honorary daughter. Just make sure you have a crisp George Washington ready."
+
+Ashley let out a bright, overwhelmed laugh, wiping a sudden shine from the corner of her eye as Rachel and I wrapped her into a tight, high-compression three-way pack hug right in the center of the living room.
+
+
 "Welcome home, Ash," I whispered.
 
 "I have my dollar," Ashley laughed through her tears, squeezing us back with everything she had. "I definitely have my dollar."
@@ -30917,7 +31376,16 @@ My heart completely stopped. My internal telemetry spiked into a massive, buzzin
 
 It was 6:30 AM on the East Coast. That meant it was 3:30 AM in Washington State. Jessica was a senior executive at Quantum; she operated on rigid, meticulously calculated schedules. She did not make casual phone calls at three in the morning.
 
+*[On other Story Paths:]*
+
 "Is it David?" Ashley whispered, her own trauma radar instantly flaring, pulling the heavy astronomy comforter up to her chest.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+
+"Did something happen in Seattle?" Ashley whispered, her Sentinel radar instantly alert as she pulled the heavy astronomy comforter up to her chest.
+
 
 "No," I rasped, my throat tight with terror. "It's Jessica."
 
@@ -31081,7 +31549,7 @@ For our pack, that script wasn't just unappealing; it was a terrifying sensory a
 
 *[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
-We absolutely despised the loss of control that came with alcohol. After seeing how David Lawson had operated around Ashley and knowing how fiercely our sensory systems depended on predictable baselines, sobriety wasn't just a preference for us; it was a fundamental pillar of our perimeter. We needed absolute, mathematical clarity to thrive.
+We absolutely despised the loss of control that came with alcohol. Knowing how fiercely our neurodivergent sensory systems depended on predictable, clear-headed baselines, sobriety wasn't just a preference for us; it was a fundamental pillar of our perimeter. We needed absolute, mathematical clarity to thrive.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
 
@@ -31256,7 +31724,7 @@ As we walked up the ADA-graded concrete path to our front door, Rachel laced her
 
 **Date:** 2009-05-26 at 06:40 America/New_York
 
-![Michael and Kristin ride CVTA Route 36 together while Jessica's Quantum directive brings the corporate guillotine down on David Lawson.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b020/june_upgrade_official_pack_3701.jpg)
+![Jessica Ragsdale commanding her Town Center corner office as she secures the Moosewood Drive lot for the pack]({{CDN}}/raggiesoft-books/images/scenes/rachel/b020/june_upgrade_official_pack_3701.jpg)
 
 #### 6:40 AM — The Route 36 Commute
 
@@ -31377,7 +31845,16 @@ In the neurotypical world, watching a house get violently shredded by heavy mach
 
 "Look at it go," Ashley whispered, her blue eyes shining as the excavator ripped through a load-bearing wall.
 
+*[On other Story Paths:]*
+
 For Ashley, the rotting house wasn't just a building; it was a physical manifestation of the [squalor and the trapped, suffocating misery she had endured in the RV with David Lawson](https://books.raggiesoft.com/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-1-the-passcode-the-blackwater-extraction). Watching it get effortlessly crushed by the steel bucket was a massive, psychological release. The old world was being permanently deleted.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+
+For all of us, the rotting house wasn't just a neglected structure; it stood for every cramped hallway, steep staircase, and rigid standard-issue floor plan that had ever forced us to apologize for how we moved or lived. Watching the steel bucket crush it effortlessly into the dirt felt like clearing the board for good.
+
 
 Kristin stood on my right, her fingers laced firmly through mine. She wasn't watching the house; she was watching us. She saw the heavy, defensive tension bleeding completely out of my shoulders with every crunch of the timber. She gave my hand a deep, grounding squeeze, manually anchoring my nervous system to the present.
 
@@ -31385,15 +31862,15 @@ Kristin stood on my right, her fingers laced firmly through mine. She wasn't wat
 
 "It's the best noise I've ever heard, Bug," I replied, the corners of my mouth turning up into a fierce smile.
 
-*[On other Story Paths:]*
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
-We had spent the last two years running from monsters. We had cowered behind locked doors, fled across the country on buses and trains, and relied on legal injunctions just to stay alive. We had spent our entire lives adapting to a world that violently refused to accommodate us.
+Across so many chapters of our lives—from childhood trauma on that freezing 1995 dojo floor, to steep staircases and inaccessible buildings—we had spent years adapting to spaces that stubbornly refused to accommodate how our brains and bodies actually worked.
 
-* * *
-
-*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004, Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
+*[If continuing from Story Path: Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
 
 Across so many chapters of our lives—from childhood trauma at the old dojo, to Portsmouth, to pulling Ashley out of David Lawson's locked RV last month and securing legal injunctions—we had spent years adapting to spaces that violently refused to accommodate how our brains and bodies actually worked.
+
+We had spent the last two years running from monsters. We had cowered behind locked doors, fled across the country on buses and trains, and relied on legal injunctions just to stay alive. We had spent our entire lives adapting to a world that violently refused to accommodate us.
 
 
 But as the heavy diesel engine roared and the roof of the foreclosed house completely caved in on itself, the physics of our universe permanently shifted. We weren't running anymore.
@@ -31796,7 +32273,7 @@ Dead silence fell over the wooden table.
 
 *[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
-For all of us—standing together around Ashley, who had survived David Lawson's degradation—Kelly's words hit like cold iron. At the table, Jessica Ragsdale's jaw tightened in fierce, visceral disgust behind her tinted glasses, while David and Liz Vance exchanged a look of pure protective fury.
+For all of us—knowing how fiercely our pack guarded every woman at our table from ever being reduced to a prop—Kelly's words hit like cold iron. At the table, Jessica Ragsdale's jaw tightened in fierce, visceral disgust behind her tinted glasses, while David and Liz Vance exchanged a look of pure protective fury.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
 
@@ -33288,7 +33765,7 @@ I didn't trust anyone else on earth with that grief. I could never tell Kristin�
 
 *[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
-And I could never tell Jessica or Ashley. If Jessica or Ashley found out that Heather had walked into my workplace and left me sobbing in my work uniform inside the Moosewood Drive sanctuary we had built together, their fiercely protective instincts would immediately classify her alongside [Master Curtis](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check) or David Lawson and sound every alarm in the house. Yet Heather had never been a monster, and I didn't want anyone attacking her name.
+And I could never tell Jessica or Ashley. If Jessica or Ashley found out that Heather had walked into my workplace and left me sobbing in my work uniform inside the Moosewood Drive sanctuary we had built together, their fiercely protective instincts would immediately classify her alongside [Master Curtis](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check) and sound every alarm in the house. Yet Heather had never been a monster, and I didn't want anyone attacking her name.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005, Board Train With Jessica 2006:]*
 
@@ -33371,7 +33848,7 @@ I paused, meeting Anthony's eyes with dead-serious clarity so he understood the 
 
 *[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
-"Now," I added quietly, "if that had been someone actually dangerous—like [the man who hurt my sister and me back in ninety-five](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check), or Ashley's ex-husband—walking through those front doors? You, Ms. Susan, and I would be having a very, *very* different conversation right now."
+"Now," I added quietly, "if that had been someone actually dangerous—like [the man who hurt my sister and me back in ninety-five](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check)—walking through those front doors? You, Ms. Susan, and I would be having a very, *very* different conversation right now."
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004:]*
 
