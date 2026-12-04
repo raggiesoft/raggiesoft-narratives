@@ -308,7 +308,7 @@ By the end of the weekend, it was complete. The two-seater car sat on the garage
 
 **Date:** 1998-10-06 at 12:00 America/New_York
 
-![Inside the dimly lit accessible middle row of Riverbend Plaza Cinemas in October 1998, thirteen-year-old Alex Miller sits quietly in his spoked manual wheelchair with his beige communicator resting on his lap beside a mortified, blushing Jennifer Thompson, while Ashley Parker and two eighth-grade friends whisper dismissively down the row.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_riverbend_cinema_accessible_row_date_disaster.jpg)
+![Inside the dimly lit accessible middle row of Riverbend Plaza Cinemas in October 1998, thirteen-year-old Alex Miller sits quietly in his spoked manual wheelchair with his beige communicator resting on his lap beside a tense, mortified Jennifer Thompson, while Ashley Parker and two eighth-grade friends whisper dismissively down the row.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_riverbend_cinema_accessible_row_date_disaster.jpg)
 
 #### The Dare and The Setup
 
@@ -596,7 +596,7 @@ Alex looked across the kitchen table at his cousin, at the fierce, unwavering lo
 
 **Date:** 1999-04-08 at 15:30 America/New_York
 
-![Inside sunlit Chesapeake Bay Mall outside Cosmic Comics in 1999, fourteen-year-old Alex Miller grins as he steers his gleaming ultralight titanium manual wheelchair with spoked rear wheels and an angled communicator around a terracotta ficus planter while seventeen-year-old Megan Carter points down the open concourse and Sarah Jenkins cheers him on with a stopwatch.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_chesapeake_mall_titanium_chair_training_montage.jpg)
+![Inside sunlit Chesapeake Bay Mall outside Cosmic Comics in 1999, fourteen-year-old Alex Miller grins as he steers his gleaming ultralight titanium manual wheelchair with spoked rear wheels and his clunky beige ruggedized Quantum Communicator XT laptop open on his lap tray around a terracotta ficus planter while seventeen-year-old Megan Carter points down the open concourse and Sarah Jenkins cheers him on with a stopwatch.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_chesapeake_mall_titanium_chair_training_montage.jpg)
 
 #### A Quiet Place in the Chaos
 
@@ -772,7 +772,7 @@ She hopped out of the car to help him with his chair. The sign next door was a s
 
 **Date:** 1999-06-29 at 10:30 America/New_York
 
-![Under the dappled summer shade of a large oak tree on Lisa Court in June 1999, fourteen-year-old Alex Miller types on the angled communicator mounted to his spoked manual wheelchair while his new next-door neighbor Chloé Mason, with wavy coppery-red hair and light freckles, sits cross-legged on the sunny grass smiling warmly up at him.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_first_summer_meeting.jpg)
+![Under the dappled summer shade of the large oak tree in front of the single-story 1960s red-brick ranch homes on the Lisa Court cul-de-sac in June 1999, fourteen-year-old Alex Miller types on the clunky beige ruggedized Quantum Communicator XT laptop open on the tray of his spoked manual wheelchair while his new next-door neighbor Chloé Mason, with wavy coppery-red hair and light freckles, sits cross-legged on the sunny grass smiling warmly up at him.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_first_summer_meeting.jpg)
 
 #### An Instant Connection
 
@@ -2130,7 +2130,7 @@ Morgan McAllister and Ben Carter watched Josh shuffle away, defeated and mutteri
 
 **Date:** 1999-09-21 at 11:30 America/New_York
 
-![Inside the sunlit Northwood High School cafeteria in September 1999, freshmen Alex Miller in his spoked manual wheelchair with an angled communicator, coppery-haired Chloé Mason, and senior cousin Megan Carter smile together at a window lunch table while cafeteria supervisor Mrs. DeMarco stands with folded arms lecturing a sheepish Josh Riley.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_northwood_cafeteria_multilingual_justice.jpg)
+![Inside the Northwood High School cafeteria Commons beneath exposed dark-blue steel ceiling trusses and a purple-and-gold Northwood Spirit Lion banner in September 1999, freshmen Alex Miller in his spoked manual wheelchair with his beige ruggedized Quantum Communicator XT laptop open on his tray, coppery-haired Chloé Mason, and senior cousin Megan Carter smile at a rolling lunch table while cafeteria supervisor Mrs. DeMarco in her hairnet and apron stands with folded arms lecturing a terrified Josh Riley.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1999_northwood_cafeteria_multilingual_justice.jpg)
 
 #### 11:30 AM — Cafeteria Justice, Multilingual Edition
 
@@ -4288,7 +4288,7 @@ Mr. Henderson Jr. stared from the overflowing dumpster to Mrs. DeMarco’s unwav
 
 **Date:** 2002-09-17 at 11:30 America/New_York
 
-The Northwood High cafeteria pulsed with its usual lunchtime chaos. Seniors Alex Miller and Chloé Mason were at their familiar table near the windows. Alex, in his "Quantum Glide" wheelchair, might have been showing Chloé something on his "Quantum OS Tablet Pro" AAC device, while Chloé, ever attentive, listened, her Québécois French occasionally peppering her replies. Across the room, Luna and Leo Porter were at their own table. Luna, her noticeable limp a familiar part of her rhythm as she moved around the cafeteria earlier, now sat comfortably, one hand perhaps resting on the armrest of Leo’s "Quantum PowerChair XT" as she often did for support when standing or shifting. Leo was engaged with his own "Quantum Communicator XT."
+The Northwood High cafeteria pulsed with its usual lunchtime chaos. Seniors Alex Miller and Chloé Mason were at their familiar table near the windows. Alex, in his ultralight titanium manual wheelchair, was showing Chloé a new design sketch on his Quantum Communicator XT, while Chloé, ever attentive, listened, her Québécois French occasionally peppering her replies. Across the room, Luna and Leo Porter were at their own table. Luna, her noticeable limp a familiar part of her rhythm as she moved around the cafeteria earlier, now sat comfortably, one hand resting on the armrest of Leo’s Quantum PowerChair XT as she often did for support when standing or shifting. Leo was engaged with his own Quantum Communicator XT.
 
 Josh Riley, also a senior and a four-year veteran of Mrs. DeMarco's "special programs" (a status accompanied by a faint, lingering aroma of old school lunches), was, unfortunately, also present. He spotted Chloé first, perhaps as Alex was momentarily engrossed in his AAC.
 
@@ -5431,7 +5431,7 @@ Their bond, already unbreakable, had been tempered by this new, shared experienc
 
 **Date:** 2003-05-10 at 14:00 America/New_York
 
-![In the golden-hour spring sunshine of the Miller front garden on Lisa Court in May 2003, eighteen-year-old Alex Miller in a black tuxedo and sapphire-blue bow tie sits in his spoked manual wheelchair holding hands with coppery-haired Chloé Mason in a matching sapphire-blue prom gown while older cousin Megan Carter snaps an instant-camera photo beside lifelong friend Sarah Jenkins.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_senior_prom_sendoff_megan_sarah.jpg)
+![On the golden-hour front lawn in front of the single-story 1960s red-brick Miller ranch home on the Lisa Court cul-de-sac in May 2003, eighteen-year-old Alex Miller in a classic black tuxedo and bow tie poses in his spoked manual wheelchair with his beige ruggedized Quantum Communicator XT laptop on his tray beside coppery-haired Chloé Mason in her emerald-teal prom gown while lifelong friend Sarah Jenkins snaps their pre-prom photo with a compact 35mm film camera beside proud older cousin Megan Carter.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_senior_prom_sendoff_megan_sarah.jpg)
 
 #### The Decision
 
@@ -17367,38 +17367,38 @@ The world, if it could be called that, was a soft, warm, and gentle light. Alex 
 
 He had arrived and done as he was told, checking in with the lanky, long-limbed Timekeeper who had greeted him with a kind, skeletal smile. The Timekeeper had consulted a large, cosmic-looking ledger.
 
-"Alexander James Miller," he'd said, his voice the gentle rustle of old pages. "Welcome. We've been expecting you." He'd made a few notes. "Alright, my boy. For you, we're setting the clock to a very good year. You'll be twenty-five for the duration. Strong legs, clear voice, no more chair. And your home will be waiting for you in the Orchard District. It's an exact duplicate of that first apartment you three loved so much in Lynnwood."
+"Alexander James Miller," they'd said, their voice the gentle rustle of old pages. "Welcome. We've been expecting you." They'd made a few notes. "Alright, my boy. For you, we're setting the clock to a very good year. You'll be twenty-five for the duration. Strong legs, clear voice, no more chair. And your home will be waiting for you in the Orchard District. It's an exact duplicate of that first apartment you three loved so much in Lynnwood."
 
 Alex had found the small, perfect house, but the vibrant, chaotic joy of The Great Beyond was a meaningless blur to him. He didn't want a new home; he wanted his team.
 
 *[On other Story Paths:]*
 
-For three long, eternal days, he was inconsolable. The terror of his new loneliness was a sharp, familiar pain, a perfect, agonizing echo of that day at the airport in 2003. His only focus became the Arrivals platform and the patient Timekeeper who managed it. "Is she here yet? Is it time?" he would ask, a dozen times a day.
+For three long, eternal days, he was inconsolable. The terror of his new loneliness was a sharp, familiar pain, a perfect, agonizing echo of that day at the airport in 2003. His only focus became the Arrivals archways leading in from the platforms and the patient Timekeeper at the main lobby desk. "Is she here yet? Is it time?" he would ask, a dozen times a day.
 
 * * *
 
 *[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio:]*
 
-For three long, eternal days, he was inconsolable. The terror of his sudden loneliness was a sharp, unfamiliar ache—the very first days in nearly sixty years that he and Chloé had ever spent apart. His only focus became the Arrivals platform and the patient Timekeeper who managed it. "Is she here yet? Is it time?" he would ask, a dozen times a day.
+For three long, eternal days, he was inconsolable. The terror of his sudden loneliness was a sharp, unfamiliar ache—the very first days in nearly sixty years that he and Chloé had ever spent apart. His only focus became the Arrivals archways leading in from the platforms and the patient Timekeeper at the main lobby desk. "Is she here yet? Is it time?" he would ask, a dozen times a day.
 
 
-And every single time, The Timekeeper, who knew with perfect certainty the exact minute Chloé was scheduled to arrive, would peer at his list. "Not yet, my boy," he would say. "Not yet. Be patient."
+And every single time, The Timekeeper, who knew with perfect certainty the exact minute Chloé was scheduled to arrive, would peer at their list. "Not yet, my boy," they would say. "Not yet. Be patient."
 
-On the third day, after another tearful, desperate inquiry, the Timekeeper's skeletal face broke into a wide, kind grin. "Ah," he said, tapping his list with a long, bony finger. "Right on schedule. Look lively, son. Your party is about to begin."
+On the third day, after another tearful, desperate inquiry, the Timekeeper's skeletal face broke into a wide, kind grin. "Ah," they said, tapping their list with a long, bony finger. "Right on schedule. Look lively, son. Your party is about to begin."
 
 And then, he saw her.
 
-She was walking onto the platform, her face full of a soft, patient wonder. And in her hands, held carefully, was an old, well-loved, red and white knit hat. He saw the moment she recognized him, her eyes widening with a joy so pure it was like the sun breaking through the clouds. It was Chloé. His Chloé. He took a step forward, a cry of pure relief on his lips.
+She was walking in from the Arrivals platform into the main lobby, her face full of a soft, patient wonder. And in her hands, held carefully, was an old, well-loved, red and white knit hat. He saw the moment she recognized him, her eyes widening with a joy so pure it was like the sun breaking through the clouds. It was Chloé. His Chloé. He took a step forward, a cry of pure relief on his lips.
 
 But The Timekeeper held up a gentle, bony hand, stopping him. "Patience, my boy. She has to check in first. It's the rule for everyone."
 
-Alex froze, his heart a frantic drum against his ribs. He had to wait. He watched, every second an agony, as Chloé was gently guided to the Timekeeper's desk. And then, just as she reached the desk, another figure appeared on the platform, walking with a familiar, confident stride, a black knit hat clutched in her hand.
+Alex froze, his heart a frantic drum against his ribs. He had to wait. He watched, every second an agony, as Chloé was gently guided to the Timekeeper's desk. And then, just as she reached the desk, another figure stepped in from the platform into the main lobby, walking with a familiar, confident stride, a black knit hat clutched in her hand.
 
 Megan.
 
 Alex let out a sound that was half-sob, half-laugh. They were both here. His entire world had arrived.
 
-He watched as Chloé was processed, The Timekeeper smiling and making notes in his grand ledger, setting her age to twenty-five. Then Megan stepped up, and the Timekeeper did the same for her, setting her age to a perfect, "cool older sister" twenty-eight. The process took only a minute, but for Alex, it was the longest, most excruciating minute of his entire existence. They were right there, whole and real and perfect, and he couldn't touch them.
+He watched as Chloé was processed, The Timekeeper smiling and making notes in their grand ledger, setting her age to twenty-five. Then Megan stepped up, and the Timekeeper did the same for her, setting her age to a perfect, "cool older sister" twenty-eight. The process took only a minute, but for Alex, it was the longest, most excruciating minute of his entire existence. They were right there, whole and real and perfect, and he couldn't touch them.
 
 Finally, The Timekeeper made a final notation and nodded, gesturing for them both to go.
 
