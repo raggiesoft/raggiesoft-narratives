@@ -17359,64 +17359,76 @@ The service concluded. As the mourners filed out into the cold, bright Québec a
 
 **Date:** 2057-02-03 at 16:00 America/Toronto
 
-![In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chloé Mason in her red-and-white Montréal Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg)
+![Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg)
+
+![Handcrafted stop-motion miniature diorama at true cathedral scale: restored to twenty-five and standing whole on his own two feet beside the Check-In Pavilion counter, Alex Miller gestures anxiously toward the empty arrivals archway while looking up at the patient seven-foot skeletal Timekeeper.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat2_alex_waiting_at_25.jpg)
+
+![Handcrafted stop-motion miniature diorama inside the Cathedral of Transit: twenty-five-year-old Alex spins in pure joy on the left as the grinning seven-foot skeletal Timekeeper points toward RAIL PLATFORMS, where peaceful, pain-free seventy-one-year-old silver-haired Chloé Mason holding her red-and-white striped pom-pom toque and seventy-four-year-old Megan Carter holding her black-and-gold striped beanie step happily into the Main Lobby.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat3_chloe_megan_rail_arrival.jpg)
+
+![Handcrafted stop-motion miniature diorama at the Check-In Pavilion: eager twenty-five-year-old Alex leans forward on the left while the towering seven-foot skeletal Timekeeper raises an open vertical bony palm to hold him back and writes with a fountain pen in the Cosmic Ledger on the right, sending a warm golden-amber clockwork ribbon swirling around Megan and Chloé to wind their clocks back to twenty-eight and twenty-five.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat4_patience_clockset_shimmer.jpg)
+
+![Handcrafted stop-motion miniature diorama in front of the Check-In Pavilion: check-in complete, radiant twenty-five-year-old coppery-haired Chloé, twenty-five-year-old standing Alex, and twenty-eight-year-old dark-haired Megan crash together into a joyous three-way reunion hug while the towering seven-foot skeletal Timekeeper clasps their bony hands proudly behind them.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat5_three_way_reunion_hug.jpg)
 
 #### Checking In With the Timekeeper
 
-The world, if it could be called that, was a soft, warm, and gentle light. Alex stood, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt… light. But his heart was a hollow, aching void. He was alone.
+The world, if it could be called that, was a soft, warm, and gentle light. Alex stood on the polished terrazzo compass rose of the Main Lobby, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt… light. Yet beneath the soaring Art-Nouveau brass ribs and jewel-toned stained-glass vaults of the Cathedral of Transit, his heart was a hollow, aching void. He was alone.
 
-He had arrived and done as he was told, checking in with the lanky, long-limbed Timekeeper who had greeted him with a kind, skeletal smile. The Timekeeper had consulted a large, cosmic-looking ledger.
+![Handcrafted stop-motion miniature diorama of the outer intermodal arrivals platforms at Grand Concourse Zero beneath backlit stained-glass canopies and a starry indigo sky: on the left, a burnished-brass and mahogany sleeper train rests flush at a zero-gap stone platform, while on the right a midnight-teal and cream 00 low-floor transit coach kneels with its right-side ramp deployed onto the sidewalk outside the warm golden doorway marked TO MAIN LOBBY.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_outer_arrivals_platforms.jpg)
 
-"Alexander James Miller," they'd said, their voice the gentle rustle of old pages. "Welcome. We've been expecting you." They'd made a few notes. "Alright, my boy. For you, we're setting the clock to a very good year. You'll be twenty-five for the duration. Strong legs, clear voice, no more chair. And your home will be waiting for you in the Orchard District. It's an exact duplicate of that first apartment you three loved so much in Lynnwood."
+Three days earlier, every trace of earthly heaviness and pain had vanished the instant the doors of the midnight-teal low-floor coach had closed behind his wheelchair, carrying him peacefully into Grand Concourse Zero. Still seventy-one and silver-haired from his final winter on Lake Memphremagog, he had rolled effortlessly down the curbside ramp, passed beneath the stained-glass fanlight marked Bus Bays, and checked in at the circular mahogany pavilion in the center of the lobby. Towering seven feet tall behind the counter in a rumpled midnight-teal wool waistcoat draped with brass pocket-watch chains, the lanky, long-limbed Timekeeper had greeted him with a kind, ivory-skeletal smile—already knowing every quiet wish of Alex's heart without asking for a single form or explanation—and opened a grand, brass-hinged cosmic ledger.
 
-Alex had found the small, perfect house, but the vibrant, chaotic joy of The Great Beyond was a meaningless blur to him. He didn't want a new home; he wanted his team.
+"Alexander James Miller," they'd said, their voice the gentle rustle of autumn leaves and turning vellum pages. "Welcome. We've been expecting you." Their gold-inked bony fingers had made a few graceful notes as a warm amber shimmer rose from the pages and dialed the brass chronometer beside the book. "Alright, my boy. For you, we're setting the clock to a very good year. You'll be twenty-five for the duration. Strong legs, clear voice, no more chair. And your home will be waiting for you in the Orchard District. It's an exact duplicate of that first apartment you three loved so much in Lynnwood."
+
+Alex had ridden the Orchard streetcar out to find the small, perfect cedar-and-brick apartment waiting among the blossom trees, yet all the vibrant warmth of The Great Beyond was a meaningless blur without the two women who made a house a home. He didn't want a new sanctuary by himself; he wanted his team.
 
 *[On other Story Paths:]*
 
-For three long, eternal days, he was inconsolable. The terror of his new loneliness was a sharp, familiar pain, a perfect, agonizing echo of that day at the airport in 2003. His only focus became the Arrivals archways leading in from the platforms and the patient Timekeeper at the main lobby desk. "Is she here yet? Is it time?" he would ask, a dozen times a day.
+For three long, eternal days, he was inconsolable. The terror of his new loneliness was a sharp, familiar pain, a perfect, agonizing echo of that day at the airport in 2003. His only focus became the stained-glass Arrivals archways leading in from the outer platforms and the patient Timekeeper at the Main Lobby desk. "Is she here yet? Is it time?" he would ask, a dozen times a day.
 
 * * *
 
 *[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio:]*
 
-For three long, eternal days, he was inconsolable. The terror of his sudden loneliness was a sharp, unfamiliar ache—the very first days in nearly sixty years that he and Chloé had ever spent apart. His only focus became the Arrivals archways leading in from the platforms and the patient Timekeeper at the main lobby desk. "Is she here yet? Is it time?" he would ask, a dozen times a day.
+For three long, eternal days, he was inconsolable. The terror of his sudden loneliness was a sharp, unfamiliar ache—the very first days in nearly sixty years that he and Chloé had ever spent apart. His only focus became the stained-glass Arrivals archways leading in from the outer platforms and the patient Timekeeper at the Main Lobby desk. "Is she here yet? Is it time?" he would ask, a dozen times a day.
 
 
-And every single time, The Timekeeper, who knew with perfect certainty the exact minute Chloé was scheduled to arrive, would peer at their list. "Not yet, my boy," they would say. "Not yet. Be patient."
+And every single time, The Timekeeper, who knew with perfect certainty the exact minute Chloé's train was scheduled to glide onto the platform, would peer fondly at their ledger. "Not yet, my boy," they would say. "Not yet. Be patient."
 
-On the third day, after another tearful, desperate inquiry, the Timekeeper's skeletal face broke into a wide, kind grin. "Ah," they said, tapping their list with a long, bony finger. "Right on schedule. Look lively, son. Your party is about to begin."
+On the third day, after another tearful, desperate inquiry beside the brass banker's lamp, the Timekeeper's skeletal face broke into a wide, kind grin. "Ah," they said, tapping the vellum page with a long, bony finger. "Right on schedule. Look lively, son. Your party is about to begin."
 
-And then, he saw her.
+And then, beneath the tall brass archway marked Rail Platforms, he saw her.
 
-She was walking in from the Arrivals platform into the main lobby, her face full of a soft, patient wonder. And in her hands, held carefully, was an old, well-loved, red and white knit hat. He saw the moment she recognized him, her eyes widening with a joy so pure it was like the sun breaking through the clouds. It was Chloé. His Chloé. He took a step forward, a cry of pure relief on his lips.
+She was walking in from the level-boarding train platform into the Main Lobby, her wavy silver hair catching the warm stained-glass light, her face full of a soft, pain-free wonder. And in her hands, held carefully, was an old, well-loved, red and white knit hat. He saw the moment she recognized him standing whole beside the counter, her eyes widening with a joy so pure it was like the sun breaking through the clouds. It was Chloé. His Chloé. He took a step forward, a cry of pure relief rising in his throat.
 
-But The Timekeeper held up a gentle, bony hand, stopping him. "Patience, my boy. She has to check in first. It's the rule for everyone."
+But The Timekeeper held up a gentle, vertical bony palm, stopping him in his tracks. "Patience, my boy. She has to check in first. It's the rule for everyone."
 
-Alex froze, his heart a frantic drum against his ribs. He had to wait. He watched, every second an agony, as Chloé was gently guided to the Timekeeper's desk. And then, just as she reached the desk, another figure stepped in from the platform into the main lobby, walking with a familiar, confident stride, a black knit hat clutched in her hand.
+Alex froze, his heart a frantic drum against his ribs. He had to wait. He watched, every second an agony, as Chloé was gently guided toward the mahogany Check-In Pavilion. And then, just as she reached the counter, a second figure stepped through the brass doors from the rail platform with a familiar, confident stride, a black and gold knit hat clutched in her hand.
 
 Megan.
 
-Alex let out a sound that was half-sob, half-laugh. They were both here. His entire world had arrived.
+Alex let out a sound that was half-sob, half-laugh. They were both here. His entire world had arrived on the same train.
 
-He watched as Chloé was processed, The Timekeeper smiling and making notes in their grand ledger, setting her age to twenty-five. Then Megan stepped up, and the Timekeeper did the same for her, setting her age to a perfect, "cool older sister" twenty-eight. The process took only a minute, but for Alex, it was the longest, most excruciating minute of his entire existence. They were right there, whole and real and perfect, and he couldn't touch them.
+He watched as Chloé stepped up to the desk, The Timekeeper smiling warmly and inscribing a flourishing note in their grand ledger, dialing her clock back to twenty-five as a warm golden-amber ribbon of light melted the decades from her silver curls back into vibrant coppery red. Then Megan stepped up right beside her, and The Timekeeper did the same without a word needed, setting her clock to a perfect, cool-older-sister twenty-eight as dark chestnut waves returned across her shoulders. The entire check-in took scarcely a minute, yet for Alex it was the longest, most excruciating minute of his existence. They were right there, whole and radiant and pain-free, and he couldn't touch them yet.
 
-Finally, The Timekeeper made a final notation and nodded, gesturing for them both to go.
+Finally, The Timekeeper made one last notation, capped their gold fountain pen, and nodded warmly, gesturing for both women to go.
 
 They turned. They saw him. And they ran.
 
-He ran to them, and they met him in the middle, the three of them crashing together in a hug that was everything their earthly hugs had ever been, but a thousand times more. It was a hug of reunion, of eternity, of a love that had transcended every barrier.
+He ran to them—actually ran on steady, effortless legs—and they met him in the center of the brass compass rose, the three of them crashing together in a hug that was everything their earthly hugs had ever been, multiplied a thousandfold. Behind them at the pavilion, The Timekeeper clasped their bony hands together in quiet, beaming satisfaction. It was a hug of reunion, of eternity, of a love that had transcended every barrier.
 
-They held each other for a long, timeless moment, a perfect, three-person knot of joy and relief. When they finally pulled back, Chloé looked up at his face, her eyes shining, ready to finally hear his real voice.
+They held each other for a long, timeless moment, a perfect three-person knot of joy and relief. When they finally pulled back, Chloé looked up at his face, her hazel eyes shining with happy tears, ready at last to hear his real voice.
 
-He looked down at her, his eyes twinkling with the same mischievous, loving light she had known for sixty years. He took a breath, and the voice that came out was warm, and real, and perfect.
+He looked down at her, his eyes twinkling with the exact same mischievous, devoted light she had known since a sunny Virginia afternoon in 1999. He drew an easy breath, and the spoken voice that came out was warm, steady, and unmistakably his own.
 
-And the first words he ever spoke to her were:
+And the very first words he ever spoke aloud to her were:
 
 "See? I told you it was a beanie."
 
-Chloé stared at him, the sound of his voice, the perfect, playful stubbornness of his first words, washing over her in a wave of pure, overwhelming love. She let out a sound that was half-sob, half-laugh.
+Chloé stared at him, the rich, living sound of his voice—and the incorrigible, playful stubbornness of his opening sentence—washing over her in a wave of pure, overwhelming love. She let out a sound that was half-sob, half-laugh.
 
-"It is a TOQUE, you stubborn, uncivilized American man!" she cried, her own voice full of more joy than she had ever known.
+"It is a TOQUE, you stubborn, uncivilized American man!" she cried, her own voice ringing through the stained-glass cathedral with more joy than she had ever known.
+
+Just then, Megan, her eyes bright with happy, triumphant tears, held up her own black and gold knit hat. "Sorry, Chloé," she grinned, her voice a loving echo of a lifelong New England allegiance. "I'm with him on this one. It's a beanie."
 
 ***
 
@@ -17445,13 +17457,31 @@ Chloé stared at him, the sound of his voice, the perfect, playful stubbornness 
 
 **Date:** 2057-02-03 at 16:30 America/New_York
 
+![Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: twenty-five-year-old Alex Miller proudly wears Chloé's red-and-white striped knit hat on his head as he walks arm-in-arm along a smooth flagstone lane between laughing coppery-haired Chloé Mason and twenty-eight-year-old Megan Carter in her black-and-gold beanie past brick-and-cedar cottages with step-free wooden porch ramps, blossoming apple and cherry trees, a sapphire-and-gold lake, and a midnight-teal streetcar crossing a stone arch bridge.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg)
+
+![Handcrafted stop-motion miniature diorama on the sunlit-meets-starlight District Departures Promenade beyond Check-In: standing between the carved mahogany Hot Cocoa café kiosk and the level-boarding Orchard District interurban streetcar, twenty-five-year-old Alex, coppery-haired Chloé, and Megan in her black-and-gold beanie joyfully clink three steaming ceramic mugs of hot chocolate together.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_promenade_cocoa_and_streetcar.jpg)
+
+![Handcrafted stop-motion miniature diorama of The Starlight Amphitheater and Ironstone Green beneath a starry indigo-and-gold nebula sky: a five-piece synth-rock band featuring a guitarist in a manual wheelchair performs under an Art-Nouveau stained-glass acoustic shell surrounded by curved step-free ramps, companion terraces, Acoustic Jam Barns, and Late-Night Cocoa pavilions.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_starlight_amphitheater.jpg)
+
+![Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather around a wooden board game with cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden electronics workbench, and a glass turtle conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain stone viaduct.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_infinite_archive_excursion.jpg)
+
 #### The United States Edition
 
-He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chloé's hands and placed it on his own head. "Nope," he said. "Beanie."
+He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chloé's hands and placed it squarely on his own head. "Nope," he said. "Beanie."
 
-Megan, standing right beside them with a triumphant, loving grin and her own black knit hat held high, chimed in, her voice a perfect, unwavering echo of a lifelong allegiance. "He's right, you know. It's a beanie."
+Megan, standing right beside them with a triumphant, loving grin and her own black knit hat pulled snug over her dark waves, chimed in, her voice a perfect, unwavering echo of a lifelong allegiance. "He's right, you know. It's a beanie."
 
-Alex then pulled them both into a massive, final hug. "And we have all of eternity to argue about it." And Chloé knew, with the absolute, joyous certainty of a woman who was happily and forever outvoted, that they would.
+Laughing too hard to protest—at least for the next thirty seconds—Chloé linked her arm tightly through Alex's left elbow while Megan claimed his right. With a warm parting wave to The Timekeeper behind the mahogany pavilion, the three of them stepped through the rear stained-glass doors onto the sunlit-meets-starlight expanse of the District Departures Promenade.
+
+Fresh orchard breezes mingled with the rich aroma of melted chocolate drifting from a carved mahogany kiosk beside the tracks. Stepping up to the counter just because he could, Alex ordered three steaming ceramic mugs of stovetop hot chocolate out loud—savoring the effortless cadence of every syllable while Chloé watched his face as if hearing music for the first time. A small brass plaque above the counter reminded every traveler that fares and cocoa alike had already been paid in full.
+
+Clinking their warm mugs together beside the central brass signpost, they gazed out across a horizon built for unhurried forever. Down one gleaming set of flush terrazzo rails lay the Harbor Quarter, where accessible ferries glided across mirror-calm water toward lantern-lit boardwalks and star-moss hills. Down another waited the Ironstone Green and the Starlight Amphitheater, where analog synthesizers and guitars echoed beneath an acoustic stained-glass shell tuned so tenderly that live music never once overwhelmed sensitive ears, flanked by late-night cocoa pavilions and open rehearsal barns without a single curfew. Beyond the ridge rose the soaring glass loggia of the Infinite Archive and Maker Observatory—a boundless sanctuary of tabletop game parlors, electronics and woodworking benches where no bolt ever seized, rescued-wildlife conservatories, brass telescopes, and midnight-teal glass-dome excursion trains looping across mountain river viaducts purely for the joy of riding transit together.
+
+When the open-air Orchard District streetcar glided silently up to the level boarding island with a cheerful two-chime bell, the three musketeers stepped aboard side by side. Ten unhurried minutes later, they hopped off onto a smooth flagstone lane winding through hills of pink and cream apple blossoms overlooking a tranquil sapphire-and-gold lake. Right behind a picket gate, bathed in eternal golden-hour light, stood an exact cedar-and-brick twin of that beloved first ground-floor apartment in Lynnwood—complete with a wide timber porch ramp, warm amber windows, and three wooden rocking chairs waiting in a row.
+
+Stopping at the foot of their porch with the red and white knit hat still perched victoriously on his head, Alex opened both arms and pulled Chloé and Megan into one massive, unbreakable hug.
+
+"And we have all of eternity to argue about it." And Chloé knew, with the absolute, joyous certainty of a woman who was happily and forever outvoted, that they would.
 
 ***
 
@@ -17471,13 +17501,29 @@ Alex then pulled them both into a massive, final hug. "And we have all of eterni
 
 **Date:** 2057-02-03 at 16:30 America/Toronto
 
+![Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: coppery-haired Chloé Mason grins triumphantly with her red-and-white striped pom-pom toque reclaimed atop her curls as she walks arm-in-arm along a smooth flagstone lane with bareheaded twenty-five-year-old Alex Miller laughing in the middle and twenty-eight-year-old Megan Carter in her black-and-gold beanie on the right, passing brick-and-cedar cottages with step-free porch ramps, blossoming orchard trees, a sapphire-and-gold lake, and a midnight-teal streetcar on a stone arch bridge.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg)
+
+![Handcrafted stop-motion miniature diorama on the sunlit-meets-starlight District Departures Promenade beyond Check-In: standing between the carved mahogany Hot Cocoa café kiosk and the level-boarding Orchard District interurban streetcar, twenty-five-year-old Alex, coppery-haired Chloé, and Megan in her black-and-gold beanie joyfully clink three steaming ceramic mugs of hot chocolate together.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_promenade_cocoa_and_streetcar.jpg)
+
+![Handcrafted stop-motion miniature diorama of The Starlight Amphitheater and Ironstone Green beneath a starry indigo-and-gold nebula sky: a five-piece synth-rock band featuring a guitarist in a manual wheelchair performs under an Art-Nouveau stained-glass acoustic shell surrounded by curved step-free ramps, companion terraces, Acoustic Jam Barns, and Late-Night Cocoa pavilions.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_starlight_amphitheater.jpg)
+
+![Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather around a wooden board game with cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden electronics workbench, and a glass turtle conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain stone viaduct.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_infinite_archive_excursion.jpg)
+
 #### The Canadian Edition
 
-He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chloé's hands and placed it on his own head. "Nope," he said. "Beanie."
+He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chloé's hands and placed it squarely on his own head. "Nope," he said. "Beanie."
 
-Megan, standing right beside them with a triumphant, loving grin and her own black knit hat held high, chimed in, her voice a perfect, unwavering echo of a lifelong allegiance. "He's right, you know. It's a beanie."
+Megan, standing right beside them with a triumphant, loving grin and her own black knit hat pulled snug over her dark waves, chimed in, her voice a perfect, unwavering echo of a lifelong allegiance. "He's right, you know. It's a beanie."
 
-Alex then pulled them both into a massive, final hug. "And we have all of eternity to argue about it." And Chloé knew, with the absolute, joyous certainty of a woman who was happily and forever outvoted, that they would.
+With a joyful gasp of mock outrage, Chloé reached up on tiptoe, plucked the red and white knit hat right back off her husband's brown hair, and settled it proudly atop her own coppery curls before linking her arm tightly through his left elbow while Megan claimed his right. With a warm parting wave to The Timekeeper behind the mahogany pavilion, the three of them stepped through the rear stained-glass doors onto the sunlit-meets-starlight expanse of the District Departures Promenade.
+
+Fresh orchard breezes mingled with the rich aroma of melted chocolate drifting from a carved mahogany kiosk beside the tracks. Stepping up to the counter just because he could, Alex ordered three steaming ceramic mugs of stovetop hot chocolate out loud—first in warm American English and then, with a sideways wink at his wife, a polite thank-you in effortless Québécois French—while Chloé watched his face as if hearing music for the first time. A small brass plaque above the counter reminded every traveler that fares and cocoa alike had already been paid in full.
+
+Clinking their warm mugs together beside the central brass signpost, they gazed out across a horizon built for unhurried forever. Down one gleaming set of flush terrazzo rails lay the Harbor Quarter, where accessible ferries glided across mirror-calm water toward lantern-lit boardwalks and star-moss hills. Down another waited the Ironstone Green and the Starlight Amphitheater, where analog synthesizers and guitars echoed beneath an acoustic stained-glass shell tuned so tenderly that live music never once overwhelmed sensitive ears, flanked by late-night cocoa pavilions and open rehearsal barns without a single curfew. Beyond the ridge rose the soaring glass loggia of the Infinite Archive and Maker Observatory—a boundless sanctuary of tabletop game parlors, electronics and woodworking benches where no bolt ever seized, rescued-wildlife conservatories, brass telescopes, and midnight-teal glass-dome excursion trains looping across mountain river viaducts purely for the joy of riding transit together.
+
+When the open-air Orchard District streetcar glided silently up to the level boarding island with a cheerful two-chime bell, the three musketeers stepped aboard side by side. Ten unhurried minutes later, they hopped off onto a smooth flagstone lane winding through hills of pink and cream apple blossoms overlooking a tranquil sapphire-and-gold lake that shimmered like Puget Sound and Lake Memphremagog rolled into one. Right behind a picket gate, bathed in eternal golden-hour light, stood an exact cedar-and-brick twin of that beloved first ground-floor apartment in Lynnwood—complete with a wide timber porch ramp, warm amber windows, and three wooden rocking chairs waiting in a row.
+
+Stopping at the foot of their porch, Alex laughed and opened both arms, pulling Chloé and Megan into one massive, final hug. "And we have all of eternity to argue about it." And Chloé knew, with the absolute, joyous certainty of a woman who was happily and forever outvoted, that they would.
 
 But for the record, here in Canada, it was, and always will be, a toque.
 
