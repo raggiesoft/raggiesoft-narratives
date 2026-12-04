@@ -8125,6 +8125,8 @@ Where a twelve-inch-high cotton wall had blocked every sightline and every movem
 
 **Date:** 1996-01-06 at 17:00 America/New_York
 
+![Inside the warm wood-paneled Delaney Street living room Base Camp during the Blizzard of '96, with the three-pillow barrier gone and an oak fire glowing in the brick fireplace while snow swirls outside the window, ten-year-old Michael in navy plaid flannel pajamas and eight-year-old Rachel in burgundy flannel pajamas hug each other tightly in the center of the pull-out sofa bed beneath one shared royal-blue fleece throw and floral patchwork quilt while black Labs Baby and one-eyed Archie rest on either side of the mattress and the navy recliner sits cleanly between the right nightstand and the unobstructed under-stairs computer desk]({{CDN}}/raggiesoft-books/images/scenes/rachel/b003/blizzard_first_embrace_since_august_1996.jpg)
+
 #### 5:00 PM — Across the Empty Gap
 
 Understanding the moment didn't belong to spectators, Dad quietly picked up his coffee mug and steered Mom and Grandma Loretta into the dining room to check on the pot of chicken noodle soup simmering on the stove, while Jessica clicked off the bright overhead ceiling fixture—leaving the living room lit softly by the shaded end-table lamps, the warm amber flicker of the oak fire, and the blue-white glow of snow swirling outside the front curtains.
@@ -8172,6 +8174,8 @@ From the archway, fifteen-year-old Jessica tiptoed silently across the carpet wi
 ### Thirteen Steps & Keeping Base Camp
 
 **Date:** 1996-01-26 at 17:30 America/New_York
+
+![Inside the wood-paneled Delaney Street living room in late January 1996, with the navy recliner sitting cleanly between the right nightstand and the unobstructed under-stairs computer desk, ten-year-old Michael and eight-year-old Rachel stand side by side holding hands near the bottom of the blue-carpeted staircase beside black Labs Baby and one-eyed Archie while their father carries Michael's starry lamp and wooden supply caddy downstairs beside their smiling mother to keep the pull-out sofa Base Camp open]({{CDN}}/raggiesoft-books/images/scenes/rachel/b003/keeping_base_camp_stairs_1996.jpg)
 
 #### 5:30 PM — Looking Up the Stairwell
 
