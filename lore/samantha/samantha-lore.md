@@ -48,7 +48,7 @@ This household operates as a highly coordinated, trauma-informed matriarchy desi
 
 - **Household Role:** She shares a queen bed with Toby to provide the constant, deep-pressure regulation he requires to sleep. She handles all of his most vulnerable Activities of Daily Living (ADLs) and serves as his dedicated transport to and from school in her used sedan.
 
-- **Band Role:** The tactically brilliant Pit Captain at Northwood High. She enforces strict physical boundaries, spatial geometry, and complex accommodations for the neurodivergent members of the front ensemble. Like the twins, she has no interest in high school boyfriends or standard-hardware teenage drama.
+- **Band Role & Cross-Book Canon (`/books/rachel`):** The tactically brilliant Pit Captain at Northwood High—the exact same senior pit section leader Samantha seen leading Michael Ragsdale, Rachel Ragsdale, and Ashley Raybourn in `/books/rachel/e008/c001/p001.md`–`p003.md`. She enforces strict physical boundaries, spatial geometry, and complex accommodations for the neurodivergent members of the front ensemble. Like the twins, she has no interest in high school boyfriends or standard-hardware teenage drama. (Character reference sheets for Abbey, Samantha, Toby, and Sarah live in `~/Developer/ai-staging/raw-images/characters/samantha/`.)
 
 ## Tobias "Toby" Mercer (Brother, Age 15, Freshman)
 

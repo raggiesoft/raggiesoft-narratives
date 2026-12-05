@@ -8,11 +8,13 @@ title: "Samantha"
 
 ### The Father and the Uncle
 
+**Date:** 1997-07-13 at 14:40 America/New_York
+
 #### 2:40 PM — The Backseat
 
 The suffocating heat of the car was absolute.
 
-I was shoved into the far corner of the backseat, my body rigid, my muscles locked in a constant, vibrating state of terror. In the front seats, Richard and Thomasâ€”my father and my uncleâ€”spoke in low, agitated voices. They hadn't planned on Samantha being here. They only wanted me. But when they had grabbed me off the sidewalk in front of our house, Samantha hadn't screamed or run for help. She had lunged into the open door of the sedan right behind me, refusing to let them take me alone.
+I was shoved into the far corner of the backseat, my body rigid, my muscles locked in a constant, vibrating state of terror. In the front seats, Richard and Thomas—my father and my uncle—spoke in low, agitated voices. They hadn't planned on Samantha being here. They only wanted me. But when they had grabbed me off the sidewalk in front of our house, Samantha hadn't screamed or run for help. She had lunged into the open door of the sedan right behind me, refusing to let them take me alone.
 
 Now, we were hours away from Virginia Beach, swallowed by the jagged, rising elevation of the Appalachian Mountains.
 
@@ -72,9 +74,9 @@ She waited. The line clicked. She was praying that Grandmother Eleanor was sitti
 
 Suddenly, the heavy footsteps in the hallway stopped.
 
-Richardâ€™s voice boomed from the other side of the wall. "Who are you talking to?"
+Richard's voice boomed from the other side of the wall. "Who are you talking to?"
 
-Samanthaâ€™s eyes went wide. She slammed the receiver onto the cradle, but it was too late.
+Samantha's eyes went wide. She slammed the receiver onto the cradle, but it was too late.
 
 The brass doorknob rattled violently. A key scraped into the deadbolt.
 
@@ -84,7 +86,7 @@ Richard and Thomas stood in the doorway. There was no humanity left in their eye
 
 I squeezed my eyes shut, burying my face in my sister's shirt as the men stepped into the room.
 
-\[FADE TO BLACK\]
+[Note to the AI: Fade to black here as Richard and Thomas step into the room; the assault occurs entirely off-camera between 8:15 PM and 9:45 PM.]
 
 ***
 
@@ -128,7 +130,7 @@ Then, the laughter in the other room stopped.
 
 The heavy, uneven footsteps thumped against the floorboards, growing louder as they approached the hall.
 
-My breathing completely stopped. Samanthaâ€™s grip on me tightened to the point of pain. She tried to pull me further back into the shadows, pressing us flush against the cold cinderblock wall.
+My breathing completely stopped. Samantha's grip on me tightened to the point of pain. She tried to pull me further back into the shadows, pressing us flush against the cold cinderblock wall.
 
 The yellow light under the door was suddenly eclipsed by two heavy shadows.
 
@@ -138,11 +140,11 @@ The door swung wide, letting the harsh, blinding light of the hallway spill over
 
 They didn't look at Samantha.
 
-Richardâ€™s gaze drifted slowly down, locking directly onto me. The sadistic, drunken anticipation in his eyes was the most terrifying thing I had ever seen.
+Richard's gaze drifted slowly down, locking directly onto me. The sadistic, drunken anticipation in his eyes was the most terrifying thing I had ever seen.
 
 I closed my eyes, burying my face into my sister's shirt, as they stepped over the threshold.
 
-\[FADE TO BLACK\]
+[Note to the AI: Scene transition across the threshold into 11:15 PM, where Abbey and Sarah breach the cabin front door before the men can take another step.]
 
 ***
 
@@ -172,7 +174,7 @@ Abbey and Sarah stood in the ruined doorway. They were completely soaked, the po
 
 There was no stoic calm. The look on their faces was absolute, unadulterated rage.
 
-"WHERE ARE THEY?!" Sarahâ€™s scream tore through the cabin, louder and more terrifying than the thunder outside.
+"WHERE ARE THEY?!" Sarah's scream tore through the cabin, louder and more terrifying than the thunder outside.
 
 The drunken bravado instantly vanished. I watched from the floor as Richard and Thomas froze, absolute terror washing over them. They were staring up at two apex predators, and they suddenly realized they were trapped.
 
@@ -180,9 +182,9 @@ It took Abbey less than a second to spot them. She moved with terrifying speed, 
 
 Richard and Thomas Mercer were men of average height, hovering somewhere around five-foot-nine, comfortably coasting through their forties. But as the shadows of the narrow basement hallway plunged them into darkness, their average height felt painfully, terrifyingly inadequate.
 
-Abbey and Sarah stepped aggressively into the menâ€™s space. At six-foot-four, the twins completely eclipsed the overhead light. It wasn't just their height; it was the impossible, suffocating density of their frames. They had spent years forging bodies of pure, unadulterated muscle, strictly refusing chemical enhancers, resulting in a terrifying, natural armor.
+Abbey and Sarah stepped aggressively into the men's space. At six-foot-four, the twins completely eclipsed the overhead light. It wasn't just their height; it was the impossible, suffocating density of their frames. They had spent years forging bodies of pure, unadulterated muscle, strictly refusing chemical enhancers, resulting in a terrifying, natural armor.
 
-Their shoulders were immensely broad, tapering down into thick, heavily muscled torsos. Even completely soaked from the storm, their signature plain navy t-shirts and heavy denim jeansâ€”garments that had to be specifically custom-tailored just for themâ€”strained to contain them. If they had bought standard clothes off the rack, the sheer circumference of their arms and the flaring width of their backs would have shredded the seams the moment they crossed their arms. Even with the custom reinforced stitching, the heavy, wet fabric pulled taut against their massive, unyielding frames as they shoved my father and my uncle down the hall.
+Their shoulders were immensely broad, tapering down into thick, heavily muscled torsos. Even completely soaked from the storm, their signature plain navy t-shirts and heavy denim jeans—garments that had to be specifically custom-tailored just for them—strained to contain them. If they had bought standard clothes off the rack, the sheer circumference of their arms and the flaring width of their backs would have shredded the seams the moment they crossed their arms. Even with the custom reinforced stitching, the heavy, wet fabric pulled taut against their massive, unyielding frames as they shoved my father and my uncle down the hall.
 
 "What... what the hell is this about?" Richard stammered, his voice betraying a pathetic tremor as they were shoved into a raw, cinderblock storage room.
 
@@ -200,7 +202,7 @@ Sarah stepped in last. The heavy wooden door shut behind her with a sickening th
 
 Without breaking eye contact with Thomas, Abbey reached behind her back. Her massive hand clamped around the brass doorknob. There was a sharp, brutal crunch of rending metal and splintering wood as Abbey crushed the locking mechanism in her grip and ripped it clean out of the door frame. She casually tossed the mangled chunk of brass onto the concrete floor. The only way out was permanently sealed.
 
-"Look, look, just hold on," Richard begged, his hands raised defensively, his knees buckling until he and Thomas practically collapsed into the two metal folding chairs in the center of the room. "We can explain. Let us explainâ€”"
+"Look, look, just hold on," Richard begged, his hands raised defensively, his knees buckling until he and Thomas practically collapsed into the two metal folding chairs in the center of the room. "We can explain. Let us explain—"
 
 "There is nothing to explain," Sarah cut him off, her voice a dead, flat line.
 
@@ -230,11 +232,13 @@ Sarah stepped out from behind her sister. She leaned down, closing the distance 
 
 Richard and Thomas looked up into the dead, unblinking eyes of my cousins. They were trapped in a cage with two apex predators, and as the realization finally crushed whatever was left of their spirits, they knew exactly what was coming next.
 
-\[FADE TO BLACK\]
+[Note to the AI: Fade to black here in the cellar; Chapter 2 opens outside the sealed cellar door at 12:05 AM.]
 
 ## Chapter 2: The Extraction (Monday, July 14, 1997)
 
 ### Part 1: The Night Flight Across Virginia
+
+**Date:** 1997-07-14 at 00:05 America/New_York
 
 #### 12:05 AM — Sealing the Cellar
 
@@ -242,7 +246,7 @@ The heavy wooden door to the cellar shut with a sickening thud, permanently seal
 
 I couldn't stop crying. The tears were blinding, burning my eyes and soaking my face. My nervous system was completely shattered, leaving me utterly incapable of vocalizing a single sound. Every breath I took was a ragged, wet gasp that hitched painfully in my chest.
 
-"I've got him," Abbeyâ€™s voice was surprisingly gentle, a stark, jarring contrast to the terrifying malice she had just unleashed a minute prior.
+"I've got him," Abbey's voice was surprisingly gentle, a stark, jarring contrast to the terrifying malice she had just unleashed a minute prior.
 
 She bent down over my custom chair. With an effortless, fluid motion, she slid one massive arm under my knees and the other behind my back, lifting my rigid, thrashing body into the air as if I weighed absolutely nothing. I buried my face into the heavy, wet denim of her jacket.
 
@@ -254,11 +258,11 @@ A sudden, deafening crack of thunder shook the ground.
 
 My entire body violently flinched, my limbs locking up as fresh terror spiked through my veins. I hated thunderstorms. The sudden, concussive noise always felt like a physical blow. But as I squeezed my eyes shut against the brilliant flash of lightning, Abbey just tightened her grip, her massive arms providing an impenetrable, stabilizing barrier. I was terrified of the sky, but I implicitly trusted the titan holding me. Nothing was going to hurt me while I was in her arms.
 
-The twinsâ€™ heavy sedan was idling in the mud just a few yards away, the headlights cutting through the sheets of rain. Abbey pulled the rear passenger door open and carefully maneuvered me inside, setting me down gently in the dead center of the backseat.
+The twins' heavy sedan was idling in the mud just a few yards away, the headlights cutting through the sheets of rain. Abbey pulled the rear passenger door open and carefully maneuvered me inside, setting me down gently in the dead center of the backseat.
 
 The interior of the car was a sanctuary. The heater was blasting, fighting back the damp chill of the mountains.
 
-Samantha slid into the seat behind the passenger side, immediately throwing her arms around me before the door even closed. She pulled me tightly against her side, interlocking her fingers across my chest. As Abbey reached in to secure my lap and shoulder beltsâ€”and then Samantha'sâ€”my sister squeezed me with every ounce of strength she had, applying the deep, unyielding pressure my short-circuiting brain desperately needed. The seatbelts restricted her movement, but she adjusted her grip, anchoring her chin on top of my head and refusing to let go.
+Samantha slid into the seat behind the passenger side, immediately throwing her arms around me before the door even closed. She pulled me tightly against her side, interlocking her fingers across my chest. As Abbey reached in to secure my lap and shoulder belts—and then Samantha's—my sister squeezed me with every ounce of strength she had, applying the deep, unyielding pressure my short-circuiting brain desperately needed. The seatbelts restricted her movement, but she adjusted her grip, anchoring her chin on top of my head and refusing to let go.
 
 The trunk slammed shut as Sarah stowed my chair. A second later, she slid into the driver's seat, pulling the door shut against the storm, while Abbey folded her massive frame into the passenger seat.
 
@@ -286,7 +290,7 @@ We merged onto US-58 East. We had just crossed the border back into Virginia. We
 
 The drive through the Appalachian darkness was a blur of rain, winding pavement, and suffocating exhaustion.
 
-From my spot anchored against Samanthaâ€™s side, I felt the sharp, winding curves as US-25E carried us out of the Cumberland Gap. For a brief, disorienting handful of minutes, the highway clipped the edge of Tennessee before Sarah decisively merged us onto US-58 East. We were officially back in Virginia, but the coastal safety of home was still hundreds of miles away.
+From my spot anchored against Samantha's side, I felt the sharp, winding curves as US-25E carried us out of the Cumberland Gap. For a brief, disorienting handful of minutes, the highway clipped the edge of Tennessee before Sarah decisively merged us onto US-58 East. We were officially back in Virginia, but the coastal safety of home was still hundreds of miles away.
 
 We were pushing toward Bristol to catch Interstate 81, but my body couldn't wait that long.
 
@@ -306,7 +310,7 @@ Abbey took the front, pushing my chair, while Sarah and Samantha flanked the rea
 
 He took one look at the vanguard leading my wheelchair and immediately shut his mouth.
 
-Abbey and Sarah were already terrifyingly massive in their custom denim and navy shirts, but completely soaked from the storm, their unyielding muscle mass and sheer, towering six-foot-four density made them look like absolute titans. The absolute lack of amusement on Sarahâ€™s face clearly telegraphed that any interference would be the worst mistake of his life. The clerk wisely looked back down at his register.
+Abbey and Sarah were already terrifyingly massive in their custom denim and navy shirts, but completely soaked from the storm, their unyielding muscle mass and sheer, towering six-foot-four density made them look like absolute titans. The absolute lack of amusement on Sarah's face clearly telegraphed that any interference would be the worst mistake of his life. The clerk wisely looked back down at his register.
 
 Sarah pointed to the back of the store. A single, battered wooden door marked *Restroom*.
 
@@ -322,7 +326,7 @@ Once everyone had gone, Sarah unlocked the door. The phalanx reformed instantly.
 
 Abbey pushed my chair out to the car, her broad shoulders shielding me from the cool night air. She settled me back into the middle seat, letting Samantha immediately resume her deep-pressure hold around my chest, before turning around to pump the gas.
 
-Inside, Sarah gathered a massive armful of provisionsâ€”bottled water, a heavy cup of crushed ice specifically for me, and several bags of high-calorie snacks. She walked up to the register and dropped the items heavily onto the counter. She paid in cash, staring a hole directly through the clerk, ensuring our presence was perfectly legal, paid for, and unquestionable.
+Inside, Sarah gathered a massive armful of provisions—bottled water, a heavy cup of crushed ice specifically for me, and several bags of high-calorie snacks. She walked up to the register and dropped the items heavily onto the counter. She paid in cash, staring a hole directly through the clerk, ensuring our presence was perfectly legal, paid for, and unquestionable.
 
 A few minutes later, Sarah slid back into the driver's seat, handing the cup of ice water over her shoulder to Samantha.
 
@@ -372,9 +376,9 @@ For the first time since the nightmare began, I let my head slump heavily agains
 
 #### 5:15 AM — Interstate 81
 
-The relentless, metronomic hum of Interstate 81 became a hypnotic drone. Trapped in the center of the backseat, shielded by my sisterâ€™s unyielding grip and the towering silhouettes of my cousins, I watched the reflective green highway signs slip past in the dark.
+The relentless, metronomic hum of Interstate 81 became a hypnotic drone. Trapped in the center of the backseat, shielded by my sister's unyielding grip and the towering silhouettes of my cousins, I watched the reflective green highway signs slip past in the dark.
 
-As we approached Exit 118 for Christiansburg and Blacksburg, a massive, illuminated billboard cut through the pre-dawn gloom. It was an advertisement for *Hard Reset*, the newest album from the internationally famous rock band, The Stardust Engine. The artwork depicted the silhouettes of the five band members standing on the bridge of a futuristic spacecraft, looking out through a massive window into a vibrant, swirling cosmos.
+As we approached Exit 118 for Christiansburg and Blacksburg, a massive, illuminated billboard cut through the pre-dawn gloom. It was an advertisement for *Hard Reset*, the upcoming album from the internationally famous rock band, The Stardust Engine. The artwork depicted the silhouettes of the five band members standing on the bridge of a futuristic spacecraft, looking out through a massive window into a vibrant, swirling cosmos.
 
 Dead center in the artwork, framed against the starlight, was the unmistakable silhouette of the lead singer's wheelchair. Even in my state of exhausted, short-circuiting panic, the image registered in my brain. Seeing a wheelchair front and center on a massive, triumphant billboard high above the Virginia highway offered a fleeting, quiet anchor to reality as we sped through the dark.
 
@@ -436,7 +440,7 @@ From the passenger seat, Abbey let out a slow, deep breath and rubbed the bridge
 
 "I want the perimeter secured, Abbey."
 
-"It will be," Abbey countered, her tone heavy with fatigue but leaving no room for argument. "But weâ€™ve been awake for over twenty-four hours and we just drove across two state lines. If we try to run power tools and handle heavy machinery right now, our hands are going to shake. Weâ€™ll make a mistake. We strip the queen mattresses, pull them into the living room, and build a floor camp for a few days until our nervous systems reset."
+"It will be," Abbey countered, her tone heavy with fatigue but leaving no room for argument. "But we've been awake for over twenty-four hours and we just drove across two state lines. If we try to run power tools and handle heavy machinery right now, our hands are going to shake. We'll make a mistake. We strip the queen mattresses, pull them into the living room, and build a floor camp for a few days until our nervous systems reset."
 
 Sarah chewed on the inside of her cheek, her eyes fixed on the bumper of the car in front of us. She hated conceding, especially when it came to our security, but she knew her sister was right.
 
@@ -444,11 +448,13 @@ Sarah chewed on the inside of her cheek, her eyes fixed on the bumper of the car
 
 Sarah finally nodded, the tension in her massive shoulders dropping an inch. "Yeah. You're right. Straight to the house."
 
-Trapped in the center of the backseat, still securely wrapped in Samanthaâ€™s unyielding grip, I listened to them quietly debate lumber and power tools. It was the most beautiful, mundane argument I had ever heard. They weren't talking about violence or survival anymore; they were talking about carpentry and our grandmother.
+Trapped in the center of the backseat, still securely wrapped in Samantha's unyielding grip, I listened to them quietly debate lumber and power tools. It was the most beautiful, mundane argument I had ever heard. They weren't talking about violence or survival anymore; they were talking about carpentry and our grandmother.
 
 As the car crept forward and the concrete maw of the Hampton Roads Bridge-Tunnel swallowed us, plunging the car into the fluorescent-lit descent beneath the water, I closed my eyes. The exhaust fumes and the echoing roar of the tunnel didn't scare me. We were crossing the threshold. We were finally going home.
 
 ### Part 2: Safe Harbor in Virginia Beach
+
+**Date:** 1997-07-14 at 09:45 America/New_York
 
 #### 9:45 AM — Emerging from the Tunnel
 
@@ -542,7 +548,7 @@ The living room was completely silent. There was no hum from the television, no 
 
 From her rocking chair in the corner, Grandmother Eleanor quietly reached down into her canvas bag.
 
-She pulled out the soft blue yarn and the unfinished sleeve of the sweater. She didn't turn on a lamp, letting the muted, gray daylight filter through the standard living room curtains. I saw her glance briefly at the windows, her eyes narrowing slightly. I knew exactly what she was thinking. She was already planning the logisticsâ€”measuring the frames in her head for heavy, industrial blackout curtains to completely seal us off from the outside street. I knew she was also mentally cataloging what she had in the pantry to feed us when we woke up.
+She pulled out the soft blue yarn and the unfinished sleeve of the sweater. She didn't turn on a lamp, letting the muted, gray daylight filter through the standard living room curtains. I saw her glance briefly at the windows, her eyes narrowing slightly. I knew exactly what she was thinking. She was already planning the logistics—measuring the frames in her head for heavy, industrial blackout curtains to completely seal us off from the outside street. I knew she was also mentally cataloging what she had in the pantry to feed us when we woke up.
 
 But she didn't say a word. She looked at the four of us, collapsed and barricaded together on the floor, and made the conscious decision that nothing mattered more right now than unconsciousness. The curtains and the meals could wait until the sun started to set.
 
@@ -560,9 +566,9 @@ The nap was absolute and unyielding.
 
 When my eyes finally fluttered open, the gray morning light had vanished, replaced by the long, heavy shadows of early evening. We had slept for nearly eight hours straight. The house was still incredibly quiet, save for the low, rhythmic hum of the central air conditioning.
 
-I didn't move. I couldn't have even if I wanted to. Samanthaâ€™s arms were still locked fiercely around my chest, and the massive, immovable weights of Abbey and Sarah still boxed us in completely on the flanks. But the redlining terror in my chest was gone, replaced by a deep, hollow exhaustion.
+I didn't move. I couldn't have even if I wanted to. Samantha's arms were still locked fiercely around my chest, and the massive, immovable weights of Abbey and Sarah still boxed us in completely on the flanks. But the redlining terror in my chest was gone, replaced by a deep, hollow exhaustion.
 
-From the corner of the room, a single, low-wattage reading lamp clicked on, casting a warm pool of yellow light over Grandmother Eleanorâ€™s rocking chair.
+From the corner of the room, a single, low-wattage reading lamp clicked on, casting a warm pool of yellow light over Grandmother Eleanor's rocking chair.
 
 "You're awake," Eleanor said softly, setting her knitting needles aside.
 
@@ -580,11 +586,11 @@ Abbey and Sarah instantly pushed themselves up onto their elbows, the fatigue dr
 
 Eleanor reached over to the small end table beside her chair and tapped a legal pad.
 
-"I spent forty years practicing family law," she continued. "I know exactly how courts operate, and I know exactly how predators try to exploit custody loopholes. Now, I am retired, and my license is inactive, which means it would be highly unethicalâ€”and foolishâ€”for me to draft these documents myself. So, I have instructed my former partner, who I keep on retainer, to draw up an immediate petition to amend the guardianship order. I want to formally add you, Abbey, and you, Sarah, as legal co-guardians. We will share full legal custody, and we will operate *jointly and severally*."
+"I spent forty years practicing family law," she continued. "I know exactly how courts operate, and I know exactly how predators try to exploit custody loopholes. Now, I am retired, and my license is inactive, which means it would be highly unethical—and foolish—for me to draft these documents myself. So, I have instructed my former partner, who I keep on retainer, to draw up an immediate petition to amend the guardianship order. I want to formally add you, Abbey, and you, Sarah, as legal co-guardians. We will share full legal custody, and we will operate *jointly and severally*."
 
 Abbey sat up fully, crossing her thick legs on the mattress. "We accept. Without question. But what exactly does 'jointly and severally' mean?"
 
-Grandmother Eleanor offered a small, fierce smile. "It is a tactical advantage. It means that while the three of us share the legal custody, you do not need all of usâ€”or even two of usâ€”present to make a binding legal or medical decision for Toby or Samantha."
+Grandmother Eleanor offered a small, fierce smile. "It is a tactical advantage. It means that while the three of us share the legal custody, you do not need all of us—or even two of us—present to make a binding legal or medical decision for Toby or Samantha."
 
 Eleanor pointed a finger at Sarah. "If Toby needs an emergency prescription filled, and Abbey is staying here at the house to guard the physical perimeter, you can go to the pharmacy alone. Your signature alone holds the exact same legal weight as mine. As co-guardians acting jointly and severally, any one of us can act with the full, absolute authority of all three of us."
 
@@ -600,15 +606,15 @@ From my spot anchored against Samantha, a profound wave of relief washed over me
 
 #### 6:45 PM — Dinner in the Kitchen
 
-The transition from the living room to the kitchen was seamless. Abbey lifted me from the mattress camp with effortless ease, carrying my compact frame into the dining room while Samantha shadowed our every step.Â Â 
+The transition from the living room to the kitchen was seamless. Abbey lifted me from the mattress camp with effortless ease, carrying my compact frame into the dining room while Samantha shadowed our every step.
 
 The kitchen was warm and smelled incredible, a sharp contrast to the sterile, terrifying cold of the last twenty-four hours.
 
-Grandmother Eleanor was stationed at the oven. The severe, aristocratic authority she had displayed while discussing legal strategy had softened into pure, profound relief. She kept looking over her shoulder at Samantha and me, a quiet, watery smile touching her lips. She was making a traditional dinner for the three of us: a whole roasted chicken with rosemary, soft glazed carrots, and creamy mashed potatoes that I wouldn't have to struggle to chew.Â Â 
+Grandmother Eleanor was stationed at the oven. The severe, aristocratic authority she had displayed while discussing legal strategy had softened into pure, profound relief. She kept looking over her shoulder at Samantha and me, a quiet, watery smile touching her lips. She was making a traditional dinner for the three of us: a whole roasted chicken with rosemary, soft glazed carrots, and creamy mashed potatoes that I wouldn't have to struggle to chew.
 
 On the other side of the kitchen, taking up all four burners of the stove, Sarah was operating on a completely different scale.
 
-The twins took turns cooking for each other, and tonight was Sarah's shift. While they viewed food as the necessary fuel to maintain their towering 6'4" frames, they absolutely refused to eat bland meals. Sarah was manning two massive cast-iron skillets, her thick, dense arms effortlessly tossing several pounds of sliced steak and diced bell peppers. She was aggressively seasoning the massive mounds of meat with heavy shakes of garlic powder, cracked black pepper, and thick dark soy sauce.Â Â 
+The twins took turns cooking for each other, and tonight was Sarah's shift. While they viewed food as the necessary fuel to maintain their towering 6'4" frames, they absolutely refused to eat bland meals. Sarah was manning two massive cast-iron skillets, her thick, dense arms effortlessly tossing several pounds of sliced steak and diced bell peppers. She was aggressively seasoning the massive mounds of meat with heavy shakes of garlic powder, cracked black pepper, and thick dark soy sauce.
 
 The sheer volume of food was staggering, but the rich, spicy aroma filling the air proved Sarah wasn't just cooking for utility; she was making sure it tasted incredibly good.
 
@@ -616,15 +622,17 @@ When it was time to eat, the difference in our physical realities was laid bare 
 
 Sarah, however, retrieved two massive, oval-shaped serving platters. She dumped an entire skillet of the sizzling steak and peppers onto each one, burying the meat under a mountain of steaming white rice. She set one platter in front of Abbey, dropping a heavy metal fork next to it, and took the other for herself.
 
-There were no delicate glasses on the table, and in accordance with the matriarchy's zero-tolerance policy, absolutely no alcohol. Instead, a massive, heavy plastic pitcher of ice water sat directly between my cousins.Â Â 
+There were no delicate glasses on the table, and in accordance with the matriarchy's zero-tolerance policy, absolutely no alcohol. Instead, a massive, heavy plastic pitcher of ice water sat directly between my cousins.
 
-Samantha pulled her chair flush against mine. She kept her left arm anchored tightly around my chest to provide the deep-pressure regulation my misfiring nervous system required, using her free hand to carefully feed me a bite of the mashed potatoes.Â Â 
+Samantha pulled her chair flush against mine. She kept her left arm anchored tightly around my chest to provide the deep-pressure regulation my misfiring nervous system required, using her free hand to carefully feed me a bite of the mashed potatoes.
 
-Across the table, the twins ate. They consumed the massive piles of steak and rice with calculated efficiency, needing the immense calories to act as my physical armor. But as Abbey took her first massive bite, her stoic face relaxed, and she gave her sister a firm, appreciative nod. It was a staggering amount of food, but it was delicious.Â Â 
+Across the table, the twins ate. They consumed the massive piles of steak and rice with calculated efficiency, needing the immense calories to act as my physical armor. But as Abbey took her first massive bite, her stoic face relaxed, and she gave her sister a firm, appreciative nod. It was a staggering amount of food, but it was delicious.
 
 Surrounded by the smell of roasted chicken, the clinking of silverware, and the towering, tank-like presence of my cousins boxing in the table, I swallowed my food and finally let myself believe it. We were safe.
 
 ### Part 3: The Emergency Room
+
+**Date:** 1997-07-14 at 19:30 America/New_York
 
 #### 7:30 PM — The Quiet Lull
 
@@ -658,7 +666,7 @@ It was time to head back inside. Abbey pushed my custom manual wheelchair out of
 
 Abbey and Sarah found this completely unacceptable.
 
-Sarah immediately walked back toward the utility closet. She returned a moment later carrying a handful of thick, industrial elastic cords with heavy metal hooksâ€”the kind usually used to strap down heavy cargo in the back of a truck.
+Sarah immediately walked back toward the utility closet. She returned a moment later carrying a handful of thick, industrial elastic cords with heavy metal hooks—the kind usually used to strap down heavy cargo in the back of a truck.
 
 Working with absolute, synchronized precision, the twins moved to opposite sides of the beds. With effortless mechanical power, Abbey lifted the edge of the heavy mattresses with one hand, while Sarah stretched the thick elastic cords underneath, hooking them tightly to the fabric handles and the reinforced stitching. They ratcheted the beds together in three different places, completely sealing the gap. The two mattresses were now bound into one monolithic, immovable block. The structural integrity of the fortress was restored.
 
@@ -698,7 +706,7 @@ Samantha instantly tightened her arms around my chest, pressing her face against
 
 Grandmother Eleanor was out of her rocking chair in a fraction of a second. She knelt beside the mattress camp, her sharp aristocratic features pale. "Toby, Toby, look at me," she urged, but I couldn't. The pain was deafening.
 
-"Itâ€™s not just his CP," Samantha choked out, her voice trembling but fiercely loud in the quiet room. She looked over my head, locking eyes with our grandmother and our cousins. "It's... I have to tell you what they did to him."
+"It's not just his CP," Samantha choked out, her voice trembling but fiercely loud in the quiet room. She looked over my head, locking eyes with our grandmother and our cousins. "It's... I have to tell you what they did to him."
 
 The room went completely still as Samantha spoke. She didn't spare them the horrific truth of what she had witnessed in that house in Kentucky. She outlined the exact, brutal reality of why I was screaming.
 
@@ -722,7 +730,7 @@ Samantha walked right beside us, her hand gripping my shoulder. We weren't just 
 
 #### 8:45 PM — Rush to the Emergency Room
 
-The ride to the hospital was a blur of passing streetlights and blinding, white-hot agony. By the time Sarah threw the heavy sedan into park under the bright awning of the emergency room drop-off, I was sobbingâ€”harsh, ragged gasps that tore through my chest as my spastic muscles violently locked against the pain.
+The ride to the hospital was a blur of passing streetlights and blinding, white-hot agony. By the time Sarah threw the heavy sedan into park under the bright awning of the emergency room drop-off, I was sobbing—harsh, ragged gasps that tore through my chest as my spastic muscles violently locked against the pain.
 
 Sitting down was completely impossible, and my custom manual wheelchair was still folded up in the trunk of the car. Abbey didn't even wait for Sarah to pop the lid. She opened my door, slid her massive, dense arms beneath my upper back and lower thighs, and lifted my compact frame out into the humid night air. She carried me toward the sliding glass doors, using her towering strength to keep my lower half entirely suspended, ensuring absolutely zero pressure touched my body.
 
@@ -732,13 +740,13 @@ The automatic doors slid open. The ER waiting room was chaotic and loud, but as 
 
 The triage nurse behind the glass looked up. I watched the professional composure completely fall off her face. Her eyes went wide, locking instantly onto Abbey, and then to Sarah. I didn't understand how hospital protocols worked, but I saw the sudden, stark fear in the nurse's eyes. Her hand immediately hovered over her telephone. She was staring at my cousins like they were monsters. She looked like she wanted to call security to take me away from them.
 
-Abbey and Sarah saw it, too. They knew exactly what their tank-like mass and incredibly broad shoulders looked like to a stranger. I felt the tension instantly ripple through Abbeyâ€™s chest, but she didnâ€™t step forward or get angry. Instead, both twins froze. They deliberately hunched their broad shoulders, trying to make their massive frames look smaller, their faces etched with desperate, pleading concern.
+Abbey and Sarah saw it, too. They knew exactly what their tank-like mass and incredibly broad shoulders looked like to a stranger. I felt the tension instantly ripple through Abbey's chest, but she didn't step forward or get angry. Instead, both twins froze. They deliberately hunched their broad shoulders, trying to make their massive frames look smaller, their faces etched with desperate, pleading concern.
 
 The thought of anyone taking me away from them sent a fresh spike of sheer panic through my system.
 
 I didn't pull away. I sobbed harder, burying my face desperately into the thick collar of Abbey's dark navy t-shirt. I wrapped my right arm tightly around her thick, unyielding neck. My left arm, trembling and spastic, reached out blindly into the empty air.
 
-Sarah was immediately there. She stepped flush against Abbey's side, placing her own massive hand gently over my back. I grabbed a fistful of Sarah's heavy denim jacket, twisting the fabric into my rigid knuckles, anchoring myself to both of them simultaneously. I clung to them as if my life depended on itâ€”because it did. To the nurse, they looked terrifying. To me, their towering mass was the only safe place left in the world.
+Sarah was immediately there. She stepped flush against Abbey's side, placing her own massive hand gently over my back. I grabbed a fistful of Sarah's heavy denim jacket, twisting the fabric into my rigid knuckles, anchoring myself to both of them simultaneously. I clung to them as if my life depended on it—because it did. To the nurse, they looked terrifying. To me, their towering mass was the only safe place left in the world.
 
 Before the nurse could pick up the phone, Grandmother Eleanor stepped directly in front of my cousins, smoothly blocking the nurse's line of sight.
 
@@ -774,7 +782,7 @@ The moment I was secure, Abbey and Sarah immediately took two large steps backwa
 
 #### 8:55 PM — Trauma Bay Three
 
-Trauma Bay Three was blindingly bright and freezing cold. The moment the ER tech locked the wheels of my gurney into the center of the room, the space was flooded with medical personnel. It was a highly coordinated, rapid responseâ€”doctors and nurses moving with practiced, urgent efficiency.
+Trauma Bay Three was blindingly bright and freezing cold. The moment the ER tech locked the wheels of my gurney into the center of the room, the space was flooded with medical personnel. It was a highly coordinated, rapid response—doctors and nurses moving with practiced, urgent efficiency.
 
 I knew I was in a hospital. I knew the rules here were absolute. And despite the terrifying volume of strangers suddenly surrounding me, the panic in my chest didn't completely override my logic.
 
@@ -782,11 +790,11 @@ I was safe because my family was here, and they were playing exactly by the hosp
 
 Grandmother Eleanor didn't even enter the bay. True to her role as the legal vanguard, she remained out in the hallway. Through the glass, I could see her already intercepting a hospital social worker and two police officers, her heavy legal binder open as she controlled the narrative and kept the uniforms completely out of my line of sight.
 
-Inside the room, the perimeter was perfectly established. Abbey and Sarah immediately retreated to the absolute furthest edge of the trauma bay. They stood shoulder-to-shoulder, pressing their broad backs flat against the sterile white wall. They crossed their massive arms over their chests and went completely still. They didn't speak. They didn't offer to help lift me. They knew that hospital liability meant the nurses had to do the physical work, and any interference from themâ€”given their towering, tank-like sizeâ€”would be seen as a threat.
+Inside the room, the perimeter was perfectly established. Abbey and Sarah immediately retreated to the absolute furthest edge of the trauma bay. They stood shoulder-to-shoulder, pressing their broad backs flat against the sterile white wall. They crossed their massive arms over their chests and went completely still. They didn't speak. They didn't offer to help lift me. They knew that hospital liability meant the nurses had to do the physical work, and any interference from them—given their towering, tank-like size—would be seen as a threat.
 
 Samantha stayed exactly where she was allowed: pinned to the top left corner of the gurney, right beside my head. She leaned over, pressing her forehead gently against my temple, whispering a steady, grounding stream of reassurance while a nurse quickly prepped my arm.
 
-"His muscles are locking up from the pain," the attending doctor said quickly, observing my rigid, thrashing frame. "Let's get an IV established. Push a muscle relaxant and Dilaudid, stat."
+"His muscles are locking up from the pain," the attending doctor said quickly, observing my rigid, thrashing frame. "Let's get an IV established. Push a muscle relaxant and IV hydromorphone, stat."
 
 It took two nurses to carefully stabilize my spastic arm, but within seconds, I felt the sharp pinch of a needle. Almost immediately, a wave of icy cold rushed up my vein.
 
@@ -794,7 +802,7 @@ The relief was staggering. The medication hit my shattered nervous system like a
 
 "Okay, buddy, the medicine is going to help," a new voice said.
 
-A woman in specialized, dark blue scrubs stepped up to the side of the bed. Her badge identified her as a SANEâ€”a Sexual Assault Nurse Examiner. Her voice was incredibly calm, slow, and deliberately gentle.
+A woman in specialized, dark blue scrubs stepped up to the side of the bed. Her badge identified her as a SANE—a Sexual Assault Nurse Examiner. Her voice was incredibly calm, slow, and deliberately gentle.
 
 "We need to examine your injuries so we can help you," she explained, looking directly into my eyes, treating me with absolute dignity despite my inability to speak. "But to do that safely, we have to roll you over. My team is going to do all the lifting. You don't have to do anything."
 
@@ -810,15 +818,17 @@ The medical staff did not ask my cousins for help. Instead, three nurses positio
 
 "The injuries are severe," the specialist stated quietly, keeping her voice even so as not to spike my heart rate. "We need to clean and treat them immediately, but he has been through too much trauma today. I don't want him awake for this."
 
-The specialist looked back down at me. "Toby, I am going to have the doctor give you a medicine called Propofol. It's twilight sedation. Itâ€™s going to make you fall into a very deep, very safe sleep. You won't feel any pain, and you won't remember the exam. When you wake up, it will be over."
+The specialist looked back down at me. "Toby, I am going to have the doctor give you a medicine called propofol. It's twilight sedation. It's going to make you fall into a very deep, very safe sleep. You won't feel any pain, and you won't remember the exam. When you wake up, it will be over."
 
-The heavy narcotic pain medication was already pulling me under, making the bright lights of the trauma bay blur. I felt Samanthaâ€™s hand squeeze mine tightly.
+The heavy narcotic pain medication was already pulling me under, making the bright lights of the trauma bay blur. I felt Samantha's hand squeeze mine tightly.
 
 I looked one last time at the wall. My towering cousins were still there, immovable and absolute, guarding the door. Grandmother Eleanor was in the hall, guarding the law. And Samantha was right beside me, guarding my heart.
 
 As the cold rush of the sedative hit my IV, I closed my eyes and finally let the darkness take me, knowing with absolute certainty that no one would ever hurt me again.
 
 ### Part 4: Pediatric Recovery
+
+**Date:** 1997-07-14 at 23:30 America/New_York
 
 #### 11:30 PM — Waking from Sedation
 
@@ -850,9 +860,9 @@ Abbey uncrossed her thick arms, leaning forward slightly. "They have proof?"
 
 Sarah let out a slow, heavy breath, her broad shoulders finally dropping a fraction of an inch.
 
-Eleanor locked eyes with my towering cousins. "I know both of you saw how that triage nurse looked at you when we walked in. I know what hospital staff are trained to look for when they see a child in pain flanked by two women of your size." She gestured to the door. "But that is over. This biological evidence instantly and scientifically rules out any woman. It completely exonerates this household. The hospital staff knows beyond a shadow of a doubt that neither of youâ€”nor I, nor Samanthaâ€”could have ever caused this trauma."
+Eleanor locked eyes with my towering cousins. "I know both of you saw how that triage nurse looked at you when we walked in. I know what hospital staff are trained to look for when they see a child in pain flanked by two women of your size." She gestured to the door. "But that is over. This biological evidence instantly and scientifically rules out any woman. It completely exonerates this household. The hospital staff knows beyond a shadow of a doubt that neither of you—nor I, nor Samantha—could have ever caused this trauma."
 
-A profound wave of relief washed over the room. The lingering, unspoken threat of mandated reportingâ€”the terrifying idea that the state might look at Abbey's staggering physical power and make the wrong assumptionâ€”was dead.
+A profound wave of relief washed over the room. The lingering, unspoken threat of mandated reporting—the terrifying idea that the state might look at Abbey's staggering physical power and make the wrong assumption—was dead.
 
 "The detectives are forwarding the forensic kit directly to the FBI, due to the crossing of state lines," Eleanor continued, stepping closer to the bed and gently resting her hand on my blanket. "The men in Kentucky left their literal fingerprints behind. They have cemented their own prison sentences."
 
@@ -912,13 +922,15 @@ Without another word, the three of them turned in unison. Abbey and Sarah escort
 
 The room felt terrifyingly empty without their tank-like frames boxing me in.
 
-Grandmother Eleanor sighed heavily. She set her legal binder down on the bedside tableâ€”the absolute proof of her authorityâ€”and settled into the vinyl recliner in the corner. She pulled a thin hospital blanket over her lap.
+Grandmother Eleanor sighed heavily. She set her legal binder down on the bedside table—the absolute proof of her authority—and settled into the vinyl recliner in the corner. She pulled a thin hospital blanket over her lap.
 
 "I know I am not the muscle, Tobias," Eleanor said softly in the quiet room, her aristocratic features softening. "But I have the watch. Go to sleep."
 
 ## Chapter 3: The Night Watch (Tuesday, July 15, 1997)
 
 ### The Night Watch
+
+**Date:** 1997-07-15 at 01:55 America/New_York
 
 The heavy, narcotic sleep was dreamless, acting as a thick chemical wall between my brain and the trauma of the day. As the heavy sedatives began to cycle through my system, the distant hum of the hospital slowly pulled me back into a groggy, hazy awareness.
 
@@ -952,9 +964,9 @@ The nurse nodded, clearly intimidated by the sharply dressed, 72-year-old matria
 
 I felt the plastic pinch my index finger. I was profoundly annoyed by the disruption, but because Eleanor had established the schematic, my brain didn't sound the alarm. My muscles remained relatively relaxed against the sheets.
 
-"Now the blood pressure cuff," the nurse explained, wrapping the fabric around my bicep. "Itâ€™s going to give your arm a tight squeeze."
+"Now the blood pressure cuff," the nurse explained, wrapping the fabric around my bicep. "It's going to give your arm a tight squeeze."
 
-The velcro ripped, loud and abrasive in the quiet room. As the machine pumped air, the cuff constricted with brutal, mechanical pressure. My spastic muscles instinctively hated the sudden restriction, my arm twitching in protest, but Eleanor instantly pressed down slightly harder on my chest.
+The hook-and-loop strap ripped, loud and abrasive in the quiet room. As the machine pumped air, the cuff constricted with brutal, mechanical pressure. My spastic muscles instinctively hated the sudden restriction, my arm twitching in protest, but Eleanor instantly pressed down slightly harder on my chest.
 
 "Hold the line, Tobias," Eleanor murmured firmly, her thumbs gently stroking the fabric of my hospital gown. "It is exactly what we discussed. Almost over."
 
@@ -975,6 +987,8 @@ Eleanor finally lifted her hands from my chest. She looked exhausted, the deep l
 ## Chapter 1: The Matrix Anomaly (Tuesday, April 20, 1999)
 
 ### The Matrix Anomaly
+
+**Date:** 1999-04-20 at 13:15 America/New_York
 
 #### 1:15 PM — The Intercom Summons
 
@@ -998,7 +1012,7 @@ Mr. Harrison was practically vibrating. He was a younger guy, wearing a tie that
 
 I immediately dropped my gaze to the wood grain of his desk. I forced my breathing to slow, mentally visualizing the complex spatial geometry of the band room risers just to keep my autonomic nervous system from redlining. *Calculate the angles. Measure the distance. Keep your eyes down.* "Toby," Mr. Harrison said, leaning forward. His voice was too loud, too sudden. I flinched, my shoulders jumping against the canvas backing of my chair.
 
-He didn't notice. "I’m going to skip right to the chase because I am just too excited. The district finalized the standardized testing matrix for the entire city this morning. Every middle school, including the magnet programs."
+He didn't notice. "I'm going to skip right to the chase because I am just too excited. The district finalized the standardized testing matrix for the entire city this morning. Every middle school, including the magnet programs."
 
 He paused, waiting for me to react. I didn't. I just kept my eyes locked on the desk, waiting for the interaction to end.
 
@@ -1006,7 +1020,7 @@ He paused, waiting for me to react. I didn't. I just kept my eyes locked on the 
 
 The math had been easy. I spent most of my evenings sitting in the safety of my heavily fortified house, running equations in my head to keep my brain occupied while Samantha anchored my nervous system. Of course the tests were easy.
 
-Mr. Harrison tapped the manila folder. "Because of these numbers, I have the absolute privilege of telling you this before the official letter even goes out in the mail. Toby, the district wants you at the Math & Science Academy at Ocean Lakes High School next year. You’re in."
+Mr. Harrison tapped the manila folder. "Because of these numbers, I have the absolute privilege of telling you this before the official letter even goes out in the mail. Toby, the district wants you at the Math & Science Academy at Ocean Lakes High School next year. You're in."
 
 He sat back, smiling like he had just handed me a winning lottery ticket.
 
@@ -1018,11 +1032,11 @@ I raised my right hand, my wrist curling slightly inward due to the CP, and bega
 
 The synthesized, digitized voice of the machine cut through the quiet office.
 
-*"Is Samantha going to Ocean Lakes, too?"*
+<aac>Is Samantha going to Ocean Lakes, too?</aac>
 
-Mr. Harrison’s enthusiastic smile faltered for a fraction of a second. He let out a soft, patronizing chuckle, completely misunderstanding the gravity of the question.
+Mr. Harrison's enthusiastic smile faltered for a fraction of a second. He let out a soft, patronizing chuckle, completely misunderstanding the gravity of the question.
 
-"Well, no, Toby," Mr. Harrison said gently, resting his elbows on his desk. "Samantha is a rising junior over at Northwood. And Ocean Lakes is in a completely different zoning district down off Dam Neck Road. But that’s the beauty of this! This is about *your* future. Your potential."
+"Well, no, Toby," Mr. Harrison said gently, resting his elbows on his desk. "Samantha is a rising junior over at Northwood. And Ocean Lakes is in a completely different zoning district down off Dam Neck Road. But that's the beauty of this! This is about *your* future. Your potential."
 
 I stopped typing. My breathing hitched slightly, a small warning sign from my central nervous system.
 
@@ -1080,7 +1094,7 @@ They weren't moving for me. They were moving because Abbey and Sarah were standi
 
 Even among a crowd of teenagers and waiting parents, my cousins were impossible to miss. Towering at 6'4", their massive frames cast long shadows across the linoleum. The moment they saw me, their stoic expressions softened. Mrs. Higgins handed off the push handles to Sarah, giving a polite nod before retreating back into the building.
 
-Abbey leaned down first, wrapping her huge, dense arms around my shoulders in a firm, perfectly calibrated hug. Sarah followed immediately after. The deep-pressure compression reset my nervous system, washing away the lingering static of Mr. Harrison’s office. I was back inside the perimeter. I was safe.
+Abbey leaned down first, wrapping her huge, dense arms around my shoulders in a firm, perfectly calibrated hug. Sarah followed immediately after. The deep-pressure compression reset my nervous system, washing away the lingering static of Mr. Harrison's office. I was back inside the perimeter. I was safe.
 
 Sarah took the handles, and we pushed through the heavy double doors into the warm afternoon air.
 
@@ -1100,7 +1114,7 @@ I immediately raised my hand to the speech board mounted on my lap tray. My fing
 
 I hit the button.
 
-*"Ocean Lakes wants me. But Samantha cannot come. The counselor told me today."*
+<aac>Ocean Lakes wants me. But Samantha cannot come. The counselor told me today.</aac>
 
 The air in the foyer instantly shifted. It wasn't excitement. It was a cold, sudden drop in atmospheric pressure.
 
@@ -1108,27 +1122,27 @@ Sarah stepped forward, her dark eyebrows knitting together behind her wire-rimme
 
 I shook my head, my jaw tight, and went back to the board.
 
-*"No. It was Mr. Harrison."*
+<aac>No. It was Mr. Harrison.</aac>
 
-Abbey’s jaw clenched. The muscles in her massive forearms flexed against the sleeves of her navy t-shirt. The household operated on a strict, non-negotiable "no men" boundary for a reason. The fact that the school had isolated me in a room with a male authority figure was a massive, unacceptable breach of protocol.
+Abbey's jaw clenched. The muscles in her massive forearms flexed against the sleeves of her navy t-shirt. The household operated on a strict, non-negotiable "no men" boundary for a reason. The fact that the school had isolated me in a room with a male authority figure was a massive, unacceptable breach of protocol.
 
 I didn't wait for Abbey to speak. I kept typing, needing to get the rest of the institutional ignorance out of my head.
 
-*"He did not understand anything. I do not think he comprehends what the father and the uncle did to me. He did not care about safety. All he cared about was the Math and Science Academy. He only saw my test scores."*
+<aac>He did not understand anything. I do not think he comprehends what the father and the uncle did to me. He did not care about safety. All he cared about was the Math and Science Academy. He only saw my test scores.</aac>
 
 Sarah knelt down beside my chair, bringing her eye level down to mine, her presence an immovable anchor. "What else did he say, Toby?"
 
 I queued up the final, deciding factor.
 
-*"When I asked if Samantha could come to Ocean Lakes too, he got shifty-eyed. He told me I needed independence. He told me I did not need to follow my big sister around anymore."*
+<aac>When I asked if Samantha could come to Ocean Lakes too, he got shifty-eyed. He told me I needed independence. He told me I did not need to follow my big sister around anymore.</aac>
 
 Abbey let out a low, disgusted breath, crossing her massive arms over her chest. The idea of removing Samantha—my exclusive safe person and the only one who could manage my most vulnerable physical needs—was functionally a death sentence.
 
-I looked at my cousins. They were already mentally preparing to tear the school district’s administrative bureaucracy apart piece by piece.
+I looked at my cousins. They were already mentally preparing to tear the school district's administrative bureaucracy apart piece by piece.
 
 But I needed to make my own operational directive perfectly clear. I hit the final button on my board.
 
-*"That alone means my decision is final. I want to go to Northwood High School next year. I am going to be with Samantha."*
+<aac>That alone means my decision is final. I want to go to Northwood High School next year. I am going to be with Samantha.</aac>
 
 From the hallway leading to the master bedroom, the sharp, elegant sound of low heels clicked against the hardwood floor. Grandmother Eleanor stepped into the foyer. Her silver hair was pulled back immaculately, and her sharp aristocratic features were set in absolute, cold authority. She had heard the digitized voice echoing through the house.
 
@@ -1137,6 +1151,8 @@ From the hallway leading to the master bedroom, the sharp, elegant sound of low 
 ## Chapter 2: The Intent to Enroll (Friday, April 23, 1999)
 
 ### The Intent to Enroll
+
+**Date:** 1999-04-23 at 16:30 America/New_York
 
 Sarah walked through the front door, the heavy deadbolt immediately clicking shut behind her to secure the perimeter. In her massive hand, she held a small stack of Friday mail, dominated entirely by a thick, rigid 9x12 envelope. The seal of Virginia Beach City Public Schools was stamped in dark blue ink in the top left corner.
 
@@ -1164,7 +1180,7 @@ It sounded like a recruitment pitch for a defense contractor, not a high school.
 
 Sarah picked up the welcome letter, scanning the second page. "The student will be assigned to a specialized regional magnet bus for daily transport to the Ocean Lakes campus. It requires a pickup at a localized depot."
 
-Samanthaâ€™s grip tightened slightly on my shoulder. The idea of me being loaded onto a regional bus with a random district aide, separated from the family by miles of city traffic, was a massive, glaring logistical failure.
+Samantha's grip tightened slightly on my shoulder. The idea of me being loaded onto a regional bus with a random district aide, separated from the family by miles of city traffic, was a massive, glaring logistical failure.
 
 Eleanor folded her hands on the table and looked directly at me. She holds the ultimate legal authority as Co-Guardian of the Person and Estate, but within the walls of this fortress, my agency is respected completely.
 
@@ -1172,7 +1188,7 @@ Eleanor folded her hands on the table and looked directly at me. She holds the u
 
 I didn't hesitate. I raised my hand to my dynamic-display speech board. My fingers tapped against the grid, queueing the sentence. I hit the button, and the digitized voice spoke into the quiet kitchen.
 
-*"Unless Samantha is enrolled in the Academy and rides that bus with me, I am going to Northwood High School."*
+<aac>Unless Samantha is enrolled in the Academy and rides that bus with me, I am going to Northwood High School.</aac>
 
 My decision was absolute. I did not care about the robotics bay. I did not care about the calculus track. Within the walls of our house, Samantha is my exclusive safe person; I require her for my most vulnerable physical needs and deep-pressure regulation. High school was going to be an entirely new, chaotic environment, and I refused to navigate it without my sister standing right beside me.
 
@@ -1182,7 +1198,7 @@ She reached out and unscrewed the cap of her fountain pen. She pulled the Intent
 
 Instead, she moved her pen to the second option. She placed a firm, dark 'X' in the box that read: *NO, I decline the placement. My student will attend their zoned high school.*
 
-At the bottom of the page, she signed her nameâ€”Eleanor Whitmoreâ€”in sharp, flawless cursive. By reclaiming her maiden name years ago, she had severed all ties to our abusive past, and her signature carried the absolute legal weight of our family's safety.
+At the bottom of the page, she signed her name—Eleanor Whitmore—in sharp, flawless cursive. By reclaiming her maiden name years ago, she had severed all ties to our abusive past, and her signature carried the absolute legal weight of our family's safety.
 
 She folded the Intent to Enroll form, slid it into the provided prepaid return envelope, and sealed the flap.
 
@@ -1196,23 +1212,25 @@ Sarah walked into the foyer and dropped the sealed envelope into the wire outbox
 
 ### The Bureaucratic Disbelief
 
+**Date:** 1999-04-28 at 10:15 America/New_York
+
 The wall-mounted telephone in the kitchen rang, shattering the mid-morning quiet of the house.
 
 Abbey, who was at the counter prepping a massive caloric meal for herself and Sarah, wiped her hands on a towel and pulled the receiver from the cradle.
 
 "Whitmore residence. Abigail speaking."
 
-"Hi, Abigail," a bright, heavily polished voice chirped through the line. "My name is Linda Vance, Iâ€™m one of the transition coordinators for the Math and Science Academy over at Ocean Lakes High School. Iâ€™m calling regarding Tobias Mercerâ€™s Intent to Enroll paperwork. We received it in the central office this morning, and it looks like the 'NO' box was checked by mistake. I just wanted to get that cleared up so we can get his roster spot finalized!"
+"Hi, Abigail," a bright, heavily polished voice chirped through the line. "My name is Linda Vance, I'm one of the transition coordinators for the Math and Science Academy over at Ocean Lakes High School. I'm calling regarding Tobias Mercer's Intent to Enroll paperwork. We received it in the central office this morning, and it looks like the 'NO' box was checked by mistake. I just wanted to get that cleared up so we can get his roster spot finalized!"
 
-Abbeyâ€™s expression did not change. She leaned her broad shoulder against the doorframe. "It was not a mistake, Ms. Vance. The paperwork is accurate. Toby will be attending Northwood High School."
+Abbey's expression did not change. She leaned her broad shoulder against the doorframe. "It was not a mistake, Ms. Vance. The paperwork is accurate. Toby will be attending Northwood High School."
 
-There was a brief pause on the line. The chipper cadence faltered. "Oh. Well, I understand Northwood is a fine community school, but Tobyâ€™s test scores are truly exceptional. He is the first student with his... specific physical profile to qualify for the Academy. Is your grandmother available? I really should be speaking with Eleanor, as she is the primary guardian on file."
+There was a brief pause on the line. The chipper cadence faltered. "Oh. Well, I understand Northwood is a fine community school, but Toby's test scores are truly exceptional. He is the first student with his... specific physical profile to qualify for the Academy. Is your grandmother available? I really should be speaking with Eleanor, as she is the primary guardian on file."
 
-Abbeyâ€™s jaw tightened. "My grandmother is unavailable. However, my sister Sarah and I hold joint and several guardianship over Toby, alongside Eleanor. That means I possess the full, unilateral legal authority to make educational and medical decisions on his behalf. You are speaking to the correct person. The answer is no."
+Abbey's jaw tightened. "My grandmother is unavailable. However, my sister Sarah and I hold joint and several guardianship over Toby, alongside Eleanor. That means I possess the full, unilateral legal authority to make educational and medical decisions on his behalf. You are speaking to the correct person. The answer is no."
 
 The coordinator let out a nervous, breathy laugh, clearly unaccustomed to being stonewalled by a twenty-one-year-old. She quickly pivoted to the standard sales script.
 
-"I completely understand, Abigail. Sometimes the idea of a magnet program can feel overwhelming for a family. Thatâ€™s exactly why I called. We would love to offer Toby a personalized, after-hours VIP tour of the Ocean Lakes campus. Just him, your family, and our department heads. We want to show him the robotics bay and the accessible laboratory stations. Once he sees the facility, I know he'll feel right at home."
+"I completely understand, Abigail. Sometimes the idea of a magnet program can feel overwhelming for a family. That's exactly why I called. We would love to offer Toby a personalized, after-hours VIP tour of the Ocean Lakes campus. Just him, your family, and our department heads. We want to show him the robotics bay and the accessible laboratory stations. Once he sees the facility, I know he'll feel right at home."
 
 "Toby requires a highly structured environment and the constant presence of his older sister, Samantha, for his physical and emotional safety," Abbey replied, her voice remaining perfectly level and entirely devoid of warmth. "Unless the district intends to admit Samantha to the Academy and provide dedicated, synchronized transportation for both of them, a tour is a waste of our time and yours."
 
@@ -1227,6 +1245,8 @@ Abbey placed the receiver back on the cradle with a soft, definitive click. She 
 ## Chapter 4: The Morrison Stand-Off (Thursday, May 6, 1999)
 
 ### The Morrison Stand-Off
+
+**Date:** 1999-05-06 at 15:05 America/New_York
 
 #### 3:05 PM — Waiting in the Lobby
 
@@ -1341,19 +1361,19 @@ The room went dead silent.
 
 Grandmother Eleanor did not speak. Abbey and Sarah did not move. They didn't need to defend me. They had secured the perimeter and finalized the legal paperwork; the actual intellectual execution was entirely mine.
 
-I raised my right hand and rested it over my dynamic-display speech board. My fingers began to fly across the grid. The sharp *click-click-click* of my selections echoed off the cinderblock walls of the Morrison conference room. I queued up the exact budgetary figures and maintenance logs I had memorized from the *Virginian-Pilot* archives regarding the school's highly controversial 1994 opening.
+I raised my right hand and rested it over my dynamic-display speech board. My fingers began to fly across the grid. The sharp *click-click-click* of my selections echoed off the cinderblock walls of the Morrison conference room. I queued up the exact budgetary figures and maintenance logs I had memorized from the *Tidewater Pilot* archives regarding the school's highly controversial 1994 opening.
 
 I hit the activation button. The digitized, synthesized voice cut through the room with absolute mathematical precision.
 
-*"Virginia Beach City Public Schools spent exactly forty-two thousand, one hundred and fifty-one dollars to construct an electronic, sun-sensing flagpole on the roof of Ocean Lakes High School. An expenditure so reckless that the assistant superintendent who authorized it was fired for improper spending before the building even opened."*
+<aac>Virginia Beach City Public Schools spent exactly forty-two thousand, one hundred and fifty-one dollars to construct an electronic, sun-sensing flagpole on the roof of Ocean Lakes High School. An expenditure so reckless that the assistant superintendent who authorized it was fired for improper spending before the building even opened.</aac>
 
 Dr. Wallace's mouth opened slightly, but no sound came out. Mr. Harrison stared at the laminate table.
 
-*"Furthermore,"* my device continued, cold and unyielding, *"because you mounted the mechanism in the center of a pyramid skylight where the Dam Neck Annex winds continually shred the fabric, the flags constantly jam in the retraction motor. Consequently, your district spends an additional three thousand dollars every few months to rent a bucket crane just to unjam it."*
+<aac>Furthermore,</aac> my device continued, cold and unyielding, <aac>because you mounted the mechanism in the center of a pyramid skylight where the Dam Neck Annex winds continually shred the fabric, the flags constantly jam in the retraction motor. Consequently, your district spends an additional three thousand dollars every few months to rent a bucket crane just to unjam it.</aac>
 
 I maintained unblinking eye contact with Dr. Wallace as my fingers tapped the final sentence.
 
-*"You do not possess elite resources, Dr. Wallace. You possess a broken electronic flagpole that hemorrhages three thousand dollars of taxpayer money per repair. Northwood High School possesses my sister. My decision is final."*
+<aac>You do not possess elite resources, Dr. Wallace. You possess a broken electronic flagpole that hemorrhages three thousand dollars of taxpayer money per repair. Northwood High School possesses my sister. My decision is final.</aac>
 
 There was absolutely nothing left to say. The intellectual demolition was total.
 
@@ -1403,11 +1423,13 @@ Sarah pushed my chair forward, and we crossed the street as a family, walking th
 
 ### The Cosmic Collapse
 
+**Date:** 1999-07-13 at 10:15 America/New_York
+
 #### 10:15 AM — The Strip Mall Parking Lot
 
 We arrived in the sprawling asphalt of the strip mall parking lot. Abbey cut the engine of her sedan. I could feel the vibrations of the car fade, replaced immediately by the tight, familiar hum of my own locked nervous system.
 
-Abbey and Sarah unspooled themselves from the front seats. Even through the tinted windows, they cast massive, eclipsing shadows. They headed toward the trunk to retrieve my chair. Samantha leaned over from the seat beside me, wrapping her arms around my shoulders in a deep, grounding squeeze. It was exactly the deep-pressure regulation I desperately needed to transition from the moving vehicle to the static environment. I hummed a low, vibrating note in the back of my throatâ€”*I'm okay, I'm ready.*
+Abbey and Sarah unspooled themselves from the front seats. Even through the tinted windows, they cast massive, eclipsing shadows. They headed toward the trunk to retrieve my chair. Samantha leaned over from the seat beside me, wrapping her arms around my shoulders in a deep, grounding squeeze. It was exactly the deep-pressure regulation I desperately needed to transition from the moving vehicle to the static environment. I hummed a low, vibrating note in the back of my throat—*I'm okay, I'm ready.*
 
 The rear door swung open. Sarah had the custom rig unfolded and locked on the pavement. Abbey reached in, her massive hands effortlessly disengaging my seatbelt. With a fluid, mechanical grace that required absolutely zero momentum, she scooped me up. I weigh ninety-seven pounds, a chaotic bundle of locked joints and misfiring neurological signals, but against Abbey's broad chest, I was utterly weightless. She deposited me perfectly into the seat, my posture instantly aligning with the familiar canvas contours.
 
@@ -1423,7 +1445,7 @@ It always takes a second for the general public to process the sheer, towering g
 
 "We have not," Sarah replied. Her voice was calm, level, and entirely devoid of the chipper customer-service cadence Jason was projecting. "We are here to purchase four premium memberships today."
 
-Jasonâ€™s smile brightened. Four VIP tier sign-ups walking through the door on a Tuesday morning was a massive commission boost. "Awesome! Weâ€™d love to have you. Before we get you all signed up at the registers, our policy is to take you on a quick tour of the cosmos to make sure you know where everything is. It only takes a few minutes."
+Jason's smile brightened. Four VIP tier sign-ups walking through the door on a Tuesday morning was a massive commission boost. "Awesome! We'd love to have you. Before we get you all signed up at the registers, our policy is to take you on a quick tour of the cosmos to make sure you know where everything is. It only takes a few minutes."
 
 "That will not be necessary," Abbey stated firmly, adjusting the cuffs of her denim jacket. "We are highly familiar with standard resistance equipment and cardiovascular machines. You can proceed directly to the paperwork."
 
@@ -1431,7 +1453,7 @@ Jason rubbed the back of his neck, his smile turning slightly sheepish. He wasn'
 
 Sarah did not blink. She simply evaluated Jason for a long, silent moment. "Our primary concern is not the massage equipment. My brother requires a highly structured environment. Our priority is evaluating the floor layout to ensure his wheelchair can safely navigate your machine circuits without obstructing the pathways for your casual members."
 
-"Oh, totally!" Jason nodded rapidly, eager to regain control of the interaction. "We have super wide aisles. Itâ€™s totally accessible. I can show you exactly how itâ€™s laid out."
+"Oh, totally!" Jason nodded rapidly, eager to regain control of the interaction. "We have super wide aisles. It's totally accessible. I can show you exactly how it's laid out."
 
 Abbey and Sarah shared a brief, telepathic look. They were calculating the friction. Arguing with a minimum-wage employee over a mandatory corporate script was a waste of bandwidth.
 
@@ -1461,15 +1483,15 @@ He stepped behind the desk just as Sarah retrieved a heavy, black credit card fr
 
 "Hey, boss," Jason said cheerfully, not looking up from the screen. "Got four new VIPs signing up today."
 
-The manager didnâ€™t respond. He stopped dead in his tracks. His eyes tracked from the credit card in Sarahâ€™s hand, up her massive forearm, past her incredibly broad shoulders, and finally to her stoic, unreadable face. Then, his gaze snapped to Abbey standing right beside her.
+The manager didn't respond. He stopped dead in his tracks. His eyes tracked from the credit card in Sarah's hand, up her massive forearm, past her incredibly broad shoulders, and finally to her stoic, unreadable face. Then, his gaze snapped to Abbey standing right beside her.
 
-From my seated vantage point, I watched the managerâ€™s face drain of color. People stare at my cousins all the time. Usually, itâ€™s just wide-eyed shock at their sheer size. But the look on this man's face wasn't shock. It was absolute, unhinged terror.
+From my seated vantage point, I watched the manager's face drain of color. People stare at my cousins all the time. Usually, it's just wide-eyed shock at their sheer size. But the look on this man's face wasn't shock. It was absolute, unhinged terror.
 
-I watched his eyes dart rapidly over their arms and necks. He was looking for something. I had seen enough loud, aggressive guys in parking lots to know what an angry man looked likeâ€”they usually wore tight, cut-off shirts, their skin turning red with thick, ropey veins popping out of their necks as they yelled.
+I watched his eyes dart rapidly over their arms and necks. He was looking for something. I had seen enough loud, aggressive guys in parking lots to know what an angry man looked like—they usually wore tight, cut-off shirts, their skin turning red with thick, ropey veins popping out of their necks as they yelled.
 
 But Abbey and Sarah weren't doing any of that. They were just standing perfectly still in their heavy denim jeans and plain, dark navy t-shirts. Their skin was smooth and pale. There were no bulging, angry veins. There was no posturing. There was just their impossible, quiet mass.
 
-The managerâ€™s brain seemed to short-circuit. He couldn't figure them out. He looked at my quiet, perfectly still cousins like they were about to tear the building down.
+The manager's brain seemed to short-circuit. He couldn't figure them out. He looked at my quiet, perfectly still cousins like they were about to tear the building down.
 
 I didn't understand. Why was he so scared? We were just standing there.
 
@@ -1495,9 +1517,9 @@ I hit the ground hard, my shoulder taking the brunt of the impact. The cold, rub
 
 Above me, the world exploded into motion.
 
-Sarahâ€™s credit card vanished instantly. Jason backed away from his register, his hands raised in shock.
+Sarah's credit card vanished instantly. Jason backed away from his register, his hands raised in shock.
 
-<aac>Will someone shut that damn alarm off?!</aac> Samanthaâ€™s voice sliced through the mechanical wail. She was on her knees beside me, her hands hovering, desperately trying to find a safe way to hold me while my muscles thrashed.
+"Will someone shut that damn alarm off?!" Samantha's voice sliced through the mechanical wail. She was on her knees beside me, her hands hovering, desperately trying to find a safe way to hold me while my muscles thrashed.
 
 Through the strobe lights, I forced my eyes open for a fraction of a second. I saw Samantha glaring up, looking the manager dead in the eye. The manager was completely frozen, his hand still hovering near the desk, just staring down at me in horror.
 
@@ -1507,7 +1529,7 @@ Through the blinding red flashes, I looked up and saw the terrifying, instantane
 
 I knew exactly what my cousins were capable of. I knew the terrifying, absolute silence that followed their wrath that night. They were going to rip that purple desk off its steel bolts and bury the manager underneath it.
 
-But then, amidst the shrieking klaxon, Sarahâ€™s eyes flicked to Abbey. A single, silent exchange. The tactician calculating the collateral damage of a demolished room versus my immediate, critical safety.
+But then, amidst the shrieking klaxon, Sarah's eyes flicked to Abbey. A single, silent exchange. The tactician calculating the collateral damage of a demolished room versus my immediate, critical safety.
 
 The abort code.
 
