@@ -8,6 +8,10 @@ title: "Nichole"
 
 ### Part 1: The Bachelor Pad & The Pitch
 
+**Date:** 1994-07-15 at 16:30 America/New_York
+
+![Nine-year-old Nichole Bennett seated in her matte-black manual wheelchair beside Uncle Mark’s electronics workbench in Newport while her twin brother Patrick points excitedly at the pulsing red LED on a vintage amateur radio next to a glowing green oscilloscope.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e001-c001-p001-the-cockpit.jpg)
+
 #### The Bachelor Pad
 
 The heat in Newport wasn't like the heat in Virginia. In Virginia, the heat was a wet blanket that smelled of asphalt and swamp. Here, on Washington Street, the heat was salty. It stuck to your skin, smelling of drying seaweed and low tide.
@@ -164,6 +168,8 @@ Tom smiled, a look of nostalgia crossing his face. "Dip & Sip," Tom said. "I spe
 Patrick turned back to his drawing. He added a switch. Nichole stirred on the futon. She opened her eyes, blinking against the light. She saw Patrick at the desk. She saw the adults standing around him. She didn't know what was happening, but she saw Patrick smiling. She pulled the quilt up and smiled back. The Bennett Machine was already at work.
 
 ### Part 2: The Circuit Barn & The Park Summit
+
+**Date:** 1994-07-16 at 09:05 America/New_York
 
 #### The Circuit Barn
 
@@ -372,6 +378,8 @@ She didn't miss the apartment on Pond Avenue. She didn't care about the stairs s
 
 ### Part 3: The Quiet Convoy
 
+**Date:** 1994-07-16 at 12:15 America/New_York
+
 The picnic at Equity Park ended not with a sudden stop, but with a quiet shift in gravity. Tom checked his watch, then looked at his mother, Helen. "It's time, Mom," Tom said gently. "If you're ready."
 
 Helen nodded, closing the lid of the donut box. She adjusted her glasses, her face composing itself into a mask of dignified memory. "I am ready, Thomas."
@@ -533,6 +541,8 @@ Mark grinned. He pointed to a large blue and white sign up ahead. A giant sculpt
 "Refueling station," Mark announced.
 
 ### Part 4: BayFront Creamery & The Bennett Beacon
+
+**Date:** 1994-07-16 at 13:30 America/New_York
 
 #### BayFront Creamery
 
@@ -700,6 +710,10 @@ Ellen leaned down and kissed Nichole on the head, right as the red light pulsed.
 
 ### Origin Story: Project Alpha
 
+**Date:** 1995-05-14 at 19:30 America/New_York
+
+![Ten-year-old Nichole Bennett in her matte-black manual wheelchair pointing one finger to a yellow QWERTY key on her handmade black cutting-board Travel Keyboard while her twin brother Patrick leans close beside her lap tray watching every letter she selects.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e001-c002-p001-project-alpha-keyboard.jpg)
+
 The crisis started, as most innovation does, with a failure of the existing technology.
 
 Ten-year-old Nichole was sitting in the bathtub. She was trying to tell her mom that the water was too hot. She reached for her laminated paper communication chart—the one the speech therapist had given them.
@@ -753,7 +767,7 @@ Nichole nodded. *Yes.*
 
 It took three hours.
 
-Patrick placed every sticker, using high-visibility yellow vinyl mailbox letters—the kind meant to survive a hurricane. Across the center of the board, he laid out the full QWERTY grid. Along the left and right flanks, Patrick had the idea to lay down wide strips of green and red electrical tape to form massive <aac>Yes</aac> and <aac>No</aac> landing strips, ensuring she could hit them cleanly even when her hands were shaking. In the four corners, Ellen insisted on adding dedicated spaces for immediate needs: *Bathroom. Pain. Thirst.*
+Patrick placed every sticker, using high-visibility yellow vinyl mailbox letters—the kind meant to survive a hurricane. Across the center of the board, he taped off the full number and QWERTY rows above a wide, open black strip along the bottom for a real spacebar. Along the left and right flanks, Patrick had the idea to lay down wide strips of green and red electrical tape to form massive <aac>Yes</aac> and <aac>No</aac> landing strips, ensuring she could hit them cleanly even when her hands were shaking. In the four corners, Ellen insisted on adding dedicated spaces for immediate needs: *Bathroom. Pain. Thirst. Move Me.*
 
 When it was done, it looked industrial. It was heavy. It was rugged.
 
@@ -778,6 +792,8 @@ Patrick grinned. "It's the Board, Nikki. Waterproof edition."
 
 ### The Curb Trap
 
+**Date:** 1996-08-28 at 10:00 America/New_York
+
 At ten o'clock on the morning of August 28, 1996—three days before the start of sixth grade—the heat of late August hung over Morrison Street like a wet wool blanket. It was ninety degrees in the shade, and the asphalt of the school driveway shimmered in the haze.
 
 They had lived in The Highlands since the twins were in second grade. They knew these streets. They knew which houses gave out full-size candy bars on Halloween, and they knew the back field of this school better than their own backyard. For four years, they had come here after hours to let their dogs run off-leash in the open grass.
@@ -786,7 +802,7 @@ But they had always experienced this route as pedestrians, stepping casually ove
 
 Nikki sat in her Titan AeroMotion Lite—a bright purple manual frame with sparkly spoke guards that caught the sun. It was lighter than the loaner they had used in elementary school, but it still required assembly.
 
-They moved Nichole from the backseat. She settled into the purple chair, adjusting her glasses. She looked ready, wearing her new Mammoth denim shorts and a t-shirt that was slightly too big.
+They moved Nichole from the backseat. She settled into the purple chair, brushing her bangs out of her eyes. She looked ready, wearing her new Mammoth denim shorts and a t-shirt that was slightly too big.
 
 She tapped her armrest twice. Let's go.
 
@@ -858,6 +874,10 @@ Ellen looked down the street at the school, then at her kids. "I'm calling the c
 ## The Yellow Wall
 
 ### Arrival at Morrison Middle School
+
+**Date:** 1996-09-03 at 07:45 America/New_York
+
+![Eleven-year-old Patrick Bennett pushing his twin sister Nichole in her custom purple Titan AeroMotion Lite manual wheelchair up the sunlit brick walkway toward Morrison Middle School on the first morning of sixth grade.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e002-c002-p001-morrison-middle-arrival.jpg)
 
 On September 3, 1996—the first morning of sixth grade—the air at the corner of Earnhardt and Morrison felt completely different than the test run. The August humidity was still there, but now it was mixed with the smell of diesel exhaust and the nervous energy of a thousand kids waking up.
 
@@ -935,7 +955,7 @@ They were up. They rolled across the crosswalk and onto the wide, safe sidewalk 
 
 Patrick stopped pushing. He bent over, hands on his knees, coughing the taste of diesel out of his throat.
 
-Nikki sat up, adjusting her glasses. She looked back at the street—the chaotic canyon of yellow and asphalt they had just survived.
+Nikki sat up, brushing her damp bangs back from her forehead. She looked back at the street—the chaotic canyon of yellow and asphalt they had just survived.
 
 She looked at Patrick and tapped her temple. *Crazy.*
 
@@ -944,6 +964,8 @@ She looked at Patrick and tapped her temple. *Crazy.*
 ## Middle School Life
 
 ### Part 1: The Fire Alarm
+
+**Date:** 1996-10-14 at 10:10 America/New_York
 
 Morrison Middle School was a sprawling, single-story brick fortress built in 1978. It was designed in an era before "accessibility" was a federal mandate. The floors were flat linoleum, which was good, but the hallways were narrow, and the sensory environment was unregulated.  
 
@@ -1110,6 +1132,8 @@ He turned back to Patrick.
 He turned the chair around, putting his back to the Principal, and pushed Nichole toward the far edge of the blacktop, away from the administration, away from the apology, and toward the only safety that mattered.
 
 ### Part 2: The Call
+
+**Date:** 1996-10-14 at 11:35 America/New_York
 
 The phone rang. Ellen Bennett picked it up, wiping flour from her hands.
 
@@ -1302,7 +1326,7 @@ The door opened again.
 
 Patrick walked in first. He looked tired, his shoulders slumped, bracing himself for a scolding. But when he saw his parents, he didn't see anger. He saw reinforcements.
 
-Behind him, a substitute aide pushed the purple *Titan AeroMotion Lite*. Nichole sat rigid in the frame. Her eyes were wide behind her glasses, scanning the room for threats.
+Behind him, a substitute aide pushed the purple *Titan AeroMotion Lite*. Nichole sat rigid in the frame. Her eyes were wide beneath her bangs, scanning the room for threats.
 
 "Come here," Ellen said softly, gesturing to the space next to her.
 
@@ -1869,7 +1893,9 @@ HIRED.
 
 It was official. The Bennett Machine was no longer a rogue operation. It was district policy.
 
-### Part 3: Delaney Street, Virginia Beach & The Architect and the Laborer
+### Part 3: The Federal Hammer & The Architect and the Laborer
+
+**Date:** 1996-11-12 at 15:45 America/New_York
 
 #### November 12, 1996 — The Federal Hammer
 
@@ -2278,6 +2304,8 @@ Bennett Dynamics had just won its first contract.
 
 ### Part 1: The 5 AM Alarm & The Escort
 
+**Date:** 1999-09-14 at 05:00 America/New_York
+
 #### The 5 AM Alarm
 
 The red digits of the alarm clock clicked from 4:59 to 5:00.
@@ -2515,7 +2543,7 @@ He looked up at the Nurse, his chin resting on his sister's shoulder.
 
 "She's not a safety plan," Patrick snapped. "She's suffocating."
 
-He held the squeeze for another ten seconds, until he felt Nikki’s breathing sync with his own. Only then did he pull back, just enough to look at her face. He reached out and straightened her glasses, which were hanging off one ear.
+He held the squeeze for another ten seconds, until he felt Nikki’s breathing sync with his own. Only then did he pull back, just enough to look at her face. He reached out and smoothed her tangled bangs back from her forehead.
 
 "Bathroom break," Patrick whispered to her, a small, sad smile on his face. "Lucky timing, huh?"
 
@@ -2627,6 +2655,10 @@ He glanced down at Patrick.
 
 ### Part 2: The Return & The Hand-Off
 
+**Date:** 1999-09-14 at 10:15 America/New_York
+
+![Fourteen-year-old twins Nichole and Patrick Bennett reunited at a sunlit corner table in the Northwood High School cafeteria, sharing pizza trays with Nichole seated comfortably in her purple Titan AeroMotion manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e003-c001-p002-northwood-cafeteria-reunion.jpg)
+
 #### The Return
 
 They reached Room 204. Mrs. Dalloway’s door was closed. Through the reinforced window, Patrick could see the class was already seated, heads bent over their textbooks.
@@ -2639,7 +2671,7 @@ In the front row, parked at the single accessible desk, was the purple Titan Aer
 
 Nichole was sitting rigid, her head down, her fingers furiously twisting the hem of her t-shirt. She wasn't working. She was waiting.
 
-When she heard the heavy latch click, her head snapped up. Her eyes behind her glasses were wide, swimming with fear. She saw Patrick enter.
+When she heard the heavy latch click, her head snapped up. Her eyes were wide, swimming with fear. She saw Patrick enter.
 
 Then she saw the Principal standing right behind him, filling the doorframe.
 
@@ -2683,7 +2715,7 @@ He felt her small hands clutch the back of his flannel shirt, gripping the fabri
 
 "I told you," Patrick whispered into her hair, squeezing tight. "Armor up."
 
-He pulled back, just enough to see her face. She was wiping her eyes under her glasses.
+He pulled back, just enough to see her face. She was wiping the tears from her cheeks with the back of her hand.
 
 She reached out and tapped the VocaLink screen mounted to her tray.
 
@@ -2693,7 +2725,7 @@ SAFE.
 
 He walked to the empty desk next to her—the one the school had placed there not because they wanted them together, but because Mrs. Dalloway was the only Latin teacher in the building.
 
-He dropped his backpack. He reached out and adjusted her glasses one last time, leveling them on her nose.
+He dropped his backpack. He reached out and smoothed her bangs one last time, tucking a stray lock behind her ear.
 
 "Salve, soror," Patrick whispered. (*Hello, sister.*)
 
@@ -2739,7 +2771,7 @@ Nichole stared at the back of the student's head in front of her. She couldn't f
 
 10:15.
 
-Mrs. Hatcher sat in a plastic chair right next to her. Every time Nichole moved her arm to adjust her glasses, Mrs. Hatcher jumped.
+Mrs. Hatcher sat in a plastic chair right next to her. Every time Nichole moved her arm to brush her bangs back, Mrs. Hatcher jumped.
 
 "Do you need something, honey? Do you need a tissue? Do you need the device?" Mrs. Hatcher hovered, her hand hovering inches from Nichole's arm, terrified to touch but unable to stop interfering.  
 
@@ -2809,7 +2841,7 @@ He held her until he felt her grip loosen, just a fraction.
 
 "Hungry?" he asked, pulling back to look at her.
 
-Nichole adjusted her glasses, which had been knocked askew by the hug. She took a deep breath and nodded. She tapped her armrest. Pizza.
+Nichole smoothed her hair, which had been mussed by the hug. She took a deep breath and nodded. She tapped her armrest. Pizza.
 
 "Let's roll."
 
@@ -2856,6 +2888,10 @@ Patrick took a bite of his pizza and grinned. "Yeah. Much better."
 ## The Smoke Test
 
 ### The Area of Rescue & The Return
+
+**Date:** 2002-04-12 at 10:15 America/New_York
+
+![As a rectangular red wall fire-alarm strobe flashes above Stairway A at Northwood High School, seventeen-year-old Patrick Bennett carries Nichole safely in his arms down toward the crowded halfway switchback landing in full defiance of the teacher standing with a clipboard behind her empty purple manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e003-c002-p001-stairway-carry.jpg)
 
 #### The Area of Rescue
 
@@ -2933,7 +2969,7 @@ He spun the wheelchair around, shielding Nichole from the strobe with his own bo
 
 She didn't move. She was in full sensory lockdown.
 
-Patrick reached out and grabbed her wrists, pulling her hands away from her ears. Her eyes snapped open, wide and terrified behind her glasses.
+Patrick reached out and grabbed her wrists, pulling her hands away from her ears. Her eyes snapped open, wide and terrified.
 
 "Code Black," Patrick shouted. "Arms up!"
 
@@ -3067,7 +3103,7 @@ Patrick squeezed back. He looked at the teacher.
 
 He turned his head, engaging the "Secret Agent" protocol his father had given him.
 
-"Mark me present, or mark me absent," Patrick said, turning his back on the teacher to check Nichole’s glasses. "But I'm not moving."
+"Mark me present, or mark me absent," Patrick said, turning his back on the teacher to check Nichole’s breathing. "But I'm not moving."
 
 Mr. Henderson sputtered for a moment, looking at the defiant boy and the terrified girl clutching his hand. He looked at the smoke. He made a checkmark on his clipboard.
 
@@ -3206,6 +3242,8 @@ He carried her across the asphalt desert of the bus loop, a one-man transport un
 ## Planning for the Future
 
 ### Transitioning Nichole’s IEP & The Offer
+
+**Date:** 2002-10-18 at 13:30 America/New_York
 
 #### Transitioning Nichole’s IEP
 
@@ -3502,6 +3540,8 @@ And that was exactly what she had wanted all along.
 
 ### Part 1: The First Shift
 
+**Date:** 2002-10-18 at 19:30 America/New_York
+
 The house was cooling down after the heat of the day. The central air hummed a low, steady rhythm.
 
 In the hallway, outside the main bathroom, the mood was focused. This wasn't just "bath time." It was orientation.
@@ -3765,6 +3805,10 @@ Nichole let out a long, contended sigh. She didn't need a nightlight. She didn't
 She closed her eyes. The Bennett Machine powered down for the night, fully operational.
 
 ### Part 2: The Certification & The Maintenance Crew
+
+**Date:** 2002-11-09 at 09:00 America/New_York
+
+![Seventeen-year-old Patrick Bennett kneeling beside Nichole’s purple manual wheelchair in their warm Delaney Street kitchen, proudly holding his newly earned care certification card angled toward Nichole’s eyes.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e004-c002-p002-the-certification.jpg)
 
 #### The Certification
 
@@ -4160,6 +4204,8 @@ The deal was sealed. They were going to college.
 
 ### Part 1: The Breach & The Search
 
+**Date:** 2003-06-14 at 14:00 America/New_York
+
 #### The Breach
 
 The air in the gymnasium was thick enough to chew. It smelled of floor wax, corsage flowers, and the nervous sweat of four hundred teenagers.
@@ -4507,6 +4553,8 @@ Patrick wrapped his arms around her, pulling her dusty, trembling body against h
 
 ### Part 2: The Promise
 
+**Date:** 2003-06-14 at 15:15 America/New_York
+
 Patrick dragged the *Titan AeroMotion* out of the gymnasium and into the cool, quiet hallway. The heavy doors swung shut, muting the relentless blaring of the band to a dull thrum.
 
 He hit the brakes. He immediately knelt in front of the chair.
@@ -4654,6 +4702,10 @@ They stayed there under the tree for an hour, ignoring the graduation parties st
 ## The Reset
 
 ### Damage Control & The War Room
+
+**Date:** 2003-06-14 at 18:30 America/New_York
+
+![Eighteen-year-old Nichole Bennett in her purple manual wheelchair and her twin brother Patrick leaning over unfolded East Coast highway maps and notebooks on their lamp-lit Virginia Beach coffee table.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e005-c002-p001-delaney-war-room.jpg)
 
 #### Damage Control
 
@@ -4921,6 +4973,8 @@ She reached for her VocaLink. The screen glowed in the afternoon light.
 
 ### The 'Free' Laptop Trap & The Commuter Special
 
+**Date:** 2003-06-21 at 09:30 America/New_York
+
 #### The "Free" Laptop Trap
 
 The spreadsheet on the Bennett family’s kitchen table on Delaney Street was color-coded. Ellen had spent the last two weeks calling admissions offices, mapping out a tour schedule that would take them across the state.
@@ -4978,7 +5032,7 @@ They were funneled into a windowless conference room. The fluorescent lights buz
 
 "But we set you up for success. In fact, if you sign the enrollment agreement today, Patrick, both you and..." Kyle paused, his smile freezing as he looked down at his yellow notepad. He squinted at his own handwriting. "...Nikki? Nicole. Both of you will walk out today with a brand-new, top-of-the-line laptop. Absolutely free."
 
-The air in the room instantly chilled. Nichole’s eyes narrowed behind her glasses. *Nikki* was Patrick’s word. It was a brother’s privilege, earned through years of shared beds and midnight spasms. Coming from this stranger in a cheap suit, it sounded like a slur.
+The air in the room instantly chilled. Nichole’s eyes narrowed beneath her bangs. *Nikki* was Patrick’s word. It was a brother’s privilege, earned through years of shared beds and midnight spasms. Coming from this stranger in a cheap suit, it sounded like a slur.
 
 Kyle didn't notice the glare. He reached beneath the table and produced two heavy, black plastic clamshells, sliding them across the table.
 
@@ -5207,6 +5261,12 @@ Nichole tapped her VocaLink screen.
 
 ### Part 1: The Valley of Hope & The Barracks
 
+**Date:** 2003-06-27 at 10:00 America/New_York
+
+![The flat-roofed 1960s red-brick Bates-Harding Building at Roosevelt Rehabilitation Center in Fishersville, Virginia against the Blue Ridge Mountains, showing the visually segregated Redmond Hall doorway on the left, the ramped Admissions entrance on the right, and the campus lawn directory sign.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c002-p001-rrc-bates-harding-exterior.jpg)
+
+![Inside the sunken green-and-white terrazzo lobby of the Bates-Harding Building at Roosevelt Rehabilitation Center, showing the sliding-glass check-in counter, the terrazzo steps leading toward the Redmond Hall double doors, and the elevator set beside the load-bearing cinder-block corridor wall.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c002-p001-rrc-bates-harding-lobby.jpg)
+
 #### The Valley of Hope
 
 The drive was a seduction.
@@ -5357,37 +5417,35 @@ They rolled through the doors, not as a client and a case file, but as a unit.
 
 Swayne pursed his lips but gestured toward the back of the lobby. "Fine. Follow me to Redmond Hall."
 
-The architecture of the building was confusing. The lobby they were standing in was essentially a sunken level. The main corridor of the facility was visible directly ahead of them, but it was elevated exactly three feet higher—separated by a short flight of three terrazzo steps.
+The architecture of the building was confusing. The lobby they were standing in was essentially a sunken level. The main corridor of the facility was visible directly ahead of them beyond a set of double doors, elevated above the terrazzo floor by shallow terrazzo steps—while a thick, load-bearing painted cinder-block wall boxed in the right side of the landing.
 
 "Stairs," Patrick noted, looking at the obstacle.
 
-"The elevator is right there," Swayne said, pointing to a standard metal elevator door set into the wall next to the stairs.
+"The elevator is right there," Swayne said, pointing to a standard brushed-metal elevator door set into the lobby wall to the right of that load-bearing masonry partition.
 
-Patrick pushed the button. The doors slid open. It was a standard, full-sized elevator that also served the basement level.
+Patrick pushed the button. The doors slid open. It was a standard, full-sized elevator that also served the basement level. Because the cinder-block corridor wall beside the steps was structural and load-bearing, the state engineers who retrofitted the building had been forced to work with what they had—sinking the shaft to the side of the bearing wall rather than cutting into the landing itself.
 
 Patrick rolled Nichole inside. Tom and Ellen squeezed in behind them.
 
-"We'll meet you at the top," Swayne called out.
+"We'll meet you around back," Swayne called out.
 
 The doors closed, sealing them in.
 
-Swayne and Sarah simply walked up the three steps.
+Out in the lobby, Swayne and Sarah simply walked up the terrazzo steps, pushed through the doors at the far end of the landing, took a right, and took another right around the back of the load-bearing wall.
 
-Inside the elevator, Patrick pressed the button for the Main Level. The machinery hummed. The car rose slowly, traveling a vertical distance of only thirty-six inches. It felt ridiculous—waiting for the doors to close, the slow lurch upward, the wait for the doors to open—just to traverse a distance that Swayne had walked in two seconds.
+Inside the elevator, Patrick pressed the button for the Main Level. The machinery hummed. The car rose slowly, traveling only a few feet of vertical distance. On the surface it felt like a monument to bureaucratic waste—waiting for heavy steel doors to close, lurching upward a matter of inches, waiting for the latch to release—all because fifty-year-old concrete and cinder block refused to budge.
 
 *Ding.*
 
-The doors opened. They exited straight out the back door of the elevator car, emerging onto the upper level.
+The rear doors opened. They exited straight out the back of the elevator car into the side corridor behind the bearing wall, where Swayne was already waiting and checking his watch.
 
-Swayne was already there, checking his watch.
+"This way," Swayne said, turning down the hall.
 
-"This way," Swayne said, turning to the left.
+They followed him deeper into the wing. The Admissions feel of the lobby was gone. This corridor was wide, quiet, and lined with heavy wooden handrails. The air smelled different here—less like paper, more like rubbing alcohol and cafeteria food.
 
-They followed him down the corridor. The "Admissions" feel of the lobby was gone. This hallway was wide, quiet, and lined with heavy wooden handrails. The air smelled different here—less like paper, more like rubbing alcohol and cafeteria food.
+They reached the inner security boundary of Redmond Hall.
 
-A sign on the wall read: REDMOND HALL.
-
-"This is where Nichole would live," Swayne said, his keys jingling as he stopped in front of a set of heavy double doors. "As I mentioned... it is a secure unit."
+"This is where Nichole would live," Swayne said, his keys jingling as he stopped in front of the unit's locked doors. "As I mentioned... it is a secure unit."
 
 Nichole looked at the doors. They didn't look like they were designed to keep the world out. They looked like they were designed to keep the "patients" in.
 
@@ -5527,7 +5585,9 @@ Tom and Ellen exchanged a look behind Swayne’s back. It was a look of grim det
 
 ### Part 2: The Rec Hall & The Safe House
 
-**Date:** 2004-07-12 at 13:40 America/New_York
+**Date:** 2003-06-27 at 13:40 America/New_York
+
+![Childhood memory at Aunt Sherry’s Shenandoah Valley farm in Annex, Virginia: young Patrick sitting in the white clover with his arm around Nichole beside her parked black manual wheelchair and two gentle black-and-white Border Collies, with the white clapboard wraparound-porch farmhouse, wooden wheelchair ramp, white pasture fence, and grazing sheep behind them.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c002-p002-sherry-farm-childhood-meadow.jpg)
 
 #### 1:40 PM — The Rec Hall
 
@@ -5873,6 +5933,10 @@ She reached for her VocaLink.
 "Damn right," Sherry smiled. "Vermont or bust."
 
 ### Part 3: The Pasture & The Night Watch
+
+**Date:** 2003-06-27 at 17:30 America/New_York
+
+![Eighteen-year-old Nichole Bennett in her purple Titan AeroMotion manual wheelchair with Patrick standing beside her under a sugar maple tree by a split-rail pasture fence watching sheep graze at sunset against the Blue Ridge Mountains.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c002-p003-shenandoah-pasture.jpg)
 
 #### The Pasture
 
@@ -6228,6 +6292,10 @@ She drifted back to sleep, held tight by her brother and guarded by a farm cat w
 
 ### Part 4: The Morning Report & The Pivot
 
+**Date:** 2003-06-28 at 09:00 America/New_York
+
+![Golden morning sunbeams cutting across Sherry’s Shenandoah farmhouse living room as exhausted Nichole and Patrick sleep curled safely under a patchwork quilt on the pull-out sofa bed while Barnaby the fluffy orange cat stands sentry on the armrest beside Nichole’s purple manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c002-p004-farmhouse-barnaby-watch.jpg)
+
 #### The Morning Report
 
 The sun was already high, cutting through the sheer curtains and warming the dust motes dancing in the air.
@@ -6420,6 +6488,8 @@ He stood up and grabbed his duffel bag, moving with a renewed energy.
 ## Virginia Dominion University
 
 ### Part 1: The Thirteen-Hour Problem & The Tower of Words
+
+**Date:** 2003-06-30 at 08:30 America/New_York
 
 #### The Thirteen-Hour Problem
 
@@ -6764,6 +6834,8 @@ MY. FLOOR.
 
 ### Part 2: The Sanctuary & The Dealbreaker
 
+**Date:** 2003-06-30 at 11:15 America/New_York
+
 #### The Sanctuary
 
 "Going down!" Megan announced, pressing the call button in the 8th-floor lobby.
@@ -7087,7 +7159,7 @@ She led them to the rear exit of Webb Center. Unlike the wide, automatic sliding
 
 The ramp was technically compliant, but barely. It was narrow—maybe thirty-two inches wide—with rusted metal railings that felt too close for comfort. It had a single intermediate landing halfway down, but even that felt tight, forcing Patrick to execute a sharp, precise ninety-degree turn to continue the descent without scraping the rims against the concrete wall.
 
-"Grandfather clause," Patrick diagnosed, expertly steering the heavy power chair through the tight corner of the landing. "This passes code, but just by the skin of its teeth."
+"Grandfather clause," Patrick diagnosed, expertly steering the purple manual chair through the tight corner of the landing. "This passes code, but just by the skin of its teeth."
 
 They survived the descent and crossed a patch of hot pavement to Dominion Hall, a mid-rise brick building that housed the incoming freshman class.
 
@@ -7168,6 +7240,8 @@ Apartment. Key. Front door. Freedom.
 She was ready for Vermont. Because now she knew exactly what "Normal" looked like, and she knew she could build it herself if she had to.
 
 ### Part 3: The Retreat
+
+**Date:** 2003-06-30 at 14:00 America/New_York
 
 "Alright, nobody melts on my watch," Megan announced, wiping a bead of sweat from her forehead. "We are taking the scenic—and air-conditioned—route back."
 
@@ -7276,11 +7350,13 @@ Bring it on, Vermont.
 
 ### Part 1: The Peninsula Run & The New Jersey Layover
 
+**Date:** 2003-07-01 at 06:00 America/New_York
+
 #### The Peninsula Run
 
 The expedition began in the blue-gray light of dawn.
 
-The Liberty Trekker sat in the driveway, its suspension compressed under the weight of luggage, a cooler full of sandwiches, and the heavy, purple power chair locked into the passenger position.
+The Liberty Trekker sat in the driveway, its suspension compressed under the weight of luggage, a cooler full of sandwiches, and the purple *Titan AeroMotion* manual chair locked into the passenger position.
 
 Tom Bennett walked around the vehicle, kicking the tires. He checked the oil. He checked the lift hydraulics. This wasn't a grocery run; this was a thirteen-hour tactical insertion into New England.
 
@@ -7608,6 +7684,8 @@ Nichole looked at the campus through the van window. It looked huge. It looked r
 
 ### Part 2: The Machine at Rest & The Hopeful Morning
 
+**Date:** 2003-07-01 at 20:30 America/New_York
+
 #### The Machine at Rest
 
 Aunt Carol’s sedan led the way down State Route 27, her taillights glowing red in the dusk as the heavy Bennett van followed closely behind.
@@ -7748,6 +7826,8 @@ Patrick wiped a crumb from Nichole’s chin and stood up. He grabbed the push ha
 
 ### Part 1: The Green Mountain Haul
 
+**Date:** 2003-07-02 at 14:00 America/New_York
+
 By two o'clock on the afternoon of July 2, 2003, the transition was subtle at first, then undeniable. The grey industrial sprawl of the New Jersey Turnpike and the congested loops of the New York State Thruway had given way to something greener, cleaner, and infinitely more open.
 
 They were on Interstate 91 now, cutting a straight line north. The billboards for personal injury lawyers vanished, replaced by signs for maple syrup, antique barns, and ski resorts.
@@ -7825,6 +7905,8 @@ Nichole smiled against the pillow, the scent of pine still lingering in her memo
 The machine was powered down and ready to recharge overnight.
 
 ### Part 2: Putney College Open House
+
+**Date:** 2003-07-03 at 08:00 America/New_York
 
 At eight o'clock in the morning, the Vermont air was crisp, lacking the heavy, wet humidity of a Virginia summer. It felt like a fresh start.
 
@@ -8119,6 +8201,10 @@ He didn't wait for permission. He pulled back on the handles, spinning the Titan
 
 ### Part 3: The Drive Back & The Fuel Stop
 
+**Date:** 2003-07-03 at 12:15 America/New_York
+
+![At dusk on rain-slicked asphalt outside a glowing New England motor lodge, eighteen-year-old Patrick Bennett carries Nichole in their signature Deadlift Hug from the open family van toward her waiting purple Titan AeroMotion manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c005-p003-deadlift-hug-carry.jpg)
+
 #### The Drive Back
 
 At 12:15 PM, they moved fast across the parking lot. Patrick wasn't pushing casually; he was marching. He wanted her away from this place. He wanted her away from the people who saw her as a liability and him as a threat.
@@ -8362,6 +8448,8 @@ The lights went out. The rain continued to fall in the Vermont dark, but inside 
 ## An Ocean of an Idea
 
 ### Part 1: The New Jersey Pivot
+
+**Date:** 2003-07-04 at 10:00 America/New_York
 
 The drive south was a study in geographical transitions. They left the pastoral, rolling hills of Vermont and cut through the western edge of Massachusetts.
 
@@ -8670,6 +8758,8 @@ He closed the laptop lid.
 
 ### Part 2: The Juggernaut & The Ocean State Option
 
+**Date:** 2003-07-05 at 09:30 America/New_York
+
 #### The Juggernaut
 
 The fog of the previous day had burned off, leaving behind a brilliant, sunny Saturday.
@@ -8938,6 +9028,8 @@ Nichole let out a loud, joyous laugh—a bubbling, throaty sound that made a few
 
 ### Part 3: The Ocean State Arrival
 
+**Date:** 2003-07-05 at 19:30 America/New_York
+
 The drive up I-95 from New Jersey was a blur of exhaustion and sudden, renewed adrenaline. They crossed the state line from Connecticut into Rhode Island as the sun was setting, the sky bruising a deep purple over the Atlantic.
 
 "Okay, look sharp," Tom said, checking the overhead signs. "We want Exit 4."
@@ -9039,6 +9131,10 @@ Nichole reached for her cup of soda on the tray. Patrick helped her lift it. The
 ## The Commuter Loop
 
 ### Part 1: The Holy Cow & The Bull Run
+
+**Date:** 2003-07-06 at 08:30 America/New_York
+
+![Nichole Bennett secured in her purple manual wheelchair beside panoramic cabin windows aboard the Narragansett Bay catamaran ferry while Patrick points out toward the approaching Braxton harbor skyline.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c007-p001-narragansett-ferry.jpg)
 
 #### The Holy Cow
 
@@ -9331,6 +9427,8 @@ BSU offered a subterranean highway built for wheels, protected from the elements
 Nichole didn't just feel accommodated here. She felt prioritized. For the first time on the tour, the world wasn't just tolerating the Machine. It was built for it.
 
 ### Part 2: The Braxton Link & The Upgrade
+
+**Date:** 2003-07-06 at 11:30 America/New_York
 
 #### The Braxton Link
 
@@ -9641,9 +9739,11 @@ She tapped her VocaLink for the last time that day.
 
 ## The Gap Year Protocol
 
-### Part 1: Delaney Street, Virginia Beach, Virginia & The Departure
+### Part 1: The Disassembly & The Departure
 
-#### The Disassembly Date: July 8, 2003 Time: 6:30 PM Location: Delaney Street, Virginia Beach, Virginia
+**Date:** 2003-07-08 at 18:30 America/New_York
+
+#### July 8, 2003 — The Disassembly
 
 The thirteen-hour drive south felt different than the drive north. The crushing weight of the Putney College disaster had been left somewhere in the Green Mountains, replaced by the humming energy of a concrete plan.
 
@@ -9940,6 +10040,8 @@ Nichole reached up and patted Mark’s arm. She clicked her mouse.
 Mark laughed, the tension breaking. "Damn right. Now, let's go figure out how to work that fancy new tub."
 
 ### Part 2: The Visitor & The Hydrostatic Lock
+
+**Date:** 2003-09-21 at 14:15 America/New_York
 
 #### The Visitor
 
@@ -10287,6 +10389,8 @@ He lifted her back into her chair. The Bennett Machine was serviced, refueled, a
 
 ### Part 3: The Milestone Payment & The Credential Hunt
 
+**Date:** 2003-10-12 at 10:00 America/New_York
+
 #### The Milestone Payment
 
 The real reason Uncle Mark had chosen the ranch on West Main Road wasn't just the zero-step entrance or the proximity to the bus line. It was the roofline.
@@ -10561,6 +10665,8 @@ Nichole smiled. She tapped her screen.
 ## The Independent Grid
 
 ### Part 1: The Commute & The Mole Lifestyle
+
+**Date:** 2003-11-04 at 06:28 America/New_York
 
 #### The Commute
 
@@ -10857,6 +10963,8 @@ Patrick laughed. "Bennett Dynamics. I like the sound of that."
 The Gap Year wasn't just about learning to ride the bus anymore. It was about prep work. They had found their major. They had found their campus. Now, they just had to get accepted.
 
 ### Part 2: The Commuter Waiver & The Credential Check
+
+**Date:** 2003-11-04 at 10:30 America/New_York
 
 #### The Commuter Waiver
 
@@ -11194,6 +11302,8 @@ Nichole tapped her screen.
 
 ### Part 3: The Detour and The Grid & The Debrief
 
+**Date:** 2003-11-18 at 14:30 America/New_York
+
 #### The Detour and The Grid
 
 The wind outside had shifted from a brisk autumn chill to a howling gale.
@@ -11413,6 +11523,8 @@ Patrick grinned, clinking his glass against Nichole's. "Now, pass the gravy. We 
 ## The Fleet Upgrade
 
 ### Part 1: The Dual-Grid Dilemma & The Christmas Compiler
+
+**Date:** 2003-12-15 at 11:00 America/New_York
 
 #### The Dual-Grid Dilemma
 
@@ -11787,6 +11899,10 @@ She launched the new software. The heavy loading screen of *Quantum Studio 2003*
 
 ### Part 2: The Winter Test & The Silent Investor
 
+**Date:** 2003-12-24 at 17:00 America/New_York
+
+![Eighteen-year-old Nichole and Patrick Bennett in long-sleeve winter flannel pajamas sleeping curled warmly together under a thick winter duvet in the dim amber generator-lit glow of their Portsmouth bedroom while Christmas Eve blizzard snow swirls outside and her purple manual wheelchair sits beside the bed.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e007-c001-p002-christmas-blizzard-cuddle.jpg)
+
 #### The Winter Test
 
 The Nor'easter hit Aquidneck Island just as the sun went down on Christmas Eve.
@@ -12137,6 +12253,8 @@ Nichole looked at the binder. She tapped her screen.
 
 ### Part 3: The Final Transfer
 
+**Date:** 2004-01-06 at 11:00 America/New_York
+
 The first week of January was brutally cold. A fresh layer of snow blanketed Aquidneck Island, and the wind coming off the bay was sharp enough to sting the eyes.
 
 But the new Liberty commercial transport van didn't flinch. Its heavy-duty, all-wheel-drive chassis cut through the unplowed lanes of the historic cemetery with absolute authority.
@@ -12202,6 +12320,8 @@ The gap year had taken their grandmother, but she hadn't left them behind. She h
 ## The Commuter Protocol
 
 ### Part 1: The Intake & The Liability Lie
+
+**Date:** 2004-01-22 at 09:30 America/New_York
 
 #### The Intake
 
@@ -12522,6 +12642,10 @@ Nichole didn't look back. She looked forward, toward the subway station, toward 
 
 ### Part 2: The Bridge Fund & The Zero-Barrier Routine
 
+**Date:** 2004-03-18 at 16:00 America/New_York
+
+![Inside the sheltered red-brick parking garage of The Foundry Lofts on a snowy late-winter day, Patrick carries Nichole in his arms from their open silver commercial van toward her purple manual wheelchair with a plaid wool blanket draped over its backrest.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e007-c002-p002-foundry-garage-carry.jpg)
+
 #### The Bridge Fund
 
 The mail arrived at 4:00 PM. By 4:30 PM, the kitchen table at the Fortress was covered in confetti, and Uncle Mark was pouring sparkling cider into everyone's glasses.
@@ -12717,7 +12841,7 @@ They dropped it onto the low-profile platform frame Patrick had assembled.
 
 Nichole rolled into the room. She inspected the setup. For the first time, their sleeping arrangement wasn't a compromise or a "medical necessity" squeezed into a guest room. It was the centerpiece of the master suite.
 
-To the left of the bed, they set up the charging station: outlets for the Apex ConvertiBook, the Titan AeroMotion batteries, and the emergency backup suction machine.
+To the left of the bed, they set up the charging station: dedicated outlets for the Apex ConvertiBook, the spare VocaLink battery pack, and the emergency backup suction machine.
 
 It wasn't just a bedroom. It was the Recharge Bay.
 
@@ -12799,7 +12923,7 @@ He turned away from the window.
 
 "How about we test that front-loading washer? I think I sweated through this shirt."
 
-Nichole spun her chair around, her motor whining happily on the polished concrete.
+Patrick gripped the push handles and spun her chair cleanly around, the high-pressure tires whispering smoothly across the polished concrete.
 
 <aac>Game. On.</aac>
 
@@ -12901,6 +13025,10 @@ For the first time, they didn't just sleep. They rested.
 
 ### Part 1: The Zero-Friction Protocol & The Safe Harbor
 
+**Date:** 2004-04-10 at 08:30 America/New_York
+
+![Nineteen-year-old Patrick Bennett briskly pushing Nichole in her purple Titan AeroMotion manual wheelchair along the smooth concrete path beside historic cobblestones on the sunlit Braxton Riverwalk with red-brick mill lofts behind them.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e007-c003-p001-braxton-riverwalk.jpg)
+
 #### The Zero-Friction Protocol
 
 The sun hit the industrial windows of The Foundry Lofts, filling the room with a warm, brilliant light.
@@ -12976,7 +13104,7 @@ Patrick rinsed the bowls and put them in the dishwasher.
 
 "Ready to roll out, Nikki?"
 
-Nichole spun her chair toward the door. The batteries on the Titan AeroMotion were fully charged. The tires were pumped. The grid was waiting.
+Patrick gripped the handles and pivoted her chair toward the door. Her VocaLink battery was topped off. The high-pressure tires were pumped firm. The grid was waiting.
 
 <aac>Launch.</aac>
 
@@ -12996,7 +13124,7 @@ This was the ultimate accessibility test.
 
 But the city had recently renovated the path. Beside the charming-but-bumpy cobblestones was a wide, smooth strip of poured concrete, specifically designed for bikes and wheelchairs.
 
-Nichole rolled onto the smooth concrete. She picked up speed. The Titan AeroMotion hummed quietly, its suspension absorbing the tiny cracks in the pavement.
+Patrick steered Nichole onto the smooth concrete and picked up a brisk pace. The Titan AeroMotion rolled almost silently, its titanium frame absorbing the tiny cracks in the pavement.
 
 She looked out at the water. The river was busy with tugboats and the occasional BTA ferry cutting through the chop.
 
@@ -13270,6 +13398,8 @@ And for the next four years, no one was ever going to tell them "no" again.
 
 ### Part 2: The Gen-Ed Pact
 
+**Date:** 2004-05-14 at 19:30 America/New_York
+
 The sun had finally dipped below the skyline, painting the loft in cool twilight blues.
 
 Patrick and Nichole had migrated from the sofa to the "Command Center" in the second bedroom. It was time to test the university's digital infrastructure.
@@ -13429,6 +13559,8 @@ She was safe. She was secure. And she was home.
 ## The Sync
 
 ### The War Room
+
+**Date:** 2004-05-15 at 08:55 America/New_York
 
 The second bedroom of The Foundry Lofts looked like NAA Mission Control.
 
@@ -13658,6 +13790,8 @@ Patrick grinned, spinning his chair back to the monitors.
 ## The Fortress Test
 
 ### The Severed Link & The Sacred Trust
+
+**Date:** 2004-08-14 at 16:30 America/New_York
 
 #### The Severed Link
 
@@ -13953,6 +14087,8 @@ And he meant it. For as long as there was breath in his lungs, she would never h
 ## The First Semester
 
 ### Part 1: The Sorting Failure & The Tactical Retreat
+
+**Date:** 2004-08-27 at 13:00 America/New_York
 
 #### The Sorting Failure
 
@@ -14371,6 +14507,8 @@ But for now? For now, she was just ready for a nap.
 
 ### Part 2: The Fortress Weekend
 
+**Date:** 2004-08-28 at 08:15 America/New_York
+
 The Saturday before classes began was traditionally a day of chaos for freshmen.
 
 Across the city, in the dormitories of South Hall and West Hall, two thousand eighteen-year-olds were currently screaming over roommates, fighting for shower time in communal bathrooms, and trying to figure out how to do laundry without shrinking their jeans.
@@ -14401,7 +14539,7 @@ Nichole made a face. She tapped her screen.
 
 "Agreed," Patrick said. "But you know what they're doing right now? They're scanning the crowd. They're looking for dates. They're trying to find someone to hook up with."
 
-He looked at Nichole. The morning sun caught the silver rim of her glasses.
+He looked at Nichole. The morning sun caught the chestnut highlights in her bangs.
 
 "Can you imagine?" Patrick asked, his voice dropping to a low, horrified whisper. "Can you imagine bringing someone here?"
 
@@ -14579,6 +14717,8 @@ They slept. Monday was coming. But tonight, they were untouchable.
 ## The Machine in Motion
 
 ### Part 1: The Zero-Friction Morning & The Transit Chase
+
+**Date:** 2004-08-30 at 05:39 America/New_York
 
 #### The Zero-Friction Morning
 
@@ -14992,6 +15132,8 @@ Patrick locked the wheelchair down. He sat in the jump seat next to her, his kne
 The bus roared out of the station, turning onto Broadway. They were ten minutes early. The Machine was running hot, but it was running on time.
 
 ### Part 2: The Checkpoint Failure & The Treatment Protocol
+
+**Date:** 2004-10-12 at 08:52 America/New_York
 
 #### The Checkpoint Failure
 
@@ -15474,6 +15616,10 @@ He stood up to dim the lights. The Fortress was secure, the medicine was deploye
 
 ### Part 3: The Double Ambush & The Filing
 
+**Date:** 2004-11-04 at 13:15 America/New_York
+
+![Nineteen-year-old Nichole Bennett curled peacefully against Patrick’s chest in a deep-pressure sensory grounding cuddle on an oversized loveseat in Braxton State’s sunlit Second Floor Lounge, with her purple manual wheelchair parked right beside them.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e008-c002-p003-loveseat-reboot-cuddle.jpg)
+
 #### The Double Ambush
 
 The Second Floor Lounge was supposed to be a sanctuary. It was tucked behind the administrative offices, usually empty at this hour.
@@ -15860,6 +16006,8 @@ Patrick smiled. It was a fierce, proud smile.
 
 ### Part 4: The Loudmouth
 
+**Date:** 2004-11-05 at 12:30 America/New_York
+
 The Bull Pen was loud, smelling of fry grease and burnt coffee. A giant mural of the Braxton Bull snorted steam from the back wall.
 
 Kyle—"Varsity Jacket"—was holding court at a center table. He had a bag of frozen peas pressed to his wrist. Three of his buddies were listening, half-interested, half-skeptical.
@@ -15960,6 +16108,8 @@ David, the RA, watched him go. He picked up his cold pasta.
 ## Nichole Adapts
 
 ### Part 1: Engine Failure
+
+**Date:** 2005-09-14 at 06:00 America/New_York
 
 The alarm on the bedside table hummed its soft, gradual wake-up tone.
 
@@ -16453,6 +16603,10 @@ He placed it on the desk.
 
 ### Part 2: The Malpractice Shield & The Integration
 
+**Date:** 2005-09-16 at 10:00 America/New_York
+
+![Twenty-year-old Patrick Bennett in navy LPN scrubs with a stethoscope and badge holding open his clinical license and liability binder while shaking silver-haired Dr. Alistair Thorne’s hand beside Nichole smiling proudly in her purple manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e008-c003-p002-lpn-integration.jpg)
+
 #### The Malpractice Shield
 
 At ten o'clock on the morning of September 16, 2005, the printer on the desk was still warm from printing the license verification.
@@ -16577,7 +16731,9 @@ Nichole smiled. She clicked her mouse.
 
 ## The Procedure: "The Tune-Up"
 
-### Part 1: The Handover (The Night Before) Time: 8:00 PM & The Separation
+### Part 1: The Handover & The Separation
+
+**Date:** 2005-12-26 at 20:00 America/New_York
 
 #### The Handover (The Night Before)
 
@@ -16906,6 +17062,8 @@ Patrick took a breath. He touched the LPN badge clipped to his chest.
 
 ### Part 2: The War Room
 
+**Date:** 2005-12-27 at 09:15 America/New_York
+
 The waiting room TV was blaring a morning talk show discussing "Post-Holiday Detox Diets," but Patrick didn't hear it. He was deep in the operational manual for the new hardware.
 
 Through the large plate-glass windows, the gray sky had opened up again. The snow was falling harder now—small, dry flakes swirling in the wind, dusting the brown winter grass of the hospital courtyard but melting instantly on the heavily salted walkways.
@@ -16960,6 +17118,10 @@ Patrick stepped through the doors, crossing the threshold from "Waiting" to "Act
 ## Nichole’s Recovery
 
 ### Part 1: The Recovery Room & The Discharge
+
+**Date:** 2005-12-27 at 11:15 America/New_York
+
+![Patrick Bennett in navy LPN scrubs with his stethoscope, badge, and open clinical vitals binder sitting beside Nichole’s Step-Down hospital bed holding her hand reassuringly as winter snow falls outside and her purple manual wheelchair rests nearby.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e008-c005-p001-lpn-step-down-partner.jpg)
 
 #### The Recovery Room
 
@@ -17322,6 +17484,8 @@ He pushed her through the doors and into the concrete echo of the parking garage
 
 ### Part 2: The 'Stiff Leg' Transfer & The Night Shift
 
+**Date:** 2005-12-28 at 19:30 America/New_York
+
 #### The "Stiff Leg" Transfer
 
 The drive from the hospital had been tense. The wipers on the van were slapping away a mix of rain and heavy, wet snow. The temperature was dropping, and the roads were transitioning from "wet" to "glazed."
@@ -17588,6 +17752,10 @@ He was the Caregiver. The power was on. And the Machine was still running.
 
 ### Part 3: New Year's Eve
 
+**Date:** 2005-12-31 at 21:30 America/New_York
+
+![Twenty-year-old twins Nichole and Patrick Bennett cuddling closely together under a navy quilted weighted blanket on their wide plush Foundry Lofts sofa on a snowy New Year’s Eve, with Patrick holding a plain ceramic coffee mug and Nichole’s everyday tumbler of apple cider with a straw on the coffee table.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e008-c005-p003-foundry-new-years-eve.jpg)
+
 The loft didn't look like a party venue. It looked like a high-end recovery suite.
 
 The main lights were dimmed to reduce sensory input. The TV was on low volume. The air smelled of rubbing alcohol (from Patrick’s frequent hand sanitizing) and the savory warmth of the slow cooker Tom and Ellen had brought.
@@ -17759,6 +17927,10 @@ He closed his eyes. The Machine powered down.
 ## The Routine
 
 ### Part 1: The Winter Siege & The Physical Toll
+
+**Date:** 2006-01-24 at 08:00 America/New_York
+
+![In their sunlit Foundry Lofts bedroom on a snowy winter afternoon, Patrick in navy LPN scrubs gently guides a passive range-of-motion stretch on Nichole’s leg while maintaining calm, trusting eye contact, with her PT logbook, purple manual wheelchair, and Travel Keyboard nearby.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e008-c006-p001-lpn-range-of-motion.jpg)
 
 #### The Winter Siege
 
@@ -18158,6 +18330,8 @@ It was the only communication needed.
 
 ### Part 2: The Downgrade
 
+**Date:** 2006-02-14 at 09:00 America/New_York
+
 The calendar on the wall had a big red circle around FEB 14.
 
 It wasn't for Valentine's Day. Neither of them had dates. It was for "Day Release."
@@ -18351,6 +18525,10 @@ Patrick looked at Nichole. They shared a look of absolute, terrifying confidence
 
 ### The Outcome
 
+**Date:** 2007-05-04 at 14:00 America/New_York
+
+![Twenty-two-year-old Nichole Bennett in her purple manual wheelchair with her laptop on her clear tray and Patrick wearing his prototype haptic wristband presenting their joint wheelchair sensor schematic to professors at Braxton State University.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e009-c001-p001-joint-capstone-defense.jpg)
+
 They spent the rest of their junior year practically living between the engineering lab and the quiet floors of the library.
 
 At the workbench, Patrick taught himself to code primarily in C++ to drive the microcontroller and practiced soldering delicate sensor arrays directly into the upholstery of the wheelchair without compromising the cushion's comfort. Beside him, Nichole mastered Vertex FrameMaster and industrial design standards. She didn't settle for plain text; page by page, she drafted clean vector diagrams of her own chair, mapping and labeling every sensor array.
@@ -18364,6 +18542,10 @@ This project wasn't just homework. The Bennett Haptic Interface—the BHI—beca
 ## Graduation
 
 ### The Protocol Negotiation & The 'Cool Suit' Modification
+
+**Date:** 2008-05-17 at 13:00 America/New_York
+
+![Twenty-three-year-old twins Nichole and Patrick Bennett in black graduation caps and gowns holding navy diploma folders on the sunny campus plaza at Braxton State University with Nichole seated in her purple manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e010-c001-p001-braxton-commencement.jpg)
 
 #### The Protocol Negotiation
 
@@ -18578,6 +18760,10 @@ Patrick squeezed back.
 
 ### The Incorporation & The Tablet Revolution
 
+**Date:** 2010-04-03 at 10:00 America/New_York
+
+![Twenty-five-year-old Nichole and Patrick Bennett in their sunlit exposed-brick Bennett Dynamics loft office smiling together at a newly unboxed touchscreen tablet angled toward their eyes beside their engineering workbench.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e011-c001-p001-bennett-dynamics-tablet.jpg)
+
 #### The Incorporation
 
 The morning sun flooded through the floor-to-ceiling windows of Unit 404.
@@ -18686,6 +18872,8 @@ She tapped her armrest. *Get it.*
 
 ### The Last Funeral & The Return
 
+**Date:** 2042-10-18 at 15:00 America/New_York
+
 #### The Last Funeral
 
 The house was quiet. The kind of quiet that feels heavy, like a dust sheet draped over furniture.
@@ -18777,6 +18965,10 @@ Patrick lay back on the bed, staring at the ceiling. He didn't have to worry abo
 ## The Slow Rust
 
 ### The First Breakdown & The Final Perimeter
+
+**Date:** 2046-05-14 at 10:30 America/New_York
+
+![Sixty-year-old Nichole Bennett in her purple-accented power wheelchair along a hydrangea-lined Portsmouth garden path with two separate portable oxygen units mounted side-by-side on the back of her chair—the left unit routed to Nichole’s nasal cannula and the right unit routed independently to Patrick smiling beside her.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e012-c002-p001-portsmouth-shared-breath.jpg)
 
 #### The First Breakdown
 
@@ -18877,7 +19069,11 @@ Patrick lay there, listening to the soft gurgle of the catheter line. He looked 
 
 ## The Synchronized Shutdown
 
-### The Master Suite, West Main Road, Portsmouth, RI & The Legacy
+### The Master Suite & The Legacy
+
+**Date:** 2058-02-14 at 21:00 America/New_York
+
+![Golden winter sunrise over Narragansett Bay illuminating a warm oak nightstand holding Nichole’s black synthetic cutting-board Travel Keyboard—with its left oval handle, green YES and red NO strips, four corner labels, yellow QWERTY keys, and bottom spacebar—beside her closed dark-gray laptop and glass tablet.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e013-c001-p001-legacy-nightstand.jpg)
 
 #### February 14, 2058 — The Master Suite
 
