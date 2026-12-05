@@ -251,6 +251,8 @@
 |The Breakers / Vanderbilts|Stanton's Reach / The Stantons|Gilded Age mansion and the associated wealthy family.|
 |Mystic Aquarium|Coastal Wonders Marine Center|Marine aquarium.|
 |Virginia Aquarium & Marine Science Center|Chesapeake Bay Aquarium|Marine aquarium and coastal science center in Virginia Beach, VA.|
+|Kempsville Recreation Center (Virginia Beach, VA)|Fairlawn Recreation Center (Marlborough Drive off Princess Anne Road, Virginia Beach, VA)|Beloved municipal recreation center (`1977–2015` original brown-brick & steep unpainted concrete lobby ramp building; `June 2017–Present` 87,116-sq-ft glulam "Sand Dune Fence" facility with 3 Assisted Care changing suites; see `universal-lore/locations/fairlawn-recreation-center/fairlawn-recreation-center.md`).|
+|Planet Fitness (*"Judgement Free Zone"*, *"Lunk Alarm"*)|Galaxy Fitness (*"The Critic-Free Cosmos"*, *"Brute Siren"* / *"Brute Alarm"*)|Corporate neon-purple-and-yellow strip-mall gym chain whose 120-dB strobe klaxon drives the Whitmore/Callahan/Mercer family to choose the municipal **Fairlawn Recreation Center** instead (`books/samantha/e003`).|
 |Busch Gardens (Williamsburg)|Brewster Gardens: The Old World|Also known as The Old Country. Attractions: The Loch Serpent (Ness Monster), The Iron Aeronaut (Questor), The Shadow Wolf (Big Bad Wolf), The Siege Engine (Battering Ram), The Imperial Rapids (Roman Rapids), The Aquitaine Motorway (Le Mans).|
 |Water Country USA|Tidal Springs|Water park.|
 |D.A.R.E.|Project S.T.E.P.|School-based anti-drug program.|
