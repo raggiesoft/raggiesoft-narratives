@@ -4323,7 +4323,7 @@ Two weeks after flying home from Salt Lake City—resting flat on my right side 
 
 Then a cloudless, brilliant blue Tuesday morning arrived over Tidewater, and being home off the clock beside seventy-nine-year-old Grandpa Walter turned into a mercy none of us had seen coming.
 
-Instead of standing four blocks over surrounded by fifty store televisions when live CSN bulletins cut into the morning broadcast at three minutes past nine—first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of Chesapeake, and then federal air-traffic control ordering every commercial passenger airliner in America onto the ground at once—I was right there in Grandpa's family room when every landline circuit across Hampton Roads slammed into a rapid fast-busy tone.
+Three Tuesdays earlier my morning schedule would have had me four blocks over on the Home Theater sales floor; today I was right there in Grandpa's family room when live CSN bulletins cut into the morning broadcast at three minutes past nine—first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of Chesapeake, and then federal air-traffic control ordering every commercial passenger airliner in America onto the ground at once while every landline circuit across Hampton Roads slammed into a rapid fast-busy tone.
 
 Grandpa Walter didn't waste five minutes waiting on jammed phone lines. Slipping his faded dark-blue Navy cap onto his head, he backed his silver-tan four-door sedan straight down our driveway and drove over to Emerald Creek High School himself—standing steady in the crowded attendance office after second-block Latin III to sign frightened seventeen-year-old Gwen out in person and bring her straight back through our front door.
 
@@ -4337,7 +4337,7 @@ With the front deadbolt turned and all four of our matte-silver and matte-charco
 
 #### 3:30 PM — Eighteen Candles, CCHR via Ray's Living-Room Phone, and Door 205
 
-Pulling my wrist back from Gate Nine in Salt Lake City eight hours before Pasco had spared my body every scar of Washington—and carried me home into a quiet Chesapeake autumn beside Grandpa Walter and Gwen where every piece of our next chapter came together step by step.
+Pulling my wrist back from Gate Nine in Salt Lake City and treating my sitting-bone skin before infection could set in had carried me home into a quiet Chesapeake autumn beside Grandpa Walter and Gwen where every piece of our next chapter came together step by step.
 
 Right after landing home that August Monday morning, Danny from Blue Tech's warehouse and a Chesapeake sheriff's deputy stood ten minutes of civil standby outside Pinecrest Court to haul my full-sized bed, oak dresser, nineteen-inch television, silver VCR and DVD combo, and laptop safely into Grandpa's garage while I filed my ninety-day written lot non-renewal notice so my name would clear Mr. Pruitt's lease automatically at midnight on November thirtieth.
 
@@ -4662,7 +4662,7 @@ For the first two weeks back under Grandpa Walter's roof off Eden Way North—re
 
 Then Tuesday morning arrived under a cloudless, brilliant blue Tidewater sky, and being home off the clock beside seventy-nine-year-old Grandpa Walter turned into a quiet mercy neither of us had seen coming.
 
-Instead of standing four blocks away surrounded by fifty store televisions when live CSN bulletins cut into the morning broadcast at nine-oh-three—first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of our street, and then federal air-traffic control ordering every commercial passenger plane in the country onto the ground at once—I was right there in Grandpa's family room when every landline circuit across Chesapeake slammed into a rapid fast-busy tone.
+Three Tuesdays earlier my morning schedule would have had me four blocks away on the Home Theater sales floor; today I was right there in Grandpa's family room when live CSN bulletins cut into the morning broadcast at nine-oh-three—first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of our street, and then federal air-traffic control ordering every commercial passenger plane in the country onto the ground at once while every landline circuit across Chesapeake slammed into a rapid fast-busy tone.
 
 Grandpa Walter didn't waste five minutes waiting on dead telephone lines. Slipping his faded dark-blue Navy cap onto his head despite the thin, weathered lines around his mouth from his winter heart hospitalization, he backed his silver-tan four-door sedan straight down the driveway and drove over to Emerald Creek High School himself—standing steady in the crowded attendance office after second-block Latin III to sign frightened seventeen-year-old Gwen out in person and bring her straight back through our front door.
 
@@ -4927,7 +4927,7 @@ For the first two weeks back under Grandpa Walter's roof off Eden Way North—re
 
 Then Tuesday morning arrived under a cloudless, brilliant blue Tidewater sky, and being home off the clock beside seventy-nine-year-old Grandpa Walter turned into a mercy neither of us had seen coming.
 
-Instead of standing four blocks away surrounded by fifty store televisions when live CSN bulletins cut into the morning broadcast at nine-oh-three—first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of our street, and then federal air-traffic control ordering every commercial passenger plane in the country onto the ground at once—I was right there in Grandpa's family room when every landline circuit across Chesapeake slammed into a rapid fast-busy tone.
+Three Tuesdays earlier my morning schedule would have had me four blocks away on the Home Theater sales floor; today I was right there in Grandpa's family room when live CSN bulletins cut into the morning broadcast at nine-oh-three—first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of our street, and then federal air-traffic control ordering every commercial passenger plane in the country onto the ground at once while every landline circuit across Chesapeake slammed into a rapid fast-busy tone.
 
 Grandpa Walter didn't waste five minutes waiting on dead telephone lines. Slipping his faded dark-blue Navy cap onto his head despite the thin, weathered lines around his mouth from his winter heart hospitalization, he backed his silver-tan four-door sedan straight down the driveway and drove over to Emerald Creek High School himself—standing steady in the crowded attendance office after second-block Latin III to sign frightened seventeen-year-old Gwen out in person and bring her straight back through our front door.
 
@@ -5275,7 +5275,7 @@ Only nights on Grandpa's unfolded downstairs family-room sofa bed—where Puget 
 
 Ten days after Gateway Airlines set Gwen, Mallory, and me down at Norfolk International Airport—resting flat on my right side across Grandpa Walter's unfolded downstairs family-room sofa bed with my oral antibiotic bottle empty and my left sitting-bone dressing nearly healed closed—being home off the clock on a cloudless, brilliant blue Tuesday morning turned into a mercy none of us had seen coming.
 
-Instead of lying stranded three thousand miles away in a Seattle hospital ward—or standing four blocks down the street surrounded by fifty store televisions—I was right there in Grandpa Walter's family room when live CSN bulletins cut into the morning broadcast at three minutes past nine: first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of Chesapeake, and then federal air-traffic control ordering every commercial passenger airliner across the entire United States onto the ground at once while every telephone trunk line across Hampton Roads slammed into a rapid fast-busy tone.
+Home from Puget Sound General Hospital rather than stranded three thousand miles west, I was right there in Grandpa Walter's family room when live CSN bulletins cut into the morning broadcast at three minutes past nine: first from New York, then up in Northern Virginia at the Pentagon less than two hundred miles north of Chesapeake, and then federal air-traffic control ordering every commercial passenger airliner across the entire United States onto the ground at once while every telephone trunk line across Hampton Roads slammed into a rapid fast-busy tone.
 
 Already jumpy from ten nights of shallow, startled sleep since Pasco, my pulse hammered fast against my ribs at the distant thunder of military fighter patrols climbing out toward the bay—until seventy-nine-year-old Grandpa Walter reached calmly for his car keys and faded dark-blue Navy cap.
 

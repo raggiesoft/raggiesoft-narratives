@@ -14041,14 +14041,14 @@ I closed my eyes, letting the safety of the perimeter finally pull my exhausted 
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody**](#crossroads-path-keep-siblings-together-2001) — Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.
+1. [**Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody**](#crossroads-path-keep-siblings-together-2001) — Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—enjoying a carefree two-week vacation at Emerald Creek Mall and Delaney Street, staying side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.
 2. [**Assume Dad Will Just Rent an Apartment Across Town & Sign the Split Agreement**](#crossroads-path-accept-across-town-assumption-2001) — Trust the quiet lawyer's-office assumption that 'suitable housing' means staying in Virginia Beach—leading into the two-week August reprieve, Dad's sudden Vancouver call, and the mainline journey.
 
 ***
 
 # Story Path: Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody {#crossroads-path-keep-siblings-together-2001}
 
-*Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.*
+*Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—enjoying a carefree two-week vacation at Emerald Creek Mall and Delaney Street, staying side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.*
 
 *[← Return to the Story Crossroads](#crossroads-delaney-custody-clause-2001)*
 
@@ -14056,7 +14056,7 @@ I closed my eyes, letting the safety of the perimeter finally pull my exhausted 
 
 ## The Newport Loophole & Four Tidewater Years
 
-### Part 1: The Newport Loophole, Non-Severable Custody, & Dad's Solo Call
+### Part 1: The Newport Loophole & Non-Severable Custody
 
 **Date:** 2001-08-14 at 18:15 America/New_York
 
@@ -14106,51 +14106,309 @@ Standing up from the oak chair, Mom carried the crossed-out packet straight to t
 
 "Neither of you is going anywhere," Mom promised us before lifting the receiver. "Tomorrow morning I'm having my lawyer rewrite this from scratch: non-severable primary physical custody of both of you together under my roof, locked to the Northwood High attendance zone, and your father can keep every dime of back support if he signs by Thursday noon. If he refuses, we walk six years of Tidewater Children's Hospital surgical charts, felonious assault records, and Homebound IEP files in front of a Virginia Beach Juvenile and Domestic Relations judge and let him explain why two siblings who spent five months recovering side by side on a living-room sofa bed after their karate instructor stepped on their stomachs should ever be split up."
 
-Dad couldn't afford a contested custody retainer, and he couldn't bear the thought of sitting under oath in front of a judge who would read Jessica's wheelchair expenses and our 1995 hospital records out loud. By eleven-thirty Thursday morning, before his pickup left our driveway for his rented room, he signed every page of Mom's revised agreement without changing a comma.
+***
+
+#### 11:30 AM, August 16 — The Notary Stamp
+
+By Thursday morning, the fresh legal packet sat centered on the kitchen counter beside a black ballpoint pen while Dad loaded his final cardboard box of tools into the bed of his pickup truck outside.
+
+Dad couldn't afford a contested custody retainer, and he couldn't bear the thought of sitting under oath in front of a judge who would read Jessica's wheelchair expenses and our 1995 hospital records out loud. Stepping briefly back inside the air-conditioned kitchen while Rachel and I stood shoulder to shoulder in the living-room archway with Baby and Archie flanking our sneakers, he flipped straight to the revised Section Four, pressed his jaw tight, and signed his name across every flagged page without changing a comma.
+
+Ten minutes later, his pickup backed down the concrete apron and disappeared down Delaney Street toward his rented room, leaving Mom holding the notarized original that guaranteed Rachel and I would never be separated.
+
+### Part 2: Vacation from Parents & Up All Night Party
+
+**Date:** 2001-08-17 at 10:30 America/New_York
+
+#### 10:30 AM — Vacation from Parents
+
+The heavy trunk of the sedan slammed shut, the metallic thud echoing over the roar of jet engines at the Norfolk International Airport drop-off curb.
+
+"Now remember, you two," Mom said, pulling the handle of her rolling suitcase up. "No visitors while I'm in San Francisco. And absolutely no throwing parties. Except maybe your father, if he wants to stop by."
+
+"We know," Rachel huffed, her hands shoved deep into the pockets of her light jacket. We had gone over this exact list of rules a dozen times since Mom announced her two-week corporate training trip to San Francisco—not that either of us would ever want to throw a party anyway.
+
+"Don't worry, Mom. No visitors, and definitely no parties," I said, leaning against the side of the car. "Rachel and I will be fine. And we probably won't see Dad—he moved the rest of his boxes into his rented room yesterday, and he barely had two words to say once the custody papers were signed."
+
+Having those notarized pages locked safely inside Mom's filing cabinet back on Delaney Street made the warm August air feel ten pounds lighter in my lungs. After a miserable year of listening to our parents shout through thin drywall, the legal math of our household was permanently settled: Rachel and I were staying together under Mom's roof.
+
+Even so, the roaring jet engines, screeching shuttle brakes, and Mom leaving for two straight weeks made Rachel shift restlessly on her sneakers, her shoulders bunching against the sudden change in household routine.
+
+"Just two weeks at home where we both keep our rooms," Rachel murmured, stepping close against my side on the concrete curb to steady herself against the terminal noise.
+
+I immediately wrapped my arms firmly around her shoulders, applying the deep, steady pressure I knew she needed.
+
+"Right at home together," I said, keeping my voice low and calm to anchor her. "Nobody's going anywhere."
+
+Mom offered a tired, genuinely relieved smile, gave us both a quick hug, and disappeared through the sliding glass doors of the terminal.
+
+It was just Rachel and me.
+
+I walked around to the driver's side and slid behind the wheel. A year ago, the idea of driving had been a paralyzing sensory nightmare. Watching our parents' marriage fracture, however, had made self-reliance non-negotiable. I had spent the winter meticulously memorizing the traffic patterns, turning the chaotic variables of the road into predictable geometry until I earned my license. I was the designated protector of our daily perimeter, and protectors needed to drive.
+
+"So, what did you want to do?" I asked, putting the car into gear. "Within reason, of course."
+
+"Junk food," she giggled, the airport tension vanishing completely as we pulled away from the curb. "Two weeks of just you and me!"
+
+"Yes. You and me," I replied.
+
+My baby sister's dark eyes completely lit up at the remark. The Delaney Street house was entirely ours for fourteen days. No screaming, no bitter arguments, no walking on eggshells.
+
+"I wanna sleep on the sofa bed with you," she whimpered happily as we merged onto the interstate, the hum of the tires creating a soothing white noise in the cabin. "And I want to pet doggies all day long!"
+
+When we finally unlocked the front door, Archie and Baby were practically vibrating with excitement. We kicked our shoes off by the mat and spent the next twenty minutes sitting on the cool linoleum, taking turns scratching Baby's heavy gray ears and playing tug-of-war with Archie.
+
+Rachel leaned heavily against my shoulder, her breathing perfectly regulated by the familiar weight of the dogs. "Will you take me to the mall later? I want to do teenager things and have lunch at the food court with you."
+
+"We can go to the mall later," I agreed, though my brain immediately started running calculations. "But Mom didn't leave us a lot of money. It has to last us the two weeks."
+
+My sister pouted slightly, looking up at me. "How much did Mom give us?"
+
+I could almost see the math forming in her eyes, knowing that whatever number I said, it wasn't going to buy two solid weeks of unlimited food-court runs.
 
 ***
 
-#### 1:00 PM, August 18 — Cereal, Photo Strips, & A One-Seat Flight West
+#### 1:00 PM — Afternoon at the Mall
 
-On Saturday afternoon—twenty-six hours after Rachel and I had dropped Mom off at Norfolk International Airport for San Francisco, blown twenty dollars at Emerald Creek Mall on root beer floats, *Redline* arcade tokens, and a four-frame unmasked photo-booth strip celebrating our intact perimeter beneath Bobby Vanguard's *Moving Up the Escalator*, and fallen asleep curled under a patchwork quilt on the unfolded living-room sofa bed after *Journey to the Sunlit Valley*—the shrill ring of the kitchen landline cut across our cartoon marathon.
+The Emerald Creek Mall was a massive, sprawling brick fortress. On a Friday afternoon, it was already vibrating with a low-frequency hum of activity, though I knew the layout well enough to avoid the worst of the friction. Instead of fighting the traffic at the main department store entrances, I navigated the ring road all the way to the back perimeter, deliberately aiming for the hidden glass elevator that bypassed the main concourse and delivered you straight to the second-floor food court.
 
-Rachel flinched slightly beside me on the mattress, lowering her cereal spoon.
+"Suppose we should go straight upstairs and grab some lunch," I said, pulling the car into a parking spot near the elevator doors.
 
-"I've got it," I said calmly, pausing the VCR and padding barefoot across the cool linoleum to lift the cordless handset off its cradle. "Hello?"
+"Yes, please!" she squeaked, unbuckling her seatbelt, thrilled that her big brother could drive her straight to her favorite places without waiting on an adult's mood.
+
+I killed the engine, feeling a quiet, internal surge of pride. I had driven us here completely independently. My cerebral palsy made the physical and mental demands of driving tiring, yet sitting here with zero parental shouting in the house and our future together locked in stone made every mile worth the effort.
+
+"Where are we going to eat?" she asked as we stepped out into the warm August air.
+
+"We'll pick something out once we see the lines," I smiled, genuinely looking forward to every minute of the afternoon. "What are you in the mood for?"
+
+It wasn't a long walk to the glass elevator doors, though the moment we stepped inside the building, the sensory overload of the mall hit us. The echoing music, the smell of baking pretzels, the sheer volume of overlapping voices to process—it was a lot.
+
+Rachel immediately stepped close to my side, took my arm, and wrapped it firmly around her own shoulders. She leaned her weight into my side as we waited for the elevator cab to descend, letting my physical presence ground her against the bustling corridor. I pulled her in tighter, glad that she actively sought out my anchor in public without caring what anyone else thought.
+
+The elevator bell chimed, dropping us off directly into the overwhelming smell of grill smoke and spun sugar. We took care of business in the restroom first, establishing our baseline, and then started to wander the perimeter of the food court as we debated what to have.
+
+"You know, I think this is the first time we've had real brother-sister time out on our own like this," I said. "It feels really good not having parents breathing down our necks. Now, what are we hungry for?"
+
+The choice seemed easy: one of the counters had a shorter line, and the best part? Floats for our drinks.
+
+"Mom would kill us if she found out we got the large floats," Rachel giggled, smiling brightly as she looked into my eyes, soaking up every bit of our first carefree afternoon since band camp wrapped.
+
+We grabbed our tray, loading it up with a pair of hot dogs, the massive root beer floats, and a giant, salty soft pretzel to split down the middle. I handed the cashier the twenty-dollar bill I had brought, slipping the change—a five and three crumpled singles—into my pocket.
+
+We found a quiet table near the edge of the food court balcony, facing away from the center of the room. Down below in the central atrium of Emerald Creek Mall, twin chrome banks of escalators carried a steady stream of Friday afternoon shoppers up and down between the first and second floors. High overhead, bouncing off the vaulted skylights above the concourse, the mall's PA speakers were playing a nostalgic 1980s New Wave radio block—specifically Bobby Vanguard's 1982 synth-pop staple *"Moving Up the Escalator."* The bouncy, driving analog synthesizer hook and lyrics about gliding up the gleaming escalators of the modern suburban mall and watching the neon storefronts drift by provided an unexpectedly fitting soundtrack to the swirl of echoing voices, bright neon signs, and rushing crowds below. My brain started to buzz slightly with the crowd noise, the sheer volume of data pressing against my ears, until Rachel leaned over and bumped her shoulder firmly against mine to claim her half of the warm pretzel. That simple, solid pressure grounded me instantly, and we sat side by side enjoying every salty bite and cold sip of root beer foam without a single knot in our stomachs.
+
+After we finished our lunch, my sister really wanted to explore the stores. Thankfully, she had zero interest in the brightly lit, heavily perfumed clothing boutiques or the endless racks of shoes—the smells and glaring lights were too abrasive for either of us. Instead, she steered me directly toward the large bookstore at the end of the concourse. The quiet, carpeted aisles were pure bliss. We spent twenty unhurried minutes standing shoulder-to-shoulder in the science fiction section, reading the backs of paperbacks and trading favorite starship concepts just for the sheer fun of it.
+
+When we wandered back out into the main concourse, we passed the flashing lights of the arcade. An attract mode from a twin racing cabinet blared near the entrance, a synthesized voice belting out an irresistibly cheesy, high-energy *"Red-LLLIIINNNNEEEE!!!"* melody.
+
+"Want to?" I asked, pulling the five-dollar bill from my pocket.
+
+Her eyes lit up. We fed the bill into the token machine and slid into the plastic bucket seats of the *Redline* racing cabinets. We spent the next half-hour gleefully bumping each other's pixelated stock cars off the track and mashing the manual shifters. Rachel laughed louder than I had heard her laugh all year, every trace of our parents' twelve-month war melting completely out of her shoulders. She got to just be a happy fourteen-year-old kid at the mall with her brother.
+
+As we headed toward the exit to go home, we passed a mechanical photo booth tucked under the escalators. I pulled the last three crumpled singles from my pocket.
+
+"Come on," I said, nudging her toward the curtain.
+
+We squeezed into the tiny, plastic-lined booth, sitting close together on the small stool. The enclosed space immediately acted as a sensory cocoon, blocking out the bright lights and echoing footsteps of the concourse. Before I even fed the dollar bills into the slot, Rachel leaned her forehead gently against my shoulder. I felt a warm dampness soak into my shirt—tears of pure, unburdened relief after the week we had just survived at the dining room table.
+
+"Thank you," she whispered, pulling me into a fierce, tight hug and resting her cheek against my chest. "Thank you for today, Bear. Today was actually fun."
+
+I wrapped my arms around her, resting my chin on top of her head. "You don't have to thank me for that, Rachel."
+
+She eased back half an inch, looking up at me through her glasses with shining, earnest eyes. "Can we skip doing the usual silly faces for these pictures?"
+
+I understood immediately what she meant. For years, whenever someone pointed a camera at us, we had copied what other kids did—sticking out our tongues or pulling exaggerated expressions, following an invisible social script because that was what neurotypical teenagers were expected to do to prove they were having fun. Sitting inside our own quiet curtain, performing for imaginary onlookers felt completely pointless.
+
+"I don't want to pretend," Rachel said softly, smiling for real. "Everything is finally settled at home, and nobody is splitting us up. I just want a picture of us being us—safe, happy, and right next to each other."
+
+Warmth settled deep across my chest, and I nodded. "No silly faces. Just us."
+
+I reached over her shoulder and fed the last three singles into the bill acceptor. As the small screen flashed its countdown, Rachel wrapped her arms securely around my neck and leaned her head against my cheek. Across all four bright flashes of the strobe, we didn't put on an act for anyone—we simply held onto each other with quiet, unmasked smiles, savoring our afternoon together.
+
+We waited three minutes outside the curtain for the machine to dispense the strip of four glossy, slightly damp photos. When I handed it to her, Rachel beamed down at the frames: tangible, pocket-sized proof of a genuinely great teenage day together.
+
+She tucked the photo strip carefully into her pocket, linked her arm back through mine, and walked with me out to the car.
+
+***
+
+#### 8:00 PM — Up All Night Party
+
+By the time we returned to the quiet sanctuary of the Delaney Street house, the late-August sun had set.
+
+Rachel set her bookstore bag on the kitchen counter and looked over at me, her eyes tired from the sun and arcade lights yet still sparkling. "Could we sleep together on the sofa? I want to keep hanging out right beside you tonight. Today was wonderful."
+
+"Sure," I said, walking into the living room and looking at the folded couch. "Though it will feel a little weird without Jessica here."
+
+"Yeah, it will," Rachel agreed, her voice softening fondly at the thought of our older sister out in Seattle before a mischievous grin returned to her face. "I was thinking we could do all the things Mom and Dad would ground us for."
+
+"Like staying up real late?" I asked, lifting the heavy cushions off the sofa and grabbing the metal handle to unfold the mattress.
+
+"Are we going to stay up all night?" she asked, immediately hurrying over to the front windows and pulling the plastic blinds shut. "I don't want anyone on the street seeing us up at night."
+
+"Sure. Movies? Candy? Popcorn? Soda?" I offered, tossing the heavy quilt and pillows onto the mattress. "We just have to make sure it goes out on trash day—if Mom comes back from San Francisco and sees a mountain of junk-food wrappers in the bin, we'll never hear the end of it."
+
+Rachel nodded solemnly, one hundred percent committed to the logistics of our rebellion. Walking over to the wooden media cabinet, she pulled out a worn childhood-favorite VHS cassette—*Journey to the Sunlit Valley*—and slid it into the VCR with a satisfying mechanical clunk.
+
+We changed into our pajamas, carried a giant bowl of buttered popcorn and cold generic sodas into the living room, and climbed onto the unfolded mattress, sitting shoulder-to-shoulder with our legs tangled comfortably under the patchwork quilt.
+
+White tracking lines flickered briefly across the glass tube before clearing right in time for the previews. Both of us giggled as the classic late-eighties *Pizza Chalet* commercial began to play—the one where a grumpy little brother has to sit through his older sister's birthday party and share his prized slice of pan pizza with a table full of giggling girls. Watching a commercial we had memorized back in elementary school made the living room feel warm and timeless.
+
+"I like it when we snuggle up," Rachel whispered as the opening orchestral score rolled in, shifting her weight until she was pressed flush against my side to clear the last bit of mall crowd fatigue. "So much better than listening to fighting."
+
+"Yeah," I agreed, resting my chin lightly on top of her head. "Way better."
+
+Halfway through the tape, however, our lighthearted mood hit an unexpected wall.
+
+Both of us had forgotten just how dark and heavy Donovan Vance's animation actually got. When the prehistoric earthquake split the ground open and Sprout's mother threw herself in front of the Razor-jaw to protect her child, the living room went dead quiet.
+
+Then came the scene in the rain.
+
+Watching young Sprout find his mother in the mud as she whispered that she would always be with him even when he couldn't see her broke the dam on twelve months of pent-up divorce stress we had been holding behind our ribs all year.
+
+Rachel let out a sharp, shaky sob and buried her face straight into my shirt. My own throat tightened instantly, hot tears stinging behind my eyelashes. After listening to our parents tear their twenty-year marriage apart all spring and summer right up until Thursday morning, watching an animated family get ripped apart on screen hit raw nerve endings neither of us had realized were still sore.
+
+"How did they ever market this as a little kids' movie?" I whispered thickly, wrapping both arms securely around Rachel's ribs and holding her steady until the tremor eased.
+
+She kept her fingers curled into my pajama shirt as we stayed anchored together in the dark living room, letting the emotional release pass cleanly without tipping into overwhelm—and kept watching side by side until Sprout and his friends finally broke through the dark rock tunnel and looked down together over the green sanctuary of the Sunlit Valley.
+
+By the time the end credits rolled, our grand plan to stay up until dawn was completely toast. Between the food-court lunch, the arcade, the emotional catharsis of the movie, and the deep relief of having the house in peace, both of our batteries were flat.
+
+"So much for staying up all night," Rachel yawned, rubbing her eyes behind her glasses. "I still want to share the sofa bed with you."
+
+"Of course," I said, slipping carefully out from under the quilt to press the power button on the television and hit rewind on the VCR. When the high-pitched whirring ended with a crisp mechanical click, I ejected the cassette, slid it neatly back into its cardboard slipcase, switched off the living-room lamp, and climbed back under the quilt.
+
+Archie hopped straight onto the foot of the mattress, circling twice before curling into a warm, heavy weight across our ankles while Baby let out a long, contented sigh from his spot on the rug beside us.
+
+"Will you snuggle with me?" Rachel asked sleepily in the dark.
+
+Sliding close and wrapping my arm securely around my kid sister, I pulled her safely against my chest, listening to the steady hum of the air conditioner and the slow, rhythmic breathing of both of our dogs in a house that belonged entirely to us.
+
+"I've liked sharing my room upstairs these past couple nights," I whispered before drifting off, "though having this bigger sofa bed with both dogs right beside us is definitely tough to beat."
+
+### Part 3: The Elephant in the Room & Dad's Solo Call
+
+**Date:** 2001-08-18 at 08:30 America/New_York
+
+![Sixteen-year-old Michael and fourteen-year-old Rachel sitting side-by-side under a patchwork quilt on the pull-out sofa bed on Delaney Street during their two-week vacation from parents, flanked by their purebred black Labs Baby and Archie.]({{CDN}}/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg)
+
+#### 8:30 AM — The Elephant in the Room
+
+I woke up to the heavy, rhythmic thumping of a dog's tail hitting the side of the sofa bed.
+
+Opening my eyes slowly, I took in the dim living room lit only by thin golden slivers of Saturday sunlight filtering around the closed plastic blinds. Archie sat on the carpet six inches from my pillow, staring straight at me with his one milky-blue eye while his tail beat a steady tempo against the couch frame. Down by the foot of the mattress, Baby let out a long, rumbling snore, still fast asleep.
+
+I shifted my legs carefully, my calves stiff as usual first thing in the morning on the pull-out springs. Beside me, Rachel was still sleeping deeply, her breathing calm and even with her forehead tucked squarely against my shoulder.
+
+For the first Saturday morning in more than a year, I didn't wake up bracing for slamming cabinets or raised voices in the kitchen. Delaney Street was completely, wonderfully quiet.
+
+"I'm awake," Rachel murmured, her voice muffled against my pajama t-shirt as she tightened her grip slightly on the patchwork quilt instead of moving away.
+
+"Morning," I whispered back, letting my head rest against the pillow.
+
+We lay there in the stillness for a few minutes while our brains booted up at their own unhurried pace. Mom was three thousand miles west in San Francisco for two weeks of corporate training. Dad had signed the non-severable custody papers and moved into his rented room on Thursday. For the next thirteen days, we had complete, uninterrupted control over our own environment.
+
+"You know," I said quietly, staring up at the textured popcorn ceiling, "if this were a high-school movie—or if we were standard teenagers—there's a whole script for what we're supposed to be doing today."
+
+Rachel propped herself up on one elbow to look over at me, her dark hair sticking out in static-charged tufts. "What script?"
+
+"The home-alone-for-two-weeks script," I explained, tracing a stitched square on the quilt with my thumb. "We're sixteen and fourteen. According to everybody at school, the minute Mom's flight cleared Norfolk, we were supposed to get on the phone, invite fifty loud kids over, blast music through the walls, break lamps, and sneak boyfriends and girlfriends in through the back door."
+
+Rachel blinked behind her glasses, her expression twisting in genuine sensory horror at the mere description of fifty unpredictable teenagers invading our living room and touching our things.
+
+"I don't have a boyfriend," Rachel stated flatly, settling her weight right back against my side. "And you don't have a girlfriend."
+
+"Exactly," I smiled, resting my hand on her shoulder. "We're failing the script."
+
+"Good," she huffed. "That script sounds exhausting."
+
+"It really does," I agreed. "Yet that's the giant elephant in the room whenever adults or kids at school hear two teenagers have a house to themselves with zero supervision. Everybody expects teenagers to be reckless, push boundaries, or do something wild just because nobody's watching."
+
+Rachel glanced slowly around our dim, peaceful sanctuary—the VCR beside our stacked childhood tapes, the four-frame photo strip from Emerald Creek Mall resting safely on the end table, both black Labs snoozing on the rug, and our quilt pulled up to our chins.
+
+"I don't want to be reckless," Rachel said in the quiet, non-negotiable voice she used whenever stating a foundational law. "I want the blinds closed, I want the dogs right here, and I want to know exactly where you are."
+
+"Me too, Bug," I promised, giving her shoulder a steady squeeze.
+
+After twelve straight months of surviving adult unpredictability under this roof, breaking rules held zero appeal for either of us. Shutting the noisy outside world out and protecting a predictable routine *was* our rebellion.
+
+Rachel's stomach suddenly let out an audible growl in the quiet room. "Since we aren't throwing a giant party... what's our script for today?"
+
+"Stay in our pajamas," I answered immediately. "Pour huge bowls of sugary cereal, climb right back onto this sofa bed, and watch whatever we want on television without anybody telling us to go outside and look productive."
+
+A wide, unguarded grin broke across her face. "I like our script way better."
+
+Pushing back the quilt, Rachel climbed off the mattress while Archie bounded up with his rope toy trotting happily behind her toward the kitchen. Stretching my tight calves before standing up, I realized my chest felt lighter than it had since middle school.
+
+***
+
+#### 9:00 AM — The Morning Routine
+
+Pausing on the edge of the mattress with my bare feet on the cool carpet as Rachel padded into the kitchen, my mind briefly logged the other tired assumption people outside our family loved to project onto opposite-gender teenagers.
+
+High school hallway gossip—and neurotypical culture in general—was relentlessly weird about proximity, acting as though a brother and sister left alone in a house and sleeping under the same quilt had to carry some awkward, inappropriate subtext. To both of us, that entire concept wasn't merely gross; it missed the literal physics of how our nervous systems stayed upright. When Rachel leaned against my ribs or slept beside me on the unfolded sofa bed, it was pure sensory gravity—the exact deep, steady somatic pressure that kept two pattern-wired brains from redlining in an overwhelming world.
+
+Leaving the outside world's nonsense outside the front door where it belonged, I stood up and walked into the kitchen.
+
+Rachel stood beside the sliding glass patio door while Archie waited patiently on the linoleum, his tail giving a soft *thump-thump* against the base cabinets. Back on the living-room rug, senior Baby hadn't budged an inch. Walking back two steps to nudge Baby's broad gray hip gently with my foot, I waited while our older Lab let out a theatrical wheezing sigh, levered himself onto all fours, and lumbered slowly after us as Rachel slid the glass door open.
+
+Warm, humid Tidewater morning air rolled briefly across our ankles. Years ago, both dogs would have bolted into the yard in a tangle of barking and flying grass; now Archie trotted straight to his usual spot by the fence and trotted right back, while Baby stepped onto the concrete patio, handled his business, and turned his graying muzzle calmly toward the threshold waiting for the air conditioning again.
+
+"Good boys," Rachel murmured, sliding the glass panel shut and flipping the latch with a crisp click.
+
+Without needing a single instruction, our kitchen assembly line ran on muscle memory. Rachel scooped dry kibble into both stainless-steel bowls—Archie diving in eagerly while Baby lay down on his belly to graze one mouthful at a time—while I pulled down two big ceramic bowls, the frostiest cereal box in the pantry, and a cold gallon of whole milk from the refrigerator.
+
+Skipping the dining room table entirely, we carried both overflowing bowls straight back to the unfolded living-room sofa bed, tucked our bare feet back under the heavy quilt, and clicked the television on at low volume to a bright Saturday morning cartoon block—cereal crunching, cold milk sweet, both dogs settled, and every lock turned.
+
+***
+
+#### 1:00 PM — A One-Seat Flight West
+
+At one o'clock in the afternoon, halfway through a stack of old recorded VHS tapes on the sofa bed, the sharp electronic ring of the kitchen landline cut across the quiet room.
+
+Rachel winced slightly at the sudden pitch, lifting one hand toward her ear.
+
+"I've got it," I said calmly, tapping pause on the VCR remote and walking barefoot into the kitchen to lift the cordless phone off its charging cradle. "Hello?"
 
 "Michael. It's Dad."
 
-Instead of his usual defensive bark, his voice carried a strange, brittle cheerfulness—like a man who had just found an emergency exit door at the back of a burning theater.
+Instead of the clipped, defensive bark we had heard around the house all summer, his voice sounded strangely buoyant—like a man who had already mentally checked out of the state of Virginia.
 
-"I'm just calling so you and your sister know where to reach me," Dad said without asking how band camp had gone. "I'm not staying in this rented room after next week. I met someone. Her name is Cathy, and she lives out in Vancouver, Washington. I need to get three thousand miles away from your mother and start fresh—so once the airlines clear my ticket next month, I'm heading out west."
+"I'm calling so you and your sister know where to reach me," Dad said without asking how our first day on our own was going. "I'm not staying in this rented room past next month. I met someone online—her name is Cathy, and she lives out in Vancouver, Washington. I need to get as far away from your mother as humanly possible and start fresh, so as soon as my flight clears in September, I'm moving out west."
 
-Standing beside the refrigerator while Baby snored peacefully on the living-room rug, a chill of pure, dizzying validation ran straight down my spine.
+Standing barefoot on the cool kitchen linoleum while Baby snored softly in the next room, a wave of pure, dizzying clarity washed straight down my spine.
 
-Mom hadn't even guessed half of it. Dad wasn't bolting five hundred and fifty miles north to Grandma Helen's porch in Newport—he was bolting clear across the continent to the Pacific time zone with a stranger none of us had ever met. And if we hadn't crossed out Section Four at that dining table forty-eight hours before Thursday's notary stamp, Rachel would have been legally chained to his passenger seat.
+Tuesday night at that oak dining table, I had worried Dad might run five hundred and fifty miles north to Grandma Helen's spare bedrooms in Rhode Island when his rented room got too expensive. The reality was five times bigger: he was bolting three thousand miles clear across the continent to the Pacific time zone to move in with a woman none of us had ever met. Because Mom had slashed Section Four and notarized our non-severable custody agreement forty-eight hours ago, his cross-country exit didn't touch a single square inch of Rachel's life.
 
-"Okay, Dad," I answered evenly, keeping my voice flat and polite. "Safe travels out there."
+"Okay, Dad," I answered evenly. "Safe travels out there."
 
-"Tell Rachel I'll call once I get settled in Clark County," Dad muttered, catching the lack of panic on the line and finding nothing left to push against before hanging up.
+"Tell Rachel I'll call once I'm settled in Clark County," Dad added briefly, finding zero argument on the line before hanging up.
 
-Walking back into the dim, air-conditioned living room, I set the handset onto the coffee table and slid back under the heavy quilt beside my fourteen-year-old sister.
+Walking back into the dim, cool living room, I set the cordless handset on the coffee table and climbed back under the quilt beside my sister.
 
-"Was that Mom?" Rachel asked, tilting her head against my shoulder.
+"Was that Mom checking in?" Rachel asked, leaning her temple against my shoulder.
 
-"Dad," I said quietly, wrapping my arm securely around her shoulders and giving her ribs a steady, grounding squeeze. "He met someone named Cathy out in Vancouver, Washington. He's moving across the country next month—by himself."
+"Dad," I told her quietly, wrapping my arm firmly around her shoulders and giving her a steady, grounding squeeze. "He met someone named Cathy out in Vancouver, Washington. He's moving across the country next month—all by himself."
 
-Rachel stared at me for three silent seconds behind her glasses, processing the sheer scale of the bullet that had just whistled harmlessly past our closed living-room blinds. Slowly, she let out a long, shuddering breath and tucked her forehead squarely against my collarbone, hooking her fingers into the hem of my oversized pajama shirt.
+Behind her wire-rimmed glasses, Rachel stared at me for three silent beats as her logical processor ran the exact calendar math back to Tuesday night's dining-room table and Thursday morning's notary stamp. Letting out a long, deep breath that took the last hidden knot of summer tension right out of her frame, she smiled faintly and rested her forehead squarely against my collarbone.
 
-"Just him," Rachel murmured.
+"Should we call Jess and tell her?" Rachel asked softly. "It's ten in the morning in Seattle."
 
-"Just him, Bug," I promised, reaching for the VCR remote as Archie thumped his tail happily against the side of the mattress. "You and I aren't going anywhere. Pass the cereal."
+"Definitely," I nodded, picking up the cordless phone, dialing Jessica's cellular number from memory, and setting it on speakerphone atop the coffee table.
 
-### Part 2: Unbroken Tidewater Seasons & Brother-Sister Night at the Roper
+When our older sister answered on the third ring from her freshman dorm room at Northwest Pacific University—her voice bracing instinctively at seeing the Delaney Street caller ID—telling her in one calm breath that Mom had locked both of us permanently together under non-severable Virginia Beach custody on Thursday and that Dad had just called to say he was flying west alone next month drew the brightest, most relieved laugh we had heard from Jessica all year.
+
+"You caught the loophole before the ink dried, Base Camp!" Jessica cheered warmly over the speaker, her voice thick with unmistakable pride from three thousand miles away. "Enjoy every minute of your two weeks with the dogs—nobody's breaking up my little brother and sister!"
+
+After promising Jessica we would guard the popcorn supply and call again Sunday night, I clicked the speakerphone off, unpaused the VCR, and leaned comfortably back against the sofa pillows with Rachel tucked warm and unshakable at my side.
+
+### Part 4: Unbroken Tidewater Seasons & Brother-Sister Night at the Roper
 
 **Date:** 2004-09-02 at 18:45 America/New_York
 
 #### 6:45 PM — The Lobby Line on Granby Street
 
-Warm early-September air spilled in through the brass-trimmed front doors of the CCHR Roper Performing Arts Center as Friday evening's crowd packed the historic Downtown Norfolk lobby wall to wall.
+Warm early-September air spilled in through the brass-trimmed front doors of the CCHR Roper Performing Arts Center as Thursday evening's crowd packed the historic Downtown Norfolk lobby wall to wall.
 
 Standing near the back of the student line with my canvas laptop bag slung across my shoulder, I felt the familiar buzz of two hundred overlapping conversations begin to press against my ears—and then, half a second later, the solid, grounding weight of seventeen-year-old Rachel leaning her shoulder squarely against my left arm.
 
@@ -14158,9 +14416,9 @@ Standing near the back of the student line with my canvas laptop bag slung acros
 
 "Good math," I smiled, feeling my pulse settle right back to baseline.
 
-Three full years had passed since our father had flown out to Washington State alone, and keeping our Tidewater perimeter intact had changed every single season between sixteen and nineteen. Rachel had played every measure of *The Mountain Melodies* right beside Ashley and me on the Northwood High sideline in the autumn of 2001, never losing a single marimba rehearsal or sleeping behind a broken doorknob. When I graduated in June of 2003 and Mom began spending weekends with her boyfriend Greg over in Ghent, one Saturday afternoon look at Greg's cramped Baldwin Avenue staircase condo had convinced Mom to hold onto Delaney Street until Rachel walked across the Northwood High graduation stage with the Class of 2005.
+Three full years had passed since our father had flown out to Washington State on his own, and every Tidewater season between sixteen and nineteen had unfolded on steady, unbroken rails. Rachel had played every measure of *The Mountain Melodies* right beside Ashley and me on the Northwood High sideline in the autumn of 2001, keeping our daily school-bus and rehearsal rhythm completely whole. When I graduated in June of 2003 and Mom began spending weekends with her boyfriend Greg over in Ghent, one Saturday afternoon look at Greg's cramped Baldwin Avenue staircase condo had convinced Mom to hold onto Delaney Street right through Rachel's senior year with the Class of 2005.
 
-Because Rachel and I still ran our household routines side by side every morning and evening, we had never had to split up our dogs; senior Baby and one-eyed Archie were both waiting happily back at the house right now with Mom, my handwritten notebook of phone numbers sat safe on my desk with Ashley Raybourn's Shenandoah Valley University dorm line underlined at the top, and whenever Friday classes wrapped up at the Martin Building a block away, Rachel rode CVTA Route 2 downtown after school so we could grab burgers at The Orbit Diner upstairs in The Admiral Center and catch free campus screenings together.
+At home on Delaney Street, senior Baby and one-eyed Archie still greeted the two of us at the linoleum every morning and evening while Mom handled dinner, my handwritten notebook of phone numbers sat right beside my monitor with Ashley Raybourn's Shenandoah Valley University line underlined at the top, and whenever Thursday afternoon classes wrapped up at the Martin Building a block away, Rachel rode CVTA Route 2 downtown after school so we could grab burgers at The Orbit Diner upstairs in The Admiral Center and catch free campus screenings together.
 
 Right in front of us, the line stalled again beside the velvet stanchions. An older woman in a patterned blouse shifted her weight, glanced briefly over her shoulder at us, and gave the young woman standing beside her—a girl around my age—a small, encouraging nudge with her elbow.
 
@@ -14210,7 +14468,7 @@ Across the wet parking lot rose the red signage of *The Spot*, where eighteen-ye
 
 "Both the 212A and the 214 list Fort Steilacoom Community College," I murmured, squinting through my glasses at the fine print. "If we pick the slow loop, we're going to cut our Testing Center check-in window way too close."
 
-Everything about standing on a Washington State transit platform felt light, unhurried, and completely ours. Three months earlier in Virginia Beach, the week after Rachel walked across the graduation stage at Northwood High with the Class of 2005 and Mom finalized her plans to downsize with Greg, twenty-four-year-old Jessica had called a three-way sibling summit from her corner office in Quantum's Building 35. Instead of anyone being dragged west by a bitter custody fight or a toxic relationship, our big sister had invited both of us out to Puget Sound on First Class tickets so the three of us could finally live together during her last two Redmond engineering years before Quantum stood up its East Coast defense integration command back in Norfolk.
+Everything about standing on a Washington State transit platform felt light, unhurried, and completely ours. Three months earlier in Virginia Beach, the week after Rachel walked across the graduation stage at Northwood High with the Class of 2005 and Mom finalized her plans to downsize with Greg, twenty-four-year-old Jessica had called a three-way sibling summit from her corner office in Quantum's Building 35. Our big sister had invited both of us out to Puget Sound on First Class tickets so the three of us could finally live together during her last two Redmond engineering years before Quantum stood up its East Coast defense integration command back in Norfolk.
 
 Stepping off the jetbridge at SeaTac into Jessica's waiting arms had fulfilled the quiet promise I had made to myself on Dominion Mall back in high school: our pack was whole again before either Rachel or I ever set foot inside a four-year university. Over July and August, Jessica had walked us across the pine-shaded Overlake paths to meet Nigel at the Quantum Employees Federal Credit Union, shown off her ground-floor Renton base on Edmonds Avenue, and helped us map out transferable Pierce and King County community college credits that would carry straight back to Virginia in 2007.
 
@@ -14280,7 +14538,7 @@ Leaning back against the laminate counter in her slate-blue Franklin's loungewea
 
 "In four months, our lease here wraps up," Kristin said gently, keeping her voice calm and completely free of pressure. "You and Rachel are heading back home to Virginia Beach in March to set up the townhouse your mom found near CCHR, and I've got two transfer years left here in Washington to finish my bachelor's degree on in-state tuition while Jess wraps up her East Coast defense transition."
 
-My chest gave a small, honest tug at the calendar math. Unlike leaving a place we hated, the thought of flying east in the spring actually carried a real bittersweet ache—because from the afternoon Jessica met us at SeaTac, Washington State had treated us wonderfully, and Kristin was half the reason why.
+My chest gave a small, honest tug at the calendar math. The thought of flying east in the spring actually carried a genuine bittersweet ache—because from the afternoon Jessica met us at SeaTac, Washington State had treated us wonderfully, and Kristin was half the reason why.
 
 "Whether you want us to stay best friends across three time zones while you and Rachel get settled at CCHR, or a protective shield whenever I fly out with Jess to visit, or—once Jess and I relocate permanently to Virginia Beach after I graduate—an actual girlfriend when all of us are finally living on the same coast for good," Kristin continued, meeting my eyes steadily in the soft stove light, "you get to set the pace one hundred percent. Zero rush, zero ultimatums."
 
@@ -18538,14 +18796,14 @@ Delores clapped her hands, looking over at me with a bright, energized smile. Th
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home**](#crossroads-path-decline-delores-roper-2004) — Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.
+1. [**Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home**](#crossroads-path-decline-delores-roper-2004) — Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.
 2. [**Trade Phone Numbers & Accept Robyn's Minivan Ride Through the Midtown Tunnel**](#crossroads-path-trade-numbers-roper-2004) — Treat the invitation as harmless classmate etiquette and a convenient logistical bypass for tired legs—leading to Greenway Court's deep-pressure hug, Friday morning's call, and Portsmouth.
 
 ***
 
 # Story Path: Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home {#crossroads-path-decline-delores-roper-2004}
 
-*Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.*
+*Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.*
 
 *[← Return to the Story Crossroads](#crossroads-roper-phone-number-2004)*
 
@@ -18585,7 +18843,7 @@ My Cerebral Palsy calves were undeniably tight after spending the afternoon walk
 
 "I appreciate the offer, ma'am, thank you," I replied evenly, giving them both a respectful nod at the glass lobby doors on Granby Street. "I'm all set—the Route 2 picks right up at Monticello and Charlotte. Have a good night."
 
-Pushing out into the warm, humid September night air of Downtown Norfolk, I turned north toward Charlotte Street without a single backward glance, completely oblivious to the storm that had just passed three feet to my left.
+Pushing out into the warm, humid September night air of Downtown Norfolk, I turned north toward Charlotte Street to catch my bus home.
 
 ***
 
@@ -18607,17 +18865,17 @@ Out under the late-summer Virginia stars, three crisp signal bars popped onto th
 
 #### Fall 2004 to Summer 2005 — Ashley's Blessing & Crossing the Country by Choice
 
-Because nobody ever stepped inside Unit A5 to rewrite my routines or isolate my phone book, the autumn of 2004 unfolded along clean, steady rails across Norfolk and Virginia Beach.
+With Unit A5 running on its established West Ghent rhythm, the autumn of 2004 unfolded along clean, steady rails across Norfolk and Virginia Beach.
 
-Every weekday morning I rode CVTA Route 2 downtown to my classes at the Community College of Hampton Roads, spent afternoons studying on the second floor of the Martin Building library, visited Mom, Archie, and Baby on weekends, and talked with Ashley up at Shenandoah Valley University whenever her sophomore coursework eased up. When Jessica and seventeen-year-old Rachel flew east from Seattle for Thanksgiving week in November, all three of us celebrated around Mom's dining room table in Virginia Beach over roast turkey, cold milk, and hours of sibling laughter curled together on the living room couch—without a single tense detour across the river.
+Every weekday morning I rode CVTA Route 2 downtown to my classes at the Community College of Hampton Roads, spent afternoons studying on the second floor of the Martin Building library, visited Mom, Archie, and Baby on weekends, and talked with Ashley up at Shenandoah Valley University whenever her sophomore coursework eased up. When Jessica and seventeen-year-old Rachel flew east from Seattle for Thanksgiving week in November, all three of us celebrated around Mom's dining room table in Virginia Beach over roast turkey, cold milk, and hours of sibling laughter curled together on the living room couch.
 
 On Saturday afternoon of Thanksgiving weekend, sitting beside me on Mom's back porch while Rachel rested her head against my shoulder, Jessica laid out an open-hearted proposal: once my fall finals wrapped up at CCHR in December, she wanted to fly me out to Washington State for Christmas and move me permanently into her wheelchair-accessible apartment on Edmonds Avenue in Renton so the three of us wouldn't have to spend another year separated by twenty-eight hundred miles.
 
 Before giving Jessica my answer, I walked out onto the quiet cul-de-sac and called Ashley in Harrisonburg so we could run the math honestly together.
 
-True to every instinct that had made her our Sentinel since Delaney Street, Ashley didn't hesitate for half a second. With two more years of upper-division lectures, labs, and campus commitments still anchoring her in the Shenandoah Valley—and knowing better than anyone on earth how badly my nervous system missed having Rachel and Jessica within arm's reach—she told me warmly and unequivocally to get on that December plane. Instead of letting distance turn into a trap or losing each other's numbers, we kept an unbroken weekly rhythm of Sunday phone calls, instant-messenger check-ins, and Virginia Beach holiday visits while she finished her degree in Harrisonburg and I reunited with my sisters in Puget Sound.
+True to every instinct that had made her our Sentinel since Delaney Street, Ashley didn't hesitate for half a second. With two more years of upper-division lectures, labs, and campus commitments still anchoring her in the Shenandoah Valley—and knowing better than anyone on earth how badly my nervous system missed having Rachel and Jessica within arm's reach—she told me warmly and unequivocally to get on that December plane. Across three time zones, we kept an unbroken weekly rhythm of Sunday phone calls, instant-messenger check-ins, and Virginia Beach holiday visits while she finished her degree in Harrisonburg and I reunited with my sisters in Puget Sound.
 
-Landing at Seattle-Tacoma International Airport that December at Jessica's invitation—with Mom helping close out my Greenway Court studio cleanly back in Norfolk—meant Washington never felt like an exile. Within my first two weeks in Renton, Jessica helped me set up a local 425 cellular line and walked Rachel and me across Quantum's forested Overlake campus in Redmond, where Nigel at the Quantum Employees Federal Credit Union next door to Building 35 opened our independent Share Savings and checking accounts.
+Landing at Seattle-Tacoma International Airport that December at Jessica's invitation—with Mom helping close out my Greenway Court studio cleanly back in Norfolk—felt like stepping straight into a second home. Within my first two weeks in Renton, Jessica helped me set up a local 425 cellular line and walked Rachel and me across Quantum's forested Overlake campus in Redmond, where Nigel at the Quantum Employees Federal Credit Union next door to Building 35 opened our independent Share Savings and checking accounts.
 
 ***
 
@@ -18946,7 +19204,7 @@ Within my first two weeks in Jessica's wheelchair-accessible apartment on Edmond
 
 Whenever Jessica had heavy architecture sprints for Director Andromeda in Building 35, I rode the TAPS 565 up Interstate 405 with my Horizon Pass, greeted Ellen, Kyle, and Lucy along the ground-floor hallway, and spent quiet afternoons in Jessica's corner suite beside the silver-framed photo of Rachel and me—writing early utility scripts over the air-gapped *QUANTUM_GUEST* wireless network and walking over to Cafe 34 with Trevor for bacon-lettuce-and-tomato sandwiches.
 
-Because nobody had spent two years tearing down my confidence or turning food and sleep into weapons, I got to watch Rachel hit every young-adult milestone right beside her. When Rachel graduated, started working customer service shifts at The Spot across from the Lakewood Transit Center, and moved into a ground-floor apartment at Chambers Creek Estates in University Place opposite Franklin's Market on Bridgeport Way with her five-foot-nine roommate, Kristin, our weekend transit loop between Renton and Pierce County ran like clockwork.
+Living twenty minutes north on the Puget Sound transit grid meant I got to watch Rachel hit every young-adult milestone right beside her. When Rachel graduated, started working customer service shifts at The Spot across from the Lakewood Transit Center, and moved into a ground-floor apartment at Chambers Creek Estates in University Place opposite Franklin's Market on Bridgeport Way with her five-foot-nine roommate, Kristin, our weekend transit loop between Renton and Pierce County ran like clockwork.
 
 ***
 
@@ -19143,7 +19401,7 @@ Within forty-eight hours of unpacking inside Jessica's wheelchair-accessible apa
 
 #### Route 212A, Chambers Creek Estates, & The Early Clarity Build
 
-Because I had drawn the line over my sisters in December 2004 instead of spending another twenty-three months trapped in Portsmouth, I got to stand right beside Rachel for every milestone of 2005 and 2006.
+Having flown west to join my sisters four days before Christmas in 2004, I got to stand right beside Rachel for every milestone of 2005 and 2006.
 
 When Rachel graduated high school and started working customer service shifts at The Spot directly across from the Lakewood Transit Center, the two of us rode down to Lakewood one September morning to take placement assessments at Fort Steilacoom Community College. Under the bus bay canopy, fellow passengers pointed us toward a friendly five-foot-nine student named Kristin—who immediately taught us the golden rule of Lakewood campus transit.
 
@@ -19356,7 +19614,7 @@ On Tuesday morning, December twenty-seventh, there was zero reason to backtrack 
 
 Twenty effortless minutes down Interstate 95 brought us straight to the departures curb at T. F. Green Airport in Warwick. Inside the terminal, Jessica printed our boarding passes at the NorthWind Airlines First Class counter—two wide leather Domestic First Class seats side by side from Providence to Detroit Metropolitan, with an unhurried ninety-minute Detroit layover before our transcontinental widebody leg west to Seattle-Tacoma.
 
-Nobody confiscated my wallet at security, nobody hissed at me for walking with a limp down the jetway while assisting Jessica's aisle-chair transfer, and high above the snow-covered Great Lakes, eating warm lunch on real china beside my older sister felt like waking up from a year-long fever.
+Assisting Jessica's smooth aisle-chair transfer down the jetway at our own unhurried pace, settling into wide leather seats, and eating warm lunch on real china high above the snow-covered Great Lakes beside my older sister felt like waking up from a year-long fever.
 
 ***
 
@@ -20700,7 +20958,7 @@ When Aunt Lynne offered to put coffee or breakfast on, Jessica shut it down cris
 
 Cold wind swept across the damp concrete platform. Over by the bus shelter, the posted schedules for the 564 and 565 fluttered against their steel poles—while thirty feet ahead of us on the main rail track, a low diesel-electric rumble vibrated up through our soles as the bi-level silver-and-green TAPS Commuter Rail train glided toward the station beneath a bright <led>SEATTLE KING ST</led> sign.
 
-Instead of pulling out a notepad to write down Pierce County bus transfers, Jessica spun her casters straight up to the heavy steel Ticket Vending Machine beside the platform shelter. Pulling her debit card from her messenger bag, she dipped it into the reader, tapped three crisp buttons on the metal keypad, and plucked a freshly printed one-way Seattle paper ticket from the slot, holding it straight up to me.
+With zero cash in her bag for bus fareboxes, Jessica spun her casters straight up to the heavy steel Ticket Vending Machine beside the platform shelter. Pulling her debit card from her messenger bag, she dipped it into the reader, tapped three crisp buttons on the metal keypad, and plucked a freshly printed one-way Seattle paper ticket from the slot, holding it straight up to me.
 
 "Take this, Michael," Jessica said clearly as the commuter train's air brakes hissed to a stop behind her and the pneumatic doors slid open at the mini-high ramp. "Let's board."
 
@@ -20897,11 +21155,11 @@ That night, curled up under clean blankets on Jessica's living-room setup with m
 
 With a roll of QEFCU quarters tucked heavy and solid inside my jacket pocket—meaning I didn't have to pinch pennies on slow local transfers—Jessica's transit map down to Pierce County ran like clockwork.
 
-Catching Adam's morning Route 105 down Edmonds Avenue to the Renton Transit Center, I rode a southbound TAPS Route 565 down Interstate 405 to the Federal Way transit hub, transferred seamlessly onto a white-and-teal TAPS Route 574 express coach roaring south down Interstate 5 past the Tacoma Dome, and stepped off onto the concrete island of the Lakewood Transit Center under crisp gray morning skies—with zero angry footsteps behind me, zero pit in my stomach, and zero warden glaring over my shoulder.
+Catching Adam's morning Route 105 down Edmonds Avenue to the Renton Transit Center, I rode a southbound TAPS Route 565 down Interstate 405 to the Federal Way transit hub, transferred seamlessly onto a white-and-teal TAPS Route 574 express coach roaring south down Interstate 5 past the Tacoma Dome, and stepped off onto the concrete island of the Lakewood Transit Center under crisp gray morning skies, breathing in the cool evergreen air on my own schedule.
 
 Directly across the wide asphalt parking lot stood the sprawling tan facade of *The Spot* beneath its giant red circular emblem.
 
-Walking through the first set of automatic sliding glass doors into the bright enclosed vestibule—freshly showered, wearing clean clothes, and moving at my own unhurried pace—I spotted a tall young woman in a winter jacket stepping off the local Route 2 bay right behind me carrying a red spiral notebook toward the Guest Services counter. Recognizing Rachel's roommate Kristin immediately from photos Jessica had shown me—and not having to lock my jaw or pretend she was a stranger—I smiled openly.
+Walking through the first set of automatic sliding glass doors into the bright enclosed vestibule—freshly showered, wearing clean clothes, and moving at my own unhurried pace—I spotted a tall young woman in a winter jacket stepping off the local Route 2 bay right behind me carrying a red spiral notebook toward the Guest Services counter. Recognizing Rachel's roommate Kristin immediately from photos Jessica had shown me, I smiled openly.
 
 "You're Kristin, right? I'm Michael—Rachel's brother," I said.
 
@@ -20919,7 +21177,7 @@ Rachel dropped her return clipboard flat onto the counter and broke into a dead 
 
 "Bear!!" Rachel gasped, launching herself across the vestibule tiles and slamming squarely into my chest.
 
-Wrapping both arms around her back and lifting my five-foot-seven baby sister clean off her black work shoes in a massive, deep-pressure bear hug, I buried my face against her shoulder while she framed my cheeks with both hands and planted a fierce, joyful kiss right on my cheek—nobody seething behind us, nobody timing the clock, and zero fear anywhere in the building.
+Wrapping both arms around her back and lifting my five-foot-seven baby sister clean off her black work shoes in a massive, deep-pressure bear hug, I buried my face against her shoulder while she framed my cheeks with both hands and planted a fierce, joyful kiss right on my cheek in the bright morning vestibule.
 
 "Look at you—you look clean, you look rested, and she isn't anywhere near you!" Rachel breathed, squeezing my ribs one more time before her fifteen-minute break window ticked down while Kristin offered me a warm, respectful wave from a careful step back—instinctively giving my personal space all the room in the world—before heading out toward her 212A college bus. "Head back up to Jess's for lunch, Bear—the second that clock hits two o'clock, Kristin and I are bringing our weekend bags straight up to Renton!"
 
@@ -28469,11 +28727,11 @@ Even five minutes later I wouldn't have been able to recite the DJ's exact words
 
 *[If continuing from Story Path: Keep Siblings Together 2001:]*
 
-Five summers earlier at the Delaney Street dining room table, catching a missing geographic parameter before our mother signed a custody agreement had kept Rachel and me side by side through every measure of high school, steered us effortlessly past two strangers in a Norfolk theater lobby on brother-sister movie night, and brought us west at Jessica's open-hearted invitation—turning Puget Sound into eighteen joyful months of Route 212A campus rides with Kristin, Rose Quarter wrestling seats, and our brand-new dual-monitor *Quantum OS Clarity* command center humming faithfully back in Renton.
+Five summers earlier at the Delaney Street dining room table, catching a missing geographic parameter before our mother signed a custody agreement had given us our carefree two-week August vacation at Emerald Creek Mall and Delaney Street, kept Rachel and me side by side through every measure of high school, and brought us west at Jessica's open-hearted invitation—turning Puget Sound into eighteen joyful months of Route 212A campus rides with Kristin, Rose Quarter wrestling seats, and our brand-new dual-monitor *Quantum OS Clarity* command center humming faithfully back in Renton.
 
 *[If continuing from Story Path: Decline Delores Roper 2004:]*
 
-Two Septembers earlier inside the Roper Performing Arts Center, politely keeping my phone number private out of respect for Ashley and catching the Route 2 bus back to Greenway Court had spared me ever finding out where that stranger's invitation led—bringing me west to Puget Sound by choice at Jessica's holiday invitation with Ashley's warm blessing, introducing Rachel and me to Kristin on Route 212A, and placing a brand-new dual-monitor *Quantum OS Clarity* command center back in Jessica's Renton living room.
+Flying west to Puget Sound by choice two Decembers ago at Jessica's holiday invitation—with Ashley's warm blessing from Harrisonburg after our unbroken summer together in Unit A5—had turned Washington into two wonderful years of Route 212A campus rides with Kristin, quiet afternoons in Building 35, and a brand-new dual-monitor *Quantum OS Clarity* command center humming faithfully back in Jessica's Renton living room.
 
 *[If continuing from Story Path: Pull Rank Thanksgiving 2004:]*
 
@@ -28512,7 +28770,16 @@ Standing under fluorescent discount-grocery lights on Sunset Boulevard in Renton
 
 Snowflakes dusted the cedar branches outside the ground-floor window on Edmonds Avenue while the warm aroma of roasted turkey breast, buttered dinner rolls, and real-milk mashed potatoes filled Jessica's Renton apartment.
 
+*[On other Story Paths:]*
+
 Nobody in this kitchen had paraded around trying to shock anyone, nobody had rationed a single plate, and nobody had weaponized a holiday meal into a hostage negotiation. Parked comfortably at the head of the dining table in her manual wheelchair, Jessica raised her glass of sparkling cider, clinking it lightly against Kristin's, Rachel's, and mine.
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+
+Four steaming plates sat arranged around the table alongside tall glasses of cold whole milk and sparkling apple cider, the entire apartment glowing with the easy, unhurried warmth of home. Parked comfortably at the head of the dining table in her manual wheelchair, Jessica raised her glass of sparkling cider, clinking it lightly against Kristin's, Rachel's, and mine.
+
 
 Over on the small countertop radio, KSEA-FM rolled smoothly into the chiming church bells and brisk snare cadence of The Royal Squadron's 1967 single *The Red Baron's Christmas Truce*—recounting the 1914 Christmas Eve ceasefire across no-man's-land when the guns fell silent in the snow and two opposing pilots raised a holiday toast before parting ways in peace.
 
@@ -28524,7 +28791,7 @@ Listening to the chorus hum beneath Kristin's easy laughter and Jessica's dry tr
 
 *[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
-Listening to the chorus hum beneath Kristin's easy laughter and Jessica's dry transit commentary, a deep, quiet gratitude settled across my chest. None of us had ever been forced around this table by crisis or fear; we had chosen Puget Sound together, built a second home from Renton down to University Place, and earned a holiday where every single chair inside our perimeter felt effortless and whole.
+Listening to the chorus hum beneath Kristin's easy laughter and Jessica's dry transit commentary, a deep, quiet gratitude settled across my chest. Choosing Puget Sound together had given us a true second home from Renton down to University Place—a holiday table where every single chair inside our perimeter felt effortless and whole.
 
 
 Under the table, Rachel shifted her chair half an inch closer until her knee rested solidly against mine, reaching over with her left hand to give my forearm one steady, grounding squeeze.
@@ -28570,19 +28837,23 @@ I didn't even have to explain. My little sister was twenty years old now, and af
 
 I let out a slow, shaky breath, leaning my weight into her grounding pressure. "Yeah. I do."
 
-On one hand, the relief of being back in Virginia—where the air smelled like salt and the geography made sense to my brain—was immense. But the fracture of our pack was agonizing. The memory of standing at the SeaTac security checkpoint twelve hours earlier was still burning in my mind. I had completely broken down, crying into Kristin’s shoulder while Jessica held my hand, terrified to sever the physical tether that had saved my life. They had both promised to keep in touch every single day, but the distance felt insurmountable.
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
-*[On other Story Paths:]*
+On one hand, the relief of being back in Virginia—where the air smelled like salt and the geography made sense to my brain—was immense. Yet stretching our pack across an entire continent stung deeply. Standing at the SeaTac security checkpoint twelve hours earlier was still vivid in my mind: crying into Kristin's shoulder while Jessica held my hand, hating to put three thousand miles between our half of the pack and theirs even though both of them had promised to stay in touch every single day.
+
+Kristin and Rachel's lease at Chambers Creek Estates was up, Kristin was preparing for her junior transfer year at a public university in Washington, and Rachel and I were ready to set up our permanent Virginia Beach base beside CCHR while Jessica finished transitioning her defense portfolio East. Puget Sound had become a true second home to both of us—even as my compass reminded me of the foundational truth: Virginia Beach was where our roots lived.
+
+*[If continuing from Story Path: Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
+
+On one hand, the relief of being back in Virginia—where the air smelled like salt and the geography made sense to my brain—was immense. But the fracture of our pack was agonizing. The memory of standing at the SeaTac security checkpoint twelve hours earlier was still burning in my mind. I had completely broken down, crying into Kristin’s shoulder while Jessica held my hand, terrified to sever the physical tether that had anchored my recovery. They had both promised to keep in touch every single day, but the distance felt insurmountable.
+
+Kristin and Rachel's lease at Chambers Creek Estates was up, Kristin was preparing for her junior transfer year at a public university in Washington, and Rachel and I were ready to set up our permanent Virginia Beach base beside CCHR while Jessica finished transitioning her defense portfolio East. Puget Sound had become a true second home to both of us—even as my compass reminded me of the foundational truth: Virginia Beach was where our roots lived.
+
+On one hand, the relief of being back in Virginia—where the air smelled like salt and the geography made sense to my brain—was immense. But the fracture of our pack was agonizing. The memory of standing at the SeaTac security checkpoint twelve hours earlier was still burning in my mind. I had completely broken down, crying into Kristin’s shoulder while Jessica held my hand, terrified to sever the physical tether that had saved my life. They had both promised to keep in touch every single day, but the distance felt insurmountable.
 
 Kristin and Rachel's lease down in Lakewood was up. Kristin was preparing for her new life at a public university in Washington, and I desperately needed to reset my life on familiar ground. I had never truly belonged in the Pacific Northwest; it had always been a temporary bunker.
 
 My mind kept reminding me of the mathematical truth: Virginia Beach was my home. That’s where I was. I was home.
-
-* * *
-
-*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004, Pull Rank Thanksgiving 2004, One Way Christmas Flight 2004, Coded Hoodie Christmas 2005:]*
-
-Kristin and Rachel's lease at Chambers Creek Estates was up, Kristin was preparing for her junior transfer year at a public university in Washington, and Rachel and I were ready to set up our permanent Virginia Beach base beside CCHR while Jessica finished transitioning her defense portfolio East. Unlike a refugee bunker, Puget Sound had become a true second home to both of us—even as my compass reminded me of the foundational truth: Virginia Beach was where our roots lived.
 
 
 By the time we navigated the crowded terminal and claimed our heavy suitcases from the baggage carousel, the exhaustion was absolute. We pushed through the sliding glass doors into the chilly, damp March night air.
@@ -29853,20 +30124,24 @@ Before my overthinking processor could talk me out of it, I took half a step for
 
 Heather didn't flinch or hesitate. Her smile softened, and she stepped right into my arms.
 
-I wrapped both arms around her shoulders and pulled her into a tight, deep-pressure embrace. The instant my arms locked around her and I felt her hug me back just as warmly, a swarm of butterflies erupted in my stomach. My heart hammered against my ribs as an overwhelming wave of unsaid emotion poured silently into that embrace—emotion I kept locked completely inside my own chest because I barely knew her yet and had no way of knowing if I could truly trust her, yet every nerve in my healing body was fiercely hopeful.
-
 *[On other Story Paths:]*
 
+I wrapped both arms around her shoulders and pulled her into a tight, deep-pressure embrace. The instant my arms locked around her and I felt her hug me back just as warmly, a swarm of butterflies erupted in my stomach. My heart hammered against my ribs as an overwhelming wave of unsaid emotion poured silently into that embrace—emotion I kept locked completely inside my own chest because I barely knew her yet and had no way of knowing if I could truly trust her, yet every nerve in my healing body was fiercely hopeful.
+
 *Could I really be happy again after what Delores did to me?* I wondered silently as I held her close for three grounding seconds. *Will Heather treat me properly?*
+
+When we finally stepped back and she waved goodbye toward the bus loop, I walked toward my afternoon Math lecture with my chest feeling lighter than it had in two years.
 
 * * *
 
 *[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
 
+I wrapped both arms around her shoulders and pulled her into a tight, deep-pressure embrace. The instant my arms locked around her and I felt her hug me back just as warmly, a swarm of butterflies erupted in my stomach. My heart hammered against my ribs as an overwhelming wave of unsaid emotion poured silently into that embrace—emotion I kept locked completely inside my own chest because I barely knew her yet, even as every nerve in my body felt fiercely hopeful.
+
 *I actually made a campus friend completely on my own,* I marveled silently as I held her close for three grounding seconds. *No pack introduction needed.*
 
+When we finally stepped back and she waved goodbye toward the bus loop, I walked toward my afternoon Math lecture with my chest feeling lighter than it had all semester.
 
-When we finally stepped back and she waved goodbye toward the bus loop, I walked toward my afternoon Math lecture with my chest feeling lighter than it had in two years.
 
 ***
 
@@ -30824,7 +31099,7 @@ My baseline had still spent twenty-six months under siege.
 
 Lying in the quiet dark of Jim Raybourn's house, the memory of Portsmouth and that freezing November night in Kent flashed behind my eyes. For more than two years after Ashley left for Shenandoah Valley University, Delores had turned intimacy into a coercive toll—punishing hesitation with hours of screaming accusations until compliance felt like the only way to keep a roof quiet. And when Delores stripped naked ten feet from Jessica in Kent and whispered in my ear to come into Brandi's room, my analytical brain hadn't fully grasped at the time what kind of multi-person ambush Aunt Lynne's household had been staging behind closed doors.
 
-Even though Jessica had told me to crank that bathroom showerhead on full blast before bed and pulled me onto the commuter train at dawn before they could spring that trap, lying beside Ashley for the first time since Summer 2004 forced my processor to confront just how deeply two years of coercive control had rewired my reflexes—and how terrifyingly close I had come to being locked inside that Kent bedroom alone.
+Even though Jessica had told me to crank that bathroom showerhead on full blast before bed and pulled me onto the commuter train at dawn, lying beside Ashley for the first time since Summer 2004 forced my processor to confront just how deeply two years of coercive control had rewired my reflexes—and how close I had come to following Delores's whisper into Brandi's room that Tuesday night.
 
 The delayed realization hit my nervous system like a freight train. Air vanished from my lungs, a cold sweat broke out across the back of my neck, and a silent panic attack clamped around my ribs. I couldn't move without waking Ashley.
 
@@ -32067,7 +32342,16 @@ I looked down into Kristin's eyes, remembering the exact promise she had made to
 I looked down into Kristin's eyes, remembering the exact promise she had made to me at 5:00 AM on November 25, 2006 in Chambers Creek Estates: *When the day finally comes that we're all together on the same grid and your processor is ready for the upgrade, I'll still be right here.*
 
 
+*[On other Story Paths:]*
+
 "Two and a half years ago in Lakewood," I whispered, my thumbs tracing the backs of her hands, "you told me I could set the pace. You let me keep us as platonic best friends while I came back to Virginia Beach to heal, and you never once made me feel guilty for needing that time."
+
+* * *
+
+*[If continuing from Story Path: Keep Siblings Together 2001, Decline Delores Roper 2004:]*
+
+"Two and a half years ago in Lakewood," I whispered, my thumbs tracing the backs of her hands, "you told me I could set the pace. You let me keep us as platonic best friends while Rachel and I got settled back in Virginia Beach, and you never once made me feel guilty for needing that time."
+
 
 Kristin's breath hitched softly, a brilliant, hopeful flush rising into her cheeks.
 

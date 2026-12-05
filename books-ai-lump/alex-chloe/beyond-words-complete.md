@@ -11548,7 +11548,16 @@ Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a 
 Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a psychology major, she had seen the shell of a young man Alex had been under Vera's thumb, and to see him now—confident, happy, and so obviously cherished—was a profound relief.
 
 
-As they were finishing their meal, the conversation turned back to the previous semester. "I just want to say one more time, Alex," Sarah said, her expression turning serious and sincere. "I'm so glad you're okay. I was genuinely worried about you."
+*[On other Story Paths:]*
+
+As they were finishing their meal, Sarah's expression turned serious and sincere. "I just want to say one more time, Alex," Sarah said quietly. "I'm so glad you're thriving. Back during freshman year, I was genuinely worried about you."
+
+* * *
+
+*[If continuing from Story Path: Chloe Stays At Cchr Together:]*
+
+As they were finishing their meal, Sarah raised her bottled soda slightly across the table, her expression turning serious and sincere. "I just want to say how glad I am we're walking across that stage in the same class next month, Alex," Sarah said warmly. "Watching you and Chloé take on this campus side by side has been my favorite part of CCHR."
+
 
 Alex's own expression softened. He reached across the table and, in a simple, profound gesture of friendship and gratitude, pulled her into a warm, one-armed hug. <aac>I am glad you are my friend, Sarah,</aac> he typed after they pulled apart.
 
@@ -14669,13 +14678,6 @@ She turned first to the assembled guests, her voice clear and steady. "Before we
 
 She then turned her gaze to Megan, her expression one of deep, unwavering, and sisterly love. "Megan," she said, her voice now thick with emotion. "Seven years ago, when I was three thousand miles away and couldn't help him, you were the one who answered the call. You were his protector. You were his lifeline. You were the one who kept his light from going out long enough for me to get to him."
 
-* * *
-
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
-
-She then turned her gaze to Megan, her expression one of deep, unwavering, and sisterly love. "Megan," she said, her voice now thick with emotion. "From a playground oak tree in Virginia Beach to late-shift sleepovers and across a continent, you have been his protector, his first friend, and his unwavering shield."
-
-
 Tears were now streaming freely down Chloé's face. "You didn't just save my best friend," she said, her voice a raw, grateful whisper. "You saved my husband. You saved my entire world. There is no 'us' without you. And there is no way I can ever thank you enough for that."
 
 She then turned to Alex, who was watching her, his own eyes shining with tears. She took his hand, squeezed it, and then, in the most profound and selfless gesture of the entire day, she gently placed his hand in Megan's.
@@ -14684,18 +14686,28 @@ She then turned to Alex, who was watching her, his own eyes shining with tears. 
 
 With that, she stepped back, leaving the two cousins alone in the center of the dance floor. The band began to play a soft, gentle ballad. Alex and Megan, both now openly weeping, came together for their own quiet, special dance. It was a sacred, tearful "thank you" between a man and his first friend, his guardian, his staunchest ally, all given with the full, loving blessing of his wife.
 
-*[On other Story Paths:]*
-
 As they swayed gently, the full, profound weight of the last seven years crashed down on Alex. It wasn't just a memory; it was a sudden, terrifying, and crystal-clear realization of just how close to dying he had been in Vera's care. He understood, with a certainty that stole his breath, that Megan's interventions—the late-night rescue from Portsmouth, the healing weekend at VDU—hadn't just been acts of kindness. They had been the first, crucial cracks in the prison that had been built around him. They were the moments that had given him the strength to hold on long enough for Chloé to make the final rescue.
+
+The realization was too much. His entire system, already overloaded with the joy of the day, was completely overwhelmed by this new wave of gratitude and retroactive terror. A violent, uncontrollable tremor wracked his body. The music, the lights, the faces of his family—it all dissolved into a roaring, terrifying static. He was having a massive autistic meltdown.
 
 * * *
 
 *[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
+She then turned her gaze to Megan, her expression one of deep, unwavering, and sisterly love. "Megan," she said, her voice now thick with emotion. "From a playground oak tree in Virginia Beach to late-shift sleepovers and across a continent, you have been his protector, his first friend, and his unwavering shield."
+
+Tears were now streaming freely down Chloé's face. "You didn't just stand beside my best friend," she said, her voice a raw, grateful whisper. "You stood beside my husband. You held up our entire world. There is no 'us' without you. And there is no way I can ever thank you enough for that."
+
+She then turned to Alex, who was watching her, his own eyes shining with tears. She took his hand, squeezed it, and then, in the most profound and selfless gesture of the entire day, she gently placed his hand in Megan's.
+
+"This dance," Chloé said to them both, her voice full of a love that was completely devoid of jealousy, "is from me. Thank you for always standing beside him, Megan."
+
+With that, she stepped back, leaving the two cousins alone in the center of the dance floor. The band began to play a soft, gentle ballad. Alex and Megan, both now openly weeping, came together for their own quiet, special dance. It was a sacred, tearful "thank you" between a man and his first friend, his guardian, his staunchest ally, all given with the full, loving blessing of his wife.
+
 As they swayed gently, the full, profound weight of twenty-five years crashed down on Alex—from five-year-old panic in a noisy kindergarten classroom to standing tall on his own feet in a Québec ballroom, held up at every single turn by the cousin who had never once let him face the world alone.
 
+The emotion was too much. His entire system, already running near capacity from the music, lights, and joy of the wedding day, was completely overwhelmed by the sheer tidal wave of lifelong gratitude. A violent, uncontrollable tremor wracked his body. The music, the lights, the faces of his family—it all dissolved into a roaring, blinding static. He was having a massive autistic meltdown.
 
-The realization was too much. His entire system, already overloaded with the joy of the day, was completely overwhelmed by this new wave of gratitude and retroactive terror. A violent, uncontrollable tremor wracked his body. The music, the lights, the faces of his family—it all dissolved into a roaring, terrifying static. He was having a massive autistic meltdown.
 
 Megan felt the shift instantly, the sudden rigidity in his arms, the shudder that went through his entire frame. Her expression of tearful joy immediately transformed into one of calm, focused concern. Across the room, Chloé saw it too, and she was moving before anyone else even knew something was wrong.
 
