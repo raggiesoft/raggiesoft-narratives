@@ -14078,7 +14078,7 @@ Beside me, Rachel's entire body went rigid. Her fingers clamped around my left f
 
 My eyes dropped from Mom's exhausted face to the black serif text printed across Page Three.
 
-For six years since Curtis Maddox had broken both of us on a dojo floor, my autistic brain had survived by refusing to accept vague adult promises at face value. Whenever someone handed me a rule, I read the literal parameters—and right there under Section Four, a massive, terrifying variable was completely undefined.
+For six years since [Master Curtis pulled the blinds shut inside the Tidewater Tumblers dojang and drove his bare heel into both of our stomachs during a fifty-count leg-lift drill](https://books.raggiesoft.com/rachel/the-saltwater-summer/the-thursday-deployment-thursday-august-17-1995/part-2-the-observation-deck-the-core-check), my literal, pattern-wired brain had survived by refusing to accept vague adult promises at face value. Whenever someone handed me a rule, I read the exact parameters—and right there under Section Four, a massive, terrifying variable was completely undefined.
 
 "Mom," I said, sliding the stapled packet two inches closer to my glasses and pointing at the paragraph. "Where on this page does it say Virginia Beach?"
 
@@ -14094,7 +14094,7 @@ The dining room went dead silent. Even Archie lifted his head off Rachel's shoe.
 
 Mom knew Newport inside and out because Uncle Eddie lived right up on Aquidneck Island too. Five hundred and fifty miles of Interstate 95 and coastal bridges weren't an abstract hypothetical to her; she knew to the exact exit sign how fast a proud, cornered man could pack his pickup truck in the middle of the night and drive home to his mother's spare bedrooms in Rhode Island—carrying a signed Virginia Beach custody agreement in his glove compartment that nobody could legally stop at the state line.
 
-"If Dad runs home to Grandma Helen's," Rachel whispered fiercely, tears spilling hot behind her glasses as her grip tightened on my arm, "he takes me five hundred miles away from Michael. I'll lose the band. I'll lose *The Mountain Melodies*. Mom, you remember the living room wedges after the warehouse. You know what happens to us when people pull us apart."
+"If Dad runs home to Grandma Helen's," Rachel whispered fiercely, tears spilling hot behind her glasses as her grip tightened on my arm, "he takes me five hundred miles away from Michael. I'll lose the band. I'll lose *The Mountain Melodies*. Mom, you remember those months on the living-room foam wedges after Tidewater Tumblers. You know what happens to us when people pull us apart."
 
 Looking from Rachel's trembling shoulders to my white-knuckled hand covering hers, every ounce of wishful thinking drained out of our mother's face, replaced by the cold, surgical resolve I hadn't seen since Grandma Loretta opened the Yellow Pages in August of 1995.
 
@@ -14104,7 +14104,7 @@ Mom picked up her red ballpoint pen and drew two heavy diagonal slashes straight
 
 Standing up from the oak chair, Mom carried the crossed-out packet straight to the kitchen wall phone and pulled her attorney's business card out of her purse.
 
-"Neither of you is going anywhere," Mom promised us before lifting the receiver. "Tomorrow morning I'm having my lawyer rewrite this from scratch: non-severable primary physical custody of both of you together under my roof, locked to the Northwood High attendance zone, and your father can keep every dime of back support if he signs by Thursday noon. If he refuses, we walk six years of medical and IEP files in front of a Virginia Beach Juvenile and Domestic Relations judge and let him explain why two siblings who survived a kidnapping together should ever be split up."
+"Neither of you is going anywhere," Mom promised us before lifting the receiver. "Tomorrow morning I'm having my lawyer rewrite this from scratch: non-severable primary physical custody of both of you together under my roof, locked to the Northwood High attendance zone, and your father can keep every dime of back support if he signs by Thursday noon. If he refuses, we walk six years of Tidewater Children's Hospital surgical charts, felonious assault records, and Homebound IEP files in front of a Virginia Beach Juvenile and Domestic Relations judge and let him explain why two siblings who spent five months recovering side by side on a living-room sofa bed after their karate instructor stepped on their stomachs should ever be split up."
 
 Dad couldn't afford a contested custody retainer, and he couldn't bear the thought of sitting under oath in front of a judge who would read Jessica's wheelchair expenses and our 1995 hospital records out loud. By eleven-thirty Thursday morning, before his pickup left our driveway for his rented room, he signed every page of Mom's revised agreement without changing a comma.
 
@@ -14194,7 +14194,7 @@ Robyn blinked once, her practiced smile freezing for half a beat before recoveri
 
 "Nice meeting you both," I added cheerfully, following Rachel's lead without a second thought as she guided me three rows further down on the opposite side of the aisle, sliding into two quiet seats buffered cleanly against the side wall.
 
-Settling into the cushioned seat beside my sister as the house lights dimmed and the opening montage of *Celsius 9/11* flickered across the giant screen, neither Rachel nor I gave the mother and daughter three rows behind us another second of thought. To us, they were simply two polite strangers we had stood behind for six minutes in a theater lobby before sitting together the way we always did. Neither of us had the faintest earthly clue what kind of storm had just passed three rows behind our backs—only that the air conditioning was cool, Rachel's shoulder rested warm and solid against mine in the dark, and at nine-fifteen we would catch the outbound Route 2 bus back home in complete peace.
+Settling into the cushioned seat beside my sister as the house lights dimmed and the opening montage of *Celsius 9/11* flickered across the giant screen, neither Rachel nor I gave the mother and daughter three rows behind us another second of thought. To us, they were simply two polite strangers we had stood behind for six minutes in a theater lobby before sitting together the way we always did—the air conditioning cool, Rachel's shoulder resting warm and solid against mine in the dark, and the nine-fifteen outbound Route 2 bus waiting to carry us home in complete peace.
 
 ## Invited West, Route 212A, & The Clarity Command Center
 
@@ -14246,7 +14246,7 @@ Leaning forward slightly as the wooded shore of Waughop Lake came into view acro
 
 Beside me, Rachel's dark eyes flicked sideways behind her glasses, studying Kristin with sudden, unmistakable warmth.
 
-For ten straight years, my little sister had watched standard-hardware strangers either drag me obliviously toward flights of concrete steps or make an awkward,loud spectacle out of my gait. Watching a complete stranger quietly clock the terrain, route around the stairs with zero condescension, and treat both of us like ordinary college classmates tripped every green light in Rachel's protective radar at once.
+For ten straight years, my little sister had watched standard-hardware strangers either drag me obliviously toward flights of concrete steps or make an awkward, loud spectacle out of my gait. Watching a complete stranger quietly clock the terrain, route around the stairs with zero condescension, and treat both of us like ordinary college classmates tripped every green light in Rachel's protective radar at once.
 
 True to her word, when the pneumatic doors hissed open at the hillside campus loop, Kristin bypassed the steep concrete front steps entirely, led us thirty paces along the level concrete walk through the side entrance doors, and rode the elevator with us straight up to the main floor—pointing out the restrooms and the sunny cafeteria seating overlooking the trees before stopping right outside the glass doors of the Testing Center.
 
