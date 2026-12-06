@@ -165,28 +165,35 @@ wing as the snack lounge.
 
 **Check-in Desk:** Located at the top of the ramp from the first floor.
 
-#### Natatorium (Pool Area) & Changing Rooms
+#### Natatorium (Pool Area), Hallway T-Junction & Opposite-Gender Caretaker Protocol (`1990s–2015 Canonical Spec`)
 
-- **Changing Rooms:** No family changing room. Alex would need male
-  assistance in the men's locker room.
+- **Standard Patron Entry vs. The Wired-Glass Employee Door (`Opposite-Gender Caretaker Workaround`):**
+  - **Normal Patron Flow:** Under standard rules, patrons must enter the Natatorium through the gender-separated **Men's** or **Women's** locker rooms (`there are NO Family or Assisted Care changing rooms in the 1977 building`). Looking at the left wall beneath the third-floor bleachers in `img-9663.jpg`, the **open doorway** leads straight down a `72°F` corridor to a **T-junction**: straight ahead is the **Racquetball Court**, and turning **left** leads to the separate entrances of the **Men's** and **Women's** locker rooms.
+  - **Direct Second-Floor Landing Employee Door:** Just to the left of the **Aquatics / Lifeguard Office** door and window (`just out of frame on the far left of img-9663.jpg`) sits a **heavy steel door with a wired-glass window** that connects the **Second-Floor Check-In Landing** *directly* onto the Natatorium pool deck (`normally "Employees Only"`).
+  - **Opposite-Gender Caretaker Conversation (`Samantha & Toby`, `Alex & Chloe`, etc.):** Whenever an opposite-gender family caretaker brings a wheelchair user onto the second floor (for example, female guardians **Abbey, Sarah, and Samantha** bringing fourteen-year-old **Toby** already dressed in swimwear beneath street shorts), a brief, practical conversation takes place at the **Second-Floor Check-In Desk**—and accommodating municipal staff gladly unlock that heavy steel wired-glass Employee Door to let the wheelchair roll straight onto the quarry-tile pool deck without entering either locker room.
 
-- **Pool:** 25 meters end-to-end; shallow end sloped 3-5 ft, deep end
-  5-8 ft with two diving boards. No transfer chair at the time;
-  assistance needed to get in/out. Two lanes for laps, two lanes
-  combined for open swim. Diving board safety rules restricted access to
-  the deep end section.
+- **Left-Wall Doors & Rooms (`Viewing from Deep End Toward Window Wall in img-9663.jpg`):**
+  1. **Far Left (`Out of Frame Left of Office`):** Heavy steel wired-glass Employee Door to the Second-Floor Check-In Landing.
+  2. **Deep-End Left:** Aquatics / Lifeguard Office (`door + interior observation window`).
+  3. **Mid-Left Open Doorway (`Below Bleachers`):** Patron hallway to the **T-junction** (`straight = Racquetball Court; left = Men's & Women's Locker Rooms`).
+  4. **Shallow-End Left (`Yellow Door`):** **Aquatics Storage Closet** (stores blue foam kickboards, aquatic foam dumbbells/weights, pull buoys, and lane gear when not in use).
 
-- **Pool Age Rule:** Ages 9+ could be unsupervised; ages 8 and below
-  required supervision.
+- **Exact Depth Profile, Lane Split & Entry Hardware (`img-9663.jpg` + `fairlawn_1977_drop_in_pool_stairs_reference.jpg`):**
+  - **25-Meter Pool (`Up to 8 Lanes Total`):**
+    - **Shallow End (`Far End Nearest the Two-Tier Window Wall in img-9663.jpg`):** Starts at **`3'6"`** along the window wall and gently slopes to **`5'0"`** at the middle of the pool.
+    - **Deep End (`Foreground Nearest the Camera in img-9663.jpg`):** Drops from **`5'0"`** at the middle of the pool down to **`8'0"`** at the near wall, where **two diving boards** are mounted (`behind the camera in img-9663.jpg`, with the aqua tip of one board visible at the far-left edge`).
+  - **Left Half = Open Swim • Right Half = Roped Lap Lanes (`Viewing Toward the Window Wall`):**
+    - Capable of **8 competition lanes** total; typically configured with **4 roped lap lanes during the day** and **2 roped lap lanes during peak family Open Swim**.
+    - Facing the far window wall (`as in img-9663.jpg`), the **right half of the pool** holds the roped **Lap Lanes**, while the **left half of the pool** (`closest to the bleachers and locker-room doorway`) is **Open Swim**.
+  - **Ladders, White Drop-In Stairway & Zero Transfer Lift:**
+    - Features recessed chrome vertical wall ladders plus a **white molded drop-in pool stairway with non-slip black top treads and twin stainless-steel handrails** (`canonical visual reference: fairlawn_1977_drop_in_pool_stairs_reference.jpg`) set into the shallow end.
+    - **CRITICAL LIMITATION:** There is **NO mechanical wheelchair transfer seat/lift** in the 1977 era—physical assistance from caretakers is required to get into and out of the water.
 
-- **Environment:** Constant and humid 84 degrees (air and water).
-  Transition to 72-degree, non-humid hallways and changing areas felt
-  suddenly cold.
-
-- **Features:** Railings around perimeter walls with windows
-  (overlooking the parking lot and Marlborough Drive) were used by
-  patrons to drape towels. The roof was very high, encompassing the
-  third-floor observation bleachers.
+- **Lifeguard Stands & Window Towel Railings:**
+  - **Main Elevated Lifeguard Stand:** Positioned on the **right-side terracotta quarry-tile deck** near mid-pool (`along the right window wall`), supplemented by other high-level and low-level lifeguard stands at strategic points around the pool perimeter.
+  - **Pool Age Rule:** Ages 9+ could be unsupervised; ages 8 and below required supervision.
+  - **Environment:** Constant and humid **84 degrees** (air and water). Transition to 72-degree, non-humid hallways and changing areas felt suddenly cold.
+  - **Towel Railings (`Iconic 1990s Community Detail`):** Dark-bronze railings running along the two-tier perimeter window walls (overlooking the parking lot and Marlborough Drive) were universally used by patrons to drape and hang their beach towels; the high sloped white steel-truss roof encompasses the third-floor aluminum observation bleachers.
 
 #### Racquetball Court
 
