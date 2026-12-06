@@ -1,9 +1,34 @@
 **Northwood High School: Master Lore Bible**
 
-**Version 3.1** **Setting Era:** Fall 1999 -- Spring
-2003 **Location:** Virginia Beach, VA (Alternate)
+**Version 4.0** **Setting Era:** Opened Fall 1992 — Founding Principal **Bernard Morgan** Tenure (`Fall 1992 – June 2003 Retirement`) & Subsequent Classes (`through 2005+`) **Location:** Virginia Beach, VA (In-Universe Counterpart to *Tallwood High School*)
 
-**Mascot:** The Lion (Purple & Gold) 
+**Mascot:** The Lion (Purple & Gold)
+
+**0. Founding Principal Bernard Morgan (`Fall 1992 – June 2003`) & Cross-Novel Campus Roster**
+
+- **Founding Principal Bernard Morgan (`1992–June 2003`):**
+  - **Career & Tenure:** A seasoned, lifelong Tidewater classroom teacher and school administrator for over thirty years before being tapped to open **Northwood High School** when its doors first opened in **Fall 1992**. Bernard serves uninterruptedly as Northwood's sole founding principal from **September 1992 until his retirement at the end of the `2002–2003` school year (`June 2003`)**—making the **Class of 2003** commencement his final graduating class.
+  - **Appearance & Office (`courtney-principal-office.jpg`):** Distinguished Black educator in his late fifties to early sixties with neatly trimmed salt-and-pepper hair, a receding hairline, a thick dark mustache, tailored tan/camel or navy blazers, patterned ties, and a ceramic coffee mug on the blotter of his vertical walnut-paneled Main Office (`beige multi-line push-button telephone`, `framed degrees & 30+ year Virginia educator plaques`, `1990s CRT terminal on the rear credenza`).
+  - **The Two Sides of Bernard (`Lovable Father Figure` vs. `Disappointed Dad`):**
+    1. **On His Good Side:** Unlike formal, stand-offish bureaucrats, Bernard actively encourages students to simply call him **`Bernard`**. To students acting in good faith—especially Northwood's remarkable community of disabled students and their fiercely protective siblings—he radiates a warm, steady, **lovable father-figure** presence. Having thirty-plus years vested in the Virginia Retirement System (`VRS`), he cannot be intimidated by Central Office Risk Management or Magnet Politics on George Mason Drive (`tearing up Nurse Vance's referral against Patrick Bennett in Sept 1999`, `backing Matt Miller & Sarah Miller via direct fax to the Superintendent in May 1999`, and `shutting down Central Office's Sept 2000 audit of Tobias & Samantha Mercer to earn a permanent place on Toby's safe male authority figure list`).
+    2. **On His Bad Side:** Bernard is **never** a red-faced, shouting, table-pounding tyrant administrator. When a student crosses a serious moral or behavioral line (`Courtney Evans` soliciting Matt Miller by the stage closet in May 1999, or `Josh Riley` facing a Mrs. DeMarco Level 4 referral), Bernard transforms into a **quietly disappointed dad figure**—speaking in a calm, measured, heartbroken register that makes teenagers wish the floor would swallow them whole far worse than yelling ever could.
+
+- **Shared Universe Northwood High School Student & Faculty Roster (`Across All 12 Northwood Novels`):**
+  - **Faculty & Staff Constants (`1992–2003+`):** Principal **Bernard Morgan** (`1992–June 2003`), Cafeteria Supervisor **Mrs. DeMarco** (*Polyglot Guardian of the Commons*), Librarian **Mrs. Periwinkle**, Director of Bands **Mr. Steven Panoff** & Assistant Director **Mr. David Terray**, SRO **Officer Whitehead**, History teacher **Mr. Harrison**, Nurse **Callahan** / Nurse **Vance**, Bus `417` driver **Mr. Henderson** & bus aide **Miss Gloria**.
+  - **Chronological Student Cohorts Across Novels:**
+    1. **`Class of 1996` (`1992–1996`, Inaugural Four-Year Class):** **Cassandra Vance** (`/books/quantum-directive-3-casey` — rising senior in July 1995).
+    2. **`Class of 1999` (`1995–1999`):** **Matt Miller** & **Courtney Evans** (`/books/crimson-node`, with one-on-one aide **Arthur Vance** and older sister **Sarah Miller**).
+    3. **`Late 1990s – Early 2000s Cohorts`:** **Melissa Raybourn** (`/books/rachel`), **Nate & Sarah** (`/books/nate`), and **Jack & Sarah Bennett** (`/books/jack-sarah`).
+    4. **`Class of 2002` (`1998–2002`):** **Samantha "Sam" Mercer** (`/books/samantha` & `/books/rachel` — Senior Front Ensemble Pit Captain in `2001–2002`).
+    5. **`Class of 2003` (`1999–June 14, 2003`, Bernard Morgan's Final Graduating Class):**
+       - **Alex Miller**, **Chloé Mason**, **Megan**, & **Josh Riley** (*"King of Trash Duty"*) (`/books/alex-chloe`)
+       - **Luna & Leo Porter** (`/books/luna-leo`)
+       - **Katie & Nathaniel Prairie** (`/books/katie`) & **Heather Collins** (`/books/heather`)
+       - **Patrick ("Pat") & Nichole ("Nikki") Bennett** (`/books/nichole`)
+       - **Freddie & Paige Avery** (`/books/paige`)
+       - **Michael Ragsdale** & **Ashley Raybourn** (`/books/rachel`)
+    6. **`Class of 2004` (`2000–2004`):** **Tobias "Toby" Mercer** (`/books/samantha` — Freshman through Junior years under Principal Bernard Morgan before Bernard's June 2003 retirement).
+    7. **`Class of 2005` (`2001–2005`):** **Rachel Ragsdale** (`/books/rachel` — Freshman & Sophomore years under Principal Bernard Morgan; on the Virginia mainline arc, graduates Class of 2005).
 
 **I. The Protagonists: The Bennett Twins (Class of '03)**
 
@@ -190,7 +215,7 @@ rules. They are implied, enforcing a culture of fear and reverence. 
 - **Level 3:** The Essay (5--20 pages on topics like "The Virtues of
   Silence"). 
 
-- **Level 4:** Principal Referral (The Nuclear Option/The Abyss). 
+- **Level 4:** Principal Referral to **Bernard Morgan** (The Nuclear Option/The Abyss—not because Bernard yells, but because facing Bernard's quiet, disappointed-dad gaze and calm phone call home is infinitely worse than being shouted at).
 
 **The "Sweet Angel" Proviso**
 

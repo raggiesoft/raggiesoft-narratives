@@ -10,11 +10,12 @@ location_type: "Educational Facility"
 era: "Fall 1999 - Spring 2003"
 ---
 
-*   **Version:** 3.1
-*   **Setting Era:** Fall 1999 – Spring 2003
+*   **Version:** 4.0
+*   **Setting Era:** Opened Fall 1992 – Founding Principal **Bernard Morgan** Tenure (`Fall 1992 – June 2003 Retirement`)
 *   **Location:** Virginia Beach, VA (Alternate - Fictional replacement for Tallwood High School)
 *   **Address:** 1668 Kempsville Road, Virginia Beach, VA 23464
 *   **Mascot:** The Lion (Purple & Gold)
+*   **Founding Principal (`1992–June 2003`):** **Bernard Morgan** (career Tidewater educator & administrator; encouraging students on his good side as a warm, lovable father figure who asks to be called *"Bernard,"* and meeting serious misconduct on his bad side as a quietly *disappointed dad figure* rather than an angry yelling administrator). Shared across all 12 Northwood novels (`quantum-directive-3-casey`, `crimson-node`, `samantha`, `alex-chloe`, `luna-leo`, `katie`, `heather`, `nichole`, `paige`, `jack-sarah`, `nate`, `rachel`; full class-by-class roster in `universal-lore/locations/northwood-high-school/northwood-high-school-lore-bible.md`).
 
 *Note: Matt Miller graduated in the year 1999. This lore document primarily tracks the protagonists of a concurrent narrative who are Freshmen in 1999.*
 

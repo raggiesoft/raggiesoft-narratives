@@ -2849,21 +2849,21 @@ Patrick stood up. He unlocked the brakes of the Titan, putting his back into it 
 
 #### The Reckoning
 
-Principal Harrison sat behind his desk, the "Bennett Settlement" file open in front of him. The office was quiet, insulated from the chaos of the class changeover happening in the hallways.
+Principal Bernard Morgan sat behind his desk, the "Bennett Settlement" file open in front of him. The office was quiet, insulated from the chaos of the class changeover happening in the hallways.
 
 On one side of the room sat Mrs. Vance, looking flushed and vindicated. On the other side sat Patrick. He was still in his gym clothes—shorts and a t-shirt—because Mrs. Vance hadn’t let him go back to the locker room.
 
 "He violated the Federal Consent Decree, sir," Mrs. Vance said, tapping the paper on the desk. "The 1996 ruling is explicit. *'Sibling must remain with his assigned cohort.'* Patrick left the gym, entered a restricted Special Education area, and performed an uncertified physical hold on a student. We have to suspend him. If the District finds out we let this slide, the liability is enormous."
 
-Harrison looked at Patrick. "Patrick, tell me about the hold."
+Bernard looked at Patrick. "Patrick, tell me about the hold."
 
 "It wasn't a hold," Patrick said, his voice tight. "She was screaming. She was hitting herself. She couldn't breathe because she was crying so hard. I just... I squeezed her. I gave her deep pressure until she stopped shaking."
 
 "He restrained her movement," Mrs. Vance corrected. "Without certification."
 
-Harrison rubbed his temples. He looked at the clock. 10:55 AM. Third period was over. The bell for Fourth Period had just rung.
+Bernard rubbed his temples. He looked at the clock. 10:55 AM. Third period was over. The bell for Fourth Period had just rung.
 
-"Patrick," Harrison asked. "Where are you supposed to be right now?"
+"Patrick," Bernard asked gently. "Where are you supposed to be right now?"
 
 "Latin," Patrick said. "Mrs. Dalloway's class."
 
@@ -2871,11 +2871,11 @@ Harrison rubbed his temples. He looked at the clock. 10:55 AM. Third period was 
 
 "She's in Latin too," Patrick said. "It's the only Latin I section. She's supposed to be there by now."
 
-Harrison looked at the Nurse. He saw a bureaucrat who saw students as lawsuits waiting to happen. Then he looked at Patrick. He saw a fourteen-year-old boy who had walked out of a gym class to stop his sister from hurting herself.
+Bernard looked at the Nurse. He saw a bureaucrat who saw students as lawsuits waiting to happen. Then he looked at Patrick. He saw a fourteen-year-old boy who had walked out of a gym class to stop his sister from hurting herself.
 
-Harrison picked up his pen. He looked at the detention slip Mrs. Vance had filled out: *Insubordination. Violation of Safety Plan.*
+Bernard picked up his pen. He looked at the detention slip Mrs. Vance had filled out: *Insubordination. Violation of Safety Plan.*
 
-"Mrs. Vance," Harrison said, his voice deep and calm. "The Federal decree prevents us from *assigning* Patrick a duty. It prevents us from *ordering* him to help."
+"Mrs. Vance," Bernard said, his voice deep and calm. "The Federal decree prevents us from *assigning* Patrick a duty. It prevents us from *ordering* him to help."
 
 He leaned forward.
 
@@ -2883,55 +2883,55 @@ He leaned forward.
 
 "But the liability—"
 
-"If a student sees another student choking in the cafeteria and performs the Heimlich maneuver, do we suspend him for practicing medicine without a license?" Harrison asked.
+"If a student sees another student choking in the cafeteria and performs the Heimlich maneuver, do we suspend him for practicing medicine without a license?" Bernard asked.
 
 Mrs. Vance went silent, her mouth pressing into a thin line.
 
-"Patrick was on a sanctioned bathroom break," Harrison declared. "He acted as a Good Samaritan to assist a student in medical distress. The incident is closed."
+"Patrick was on a sanctioned bathroom break," Bernard declared. "He acted as a Good Samaritan to assist a student in medical distress. The incident is closed."
 
-Harrison ripped the referral form in half. The sound was loud in the quiet office. He dropped the pieces into his wastebasket.
+Bernard ripped the referral form in half. The sound was loud in the quiet office. He dropped the pieces into his wastebasket.
 
 "Mrs. Vance, you may return to the clinic."
 
 The Nurse stood up, stiff and angry, and marched out of the room.
 
-Harrison stood up and grabbed his walkie-talkie. "Come on, son. Let's get you to class."
+Bernard stood up and picked up his walkie-talkie. "Come on, son. Let's get you to class."
 
 ***
 
 #### The Escort
 
-Principal Harrison stood up from his desk and looked at Patrick. The boy was still wearing his gym kit—shorts and a t-shirt—standing in the middle of the administrative office while the secretaries typed and phones rang.
+Principal Bernard Morgan stood up from his desk and looked at Patrick. The boy was still wearing his gym kit—shorts and a t-shirt—standing in the middle of the administrative office while the secretaries typed and phones rang.
 
-"You can't go to Latin like that," Harrison said, grabbing his walkie-talkie. "Come on."
+"You can't go to Latin like that," Bernard said warmly, clipping his walkie-talkie to his belt. "Come on."
 
-Harrison didn't send him with a hall pass. He walked around the desk and opened the office door himself.
+Bernard didn't send him with a hall pass. He walked around the desk and opened the office door himself.
 
-They walked out into the main corridor. The bell had already rung, so the halls were eerily empty. Usually, being walked through an empty hall by the Principal meant you were about to be expelled. But Harrison didn't walk like an executioner; he walked like a bodyguard.
+They walked out into the main corridor. The bell had already rung, so the halls were eerily empty. Usually, being walked through an empty hall by the Principal meant you were about to be expelled. But Bernard didn't walk like an executioner; he walked like a bodyguard.
 
-"We’re going to the locker room first," Harrison stated, his voice echoing slightly off the lockers. "Get your clothes. I’ll wait outside."
+"We’re going to the locker room first," Bernard stated, his voice echoing slightly off the lockers. "Get your clothes. I’ll wait outside."
 
-They reached the double doors of the gym wing. Harrison held the door open.
+They reached the double doors of the gym wing. Bernard held the door open.
 
 Patrick jogged into the empty locker room. The air smelled of damp towels and deodorant. He moved fast, terrified that if he took too long, the truce would break and Mrs. Vance would come back with the police. He ripped off his gym shirt, threw on his jeans and his flannel overshirt, and shoved his feet into his sneakers. He grabbed his backpack from his locker.
 
 He came out two minutes later, breathless.
 
-Harrison was standing exactly where he had left him, arms crossed, staring down a passing sophomore who had been lingering in the hall. The sophomore scrambled away.
+Bernard was standing exactly where he had left him, arms crossed, giving a quiet, disappointed-dad look to a passing sophomore who had been lingering in the hall without a pass. The sophomore scrambled away without a word.
 
-"Ready?" Harrison asked.
+"Ready?" Bernard asked.
 
 "Yes, sir."
 
-"Good. Let's get you to Mrs. Dalloway."
+"Good. Most folks around here just call me Bernard, Patrick. Let's get you to Mrs. Dalloway."
 
 They began the long walk to the Language Arts wing.
 
-"You realize," Harrison said quietly, looking straight ahead, "that Mrs. Vance is technically right. The paper says you stay away."
+"You realize," Bernard said quietly, looking straight ahead, "that Mrs. Vance is technically right. The paper says you stay away."
 
 "I know," Patrick said, clutching his backpack straps.
 
-"But papers don't scream," Harrison said.
+"But papers don't scream," Bernard said.
 
 He glanced down at Patrick.
 
@@ -2951,7 +2951,7 @@ He glanced down at Patrick.
 
 They reached Room 204. Mrs. Dalloway’s door was closed. Through the reinforced window, Patrick could see the class was already seated, heads bent over their textbooks.
 
-Harrison didn't knock. He turned the knob and pushed the heavy wood door open, gesturing for Patrick to enter first.
+Bernard didn't knock. He turned the knob and pushed the heavy wood door open, gesturing for Patrick to enter first.
 
 The classroom was quiet, filled with the scratching of pencils and the low murmur of declensions. When the door opened, twenty heads turned.
 
@@ -2965,21 +2965,21 @@ Then she saw the Principal standing right behind him, filling the doorframe.
 
 Her face crumpled. She tapped her armrest frantically. *Trouble. Trouble. Trouble.* In her mind, the Principal only appeared to take people away.
 
-Mrs. Dalloway, a stern woman who tolerated zero interruptions, stopped mid-sentence. She looked over her reading glasses, ready to scold a tardy student. "Mr. Harrison?"
+Mrs. Dalloway, a stern woman who tolerated zero interruptions, stopped mid-sentence. She looked over her reading glasses, ready to scold a tardy student. "Mr. Morgan?"
 
-Principal Harrison stepped fully into the room. He placed a hand on Patrick’s shoulder—not a grip of detention, but a heavy pat of solidarity.
+Principal Bernard Morgan stepped fully into the room. He placed a hand on Patrick’s shoulder—not a grip of detention, but a warm, fatherly pat of solidarity.
 
-"Apologies for the interruption, Mrs. Dalloway," Harrison’s voice boomed, carrying clearly to the back of the room. "I detained Mr. Bennett for an administrative matter. He is not tardy. Please mark him present."
+"Apologies for the interruption, Mrs. Dalloway," Bernard’s calm baritone carried clearly to the back of the room. "I detained Mr. Bennett for an administrative matter. He is not tardy. Please mark him present."
 
-Harrison paused, looking around the room, making sure every student was listening. He looked directly at Nichole.
+Bernard paused, looking around the room, making sure every student was listening. He looked directly at Nichole.
 
-"Patrick has been assisting me with an important safety review regarding the wrestling room," Harrison announced. "His input was invaluable to the administration. He is excused for the time missed."
+"Patrick has been assisting me with an important safety review regarding the wrestling room," Bernard announced. "His input was invaluable to the administration. He is excused for the time missed."
 
 He looked down at Patrick. "Thank you again, Mr. Bennett."
 
 "Thanks," Patrick said, his voice a little thick.
 
-Harrison nodded once, gave a polite wave to the teacher, and backed out of the room, closing the door softly.
+Bernard nodded once, gave a polite wave to the teacher, and backed out of the room, closing the door softly.
 
 The silence in the room stretched for a second.
 
@@ -3111,7 +3111,7 @@ Mrs. Hatcher pushed the Titan AeroMotion through the double doors, scanning the 
 
 Patrick was already waiting. He had saved two seats by throwing his backpack on one and his jacket on the other. When he saw the purple chair approaching, he didn't wait for Mrs. Hatcher to park it. He stepped forward to meet them halfway.
 
-Mrs. Hatcher stopped. She knew the drill. The first week of school, she had tried to argue about "liability" and "student safety" when Patrick took the chair. But after the meeting with Principal Harrison—and the memo that was now stapled to the front of Nichole’s file—she simply let go of the handles.  
+Mrs. Hatcher stopped. She knew the drill. The first week of school, she had tried to argue about "liability" and "student safety" when Patrick took the chair. But after the meeting with Principal Morgan—and the memo that was now stapled to the front of Nichole’s file—she simply let go of the handles.  
 
 "She's all yours," Mrs. Hatcher said, stepping back. "She was... quiet in English."
 
@@ -3451,11 +3451,11 @@ Nichole let out a huff of frustration. She slumped against him, resigning hersel
 
 At 11:10 AM, a white SUV marked VIRGINIA BEACH FIRE DEPARTMENT - BATTALION CHIEF rolled slowly through the bus loop.
 
-The driver rolled down his window and spoke to Principal Harrison, who was standing with a megaphone near the building entrance.
+The driver rolled down his window and spoke to Principal Bernard Morgan, who was standing with a megaphone near the building entrance.
 
 The large fans that the firefighters had set up at the doors were powered down. The silence was sudden.
 
-Harrison raised the megaphone.
+Bernard raised the megaphone.
 
 "Attention students and staff!"
 
@@ -3513,7 +3513,7 @@ He grunted as he took the weight. She was heavy, dead weight, but his muscles we
 
 He stood up, lifting her effortlessly into the cradle of his arms.
 
-"Patrick!" Henderson shouted. "Put her down! I am calling Mr. Harrison!"
+"Patrick!" Henderson shouted. "Put her down! I am calling Principal Morgan!"
 
 Patrick ignored him. He stepped off the curb and onto the blacktop.
 
