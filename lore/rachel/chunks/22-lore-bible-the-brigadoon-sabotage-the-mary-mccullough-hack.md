@@ -1,9 +1,9 @@
 # Lore Bible: The Brigadoon Sabotage (The Mary McCullough Hack)
 
-**Timestamp:** January 2000 (Freshman Year) **Location:** Brigadoon neighborhood / Northwood High School / Ocean Lakes High School 
+**Timestamp:** January 2000 (Freshman Year) **Location:** Brigadoon neighborhood / Northwood High School / Heron Lakes High School 
 **The Catalyst:** Mary McCullough, a Northwood High School student who lives in the Brigadoon neighborhood near Bonnie.
 
-**The Background:** Michael and Bonnie originally met and dated during their 8th-grade year in the Morrison Middle School percussion section. However, for 9th grade, they were separated: Bonnie was accepted into the prestigious Magnet Program at Ocean Lakes High School, while Michael funneled into his neighborhood school, Northwood High School. The geographical separation made their relationship vulnerable to outside interference.
+**The Background:** Michael and Bonnie originally met and dated during their 8th-grade year in the Morrison Middle School percussion section. However, for 9th grade, they were separated: Bonnie was accepted into the prestigious Magnet Program at Heron Lakes High School, while Michael funneled into his neighborhood school, Northwood High School. The geographical separation made their relationship vulnerable to outside interference.
 
 **The Event:** Mary McCullough attends Northwood High School alongside Michael, Jessica, Ashley, and Janette. Despite being popular and capable of getting any guy she wants, Mary sets her sights on Michael, driven by a highly calculated desire to sleep with him. Knowing that Michael is fiercely loyal to Bonnie, Mary leverages her neighborhood proximity to Bonnie in Brigadoon to orchestrate a devastating social engineering hack. 
 
@@ -11,7 +11,7 @@ Mary plants a completely fabricated, highly pervasive rumor. She tells Bonnie—
 
 In reality, as Ashley, Rachel, Jessica, and Janette can fiercely attest, Michael was entirely inexperienced, completely asexual in his behavior at the time, and had never bragged to anyone about wanting intimacy from anybody.
 
-**The Fallout:** Bonnie, operating on standard-hardware social anxiety and isolated at Ocean Lakes, believes Mary's lie without verifying the data. Horrified and deeply embarrassed by the sudden toxic spotlight, Bonnie immediately breaks up with Michael. She accuses him of starting the rumor to act tough and macho.
+**The Fallout:** Bonnie, operating on standard-hardware social anxiety and isolated at Heron Lakes, believes Mary's lie without verifying the data. Horrified and deeply embarrassed by the sudden toxic spotlight, Bonnie immediately breaks up with Michael. She accuses him of starting the rumor to act tough and macho.
 
 **The Confrontation & The Nuclear Escalation:** With Bonnie out of the picture, Mary corners Michael at Northwood High School and drops the pretense, explicitly telling him, "I want to sleep with you." Expecting a flustered teenage reaction, Mary instead crashes headfirst into Michael's undiagnosed autistic processor. Michael parses "sleep with" with absolute logistical literalism. His brain pulls up the physical geometry of the Delaney Street living room—where he, Jessica, and Rachel sleep together on the sofa bed every night to maintain the perimeter following Jessica's paralyzing fall. 
 

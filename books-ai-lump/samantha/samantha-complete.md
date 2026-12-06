@@ -1040,15 +1040,15 @@ He didn't notice. "I'm going to skip right to the chase because my hands have li
 
 He paused, waiting for me to react. I didn't. I just kept my eyes locked on the desk, waiting for the interaction to end.
 
-"Toby, Dr. Wallace from Gifted and Magnet Programs called Principal Mercer's office himself to verify it wasn't a mainframe glitch," Mr. Harrison breathed, tapping a yellow highlighter stain on the edge of the printout. "You didn't just top the eighth grade. Out of seventy-six thousand, four hundred students enrolled in Virginia Beach City Public Schools—kindergarten through twelfth grade—you currently hold the single highest academic grade average and the highest composite analytical index in the entire school system. You outscored the twelfth-grade calculus seniors sitting over at Ocean Lakes right now."
+"Toby, Dr. Wallace from Gifted and Magnet Programs called Principal Mercer's office himself to verify it wasn't a mainframe glitch," Mr. Harrison breathed, tapping a yellow highlighter stain on the edge of the printout. "You didn't just top the eighth grade. Out of seventy-six thousand, four hundred students enrolled in Virginia Beach City Public Schools—kindergarten through twelfth grade—you currently hold the single highest academic grade average and the highest composite analytical index in the entire school system. You outscored the twelfth-grade calculus seniors sitting over at Heron Lakes right now."
 
 The math had been easy. When you cannot speak, cannot walk, and spend every evening anchored inside a quiet, heavily fortified living room with zero teenage social drama, numbers become architecture. I ran differential rates, acoustic wave ratios, and structural load equations in my head for hours at a time just to keep my autonomic nervous system level while Samantha held me. When the district's psychometrist had run out of eighth-grade diagnostic ceiling panels back in March and kept sliding high-school booklets onto my lap tray to find where I topped out, I had simply finished those, too.
 
-Mr. Harrison pressed both palms flat on the manila folder as if it might levitate off the oak veneer. "Do you have any idea what a number like this means to Central Office, Toby? With the new state Standards of Learning accreditation rankings going public this summer and the National Science Foundation grant auditors reviewing our flagship programs, every deputy superintendent down at the Municipal Center knows your name this morning. The district doesn't just want you at the Mathematics and Science Academy at Ocean Lakes High School next year—they are practically rolling out a red carpet for you. You're their crown jewel."
+Mr. Harrison pressed both palms flat on the manila folder as if it might levitate off the oak veneer. "Do you have any idea what a number like this means to Central Office, Toby? With the new state Standards of Learning accreditation rankings going public this summer and the National Science Foundation grant auditors reviewing our flagship programs, every deputy superintendent down at the Municipal Center knows your name this morning. The district doesn't just want you at the Mathematics and Science Academy at Heron Lakes High School next year—they are practically rolling out a red carpet for you. You're their crown jewel."
 
 He sat back, smiling like he had just handed me a winning lottery ticket.
 
-To the central office, Ocean Lakes was the showpiece they pointed to whenever taxpayers complained about the school budget. Yet for all its glass atriums and state grant brochures, the Academy had an uncomfortable secret that even the *Tidewater Pilot* had pointed out: almost zero students with severe physical disabilities had ever walked through its doors. Landing the number-one academic student in the entire K-through-12 school system—and putting a kid in a full-time manual wheelchair on the cover of their federal grant renewal—solved two of Central Office's biggest political headaches in a single stroke.
+To the central office, Heron Lakes was the showpiece they pointed to whenever taxpayers complained about the school budget. Yet for all its glass atriums and state grant brochures, the Academy had an uncomfortable secret that even the *Tidewater Pilot* had pointed out: almost zero students with severe physical disabilities had ever walked through its doors. Landing the number-one academic student in the entire K-through-12 school system—and putting a kid in a full-time manual wheelchair on the cover of their federal grant renewal—solved two of Central Office's biggest political headaches in a single stroke.
 
 But I didn't care about their grant optics or their state rankings. I cared about survival. I cared about the plan I had been counting down the days to all year: going to Northwood High School, sitting in Mr. Panoff's band room, and being fifty feet away from my sister.
 
@@ -1056,21 +1056,21 @@ I raised my right hand, my wrist curling slightly inward due to the CP, and bega
 
 The synthesized, digitized voice of the machine cut through the quiet office.
 
-<aac>Is Samantha going to Ocean Lakes, too?</aac>
+<aac>Is Samantha going to Heron Lakes, too?</aac>
 
 Mr. Harrison's enthusiastic smile faltered for a fraction of a second. He let out a soft, patronizing chuckle, completely misunderstanding the gravity of the question.
 
-"Well, no, Toby," Mr. Harrison said gently, resting his elbows on his desk. "Samantha is a rising junior over at Northwood. And Ocean Lakes is in a completely different zoning district down off Dam Neck Road. But that's the beauty of this! This is about *your* future. Your potential."
+"Well, no, Toby," Mr. Harrison said gently, resting his elbows on his desk. "Samantha is a rising junior over at Northwood. And Heron Lakes is in a completely different zoning district down off Dam Neck Road. But that's the beauty of this! This is about *your* future. Your potential."
 
 I stopped typing. My breathing hitched slightly, a small warning sign from my central nervous system.
 
-"I know you and your sister are close," Mr. Harrison continued, adopting his best counselor voice. "But high school is about finding your independence. You'll have an assigned district aide, just like Mrs. Higgins, to help you get around the Ocean Lakes campus. You are going to be surrounded by the smartest kids in the city. You don't need to follow your big sister around anymore."
+"I know you and your sister are close," Mr. Harrison continued, adopting his best counselor voice. "But high school is about finding your independence. You'll have an assigned district aide, just like Mrs. Higgins, to help you get around the Heron Lakes campus. You are going to be surrounded by the smartest kids in the city. You don't need to follow your big sister around anymore."
 
 He had absolutely no idea.
 
 He didn't know that when my chest muscles violently lock, stopping my respiratory drive, a district aide isn't legally allowed to apply the deep-pressure crush-grip required to restart my breathing. He didn't know about the father and the uncle, or the violent extraction two years ago, or the fact that my mind only functions because Samantha, Abbey, and Sarah maintain a literal fortress around me. He had no idea how terrifying it was for me just to be sitting in his office right now.
 
-He didn't see a trauma survivor who had finally found enough safety to excel. He only saw a data point. A test score that belonged at Ocean Lakes.
+He didn't see a trauma survivor who had finally found enough safety to excel. He only saw a data point. A test score that belonged at Heron Lakes.
 
 I looked down at my speech board. I didn't type anything else. There was no point in explaining the fortress to a man who thought safety was just an assigned aide and a shiny new campus. I just let the silence stretch, the heavy reality settling over me: the school system was completely blind.
 
@@ -1080,7 +1080,7 @@ Mr. Harrison took my silence for teenage shock. He smiled wider, leaning back in
 
 He slid a glossy, tri-fold brochure across the desk toward my lap tray. The cover featured a stock photo of teenagers in white lab coats looking intently at a microscope.
 
-"And I know transportation to the other side of the city sounds daunting," Mr. Harrison continued, waving his hand dismissively. "But the district has that totally streamlined. You won't take the regular neighborhood bus. You'll be assigned to a specialized magnet bus. It picks up all the academy kids from a localized depot in the morning and takes you straight to the Ocean Lakes campus. It's highly organized."
+"And I know transportation to the other side of the city sounds daunting," Mr. Harrison continued, waving his hand dismissively. "But the district has that totally streamlined. You won't take the regular neighborhood bus. You'll be assigned to a specialized magnet bus. It picks up all the academy kids from a localized depot in the morning and takes you straight to the Heron Lakes campus. It's highly organized."
 
 I stared at the brochure. A specialized district bus. An assigned aide. An entire campus filled with strangers, miles away from the Northwood band room. Miles away from Samantha.
 
@@ -1138,7 +1138,7 @@ I immediately raised my hand to the speech board mounted on my lap tray. My fing
 
 I hit the button.
 
-<aac>Ocean Lakes wants me. But Samantha cannot come. The counselor told me today.</aac>
+<aac>Heron Lakes wants me. But Samantha cannot come. The counselor told me today.</aac>
 
 The air in the foyer instantly shifted. It wasn't excitement. It was a cold, sudden drop in atmospheric pressure.
 
@@ -1158,7 +1158,7 @@ Sarah knelt down beside my chair, bringing her eye level down to mine, her prese
 
 I queued up the final, deciding factor.
 
-<aac>When I asked if Samantha could come to Ocean Lakes too, he got shifty-eyed. He told me I needed independence. He told me I did not need to follow my big sister around anymore.</aac>
+<aac>When I asked if Samantha could come to Heron Lakes too, he got shifty-eyed. He told me I needed independence. He told me I did not need to follow my big sister around anymore.</aac>
 
 Abbey let out a low, disgusted breath, crossing her massive arms over her chest. The idea of removing Samantha—my exclusive safe person and the only one who could manage my most vulnerable physical needs—was functionally a death sentence.
 
@@ -1188,9 +1188,9 @@ We gathered around the kitchen table. Grandmother Eleanor sat at the head, her p
 
 Eleanor used a silver letter opener to slice the heavy envelope. She extracted the contents and laid them out on the wood grain with methodical precision.
 
-First was a two-page letter on heavy, watermarked division letterhead co-signed by Dr. Richard Wallace, Director of Gifted and Magnet Programs, and the Academy Coordinator at Ocean Lakes—personally congratulating me on posting the highest composite academic average and analytical score of any student across all seventy-six thousand pupils in Virginia Beach City Public Schools. Clipped to the corner was a handwritten cream note card from Dr. Wallace offering to waive every freshman prerequisite so I could enter upperclassman Multivariable Calculus and Linear Algebra in September, alongside a pledge to outfit a custom height-adjustable laboratory bench specifically for my wheelchair.
+First was a two-page letter on heavy, watermarked division letterhead co-signed by Dr. Richard Wallace, Director of Gifted and Magnet Programs, and the Academy Coordinator at Heron Lakes—personally congratulating me on posting the highest composite academic average and analytical score of any student across all seventy-six thousand pupils in Virginia Beach City Public Schools. Clipped to the corner was a handwritten cream note card from Dr. Wallace offering to waive every freshman prerequisite so I could enter upperclassman Multivariable Calculus and Linear Algebra in September, alongside a pledge to outfit a custom height-adjustable laboratory bench specifically for my wheelchair.
 
-Second was a glossy, full-color tri-fold brochure detailing the Mathematics and Science Academy at Ocean Lakes High School.
+Second was a glossy, full-color tri-fold brochure detailing the Mathematics and Science Academy at Heron Lakes High School.
 
 Third was the single piece of paper that actually mattered: the Intent to Enroll form.
 
@@ -1204,7 +1204,7 @@ It sounded like a recruitment pitch for a defense contractor, not a high school.
 
 "And the logistics?" Eleanor asked.
 
-Sarah picked up the welcome letter, scanning the second page. "The student will be assigned to a specialized regional magnet bus for daily transport to the Ocean Lakes campus. It requires a pickup at a localized depot."
+Sarah picked up the welcome letter, scanning the second page. "The student will be assigned to a specialized regional magnet bus for daily transport to the Heron Lakes campus. It requires a pickup at a localized depot."
 
 Samantha's grip tightened slightly on my shoulder. The idea of me being loaded onto a regional bus with a random district aide, separated from the family by miles of city traffic, was a massive, glaring logistical failure.
 
@@ -1214,7 +1214,7 @@ Eleanor folded her hands on the table and looked directly at me. She holds the u
 
 I didn't hesitate. I raised my hand to my dynamic-display speech board. My fingers tapped against the grid, queueing the sentence. I hit the button, and the digitized voice spoke into the quiet kitchen.
 
-<aac>My answer has not changed. I will go to whichever school Samantha is enrolled in. Unless Samantha is enrolled at Ocean Lakes and rides with me, I am going to Northwood High School.</aac>
+<aac>My answer has not changed. I will go to whichever school Samantha is enrolled in. Unless Samantha is enrolled at Heron Lakes and rides with me, I am going to Northwood High School.</aac>
 
 My decision was absolute. I did not care about the robotics bay. I did not care about the calculus track. Within the walls of our house, Samantha is my exclusive safe person; I require her for my most vulnerable physical needs and deep-pressure regulation. High school was going to be an entirely new, chaotic environment, and I refused to navigate it without my sister standing right beside me.
 
@@ -1248,7 +1248,7 @@ Abbey, who was at the counter prepping a massive caloric meal for herself and Sa
 
 "Whitmore residence. Abigail speaking."
 
-"Hi, Abigail," a bright, heavily polished voice chirped through the line. "My name is Linda Vance, I'm one of the transition coordinators for the Math and Science Academy over at Ocean Lakes High School. I'm calling regarding Tobias Mercer's Intent to Enroll paperwork. We received it in the central office this morning, and it looks like the 'NO' box was checked by mistake. I just wanted to get that cleared up so we can get his roster spot finalized!"
+"Hi, Abigail," a bright, heavily polished voice chirped through the line. "My name is Linda Vance, I'm one of the transition coordinators for the Math and Science Academy over at Heron Lakes High School. I'm calling regarding Tobias Mercer's Intent to Enroll paperwork. We received it in the central office this morning, and it looks like the 'NO' box was checked by mistake. I just wanted to get that cleared up so we can get his roster spot finalized!"
 
 Abbey's expression did not change. She leaned her broad shoulder against the doorframe. "It was not a mistake, Ms. Vance. The paperwork is accurate. Toby will be attending Northwood High School."
 
@@ -1258,7 +1258,7 @@ Abbey's jaw tightened. "My grandmother is unavailable. However, my sister Sarah 
 
 The coordinator let out a nervous, breathy laugh, clearly unaccustomed to being stonewalled by a nineteen-year-old. She quickly pivoted to the standard sales script.
 
-"I completely understand, Abigail. Sometimes the idea of a magnet program can feel overwhelming for a family. That's exactly why I called. We would love to offer Toby a personalized, after-hours VIP tour of the Ocean Lakes campus. Just him, your family, and our department heads. We want to show him the robotics bay and the accessible laboratory stations. Once he sees the facility, I know he'll feel right at home."
+"I completely understand, Abigail. Sometimes the idea of a magnet program can feel overwhelming for a family. That's exactly why I called. We would love to offer Toby a personalized, after-hours VIP tour of the Heron Lakes campus. Just him, your family, and our department heads. We want to show him the robotics bay and the accessible laboratory stations. Once he sees the facility, I know he'll feel right at home."
 
 "Toby requires a highly structured environment and the constant presence of his older sister, Samantha, for his physical and emotional safety," Abbey replied, her voice remaining perfectly level and entirely devoid of warmth. "Unless the district intends to admit Samantha to the Academy and provide dedicated, synchronized transportation for both of them, a tour is a waste of our time and yours."
 
@@ -1290,7 +1290,7 @@ She read in silence for twenty seconds. One silver eyebrow rose a fraction of an
 
 "They are panicking," Eleanor observed dryly, setting page one flat on the wood grain so Sarah could see it. "Listen to this. After reviewing Tobias's historic first-place standing across all grade levels in Virginia Beach City Public Schools, the Office of Gifted and Magnet Programs has secured emergency discretionary authorization to amend its standard offer."
 
-Sarah leaned down, scanning the paragraphs behind her wire-rimmed glasses. "They're offering to pull him off the regional depot bus completely. 'Door-to-door dedicated curb lift transport from Rueger Street directly to the Ocean Lakes science wing entrance each morning and afternoon.'"
+Sarah leaned down, scanning the paragraphs behind her wire-rimmed glasses. "They're offering to pull him off the regional depot bus completely. 'Door-to-door dedicated curb lift transport from Rueger Street directly to the Heron Lakes science wing entrance each morning and afternoon.'"
 
 "Keep reading," Eleanor said, turning to page two.
 
@@ -1302,7 +1302,7 @@ Abbey let out a low, quiet whistle devoid of any admiration. "Fourteen grand and
 
 Sarah's eyes dropped to the bottom of the second page. Her jaw tightened instantly.
 
-"'With respect to your household's inquiry regarding Miss Samantha Mercer,'" Sarah read, every syllable turning to granite, "'please understand that Virginia Beach School Board policy strictly prohibits out-of-zone magnet variances for unscreened upperclassmen. Converting an eleventh-grade Academy seat for a sibling who has not completed the freshman-sophomore mathematics sequence would violate division equity guidelines for waitlisted applicants. Fortunately, Northwood High School maintains an active marching band program well suited to Miss Mercer's extracurricular interests, while Tobias pursues collegiate-level research at Ocean Lakes.'"
+"'With respect to your household's inquiry regarding Miss Samantha Mercer,'" Sarah read, every syllable turning to granite, "'please understand that Virginia Beach School Board policy strictly prohibits out-of-zone magnet variances for unscreened upperclassmen. Converting an eleventh-grade Academy seat for a sibling who has not completed the freshman-sophomore mathematics sequence would violate division equity guidelines for waitlisted applicants. Fortunately, Northwood High School maintains an active marching band program well suited to Miss Mercer's extracurricular interests, while Tobias pursues collegiate-level research at Heron Lakes.'"
 
 The silence that hit the dining room was suffocating.
 
@@ -1346,7 +1346,7 @@ She looked down at the patchwork quilt between us, plucking at a loose blue thre
 
 She finally looked up, her eyes bright and fierce and terrified behind her glasses.
 
-"What if I'm the thing holding you back?" she whispered. "Wait—don't shake your head yet, just listen to me for two seconds. What if we applied for a regular out-of-zone hardship transfer to regular Ocean Lakes—not the Academy, just the normal building—so I could still be in the hallways near you? I'd have to leave Mr. Panoff and start over at the bottom of a totally strange band program where nobody knows us, and we wouldn't know if the band director is safe, and..." Her voice cracked slightly before she steadied it. "I would do it, Toby. If you secretly want those labs, say the word and I will give up Northwood tomorrow."
+"What if I'm the thing holding you back?" she whispered. "Wait—don't shake your head yet, just listen to me for two seconds. What if we applied for a regular out-of-zone hardship transfer to regular Heron Lakes—not the Academy, just the normal building—so I could still be in the hallways near you? I'd have to leave Mr. Panoff and start over at the bottom of a totally strange band program where nobody knows us, and we wouldn't know if the band director is safe, and..." Her voice cracked slightly before she steadied it. "I would do it, Toby. If you secretly want those labs, say the word and I will give up Northwood tomorrow."
 
 A hot, violent surge of anger flared straight up my spine—not at her, never at her, but at Dr. Richard Wallace for putting that poison inside my sister's head for even ten seconds.
 
@@ -1422,7 +1422,7 @@ When we entered the guidance office, the secretary behind the reception desk loo
 
 The secretary blinked, looking down at a printed daily schedule on her desk, then back up at Eleanor. A look of deep, profound confusion washed over her face.
 
-"I... I have Toby on the roster, ma'am," the secretary stammered, pointing a pen nervously at her paper. "But there's a note here from the central office. His meeting location was officially amended. The district transition coordinators, Dr. Wallace, and Mr. Harrison are waiting for you in the administrative conference room over at Ocean Lakes High School."
+"I... I have Toby on the roster, ma'am," the secretary stammered, pointing a pen nervously at her paper. "But there's a note here from the central office. His meeting location was officially amended. The district transition coordinators, Dr. Wallace, and Mr. Harrison are waiting for you in the administrative conference room over at Heron Lakes High School."
 
 "We did not agree to a location change," Eleanor stated evenly. "Federal special education procedure dictates that this meeting takes place at the student's home school unless mutually agreed upon by the guardians. We did not agree. Therefore, the meeting is here."
 
@@ -1430,7 +1430,7 @@ The secretary blinked, looking down at a printed daily schedule on her desk, the
 
 Eleanor slowly pulled back the cuff of her blouse, checking her silver wristwatch.
 
-"The meeting is legally scheduled to commence at 3:15 PM," Eleanor said, her tone leaving absolutely no room for debate. "It is currently 3:10 PM. I highly suggest you pick up your telephone, call the Ocean Lakes campus, and inform the central office personnel that they have exactly thirty minutes to arrive in this building."
+"The meeting is legally scheduled to commence at 3:15 PM," Eleanor said, her tone leaving absolutely no room for debate. "It is currently 3:10 PM. I highly suggest you pick up your telephone, call the Heron Lakes campus, and inform the central office personnel that they have exactly thirty minutes to arrive in this building."
 
 The secretary's hand hovered over her phone, completely frozen. "And if they don't?"
 
@@ -1440,9 +1440,9 @@ The secretary didn't ask another question. She snatched the phone off the receiv
 
 ***
 
-#### 3:11 PM — The Ocean Lakes Conference Room
+#### 3:11 PM — The Heron Lakes Conference Room
 
-Twenty-five minutes away, inside the pristine, air-conditioned administrative conference room at Ocean Lakes High School, the atmosphere was relaxed and confident. Dr. Richard Wallace, Linda Vance, and Mr. Harrison sat around a polished mahogany table, their recruitment packets meticulously arranged.
+Twenty-five minutes away, inside the pristine, air-conditioned administrative conference room at Heron Lakes High School, the atmosphere was relaxed and confident. Dr. Richard Wallace, Linda Vance, and Mr. Harrison sat around a polished mahogany table, their recruitment packets meticulously arranged.
 
 When the conference room telephone rang, Linda Vance smiled confidently and pressed the speakerphone button.
 
@@ -1450,19 +1450,19 @@ When the conference room telephone rang, Linda Vance smiled confidently and pres
 
 "Linda, it's Brenda from Morrison Guidance," the voice crackled through the speaker, sounding breathless and deeply stressed. "They aren't at your security desk. They are standing right in front of mine."
 
-The confident smiles in the Ocean Lakes conference room vanished instantly. Dr. Wallace leaned forward, his brow furrowing. "What do you mean they are at Morrison? Didn't they receive the amended location notice?"
+The confident smiles in the Heron Lakes conference room vanished instantly. Dr. Wallace leaned forward, his brow furrowing. "What do you mean they are at Morrison? Didn't they receive the amended location notice?"
 
 Back in the Morrison Middle School guidance office, Brenda's hand shook slightly as she kept the phone on speaker, resting the receiver on her desk so everyone in our phalanx could hear.
 
 Grandmother Eleanor leaned slightly forward, directing her voice toward the speaker. "We received the amended notice, Dr. Wallace. We simply ignored it, as it violates federal special education procedure. You cannot unilaterally alter the location of a transition meeting without the mutual consent of the joint guardians."
 
-Through the static of the speaker, we could hear the distinct sound of a chair scraping violently against the floor at Ocean Lakes as Dr. Wallace stood up.
+Through the static of the speaker, we could hear the distinct sound of a chair scraping violently against the floor at Heron Lakes as Dr. Wallace stood up.
 
 "Mrs. Whitmore!" Dr. Wallace said, his voice completely abandoning its polished, administrative tone. The bureaucratic panic was fully setting in. "I apologize for the miscommunication. But please, listen to reason. It is 3:12 PM. The 15:00 shift change at NAS Oceana just let out. Westbound Dam Neck Road on the approach to SR-410 is an absolute parking lot right now."
 
 He let out a desperate, pleading breath.
 
-"It is physically impossible for us to make it across the city to Morrison Middle in thirty minutes," Dr. Wallace begged. "We will be stuck in a dead standstill. Please, I am asking you, just put Toby in the car and come to the Ocean Lakes campus. It makes so much more logistical sense."
+"It is physically impossible for us to make it across the city to Morrison Middle in thirty minutes," Dr. Wallace begged. "We will be stuck in a dead standstill. Please, I am asking you, just put Toby in the car and come to the Heron Lakes campus. It makes so much more logistical sense."
 
 I looked up at Sarah. She slowly raised her left arm, pulling back the sleeve of her navy t-shirt to look at her heavy, utilitarian wristwatch. She didn't say a word. She just locked eyes with the guidance secretary and tapped the glass face of the watch once.
 
@@ -1494,7 +1494,7 @@ Inside, there were no mahogany tables, no glass skylights, and no glossy robotic
 
 Before Dr. Wallace even caught his breath, he spread his manila folders across the laminate like a drowning man throwing out lifelines.
 
-"Mrs. Whitmore, Miss Callahan—please, before we put pen to any permanent paperwork, hear me out for sixty seconds," Dr. Wallace pleaded, wiping his forehead hastily with a folded handkerchief. "In the six years since we opened the Ocean Lakes campus—and across every cohort of the Mathematics and Science Academy—we have never, not once, had the number-one student in the entire school division decline admission. Toby didn't merely top the eighth-grade pool. His composite score and unweighted average sit above every ninth, tenth, eleventh, and twelfth grader in Virginia Beach!"
+"Mrs. Whitmore, Miss Callahan—please, before we put pen to any permanent paperwork, hear me out for sixty seconds," Dr. Wallace pleaded, wiping his forehead hastily with a folded handkerchief. "In the six years since we opened the Heron Lakes campus—and across every cohort of the Mathematics and Science Academy—we have never, not once, had the number-one student in the entire school division decline admission. Toby didn't merely top the eighth-grade pool. His composite score and unweighted average sit above every ninth, tenth, eleventh, and twelfth grader in Virginia Beach!"
 
 He leaned both hands on the table, looking earnestly from Eleanor down to me.
 
@@ -1510,7 +1510,7 @@ The cinderblock room went completely quiet except for the sixty-cycle hum of the
 
 I raised my right hand, rested my curled wrist against the bevel of my dynamic-display speech board, and tapped out six words.
 
-<aac>Is Samantha enrolled at Ocean Lakes?</aac>
+<aac>Is Samantha enrolled at Heron Lakes?</aac>
 
 Dr. Wallace closed his eyes for half a second, pinching the bridge of his nose as a wave of raw, helpless frustration washed across his face. "Toby... son, be reasonable. Your sister is a rising eleventh grader in a general curriculum. If I bypassed the magnet admissions matrix for an unscreened sibling, I would have three hundred waitlisted parents suing the School Board by Monday morning. You don't need your sister in the building when we are giving you dedicated adult specialists—"
 
@@ -1518,7 +1518,7 @@ My fingers were already moving before he finished the sentence. I didn't raise t
 
 <aac>You are not listening to me, Dr. Wallace. You could build a space station on Dam Neck Road and my answer would still be no. I go to whichever school Samantha is enrolled in. Samantha is enrolled at Northwood High School. Write Northwood on my form.</aac>
 
-![Inside Morrison Middle School's windowless cinderblock conference room at 3:39 PM, flustered school-district director Dr. Richard Wallace leans earnestly across a scarred laminate table spread with Ocean Lakes recruitment folders toward fourteen-year-old Toby Mercer in his manual wheelchair while Toby calmly taps his speech board beside Grandmother Eleanor, Samantha, and six-foot-four twins Abbey and Sarah Callahan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg#fullwidth)
+![Inside Morrison Middle School's windowless cinderblock conference room at 3:39 PM, flustered school-district director Dr. Richard Wallace leans earnestly across a scarred laminate table spread with Heron Lakes recruitment folders toward fourteen-year-old Toby Mercer in his manual wheelchair while Toby calmly taps his speech board beside Grandmother Eleanor, Samantha, and six-foot-four twins Abbey and Sarah Callahan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg#fullwidth)
 
 Samantha's hand tightened gently on my right shoulder—steady, warm, immovable.
 
@@ -1532,7 +1532,7 @@ Abbey leaned over the table, her sheer physical density dominating the room, and
 
 Dr. Wallace's pen shook slightly as he filled out the official district IEP matrix exactly as instructed:
 
-> - Primary Placement: Tobias Mercer will attend his zoned school, Northwood High School. The Ocean Lakes placement is formally and permanently declined.
+> - Primary Placement: Tobias Mercer will attend his zoned school, Northwood High School. The Heron Lakes placement is formally and permanently declined.
 > - Elective Mandate: Tobias will be enrolled in the high school band program. Supported by the middle school director's recommendation, he is exclusively assigned to the front ensemble (the pit). This is a required accommodation to ensure he remains in the immediate vicinity of his sister Samantha.
 > - Locker Assignment: Standard high school policy dictates freshmen must share lockers, while upperclassmen receive private ones. This policy is overridden. Tobias will share a locker exclusively with his sister, Samantha.
 > - Scheduling Synchronization: Tobias and Samantha must be assigned the exact same lunch period for daily feeding and deep-pressure regulation.
@@ -1553,7 +1553,7 @@ I raised my right hand and rested it over my dynamic-display speech board. My fi
 
 I hit the activation button. The digitized, synthesized voice cut through the room with absolute mathematical precision.
 
-<aac>Virginia Beach City Public Schools spent exactly forty-two thousand, one hundred and fifty-one dollars to construct an electronic, sun-sensing flagpole on the roof of Ocean Lakes High School. An expenditure so reckless that the assistant superintendent who authorized it was fired for improper spending before the building even opened.</aac>
+<aac>Virginia Beach City Public Schools spent exactly forty-two thousand, one hundred and fifty-one dollars to construct an electronic, sun-sensing flagpole on the roof of Heron Lakes High School. An expenditure so reckless that the assistant superintendent who authorized it was fired for improper spending before the building even opened.</aac>
 
 Dr. Wallace's mouth opened slightly, but no sound came out. Mr. Harrison stared at the laminate table.
 
@@ -1773,7 +1773,7 @@ Abbey leaned in, her broad shoulders eclipsing the dining-room window light as s
 
 > **COMMONWEALTH OF VIRGINIA — DEPARTMENT OF EDUCATION**
 > **LETTER OF FINDINGS (COMPLAINT #00-0511-VB)**
-> 1. *Parental Participation (34 C.F.R. § 300.345 & 8VAC20-80-70):* NON-COMPLIANT. Division staff unilaterally amended the Transition IEP meeting location from Morrison Middle School to Ocean Lakes High School without mutual guardian consent.
+> 1. *Parental Participation (34 C.F.R. § 300.345 & 8VAC20-80-70):* NON-COMPLIANT. Division staff unilaterally amended the Transition IEP meeting location from Morrison Middle School to Heron Lakes High School without mutual guardian consent.
 > 2. *Predetermination of Placement (Spielberg Standard):* NON-COMPLIANT. Documentary evidence—including pre-meeting student recruitment summonses and a May 5 certified placement packet issued subsequent to a signed April 28 guardian refusal—establishes unlawful predetermination prior to IEP team deliberation.
 > 3. *IEP Safeguard & Student Records Compliance (FERPA, 34 C.F.R. § 99.31):* NON-COMPLIANT. Division personnel breached the student's documented female-counselor trauma safeguard on April 25 and shared confidential disability records with non-assigned magnet staff lacking legitimate educational interest.
 
@@ -2067,7 +2067,7 @@ Samantha clocked it in half a second, too. She didn't pry, and she didn't intrud
 
 She stationed herself beside the heavy copper timpani, her dark shoulder-length hair brushing the collar of her white band shirt as she checked the field inventory sheet on her clipboard. While Michael, Rachel, and Ashley gripped the heavy steel frames of their marimbas and vibraphone to roll them out the back double doors toward the freshly mowed grass, Samantha unlocked my brakes, handed me my canvas mallet bag to hold across my thighs, and guided me out onto the front sideline right beside my custom-lowered vibraphone.
 
-Fifty feet. Just like I had pictured in Mr. Harrison's guidance office back in eighth grade while declining Ocean Lakes High School's multi-million-dollar laboratories. Here on the fifty-yard line, with the morning sun glinting off aluminum resonator tubes and rosewood bars, I wasn't an isolated test score riding a stranger's depot bus across town. I was right beside my sister, and every note on the page obeyed the laws of physics.
+Fifty feet. Just like I had pictured in Mr. Harrison's guidance office back in eighth grade while declining Heron Lakes High School's multi-million-dollar laboratories. Here on the fifty-yard line, with the morning sun glinting off aluminum resonator tubes and rosewood bars, I wasn't an isolated test score riding a stranger's depot bus across town. I was right beside my sister, and every note on the page obeyed the laws of physics.
 
 ***
 
