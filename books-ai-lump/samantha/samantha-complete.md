@@ -224,6 +224,8 @@ She didn't lower it to her knee. She didn't brace it against the floor or her bo
 
 Her massive arms flexed inward. With a horrifying, effortless twist of her wrists, she crushed the ends toward each other. The thick lumber snapped clean in half. The sharp crack echoed like a gunshot in the tiny room. She dropped the splintered halves at their feet.
 
+![Inside a dimly lit cinderblock cellar under a single overhead bulb, six-foot-four Abbey Callahan stands upright with both feet planted flat on the concrete floor and snaps a thick wooden two-by-four beam cleanly in half in mid-air out in front of her chest using pure upper-body torque beside her twin Sarah while Richard and Thomas stare up in shock from two metal folding chairs and Samantha stands behind Toby's wheelchair in the doorway.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e001-c001-p001-cellar-two-by-four-snap.jpg#fullwidth)
+
 The men stared at the broken wood. From my chair, I could see the exact moment the physics of what she had just done registered in their minds. She had generated enough raw, unadulterated power with just her upper body to shatter industrial timber in mid-air. To them, the message was paralyzingly clear: that could have just as easily been their spines.
 
 "Please!" Thomas shrieked, tears actively spilling down his face. He wasn't looking at me anymore; he was looking at the monsters he had summoned. "Please, don't kill us! We're sorry, please, just spare our lives!"
