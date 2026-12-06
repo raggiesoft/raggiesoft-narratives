@@ -182,11 +182,12 @@ wing as the snack lounge.
   - **25-Meter Pool (`Up to 8 Lanes Total`):**
     - **Shallow End (`Far End Nearest the Two-Tier Window Wall in img-9663.jpg`):** Starts at **`3'6"`** along the window wall and gently slopes to **`5'0"`** at the middle of the pool.
     - **Deep End (`Foreground Nearest the Camera in img-9663.jpg`):** Drops from **`5'0"`** at the middle of the pool down to **`8'0"`** at the near wall, where **two diving boards** are mounted (`behind the camera in img-9663.jpg`, with the aqua tip of one board visible at the far-left edge`).
-  - **Left Half = Open Swim • Right Half = Roped Lap Lanes (`Viewing Toward the Window Wall`):**
+  - **Left Half = Open Swim (`Divided by Transverse Shallow/Deep Buoy Rope`) • Right Half = Roped Lap Lanes (`Viewing Toward the Window Wall`):**
     - Capable of **8 competition lanes** total; typically configured with **4 roped lap lanes during the day** and **2 roped lap lanes during peak family Open Swim**.
     - Facing the far window wall (`as in img-9663.jpg`), the **right half of the pool** holds the roped **Lap Lanes**, while the **left half of the pool** (`closest to the bleachers and locker-room doorway`) is **Open Swim**.
-  - **Ladders, White Drop-In Stairway & Zero Transfer Lift:**
-    - Features recessed chrome vertical wall ladders plus a **white molded drop-in pool stairway with non-slip black top treads and twin stainless-steel handrails** (`canonical visual reference: fairlawn_1977_drop_in_pool_stairs_reference.jpg`) set into the shallow end.
+    - **Shallow/Deep Transverse Buoy Rope:** Across the Open Swim half at the **`5'0"` midpoint slope break** (`before the yellow Aquatics Storage Closet door`), a **floating buoy safety rope** stretches horizontally from the left deck edge to the center lap-lane divider—physically separating the `5'0"–8'0"` deep end (`near the camera/bleachers`) from the `3'6"–5'0"` shallow end (`past the yellow closet door up against the far two-tier window wall`). Anyone standing in front of (`on the near/camera side of`) that buoy rope in `img-9663.jpg` is in the **deep end**; shallow-water Open Swim patrons stand **beyond (`on the window-wall side of`)** that buoy rope!
+  - **Ladders, White Drop-In Stairway (`Right Next to the Shallow-End Chrome Ladder`) & Zero Transfer Lift:**
+    - Features recessed chrome vertical wall ladders plus a **white molded drop-in pool stairway with non-slip black top treads and twin stainless-steel handrails** (`canonical visual reference: fairlawn_1977_drop_in_pool_stairs_reference.jpg`) positioned **right next to the regular chrome pool ladder** up in the `3'6"` shallow end (`past the yellow Aquatics Storage Closet door near the window wall`—NEVER down in the foreground deep end!).
     - **CRITICAL LIMITATION:** There is **NO mechanical wheelchair transfer seat/lift** in the 1977 era—physical assistance from caretakers is required to get into and out of the water.
 
 - **Lifeguard Stands & Window Towel Railings:**
