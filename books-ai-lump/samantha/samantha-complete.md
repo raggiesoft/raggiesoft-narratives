@@ -1036,21 +1036,21 @@ Mr. Harrison was practically vibrating. He was a younger guy, wearing a tie that
 
 I immediately dropped my gaze to the wood grain of his desk. I forced my breathing to slow, mentally visualizing the complex spatial geometry of the band room risers just to keep my autonomic nervous system from redlining. *Calculate the angles. Measure the distance. Keep your eyes down.* "Toby," Mr. Harrison said, leaning forward. His voice was too loud, too sudden. I flinched, my shoulders jumping against the canvas backing of my chair.
 
-He didn't notice. "I'm going to skip right to the chase because I am just too excited. The district finalized the standardized testing matrix for the entire city this morning. Every middle school, including the magnet programs."
+He didn't notice. "I'm going to skip right to the chase because my hands have literally been shaking since eight-thirty this morning. Central Office ran the spring academic and standardized composite matrix for the entire city overnight—all fifty-five elementary schools, every middle school, every high school, and every specialty academy in the division."
 
 He paused, waiting for me to react. I didn't. I just kept my eyes locked on the desk, waiting for the interaction to end.
 
-"Toby, you didn't just score well," he beamed. "You broke the curve. You are the highest-scoring eighth grader in the entire Virginia Beach public school system. Nobody even came close."
+"Toby, Dr. Wallace from Gifted and Magnet Programs called Principal Mercer's office himself to verify it wasn't a mainframe glitch," Mr. Harrison breathed, tapping a yellow highlighter stain on the edge of the printout. "You didn't just top the eighth grade. Out of seventy-six thousand, four hundred students enrolled in Virginia Beach City Public Schools—kindergarten through twelfth grade—you currently hold the single highest academic grade average and the highest composite analytical index in the entire school system. You outscored the twelfth-grade calculus seniors sitting over at Ocean Lakes right now."
 
-The math had been easy. I spent most of my evenings sitting in the safety of my heavily fortified house, running equations in my head to keep my brain occupied while Samantha anchored my nervous system. Of course the tests were easy.
+The math had been easy. When you cannot speak, cannot walk, and spend every evening anchored inside a quiet, heavily fortified living room with zero teenage social drama, numbers become architecture. I ran differential rates, acoustic wave ratios, and structural load equations in my head for hours at a time just to keep my autonomic nervous system level while Samantha held me. When the district's psychometrist had run out of eighth-grade diagnostic ceiling panels back in March and kept sliding high-school booklets onto my lap tray to find where I topped out, I had simply finished those, too.
 
-Mr. Harrison tapped the manila folder. "Because of these numbers, I have the absolute privilege of telling you this before the official letter even goes out in the mail. Toby, the district wants you at the Math & Science Academy at Ocean Lakes High School next year. You're in."
+Mr. Harrison pressed both palms flat on the manila folder as if it might levitate off the oak veneer. "Do you have any idea what a number like this means to Laskin Road, Toby? With the new state Standards of Learning accreditation rankings going public this summer and the National Science Foundation grant auditors reviewing our flagship programs, every deputy superintendent in the city knows your name this morning. The district doesn't just want you at the Mathematics and Science Academy at Ocean Lakes High School next year—they are practically rolling out a red carpet for you. You're their crown jewel."
 
 He sat back, smiling like he had just handed me a winning lottery ticket.
 
-To the district, Ocean Lakes was the crown jewel. It was the elite program, the place where they funneled all their funding and prestige. To be invited as a freshman was the highest academic honor the city could bestow.
+To the central office, Ocean Lakes was the showpiece they pointed to whenever taxpayers complained about the school budget. Yet for all its glass atriums and state grant brochures, the Academy had an uncomfortable secret that even the *Tidewater Pilot* had pointed out: almost zero students with severe physical disabilities had ever walked through its doors. Landing the number-one academic student in the entire K-through-12 school system—and putting a kid in a full-time manual wheelchair on the cover of their federal grant renewal—solved two of Laskin Road's biggest political headaches in a single stroke.
 
-But I didn't care about prestige. I cared about survival. I cared about the plan I had been looking forward to all year: going to Northwood High School, sitting in the band room, and being exactly fifty feet away from my sister at all times.
+But I didn't care about their grant optics or their state rankings. I cared about survival. I cared about the plan I had been counting down the days to all year: going to Northwood High School, sitting in Mr. Panoff's band room, and being fifty feet away from my sister.
 
 I raised my right hand, my wrist curling slightly inward due to the CP, and began typing on the heavy, dynamic-display speech board mounted to my lap tray. It took me a few seconds to punch in the specific string of words. I hit the execution button.
 
@@ -1166,7 +1166,7 @@ I looked at my cousins. They were already mentally preparing to tear the school 
 
 But I needed to make my own operational directive perfectly clear. I hit the final button on my board.
 
-<aac>That alone means my decision is final. I want to go to Northwood High School next year. I am going to be with Samantha.</aac>
+<aac>That alone means my decision is final. I will go to whichever school Samantha is enrolled in. Next year, that is Northwood High School.</aac>
 
 From the hallway leading to the master bedroom, the sharp, elegant sound of low heels clicked against the hardwood floor. Grandmother Eleanor stepped into the foyer. Her silver hair was pulled back immaculately, and her sharp aristocratic features were set in absolute, cold authority. She had heard the digitized voice echoing through the house.
 
@@ -1180,17 +1180,17 @@ From the hallway leading to the master bedroom, the sharp, elegant sound of low 
 
 ![Around the sunlit wooden kitchen table in Virginia Beach, silver-haired Grandmother Eleanor Whitmore marks NO on the district Intent to Enroll form with her fountain pen beside a manila envelope and brochure while Toby sits in his wheelchair behind his lap-tray speech board with Samantha's hand on his shoulder, flanked by towering twins Abbey and Sarah Callahan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c002-p001-intent-to-enroll-no.jpg)
 
-Sarah walked through the front door, the heavy deadbolt immediately clicking shut behind her to secure the perimeter. In her massive hand, she held a small stack of Friday mail, dominated entirely by a thick, rigid 9x12 envelope. The seal of Virginia Beach City Public Schools was stamped in dark blue ink in the top left corner.
+Sarah walked through the front door, the heavy deadbolt immediately clicking shut behind her to secure the perimeter. In her massive hand, she held the afternoon mail, dominated entirely by a rigid, oversized priority courier flat stamped *URGENT — OFFICE OF THE SUPERINTENDENT* above the dark-blue seal of Virginia Beach City Public Schools.
 
-It was addressed directly to Eleanor Whitmore.
+Central Office hadn't even trusted regular third-class bulk postage with their prize statistic. It was addressed directly to Eleanor Whitmore.
 
 We gathered around the kitchen table. Grandmother Eleanor sat at the head, her posture perfectly straight, sliding on her reading glasses. Abbey and Sarah flanked the table, while Samantha parked my wheelchair right beside her own seat, keeping one hand resting casually on my shoulder.
 
 Eleanor used a silver letter opener to slice the heavy envelope. She extracted the contents and laid them out on the wood grain with methodical precision.
 
-First was a letter on premium, watermarked district letterhead, officially congratulating me on scoring at the absolute top of the city's standardized testing matrix.
+First was a two-page letter on heavy, watermarked division letterhead co-signed by Dr. Richard Wallace, Director of Gifted and Magnet Programs, and the Academy Coordinator at Ocean Lakes—personally congratulating me on posting the highest composite academic average and analytical score of any student across all seventy-six thousand pupils in Virginia Beach City Public Schools. Clipped to the corner was a handwritten cream note card from Dr. Wallace offering to waive every freshman prerequisite so I could enter upperclassman Multivariable Calculus and Linear Algebra in September, alongside a pledge to outfit a custom height-adjustable laboratory bench specifically for my wheelchair.
 
-Second was a glossy, tri-fold brochure detailing the Math and Science Academy at Ocean Lakes High School.
+Second was a glossy, full-color tri-fold brochure detailing the Mathematics and Science Academy at Ocean Lakes High School.
 
 Third was the single piece of paper that actually mattered: the Intent to Enroll form.
 
@@ -1214,7 +1214,7 @@ Eleanor folded her hands on the table and looked directly at me. She holds the u
 
 I didn't hesitate. I raised my hand to my dynamic-display speech board. My fingers tapped against the grid, queueing the sentence. I hit the button, and the digitized voice spoke into the quiet kitchen.
 
-<aac>Unless Samantha is enrolled in the Academy and rides that bus with me, I am going to Northwood High School.</aac>
+<aac>My answer has not changed. I will go to whichever school Samantha is enrolled in. Unless Samantha is enrolled at Ocean Lakes and rides with me, I am going to Northwood High School.</aac>
 
 My decision was absolute. I did not care about the robotics bay. I did not care about the calculus track. Within the walls of our house, Samantha is my exclusive safe person; I require her for my most vulnerable physical needs and deep-pressure regulation. High school was going to be an entirely new, chaotic environment, and I refused to navigate it without my sister standing right beside me.
 
@@ -1234,9 +1234,9 @@ Sarah took it. "I'll put it with the outbound mail by the door. The carrier will
 
 Sarah walked into the foyer and dropped the sealed envelope into the wire outbox. With the paperwork finished, Samantha unlocked my brakes and wheeled me into the living room, and the house seamlessly transitioned into its normal evening routine.
 
-## Chapter 3: The Bureaucratic Disbelief (Wednesday, May 3, 2000)
+## Chapter 3: The Bureaucratic Disbelief (May 3–5, 2000)
 
-### The Bureaucratic Disbelief
+### Part 1: The Bureaucratic Disbelief
 
 **Date:** 2000-05-03 at 10:15 America/New_York
 
@@ -1252,7 +1252,7 @@ Abbey, who was at the counter prepping a massive caloric meal for herself and Sa
 
 Abbey's expression did not change. She leaned her broad shoulder against the doorframe. "It was not a mistake, Ms. Vance. The paperwork is accurate. Toby will be attending Northwood High School."
 
-There was a brief pause on the line. The chipper cadence faltered. "Oh. Well, I understand Northwood is a fine community school, but Toby's test scores are truly exceptional. He is the first student with his... specific physical profile to qualify for the Academy. Is your grandmother available? I really should be speaking with Eleanor, as she is the primary guardian on file."
+There was a stunned silence on the line. The rehearsed, chipper cadence evaporated. "Oh. Well... Abigail, I don't think your family quite realizes what has been happening down at Central Office this week. Toby didn't just qualify for the Academy—he posted the highest composite grade and analytical score of any student in the entire K-through-twelve school division. Higher than our graduating seniors! Dr. Wallace has the Superintendent's office asking why our number-one student in a city of seventy-six thousand kids checked 'No,' and we have National Science Foundation reviewers visiting the Academy this fall. Is your grandmother available? I really need to speak with Eleanor."
 
 Abbey's jaw tightened. "My grandmother is unavailable. However, my sister Sarah and I hold joint and several guardianship over Toby, alongside Eleanor. That means I possess the full, unilateral legal authority to make educational and medical decisions on his behalf. You are speaking to the correct person. The answer is no."
 
@@ -1269,6 +1269,118 @@ The air in the kitchen seemed to drop ten degrees.
 "His potential," Abbey said softly, the terrifying, extrajudicial restraint she carried bleeding directly into the phone line, "is none of your concern. His safety is our absolute priority. We do not value your academic prestige over his central nervous system. You have our legally binding response. Do not call this number again."
 
 Abbey placed the receiver back on the cradle with a soft, definitive click. She turned back to the kitchen counter, completely unbothered, and resumed prepping her meal.
+
+### Part 2: The Certified Counteroffer
+
+**Date:** 2000-05-05 at 16:10 America/New_York
+
+#### 4:10 PM — The Green Return Receipt
+
+Two sharp raps against the storm door brought Abbey and Sarah into the foyer before the brass knocker even settled.
+
+Through the narrow sidelight window beside the deadbolt, a uniformed postal carrier stood on the front step holding a clipboard and a thick white cardboard flat striped with green certified-mail tape. Grandmother Eleanor stepped calmly between my cousins, unlocked the door just wide enough to accept the clipboard, and signed the green return-receipt card without inviting the carrier across the threshold.
+
+The deadbolt clicked shut again.
+
+"Dr. Richard Wallace," Eleanor murmured, glancing at the return address as she walked to the dining room table. "It appears Laskin Road does not understand the word *no*."
+
+Samantha wheeled me up to the edge of the oak table and locked my brakes, resting her warm palm immediately against the back of my neck. Abbey and Sarah took up their usual posts on either side of Grandmother Eleanor's chair as Eleanor slit the cardboard pull-tab and slid out three crisp pages stapled beneath a gold division seal.
+
+She read in silence for twenty seconds. One silver eyebrow rose a fraction of an inch.
+
+"They are panicking," Eleanor observed dryly, setting page one flat on the wood grain so Sarah could see it. "Listen to this. After reviewing Tobias's historic first-place standing across all grade levels in Virginia Beach City Public Schools, the Office of Gifted and Magnet Programs has secured emergency discretionary authorization to amend its standard offer."
+
+Sarah leaned down, scanning the paragraphs behind her wire-rimmed glasses. "They're offering to pull him off the regional depot bus completely. 'Door-to-door dedicated curb lift transport from Rueger Street directly to the Ocean Lakes science wing entrance each morning and afternoon.'"
+
+"Keep reading," Eleanor said, turning to page two.
+
+"'In addition,'" Sarah read aloud, her voice completely flat, "'the Academy will allocate fourteen thousand dollars from its federal STEM inclusion grant to outfit an individualized workstation, an articulated hydraulic laboratory table, a private sensory-quiet testing room, and a dedicated full-time specialist aide assigned exclusively to Tobias.'"
+
+Abbey let out a low, quiet whistle devoid of any admiration. "Fourteen grand and a private bus. Somebody downtown is terrified of explaining to the School Board why the smartest kid in the entire city won't set foot in their flagship building."
+
+"Turn to the final paragraph," Eleanor instructed softly.
+
+Sarah's eyes dropped to the bottom of the second page. Her jaw tightened instantly.
+
+"'With respect to your household's inquiry regarding Miss Samantha Mercer,'" Sarah read, every syllable turning to granite, "'please understand that Virginia Beach School Board policy strictly prohibits out-of-zone magnet variances for unscreened upperclassmen. Converting an eleventh-grade Academy seat for a sibling who has not completed the freshman-sophomore mathematics sequence would violate division equity guidelines for waitlisted applicants. Fortunately, Northwood High School maintains an active marching band program well suited to Miss Mercer's extracurricular interests, while Tobias pursues collegiate-level research at Ocean Lakes.'"
+
+The silence that hit the dining room was suffocating.
+
+Beside my wheelchair, I felt Samantha's hand go completely rigid against my neck. Slowly, almost imperceptibly, she pulled her fingers back and tucked both hands into the front pockets of her jeans.
+
+I twisted my head up to look at her. Her face was carefully blank behind her rectangular glasses, the exact stoic mask she wore whenever she was trying to swallow something that hurt. *Extracurricular interests.* Dr. Wallace had written about my sister like she was a hobby I was supposed to outgrow.
+
+Grandmother Eleanor didn't miss the flinch. Her dark eyes hardened as she looked down at the signature block.
+
+"How generous of Dr. Wallace to pat my granddaughter on the head while trying to buy her brother," Eleanor said, her voice cold enough to frost the windowpane. She tapped the letter once with a manicured fingernail. "Tobias. As before, this packet is addressed to your future, so I will not bury its contents from you. They have removed the depot bus. They are offering fourteen thousand dollars of custom equipment and a private ride across town. Does any line on this paper alter your directive?"
+
+My right hand was already moving across my lap-tray speech board before she finished speaking. I hit the button hard.
+
+<aac>No. Throw it away.</aac>
+
+Abbey's mouth curved by a millimeter—the closest she ever came to a grin when bureaucracy crashed into a wall. "Do we send another rejection letter, Grandmother?"
+
+"No," Eleanor said, sliding the three pages back into the cardboard sleeve and setting it beside her legal binder. "We have already returned a signed, legally binding Intent to Enroll refusal. Answering a sales pitch only invites negotiation. Come next Thursday at three-fifteen, we will walk into Morrison Middle School, lock Northwood into his federal IEP, and put an end to Dr. Wallace's delusions permanently."
+
+***
+
+#### 7:45 PM — Fifty Feet Away
+
+The house was quiet after dinner, save for the low hum of the dishwasher in the kitchen and the muffled clank of iron plates out in the garage where Abbey and Sarah were finishing their evening heavy sets.
+
+In our bedroom, rain tapped softly against the closed blackout curtains. I was propped upright against the headboard of our queen bed with two pillows wedged under my knees so my hips could rest out of the chair. Samantha sat cross-legged near the foot of the mattress with her Northwood marching percussion binder open in her lap, penciling sticking notations onto a marimba score.
+
+Except her mechanical pencil hadn't moved in five minutes.
+
+She was staring at the same measure of sixteenth notes, her thumb rubbing slowly over the eraser ferrule. Finally, she closed the binder, set it aside, and pulled her knees up to her chest.
+
+"Toby," she said quietly.
+
+I tilted my head against the pillow, watching her face in the warm glow of the nightstand lamp.
+
+"I know what you told Grandmother at the table," Samantha said, keeping her voice barely above a whisper so it wouldn't carry down the hallway toward the foyer. "And I know what Mr. Harrison did was awful. Truly. Calling you into an office with a man without telling us was completely out of line."
+
+She looked down at the patchwork quilt between us, plucking at a loose blue thread.
+
+"Just... fourteen thousand dollars of custom equipment, Toby. Multivariable calculus with college professors. A private lift van straight from our driveway." Her throat worked as she swallowed, forcing the words out even though every syllable clearly scraped on the way up. "Dr. Wallace is a condescending jerk, yeah. I'm not a genius like you. I get mostly Bs and As, and my whole life at Northwood is the pit. They're never going to let me into an elite science academy."
+
+She finally looked up, her eyes bright and fierce and terrified behind her glasses.
+
+"What if I'm the thing holding you back?" she whispered. "Wait—don't shake your head yet, just listen to me for two seconds. What if we applied for a regular out-of-zone hardship transfer to regular Ocean Lakes—not the Academy, just the normal building—so I could still be in the hallways near you? I'd have to leave Mr. Panoff and start over at the bottom of a totally strange band program where nobody knows us, and we wouldn't know if the band director is safe, and..." Her voice cracked slightly before she steadied it. "I would do it, Toby. If you secretly want those labs, say the word and I will give up Northwood tomorrow."
+
+A hot, violent surge of anger flared straight up my spine—not at her, never at her, but at Dr. Richard Wallace for putting that poison inside my sister's head for even ten seconds.
+
+My spastic left arm jerked against the quilt as I reached clumsily with my right hand to pull my speech board closer across the blanket. Samantha immediately scooted up the mattress on instinctive reflex, sliding the heavy device cleanly onto my lap so my wrist wouldn't strain, then sat back without touching my shoulders—giving me space to answer entirely on my own.
+
+My fingers hammered the membrane keys. It took me nearly forty seconds because I refused to abbreviate a single thought. When the buffer was full, I pressed speak.
+
+<aac>Do not ever say you are not a genius in front of me again.</aac>
+
+Samantha blinked, startled by the sheer sharpness of the opening sentence even through the flat digital voice.
+
+I kept typing, queueing the next block while she listened.
+
+<aac>Four-mallet marimba acoustics is coupled wave physics in real time. You hold sixteen independent rhythmic subdivisions in your head across nine players while watching a conductor ninety feet away. Dr. Wallace probably cannot clap on two and four.</aac>
+
+A tiny, wet, involuntary laugh broke out of Samantha's nose before she clapped a hand over her mouth.
+
+I wasn't done. My wrist curled tight as I punched out the words that actually mattered—the baseline equation that governed my entire existence.
+
+<aac>Fourteen thousand dollars of lab tables did not jump into the backseat of Richard's car when they grabbed me off the sidewalk. A private minibus cannot unlock my chest when I stop breathing. And Mr. Panoff already knows us. Northwood is safe ground.</aac>
+
+Samantha's eyes shone, a single tear slipping under the bottom wire rim of her glasses before she quickly wiped it away with the heel of her palm.
+
+I typed one final line and tapped the button.
+
+<aac>My rule is final, Sam. I go to whichever school you are enrolled in. If you were enrolled in a barn in the middle of a cornfield, I would make Eleanor enroll me in the barn. You belong in Mr. Panoff's pit at Northwood. And I belong fifty feet away from you.</aac>
+
+![In the warm bedside-lamp glow of their bedroom on a rainy May evening, fourteen-year-old Toby Mercer sits propped against headboard pillows on a blue-and-cream patchwork quilt tapping his angled speech board with calm certainty while sixteen-year-old Samantha sits cross-legged beside her open marching-band percussion binder, wiping a relieved tear behind her glasses with a warm half-smile.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c003-p002-certified-counteroffer-samantha.jpg#fullwidth)
+
+For three seconds, the only sound in the bedroom was the rain against the vinyl siding outside.
+
+Then Samantha exhaled a long, shaky breath that seemed to take ten pounds of invisible lead off her shoulders. She slid across the quilt, tucked my speech board carefully onto the nightstand within easy reach, and wrapped both arms tightly around my chest—dropping her chin right onto its permanent home on top of my head.
+
+"Okay," she whispered into my hair, squeezing my ribs with steady, unyielding pressure until the residual tension in my arms melted completely into the mattress. "Northwood it is, little brother. Nobody separates us. Not for all the money in Virginia Beach."
 
 ## Chapter 4: The Morrison Stand-Off (Thursday, May 11, 2000)
 
@@ -1365,6 +1477,52 @@ Abbey stepped forward. She leaned her towering 6'4" frame over the reception cou
 Abbey reached out her massive hand and firmly pressed the disconnect button on the secretary's telephone, cutting the line dead.
 
 She stood back up and crossed her arms over her chest, taking up a position right beside my wheelchair to reinforce the perimeter. The Morrison guidance secretary stared at the disconnected phone in absolute horror, realizing she was now trapped in a waiting room with an unyielding matriarchy while her central office bosses were about to fight the worst rush-hour traffic in the city.
+
+***
+
+#### 3:39 PM — Three Minutes on the Clock
+
+At three thirty-nine—with exactly one hundred and eighty seconds remaining before Abbey's twenty-seven-minute countdown expired—the heavy front lobby doors crashed open down the hall.
+
+Three sets of dress shoes pounded frantically down the waxed linoleum corridor.
+
+Dr. Richard Wallace stumbled through the guidance suite doorway first, followed closely by Linda Vance and a pale, sweating Mr. Harrison. Gone was every trace of Laskin Road polish. Dr. Wallace's silver hair was damp around his temples, his maroon silk tie hung an inch off-center beneath an unbuttoned collar, and a dark crescent of perspiration showed above the pocket of his suit jacket where his seatbelt had pinned him in Dam Neck Road gridlock.
+
+Sarah looked down at her wristwatch, then up at him. She didn't smile. She simply gestured with an open palm toward the small, windowless cinderblock conference room behind Brenda's desk.
+
+Inside, there were no mahogany tables, no glass skylights, and no glossy robotics banners—just a scarred gray laminate table, six mismatched plastic chairs, and a flickering fluorescent ballast humming overhead. Dr. Wallace had tried to stage an ambush on his own twenty-eight-million-dollar turf; instead, he was boxed into a twelve-by-fourteen concrete room across from Eleanor Whitmore, Samantha, and twelve-plus feet of unblinking Callahan muscle standing shoulder-to-shoulder behind my wheelchair.
+
+Before Dr. Wallace even caught his breath, he spread his manila folders across the laminate like a drowning man throwing out lifelines.
+
+"Mrs. Whitmore, Miss Callahan—please, before we put pen to any permanent paperwork, hear me out for sixty seconds," Dr. Wallace pleaded, wiping his forehead hastily with a folded handkerchief. "In the six years since we opened the Mathematics and Science Academy, we have never—not once—had the number-one student in the entire school division decline admission. Toby didn't merely top the eighth-grade pool. His composite score and unweighted average sit above every ninth, tenth, eleventh, and twelfth grader in Virginia Beach!"
+
+He leaned both hands on the table, looking earnestly from Eleanor down to me.
+
+"I have the Superintendent and two School Board members asking me how I am letting a once-in-a-decade mind enroll at Northwood," Dr. Wallace pressed, his voice cracking slightly with genuine institutional desperation. "We have National Science Foundation grant reviewers arriving in October. If there is *anything* we missed in Friday's courier letter—early university dual-enrollment at Virginia Dominion, a dedicated laptop for home use, summer research stipends, custom scheduling—name it right now and I will sign the authorization memo on this table!"
+
+Linda Vance nodded rapidly beside him, clutching her recruitment binder to her chest. "Anything within division policy, Mrs. Whitmore. We want Toby to be the face of what Virginia Beach academics can achieve."
+
+Grandmother Eleanor didn't answer him. Neither did Abbey or Sarah.
+
+All three of my guardians looked calmly down at me.
+
+The cinderblock room went completely quiet except for the sixty-cycle hum of the overhead tube. Dr. Wallace, Linda Vance, and Mr. Harrison all shifted their eyes toward my wheelchair.
+
+I raised my right hand, rested my curled wrist against the bevel of my dynamic-display speech board, and tapped out six words.
+
+<aac>Is Samantha enrolled at Ocean Lakes?</aac>
+
+Dr. Wallace closed his eyes for half a second, pinching the bridge of his nose as a wave of raw, helpless frustration washed across his face. "Toby... son, be reasonable. Your sister is a rising eleventh grader in a general curriculum. If I bypassed the magnet admissions matrix for an unscreened sibling, I would have three hundred waitlisted parents suing the School Board by Monday morning. You don't need your sister in the building when we are giving you dedicated adult specialists—"
+
+My fingers were already moving before he finished the sentence. I didn't raise the volume knob on my speaker; I didn't have to.
+
+<aac>You are not listening to me, Dr. Wallace. You could build a space station on Dam Neck Road and my answer would still be no. I go to whichever school Samantha is enrolled in. Samantha is enrolled at Northwood High School. Write Northwood on my form.</aac>
+
+![Inside Morrison Middle School's windowless cinderblock conference room at 3:39 PM, flustered school-district director Dr. Richard Wallace leans earnestly across a scarred laminate table spread with Ocean Lakes recruitment folders toward fourteen-year-old Toby Mercer in his manual wheelchair while Toby calmly taps his speech board beside Grandmother Eleanor, Samantha, and six-foot-four twins Abbey and Sarah Callahan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg#fullwidth)
+
+Samantha's hand tightened gently on my right shoulder—steady, warm, immovable.
+
+Across the table, all the remaining air seemed to go out of Dr. Wallace's suit at once. He slumped heavily into the plastic chair opposite Grandmother Eleanor, uncapped a silver rollerball pen with visibly unsteady fingers, and pulled the blank Transition IEP matrix toward him.
 
 ***
 
