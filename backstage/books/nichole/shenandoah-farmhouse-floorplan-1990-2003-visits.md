@@ -10,8 +10,8 @@ sender: "RaggieSoft Backstage Architectural Dossier"
 recipient: "Readers of Nichole (Episode 1, Chapters 1–2 & Episode 6, Chapter 2)"
 relatedBookUrl: "https://books.raggiesoft.com/nichole/college-tours/the-institution/part-3-the-pasture-the-night-watch"
 relatedBookLabel: "Episode 6, Chapter 2, Part 3: The Pasture & The Night Watch (Patrick's Farmhouse Scoop-Carry)"
-image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e006-c002-p003-farmhouse-scoop-carry.jpg"
-imageAlt: "Inside Aunt Sherry’s warm Shenandoah farmhouse after supper, eighteen-year-old Patrick effortlessly cradles Nichole in his arms beside her parked purple manual wheelchair to carry her through the narrow twenty-four-inch 1920s powder-room doorway while Sherry presses a hand to her chest in wide-eyed astonishment, Ellen smiles calmly, and Tom quietly sips his coffee at the oak table."
+image: "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/nichole-shenandoah-farmhouse-floorplan-1990-2003.jpg"
+imageAlt: "An illustrated top-down architectural floor plan on cream parchment titled SHERRY'S SHENANDOAH FARMHOUSE — BEFORE MOVE-IN (1990–2003 VISITS), showing the First Floor on the left (Wraparound Porch with a single 1990 42-inch 1:12 pine ramp onto the Gravel Drive, Living Room with Queen sleeper sofa and stairs up, narrow 24-inch 1920s Powder Room with sink and toilet only, Eat-In Kitchen with scarred oak table and Back Porch, and Carol's former Parlor and Bedroom over an open crawlspace facing the West Clover Pasture and White Fence) alongside a Second Floor inset on the right (Sherry's Bedroom, Quilt Guest Room, and Clawfoot Tub Bath)."
 summary: "A complete room-by-room architectural floor plan of Aunt Carol and Sherry's turn-of-the-century white clapboard Shenandoah Valley farmhouse as it stood across Patrick and Nichole's childhood and eighteen-year-old visits (June 1990, August 1993, and June 2003)—showing what already worked beautifully for Nichole's wheelchair and the exact 1920s doorway constraints that later inspired the West Pasture Wing renovation."
 ---
 

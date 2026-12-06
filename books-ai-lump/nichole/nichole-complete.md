@@ -6604,6 +6604,8 @@ She drifted back to sleep, held tight by her brother and guarded by a farm cat w
 
 ![Golden morning sunbeams cutting across Sherry’s Shenandoah farmhouse living room as exhausted Nichole and Patrick sleep curled safely under a patchwork quilt on the pull-out sofa bed while Barnaby the fluffy orange cat stands sentry on the armrest beside Nichole’s purple manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c002-p004-farmhouse-barnaby-watch.jpg)
 
+![Around the scarred oak breakfast table in Aunt Sherry’s sunlit Shenandoah farmhouse kitchen on Saturday morning, eighteen-year-old Nichole sits rolled comfortably up to the table in her purple manual wheelchair with cheesy grits beside Patrick as Sherry leans across beside the coffee pot pitching Shenandoah Valley University and Carol’s empty downstairs wing, Tom and Ellen exchange a thoughtful look over coffee mugs, orange tabby Barnaby sits on the sunny windowsill, and gray guard donkey Otis grazes beyond the white pasture fence outside the open screen window.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c002-p004-sherry-kitchen-table-breakfast.jpg)
+
 #### The Morning Report
 
 The sun was already high, cutting through the sheer curtains and warming the dust motes dancing in the air.
@@ -6743,6 +6745,8 @@ Nichole looked out through the screen at Otis flicking one long gray ear in the 
 
 ![On a sunny June afternoon along a wide, dead-level gray bluestone walkway across Shenandoah Valley University’s native limestone campus quad with Massanutten Mountain rising in the background, Patrick effortlessly pushes eighteen-year-old Nichole in her purple manual wheelchair as Sherry in her straw sun hat gestures warmly toward the step-free buildings alongside Tom and Ellen Bennett.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg)
 
+![Inside Sherry’s Shenandoah farmhouse during the joyful August 2003 renovation, eighteen-year-old Nichole sits in her purple manual wheelchair on the flush heart-pine floorboards of the newly widened forty-two-inch archway with the floorplan on her lap tray pointing toward the study where Aunt Carol and Ellen laugh with sage-green paint rollers above the oak L-workbench, orange cat Barnaby inspects a yellow tape measure on a drop cloth, Patrick in coveralls and Uncle Mark hold a four-foot level beside the open pocket door to the curbless gray-slate roll-in shower with teak fold-down bench, and Sherry carries in iced lemonade.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-framing-west-wing.jpg)
+
 ![At golden-hour sunset on the newly built step-free cedar deck outside the West Pasture Wing’s open French doors on Sherry’s Shenandoah farmhouse, eighteen-year-old Nichole pets orange tabby Barnaby curled on her purple manual wheelchair’s clear lap tray beside Patrick at the railing, while Uncle Mark in his carpenter’s toolbelt, Aunt Carol holding up her brass farmhouse key on red twine, and Sherry beam from the doorway and Otis, Buster, and Scout wait by the white pasture fence.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-west-pasture-wing.jpg)
 
 #### Twenty-Eight Minutes Up Interstate 81
@@ -6851,6 +6855,8 @@ Nichole smiled, leaning her cheek against Patrick’s forearm. She tapped her sc
 
 **Date:** 2058-02-14 at 20:30 America/New_York
 
+![Inside Bennett Dynamics’ sunlit cedar-and-glass West Barn Studio on a golden autumn afternoon in 2012, twenty-seven-year-old Nichole sits in her purple manual wheelchair at her oak desk with dual unbranded monitors angled toward her showing wheelchair-sensor schematics and Patrick’s vintage 1995 black cutting-board keyboard displayed nearby while Patrick stands beside her wearing his aluminum haptic wristband and silver-haired Sherry steps onto the zero-threshold doorway from the paved orchard lane holding a freshly baked lattice cherry pie with a Border Collie at her heels before Gala apple trees, the white pasture fence, a gray donkey, and the Blue Ridge Mountains.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-cedar-barn-studio.jpg)
+
 ![In warm autumn sunset light along the paved orchard lane beside the white pasture fence on the Annex farm, sixty-two-year-old silver-streaked Nichole guides her purple-accented powerchair—carrying two separate portable oxygen concentrators in Patrick’s custom dual-bay rear cradle—smiling back toward silver-haired Patrick walking two steps behind her with his clear cannula tethered to her chair while a Border Collie trots beside her wheel and a gray donkey grazes beneath the Blue Ridge Mountains.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-blue-ridge-orchard-walk.jpg)
 
 ![Under warm brass bedside lamplight inside the West Pasture Wing as February twilight snow dusts the cedar deck railing, white pasture fence, and Blue Ridge Mountains beyond the French doors, Patrick’s scratched 1995 black cutting-board Travel Keyboard leans beside Aunt Carol’s tarnished brass farmhouse key on red kitchen twine and Nichole’s stacked vintage laptop and modern glass tablet.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-valentines-snow-nightstand.jpg)
@@ -6912,6 +6918,8 @@ Three mornings later, honoring the handwritten note taped to Patrick’s old bla
 ### Part 5: The Drive East & The Putney Prospectus
 
 **Date:** 2003-06-28 at 11:00 America/New_York
+
+![In bright late-morning Shenandoah sunlight on the limestone gravel turnaround outside Aunt Sherry’s white clapboard farmhouse and its single weathered pine porch ramp, Sherry—flanked by loyal Border Collies Buster and Scout—hands a vintage biscuit tin and shiny red apples to eighteen-year-old Patrick and Nichole at the open passenger doorway of the family’s silver accessible van while Ellen smiles from the front passenger window and Tom waits behind the steering wheel.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c002-p005-farmhouse-driveway-farewell.jpg)
 
 #### The Pivot
 
