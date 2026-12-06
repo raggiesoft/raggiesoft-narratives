@@ -11,12 +11,12 @@ relatedBookLabel: "Book 2, Chapter 4: The Morrison Stand-Off"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/samantha-magnet-showdown-og.jpg"
 imageAlt: "Inside Morrison Middle School's windowless cinderblock conference room at 3:39 PM, flustered school-district director Dr. Richard Wallace leans earnestly across a scarred laminate table spread with Ocean Lakes recruitment folders toward fourteen-year-old Toby Mercer in his manual wheelchair while Toby calmly taps his speech board beside Grandmother Eleanor, Samantha, and six-foot-four twins Abbey and Sarah Callahan."
-summary: "Inside the institutional politics of Book 2 of Samantha: why outscoring every twelfth grader in a 76,400-student school division sent Laskin Road into full bureaucratic panic, why Dr. Richard Wallace offered $14,000 in custom equipment and a private lift bus yet refused to enroll Samantha, and why Toby's rule never budged an inch."
+summary: "Inside the institutional politics of Book 2 of Samantha: why outscoring every twelfth grader in a 76,400-student school division sent Central Office at the Virginia Beach Municipal Center into full bureaucratic panic, why Dr. Richard Wallace offered $14,000 in custom equipment and a private lift bus yet refused to enroll Samantha, and why Toby's rule never budged an inch."
 ---
 
 Across **Book 2** of [***Samantha***](https://books.raggiesoft.com/samantha) (`April 25 – May 11, 2000`), Virginia Beach City Public Schools doesn't treat fourteen-year-old **Tobias "Toby" Mercer** like a routine rising freshman declining an optional specialty program. Instead, Director of Gifted and Magnet Programs **Dr. Richard Wallace**, coordinator **Linda Vance**, and eighth-grade counselor **Mr. Harrison** escalate from premature office summonses to priority courier packets, a `$14,000` discretionary counteroffer, and finally an unlawful Transition IEP location switch.
 
-This companion dossier examines the real Year 2000 public-school incentives driving Central Office's desperation—and why every dollar and waiver in Laskin Road's playbook crashed headlong into Toby's single, non-negotiable condition.
+This companion dossier examines the real Year 2000 public-school incentives driving Central Office's desperation—and why every dollar and waiver in the Municipal Center's playbook crashed headlong into Toby's single, non-negotiable condition.
 
 ![Inside Morrison Middle School's windowless cinderblock conference room at 3:39 PM, flustered school-district director Dr. Richard Wallace leans earnestly across a scarred laminate table spread with Ocean Lakes recruitment folders toward fourteen-year-old Toby Mercer in his manual wheelchair while Toby calmly taps his speech board beside Grandmother Eleanor, Samantha, and six-foot-four twins Abbey and Sarah Callahan.](https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg)
 
@@ -24,13 +24,13 @@ This companion dossier examines the real Year 2000 public-school incentives driv
 
 ## 1. Outscoring Every Twelfth Grader in a `76,400`-Student Division
 
-What sets off alarm bells on Laskin Road on the morning of **April 25, 2000** isn't merely that Toby scored first among eighth graders at Morrison Middle School. When the division's psychometrists ran out of eighth-grade diagnostic ceiling panels in March and slid high-school mathematics and analytical booklets onto Toby's lap tray to find where his curve flattened out, Toby finished all of them without missing an item.
+What sets off alarm bells at the School Administration Building down at the Municipal Center on the morning of **April 25, 2000** isn't merely that Toby scored first among eighth graders at Morrison Middle School. When the division's psychometrists ran out of eighth-grade diagnostic ceiling panels in March and slid high-school mathematics and analytical booklets onto Toby's lap tray to find where his curve flattened out, Toby finished all of them without missing an item.
 
 When the overnight spring matrix compiled across all **`76,400` students enrolled K–12** in Virginia Beach City Public Schools—fifty-five elementary schools, fourteen middle schools, ten high schools, and every specialty academy—fourteen-year-old Toby Mercer sat at **Rank `#1` across the entire city**, ahead of the graduating twelfth-grade Multivariable Calculus and AP Physics seniors inside the **Mathematics and Science Academy at Ocean Lakes High School**.
 
 ---
 
-## 2. Four Institutional Pressures Making Laskin Road Desperate in Spring 2000
+## 2. Four Institutional Pressures Making Central Office Desperate in Spring 2000
 
 To Dr. Richard Wallace and the Superintendent's cabinet, losing the `#1` student in the entire K–12 school system to a neighborhood school (`Northwood High`) wasn't just bruising to their pride—it threatened four simultaneous political fronts in Spring 2000:
 
@@ -43,7 +43,7 @@ To Dr. Richard Wallace and the Superintendent's cabinet, losing the `#1` student
 
 ---
 
-## 3. Escalation vs. The One Thing Laskin Road Refused to Give
+## 3. Escalation vs. The One Thing Central Office Refused to Give
 
 Watch how Central Office tries to buy off every logistical objection the Whitmore/Callahan/Mercer household raises—while systematically missing the entire point of Toby's life:
 

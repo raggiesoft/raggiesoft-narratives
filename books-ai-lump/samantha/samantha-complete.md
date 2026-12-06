@@ -1044,11 +1044,11 @@ He paused, waiting for me to react. I didn't. I just kept my eyes locked on the 
 
 The math had been easy. When you cannot speak, cannot walk, and spend every evening anchored inside a quiet, heavily fortified living room with zero teenage social drama, numbers become architecture. I ran differential rates, acoustic wave ratios, and structural load equations in my head for hours at a time just to keep my autonomic nervous system level while Samantha held me. When the district's psychometrist had run out of eighth-grade diagnostic ceiling panels back in March and kept sliding high-school booklets onto my lap tray to find where I topped out, I had simply finished those, too.
 
-Mr. Harrison pressed both palms flat on the manila folder as if it might levitate off the oak veneer. "Do you have any idea what a number like this means to Laskin Road, Toby? With the new state Standards of Learning accreditation rankings going public this summer and the National Science Foundation grant auditors reviewing our flagship programs, every deputy superintendent in the city knows your name this morning. The district doesn't just want you at the Mathematics and Science Academy at Ocean Lakes High School next year—they are practically rolling out a red carpet for you. You're their crown jewel."
+Mr. Harrison pressed both palms flat on the manila folder as if it might levitate off the oak veneer. "Do you have any idea what a number like this means to Central Office, Toby? With the new state Standards of Learning accreditation rankings going public this summer and the National Science Foundation grant auditors reviewing our flagship programs, every deputy superintendent down at the Municipal Center knows your name this morning. The district doesn't just want you at the Mathematics and Science Academy at Ocean Lakes High School next year—they are practically rolling out a red carpet for you. You're their crown jewel."
 
 He sat back, smiling like he had just handed me a winning lottery ticket.
 
-To the central office, Ocean Lakes was the showpiece they pointed to whenever taxpayers complained about the school budget. Yet for all its glass atriums and state grant brochures, the Academy had an uncomfortable secret that even the *Tidewater Pilot* had pointed out: almost zero students with severe physical disabilities had ever walked through its doors. Landing the number-one academic student in the entire K-through-12 school system—and putting a kid in a full-time manual wheelchair on the cover of their federal grant renewal—solved two of Laskin Road's biggest political headaches in a single stroke.
+To the central office, Ocean Lakes was the showpiece they pointed to whenever taxpayers complained about the school budget. Yet for all its glass atriums and state grant brochures, the Academy had an uncomfortable secret that even the *Tidewater Pilot* had pointed out: almost zero students with severe physical disabilities had ever walked through its doors. Landing the number-one academic student in the entire K-through-12 school system—and putting a kid in a full-time manual wheelchair on the cover of their federal grant renewal—solved two of Central Office's biggest political headaches in a single stroke.
 
 But I didn't care about their grant optics or their state rankings. I cared about survival. I cared about the plan I had been counting down the days to all year: going to Northwood High School, sitting in Mr. Panoff's band room, and being fifty feet away from my sister.
 
@@ -1282,7 +1282,7 @@ Through the narrow sidelight window beside the deadbolt, a uniformed postal carr
 
 The deadbolt clicked shut again.
 
-"Dr. Richard Wallace," Eleanor murmured, glancing at the return address as she walked to the dining room table. "It appears Laskin Road does not understand the word *no*."
+"Dr. Richard Wallace, School Administration Building," Eleanor murmured, glancing at the George Mason Drive return address as she walked to the dining room table. "It appears Central Office does not understand the word *no*."
 
 Samantha wheeled me up to the edge of the oak table and locked my brakes, resting her warm palm immediately against the back of my neck. Abbey and Sarah took up their usual posts on either side of Grandmother Eleanor's chair as Eleanor slit the cardboard pull-tab and slid out three crisp pages stapled beneath a gold division seal.
 
@@ -1296,7 +1296,7 @@ Sarah leaned down, scanning the paragraphs behind her wire-rimmed glasses. "They
 
 "'In addition,'" Sarah read aloud, her voice completely flat, "'the Academy will allocate fourteen thousand dollars from its federal STEM inclusion grant to outfit an individualized workstation, an articulated hydraulic laboratory table, a private sensory-quiet testing room, and a dedicated full-time specialist aide assigned exclusively to Tobias.'"
 
-Abbey let out a low, quiet whistle devoid of any admiration. "Fourteen grand and a private bus. Somebody downtown is terrified of explaining to the School Board why the smartest kid in the entire city won't set foot in their flagship building."
+Abbey let out a low, quiet whistle devoid of any admiration. "Fourteen grand and a private bus. Somebody down at the Municipal Center is terrified of explaining to the School Board why the smartest kid in the entire city won't set foot in their flagship building."
 
 "Turn to the final paragraph," Eleanor instructed softly.
 
@@ -1486,7 +1486,7 @@ At three thirty-nine—with exactly one hundred and eighty seconds remaining bef
 
 Three sets of dress shoes pounded frantically down the waxed linoleum corridor.
 
-Dr. Richard Wallace stumbled through the guidance suite doorway first, followed closely by Linda Vance and a pale, sweating Mr. Harrison. Gone was every trace of Laskin Road polish. Dr. Wallace's silver hair was damp around his temples, his maroon silk tie hung an inch off-center beneath an unbuttoned collar, and a dark crescent of perspiration showed above the pocket of his suit jacket where his seatbelt had pinned him in Dam Neck Road gridlock.
+Dr. Richard Wallace stumbled through the guidance suite doorway first, followed closely by Linda Vance and a pale, sweating Mr. Harrison. Gone was every trace of Central Office polish. Dr. Wallace's silver hair was damp around his temples, his maroon silk tie hung an inch off-center beneath an unbuttoned collar, and a dark crescent of perspiration showed above the pocket of his suit jacket where his seatbelt had pinned him in Dam Neck Road gridlock.
 
 Sarah looked down at her wristwatch, then up at him. She didn't smile. She simply gestured with an open palm toward the small, windowless cinderblock conference room behind Brenda's desk.
 
