@@ -6741,6 +6741,10 @@ Nichole looked out through the screen at Otis flicking one long gray ear in the 
 
 **Date:** 2003-06-28 at 11:15 America/New_York
 
+![On a sunny June afternoon along a wide, dead-level gray bluestone walkway across Shenandoah Valley University’s native limestone campus quad with Massanutten Mountain rising in the background, Patrick effortlessly pushes eighteen-year-old Nichole in her purple manual wheelchair as Sherry in her straw sun hat gestures warmly toward the step-free buildings alongside Tom and Ellen Bennett.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg)
+
+![At golden-hour sunset on the newly built step-free cedar deck outside the West Pasture Wing’s open French doors on Sherry’s Shenandoah farmhouse, eighteen-year-old Nichole pets orange tabby Barnaby curled on her purple manual wheelchair’s clear lap tray beside Patrick at the railing, while Uncle Mark in his carpenter’s toolbelt, Aunt Carol holding up her brass farmhouse key on red twine, and Sherry beam from the doorway and Otis, Buster, and Scout wait by the white pasture fence.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-west-pasture-wing.jpg)
+
 #### Twenty-Eight Minutes Up Interstate 81
 
 Nichole didn't wait for Patrick to pull out his legal pad. She reached across her tray, caught the sleeve of Sherry’s flannel work shirt, and tapped the VocaLink speaker twice with her knuckle.
@@ -6803,6 +6807,10 @@ Nichole rested her left hand in Barnaby’s warm fur and tapped her mouse with h
 
 **Date:** 2007-10-20 at 15:30 America/New_York
 
+![Inside the sunlit sage-green West Pasture Wing study in October, twenty-two-year-old Nichole sits in her purple manual wheelchair rolled beneath an oak desk with her monitor on an articulating arm and senior orange cat Barnaby curled asleep beside her left hand, while Patrick inspects their brushed-aluminum haptic wristband at the adjoining workbench and gray donkey Otis grazes beyond the white pasture fence and autumn Blue Ridge Mountains.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e008-c001-p001-barnaby-sage-study.jpg)
+
+![Beneath sunlit Shenandoah apple trees in May 2008, twenty-three-year-old Nichole in her black commencement cap and gown feeds an apple slice from her purple manual wheelchair to twenty-two-year-old silver-muzzled gray donkey Otis across the white board fence while Barnaby perches atop the corner fence post, Patrick stands beside her in cap and gown with his silver nursing pin and diploma folder, senior Border Collies Buster and Scout sit by his boots, and the family toasts around farmhouse picnic tables.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e008-c001-p001-apple-tree-graduation.jpg)
+
 #### Autumn on the Bluestone Mall
 
 By their senior autumn at Shenandoah Valley University, the twenty-eight-minute morning run up Interstate 81 had become as effortless as breathing.
@@ -6825,9 +6833,9 @@ And out in the clover pasture stood twenty-two-year-old Otis.
 
 In May of 2008, after Patrick and Nichole crossed the outdoor commencement stage on the SVU quad side by side—wearing discreet battery-powered cooling vests Patrick had stitched beneath their black robes so the Valley sun couldn't touch his thermoregulation—they skipped the crowded reception tent completely. Instead, Tom, Ellen, Aunt Carol, Uncle Mark, and Sherry held their real graduation party around two picnic tables under the Annex farmhouse apple trees.
 
-Still wearing her mortarboard tassel, Nichole rolled down the gravel path to the pasture fence with a slice of sweet Virginia Gala apple on her palm. Silver-muzzled Otis ambled slowly across the clover, his velvet nose brushing her fingers gently enough not to startle a butterfly before crunching the apple with solemn dignity.
+Still wearing her mortarboard tassel, Nichole rolled down the gravel path to the pasture fence with a slice of sweet Virginia Gala apple on her palm while Barnaby hopped proudly atop the white corner fence post. Silver-muzzled Otis ambled slowly across the clover, his velvet nose brushing her fingers gently enough not to startle a butterfly before crunching the apple with solemn dignity.
 
-Patrick leaned both elbows on the top white rail beside her, his engineering diploma tube tucked under one arm and his nursing pin glinting on his collar.
+Patrick rested his right hand warmly on her push-handle with their rolled diploma tube and navy degree folder tucked under his left arm, his nursing pin glinting on his collar as Buster and Scout sat side by side beside his boots.
 
 "Boston startups are already emailing about licensing the haptic sensor manual," Patrick said, watching the late sun turn the Blue Ridge violet. "We could incorporate right here out of the west barn loft. Sherry says if we insulate the hay bay, she’ll charge us one pie a month in rent."
 
@@ -6842,6 +6850,10 @@ Nichole smiled, leaning her cheek against Patrick’s forearm. She tapped her sc
 ### Blue Ridge Twilight & The Clover Horizon
 
 **Date:** 2058-02-14 at 20:30 America/New_York
+
+![In warm autumn sunset light along the paved orchard lane beside the white pasture fence on the Annex farm, sixty-two-year-old silver-streaked Nichole guides her purple-accented powerchair—carrying two separate portable oxygen concentrators in Patrick’s custom dual-bay rear cradle—smiling back toward silver-haired Patrick walking two steps behind her with his clear cannula tethered to her chair while a Border Collie trots beside her wheel and a gray donkey grazes beneath the Blue Ridge Mountains.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-blue-ridge-orchard-walk.jpg)
+
+![Under warm brass bedside lamplight inside the West Pasture Wing as February twilight snow dusts the cedar deck railing, white pasture fence, and Blue Ridge Mountains beyond the French doors, Patrick’s scratched 1995 black cutting-board Travel Keyboard leans beside Aunt Carol’s tarnished brass farmhouse key on red kitchen twine and Nichole’s stacked vintage laptop and modern glass tablet.]({{CDN}}/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-valentines-snow-nightstand.jpg)
 
 #### Half a Century in the Valley
 
