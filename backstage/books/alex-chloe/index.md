@@ -7,6 +7,7 @@ date: "2030-08-27"
 location: "Virginia Beach & Norfolk, Virginia • Stanstead, Québec • Lynnwood, Washington"
 relatedBookUrl: "https://books.raggiesoft.com/alex-chloe"
 relatedBookLabel: "Read Beyond Words on RaggieSoft Books"
+# FIX_REQUIRED (standing-chair biomechanics — awaiting image-generator 429 cooldown): Shares 2011_stanstead_manoir_standing_first_dance.jpg; regenerate image with full load-bearing chest harness, wide pelvic support belt, ~80-82 deg articulated seat-to-stand column, and rigid anterior knee blocks offloading Alex's weight.
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg"
 imageAlt: "Inside the warm stone-and-timber ballroom of Le Manoir Massawippi overlooking twilight Lake Memphremagog, Alex Miller stands tall in his charcoal tuxedo in the upright standing mode of his motorized power wheelchair dancing eye-to-eye with Chloé Mason in her ivory lace wedding gown while Best Woman Megan Carter applauds in emerald green."
 summary: "Explore the official RaggieSoft Backstage companion archive for Beyond Words—chronicling how an early question in Luna & Leo blossomed into a standalone sixty-year Story Crossroads interactive novel, tracing Alex's assistive voice evolution to Echo Bridge Axon, and mapping the Derby Line–Stanstead border and 'beanie versus toque' rivalry."

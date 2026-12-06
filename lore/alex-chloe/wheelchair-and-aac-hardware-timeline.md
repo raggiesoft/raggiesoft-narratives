@@ -12,7 +12,34 @@
 | **`e006`–`e009`** | `2002–Oct 2005` | **`Quantum Glide` Ultralight Manual Wheelchair** | Sleek adult manual frame used through senior year at Northwood High (`e006`), the `Pathfinder` bus ordeal & Kent rescue (`e008`), and freshman/sophomore classes at `CCHR` (`e009`). Folding into Chloé's `Horizon Avalon` trunk in pouring rain (`e009/c004`) sparks **"Project Freedom"** (`Holt Wayfarer` ramp van + DME power-chair application). |
 | **`e010`–`e016`** | `Oct 2005–2020` | **Motorized `Quantum Glide` Standing Power Wheelchair** | Delivered by technician Dave in `e010/c001/p001.md` after defeating **Pinnacle Health Assurance's** DME denial (`e009/c008`). Features a **right-side joystick controller** with toggle switches, silent electric drive motors, **seat-elevation** (reaching top kitchen cupboards & `CCHR` library stacks), and **full motorized standing actuators**—allowing Alex to hug Chloé and Megan eye-to-eye, get fitted for his bespoke wedding tuxedo (`e014/c002`), stand at the altar (`e014/c004`), and share standing first dances with Chloé, Emily, and Megan. **Used throughout the 2010 Golden Goal bet (`e012`), 2011 Boston Brawlers parade (`e015`), and 2020 pandemic (`e016`).** |
 | **`e017`** | `2020–2027` | **2020-Generation `Quantum Glide` Power Chair** | Heavy-duty indoor/outdoor standing power chair navigated across the construction site and aquatic habitats of the **Lynnwood Discovery and Care Center (`LDCC`)** with Wi-Fi-connected `Quantum Design Studio Pro`. |
-| **`e018`–`e019`** | `2028–2060s` | **AI-Integrated Eye-Gaze Power Wheelchair** | Adopted in Alex's forties (`e018`) as cerebral palsy aging reduces fine hand stamina, pairing seamless eye-tracking navigation and bilingual **Echo Bridge Axon** speech synthesis through retirement on Lake Memphremagog. |
+| **`e018`–`e019`** | `2028–2057` | **AI-Integrated Eye-Gaze Power Wheelchair** | Adopted in Alex's forties (`e018`) as cerebral palsy aging reduces fine hand stamina, pairing seamless eye-tracking navigation and bilingual **Echo Bridge Axon** speech synthesis through retirement on Lake Memphremagog (`e019/c001/p002.md`; Great Beyond continuation lives separately in `books/orchard-light`). |
+
+### Mandatory Standing-Wheelchair Load-Bearing Biomechanics Rule (Cerebral Palsy Weight-Offloading)
+
+> **CRITICAL REHABILITATION ENGINEERING RULE FOR ALL STANDING-WHEELCHAIR IMAGES:**
+> Because Alex Miller (and 16-year-old Maya in `e017/c006/p004.md`) has **Cerebral Palsy**, **his feet, ankles, and knees CANNOT support his unassisted body weight**. NEVER allow `image-generator` to depict a character standing `90°` straight up on their shoes in front of a wheelchair (or worse, standing on the footrests while the seat cushion remains horizontal behind them!).
+>
+> Every mortal-Earth standing power wheelchair (`Quantum Glide` in standing mode) MUST visibly support the user's body weight across **five synchronized mechanical load-bearing components**:
+> 1. **Continuous `~80°–82°` Articulated Seat-to-Stand Column (NEVER a Horizontal Seat Behind Standing Legs):** The seat pan hinges upward to form one continuous, gently reclined (`~80°–82°`) cushioned plane with the high backrest and headrest, pressed **flush against the user's glutes, sacrum, lumbar spine, and shoulders** so the chair frame bears the primary gravitational and shear load instead of the feet.
+> 2. **Wide Padded Chest / Thoracic Positioning Harness (Sternum Strap or 4-Point H-Harness):** Fastened snugly across the upper chest/sternum and anchored into the backrest uprights so the upper torso is securely cradled even when both arms are raised to hug or dance.
+> 3. **Wide Padded Pelvic / Hip Positioning Belt:** Buckled firmly across the pelvis/hips to lock the hips back into the verticalized seat pan and prevent downward sliding or hip flexion buckling.
+> 4. **Rigid Steel-Mounted Molded Anterior Knee Bolsters:** Dual contoured padded knee cups mounted on a heavy-duty swing-away steel crossbar directly below the kneecaps (upper tibia), mechanically locking the knees against buckling forward.
+> 5. **Contoured Footplates With Heel Cups & Instep/Toe Straps:** Securing the shoes in alignment on the lowered footplate while the pelvic belt, knee bolsters, chest harness, and `80°–82°` seat-back plane carry the body's weight.
+
+### `FIX_REQUIRED` Standing-Wheelchair Image Regeneration Queue (Pending `image-generator` `429` Cooldown)
+
+1. **`FIX_REQUIRED` — `raggiesoft-assets/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg`**
+   - **Used in:** `books/alex-chloe/e010/c001/p001.md`, `books/alex-chloe/arcs.json` (Arc 3 cover)
+   - **Defect:** Alex (`20`) is standing `90°` straight up on his sneakers with zero chest harness, zero pelvic belt, and only thin fabric wraps on his jeans instead of rigid steel-mounted anterior knee bolsters.
+2. **`FIX_REQUIRED` — `raggiesoft-assets/raggiesoft-books/images/scenes/alex-chloe/2010_seattle_bespoke_tuxedo_standing_mirror.jpg`**
+   - **Used in:** `books/alex-chloe/e014/c002/p001.md`
+   - **Defect:** Severe diffusion geometry error—the wheelchair seat cushion behind Alex (`25`) is still horizontal in seated mode while Alex stands unassisted on his dress shoes in front of the seat with zero chest strap or pelvic belt.
+3. **`FIX_REQUIRED` — `raggiesoft-assets/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg`**
+   - **Used in:** `books/alex-chloe/e014/c004/p001.md`, `backstage/books/alex-chloe/index.md`
+   - **Defect:** Alex (`25`) stands vertically on his black dress shoes with zero chest/thoracic harness and zero pelvic support belt holding his torso and hips into the frame while dancing with Chloé.
+4. **`FIX_REQUIRED` — `raggiesoft-assets/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_open_covenant_press_signing.jpg`**
+   - **Used in:** `books/alex-chloe/paths/pinnacle-reform-mandate/e017/c006/p004.md`
+   - **Defect:** Seated 43-year-old Alex on the left is accurate, but 16-year-old Maya on the right (spastic Cerebral Palsy) has a broken horizontal seat cushion behind her hips and a bicycle-handlebar T-post between her knees while standing on the footplates.
 
 ---
 
