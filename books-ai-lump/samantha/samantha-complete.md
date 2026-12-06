@@ -1607,9 +1607,9 @@ Sarah pushed my chair forward, and we crossed the street as a family, walking th
 
 # Book 3: The Environmental Doctrine
 
-## Chapter 1: The Cosmic Collapse (Tuesday, July 11, 2000)
+## Chapter 1: The Cosmic Collapse (July 11–12, 2000)
 
-### The Cosmic Collapse
+### Part 1: The Cosmic Collapse
 
 **Date:** 2000-07-11 at 10:15 America/New_York
 
@@ -1707,37 +1707,139 @@ I hit the ground hard, my shoulder taking the brunt of the impact. The cold, rub
 
 Above me, the world exploded into motion.
 
-Sarah's credit card vanished instantly. Jason backed away from his register, his hands raised in shock.
+Sarah's credit card vanished instantly.
 
-"Will someone shut that damn alarm off?!" Samantha's voice sliced through the mechanical wail. She was on her knees beside me, her hands hovering, desperately trying to find a safe way to hold me while my muscles thrashed.
+"Will someone shut that damn alarm off?!" Samantha's voice sliced through the mechanical wail. She was already on her knees beside me on the rubber floor, her hands hovering by my head so my thrashing shoulder wouldn't strike the base of the counter.
 
-Through the strobe lights, I forced my eyes open for a fraction of a second. I saw Samantha glaring up, looking the manager dead in the eye. The manager was completely frozen, his hand still hovering near the desk, just staring down at me in horror.
+Behind the desk, the manager in the too-tight purple polo didn't move a muscle. He stood frozen behind the laminate, his face ash-white, staring down at me without lifting a finger toward the switch he had just thrown.
 
-"We are leaving," Abbey commanded. Her voice wasn't a yell. It was a cold, absolute directive.
+Jason didn't wait for permission.
 
-Through the blinding red flashes, I looked up and saw the terrifying, instantaneous shift. The heavy denim of Abbey's jacket pulled taut as her massive fists clenched, turning her knuckles bone-white. She planted her boots into the rubber floor, dropping her center of gravity. I saw Sarah's eyes lock onto the manager. It was the exact same dead, calculating emptiness I had seen two years ago, right before they cornered my father and my uncle.
+The lanky nineteen-year-old clerk shoved hard past his boss's shoulder, dove his arm under the lip of the purple counter, and slammed the metal toggle switch off himself.
 
-I knew exactly what my cousins were capable of. I knew the terrifying, absolute silence that followed their wrath that night. They were going to rip that purple desk off its steel bolts and bury the manager underneath it.
+The 120-decibel shriek cut dead in the middle of a cycle. The twin red strobes went dark, leaving a ringing, hollow echo hanging over the silent treadmills. Jason snatched two clean folded white towels off the cubby shelf and vaulted around the end of the counter, dropping onto one knee six feet back so he wouldn't crowd me.
 
-But then, amidst the shrieking klaxon, Sarah's eyes flicked to Abbey. A single, silent exchange. The tactician calculating the collateral damage of a demolished room versus my immediate, critical safety.
+"Oh my God—is he hurt?!" Jason breathed, his voice shaking with genuine panic as he held the rolled towels out toward Samantha in case my head needed cushioning. "Tell me what you need! Do you want me to call an ambulance?!"
 
-The abort code.
+Across the gym floor, the everyday people who actually paid ten dollars a month to use this place were already abandoning their machines. None of them looked scared of Abbey or Sarah. Every single one of them looked horrified for me. A stocky, silver-haired man in a faded Navy crewneck stepped quickly off a recumbent bike to catch the rolling wheels of my tipped chair before it could slide against my legs, locking the brakes and righting the frame for Samantha. Two treadmills down, a middle-aged woman in navy track pants hit her emergency stop clip and jogged straight to the front vestibule, bracing the inner glass door wide open with her hip.
 
-The monstrous tension vanished, swallowed whole. They didn't touch him. Instead, the raw, world-ending violence they had weaponized against my abusers was instantly leashed and redirected into absolute discipline. Abbey and Sarah descended on me simultaneously. Abbey slid her massive arms under my back while Sarah took my legs. They didn't struggle against my spasticity; they simply absorbed it. I could feel their muscles hard as concrete, vibrating with suppressed adrenaline, yet they handled my fragile, locked body as if I were made of glass.
+Through the fading purple spots in my vision, I looked up at my cousins.
 
-I was sobbing from the sensory agony, but beneath the noise, a profound, desperate wave of relief washed over me. I was the only thing tethering them to humanity in that room. They chose my safety over the carnage. With effortless ease, they lifted my thrashing body entirely off the floor.
+For half a heartbeat, I saw the terrifying, instantaneous shift. Abbey's knuckles went bone-white against the seams of her jeans as she planted her boots into the rubber floor, dropping her center of gravity. Sarah's dark eyes locked onto the manager behind the laminate—the exact same dead, mathematical stillness from the night in Kentucky. If she gave the nod, that purple desk was coming off its steel floor bolts.
 
-Beside them, Samantha grabbed the handles of my fallen wheelchair, righting it in a single motion.
+Then Sarah looked down at my quivering ribs, looked back at Abbey, and gave the silent abort code.
 
-As Abbey and Sarah carried me toward the automatic doors, the klaxons still screaming, I saw the faces of the casual members on the floor. They were staring daggers at the manager. They saw me crying. They saw my massive cousins carrying me out.
+My safety came first. Always.
 
-The glass doors slid open, and the heat of the parking lot hit us.
+The lethal tension vanished into pure mechanical discipline. Abbey and Sarah knelt beside me in synchronized silence—Abbey sliding her broad forearms beneath my shoulders and spine while Sarah cradled my locked knees—lifting all ninety-seven pounds of my spasming frame off the rubber floor as gently as if I were made of blown glass. Samantha took the handles of my uprighted wheelchair from the silver-haired Navy veteran with a fierce, quiet nod of thanks.
 
-We cleared the perimeter. Sarah moved ahead, popping the rear door of the sedan. Abbey deposited me gently onto the backseat. I was still crying, my muscles still locked in a rigid spasm, my hands glued to my ears to block out the phantom echoes of the siren.
+Behind the counter, the Shift Manager finally found his voice—and he didn't use a single syllable of it to ask if I was okay.
 
-"I've got him," Samantha said, her voice shaking but fiercely determined. She dove into the backseat right beside me.
+"What the hell is wrong with you, Craig?!" the woman holding the vestibule door snapped at him, her voice echoing across the silent cardio deck as a dozen other patrons gathered behind her. "Nobody dropped a weight! Nobody made a sound! They were standing at the cash register!"
 
-The door slammed shut, cutting off the noise of the gym, leaving me in the dim, quiet sanctuary of the car as Samantha wrapped her arms around me, pulling me into the deep-pressure hold I needed to survive.
+Craig swallowed hard, tugging nervously at the tight collar of his purple polo as twenty pairs of furious eyes pinned him against his own wall. Panicking, he fell straight back on the corporate training script headquarters had drilled into him at franchise orientation.
+
+"I—we have a strict corporate mandate to protect our Critic-Free environment!" Craig stammered, gesturing wildly with shaking hands toward Abbey and Sarah's backs without daring to look either twin in the eye. "Corporate training is very clear on lobby atmosphere! Overly muscular physiques at the front desk intimidate our casual members—and ma'am, wait, if he fell on company property I need a guardian signature on an incident release—"
+
+Dead, disgusted silence dropped over the lobby.
+
+The sixty-two-year-old man in the faded Navy sweatshirt stared at Craig like he had crawled out from under a rock. He looked from Abbey and Sarah—two quiet women in plain dark-navy t-shirts cradling a crying fourteen-year-old boy—straight back to Craig's tight sleeves.
+
+"Intimidate *who*, pal?" the older man rumbled, loud enough for the entire gym to hear. "I'm sixty-two years old with two artificial knees, and nobody on this floor was intimidated by those two young women except *you*. You just threw a kid out of a wheelchair because their shoulders are wider than yours."
+
+Abbey didn't break stride toward the open doors. She wouldn't dignify Craig's existence by turning around.
+
+Sarah paused for exactly two seconds at the threshold—not to look at Craig, who shrank half a step backward toward his gold-star office door, but to look directly at Jason, who had hurried ahead to hold the outer glass door open with trembling hands.
+
+"Your regional franchise owner," Sarah said calmly to Jason. "Who is it?"
+
+Jason didn't hesitate for a millisecond. He reached into his apron pocket, pulled out a laminated purple regional directory card, and pressed it straight into Samantha's free hand beside my wheelchair handles.
+
+"Greg Caldwell—his direct office line is on the back," Jason said quickly, his voice tight with disgust as he glanced back toward the ceiling above the cash drawer. "And there's a live camera with audio pointed straight down at Register One, ma'am. Tell him to pull ten-twenty-eight this morning. If he calls me, I'll tell him every word."
+
+"Thank you," Samantha told him quietly.
+
+We cleared the threshold into the bright July heat of the strip-mall parking lot. Sarah popped the rear passenger door of the sedan; Abbey lowered me carefully onto the cool cloth bench seat, and Samantha climbed straight in beside me while Sarah folded my rig into the trunk.
+
+"I've got him," Samantha whispered, pulling the heavy door shut to seal out the neon storefront and wrapping both arms tightly around my chest—holding me in steady, unyielding deep pressure until my locked diaphragm finally remembered how to draw air.
+
+### Part 2: Eleven Keytags on the Counter
+
+**Date:** 2000-07-12 at 10:33 America/New_York
+
+#### 10:33 AM — Through the Plate Glass
+
+Abbey didn't back out of the blue-striped accessible parking stall right away.
+
+She turned the ignition key just far enough to bring the air-conditioning compressor up to full blast without shifting out of park, letting cold vents wash over the backseat while Sarah leaned through the open front passenger door to check the collar of my t-shirt. My left shoulder throbbed with a hot, spreading ache where it had struck the rubber floor, and phantom red flashes still pulsed behind my eyelids, yet with Samantha's chin anchored firmly on top of my hair and both of her arms locked around my ribs, the violent clonus in my legs was already subsiding into exhausted tremors.
+
+"Collarbone is intact," Sarah murmured to Abbey after pressing two gentle, practiced fingers along my acromion joint. "Clean contusion over the deltoid. No dislocation."
+
+Through the clear, untinted lower half of the windshield—dead ahead across fifteen feet of concrete curb—we had an unobstructed view straight through the plate-glass storefront into the Galaxy Fitness lobby.
+
+Nobody inside had gone back to the treadmills.
+
+The exact "casual members" Craig had just claimed to be rescuing from my cousins' terrifying navy t-shirts were standing shoulder-to-shoulder in a tight semicircle directly in front of the check-in desk. The sixty-two-year-old Navy veteran in the gray sweatshirt stood dead center. Right beside him stood the woman in the navy track pants, an older silver-haired lady in walking shoes, and four other weekday regulars holding water bottles and gym towels.
+
+One by one, even through thick storefront glass, we watched them unclip the small purple plastic barcode keytags from their carabiners and slap them flat in a neat row across Craig's countertop.
+
+Craig stood trapped behind Register One with both palms raised, his mouth opening and closing rapidly as he pointed up toward the silenced red klaxon box like a man trying to blame the weather. Nobody bought a word of it. Worse yet for Craig, right beside him behind the counter, nineteen-year-old Jason lifted his purple Galaxy Fitness employee lanyard cleanly up over his head, laid it down next to the row of surrendered keytags, and walked straight out from behind the register without looking back.
+
+![Inside the purple-and-yellow Galaxy Fitness lobby beneath the silenced red Brute Siren and overhead security camera, six outraged everyday gym patrons stand across the front counter placing their purple plastic membership keytags down in a row to cancel on the spot while lanky nineteen-year-old clerk Jason holds his removed employee lanyard beside the pale, stammering Shift Manager in his too-tight purple polo.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e003-c001-p002-galaxy-fitness-lobby-mutiny.jpg#fullwidth)
+
+Abbey watched Jason push out through the side walkway toward a dented hatchback at the edge of the strip mall, then buckled her three-point seatbelt with a crisp metallic click.
+
+"Funny," Abbey said dryly, checking her center rearview mirror before shifting the column lever into reverse. "Didn't look like the casual members needed saving from us after all."
+
+***
+
+#### 11:05 AM (Wednesday, July 12, 2000) — The Tape Above Register One
+
+By eleven o'clock the next morning, a fresh gel ice pack wrapped in a soft blue kitchen towel rested over my left shoulder on the living-room sofa, and Grandmother Eleanor Whitmore sat at the dining room table next to our speakerphone with her silver fountain pen uncapped.
+
+She hadn't yelled when we brought me home Tuesday morning. She had simply listened to Sarah's ninety-second factual debrief, inspected the yellow-purple bruise blooming across my shoulder, taken Greg Caldwell's laminated directory card from Samantha's hand, and sent a two-page fax from her study before noon—titled *Notice of Spoliation Hold & Preservation of Surveillance Recording (42 U.S.C. § 12182 — ADA Title III)*—requiring Tidewater Cosmos Fitness Holdings to preserve the Register One videocassette from ten-fifteen to ten-forty-five on pain of immediate judicial sanctions.
+
+When the telephone rang at five minutes past eleven Wednesday morning, Eleanor let it ring twice before pressing the speaker button.
+
+"Whitmore residence," Eleanor said coolly. "Eleanor Whitmore speaking."
+
+"Mrs. Whitmore—thank God, yes, ma'am, this is Greg Caldwell," a hoarse, forty-something man's voice rushed through the speaker, sounding like he hadn't slept twenty minutes since dinner. "I own the regional franchise group for the three Southside locations. Look, before my insurance counsel even sees that fax, I wanted to call you personally because I drove over to that shopping center at four-thirty yesterday afternoon and pulled the Register One VHS tape myself."
+
+On the sofa beside me, Samantha paused mid-page in her marching percussion binder, her eyes locking onto the speakerphone across the room. Abbey and Sarah stood by the kitchen island with their arms folded, silent as stone.
+
+"Go on, Mr. Caldwell," Eleanor said, offering him zero lifelines.
+
+Caldwell let out a ragged, miserable exhale over the line. "Ma'am, I don't even have words for what I watched on that monitor. Your granddaughters were standing completely motionless with a credit card in hand. Nobody raised a voice, nobody touched a piece of equipment, and that idiot reached under the counter and set off a hundred-and-twenty-decibel strobe klaxon four feet from your grandson's wheelchair. Then he stood there babbling corporate orientation lines about *intimidating physiques* while eleven paying members canceled their bank drafts on my counter and my best morning desk kid walked off the shift."
+
+"A remarkably accurate summary of the tape," Eleanor observed, her voice smooth as cut glass. "Which brings us to why you are calling my home, Mr. Caldwell."
+
+"Craig was terminated for cause at five-fifteen yesterday evening," Caldwell said rapidly. "Keys confiscated, permanently barred from every club in our territory. Second, I took a wrench up a stepladder myself last night and disconnected the power lead to that siren and strobe unit—and I told corporate in New Hampshire this morning that if they try to write my franchise up during brand inspection for unplugging an air-raid horn, I'll mail them a copy of the tape showing what their training manual almost did to a fourteen-year-old kid."
+
+Beside me, Samantha's hand settled warmly over my right wrist. Even Abbey's left eyebrow lifted a fraction of an inch.
+
+"And the young man at the front desk?" Sarah spoke up clearly from the kitchen archway. "Jason."
+
+"I called Jason's house at seven last night, apologized to him and his mother, paid out his full two-week shift block, and offered him Assistant Daytime Lead if he ever wants it," Caldwell answered immediately. "Kid told me politely he'd rather fold towels for the city Parks department than ever wear a purple shirt again—so I wrote him a glowing letter of recommendation on company letterhead instead. Mrs. Whitmore, please: I want to cover any medical evaluation for Tobias, and I want to issue four lifetime, zero-dues VIP passes across every club we own—"
+
+Eleanor didn't answer right away. She turned her head calmly toward the living-room sofa and looked at me.
+
+ Samantha slid my dynamic-display speech board squarely onto my lap pillow without me even having to point. My left shoulder ached slightly as I braced my elbow, but my right hand was completely steady on the keys.
+
+I typed out my answer and pressed the speak bar loud enough to carry cleanly across the hardwood into the tabletop microphone.
+
+<aac>Tell him we do not work out inside circus tents. Unplug every siren in Virginia and we are still never walking through his doors.</aac>
+
+Over the speakerphone, Greg Caldwell winced audibly. "I... honestly, son, I don't blame you."
+
+"You have my grandson's answer regarding your passes, Mr. Caldwell," Eleanor said crisply. "My family has zero interest in dragging Tobias through a civil deposition to cash a nuisance check, provided three written conditions are on my fax machine before five o'clock Friday. First: that strobe klaxon remains permanently disconnected across all three of your Southside clubs so no child with cerebral palsy, epilepsy, or autism is ever blindsided at your counter again. Second: Jason's personnel record reflects an exemplary voluntary resignation. Third: whatever settlement check your liability carrier was preparing to offer this household will instead be made payable directly to the City of Virginia Beach Parks and Recreation Adaptive Aquatics Fund."
+
+Silence hummed across the telephone line for three full seconds as Caldwell processed the fact that he had just collided with a family that couldn't be bought with free hydromassage chairs.
+
+"Five o'clock tomorrow, Mrs. Whitmore," Caldwell said quietly. "With the bank cashier's receipt attached. And—tell Tobias I'm truly sorry."
+
+Eleanor disconnected the line with one neat tap of her finger and capped her fountain pen.
+
+"Well," Abbey rumbled from the kitchen archway, reaching into the refrigerator for a gallon of milk, "that crosses neon purple off the map. Tomorrow morning while you two sleep in, Sarah and I are driving over to Marlborough Drive to check out the city rec center."
 
 ## Chapter 2: The Sixty-Day Finding (Thursday, July 13, 2000)
 
@@ -1803,13 +1905,13 @@ Samantha stared at the printed locker number, the tension she had been carrying 
 
 Abbey didn't celebrate yet. As the household's physical vanguard, she was still solving the two real-world environment problems sitting right in front of us this month.
 
-"Speaking of buildings that don't blow air-raid sirens in Toby's ear," Abbey said, resting one huge hand on the back of Eleanor's empty side chair, "Sarah and I drove over to Marlborough Drive at eight this morning while you two were finishing breakfast. We walked the municipal recreation center—Fairlawn."
+"Speaking of buildings that don't blow air-raid sirens in Toby's ear," Abbey said, resting one huge hand on the back of Eleanor's empty side chair, "Sarah and I drove over to Marlborough Drive at eight this morning like we promised yesterday. We walked the municipal recreation center—Fairlawn."
 
 I looked up sharply from my schedule printout. Ever since Galaxy Fitness collapsed around us on Tuesday morning, I had been quietly terrified that my chance to build strength outside our garage was dead.
 
 "Built in nineteen seventy-seven," Sarah reported, picking up the thread seamlessly in her clipped, spatial cadence. "Zero neon signs. Zero commissions. Zero sirens. Just poured concrete, municipal lifeguards, a third-floor iron room with real plates, and a second-floor indoor pool heated to eighty-four degrees. There's a steep unpainted concrete ramp climbing straight out of the main lobby—pre-ADA grade, so it would stop a solo chair cold, which means nothing at all to Abbey and me."
 
-"One catch," Abbey added, looking directly at Samantha and me. "Because it's a nineteen seventy-seven city layout, the only way onto the pool deck is through gendered men's and women's locker rooms—no private family changing rooms. So when we start water sessions next week, Toby puts his swim trunks on right here at home under gym shorts, we push straight past the locker rooms via the ramp onto the pool deck, and we dry off in towels back to the car."
+"One catch," Abbey added, looking directly at Samantha and me. "Because it's a nineteen seventy-seven city layout, there are only strict men's and women's locker rooms on the second floor—no private family changing rooms. Fortunately, there's a hallway connecting the second-floor check-in desk directly to the natatorium without going through the locker rooms. So when we start water sessions Saturday morning, Toby puts his swim shirt and trunks on right here at home under gym shorts, we push straight up the concrete ramp and down the hallway onto the pool deck, and we wrap up in dry towels back to the car."
 
 My right hand went straight to my lap-tray board. Warm water. Zero gravity pulling on my locked hip flexors. No purple strobes.
 
@@ -1845,7 +1947,89 @@ I looked down at Locker 118 on the yellow-highlighted schedule, then back up int
 
 <aac>Deal, Sam.</aac>
 
-## Chapter 3: Ten Feet of Quiet Air (July 18 – August 3, 2000)
+## Chapter 3: Zero Gravity on Marlborough Drive (Saturday, July 15, 2000)
+
+### Zero Gravity on Marlborough Drive
+
+**Date:** 2000-07-15 at 09:20 America/New_York
+
+#### 9:20 AM — Honest Brick and Unpainted Concrete
+
+The right front tire of Abbey's sedan dipped through an honest, weathered pothole at five miles an hour as we turned off Marlborough Drive into the parking lot of the Fairlawn Recreation Center, rocking me gently against my three-point shoulder belt before settling onto sun-faded asphalt.
+
+From the backseat window, the building looked like the exact opposite of a strip mall.
+
+There were no purple neon letters, no tinted corporate slogans promising to save fragile strangers from judgment, and no sales banners flapping from light poles. Just long, angular nineteen-seventy-seven walls of dark-brown municipal brick capped with plain gray metal trim. To the left of the entrance sat a pair of scuffed dark-gray steel utility doors stamped with a four-color pool-chemical diamond beneath an industrial wall lamp; to the right, past three concrete flower planters, stood an ordinary ground-set aluminum flagpole with a rope cleat flying the American and Virginia flags in the morning breeze.
+
+I stared at that flagpole for three full seconds as Sarah popped my trunk latches. Probably nineteen hundred dollars poured into flat concrete twenty-three years ago, zero photocells, zero skylights, and not a single bucket crane in sight.
+
+Abbey unbuckled my belt, lifted me cleanly out of the backseat into my wheelchair, and adjusted the hem of my royal-blue short-sleeve swim shirt over my dark-navy swim trunks. Beneath a zip-up cotton hoodie and loose athletic tear-away shorts—already dressed at home on Rueger Street so we wouldn't ever need a men's locker room—I was completely ready for the water. Samantha slung a canvas duffle packed with four thick white bath towels over her shoulder, rested her hand on my push handle beside Abbey, and walked us between the black steel safety bollards up to the projecting dark-bronze glass vestibule.
+
+Two yellow caution circles glided apart as the center sliding glass doors opened onto cool speckled terrazzo.
+
+Inside, the lobby smelled faintly of floor wax, old brick, and distant pool chlorine—clean, functional, and blessedly quiet. To our left, behind a warm wood-laminate counter, a middle-aged city Parks clerk in a khaki polo shirt looked up from a clipboard as Abbey, Sarah, Samantha, and I rolled across the terrazzo.
+
+I braced my shoulders instinctively, waiting for the wide-eyed freeze, the nervous throat-clearing, or a hand reaching under the counter.
+
+None of it happened.
+
+"Morning, folks," the clerk said pleasantly, sliding four laminated city resident pass applications and two ballpoint pens across the wood grain without staring for even half a second at Abbey and Sarah's shoulders. "Signing up for annual cards today? If y'all want the elevator unlocked for the young man's chair, give me ten seconds to grab the key ring—"
+
+"No need, sir," Abbey said calmly, uncapping a pen to print Eleanor's household check information onto the municipal form. "We'll take the ramp."
+
+"Suit yourself—pool's eighty-four degrees and wide open this morning," he smiled, stamping our temporary paper receipts while the plastic cards laminated behind him. "Check-in desk is right at the top of the second-floor landing."
+
+To our right, past the closed brushed-steel doors of the key-operated staff elevator, rose Fairlawn's famous unpainted gray concrete ramp—wrapping steeply up along the brown-brick perimeter wall between twin steel pipe handrails. Built thirteen years before federal accessibility slope ratios existed, the incline would have been a brutal wall for anyone trying to push their own wheels alone.
+
+Under Abbey's hands, my chair didn't even slow down.
+
+She took the steep concrete grade at an unhurried, effortless walking pace, Sarah matching her stride half a step behind while Samantha walked beside my right armrest, letting me watch the lobby drop away beneath the pipe rails until we leveled out onto the second-floor landing.
+
+At the upper check-in desk, Abbey and Sarah peeled off for ninety seconds into the women's locker room with Samantha just long enough to drop their outer street denim and sneakers over the modest athletic one-pieces they had worn beneath their clothes from home—Abbey in dark navy, Sarah in bright yellow, and Samantha in deep plum—while I waited right beside the cheerful teenage lifeguard staffing the second-floor counter.
+
+Ninety seconds later, my perimeter reformed around my wheels. We bypassed both locker-room doors entirely, rolling straight down the cool seventy-two-degree connecting corridor toward a heavy metal door with a wire-glass window.
+
+Sarah pushed the door open.
+
+A warm, humid wall of eighty-four-degree air wrapped around my face and bare shins like a heated blanket.
+
+***
+
+#### 9:38 AM — Zero Gravity
+
+The indoor natatorium opened overhead into a soaring, sunlit cavern of white-painted open-web steel roof trusses, round white ventilation ducts, and three-story cinderblock walls striped horizontally in municipal navy blue. High on our left rose rows of silver aluminum observation bleachers; along the far wall to our right, two tiers of dark-bronze windows framed green July treetops out toward Marlborough Drive, with patrons' colorful striped towels draped casually along the perimeter railings.
+
+Only three lap swimmers were cruising quietly inside the roped lanes of the twenty-five-meter pool, leaving the combined shallow open-swim section almost completely to ourselves. No pounding bass speakers. No sales scripts. Just the rhythmic, hollow *slap-hiss* of gentle water lapping against terracotta quarry tile.
+
+Abbey locked my wheelchair brakes beside a stack of white towels near the shallow steps, slipped my wire-rimmed glasses stay-strap snug behind my ears so I wouldn't lose my sightlines, and unzipped my cotton hoodie while Samantha tugged off my outer athletic shorts—leaving me fully covered in my royal-blue swim shirt and navy trunks.
+
+There was no hydraulic pool lift on a nineteen-seventy-seven municipal deck. With Abbey and Sarah standing on either side of my chair, we didn't need one.
+
+Sarah stepped down the underwater tile stairs into the three-and-a-half-foot shallow end first, turning back with her arms level at the waterline. Abbey lifted me smoothly from the canvas seat, stepped down into the warm blue water without a splash, and lowered me inch by slow inch between herself and Samantha.
+
+At first, when the eighty-four-degree water rose past my waist and over my ribs, my brain braced out of sheer lifelong habit for the familiar iron vise—the relentless nine-point-eight meters per second squared of Earth's gravity dragging my ninety-seven-pound frame crooked against seat cushions, pinching my hip flexors, and twisting my lower spine until every breath took work.
+
+Then Abbey eased half an inch of weight off her palms, leaving Samantha's hands resting lightly beneath my shoulder blades as my heels floated clear of the plaster floor.
+
+My breath caught in my throat.
+
+The vise vanished.
+
+Every locked tendon behind my knees, every knotted muscle along my lumbar spine that had spent fourteen years fighting gravity from the second I woke up until the second Samantha pulled the quilt over us at night, suddenly had *nothing left to fight*. Buoyancy held my hips, my ankles, and my bruised left deltoid with equal, silent, mathematical grace. No spasm. No tilt. No pain.
+
+![Inside the warm, sunlit 1977 Fairlawn Recreation Center indoor natatorium with its reddish-brown quarry-tile deck, elevated aluminum bleachers, and two-tier Marlborough Drive windows, fourteen-year-old Toby Mercer in a modest royal-blue swim shirt and navy trunks floats peacefully on his back in the shallow end supported by Samantha in a plum athletic one-piece while six-foot-four Abbey and Sarah stand guard on either side.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e003-c003-p001-fairlawn-pool-zero-gravity.jpg#fullwidth)
+
+Above me, high white steel roof trusses drifted in quiet symmetry across my lenses. To my left, Abbey stood waist-deep like a dark-navy breakwater keeping every ripple from the lap lanes from even reaching my ears; to my right, Sarah stood in yellow at the five-foot rope line watching the deck; and directly beneath my shoulders, steady and warm under the water, were Samantha's two hands.
+
+For the first time since Tuesday's siren—maybe for the first time since before Kentucky—every single muscle in my fingers uncurled at once, floating open on the surface of the water.
+
+Samantha looked down at my face, and her eyes went soft and bright behind her water-spotted glasses.
+
+"Toby," she whispered, barely louder than the gentle lap of the gutter tiles. "Look at your hands."
+
+I didn't have my speech board in the water, and for once I didn't miss it. I tilted my chin slightly back into the cradle of the warm water, let out a long, low, completely untense hum from deep in my chest, and let the municipal pool carry me.
+
+## Chapter 4: Ten Feet of Quiet Air (July 18 – August 3, 2000)
 
 ### Part 1: The Open Loading Bay & Three Clicks on the Ratchet
 
