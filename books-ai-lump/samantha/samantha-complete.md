@@ -486,7 +486,7 @@ From the passenger seat, Abbey turned around to face us. The exhaustion was etch
 
 "Standard privacy rules are suspended indefinitely," Abbey continued, her dark eyes locking onto Samantha's. "Until that permanent perimeter is built, we sleep in a phalanx. You do not go into another room alone. You do not close a door behind you. Sarah and I are your sentries now, and we promise you, on our lives, we will never, *ever* let either of you out of our sights again."
 
-If I had a voice, I would have sobbed in gratitude. Before Kentucky, the idea of four young adults crammed onto floor mattresses in the middle of the living room would have seemed absurd, a total violation of personal space. Now, it was the only thing I wanted in the entire world. The thought of being sandwiched between the overwhelming, physical density of my cousins, boxed in by the people who had just shattered industrial timber to protect me, was the ultimate salvation.
+If I had a voice, I would have sobbed in gratitude. Even before Kentucky, Samantha and I had always shared the queen bed in our bedroom because I had been terrified of things that go bump in the night since I was little, while Abbey and Sarah shared the queen bed across the hall. Now, the thought of pushing both mattresses together—of being sandwiched between my sister and the overwhelming, physical density of the two women I trusted alongside her—was the ultimate salvation.
 
 Samantha didn't argue. She just tightened her deep-pressure grip around my chest and nodded, burying her face into my shoulder. "Thank you," she choked out. "Please."
 
@@ -536,7 +536,7 @@ Then, they disappeared down the hallway. A minute later, Sarah emerged dragging 
 
 "Setting up camp," Abbey replied, disappearing down the hall again and returning with an armful of thick comforters, heavy blankets, and every pillow she could carry.
 
-"Standard household boundaries are suspended, Grandmother," Sarah explained, her voice steady and absolute as she helped her sister spread the heavy quilts across the mattresses. "We are establishing a perimeter. Until we build a permanent reinforced frame, they sleep here with us."
+"Standard household boundaries are suspended, Grandmother," Sarah explained, her voice steady and absolute as she helped her sister spread the heavy quilts across the mattresses. "We are establishing a perimeter. Until we get the blackout curtains hung and build a permanent four-person frame back in Toby and Samantha's bedroom, all four of us sleep right here."
 
 Eleanor watched them work for a moment, her eyes moving from the sheer, tank-like muscle of her granddaughters to the exhausted, terrified posture of Samantha and me on the sofa.
 
@@ -670,7 +670,7 @@ Sarah grabbed a large spray bottle of industrial cleaner and a stack of clean mi
 
 Standing at a towering six-foot-four, the twins moved through the garage with absolute, calculated efficiency. They began wiping down the thick metal frames and the heavy, dense iron plates they used to maintain their size. Even just doing light chores, their massive arms strained the seams of their dark navy t-shirts.
 
-Samantha, standing at her grounded five-foot-five, stayed entirely within my physical perimeter. She sprayed down the thick, padded leather of a flat bench right next to my chair. She was my exclusive safe person, fiercely protective and constantly vigilant.
+Samantha, standing at her grounded five-foot-five, stayed right inside my reach, spraying down the thick, padded leather of a flat bench beside my chair. I trusted all four women under Grandmother Eleanor's roof completely, and I trusted Samantha most of all—the sister who had shared a queen bed with me long before Kentucky whenever the dark scared me, fiercely protective and constantly vigilant.
 
 She handed me a soft, dry rag. My hands were still a bit stiff and uncoordinated, a lingering side effect of the severe autonomic spasticity that constantly misfired through my compact, four-foot-eleven frame. Samantha didn't rush me. She gently wrapped her warm hand over my rigid fingers, guiding my arm in slow, rhythmic circles to help me wipe down the edge of the leather pad.
 
@@ -1160,7 +1160,7 @@ I queued up the final, deciding factor.
 
 <aac>When I asked if Samantha could come to Heron Lakes too, he got shifty-eyed. He told me I needed independence. He told me I did not need to follow my big sister around anymore.</aac>
 
-Abbey let out a low, disgusted breath, crossing her massive arms over her chest. The idea of removing Samantha—my exclusive safe person and the only one who could manage my most vulnerable physical needs—was functionally a death sentence.
+Abbey let out a low, disgusted breath, crossing her massive arms over her chest. At home on Rueger Street, Samantha, Abbey, and Sarah shared my daily routines and every single lift as a seamless unit; inside a public high school building where my grandmother and cousins couldn't follow me from bell to bell, Samantha was my sole trusted family anchor. Removing her was functionally a death sentence.
 
 I looked at my cousins. They were already mentally preparing to tear the school district's administrative bureaucracy apart piece by piece.
 
@@ -1216,7 +1216,7 @@ I didn't hesitate. I raised my hand to my dynamic-display speech board. My finge
 
 <aac>My answer has not changed. I will go to whichever school Samantha is enrolled in. Unless Samantha is enrolled at Heron Lakes and rides with me, I am going to Northwood High School.</aac>
 
-My decision was absolute. I did not care about the robotics bay. I did not care about the calculus track. Within the walls of our house, Samantha is my exclusive safe person; I require her for my most vulnerable physical needs and deep-pressure regulation. High school was going to be an entirely new, chaotic environment, and I refused to navigate it without my sister standing right beside me.
+My decision was absolute. I did not care about the robotics bay. I did not care about the calculus track. At home, I trusted all four women in our fortress with my life—and Samantha most of all—working together through every routine and transfer of my day. Out in a chaotic high school building where Eleanor, Abbey, and Sarah weren't enrolled, Samantha was the only member of our perimeter on campus, and I refused to walk through those doors without my sister standing fifty feet away.
 
 Eleanor nodded once. "Understood."
 
@@ -1326,9 +1326,11 @@ Abbey's mouth curved by a millimeter—the closest she ever came to a grin when 
 
 #### 7:45 PM — Fifty Feet Away
 
-The house was quiet after dinner, save for the low hum of the dishwasher in the kitchen and the muffled clank of iron plates out in the garage where Abbey and Sarah were finishing their evening heavy sets.
+The house was quiet after dinner, save for the low hum of the dishwasher in the kitchen and the muffled, rhythmic clank of iron plates out in the garage where Abbey and Sarah were finishing twenty minutes of evening heavy sets before turning in with us.
 
-In our bedroom, rain tapped softly against the closed blackout curtains. I was propped upright against the headboard of our queen bed with two pillows wedged under my knees so my hips could rest out of the chair. Samantha sat cross-legged near the foot of the mattress with her Northwood marching percussion binder open in her lap, penciling sticking notations onto a marimba score.
+Ten minutes earlier, all three of them had teamed up through my post-dinner routine the way we had done every night since the living-room mattress camp moved permanently down the hall. Once Grandmother Eleanor had hung the heavy dark-navy blackout curtains back in the summer of ninety-eight, Abbey and Sarah had cleared out what used to be Samantha's and my room and built a massive, carriage-bolted solid-timber bedframe ten feet wide—locking both queen mattresses flush side-by-side with zero gap so all four of us slept in one permanent phalanx. Having my cousins share our room meant Samantha never had to strain her back or carry my daily care alone, and both of us welcomed them into every part of the routine: Abbey had effortlessly lifted me out of my wheelchair onto the center of the mattresses, Sarah had helped smooth out my stiff legs, and Samantha had wedged two firm pillows beneath my knees so my hips could uncoil against the headboard while rain tapped softly against the blackout curtains.
+
+Now Samantha sat cross-legged near the middle of our sprawling patchwork quilt—right between my spot and Abbey's outer pillow—with her Northwood marching percussion binder open in her lap, penciling sticking notations onto a marimba score.
 
 Except her mechanical pencil hadn't moved in five minutes.
 
@@ -1374,7 +1376,7 @@ I typed one final line and tapped the button.
 
 <aac>My rule is final, Sam. I go to whichever school you are enrolled in. If you were enrolled in a barn in the middle of a cornfield, I would make Eleanor enroll me in the barn. You belong in Mr. Panoff's pit at Northwood. And I belong fifty feet away from you.</aac>
 
-![In the warm bedside-lamp glow of their bedroom on a rainy May evening, fourteen-year-old Toby Mercer sits propped against headboard pillows on a blue-and-cream patchwork quilt tapping his angled speech board with calm certainty while sixteen-year-old Samantha sits cross-legged beside her open marching-band percussion binder, wiping a relieved tear behind her glasses with a warm half-smile.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c003-p002-certified-counteroffer-samantha.jpg#fullwidth)
+![In the warm bedside-lamp glow of their fortified bedroom beneath closed dark-navy blackout curtains on a rainy May evening, fourteen-year-old Toby Mercer sits propped against the center pillows of Abbey and Sarah's custom-built ten-foot double-queen timber bedframe tapping his angled speech board while sixteen-year-old Samantha sits cross-legged on the patchwork quilt beside her open percussion binder, wiping a relieved tear behind her glasses.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c003-p002-certified-counteroffer-samantha.jpg#fullwidth)
 
 For three seconds, the only sound in the bedroom was the rain against the vinyl siding outside.
 
