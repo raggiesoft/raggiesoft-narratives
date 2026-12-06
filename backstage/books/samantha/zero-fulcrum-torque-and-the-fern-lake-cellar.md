@@ -10,7 +10,7 @@ relatedBookUrl: "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/c
 relatedBookLabel: "Book 1, Chapter 1, Part 1: The Father and the Uncle"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e001-c001-p001-cellar-two-by-four-snap.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/samantha-cellar-physics-og.jpg"
-imageAlt: "Inside a dimly lit cinderblock cellar under a single overhead bulb, six-foot-four Abbey Callahan stands upright with both feet planted flat on the concrete floor and snaps a thick wooden two-by-four beam cleanly in half in mid-air out in front of her chest using pure upper-body torque beside her twin Sarah while Richard and Thomas stare up in shock from two metal folding chairs and Samantha stands behind Toby's wheelchair in the doorway."
+imageAlt: "Inside a dimly lit cinderblock cellar under a single overhead bulb, six-foot-four Abbey and Sarah Callahan stand facing directly toward Richard and Thomas—glaring straight down into the two terrified men's upturned faces on metal folding chairs as Abbey stands flat-footed on the concrete floor and snaps a thick wooden two-by-four cleanly in half in mid-air between her two hands using pure upper-body torque while Samantha stands behind Toby's wheelchair in the doorway."
 summary: "An engineering and character-psychology breakdown of the defining threshold moment in Book 1 of Samantha: how much rotational bending torque Abbey Callahan generates to snap a solid wooden 2x4 in mid-air without a knee or workbench fulcrum, how that force compares to a human spine, and the four realizations that paralyze Toby's father and uncle."
 ---
 
@@ -18,7 +18,7 @@ In [***Book 1, Chapter 1, Part 1: "The Father and the Uncle"***](https://books.r
 
 Instead, standing flat-footed under a bare overhead bulb between the two metal folding chairs, six-foot-four Abbey lifts a thick wooden `2x4` bracing beam off the oak workbench with one hand, holds it suspended at chest height in dead air, and snaps it cleanly in half with a pure inward twist of her wrists and upper body—**without lifting a knee, bracing it against her hip, or levering it across the workbench**.
 
-![Inside a dimly lit cinderblock cellar under a single overhead bulb, six-foot-four Abbey Callahan stands upright with both feet planted flat on the concrete floor and snaps a thick wooden two-by-four beam cleanly in half in mid-air out in front of her chest using pure upper-body torque beside her twin Sarah while Richard and Thomas stare up in shock from two metal folding chairs and Samantha stands behind Toby's wheelchair in the doorway.](https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e001-c001-p001-cellar-two-by-four-snap.jpg)
+![Inside a dimly lit cinderblock cellar under a single overhead bulb, six-foot-four Abbey and Sarah Callahan stand facing directly toward Richard and Thomas—glaring straight down into the two terrified men's upturned faces on metal folding chairs as Abbey stands flat-footed on the concrete floor and snaps a thick wooden two-by-four cleanly in half in mid-air between her two hands using pure upper-body torque while Samantha stands behind Toby's wheelchair in the doorway.](https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e001-c001-p001-cellar-two-by-four-snap.jpg)
 
 This companion dossier breaks down the real-world structural wood engineering behind that zero-fulcrum break—and why the physics register in Richard and Thomas's minds like a thunderclap.
 
