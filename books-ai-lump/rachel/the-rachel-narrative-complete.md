@@ -13475,7 +13475,7 @@ But for today, her toxic variables were entirely deleted from the equation.
 
 "Alright, front ensemble, let's get the metal moving!" a sharp, authoritative voice called out over the dull roar of the drumline.
 
-It was Samantha, our senior pit captain. She stood near the heavy timpani, her dark hair falling past her shoulders, her rectangular glasses catching the harsh fluorescent light. Unlike Ashley, Samantha wasn't integrated into our Pack. She didn't offer deep-pressure grounding or physical anchors. But she ran her section with an absolute, predictable discipline and a sharp, observant eye that my highly sensitive system deeply respected.
+It was [Samantha, our senior pit captain](https://books.raggiesoft.com/samantha/book-4-silent-whispers/chapter-1-zero-eight-hundred-monday-august-13-2001/part-1-fifty-feet-away-the-fence-line). She stood near the heavy timpani, her dark hair falling past her shoulders, her rectangular glasses catching the harsh fluorescent light. Unlike Ashley, Samantha wasn't integrated into our Pack. She didn't offer deep-pressure grounding or physical anchors. But she ran her section with an absolute, predictable discipline and a sharp, observant eye that my highly sensitive system deeply respected.
 
 Following her command, the three of us grabbed the heavy handles of the front ensemble equipment. I helped Rachel wheel her marimba out the back doors, while Ashley pushed the vibraphone, the heavy rubber tires crunching over the dry grass as we made our way toward the sprawling, freshly cut practice field just before 8:00 AM.
 
@@ -13825,7 +13825,7 @@ Ashley didn't even flinch. She took a calm bite of her turkey sandwich, complete
 
 A moment later, the heavy squeak of sneakers against the linoleum signaled another arrival.
 
-Samantha appeared at the top of the concrete steps. She was carrying a worn clipboard and a bottle of water. She glanced down the hall at J.L.'s retreating back, let out a heavy, exasperated sigh, and then looked down into the alcove at our tangled three-way cuddle.
+[Samantha appeared at the top of the concrete steps](https://books.raggiesoft.com/samantha/book-4-silent-whispers/chapter-1-zero-eight-hundred-monday-august-13-2001/part-2-thirteen-hundred-hours-the-spatial-geometry-of-safe-people). She was carrying a worn clipboard and a bottle of water. She glanced down the hall at J.L.'s retreating back, let out a heavy, exasperated sigh, and then looked down into the alcove at our tangled three-way cuddle.
 
 Our senior pit captain didn't sneer, and she didn't stare. She adjusted her glasses, completely unbothered by the fact that a fourteen-year-old girl was sitting securely on her sixteen-year-old brother's lap while another girl anchored his side. As far as Samantha was concerned, we were executing our music perfectly, and our physical geometry wasn't hurting anybody.
 
@@ -13891,7 +13891,7 @@ At exactly 5:00 PM, the sharp trill of Mr. Panoff’s whistle cut across the fie
 
 The formation immediately dissolved into a chaotic, groaning mass of exhausted teenagers.
 
-Before we could fully break away from our instruments, Samantha stepped up to the edge of the marimbas, her worn clipboard tucked under her arm. The senior pit captain pushed her rectangular glasses up the bridge of her nose, her dark hair catching the late-afternoon sun.
+Before we could fully break away from our instruments, [Samantha stepped up to the edge of the marimbas](https://books.raggiesoft.com/samantha/book-4-silent-whispers/chapter-1-zero-eight-hundred-monday-august-13-2001/part-2-thirteen-hundred-hours-the-spatial-geometry-of-safe-people#sec-2-5-00-pm-zero-eight-hundred-returning-to-the-fortress), her worn clipboard tucked under her arm. The senior pit captain pushed her rectangular glasses up the bridge of her nose, her dark hair catching the late-afternoon sun.
 
 "Front ensemble, listen up," Samantha commanded, her voice effortlessly cutting through the chatter.
 
