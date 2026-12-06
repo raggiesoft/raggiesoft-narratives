@@ -6232,6 +6232,8 @@ She reached for her VocaLink.
 
 ![In golden late-afternoon Shenandoah Valley light beneath the giant maple tree beside the pasture fence, eighteen-year-old silver-muzzled gray guard donkey Otis pitches his long ears forward in joyful recognition and presses his warm gray muzzle into Nichole’s hand while Patrick smiles behind her purple manual wheelchair, adult Border Collies Buster and Scout guard her chair, and notched-ear orange tomcat Barnaby curls on her lap.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c002-p003-shenandoah-pasture.jpg)
 
+![Inside Aunt Sherry’s warm Shenandoah farmhouse after supper, eighteen-year-old Patrick effortlessly cradles Nichole in his arms beside her parked purple manual wheelchair to carry her through the narrow twenty-four-inch 1920s powder-room doorway while Sherry presses a hand to her chest in wide-eyed astonishment, Ellen smiles calmly, and Tom quietly sips his coffee at the oak table.]({{CDN}}/raggiesoft-books/images/scenes/nichole/e006-c002-p003-farmhouse-scoop-carry.jpg)
+
 #### The Pasture
 
 The afternoon sun began to dip, casting long, golden shadows across the Shenandoah Valley. The heat broke, replaced by a gentle breeze coming off the Blue Ridge that smelled of clover and damp earth.
