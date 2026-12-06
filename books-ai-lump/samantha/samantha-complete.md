@@ -10,6 +10,8 @@ title: "Samantha"
 
 **Date:** 1998-07-12 at 14:40 America/New_York
 
+![Outside a weathered red-brick rural Appalachian convenience store against green forested mountains on a sunny July 1998 afternoon, fourteen-year-old Samantha Mercer in a light-blue t-shirt and rectangular glasses urgently dials a wall-mounted metal payphone while looking vigilantly back over her shoulder toward a parked sedan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e001-c001-p001-payphone-breadcrumbs.jpg)
+
 #### 2:40 PM — The Backseat
 
 The suffocating heat of the car was absolute.
@@ -240,6 +242,8 @@ Richard and Thomas looked up into the dead, unblinking eyes of my cousins. They 
 
 **Date:** 1998-07-13 at 00:05 America/New_York
 
+![Inside a warm sedan traveling eastbound in the right-hand lane of Interstate 81 at pre-dawn in July 1998, Samantha Mercer wraps both arms protectively around twelve-year-old Toby in the backseat behind the broad-shouldered silhouettes of towering twins Abbey and Sarah Callahan as an illuminated billboard for The Stardust Engine glows above the right highway shoulder.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e001-c002-p001-hard-reset-billboard-sanctuary.jpg)
+
 #### 12:05 AM — Sealing the Cellar
 
 The heavy wooden door to the cellar shut with a sickening thud, permanently sealing my father and my uncle in the dark.
@@ -456,6 +460,8 @@ As the car crept forward and the concrete maw of the Hampton Roads Bridge-Tunnel
 
 **Date:** 1998-07-13 at 09:45 America/New_York
 
+![In soft morning light inside Grandmother Eleanor Whitmore's Virginia Beach living room, Toby and Samantha sleep safely in the center of two pushed-together queen mattresses under patchwork quilts while six-foot-four twins Abbey and Sarah Callahan keep watch on the outer edges and silver-haired Eleanor knits blue yarn in her wooden rocking chair.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e001-c002-p002-living-room-mattress-fortress.jpg)
+
 #### 9:45 AM — Emerging from the Tunnel
 
 We emerged from the Hampton Roads Bridge-Tunnel, bursting out of the tiled, fluorescent descent and back into the gray, overcast daylight of the Norfolk side. The rain had completely stopped, leaving the coastal air heavy and damp.
@@ -633,6 +639,8 @@ Surrounded by the smell of roasted chicken, the clinking of silverware, and the 
 ### Part 3: The Emergency Room
 
 **Date:** 1998-07-13 at 19:30 America/New_York
+
+![Inside the rubber-floored home garage weight room under shop lights, five-foot-five Samantha Mercer gently guides seated Toby's hand over a cloth to wipe down a flat bench while six-foot-four identical twins Abbey and Sarah Callahan wipe down cast-iron barbell plates behind them.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e001-c002-p003-garage-iron-sanctuary.jpg)
 
 #### 7:30 PM — The Quiet Lull
 
@@ -830,6 +838,8 @@ As the cold rush of the sedative hit my IV, I closed my eyes and finally let the
 
 **Date:** 1998-07-13 at 23:30 America/New_York
 
+![In a softly lit pediatric recovery room at night, Toby rests comfortably propped on pillows under a warm blanket while Samantha holds his hand beside the bed, silver-haired Grandmother Eleanor Whitmore stands composed with her navy legal binder, and six-foot-four twins Abbey and Sarah Callahan stand sentry with arms crossed by the closed door.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e001-c002-p004-pediatric-recovery-perimeter.jpg)
+
 #### 11:30 PM — Waking from Sedation
 
 Coming up from the twilight sedation was slow and heavy. There was no sudden jolt of awareness, just a gradual, soft return to the bright lights of the trauma bay.
@@ -932,6 +942,8 @@ Grandmother Eleanor sighed heavily. She set her legal binder down on the bedside
 
 **Date:** 1998-07-14 at 01:55 America/New_York
 
+![In a dim two-o'clock-in-the-morning hospital room lit only by bedside monitor glow, silver-haired Grandmother Eleanor Whitmore leans calmly over the lowered bedrail placing both steady hands on Toby's blanket while an overnight nurse gently checks a pulse-oximeter clip on his finger.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e001-c003-p001-eleanor-night-watch.jpg)
+
 The heavy, narcotic sleep was dreamless, acting as a thick chemical wall between my brain and the trauma of the day. As the heavy sedatives began to cycle through my system, the distant hum of the hospital slowly pulled me back into a groggy, hazy awareness.
 
 I blinked against the dim light of the hallway monitors. The blinding agony in my lower half was still safely buried under the IV medications, leaving only a dull, heavy ache.
@@ -989,6 +1001,8 @@ Eleanor finally lifted her hands from my chest. She looked exhausted, the deep l
 ### The Matrix Anomaly
 
 **Date:** 2000-04-25 at 13:15 America/New_York
+
+![Outside the brick main entrance doors of Morrison Middle School during a sunny Spring 2000 afternoon dismissal, eighth-grade students with backpacks part respectfully on both sides of the concrete walkway as six-foot-four identical twins Abbey and Sarah Callahan guide fourteen-year-old Toby Mercer's manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c001-p001-morrison-dismissal-phalanx.jpg)
 
 #### 1:15 PM — The Intercom Summons
 
@@ -1154,6 +1168,8 @@ From the hallway leading to the master bedroom, the sharp, elegant sound of low 
 
 **Date:** 2000-04-28 at 16:30 America/New_York
 
+![Around the sunlit wooden kitchen table in Virginia Beach, silver-haired Grandmother Eleanor Whitmore marks NO on the district Intent to Enroll form with her fountain pen beside a manila envelope and brochure while Toby sits in his wheelchair behind his lap-tray speech board with Samantha's hand on his shoulder, flanked by towering twins Abbey and Sarah Callahan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c002-p001-intent-to-enroll-no.jpg)
+
 Sarah walked through the front door, the heavy deadbolt immediately clicking shut behind her to secure the perimeter. In her massive hand, she held a small stack of Friday mail, dominated entirely by a thick, rigid 9x12 envelope. The seal of Virginia Beach City Public Schools was stamped in dark blue ink in the top left corner.
 
 It was addressed directly to Eleanor Whitmore.
@@ -1214,6 +1230,8 @@ Sarah walked into the foyer and dropped the sealed envelope into the wire outbox
 
 **Date:** 2000-05-03 at 10:15 America/New_York
 
+![In the sunlit Virginia Beach kitchen, six-foot-four Abbey Callahan leans her broad shoulder against the doorway frame—her head clearing the top lintel by inches—speaking calmly into the corded wall telephone while her identical twin Sarah cooks sliced steak and bell peppers in two cast-iron skillets behind her.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c003-p001-abbey-kitchen-wall-phone.jpg)
+
 The wall-mounted telephone in the kitchen rang, shattering the mid-morning quiet of the house.
 
 Abbey, who was at the counter prepping a massive caloric meal for herself and Sarah, wiped her hands on a towel and pulled the receiver from the cradle.
@@ -1247,6 +1265,8 @@ Abbey placed the receiver back on the cradle with a soft, definitive click. She 
 ### The Morrison Stand-Off
 
 **Date:** 2000-05-11 at 15:05 America/New_York
+
+![Inside a cinderblock conference room at Morrison Middle School, fourteen-year-old Toby Mercer sits in his wheelchair tapping his lap-tray speech board across the laminate table from three speechless school-district administrators in suits while Grandmother Eleanor Whitmore, Samantha, and six-foot-four twins Abbey and Sarah Callahan stand behind him in an unbroken five-person phalanx.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e002-c004-p001-morrison-conference-flagpole.jpg)
 
 #### 3:05 PM — Waiting in the Lobby
 
@@ -1425,6 +1445,8 @@ Sarah pushed my chair forward, and we crossed the street as a family, walking th
 
 **Date:** 2000-07-11 at 10:15 America/New_York
 
+![Inside the purple-and-yellow Galaxy Fitness strip-mall gym, five-foot-five Samantha Mercer pushes Toby's manual wheelchair while six-foot-four identical twins Abbey and Sarah Callahan look calmly down at a small rack of purple rubberized dumbbells beside a lanky young attendant holding a tour brochure.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e003-c001-p001-galaxy-fitness-floor-tour.jpg)
+
 #### 10:15 AM — The Strip Mall Parking Lot
 
 We arrived in the sprawling asphalt of the strip mall parking lot. Abbey cut the engine of her sedan. I could feel the vibrations of the car fade, replaced immediately by the tight, familiar hum of my own locked nervous system.
@@ -1557,6 +1579,8 @@ The door slammed shut, cutting off the noise of the gym, leaving me in the dim, 
 
 **Date:** 2001-08-13 at 07:30 America/New_York
 
+![Inside the Northwood High School band room on the morning of August 13, 2001 near the open rear double doors, seventeen-year-old Senior Pit Captain Samantha Mercer stands with her worn wooden clipboard beside copper timpani and fifteen-year-old Toby Mercer in his wheelchair at a lowered vibraphone, directing Michael Ragsdale, Rachel Ragsdale, and Ashley Raybourn beside their marimba and vibraphone.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e004-c001-p001-northwood-pit-captain-samantha-morning-2001.jpg)
+
 #### 7:30 AM — The Shared Locker & The Panoff Exception
 
 The heavy trunk lid of Samantha's used sedan clicked open in the humid Virginia Beach morning, and the familiar metallic clack of my folding wheelchair frame locking into place cut cleanly through the cicada drone of the Fine Arts parking lot.
@@ -1670,6 +1694,8 @@ Measure one of "The Solfeggio Steps" rang out clean and true across the humid gr
 ### Part 2: Thirteen-Hundred Hours & The Spatial Geometry of Safe People
 
 **Date:** 2001-08-13 at 12:00 America/New_York
+
+![On the sunny green grass front sideline of the Northwood High School marching band practice field on August 13, 2001, Senior Pit Captain Samantha Mercer adjusts her rectangular glasses with her clipboard under one arm while pointing out marimba spatial geometry to freshman Rachel Ragsdale alongside Michael Ragsdale, Ashley Raybourn, and Toby Mercer seated in his wheelchair at his lowered vibraphone.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e004-c001-p002-northwood-pit-captain-samantha-muscle-memory-2001.jpg)
 
 #### 12:00 PM — Synchronized Lunch & The Stage Door Alcove
 

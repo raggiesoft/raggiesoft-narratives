@@ -13405,6 +13405,8 @@ We took our time. We ate slowly, decompressing from the sensory gauntlet of the 
 
 **Date:** 2001-08-13 at 06:00 America/New_York
 
+![Inside the Northwood High School band room on the morning of August 13, 2001 near the open rear double doors, seventeen-year-old Senior Pit Captain Samantha Mercer stands with her worn wooden clipboard beside copper timpani and her brother Toby Mercer in his wheelchair at a lowered vibraphone, directing Michael Ragsdale, Rachel Ragsdale, and Ashley Raybourn beside their marimba and vibraphone.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e004-c001-p001-northwood-pit-captain-samantha-morning-2001.jpg)
+
 #### 6:00 AM — Awakening My Sister
 
 The harsh, electronic blare of the alarm clock on the coffee table severed the quiet of the morning like a physical strike. Beside me on the pull-out mattress of the sofa bed, Rachel jolted awake with a sharp gasp, the heavy blankets tangling around our legs. It was 6:00 AM, the official start of my Junior year marching band season, and more importantly, Rachel's very first day as a Freshman in the pit ensemble.
@@ -13608,6 +13610,8 @@ I squeezed my eyes shut, burying my face into Rachel's shoulder, my own breathin
 ### Part 2: The Anchor and the Alpine Snowdrop & The Stage Door Fortress
 
 **Date:** 2001-08-13 at 09:15 America/New_York
+
+![On the sunny green grass front sideline of the Northwood High School marching band practice field on August 13, 2001, Senior Pit Captain Samantha Mercer adjusts her rectangular glasses with her clipboard under one arm while pointing out marimba spatial geometry to freshman Rachel Ragsdale alongside Michael Ragsdale, Ashley Raybourn, and Toby Mercer seated in his wheelchair at his lowered vibraphone.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e004-c001-p002-northwood-pit-captain-samantha-muscle-memory-2001.jpg)
 
 #### 9:15 AM — The Anchor and the Alpine Snowdrop
 
