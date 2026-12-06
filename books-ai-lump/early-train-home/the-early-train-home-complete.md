@@ -12,7 +12,7 @@ title: "The Early Train Home"
 
 ![Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather with ceramic cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden machinist workbench, and a glass conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain river viaduct.]({{CDN}}/raggiesoft-books/images/scenes/early-train-home/e001-c001-p001-waiting-bench-and-maker-archive.jpg)
 
-![Handcrafted stop-motion miniature diorama on the District Departures Promenade beyond Check-In: reunited loved ones share steaming ceramic mugs of stovetop hot chocolate beside the carved mahogany kiosk and the level-boarding Orchard District streetcar.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_promenade_cocoa_and_streetcar.jpg)
+![Handcrafted stop-motion miniature diorama on the District Departures Promenade beyond Check-In: reunited loved ones share steaming ceramic mugs of stovetop hot chocolate beside the carved mahogany kiosk and the level-boarding Orchard District streetcar.]({{CDN}}/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_promenade_cocoa_and_streetcar.jpg)
 
 #### No Rush on Either Side of the Clock
 

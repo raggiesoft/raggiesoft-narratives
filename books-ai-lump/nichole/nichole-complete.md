@@ -6893,6 +6893,10 @@ Three mornings later, honoring the handwritten note taped to Patrick’s old bla
 
 ***
 
+*Their earthly chapters complete, Patrick and Nichole's story continues in The Great Beyond Library in [Harbor Line](https://books.raggiesoft.com/harbor-line-bennetts).*
+
+***
+
 *End of Story Path: Drive Twenty-Eight Minutes Up I-81 to SVU & Build the West Pasture Farmhouse Wing. [← Return to the Story Crossroads](#crossroads-shenandoah-farm-sanctuary-2003)*
 
 # Story Path: Keep Sherry's Standing Offer in Reserve & Run the Norfolk and New England Gauntlet {#crossroads-path-pack-for-tidewater-and-vermont-mainline}
@@ -7990,6 +7994,10 @@ Hooking his leg gently over her ankle in their lifelong Anchor, he drew her clos
 "Listen to the tide, Nikki," Patrick breathed into the warm dark. "Right here with you."
 
 Nichole exhaled softly against his collarbone as their breathing locked into effortless biological unison, one shared circuit powering down into deep, unbroken peace. Three days later, just as Patrick’s note on the cutting board instructed, their commingled ashes were scattered from the accessible timber pier at Lynnhaven Inlet—riding the outgoing Chesapeake tide out into the open Atlantic together.
+
+***
+
+*Their earthly chapters complete, Patrick and Nichole's story continues in The Great Beyond Library in [Harbor Line](https://books.raggiesoft.com/harbor-line-bennetts).*
 
 ***
 
@@ -9683,6 +9691,10 @@ Sliding his leg softly over her ankle in their lifelong Anchor, he drew her clos
 "Right here, Nikki," Patrick breathed. "Together."
 
 Nichole let out one soft, contented sigh against his neck as Patrick’s breath answered hers a heartbeat later, all circuits green as the Bennett Machine powered down into stillness. Honoring the instructions taped to Patrick’s black cutting board, their commingled ashes were scattered that spring where the Raritan meets the open bay—traveling outward on the tide as one indivisible unit forever.
+
+***
+
+*Their earthly chapters complete, Patrick and Nichole's story continues in The Great Beyond Library in [Harbor Line](https://books.raggiesoft.com/harbor-line-bennetts).*
 
 ***
 
@@ -20357,6 +20369,10 @@ In the state registry, the official medical file closed alongside it:
 > Signed:<br>
 > *Chief Medical Examiner*<br>
 > *State of Rhode Island*
+
+***
+
+*Their earthly chapters complete, Patrick and Nichole's story continues in The Great Beyond Library in [Harbor Line](https://books.raggiesoft.com/harbor-line-bennetts).*
 
 ***
 
