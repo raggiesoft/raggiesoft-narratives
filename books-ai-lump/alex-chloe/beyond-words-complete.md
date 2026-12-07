@@ -4589,6 +4589,10 @@ Chloé clinked her glass softly against his and smiled, ready for freshman autum
 
 ![Inside a sunlit CCHR Virginia Beach classroom on the first morning of Fall 2003, eighteen-year-old Alex Miller sits in his spoked manual wheelchair with his Quantum Communicator XT angled toward his eyes while Chloé Mason sits proudly right beside him holding his hand over their matching schedules as an older classmate pauses in the aisle realizing the seat is taken.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg)
 
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
+
 #### That Seat Is Taken
 
 Ten minutes before ten o'clock on the first Monday morning of the Fall 2003 semester, morning sunshine slanted through the tall blinds of Room 118 at the Community College of Hampton Roads, glinting off the polished oak top of the accessible front-row seminar table.
@@ -4845,6 +4849,10 @@ Raising three paper cocoa cups toward the approaching Seattle piers as the deep 
 
 ![On a sunlit late-August morning on the Lisa Court driveway in Virginia Beach, eighteen-year-old Alex Miller in his spoked manual wheelchair holds his blue-and-silver Office of Educational Accessibility parking permit hangtag beside Chloé Mason and cousin Megan Carter before their morning commute to Virginia Dominion University.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg)
 
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
+
 #### The OEA Hangtag & Taking Turns on Interstate 264
 
 Morning sunlight gilded the oak tree on Lisa Court at eight o'clock sharp as the front door of the Miller house swung open and twenty-one-year-old Megan Carter stepped out from her new home in the spare bedroom balancing three stainless travel mugs of French-roast coffee in the crooks of her arms.
@@ -5100,6 +5108,10 @@ As the ferry glided smoothly between the timber pilings and the hydraulic passen
 **Date:** 2003-09-12 at 12:15 America/New_York
 
 ![At a sunlit brick courtyard table outside Monarch Commons at Virginia Dominion University in Fall 2003 beneath golden oak trees, eighteen-year-old Alex Miller in his manual wheelchair laughs over open laptops and French notebooks alongside eighteen-year-old Chloé Mason and twenty-one-year-old cousin Megan Carter.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg)
+
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
 
 #### Outside the CCHR Library & Monarch Commons
 
@@ -6228,6 +6240,10 @@ Across the sunlit table, Sarah smiled and uncapped her highlighter, anchoring a 
 
 **Date:** 2003-10-17 at 11:30 America/New_York
 
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears beside the family and Sarah Jenkins on the oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
+
 #### Calm at the Podium & Friday Night at Monarch Commons
 
 <aac>And when cognitive load rises under time pressure, working-memory recall drops by nearly thirty-eight percent across both test groups,</aac> Alex's Quantum Communicator XT projected clearly across Room 204 of the Kempsville Building while forty Introductory Psychology classmates scribbled notes and Professor Reynolds nodded appreciatively from the back row.
@@ -6530,6 +6546,10 @@ Rolling back into the sunny quiet of the CCHR library beside Sarah and Megan, Al
 ### Chloé's Christmas Eve Secret & A Practical Promise
 
 **Date:** 2003-12-24 at 17:30 America/New_York
+
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
 
 #### The Christmas Eve Surprise
 
@@ -9467,6 +9487,10 @@ He looked at her, at the absolute sincerity in her eyes. She understood. She alw
 
 **Date:** 2004-01-05 at 09:30 America/New_York
 
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
+
 #### A Quiet "I Do"
 
 The first week of the new year in Virginia was a period of intense, focused planning. After the trauma of Kent and the quiet healing of the holidays, the path forward for Alex and Chloé was clear. Their new semester, together, as CCHR students was about to begin. But first, there was one final, practical matter to attend to.
@@ -9494,6 +9518,8 @@ Chloé looked directly at Alex, a radiant, unwavering smile on her face. Her voi
 Megan stepped forward, her own eyes shining. She opened a small box and presented the two simple, slender gold bands. She handed one to Chloé, and then placed the other gently into Alex's hand, giving his fingers a firm, reassuring squeeze.
 
 They exchanged the rings. And when the celebrant pronounced them husband and wife, the kiss they shared was not one of fiery passion, but one of deep, abiding affection—a soft, gentle press of lips that sealed a lifetime of trust.
+
+Smiling warmly, the Justice of the Peace guided them over to the low, accessible oak table beside the lectern and opened the heavy leather-bound civil marriage register. With his slender new gold band catching the January window light as he steadied his hand on the margin, Alex signed his name cleanly alongside Chloé's first proud stroke of *Chloé Angélique Miller*, before Chloé passed the pen across to Megan to sign her name firmly on the official witness line.
 
 The celebration that followed was a lively, bilingual lunch at a nearby family restaurant. Uncle David gave Alex a bone-crushing hug. "Welcome to the family, officially, my boy," he boomed. Mathieu and Isabelle teased their cousin about being an "old married lady" now.
 
@@ -14522,7 +14548,11 @@ In the quiet of the Leclerc house, the three of them found their familiar rhythm
 
 **Date:** 2010-10-08 at 09:00 America/Toronto
 
+![On the sunlit golden-hour flagstone lakeside terrace of Le Manoir Massawippi overlooking vibrant autumn hills across Lake Massawippi, twenty-eight-year-old Best Woman Megan Carter in her emerald-green gown walks steadily down the white-chair aisle gripping the rear push handles of twenty-five-year-old groom Alex Miller's matte-black Quantum Glide power wheelchair—pushing her seated, tuxedo-clad cousin whose hands rest calmly in his lap off the joystick in pure tribute to their lifelong bond—toward the white floral arch where his father James and the secular celebrant wait as Mémère Madeleine dabs happy tears.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_megan_symbolic_aisle_push.jpg)
+
 ![On the sunlit flagstone lakeside terrace of Le Manoir Massawippi in October 2010 overlooking autumn foliage across Lake Massawippi, twenty-five-year-old groom Alex Miller rises eye-to-eye with bride Chloé Mason beneath a white floral arch—securely supported by the reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair with his Echo Bridge Axon display mounted at his left—while Best Woman Megan Carter beams behind him in emerald green and astonished wedding guests press hands to their hearts seeing him stand for the first time.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_vows_ceremony.jpg)
+
+![Beneath the white floral arch on the sunlit flagstone terrace of Le Manoir Massawippi overlooking autumn Lake Massawippi, twenty-five-year-old Alex Miller—securely cradled in the eighty-degree reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds bride Chloé Miller in her ivory lace gown by the waist for an unhurried, deeply romantic eye-to-eye wedding kiss while Best Woman Megan Carter and the entire wedding crowd stand and applaud in a tearful ovation.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_romantic_kiss.jpg)
 
 ![Inside the warm string-lit stone-and-timber ballroom of Le Manoir Massawippi overlooking twilight Lake Massawippi, Alex Miller in his bespoke charcoal tuxedo is supported securely in the gently reclined standing column of his matte-black power wheelchair—cradled by a padded chest H-harness, wide pelvic belt, rigid steel-mounted anterior knee bolsters, and strapped footplates—dancing eye-to-eye with Chloé in her ivory lace wedding gown while Best Woman Megan applauds in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg)
 
@@ -14751,6 +14781,10 @@ Chloé and Megan were there, a fortress of unconditional love, one kneeling in f
 
 **Date:** 2010-10-08 at 19:30 America/Toronto
 
+![Inside the warm string-lit stone-and-timber reception ballroom of Le Manoir Massawippi behind a newly drawn burgundy velvet curtain, jovial silver-haired Uncle David Leclerc—wearing a crisp white chef's apron tied proudly over his black tuxedo and bow tie—hands the first steaming porcelain plate of authentic Québécois poutine across pans of golden hand-cut fries, white squeaky cheese curds, and a copper pot of rich sauce brune gravy to seated twenty-five-year-old groom Alex Miller in his matte-black Quantum Glide powerchair, who reaches out with pure triumphant joy flanked by laughing bride Chloé in ivory lace and grinning Best Woman Megan in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_celebratory_poutine_victory.jpg)
+
+![Late at night in the center of the candlelit stone-and-timber ballroom of Le Manoir Massawippi, twenty-five-year-old Alex Miller—securely elevated in the eighty-degree reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds both wife Chloé in her ivory lace gown and Best Woman cousin Megan Carter in her emerald-green gown in a peaceful, triumphant three-person embrace while their tearful parents watch from the perimeter tables.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_three_musketeers_final_dance.jpg)
+
 #### L'Unité Inséparable
 
 Fifteen minutes later, the door to the small, quiet safe room opened. Alex emerged, Chloé on one side and Megan on the other, their presence a silent, unwavering fortress of support. He was calm, the last of the emotional storm having passed, leaving a profound sense of peace in its wake. He was ready to rejoin his own wedding.
@@ -14851,7 +14885,16 @@ One by one, the other Americans followed suit. A few minutes later, the entire, 
 
 The poutine bar was an instant, massive success. It was the final, perfect, and delicious fusion of their two families. Alex, sitting between his wife and his cousin, a plate of his favorite comfort food in front of him, looked around the room at his loud, happy, and now poutine-loving family.
 
-As he ate, a memory surfaced, clear and sharp: sitting in the quiet of his room on Lisa Court, weak and frail, dreaming of this exact moment. This wasn't just a taste of Québec; it was the taste of victory. It was the final, delicious, and hard-won symbol of a long journey. He looked at Chloé, who was watching him with tears in her eyes. He looked at Megan, who just gave him a huge, proud grin. A look of pure, unadulterated joy spread across his face. He was home.
+*[On other Story Paths:]*
+
+As he took his first rich, steaming forkful, a memory surfaced, clear and sharp: lying starved, hollow, and dangerously near death in a darkened apartment in Kent seven autumns ago, and then sitting weak and frail during the slow months of recovery afterward, dreaming of the day he would be strong, whole, and eating a steaming plate of real Québécois poutine surrounded by everyone he loved. This wasn't just a taste of Québec; it was the taste of survival and absolute victory. It was the final, delicious, hard-won refutation of everything Vera had tried to take from him. He looked at Chloé, who was watching him with knowing tears in her eyes. He looked at Megan, who just gave him a huge, proud grin. A look of pure, unadulterated joy spread across his face. He was home.
+
+* * *
+
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+
+As he took his first rich, steaming forkful, a memory surfaced, clear and sharp: fifteen years old at a picnic table in Stanstead, tasting Québec for the very first time and wondering what kind of adult life a non-speaking kid in a manual chair would ever get to build. This wasn't just comfort food; it was the taste of everything they had protected and built together from day one. He looked at Chloé, who was watching him with happy tears in her eyes. He looked at Megan, who just gave him a huge, proud grin. A look of pure, unadulterated joy spread across his face. He was home.
+
 
 ***
 
