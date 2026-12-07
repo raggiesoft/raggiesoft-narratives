@@ -17,18 +17,19 @@
   - **Faculty & Staff Constants (`1992–2003+`):** Principal **Bernard Morgan** (`1992–June 2003`), Cafeteria Supervisor **Mrs. DeMarco** (*Polyglot Guardian of the Commons*), Librarian **Mrs. Periwinkle**, Director of Bands **Mr. Steven Panoff** & Assistant Director **Mr. David Terray**, SRO **Officer Whitehead**, History teacher **Mr. Harrison**, Nurse **Callahan** / Nurse **Vance**, Bus `417` driver **Mr. Henderson** & bus aide **Miss Gloria**.
   - **Chronological Student Cohorts Across Novels:**
     1. **`Class of 1996` (`1992–1996`, Inaugural Four-Year Class):** **Cassandra Vance** (`/books/quantum-directive-3-casey` — rising senior in July 1995).
-    2. **`Class of 1999` (`1995–1999`):** **Matt Miller** & **Courtney Evans** (`/books/crimson-node`, with one-on-one aide **Arthur Vance** and older sister **Sarah Miller**).
-    3. **`Late 1990s – Early 2000s Cohorts`:** **Melissa Raybourn** (`/books/rachel`), **Nate & Sarah** (`/books/nate`), and **Jack & Sarah Bennett** (`/books/jack-sarah`).
-    4. **`Class of 2002` (`1998–2002`):** **Samantha "Sam" Mercer** (`/books/samantha` & `/books/rachel` — Senior Front Ensemble Pit Captain in `2001–2002`).
-    5. **`Class of 2003` (`1999–June 14, 2003`, Bernard Morgan's Final Graduating Class):**
+    2. **`Class of 1998` (`1994–1998`):** **Abigail "Abbey" & Sarah Callahan** (`/books/samantha` — grew up on Rueger Street in the Northwood zone and received their diplomas from Bernard Morgan in June 1998, one month before the July 1998 extraction).
+    3. **`Class of 1999` (`1995–1999`):** **Matt Miller** & **Courtney Evans** (`/books/crimson-node`, with one-on-one aide **Arthur Vance** and older sister **Sarah Miller**).
+    4. **`Late 1990s – Early 2000s Cohorts`:** **Melissa Raybourn** (`/books/rachel`), **Nate & Sarah** (`/books/nate`), and **Jack & Sarah Bennett** (`/books/jack-sarah`).
+    5. **`Class of 2002` (`1998–2002`):** **Samantha "Sam" Mercer** (`/books/samantha` & `/books/rachel` — Senior Front Ensemble Pit Captain in `2001–2002`).
+    6. **`Class of 2003` (`1999–June 14, 2003`, Bernard Morgan's Final Graduating Class):**
        - **Alex Miller**, **Chloé Mason**, **Megan**, & **Josh Riley** (*"King of Trash Duty"*) (`/books/alex-chloe`)
        - **Luna & Leo Porter** (`/books/luna-leo`)
        - **Katie & Nathaniel Prairie** (`/books/katie`) & **Heather Collins** (`/books/heather`)
        - **Patrick ("Pat") & Nichole ("Nikki") Bennett** (`/books/nichole`)
        - **Freddie & Paige Avery** (`/books/paige`)
        - **Michael Ragsdale** & **Ashley Raybourn** (`/books/rachel`)
-    6. **`Class of 2004` (`2000–2004`):** **Tobias "Toby" Mercer** (`/books/samantha` — Freshman through Junior years under Principal Bernard Morgan before Bernard's June 2003 retirement).
-    7. **`Class of 2005` (`2001–2005`):** **Rachel Ragsdale** (`/books/rachel` — Freshman & Sophomore years under Principal Bernard Morgan; on the Virginia mainline arc, graduates Class of 2005).
+    7. **`Class of 2004` (`2000–2004`):** **Tobias "Toby" Mercer** (`/books/samantha` — Freshman through Junior years under Principal Bernard Morgan before Bernard's June 2003 retirement).
+    8. **`Class of 2005` (`2001–2005`):** **Rachel Ragsdale** (`/books/rachel` — Freshman & Sophomore years under Principal Bernard Morgan; on the Virginia mainline arc, graduates Class of 2005).
 
 **I. The Protagonists: The Bennett Twins (Class of '03)**
 
