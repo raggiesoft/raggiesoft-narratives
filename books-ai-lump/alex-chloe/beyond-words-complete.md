@@ -4713,7 +4713,7 @@ Alex's five-year-old Quantum Communicator XT—grateful though he was for the fr
 
 <aac>Pinnacle doesn't stand a chance,</aac> Alex voiced warmly, raising his blue ceramic mug against Chloé's green mug and Megan's yellow one in unified salute.
 
-For three solid hours around the sunlit dining table, the seven of them worked like a seasoned engineering firm—James translating cryptic durable-medical-equipment billing codes, Emily noting shoulder-strain prevention benchmarks from Alex's childhood physical therapists, Thomas organizing duplicate exhibit tabs, Sophie refilling everyone's iced tea, Chloé documenting classroom power-outlet bottlenecks sentence by sentence, and Megan shaping every paragraph into clinical, undeniable regulatory prose. When James sealed the thick certified-mail packet at five o'clock, nobody in the room looked tired; they looked unstoppable.
+For three solid hours around the sunlit dining table, the seven of them worked like a seasoned engineering firm—James translating cryptic durable-medical-equipment billing codes, Emily noting shoulder-strain and spastic hip-contracture prevention benchmarks from Alex's physical therapists, Thomas organizing duplicate exhibit tabs, Sophie refilling everyone's iced tea, Chloé documenting classroom power-outlet bottlenecks sentence by sentence, and Megan shaping every paragraph—from pressure-injury offloading and bone-density preservation via passive harnessed standing to USB 2.0 educational access—into clinical, undeniable regulatory prose. When James sealed the thick certified-mail packet at five o'clock, nobody in the room looked tired; they looked unstoppable.
 
 ***
 
@@ -4935,15 +4935,15 @@ First, though, came the victory they had spent nearly twelve months prying out o
 
 Inside their sunlit living room—where James, Emily, Thomas, and Sophie rose from the sofa beside the kitchen counter holding their signature blue, green, and yellow ceramic mugs—mobility specialist Dave stepped back from a sleek matte-black Quantum Glide motorized wheelchair paired with a brand-new Quantum Communicator Pro V running Quantum OS XN Professional and multilingual English and Québécois French voices.
 
-When Pinnacle had rejected their first durable-medical-equipment submission the previous summer as "not medically necessary," Megan had marshaled every clinical citation in her technical-writing arsenal alongside Chloé's relentless campus logs and James's policy records until Pinnacle reversed every single denial line.
+When Pinnacle had rejected their first durable-medical-equipment submission the previous summer as "not medically necessary," Megan had marshaled every clinical citation in her technical-writing arsenal—documenting how passive supported standing with anterior knee bolsters and thoracic harnessing prevents hip-flexor contractures, preserves bone density, offloads sitting-bone pressure, and opens respiratory capacity—alongside Chloé's relentless campus logs and James's policy records until Pinnacle reversed every single denial line.
 
-"Right-side toggle, Mr. Miller," Dave smiled, gathering his tool bag to step discreetly into the outer hallway. "Whenever you're ready to stand."
+"Footplate instep straps snug, swing-away anterior knee bolsters locked green, pelvic belt and four-point chest harness dialed right into the eighty-degree recline," Dave smiled, double-checking the padded steel crossbar below Alex's kneecaps so the frame—not Alex's legs—would carry every pound of his weight before gathering his tool bag to step discreetly into the outer hallway. "Right-side toggle, Mr. Miller. Whenever you're ready to stand."
 
-Heart pounding steady and bright against his ribs, Alex looked from Megan's shining eyes to Chloé's clasped hands—and eased the toggle forward.
+Heart pounding steady and bright against the padded chest strap, Alex looked from Megan's shining eyes to Chloé's clasped hands—and eased the toggle forward.
 
-Quiet, powerful electric actuators hummed beneath the frame. Smoothly, fluidly, the Quantum Glide lifted Alex upward until he stood at his full, unbent height in the center of their living room—looking straight across, eye to eye for the very first time in his life, into Chloé's tear-wet hazel gaze.
+Quiet, anti-shear electric actuators hummed beneath the frame. Smoothly, fluidly, the seat pan and backrest unfolded into one continuous eighty-degree cushioned column, cradling his hips, knees, and torso securely as it lifted Alex upward in the center of their living room—looking straight across, eye to eye for the very first time in his life, into Chloé's tear-wet hazel gaze.
 
-"Oh, Alex," Chloé breathed, stepping forward to loop both arms tenderly around his neck as Alex wrapped his arms securely around her waist in a balanced, two-feet-on-the-ground embrace. Pulling back just far enough to reach his blazing-fast new screen, Alex typed five quiet words.
+"Oh, Alex," Chloé breathed, stepping carefully beside his lowered footplate to loop both arms tenderly around his neck above the chest strap as Alex wrapped both free arms securely around her waist in the very first standing embrace of his entire life. Pulling back just far enough to reach his blazing-fast new screen, Alex typed five quiet words.
 
 <aac>Chloé... I can see your eyes,</aac> his natural new voice spoke softly.
 
@@ -5211,21 +5211,21 @@ Better still, parked two spaces down from their gleaming Wayfarer sat the tall w
 
 Upstairs in their living room—where blue, green, and yellow ceramic mugs lined the kitchen drying rack—James, Emily, Thomas, and Sophie rose eagerly from the sofa as mobility technician Dave finished peeling the protective plastic off two towering deliveries: a matte-black Quantum Glide motorized wheelchair and a crisp new Quantum Communicator Pro V running Quantum OS XN Professional with full English, Québécois French, and Metropolitan French voices pre-installed.
 
-When Pinnacle Health Assurance had rubber-stamped its predictable initial denial the previous summer—claiming a motorized standing function was "not medically necessary" and Alex's aging five-year-old Communicator XT remained "functional"—they had miscalculated badly. They hadn't realized Alex lived with a professional technical writer and a fearless bilingual researcher. Over steaming pots of coffee at their kitchen table, Megan had translated Chloé's fierce documentation and Alex's clinical physical-therapy evaluations into forty-two pages of airtight regulatory citations until Pinnacle Health Assurance capitulated in full.
+When Pinnacle Health Assurance had rubber-stamped its predictable initial denial the previous summer—claiming a motorized standing function was "not medically necessary" and Alex's aging five-year-old Communicator XT remained "functional"—they had miscalculated badly. They hadn't realized Alex lived with a professional technical writer and a fearless bilingual researcher. Over steaming pots of coffee at their kitchen table, Megan had translated Chloé's fierce documentation and Alex's physical-therapy evaluations—proving how passive supported standing with molded knee bolsters and thoracic harnessing prevents spastic hip and hamstring contractures, offloads sitting pressure, preserves bone density, and decompresses breathing—into forty-two pages of airtight regulatory citations until Pinnacle Health Assurance capitulated in full.
 
-Now Dave sat back on his heels after an hour of seating calibration and grinned up at Alex. "Alright, Mr. Miller. Everything's dialed in. Ready to test the main event? Just ease that right-hand toggle forward."
+Now Dave finished cinching the padded instep straps over Alex's sneakers, swung the rigid steel anterior knee-block bar across his shins until it clicked locked below his kneecaps, verified the snug tension on his wide pelvic belt and four-point padded chest harness so the chair's eighty-degree column would carry his full weight without asking his legs to strain, and grinned up at Alex. "Alright, Mr. Miller. Everything's locked green and dialed in. Ready to test the main event? Just ease that right-hand toggle forward."
 
-Alex's pulse drummed hard against his ribs. Looking from Chloé's clasped hands to Megan's shining eyes, he steadied his breath and nudged the toggle.
+Alex's pulse drummed hard against the padded chest strap. Looking from Chloé's clasped hands to Megan's shining eyes, he steadied his breath and nudged the toggle.
 
-Soft, confident electric actuators hummed beneath him. Smoothly, almost weightlessly, the Quantum Glide's frame articulated upward, lifting Alex out of a lifetime of looking up at countertops and doorways until he stood upright at his full height in the middle of their sunlit living room.
+Soft, anti-shear electric actuators hummed beneath him. Smoothly, cradling his hips, shins, and back firmly against the eighty-degree cushioned column, the Quantum Glide's frame articulated upward, lifting Alex out of a lifetime of looking up at countertops and doorways until he stood securely supported in the middle of their sunlit living room.
 
 Dave discreetly gathered his clipboard and slipped out into the corridor, pulling the door partway shut behind him.
 
 Alex barely heard the latch click. Slowly, he turned his head—and looked straight across—not up—into Chloé's tear-bright hazel eyes.
 
-"Oh, Alex," Chloé whispered, stepping across the rug to wrap both arms around his neck.
+"Oh, Alex," Chloé whispered, stepping carefully up beside his lowered footplate to wrap both arms around his neck above the chest harness.
 
-Alex's arms came around her waist, solid and balanced, holding his wife in a true two-feet-on-the-ground embrace where their hearts beat at the exact same level. When they eased back half a step, fingers still intertwined, Alex tapped the fast, luminous display of his new Quantum Communicator Pro V.
+With the reclined column and straps carrying every ounce of his frame, Alex brought both free arms around her waist, holding his wife in the very first standing embrace of his entire life—where their hearts beat at the exact same level. When they eased back half a step, fingers still intertwined, Alex tapped the fast, luminous display of his new Quantum Communicator Pro V.
 
 <aac>Chloé... I can see your eyes,</aac> the rich, natural voice spoke softly.
 
@@ -6350,7 +6350,7 @@ True to her September promise in the library carrel, Sarah Jenkins arrived at si
 
 <aac>Always an extra chair at the table whenever psych labs run late, Sarah,</aac> Alex typed gratefully, and meant every syllable.
 
-Through the warm Tidewater summer of 2004 and into the crisp golden months that followed, that unshakeable circle carried them straight through every bureaucratic trench Pinnacle Health Assurance tried to dig. When Pinnacle issued its predictable ninety-day initial denial in September—claiming a motorized standing wheelchair feature wasn't medically necessary—nobody in the apartment flinched. Around their dining table, James decoded the insurer's internal policy numbers, Emily documented the daily physical toll on Alex's shoulders, Chloé logged every mid-lecture battery failure of his aging Communicator XT, and Megan weaponized her professional technical-writing training to turn Alex's physical-therapy evaluations into an unassailable second-level clinical appeal for both a matte-black Quantum Glide standing powerchair and a brand-new Quantum Communicator Pro V running Quantum OS XN.
+Through the warm Tidewater summer of 2004 and into the crisp golden months that followed, that unshakeable circle carried them straight through every bureaucratic trench Pinnacle Health Assurance tried to dig. When Pinnacle issued its predictable ninety-day initial denial in September—claiming a motorized standing wheelchair feature was mere convenience rather than medical necessity—nobody in the apartment flinched. Around their dining table, James decoded the insurer's internal policy numbers, Emily documented the daily physical toll on Alex's shoulders, Chloé logged every mid-lecture battery failure of his aging Communicator XT, and Megan weaponized her professional technical-writing training to turn Alex's physical-therapy evaluations—proving how passive supported standing with anterior knee bolsters, pelvic belting, and thoracic harnessing prevents spastic contractures, offloads sitting-bone pressure, preserves bone density, and opens respiratory capacity—into an unassailable second-level clinical appeal for both a matte-black Quantum Glide standing powerchair and a brand-new Quantum Communicator Pro V running Quantum OS XN.
 
 And on a bright Saturday morning that October—while their appeal marched steadily toward victory—Mark at Accessible Mobility Solutions in Chesapeake handed Chloé the remote keyfob to their gleaming metallic-silver Holt Wayfarer minivan.
 
@@ -6637,7 +6637,7 @@ Chloé exhaled smoothly, resting her left hand—where her slender gold courthou
 
 <aac>Good,</aac> Alex typed briskly, already pivoting toward the thick second folder in his father's briefcase with the eager focus of an engineer tackling a real problem. <aac>Now let's talk about the real boss battle. Pinnacle Health Assurance.</aac>
 
-Megan cracked her knuckles and flipped open her work laptop beside her glass of iced tea. "Oh, I was born ready for this one, cuz," she grinned. "Uncle James got the physical therapist's standing-frame evaluation, the speech-language pathologist's report on how your five-year-old USB 1.1 port and dying Communicator XT battery impede equal classroom access, and the vendor quotes for the Quantum Glide powerchair and Quantum Communicator Pro V. They'll probably rubber-stamp a ninety-day denial on round one just to test our stamina—and the day they do, Chloé and I are burying their review board under clinical regulatory prose until they wave the white flag."
+Megan cracked her knuckles and flipped open her work laptop beside her glass of iced tea. "Oh, I was born ready for this one, cuz," she grinned. "Uncle James got the physical therapist's standing-frame evaluation—documenting passive harnessed weight offloading, hip and hamstring contracture prevention, bone density, and respiratory decompression—plus the speech-language pathologist's report on how your five-year-old USB 1.1 port and dying Communicator XT battery impede equal classroom access, and the vendor quotes for the Quantum Glide powerchair and Quantum Communicator Pro V. They'll probably rubber-stamp a ninety-day denial on round one just to test our stamina—and the day they do, Chloé and I are burying their review board under clinical regulatory prose until they wave the white flag."
 
 For the next three hours, the five of them turned their brand-new kitchen table into a joyful, laser-focused command center, building the durable-medical-equipment dossier that would soon put Alex eye-to-eye with everyone he loved.
 
@@ -8526,15 +8526,15 @@ Just as Alex's aging five-year-old Quantum Communicator XT began losing battery 
 
 Megan didn't even blink. Sitting at her corner of their U-shaped three-desk office with Washington State's consumer insurance statutes open beside her Redmond style manual, she teamed up with Alex's Seattle rehabilitation physician and Chloé's meticulous daily logs to file an expedited external independent review under Washington's strict patient-protection code. Faced with mandatory statutory timelines, bone-density and circulation documentation from Seattle specialists, and forty pages of surgical regulatory citations, Pinnacle Health Assurance folded five months faster than East Coast averages.
 
-On a bright Saturday morning in April 2005—with James, Emily, Thomas, and Sophie beaming live on a wide-screen video link propped on the Cedar Park pass-through counter—local mobility technician Dave finished bolting a brand-new Quantum Communicator Pro V running Quantum OS XN Professional onto the swing-away mount of a sleek matte-black Quantum Glide standing powerchair.
+On a bright Saturday morning in April 2005—with James, Emily, Thomas, and Sophie beaming live on a wide-screen video link propped on the Cedar Park pass-through counter—local mobility technician Dave finished bolting a brand-new Quantum Communicator Pro V running Quantum OS XN Professional onto the swing-away mount of a sleek matte-black Quantum Glide standing powerchair. Kneeling by the footplate, Dave strapped Alex's sneakers into the contoured heel cups, swung the heavy steel anterior knee-block bar across his shins until the molded foam bolsters clicked locked below his kneecaps, and checked the snug fit of his wide pelvic belt and four-point padded chest harness so the chair's eighty-degree reclined column would carry every pound of his weight without asking his legs to hold him up.
 
-"Right-side toggle, Mr. Miller," Dave said warmly, stepping back toward the hallway to give the three of them the room. "Take her up."
+"All supports locked green—right-side toggle, Mr. Miller," Dave said warmly, stepping back toward the hallway to give the three of them the room. "Take her up."
 
-Heart thumping hard in his throat, twenty-year-old Alex looked from Chloé's clasped hands to Megan's fierce, proud smile—and pushed the toggle forward.
+Heart thumping hard against the padded chest strap, twenty-year-old Alex looked from Chloé's clasped hands to Megan's fierce, proud smile—and pushed the toggle forward.
 
-Whisper-quiet electric actuators engaged beneath him. Smoothly, steadily, the Quantum Glide rose upward until Alex stood at his full height on the Cedar Park living room rug, evergreen treetops level with his gaze outside the window—and Chloé's wet, radiant hazel eyes directly level with his own.
+Whisper-quiet anti-shear actuators engaged beneath him. Smoothly, cradling his pelvis, shins, and back firmly into the eighty-degree cushioned column, the Quantum Glide rose upward until Alex stood securely supported on the Cedar Park living room rug, evergreen treetops level with his gaze outside the window—and Chloé's wet, radiant hazel eyes directly level with his own.
 
-Chloé stepped forward without a sound and wrapped her arms around his neck; Alex's arms closed strong and steady around her waist, holding his wife in their first balanced, eye-to-eye standing embrace. When they eased back half a step, Alex tapped his lightning-fast new screen.
+Chloé stepped carefully beside his footplate without a sound and wrapped her arms around his neck above the harness; with both arms completely free, Alex closed his embrace warmly around her waist, holding his wife in the very first eye-to-eye standing hug of his entire life. When they eased back half a step, Alex tapped his lightning-fast new screen.
 
 <aac>Chloé... I can see your eyes,</aac> his natural new voice murmured into the quiet room.
 
@@ -11093,11 +11093,13 @@ Chloé transcribed his words, her handwriting sharp and angry. "Good," she mutte
 
 It was here that Megan, sitting opposite her with her own laptop open, stepped in, her professional technical writer skills coming to the forefront. "That's perfect," she said, her tone calm and strategic. "Let me just rephrase it for them." She typed for a moment. "'The device's reliance on obsolete USB 1.1 technology creates a significant educational barrier, impeding the patient's ability to participate in the curriculum at the same pace as his non-disabled peers.' We have to speak their language."
 
-James, sitting at the head of the table, acted as the veteran commander of this war. "Megan's right," he advised. "They respond to specific, quantifiable impacts on his 'educational access.' We need to be passionate, but we also need to be clinical."
+James, sitting at the head of the table, acted as the veteran commander of this war. "Megan's right," he advised. "And look closely at why Pinnacle denied the standing actuators—they tried to classify standing as 'non-covered convenience' for reaching high shelves. Dr. Patel and his physical therapist gave us the exact clinical rebuttal right here in Attachment B. Because Alex's Cerebral Palsy means his leg muscles can't hold up his weight on their own, an anti-shear standing power chair with rigid anterior knee bolsters, a pelvic belt, and a thoracic chest harness is the only way his body gets supported passive alignment."
 
-They worked for hours, a seamless, five-person team. James deciphered the insurance codes. Emily provided the gentle reminders about the human cost. Chloé was the passionate engine, providing the raw, emotional truth of their struggle. Megan was the translator, shaping that truth into the cold, irrefutable, bureaucratic language of the appeal. And Alex was the subject matter expert, providing the raw data of his own life.
+Megan's eyes lit up as she pulled the physical therapist's chart beside her keyboard. "There's our hammer," she said, already typing rapidly. "We frame every single line around internal medical necessity—offloading sitting-bone pressure to prevent tissue breakdown, stretching tight hip-flexor and hamstring spasticity before permanent contractures set in, preserving lower-limb bone density, and opening his diaphragm and digestion. Let them try calling bone density and contracture prevention a 'convenience.'"
 
-He detailed the chronic pain in his shoulders from propelling his manual chair. He described the specific shelves in their own kitchen he couldn't reach. He provided a detailed list of the software his aging communicator could no longer run, directly impacting his computer science coursework.
+They worked for hours, a seamless, five-person team. James deciphered the insurance codes. Emily provided the gentle reminders about the human cost. Chloé was the passionate engine, providing the raw, emotional truth of their struggle. Megan was the translator, shaping that truth and the physical therapist's biomechanical findings into the cold, irrefutable, regulatory language of the appeal. And Alex was the subject matter expert, providing the raw data of his own life.
+
+He detailed the chronic pain in his shoulders from propelling his manual chair across campus. He logged the tight evening muscle spasms in his hips and hamstrings after twelve straight hours folded at ninety degrees, and provided a detailed list of the software his aging communicator could no longer run, directly impacting his computer science coursework.
 
 Each word he typed was a piece of ammunition. Each sentence Chloé furiously scribbled was shaped by Megan into a sharp, undeniable legal point. They were a perfect, formidable team.
 
@@ -11277,23 +11279,23 @@ A large van from their accessibility vendor was parked outside. In their small l
 
 While Dave worked on the chair, he unboxed the second package: Alex’s new AAC device. "This one's a beast," Dave said, clearly impressed. "Natively running Quantum OS XN Professional, and we had the vendor pre-install the French-Canadian MUI pack you ordered. It's also got the latest Vocal-Path Suite Pro on it," he added, "fully loaded with the newest American English, Québécois French, and Metropolitan French voices. She's ready to fly."
 
-After mounting the new device and transferring Alex's core files, Dave spent another hour with Alex, Chloé, and Megan, meticulously fine-tuning the joystick controls and seating positions while the parents watched with rapt attention. Finally, he sat back on his heels.
+After mounting the new device on its swing-away left arm and transferring Alex's core files, Dave spent another hour with Alex, Chloé, and Megan, meticulously fine-tuning the joystick controls, anti-shear pivot points, and custom supports while the parents watched with rapt attention. Because Alex's Cerebral Palsy meant his feet and legs could not hold up his body weight unassisted, the chair was engineered to lock and cradle every joint from the outside. Kneeling in front of the footrests, Dave guided Alex's sneakers into the contoured heel cups and cinched the wide padded instep straps snug so muscle tone could never slip a foot off the plate. Next, he swung the heavy matte-black tubular-steel anterior knee-block bar across Alex's shins until it clicked solidly into its side latch, positioning two thick, U-shaped molded foam bolsters right below Alex's kneecaps, then double-checked the tension on the wide padded pelvic belt across his hips and the four-point padded chest harness across his sternum.
 
-"Alright, Alex," Dave said, a grin on his face. "She's all yours." He paused, his eyes twinkling. "Now... for the main event. Ready to try standing?"
+"See how that works?" Dave explained warmly, giving the steel knee bar a reassuring pat as he sat back on his heels. "Your legs don't have to push against gravity at all, Alex. Between the knee bolsters locking your shins from the front, the pelvic belt anchoring your hips back into the seat pad, and the chest harness cradling your upper trunk, the frame carries your weight for you. And we've got the top of the lift programmed to an eighty-degree gentle recline—never a dead-vertical ninety—so gravity leans you comfortably back into the cushions while leaving both of your arms completely free. While you're elevated, the drive computer automatically drops into low-speed indoor mode so you can turn or glide across the room rock-steady." He paused, his eyes twinkling. "Now... for the main event. Ready to try standing?"
 
-A tremor of fear and excitement went through Alex. He looked at Chloé, and then at Megan, his two anchors. He looked at his parents, and at Thomas and Sophie, their expressions full of love. He took a deep breath and gave Dave a firm nod.
+A tremor of fear and excitement went through Alex. He had spent twenty years in a world measured from four feet off the floor; he had never once stood up, and he had never once hugged another human being standing up in his entire life. He looked at Chloé, and then at Megan, his two anchors. He looked at his parents, and at Thomas and Sophie, their expressions full of love. He took a deep breath and gave Dave a firm nod.
 
-"Okay," Dave said, talking him through it. "It's the toggle on the right side of your joystick. Just a gentle push forward."
+"Okay," Dave said, talking him through it. "Swing-away knee bar is locked green, straps are snug. It's the toggle on the right side of your joystick. Just a gentle push forward."
 
-Alex reached out, his hand steady, and engaged the control. A series of soft, powerful whirs emanated from the chair's base. It was a smooth, fluid, and silent ascent, lifting him until he was standing at his full height, his head nearly touching the ceiling of their small apartment. He looked down at his own feet, then across the room, over the back of their sofa.
+Alex reached out, his hand steady, and engaged the control. A series of soft, powerful whirs emanated from the chair's base as the anti-shear actuators engaged in unison, sliding the backrest and knee bolsters smoothly with his natural joints so nothing pulled at his flannel shirt. As the seat pan unfolded upward behind his hips, Alex felt his calves instinctively tremble—expecting the sudden, terrifying buckle of legs that couldn't hold him—only to feel the molded foam knee bolsters, the wide pelvic belt, and the eighty-degree cushioned backboard catch and cradle every pound of his weight with effortless certainty. Smoothly, silently, the chair lifted him until he stood supported at his full height in the center of their living room. He looked down past the chest strap at his strapped sneakers, then across the room, clear over the back of their sofa.
 
 Then he looked at Chloé.
 
-She was standing a few feet away, her face wet with tears, her smile the most beautiful thing he had ever seen. For the first time, he wasn't looking up at her. They were looking directly at each other, eye to eye.
+She was standing a few feet away, her face wet with tears, her smile the most beautiful thing he had ever seen. For the first time in his twenty years on Earth, he wasn't looking up at her. They were looking directly at each other, eye to eye.
 
 The technician, sensing the profound intimacy of the moment, cleared his throat. "I'm just... going to go organize some of this paperwork out in the hall," he said quietly, and with a knowing look at the parents, discreetly slipped out of the room.
 
-Alex, his heart hammering in his chest, used the joystick to slowly, carefully, turn to face Chloé fully. She stepped forward, closing the distance, and wrapped her arms around his neck. Alex’s own arms, strong and sure, went around her waist, holding her close. It was a real, solid, two-feet-on-the-ground hug, a hug of perfect, balanced reciprocity.
+Alex, his heart hammering against the padded chest strap, nudged the joystick in its gentle low-speed standing mode to turn squarely toward Chloé. Stepping carefully up beside his lowered footplate, she closed the distance and wrapped both arms tenderly around his neck above the harness. Held completely secure by the reclined column and straps behind him, Alex lifted both of his free arms and wrapped them around her waist, pulling her close. Every hug of his life until this second had required someone he loved to bend down over his armrests; now, supported in his standing frame with her cheek pressed warm against his temple, he held his wife in the very first standing hug of his entire life—a hug of breathtaking, eye-to-eye reciprocity.
 
 After a long, perfect moment, they slowly pulled apart, their hands still linked. Chloé was laughing through her tears. Alex, his own eyes shining, reached for his new AAC device. The screen was bright, the new processor impossibly fast. He typed a short, simple sentence.
 
@@ -11315,23 +11317,23 @@ He stood there, strong and tall, a fortress of love on either side of him, holdi
 
 The morning after Delivery Day, Alex woke before the alarm, his mind buzzing with new possibilities. He looked around their small apartment, a space he had only ever been able to navigate, not truly interact with. He decided to do something he had never been able to do in his entire life: make a warm drink for his two favorite women.
 
-He quietly transferred into his new chair. As he drove into the kitchen, he saw Megan already sitting at the kitchen table, her laptop open, the soft glow of the screen illuminating her face. She looked up, a warm, conspiratorial smile on her face. "And where do you think you're going, Mister?" she whispered playfully. "Big plans this morning?"
+He quietly transferred from the mattress into his new chair while the steel knee-block gate was swung open, fastened his pelvic belt and padded instep straps, swung the molded knee bolsters across his shins until the latch clicked green, and buckled his four-point chest harness himself. As he drove into the kitchen, he saw Megan already sitting at the kitchen table, her laptop open, the soft glow of the screen illuminating her face. She looked up, eyeing the latched standing harness with a warm, conspiratorial smile. "And where do you think you're going, Mister?" she whispered playfully. "Big plans this morning?"
 
 He smiled back and typed on his Quantum Note. <aac>Making hot chocolate. A surprise. For Chloé.</aac>
 
 Megan's smile widened. "I'm in," she whispered back. "I'll be your silent partner in crime, just in case something goes wrong."
 
-He engaged the elevating seat function to get to a comfortable counter height. Then, with a deep, anticipatory breath, he engaged the standing function. For the first time, he opened the top cupboard himself. He took down three mugs—his blue one, Chloé's green one, and Megan's yellow one.
+With a deep, anticipatory breath, he engaged the standing toggle. Supported snugly back into the eighty-degree cushioned column with both hands free, he reached up and opened the top cupboard himself for the very first time, taking down three mugs—his blue one, Chloé's green one, and Megan's yellow one.
 
 *[On other Story Paths:]*
 
-He navigated to the refrigerator, opened it from a standing position, and took out the carton of milk. At the counter, Megan came to stand beside him. She knew the story of Vera's fabricated lactose intolerance, and she knew the simple act of Alex using milk was a quiet declaration of freedom. She also knew that his hands, due to his Cerebral Palsy, could be shaky.
+Gliding smoothly in the chair's low-speed standing mode to the refrigerator, he opened the door at eye level and took out the carton of milk. At the counter, Megan came to stand beside him. She knew the story of Vera's fabricated lactose intolerance, and she knew the simple act of Alex using milk was a quiet declaration of freedom. She also knew that his hands, due to his Cerebral Palsy, could be shaky.
 
 * * *
 
 *[If continuing from Story Path: Chloe Stays At Cchr Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
 
-He navigated to the refrigerator, opened it from a standing position, and took out the carton of milk. At the counter, Megan came to stand beside him, knowing how much he loved making morning cocoa for the people he cherished and knowing that his hands, due to his Cerebral Palsy, could be shaky.
+Gliding smoothly in the chair's low-speed standing mode to the refrigerator, he opened the door at eye level and took out the carton of milk. At the counter, Megan came to stand beside him, knowing how much he loved making morning cocoa for the people he cherished and knowing that his hands, due to his Cerebral Palsy, could be shaky.
 
 
 "You're the head chef," she said softly, "I'm just the steady hands."
@@ -14115,11 +14117,11 @@ Meanwhile, "Team Groom" was on a different, but no less important, mission. Alex
 
 The tailor, a distinguished older gentleman with a measuring tape draped around his neck, treated the consultation with the seriousness of an engineering project.
 
-"The key," the tailor explained, "is the drape. The jacket must be cut in a way that doesn't bunch at the waist when you are seated, but hangs perfectly when you are standing. The trousers need a clean, unbroken line in both positions."
+"The key," the tailor explained, tapping his chalk thoughtfully against the matte-black four-point chest harness and wide pelvic positioning belt that held Alex's weight into the chair's standing column, "is engineering the drape around your hardware rather than fighting it. Because the chair supports your frame at an eighty-degree recline with anti-shear travel, we cut discreet, satin-bound side pass-throughs under the jacket vents for your pelvic belt, shape the canvas chest piece and lapels cleanly alongside your sternum harness so nothing pulls or bunches whether you are seated or elevated, and give the trouser knees structured room over your swing-away knee bolsters."
 
-Alex, with his own deep appreciation for design and function, was an active participant in the process. He chose a beautiful, deep charcoal grey fabric. They discussed the cut, the lining, and every minute detail.
+Alex, with his own deep appreciation for design and function, was an active participant in the process. He chose a beautiful, deep charcoal grey wool. They tested the cut, the lining, and the exact clearance of every strap as Alex toggled smoothly between seated mode and his supported eighty-degree standing posture.
 
-The "moment" came when the tailor had him in a mock-up of the suit, pinning the fabric to his exact measurements while he was in his standing chair. Alex looked in the three-way mirror. He saw not just a man in a wheelchair, but a groom. A tall, confident, and incredibly handsome groom. He saw the man that Chloé saw.
+The "moment" came when the tailor pinned the charcoal mock-up cleanly around the matte-black chest harness while Alex rested securely in his unfolded standing column before the three-way oak mirror. Alex looked at his reflection. Every strap and bolster supporting his Cerebral Palsy looked intentional, dignified, and cohesive—not an afterthought hidden under bunched cloth, and not a pretend posture his legs couldn't hold, but a true groom standing supported, confident, and sharp. He saw the man that Chloé saw.
 
 James and Thomas stood back, watching their son, their faces a mixture of profound pride and a deep, quiet joy. Megan just beamed, giving him a huge, unqualified thumbs-up.
 
@@ -14520,7 +14522,9 @@ In the quiet of the Leclerc house, the three of them found their familiar rhythm
 
 **Date:** 2010-10-08 at 09:00 America/Toronto
 
-![Inside the warm string-lit stone-and-timber ballroom of Le Manoir Massawippi overlooking twilight Lake Memphremagog, Alex Miller in his bespoke charcoal tuxedo is supported securely in the gently reclined standing column of his matte-black power wheelchair—cradled by a padded chest H-harness, wide pelvic belt, rigid steel-mounted anterior knee bolsters, and strapped footplates—dancing eye-to-eye with Chloé in her ivory lace wedding gown while Best Woman Megan applauds in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg)
+![On the sunlit flagstone lakeside terrace of Le Manoir Massawippi in October 2010 overlooking autumn foliage across Lake Massawippi, twenty-five-year-old groom Alex Miller rises eye-to-eye with bride Chloé Mason beneath a white floral arch—securely supported by the reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair with his Echo Bridge Axon display mounted at his left—while Best Woman Megan Carter beams behind him in emerald green and astonished wedding guests press hands to their hearts seeing him stand for the first time.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_vows_ceremony.jpg)
+
+![Inside the warm string-lit stone-and-timber ballroom of Le Manoir Massawippi overlooking twilight Lake Massawippi, Alex Miller in his bespoke charcoal tuxedo is supported securely in the gently reclined standing column of his matte-black power wheelchair—cradled by a padded chest H-harness, wide pelvic belt, rigid steel-mounted anterior knee bolsters, and strapped footplates—dancing eye-to-eye with Chloé in her ivory lace wedding gown while Best Woman Megan applauds in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg)
 
 #### Les Préparatifs
 
@@ -14548,13 +14552,17 @@ He understood the tradition. He knew he wasn't supposed to see Chloé in her dre
 
 He wasn't alone. Megan Carter, in her role as both Best Woman and lifelong guardian, had not left his side for a single moment. She sat in the armchair beside him, a quiet, unwavering, and completely non-demanding presence. She didn't try to distract him or tell him not to be anxious. She just *was*. Her presence was a silent, powerful promise: *I know this is hard. I've got you.*
 
-When it was time for Alex to get dressed, the team of James Miller and Megan Carter went to work. James, with a father's practiced and loving care, helped his son with the more physically demanding parts of the process. Megan, in her role as his first and truest friend, was in charge of the details. She was the one who straightened his tie, who made sure the cuffs of his custom-tailored suit jacket lay perfectly over his wrists, and who brushed a stray piece of lint from his shoulder.
+When it was time for Alex to get dressed, the team of James Miller and Megan Carter went to work. James, with a father's practiced and loving care, helped his son into the bespoke charcoal tuxedo, sliding the wide matte-black pelvic positioning belt cleanly through the Seattle tailor's satin-bound side pass-throughs, latching the swing-away steel anterior knee-block bar smoothly over the structured trouser knees, and fastening the padded black instep straps over his polished dress shoes. Megan, in her role as his first and truest friend, took charge of the finishing details—buckling his four-point matte-black chest harness neatly across the tailored jacket canvas so it sat crisp and dignified beneath his lapels, straightening his black bow tie, and brushing a stray speck of lint from his shoulder.
 
-He looked in the mirror. He was a groom. A tall, confident, and incredibly handsome groom. But he was also a man who was deeply missing his other half.
+He looked in the mirror. Every support strap and bolster belonged right where it was. He was a groom—confident, supported, and sharp—and he was also a man who was deeply missing his other half.
 
-He looked at Megan, a quiet, desperate plea in his eyes. She understood instantly. She knelt beside his chair and pulled him into a firm, grounding hug, the kind she had been giving him his entire life.
+He looked at Megan, a quiet plea in his eyes, before tapping a short request on his screen.
 
-"It's okay to be scared, cuz," she whispered, her voice a steady anchor in his quiet storm. "But she's just down the hall. And in less than an hour, you're going to see her. And it's going to be perfect. I promise."
+<aac>Meg. Flip the drive levers into freewheel for the aisle. I don't want to drive myself down there alone. Will you push me in?</aac>
+
+Megan's breath caught. For a full second she couldn't even speak; then her eyes flooded with fierce, shining pride as she knelt beside his chair and pulled him into a firm, grounding hug, the kind she had been giving him since they were kids.
+
+"Nothing in this world could stop me, cuz," she whispered, her voice a steady anchor in his quiet storm. "She's right down on the terrace. And in twenty minutes, you're going to see her. It's going to be perfect. I promise."
 
 He held on for a long moment, drawing on her strength. He was terrified. But he was also ready.
 
@@ -14562,33 +14570,49 @@ He held on for a long moment, drawing on her strength. He was terrified. But he 
 
 #### La Cérémonie
 
-The late afternoon sun cast a golden, shimmering light across Lake Massawippi. On the flagstone terrace of Le Manoir Massawippi, guests were seated, a happy, bilingual murmur filling the air. At the front, under a simple, elegant floral arch, a secular celebrant stood smiling, ready to begin.
+The late afternoon sun cast a golden, shimmering light across Lake Massawippi, turning the autumn maples and birches along the opposite shore into a tapestry of crimson and amber. On the wide flagstone terrace of Le Manoir Massawippi, rows of white ceremony chairs were filled to capacity, a happy, bilingual murmur drifting on the crisp October air. At the front, beneath an elegant white floral arch, James Miller waited proudly beside a smiling secular celebrant.
 
-The music began. Megan Carter, the proud Best Woman, walked down the aisle first, her expression a perfect blend of joy and sisterly pride. Then came Chloé, on the arm of her father, Thomas. She was radiant, her simple, elegant dress catching the light, her eyes fixed on one person and one person only.
+Then the processional strings began, and every head along the flagstone aisle turned toward the terrace doors.
 
-At the front of the aisle, Alex waited, standing tall and proud in his "Quantum Glide" power chair, with his father, James, by his side. When Chloé reached him, Thomas kissed her cheek and placed her hand in Alex's. James gave his son's shoulder a final, proud squeeze.
+Alex did not touch his joystick. Walking steadily behind his matte-black Quantum Glide in her emerald-green gown, Best Woman Megan Carter stepped onto the sunlit flagstones with both hands resting gently and surely on his rear push handles, guiding him down the aisle herself.
+
+Every single member of the inner family knew that Alex's motorized power chair needed zero assistance to roll across level stone. That Megan was pushing her cousin down the aisle to his wedding altar was pure, unmistakable symbolism—a silent, living tribute to the eight-year-old girl who had planted herself between him and playground bullies under a Virginia Beach oak tree, the teenager who had steered his manual chair through crowded mall corridors, and the lifelong Best Woman who had walked beside him every mile it took to reach this terrace. Across the front rows, Aunt Karen and Emily Miller were already dabbing at their eyes before the two cousins were halfway to the arch.
+
+Reaching the right side of the floral arch beside James, Megan paused for two practiced, unhurried seconds—bending smoothly to click the dual drive-motor levers out of ceremonial freewheel back into locked powered stability so the standing actuators would arm safely, giving the latch on his padded steel anterior knee bolsters one reassuring check—before kissing the crown of Alex's hair and stepping proudly into her Best Woman spot just behind his shoulder.
+
+A heartbeat later, the music swelled, and Chloé stepped onto the head of the aisle on the arm of her father, Thomas. She was radiant, her ivory lace A-line gown catching the golden lakeside light, her hazel eyes locked on one person and one person only. When she reached the arch, Thomas kissed her cheek and placed her hand warmly into Alex's waiting fingers while James gave his son's shoulder a proud squeeze and took his seat beside Emily in the front row.
 
 The celebrant began, her voice warm and welcoming, starting, as was right and proper, in French. "*Bonjour à tous, et bienvenue,*" she said, her words primarily for the Leclerc family. "*Nous sommes réunis aujourd'hui dans ce lieu magnifique pour célébrer l'amour extraordinaire entre Chloé et Alex.*"
 
-She then turned, a warm, inclusive smile directed towards the American side of the aisle. "And for our cherished guests who have traveled so far to be with us, allow me to share that welcome with you as well. We are gathered here today in this beautiful place to celebrate the extraordinary love between Chloé and Alex." She continued, "We are not here to witness the legal beginning of a marriage, for that beautiful, practical promise was made years ago in a quiet courthouse. We are here today for something far more joyous. We are here to witness a public affirmation of a love story... and to hear the new vows Alex and Chloé have written for the beginning of the rest of their lives."
+She then turned, a warm, inclusive smile directed toward the American side of the aisle. "And for our cherished guests who have traveled so far to be with us, allow me to share that welcome with you as well. We are gathered here today in this beautiful place to celebrate the extraordinary love between Chloé and Alex." She continued, "We are not here to witness the legal beginning of a marriage, for that beautiful, practical promise was made years ago in a quiet courthouse. We are here today for something far more joyous. We are here to witness a public affirmation of a love story... and to hear the new vows Alex and Chloé have written for the beginning of the rest of their lives."
 
-Chloé went first. Her voice, thick with emotion but steady and clear, recited the beautiful, heartfelt vows she had written, promising to always be his team, his captain, and his home.
+Chloé went first. Looking down tenderly into Alex's eyes with her fingers laced around his, her voice—thick with emotion yet steady and clear—recited the heartfelt vows she had written, promising in French and English to always be his team, his safe harbor, and his home.
 
 Then, it was Alex's turn.
 
-A profound, expectant silence fell over the terrace. Chloé and Megan looked at him, their expressions full of love, expecting him to bring out the KeyScript script they had seen him practice. Instead, he simply took a deep breath.
+A hushed, expectant silence settled over the lakeside terrace. Chloé gently released one hand so he could reach his controls, expecting him to tap his screen right away.
 
-His Quantum Design Studio device came to life. The voice that emerged was a perfect, seamless, and flawless bilingual delivery of his vows. It spoke in heartfelt Québécois French, paused for a beat, and then delivered the perfect English translation. There were no clicks, no awkward pauses, no external scripts. It was just his voice, speaking his promises, perfectly.
+Instead, keeping his eyes locked on his bride, Alex rested his right fingers over the side toggle of his joystick—and eased it steadily forward.
 
-Chloé and Megan stared, their faces a mask of pure, stunned, and dawning awe. They realized in that instant what he had done. This wasn't a hack. This was his creation. This was Echo Bridge Axon.
+Beneath the soft whisper of lakeside wind, the Quantum Glide's anti-shear electric actuators hummed smoothly to life. Cradled firmly by the wide pelvic positioning belt anchoring his hips, the rigid U-shaped anterior knee bolsters locking his shins, his strapped footplates, and the four-point padded chest harness tailored cleanly across his charcoal tuxedo, the seat pan and backrest unfolded upward in one continuous, fluid motion—lifting Alex steadily out of his seated crouch into his eighty-degree supported standing column until he stood tall, secure, and completely eye-to-eye with Chloé beneath the floral arch.
 
-He finished his vows, the final, powerful <aac>I am forever yours</aac> echoing in the quiet air.
+An audible, collective gasp swept across the rows of white chairs on both sides of the flagstone aisle.
 
-"You may now kiss your bride," the celebrant said, her own eyes shining.
+While their immediate parents and Megan had witnessed Delivery Day five years earlier, for the vast majority of the wedding crowd—Mémère Madeleine in the front row pressing both trembling hands over her heart, Uncle David, Aunt Geneviève, extended Leclerc aunts, uncles, and cousins from across Québec, Tidewater friends like Sarah Jenkins, and New England relatives who had only ever known Alex seated in a wheelchair since early childhood—this was the very first time in their entire lives they had ever seen him standing. Across the terrace, people froze in stunned, breathless wonder as tears broke openly down dozens of smiling faces.
 
-He leaned in and they shared a deep, loving kiss, sealing their new promises. The celebrant announced them, for the second and final time, as husband and wife, and the terrace erupted in a joyous, tearful, standing ovation.
+With the chair's reclined column and harnesses carrying every pound of his weight—leaving both of his hands completely free to reach out and hold Chloé's trembling hands at the exact same level as her own heart—Alex triggered a single gentle prompt on his swing-away display.
 
-But as the applause washed over him, the sheer, overwhelming reality of the moment—the emotion of the vows, the love from the crowd, and the profound, triumphant success of his own software working perfectly when he needed it most—crashed down on Alex. It was too much. A tremor started in his hands, his eyes widening with the familiar, terrifying prelude to an autistic meltdown.
+His Quantum Design Studio device came to life. The voice that emerged was a seamless, crystal-clear bilingual delivery of his vows—speaking first in heartfelt Québécois French, pausing for one natural breath, and then delivering the exact English promise. There were no awkward clicks, no robotic stumbles, no external macro hacks. Standing eye-to-eye with his wife before everyone they loved, it was simply his voice, built by his own mind: Echo Bridge Axon.
+
+Chloé and Megan stared up at him in dawning, radiant awe—realizing in the same heartbeat both what he had risen to do and what he had built from scratch to speak it.
+
+He finished his vows, the final, resonant <aac>I am forever yours</aac> hanging clear across the still water of Lake Massawippi.
+
+"You may now kiss your bride," the celebrant whispered, wiping her own cheek.
+
+Still supported securely in his standing frame with both hands cradling Chloé's waist, Alex leaned gently forward as Chloé stepped close beside his footplate and kissed him—eye to eye, level and unhurried—while the entire lakeside terrace rose to its feet around them in a roaring, tearful standing ovation.
+
+As the cheers echoed off the water and Alex eased the toggle back to glide smoothly down to seated cruise height, the sheer voltage of everything that had just happened—Megan's symbolic walk down the aisle, feeling dozens of gasped breaths as he stood at the altar, Chloé's hands in his, and Echo Bridge Axon executing without a single flaw—crashed over his nervous system all at once. It was too much. A sharp tremor started in his fingers, his eyes widening with the familiar, sudden static of sensory and emotional overload.
 
 Chloé and Megan saw it instantly. They moved as one. As the guests began to move towards the reception hall, Chloé and Megan guided Alex to a small, quiet, pre-planned "safe room" just off the terrace.
 
@@ -14640,17 +14664,15 @@ After the magnificent, bilingual feast, as the daylight outside began to soften 
 
 A space cleared in the center of the dance floor. Megan helped Chloé with the train of her dress, and then Alex, with a quiet, determined look on his face, began to drive his "Quantum Glide" power chair to the center of the room. He stopped in the middle of the floor, Chloé standing a few feet away, her eyes shining with an expectant, tearful joy.
 
-He took a deep, steadying breath. And then, with a quiet whir of powerful motors that was almost inaudible beneath the soft music, his chair began to transform. It rose, lifting him smoothly, securely, from a seated position until he was standing tall and proud at his full height.
+He took a deep, steadying breath. And then, with a quiet whir of anti-shear actuators almost inaudible beneath the opening acoustic chords, his chair unfolded once more—lifting him smoothly back into his supported eighty-degree standing posture, chest harness, pelvic belt, and molded knee bolsters cradling his full weight as the onboard drive controller shifted automatically into its stabilized low-speed indoor mode.
 
-A collective, soft gasp went through the room. The American family had seen this miracle once before, on the day the chair was delivered. But for the entire Leclerc clan, this was the first time. They stared, their faces a mixture of stunned disbelief and absolute, profound awe. Mémère Madeleine had her hand pressed to her heart, tears streaming down her face.
+Even after witnessing him rise under the lakeside floral arch an hour earlier, a fresh, tender murmur of wonder rippled around the candlelit perimeter of the ballroom. Watching him stand steady at the altar to speak his vows had left half the guests in tears; watching him now glide smoothly forward those final few inches across the polished hardwood to take his bride into his arms felt like watching magic made real. Mémère Madeleine sat beaming through fresh tears at the head table, her hand clasped tightly in Uncle David's.
 
-Alex, now standing, drove his chair forward the final few inches until he was directly in front of his wife. For the second time in their lives, but the first time as romantic partners, they were looking directly at each other, eye to eye.
+Looking straight into Chloé's shining eyes, Alex opened his arms, and she stepped gracefully in beside his lowered footplate. She looped her arms around his neck above the tailored chest strap while his free left arm wrapped warmly around her waist and his right fingers rested lightly on his joystick. The band began to play a soft, slow ballad.
 
-He reached out his arms, and she stepped into his embrace. She wrapped her arms around his neck, and his own strong, sure arms went around her waist, holding her close. The band began to play a soft, slow ballad.
+It wasn't a traditional dance of intricate footwork; it was a slow, gentle sway, a balanced, unhurried rotation in the center of the string-lit ballroom. Using feather-light touches on the low-speed joystick while the reclined column and straps supported his frame completely, Alex guided them in a graceful circle as Chloé rested her cheek against his shoulder, her fingers brushing the back of his neck.
 
-It wasn't a traditional dance of intricate steps. It was a slow, gentle sway, a perfect, balanced rotation in the center of the room. Alex, using the subtle, precise controls of his joystick, guided them in a slow, graceful circle. Chloé rested her head on his shoulder, her hand gently stroking the back of his neck.
-
-They were in their own world, a bubble of pure, unadulterated joy. This was not the buoyant, equalizing dance of the swimming pool. This was a real, solid, two-feet-on-the-ground dance. He could feel her full weight leaning into him, and he was standing, supporting them both.
+They were in their own world, a quiet bubble of pure joy. Unlike the weightless buoyancy of a swimming pool, here on the solid oak floor of the Eastern Townships he could feel the warm reality of her leaning close against his chest while his chair held him tall and steady beside her.
 
 From the tables surrounding the dance floor, their entire, united, cross-border family watched, openly weeping with a happiness so profound it was almost a physical presence in the room. This was the moment they had all been fighting for. This was the victory.
 
@@ -14704,7 +14726,7 @@ She then turned to Alex, who was watching her, his own eyes shining with tears. 
 
 With that, she stepped back, leaving the two cousins alone in the center of the dance floor. The band began to play a soft, gentle ballad. Alex and Megan, both now openly weeping, came together for their own quiet, special dance. It was a sacred, tearful "thank you" between a man and his first friend, his guardian, his staunchest ally, all given with the full, loving blessing of his wife.
 
-As they swayed gently, the full, profound weight of twenty-five years crashed down on Alex—from five-year-old panic in a noisy kindergarten classroom to standing tall on his own feet in a Québec ballroom, held up at every single turn by the cousin who had never once let him face the world alone.
+As they swayed gently, the full, profound weight of twenty-five years crashed down on Alex—from five-year-old panic in a noisy kindergarten classroom to being pushed down a Québec lakeside aisle by her own two hands and dancing eye-to-eye in this candlelit ballroom, held up at every single turn by the cousin who had never once let him face the world alone.
 
 The emotion was too much. His entire system, already running near capacity from the music, lights, and joy of the wedding day, was completely overwhelmed by the sheer tidal wave of lifelong gratitude. A violent, uncontrollable tremor wracked his body. The music, the lights, the faces of his family—it all dissolved into a roaring, blinding static. He was having a massive autistic meltdown.
 
@@ -14783,7 +14805,7 @@ After the last heartfelt toast, the Master of Ceremonies once again took the sta
 
 The guests turned to a beautifully decorated table where the wedding cake sat, a masterpiece of simple elegance. It was a three-tiered cake with smooth, white buttercream frosting, decorated with a simple, cascading ribbon of delicate sugar flowers in Alex's blue and Chloé's green. But the real highlight was the custom cake topper. It was a small, perfectly rendered figurine of a boy in a wheelchair and a girl with coppery red hair, standing side-by-side, holding hands and, in their other hands, a video game controller and a book respectively. It was so perfectly *them* that a wave of appreciative, knowing laughter went through the room.
 
-Alex, still standing tall in his power chair, drove to the table with Chloé at his side. Megan, in her role as the ever-present Best Woman, was right there, handing them the ceremonial knife.
+At the head table, Alex engaged his standing toggle once more, letting the quiet actuators unfold his eighty-degree supported column and cradle his weight against the chest harness, pelvic belt, and molded knee bolsters before gliding in stabilized low-speed indoor mode to the cake table with Chloé at his side. Megan, in her role as the ever-present Best Woman, was right there, handing them the ceremonial knife.
 
 Alex took the knife, his hand a little shaky with the emotion of the moment. Chloé immediately placed her hand over his, her grip firm and steady. Together, with her hand guiding his, they made the first, perfect slice into the bottom tier of the cake.
 
@@ -14843,7 +14865,7 @@ He continued, his voice full of a deep, heartfelt respect. "This is not a dance 
 
 There was no confusion in the room, only a profound, quiet understanding. The guests parted, creating a space in the center of the dance floor.
 
-Alex, who had been sitting at their table, engaged the standing function of his chair, rising to his full height. Chloé and Megan, who were in on the plan, walked onto the floor from either side of him.
+Alex, who had been sitting at their table, glided smoothly to the center of the polished oak floor and engaged the standing toggle of his chair, letting the reclined standing column, pelvic belt, chest harness, and anterior knee bolsters lift and support him securely at his full eye-to-eye height with both arms free. Chloé and Megan, who were in on the plan, walked onto the floor from either side of him.
 
 They met in the middle. He didn't choose between them. He simply opened his arms.
 
@@ -14889,11 +14911,11 @@ He was flanked, held, and protected by his two most favorite women in the world,
 
 In a small, dimly lit apartment in Portsmouth, Virginia, the glow of a laptop screen cast long shadows on the wall. Vera Kowalski, now in her late thirties, sat hunched forward, a look of grim, obsessive focus on her face. She had found the link to the wedding livestream through a third-hand connection. She had been watching for hours, a sour knot of envy and impotent rage tightening in her gut.
 
-She watched the beautiful ceremony, the stunning lakeside venue, the happy, well-dressed guests. It was all a nauseating performance, a lie. She saw Chloé, looking smug and victorious. She saw Megan, the cousin, standing there like a guard dog. And she saw Alex. *Her* Alex. Sitting in his chair.
+She watched the sunlit lakeside terrace, the happy, well-dressed guests, and the nauseatingly theatrical processional—Megan, the cousin, marching Alex down the flagstone aisle with her hands on his push handles like a smug guard dog, and Chloé floating up to the floral arch in ivory lace as if she owned him. Through Chloé's vows, Vera glared at Alex. *Her* Alex. Sitting quietly in his chair where he had always belonged.
 
-Then came the dances. She watched, disgusted, as Chloé and her father, and then Alex and his mother, took the floor. But when it came time for Alex's dance with Megan, something happened that made Vera physically recoil from the screen.
+And then it was Alex's turn to speak—and something happened on the livestream that made Vera physically recoil from the laptop screen.
 
-Alex's chair, the one he had been sitting in, began to transform. It rose, lifting him smoothly, securely, until he was standing.
+Alex's chair, the one he had been sitting in at the floral arch, began to transform. Cradled by black harnesses and molded front knee bolsters tailored cleanly into his tuxedo, the seat and backrest unfolded smoothly upward, lifting him securely until he was standing eye-to-eye with Chloé while the entire lakeside crowd gasped and wept.
 
 *[If continuing from Story Path: Accept Sarah Cchr Anchor:]*
 
