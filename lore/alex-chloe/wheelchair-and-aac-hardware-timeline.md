@@ -25,21 +25,8 @@
 > 3. **Wide Padded Pelvic / Hip Positioning Belt:** Buckled firmly across the pelvis/hips to lock the hips back into the verticalized seat pan and prevent downward sliding or hip flexion buckling.
 > 4. **Rigid Steel-Mounted Molded Anterior Knee Bolsters:** Dual contoured padded knee cups mounted on a heavy-duty swing-away steel crossbar directly below the kneecaps (upper tibia), mechanically locking the knees against buckling forward.
 > 5. **Contoured Footplates With Heel Cups & Instep/Toe Straps:** Securing the shoes in alignment on the lowered footplate while the pelvic belt, knee bolsters, chest harness, and `80°–82°` seat-back plane carry the body's weight.
-
-### `FIX_REQUIRED` Standing-Wheelchair Image Regeneration Queue (Pending `image-generator` `429` Cooldown)
-
-1. **`FIX_REQUIRED` — `raggiesoft-assets/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg`**
-   - **Used in:** `books/alex-chloe/e010/c001/p001.md`, `books/alex-chloe/arcs.json` (Arc 3 cover)
-   - **Defect:** Alex (`20`) is standing `90°` straight up on his sneakers with zero chest harness, zero pelvic belt, and only thin fabric wraps on his jeans instead of rigid steel-mounted anterior knee bolsters.
-2. **`FIX_REQUIRED` — `raggiesoft-assets/raggiesoft-books/images/scenes/alex-chloe/2010_seattle_bespoke_tuxedo_standing_mirror.jpg`**
-   - **Used in:** `books/alex-chloe/e014/c002/p001.md`
-   - **Defect:** Severe diffusion geometry error—the wheelchair seat cushion behind Alex (`25`) is still horizontal in seated mode while Alex stands unassisted on his dress shoes in front of the seat with zero chest strap or pelvic belt.
-3. **`FIX_REQUIRED` — `raggiesoft-assets/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg`**
-   - **Used in:** `books/alex-chloe/e014/c004/p001.md`, `backstage/books/alex-chloe/index.md`
-   - **Defect:** Alex (`25`) stands vertically on his black dress shoes with zero chest/thoracic harness and zero pelvic support belt holding his torso and hips into the frame while dancing with Chloé.
-4. **`FIX_REQUIRED` — `raggiesoft-assets/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_open_covenant_press_signing.jpg`**
-   - **Used in:** `books/alex-chloe/paths/pinnacle-reform-mandate/e017/c006/p004.md`
-   - **Defect:** Seated 43-year-old Alex on the left is accurate, but 16-year-old Maya on the right (spastic Cerebral Palsy) has a broken horizontal seat cushion behind her hips and a bicycle-handlebar T-post between her knees while standing on the footplates.
+>
+> **Gold Standard Visual Reference & Anti-Diffusion-Snap Rule (`2026-12-07`):** Always pass `ai-staging/raw-images/characters/alex-chloe/adult_alex_standing_powerchair_gold_standard_ref.jpg` (and **NEVER** pass a seated wheelchair image!) whenever generating or editing a standing-wheelchair scene, as passing a seated reference causes diffusion models to snap back to a horizontal seat cushion behind the hips. All four standing-wheelchair plates (`2006_delivery_day_first_standing_hug.jpg`, `2010_seattle_bespoke_tuxedo_standing_mirror.jpg`, `2011_stanstead_manoir_standing_first_dance.jpg`, and `2028_echo_bridge_open_covenant_press_signing.jpg`) were regenerated and visually verified against all five criteria on December 7, 2026.
 
 ---
 

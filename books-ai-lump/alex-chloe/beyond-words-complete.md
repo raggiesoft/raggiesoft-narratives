@@ -11267,7 +11267,7 @@ Chloé was beside him in an instant, her arms wrapping around him in a fierce, c
 
 **Date:** 2005-10-28 at 10:00 America/New_York
 
-![Inside their sunlit Virginia Beach apartment in October 2005 with blue, green, and yellow ceramic mugs on the kitchen counter behind them, twenty-year-old Alex Miller rises upright at full height in the motorized standing mode of his new matte-black Quantum Glide power wheelchair to hug Chloé eye-to-eye while Megan smiles through happy tears.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg)
+![Inside their sunlit Virginia Beach apartment in October 2005 with blue, green, and yellow ceramic mugs on the kitchen counter behind them, twenty-year-old Alex Miller is supported securely in the gently reclined standing column of his new matte-black Quantum Glide standing power wheelchair—cradled by a padded chest H-harness, wide pelvic support belt, rigid steel-mounted anterior knee bolsters, and strapped footplates—sharing the very first eye-to-eye standing hug of his life with Chloé Mason while cousin Megan Carter smiles through proud tears with her hand over her heart.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg)
 
 #### Delivery Day
 
@@ -14051,7 +14051,7 @@ A fresh wave of happy, tearful cheers erupted from the laptop speakers. The chap
 
 **Date:** 2010-08-28 at 09:00 America/Los_Angeles
 
-![Inside a wood-paneled Seattle custom tailor shop in August 2010, twenty-five-year-old Alex Miller stands tall in the motorized upright standing mode of his power wheelchair wearing a bespoke charcoal tuxedo before a three-way mirror as the master tailor adjusts his lapel while Megan, James, and Thomas watch proudly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_seattle_bespoke_tuxedo_standing_mirror.jpg)
+![Inside a wood-paneled Seattle custom tailor shop in August 2010, twenty-five-year-old Alex Miller is supported securely in the unfolded standing column of his matte-black power wheelchair—cradled by a padded chest H-harness, wide pelvic positioning belt, steel-mounted anterior knee bolsters, and strapped footplates—before a three-way mirror as the master tailor fits his bespoke charcoal tuxedo lapels cleanly around the harness while Megan, James, and Thomas watch proudly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_seattle_bespoke_tuxedo_standing_mirror.jpg)
 
 #### Boots on the Ground
 
@@ -14520,7 +14520,7 @@ In the quiet of the Leclerc house, the three of them found their familiar rhythm
 
 **Date:** 2010-10-08 at 09:00 America/Toronto
 
-![Inside the warm string-lit stone-and-timber ballroom of Le Manoir Massawippi overlooking twilight Lake Memphremagog, Alex Miller in a bespoke charcoal tuxedo stands tall in the motorized upright standing mode of his power wheelchair dancing eye-to-eye with Chloé in her ivory lace wedding gown while Best Woman Megan applauds in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg)
+![Inside the warm string-lit stone-and-timber ballroom of Le Manoir Massawippi overlooking twilight Lake Memphremagog, Alex Miller in his bespoke charcoal tuxedo is supported securely in the gently reclined standing column of his matte-black power wheelchair—cradled by a padded chest H-harness, wide pelvic belt, rigid steel-mounted anterior knee bolsters, and strapped footplates—dancing eye-to-eye with Chloé in her ivory lace wedding gown while Best Woman Megan applauds in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg)
 
 #### Les Préparatifs
 
@@ -16708,7 +16708,7 @@ With one crisp click of her mouse, Megan dispatched the covenant—not closing a
 
 **Date:** 2028-09-14 at 10:30 America/Los_Angeles
 
-![Inside the sunlit cedar-and-glass hall of the Lynnwood Discovery and Care Center in September 2028, founder Alex Miller in his matte-black eye-gaze motorized power wheelchair sits flanked by Chloé Mason and Megan Carter signing the public Independent Clinical DME Charter alongside smiling disabled youth and adult power-wheelchair users.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_open_covenant_press_signing.jpg)
+![Inside the sunlit cedar-and-glass hall of the Lynnwood Discovery and Care Center in September 2028, founder Alex Miller sits in his matte-black eye-gaze motorized power wheelchair on the left while Chloé Mason and Megan Carter sign the Independent Clinical DME Charter at the center table and sixteen-year-old Maya on the right claps joyfully while supported securely in the reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of her metallic-teal standing power wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_open_covenant_press_signing.jpg)
 
 #### Sunshine as Disinfectant
 
