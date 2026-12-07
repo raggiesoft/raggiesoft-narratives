@@ -2217,19 +2217,229 @@ As Sarah eased the sedan smoothly out of the Northwood lot toward Brandon Boulev
 
 Yet back inside that band room—because my sister had built the bridge ten minutes at a time, and because two grown men had cared enough about my nervous system to treat a breakthrough like an ordinary Thursday morning—the perimeter had just grown fifty feet wider.
 
-## Chapter 5: Bernard’s Building (Tuesday, September 19, 2000)
+## Chapter 5: Fifteen Feet Under the Blue Awning (August 10 – 31, 2000)
+
+### Part 1: The Blue Awning & The Brass Elevator Key
+
+**Date:** 2000-08-10 at 08:45 America/New_York
+
+#### 8:45 AM — Thursday, August 10: The Word on the Checklist
+
+The porcelain rim of Grandmother Eleanor's teacup clicked softly against its saucer at the head of our dining room table, right beside a cream-colored freshman orientation sheet from Northwood High School.
+
+Seven days had passed since Mr. Panoff penciled a quarter rest into measure twelve and Mr. Terray swapped six rubber bushings on my lowered concert vibraphone. Down in the Fine Arts wing—where giant steel loading-bay doors opened straight onto mowed grass and every problem came down to frequencies and socket wrenches—my chest no longer locked when Samantha wheeled me across the carpet.
+
+Then Eleanor read the third checkbox down the orientation sheet aloud.
+
+"Student elevator key sign-out and duplicate-textbook authorization," Eleanor read evenly. "Main Administrative Office. Weekdays between eight-thirty and three."
+
+My left hand jerked hard against my lap tray before my brain could catch it, knocking my spoon sideways off my napkin onto the hardwood floor.
+
+Samantha didn't even blink. Before the spoon stopped spinning, she set her toast down, picked up the silverware without comment, and rested her warm left palm squarely over my forearm until my fingers slowly uncurled. Across the oak table, Abbey and Sarah looked up from their egg whites in silent, immediate synchronization.
+
+None of them needed me to type why those three words—*Main Administrative Office*—had just sent ice water down my spine.
+
+A band room with twenty-foot ceilings and open bay doors wasn't an office. An office had narrow walls, laminate counters, closed wooden doors, and adult men in ties holding folders with my name on them. Four months ago at Morrison Middle School, an eighth-grade counselor named Mr. Harrison had summoned me into an administrative office without my family, shut the door behind my wheelchair, and leaned into my face telling me I didn't need to follow my big sister around anymore. Even knowing Northwood's principal had mailed my highlighted schedule back in July, the thought of rolling past a front counter toward another male administrator's doorway made my ribs feel two sizes too small for my lungs.
+
+"Samantha and I can sign for the elevator key ourselves while Tobias stays in the car with Sarah," Abbey offered at once, already routing around the obstacle.
+
+Samantha shook her head slowly, pushing her rectangular glasses up the bridge of her nose as she watched my breathing level out beneath her hand.
+
+"That gets us through August, Abbey, not September," Samantha said quietly. "Principal Morgan is out in the Commons every single morning during bell change. He walks the lunch lines, he checks the bus loop, and his office sits ten feet inside the only unlocked front door in the building. If Toby sees him in a tie on the first day of school with two thousand kids yelling in the foyer and hasn't mapped his face or his voice yet, Toby's going to freeze right inside the airlock."
+
+Grandmother Eleanor studied me for three calm seconds. Then she folded her linen napkin, stood up from her chair, and walked over to the corded wall telephone beside the china cabinet.
+
+"Let us find out what sort of man runs that building before we waste gasoline," Eleanor said.
+
+She dialed the seven digits printed at the top of the orientation sheet. When the front-desk secretary answered and transferred the line, Eleanor didn't raise her voice, and she didn't lead with Richmond statutes.
+
+"Good morning, Principal Morgan. This is Eleanor Whitmore, calling regarding incoming ninth-grader Tobias Mercer," Eleanor said clearly. "Yes, we received your July schedule packet, and it was thoroughly prepared. I am calling regarding the elevator key sign-out. Tobias is non-verbal, utilizes a manual wheelchair, and carries a documented trauma startle response around unfamiliar adult men and enclosed administrative offices—exacerbated considerably in April by an unscheduled guidance-office incident at his middle school. Pushing him cold into your office suite is counterproductive."
+
+Eleanor paused, listening.
+
+Across the dining table, Samantha, Abbey, Sarah, and I all watched Grandmother Eleanor's sharp silver eyebrows lift by a clear eighth of an inch. Usually, explaining trauma accommodations to a school administrator required three minutes of legal citations before the man on the other end stopped interrupting to defend his own friendliness.
+
+Eleanor hadn't even reached her second paragraph, and whoever was speaking on the other end of the line had already solved it.
+
+"Outdoors under the front drop-off awning at nine-thirty?" Eleanor repeated slowly, the cool steel in her voice softening by a fraction of a degree. "With no office entry required today... Yes, fifteen feet is entirely sensible, Mr. Morgan. Thank you. We live five minutes away; we shall be at the curb at nine-thirty sharp."
+
+She hung up the receiver and turned back toward the table, looking almost faintly surprised.
+
+"He did not ask us to come inside at all," Eleanor told me directly. "He said he has worked with non-verbal students in manual wheelchairs for years, that administrative offices feel like traps when your eye level sits at thirty-six inches, and that he will bring the elevator key out to the sidewalk himself so you remain ten feet from our car door in open air."
+
+My shoulders stayed tight, still waiting for the catch—yet slowly, cautiously, I reached over to my board and tapped one word.
+
+<aac>Try.</aac>
+
+***
+
+#### 9:30 AM — Fifteen Feet of Open Concrete
+
+Lions Way—the long curved front drop-off lane of Northwood High School—was completely empty in the bright nine-thirty heat, save for cicadas buzzing in the crape myrtles and a distant riding mower humming out past the stadium fence.
+
+Abbey eased our dark-gray sedan smoothly alongside the yellow-painted concrete curb right beneath the long royal-blue metal walkway awning that sheltered the entrance plaza. True to our July loading-bay protocol, Abbey left all four windows rolled halfway down, lifted me gently onto my wheelchair cushion right beside the open rear passenger door, and stayed planted alongside Sarah near the rear bumper. One push backward on my rims and one lift from Abbey would put me back inside the car before a stranger could take two steps.
+
+Samantha locked her fingers lightly around my left backrest upright—not gripping my shoulders, just anchoring my flank—while Grandmother Eleanor stood half a pace ahead on the shaded concrete.
+
+At nine-thirty on the dot, the far-left glass entrance door clicked open.
+
+One man stepped out onto the walkway alone.
+
+He was Black, somewhere in his early sixties, with neatly trimmed salt-and-pepper hair receding slightly at the temples, a thick dark mustache, and the unhurried, grounded posture of someone who had walked school hallways for decades without ever needing to rush. Because it was August and classes were out, he wasn't wearing a heavy suit jacket—just a crisp short-sleeve white dress shirt, a muted earth-tone tie, pressed tan slacks, and a gold wristwatch. In his right hand he carried a plain tan ceramic mug; in his left hung a shiny brass elevator key clipped to a royal-purple Northwood lanyard.
+
+My hands clamped instantly onto my armrests as my brainstem ran threat geometry on his stride.
+
+Ten paces out from the glass doors—still a full fifteen feet away from my front casters, on the far side of a low red-brick planter wall supporting one of the blue awning posts—Principal Bernard Morgan stopped walking completely.
+
+He didn't lean over the brick wall. He didn't extend a hand toward Grandmother Eleanor or Samantha to shake, because walking closer to shake their hands would have cut my fifteen-foot buffer in half. Instead, he set the purple lanyard and its brass key neatly down on the flat brick cap of the planter wall halfway between us, stepped smoothly back to his fifteen-foot mark, and wrapped *both* hands loosely around his ceramic mug at chest height.
+
+Even through the static humming behind my ears, the mechanics of that tiny choice registered like clean math. Both of his hands were occupied, visible, and still.
+
+"Morning, Mrs. Whitmore. Morning, Samantha," Principal Morgan said, his voice a warm, unhurried baritone pitched deliberately at half conversational volume so it wouldn't echo off the metal awning overhead. He glanced once toward me—not staring, not bending down at the waist with a big performative grin, just giving the exact calm, respectful nod you give a neighbor across a driveway. "Morning, Toby."
+
+![In bright August morning sunlight beneath Northwood High School's royal-blue metal Lions Way walkway awning, Principal Bernard Morgan stands calmly fifteen feet back on the empty sidewalk holding a ceramic mug in both hands after setting a purple-lanyard brass elevator key on a low red-brick planter wall, while fourteen-year-old Toby Mercer watches cautiously from his manual wheelchair beside Samantha, Grandmother Eleanor, and six-foot-four twins Abbey and Sarah Callahan near their parked sedan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e003-c005-p001-bernard-lions-way-awning-key.jpg#fullwidth)
+
+"Good morning, Mr. Morgan," Eleanor replied evenly. "These are Tobias and Samantha's cousins and co-guardians, Abigail and Sarah Callahan."
+
+Principal Morgan didn't blink or gawk at two six-foot-four twenty-year-olds flanking our sedan—he simply offered Abbey and Sarah the same polite, unruffled nod.
+
+"Glad to meet you both," he said calmly. "I put the Stairway A Dover key on a breakaway lanyard on the brick there so Samantha can grab it on your way out, and my custodian already pulled a duplicate set of Honors Geometry and ninth-grade English hardcovers to stay upstairs in Rooms 212 and 204 so Toby never has to balance ten pounds of paper on his lap tray. Your orientation checklist stays marked complete in my drawer—nobody needs to come inside the office building today."
+
+Samantha's shoulders eased half an inch beside my wheel. "Thank you, Mr. Morgan," she said. "Is the building open after front-ensemble camp in two weeks if Toby and I just want to practice the elevator turn into Stairway A while the halls are empty?"
+
+"Custodians wax the Commons tile until noon, so anytime after one o'clock on Thursdays the whole downstairs is quiet," Principal Morgan answered easily, never shifting a foot forward from his mark. "Take as long as you want. No need to check in at the desk if you're just rolling the loop."
+
+He checked his gold watch—three minutes and forty seconds total since the glass door had clicked open—and took half a step *backward* toward the entrance before any of us moved.
+
+"Have a good rest of the morning, folks," Principal Morgan said warmly. "Good having you on the roster, Toby."
+
+He turned cleanly, pulled open the far-left glass door, and walked back inside *first*—letting the hydraulic closer hush shut behind him so I never once had an unfamiliar man standing behind my back while Abbey loaded me into the car.
+
+For ten seconds, only the cicadas hummed in the crape myrtles.
+
+Samantha stepped forward to the low brick planter wall, picked up the purple lanyard with its gleaming brass Dover key, and laid it gently across my lap tray. Beside the rear bumper, Sarah glanced down at her wristwatch and met Abbey's eyes behind their wire-rimmed glasses.
+
+"Fifteen feet the whole time," Sarah murmured quietly. "Hands on the mug. Walked inside first."
+
+I stared down at the cool brass key resting against my cargo shorts, waiting for the familiar delayed adrenaline tremor to hit my wrists.
+
+Nothing shook. He hadn't asked me a single question, hadn't stepped an inch past the brick planter, and hadn't made me set one wheel inside an office—which meant two Thursdays from now, rolling inside the empty Commons wouldn't feel like walking blind into a trap.
+
+### Part 2: Twenty Feet in the Commons & The Brass Kickstop
+
+**Date:** 2000-08-24 at 13:15 America/New_York
+
+#### 1:15 PM — Thursday, August 24: Fresh Hydraulic Oil & Saving Syllables
+
+Two Thursdays later, my brass key slid into the brushed-steel call plate inside the Stairway A alcove and turned with a crisp, frictionless click.
+
+For twenty minutes after early-afternoon pit sectionals wrapped up, Samantha and I had the cavernous ground floor of Northwood High School almost entirely to ourselves while Abbey and Sarah waited on a shaded concrete bench just outside the glass vestibule doors. Starting from Locker 118 outside the band room, I had propelled my own push-rims down the thin industrial carpet of the Blue Mile—feeling the slight rolling drag in my triceps—practiced turning ninety degrees into the Stairway A alcove, rode the hydraulic Dover elevator cab up to Room 212 to verify my standalone accessible table by the window, and ridden smoothly back down without a single bell ringing overhead.
+
+As we rolled back out through the electromagnet fire doors into the wide-open Commons, however, my hands braked instinctively to half-speed on my push-rims.
+
+Twenty feet across the freshly waxed square quarry tiles—standing beneath the high exposed blue ceiling trusses beside the locked courtyard windows—was Principal Morgan.
+
+He had a small plastic box of thumbtacks in his left palm and was pinning laminated purple-and-gold September bell schedules onto the main student bulletin board. Seeing him *indoors* for the first time sent a sharp, testing flicker of caution across my collarbones. Plenty of adults followed instructions for four minutes outdoors when Grandmother Eleanor was watching, then forgot every boundary the second they caught two teenagers alone in a hallway.
+
+Samantha felt my wheels slow down. She didn't push my handles forward; she simply matched my stop right beside the trophy case twenty feet back, giving me complete control of the distance.
+
+Over by the corkboard, Principal Morgan glanced sideways as our footsteps and caster hum paused.
+
+He didn't turn his shoulders square to us, and he didn't take a single step away from the bulletin board across the quarry tile. Keeping his right thumb pressed over a gold tack on the laminated calendar, he spoke across the twenty-foot gap in that exact same calm, unhurried register from under the blue awning.
+
+"Afternoon, Samantha. Afternoon, Toby," he said easily. "Stairway A cab level out alright on two?"
+
+Beside me, Samantha stayed quiet—leaving the silence open without rushing to translate or answer on my behalf.
+
+My right hand hovered half an inch above my lap-tray speech board, weighing whether I was ready to hear the digitized voice bounce off forty-foot brick and steel walls in front of him yet. After four seconds, my wrist stayed down on my armrest; instead, I lifted my chin slightly and gave one deliberate, measured nod.
+
+Principal Morgan didn't squint, didn't wait awkwardly for words, and didn't walk closer to check if my speech board was switched on. He accepted the single nod as a complete, articulate sentence.
+
+"Good deal," he said, pressing one more tack into the bottom corner of the bell chart. "Custodians topped off the hydraulic reservoir Tuesday morning so it doesn't leave that quarter-inch lip on the second-floor carpet anymore. Oh—and most students in this building drop the Mr. Morgan part and just call me Bernard, you two. Saves everybody syllables when the halls fill up."
+
+He snapped the plastic lid back onto the thumbtack box, slipped it into his trouser pocket, and lifted two fingers in a relaxed, fatherly wave from twenty feet away.
+
+"Enjoy the last quiet week of summer," Bernard said—and walked unhurriedly down the *opposite* corridor toward the gymnasium wing, leaving the entire sunlit stretch of the Commons clear between us and the front glass doors.
+
+Samantha looked down at me behind her rectangular glasses, one corner of her mouth lifting just slightly.
+
+"Zero steps closer," Samantha noted softly. "Didn't even blink when you nodded instead of typing."
+
+Slowly, my fingers loosened off my wheel locks. Rolling across the bumpy sixty-hertz grout lines toward the vestibule where Abbey and Sarah stood waiting, I realized my brain had just filed a crucial second data point: *Bernard indoors = Bernard outdoors. Same twenty feet. Same voice.*
+
+***
+
+#### 10:00 AM — Thursday, August 31: Five Minutes on the Threshold
+
+Four days before Labor Day—with faculty cars finally dotting the front asphalt lot for Teacher Work Week—only one piece of unfinished geography remained on my mental map of Northwood High School.
+
+We had driven over at ten in the morning so Samantha could turn in my signed clinic emergency card and our duplicate-textbook receipt at the Main Office counter after checking that floor wax hadn't jammed the bottom hinge of Locker 118. Pausing in the quiet front lobby ten paces outside the Main Office glass—with Abbey and Sarah standing calmly behind my chair in their plain dark-navy t-shirts—Samantha crouched slightly beside my left armrest so nobody else in the corridor could hear.
+
+"Your call, Toby," Samantha said evenly, holding up the manila clinic envelope. "I can walk this ten feet inside to the counter and come right back out in thirty seconds, or we can roll just up to the threshold while the building's still empty of students so you've seen where the counter and his doorway sit before Tuesday morning. Either answer is completely fine."
+
+I looked through the interior glass partition into the quiet carpeted suite.
+
+In April, Mr. Harrison had taken choice away from me behind a closed door. Every single week since July eighteenth—at the Fine Arts loading bay with Mr. Panoff and Mr. Terray, at the Fairlawn pool stairs, and out under the blue awning two Thursdays ago—having the right to stop on the threshold line had stripped the panic out of unknown rooms. If I looked at the Main Office today while Abbey and Sarah stood four steps behind my wheels, nothing inside that doorway could ambush my eyes next week.
+
+I tapped four words on my board.
+
+<aac>Look at the doorway.</aac>
+
+"Roger that," Samantha said quietly, standing back up. "One tap on my wrist and we pivot straight out."
+
+She pushed open the wide glass lobby door, Abbey catching the frame effortlessly with two fingers so it wouldn't swing back against my elbow, and I rolled myself onto the quiet beige office carpet right alongside the laminate attendance counter.
+
+Samantha handed the clinic card to Mrs. Miller behind the desk—and five yards past the counter, my eyes locked immediately onto the open doorway of the Principal's Office.
+
+Before we had even pulled onto Kempsville Road, someone had flipped down the heavy brass kickstop bolted to the bottom corner of the solid walnut office door, wedging it wide open at ninety degrees against the wall baseboard. It physically *couldn't* swing shut without someone crouching down and kicking the rubber foot loose first.
+
+Samantha stopped right on the hallway carpet outside the open doorframe, keeping all four of my wheels cleanly in the corridor with Abbey and Sarah standing four feet behind us near the counter.
+
+Ten feet back inside the warm walnut-paneled room—framed by university diplomas and thirty-year Virginia educator service plaques on the wood grain behind him, a beige multi-line push-button telephone at his elbow, and that same tan ceramic mug resting on a coaster—sat Bernard behind his oak desk, initialing faculty room rosters with a black fountain pen.
+
+He looked up as our shadow touched the open doorway, set his pen flat on his blotter, and stayed seated squarely in his leather chair—never rising to tower over the desk, never gesturing for us to come inside past the threshold.
+
+"Morning, Samantha. Morning, Toby," Bernard said warmly, giving Abbey and Sarah the same easy, welcoming nod behind us. "Mrs. Miller get your clinic card squared away?"
+
+"Just handed it in, Bernard," Samantha replied, resting two fingers lightly on my push-handle. "Just letting Toby map the sightlines before Tuesday."
+
+"Smart way to do it," Bernard said matter-of-factly, as if mapping sightlines from an office threshold were the most sensible freshman routine in Virginia Beach. "I touched base with Mrs. DeMarco in the cafeteria twenty minutes ago—she already knows you two are taking the window corner table on third bell, and every teacher on Toby's Purple and Gold schedule has his five-minute early hallway release highlighted in their gradebook."
+
+For ten quiet seconds, I studied the walnut paneling, the open doorway behind me, the ten feet of clear beige carpet between my front casters and his oak desk, and the steady, unhurried warmth in the older man's eyes beneath his mustache. Nobody was staring at my hands. Nobody was waiting for a performance.
+
+Deliberately—because *I* wanted to test how my synthesized voice sounded inside this room when zero crisis was happening—I brought my right hand across my lap tray, typed one short sentence, and pressed speak.
+
+<aac>The elevator works smoothly, Bernard.</aac>
+
+Just like Mr. Panoff behind his conductor's stand on August third, Bernard didn't beam like a proud game-show host, didn't soften his tone into syrup, and didn't shift an inch closer across the desk. A genuine, crinkly fatherly smile touched beneath his mustache, and he nodded once at me like one practical man thanking another for an inspection report.
+
+"Glad to hear it, Toby," Bernard said evenly. "And if a single hinge, key, or classroom desk in this building ever gives you grief, that brass kickstop stays down on my door from seven in the morning till four. You just roll up to the carpet line and let me know. See you all Tuesday morning."
+
+Two minutes later, rolling back out beneath the blue metal awning of Lions Way toward our parked car, my ribs felt completely light inside my t-shirt.
+
+When Abbey lifted me gently onto the cool backseat beside Samantha and Sarah buckled her driver's seatbelt up front, Sarah glanced calmly into the rearview mirror.
+
+"Three visits," Sarah observed quietly. "Awning, Commons, doorway. How does the front office read?"
+
+I rested my wrist flat and steady beside my portable board, watching Northwood High School's red brick slip smoothly past the glass without a single knot in my stomach, and typed one calm line for the ride home.
+
+<aac>Door stays on the kickstop. Baseline is green.</aac>
+
+## Chapter 6: Bernard’s Building (Tuesday, September 19, 2000)
 
 ### Just Call Me Bernard
 
 **Date:** 2000-09-19 at 10:40 America/New_York
 
-#### 10:40 AM — Third-Bell Commons & The Center Lane
+#### 10:40 AM — Third-Bell Commons & Ten Straight Mornings
 
 My front casters hit the metal threshold strip between the carpeted academic wing and the wide, square quarry tiles of the Commons, sending a familiar sixty-hertz chatter humming up through my footrests.
 
 Right behind me, Samantha kept two fingers resting lightly on my left push-handle—not pushing, because my arms were fresh after Honors Geometry, just holding our fifty-foot link intact through the electromagnet fire doors as two thousand teenagers spilled out for third-bell changeover.
 
-Back in May, Dr. Richard Wallace had sat across a laminate table at Morrison Middle School acting as if turning down Heron Lakes High School meant condemning me to four years as a lonely freak in an overcrowded neighborhood building. Dr. Wallace clearly hadn't stood inside Northwood High School at ten-forty on a Tuesday morning.
+Every single morning across my first ten days of ninth grade, the routine had held without a single dropped seam. Each morning at seven-ten when Samantha wheeled me through the front lobby, the heavy brass kickstop on the Principal's Office door was already wedged down against the carpet, and out in the center of the Commons stood Bernard with his tan ceramic mug—offering Samantha and me the exact same unhurried, fifteen-foot nod from across the tile that he had given us under the blue awning on August tenth.
+
+Back in May, Dr. Richard Wallace had sat across a laminate table at Morrison Middle School acting as if turning down Heron Lakes High School meant condemning me to four years as a lonely freak in an overcrowded neighborhood building. Dr. Wallace clearly hadn't stood inside Bernard's building at ten-forty on a Tuesday morning.
 
 Twenty feet ahead of us down the center lane of the Commons, sophomore Patrick Bennett moved at an unhurried, steady clip through the purple-and-gold banners—his hands resting squarely on the push-handles of his twin sister Nichole's purple manual wheelchair to stabilize his own cerebral-palsy limp while she anchored his pace. Nobody crowded their wheels, and no hall monitor stepped into their path demanding a pass. Just inside the sunlit cafeteria windows to our right, where Mrs. DeMarco patrolled the serving lines in her white hairnet with a stainless-steel spoon tucked into her apron pocket like a marshal's baton, two more sophomore tables were already claiming their usual real estate: Alex Miller leaned over his ultralight titanium frame showing a sketch on his communicator to Chloé Mason while she answered half in rapid French, and one table down, Luna Porter eased onto the bench beside her twin brother Leo's powerchair, one hand resting naturally on his armrest for balance as sophomore Josh Riley trudged miserably past the milk coolers carrying a pair of yellow rubber dumpster gloves. Across the aisle, band sophomores Michael Ragsdale and Ashley Raybourn traded a quiet nod with Freddie and Paige Avery before catching Samantha's eye and lifting two fingers in a calm front-ensemble hello, right as blonde twins Katie and Nathaniel Prairie strolled past with Heather Collins toward the library doors without a single heavy textbook weighing down their shoulders.
 
@@ -2239,29 +2449,31 @@ Before we reached our quiet corner table, however, Mrs. Miller from the front-of
 
 Samantha read the two handwritten lines behind her rectangular glasses. Her jaw tightened by a fraction of an inch, though her voice stayed completely level when she leaned down beside my ear.
 
-"Central Office sent two curriculum auditors over from George Mason Drive unannounced," Samantha told me quietly. "They asked the front desk to pull you out of second block to review your schedule and locker assignment."
+"Central Office sent two curriculum auditors over from George Mason Drive unannounced," Samantha told me quietly. "Two men we don't know. They asked the front desk to pull you out of second block to review your schedule and locker assignment."
 
-Every muscle across my ribs pulled taut at once. My left hand jerked inward against my lap tray.
+Two unknown men from Central Office. Every muscle across my ribs pulled taut at once, my left hand jerking inward against my lap tray as April twenty-fifth flashed cold behind my eyes.
 
-"Easy—nobody pulled you anywhere," Samantha added immediately, resting her warm palm flat between my shoulder blades until my breath caught again. "Read the bottom line, Toby. Principal Morgan intercepted them at the counter, told them nobody summons you out of class in his building, and had his secretary call Rueger Street thirty minutes ago. Grandmother, Abbey, and Sarah just pulled into the front visitor spaces."
+"Easy—nobody pulled you anywhere," Samantha added immediately, resting her warm palm flat between my shoulder blades until my breath caught again. "Read the bottom line, Toby. Bernard intercepted them at the counter, told them nobody summons you out of class in his building, and had Mrs. Miller call Rueger Street thirty minutes ago. Grandmother, Abbey, and Sarah just pulled into the front visitor spaces, and the brass kickstop is down on Bernard's door."
+
+My heart was still thumping hard against my sternum, yet that single verified fact—*Bernard's office, brass kickstop down, exact sightlines we mapped on August thirty-first*—stopped the climb before it could lock my chest. I wasn't rolling blind into Mr. Harrison's cinderblock box. I already knew every inch of carpet between that attendance counter and Bernard's oak desk.
 
 ***
 
 #### 11:05 AM — Thirty-Four Years & Disappointed Eyes
 
-When Samantha wheeled me past the main attendance counter five minutes later, the heavy walnut door to the Principal's Office wasn't closed.
+When Samantha wheeled me past the main attendance counter five minutes later, the walnut door stood wedged wide open at the exact ninety-degree angle we had practiced four days before Labor Day.
 
-A brass flip-down kickstop held the oak slab wedged wide open against the beige carpet, leaving an unobstructed four-foot sightline straight back out to the sunlit row of blue hallway lockers. Standing calmly just inside that open threshold—arms relaxed at their sides in plain dark-navy t-shirts, their six-foot-four shoulders filling the top of the doorway without saying a word—were Abbey and Sarah. Grandmother Eleanor already sat poised in one of the wooden guest chairs beside the desk, her navy blazer buttoned and her leather legal portfolio resting unopened across her knees.
+Standing calmly just inside that open threshold—arms relaxed at their sides in plain dark-navy t-shirts, their six-foot-four shoulders filling the top of the doorway so nothing on earth could block our exit—were Abbey and Sarah. Grandmother Eleanor already sat poised in one of the wooden guest chairs beside the desk, her navy blazer buttoned and her leather legal portfolio resting unopened across her knees.
 
-Seated in two plastic side chairs near the filing cabinets were the visitors from the Municipal Center: a thin, impeccably pressed man in his late thirties wearing a maroon silk tie—whose laminated division badge read *Kenneth Hollis, Coordinator of Secondary Curriculum & Magnet Alignment*—and a younger Risk Management compliance clerk balancing a three-inch white binder on his knees.
+Off to the side near the filing cabinets sat the two strangers who had made my pulse spike: a thin, impeccably pressed man in his late thirties wearing a maroon silk tie—whose laminated division badge read *Kenneth Hollis, Coordinator of Secondary Curriculum & Magnet Alignment*—and a younger Risk Management compliance clerk balancing a three-inch white binder on his knees. Samantha angled my wheelchair cleanly beside Grandmother Eleanor so my back stayed toward Abbey, Sarah, and the open hallway lockers rather than the two visitors.
 
-And behind the broad walnut desk sat Principal Bernard Morgan.
+And ten feet away behind the broad walnut desk—in the exact spot my eyes had mapped three weeks ago—sat Bernard.
 
-I had seen him from a distance in the Commons every morning since September fifth—a distinguished Black man in his early sixties with neatly trimmed salt-and-pepper hair, a thick dark mustache, a tailored tan jacket, and a ceramic coffee mug always within reach—chatting easily with seniors about football scores or reminding freshmen to tuck in their lanyards. Around the band room, upperclassmen talked about him with a very specific kind of reverence. If you did right by people in Northwood High School, Bernard Morgan—who asked every teenager in the building to drop the title and simply call him Bernard—was the warmest, most approachable father figure on Kempsville Road. And if you bullied somebody or crossed a hard moral line, he never turned red in the face, never slammed his palm on a desk, and never shouted; he simply looked at you across that walnut blotter with the quiet, heavy grief of a disappointed dad, which six-foot linebackers swore was ten times worse than detention.
+Around the band room, upperclassmen talked about Northwood's founding principal with a very specific kind of reverence. If you did right by people in his building, Bernard was the warmest, most approachable father figure on Kempsville Road. And if you bullied somebody or crossed a hard moral line, he never turned red in the face, never slammed his palm on a desk, and never shouted; he simply looked at you across that walnut blotter with the quiet, heavy grief of a disappointed dad, which six-foot linebackers swore was ten times worse than detention.
 
-Right now, resting both hands flat and unhurried on his leather blotter, Bernard Morgan was giving that exact disappointed-dad look to Kenneth Hollis.
+Right now, resting both hands flat and unhurried on his leather blotter beside his tan ceramic mug, Bernard was giving that exact disappointed-dad look to Kenneth Hollis.
 
-"Now that Tobias, Samantha, and all three of Tobias's legal guardians are present," Bernard said, his baritone deep, unhurried, and no louder than an afternoon library conversation, "go ahead and repeat for Mrs. Whitmore what you told my secretary at ten-fifteen, Ken."
+"Now that Tobias, Samantha, and all three of Tobias's legal guardians are present," Bernard said, his baritone deep, unhurried, and no louder than the quiet hallway voice I already knew, "go ahead and repeat for Mrs. Whitmore what you told my secretary at ten-fifteen, Ken."
 
 Hollis cleared his throat, visibly uncomfortable with Abbey and Sarah eclipsing the hallway light behind his shoulder, and opened his white binder.
 
@@ -2279,7 +2491,7 @@ Grandmother Eleanor unlatched her brass portfolio clasp. Behind my chair, Abbey'
 
 Neither of them even had to speak first.
 
-Bernard Morgan slowly picked up his reading glasses from his blotter, folded them once, and set them gently beside his ceramic coffee mug. He didn't raise his voice a single decibel. Instead, he looked across the walnut desk at Hollis with the bone-deep weariness of a lifelong teacher watching grown adults play games with a fourteen-year-old kid's peace of mind.
+Bernard slowly picked up his reading glasses from his blotter, folded them once, and set them gently beside his ceramic mug. He didn't raise his voice a single decibel. Instead, he looked across the walnut desk at Hollis with the bone-deep weariness of a lifelong teacher watching grown adults play games with a fourteen-year-old kid's peace of mind.
 
 "Ken," Bernard said quietly. "How long have you been over at the Administration Building? Three years?"
 
@@ -2311,21 +2523,21 @@ Kenneth Hollis snapped his three-inch white binder shut so fast the steel rings 
 
 ***
 
-#### 11:30 AM — The Third Name on the List
+#### 11:30 AM — From Baseline Green to Locked in Stone
 
 For five seconds after their footsteps faded across the lobby linoleum, nobody inside the office spoke.
 
-I realized with a sudden, quiet jolt that my breathing hadn't spiked once.
+Back on August thirty-first, sitting on the hallway carpet line outside this exact room, I had told Sarah that Bernard's baseline was green—pending how September went when real pressure hit.
 
-In twenty-five minutes of institutional conflict between two adult men, nobody had shouted. Nobody had slammed a folder. The wooden office door behind me had stayed wedged wide open to the sunlit lockers the entire time, and Bernard Morgan hadn't stepped out from behind his walnut desk once to crowd my wheelchair.
+Real pressure had just walked straight through the front doors wearing Central Office badges, and in twenty-five minutes of institutional conflict, Bernard hadn't raised his voice once. He hadn't let a stranger near my classroom door. He hadn't stood up over my chair, and the brass kickstop behind my wheels hadn't budged a millimeter.
 
-Even now, with Central Office gone, he didn't puff out his chest or turn toward Grandmother Eleanor looking for applause. Instead, he uncapped a black fountain pen, signed his name across the bottom of a canary-yellow Principal's Standing Directive sheet, and stapled it neatly inside the front flap of my manila student folder—right where every secretary, substitute clerk, and assistant principal at the front counter would see it before touching my schedule.
+Even now, with Central Office gone, he didn't puff out his chest or turn toward Grandmother Eleanor looking for applause. Instead, he uncapped his black fountain pen, signed his name across the bottom of a canary-yellow Principal's Standing Directive sheet, and stapled it neatly inside the front flap of my manila student folder—right where every secretary, substitute clerk, and assistant principal at the front counter would see it before touching my schedule.
 
-Then Bernard looked directly across the desk at me, not over my head at Samantha or Grandmother Eleanor, and the disappointed-dad gravity melted completely off his face—replaced by an easy, unhurried, unmistakably kind fatherly smile beneath his mustache.
+Then Bernard looked directly across the desk at me, not over my head at Samantha or Grandmother Eleanor, and the disappointed-dad gravity melted completely off his face—replaced by the same easy, unhurried, unmistakably kind fatherly smile I had watched across the Commons for two straight weeks.
 
-"Sorry they interrupted your lunch, Toby," Bernard said warmly, resting one hand beside his coffee mug ten feet away. "Most students around here drop the Mr. Morgan stuff and just call me Bernard. I've got three school years left before I turn in my keys at the end of June two thousand three—which means for your freshman, sophomore, and junior years, nobody from Central Office gets past that counter to bother you or your sister. You belong right here at Northwood."
+"Sorry they interrupted your lunch, Toby," Bernard said warmly, resting one hand beside his ceramic mug ten feet away. "I've got three school years left before I turn in my keys at the end of June two thousand three—which means for your freshman, sophomore, and junior years, nobody from Central Office gets past that counter to bother you or your sister. You belong right here at Northwood."
 
-![Inside Principal Bernard Morgan's warm walnut-paneled office at Northwood High School with the wooden hallway door propped open to sunlit blue lockers, veteran principal Bernard Morgan smiles warmly across his desk beside his coffee mug as fourteen-year-old Toby Mercer sits calmly in his manual wheelchair tapping his angled speech board, flanked by sixteen-year-old Samantha, silver-haired Grandmother Eleanor Whitmore, and six-foot-four twins Abbey and Sarah Callahan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e003-c005-p001-bernard-morgan-northwood-office.jpg#fullwidth)
+![Inside Principal Bernard Morgan's warm walnut-paneled office at Northwood High School with the wooden hallway door propped open to sunlit blue lockers, veteran principal Bernard Morgan smiles warmly across his desk beside his ceramic mug as fourteen-year-old Toby Mercer sits calmly in his manual wheelchair tapping his angled speech board, flanked by sixteen-year-old Samantha, silver-haired Grandmother Eleanor Whitmore, and six-foot-four twins Abbey and Sarah Callahan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e003-c006-p001-bernard-morgan-northwood-office.jpg#fullwidth)
 
 Beside me, Grandmother Eleanor inclined her silver head by half an inch—the highest mark of professional respect she ever awarded anyone outside Rueger Street—while Samantha's hand relaxed completely against my left push-handle.
 
@@ -2335,15 +2547,15 @@ I didn't look up at Samantha for permission, and I didn't rush my fingers. Reach
 
 The flat synthesized voice carried cleanly across the walnut desk.
 
-Just like Mr. Panoff and Mr. Terray back in August, Bernard didn't gush, didn't tilt his head with syrupy wonder, and didn't walk around the desk to pat my shoulder. He simply lifted his ceramic coffee mug half an inch in a quiet, man-to-man salute, the crinkles deepening warmly at the corners of his eyes.
+Just like Mr. Panoff and Mr. Terray back in August—and just like he had done when I tested him from the doorway four days before Labor Day—Bernard didn't gush, didn't tilt his head with syrupy wonder, and didn't walk around the desk to pat my shoulder. He simply lifted his ceramic mug half an inch in a quiet, man-to-man salute, the crinkles deepening warmly at the corners of his eyes.
 
 "Anytime, Toby," Bernard said. "Samantha, I wrote a pass on the counter so Mrs. DeMarco holds two warm trays for you both before fourth block. Go eat your lunch."
 
 As Samantha pivoted my chair smoothly back through the propped-open doorway between Abbey and Sarah—my cousins falling effortlessly into flank beside Grandmother Eleanor to walk us as far as the Commons doors—the sixty-hertz hum of the hallway tiles rose back up through my footrests like a steady bassline.
 
-Two years ago on the highway out of Kentucky, the world outside our blackout curtains had held zero safe men. By August it had held two, down in the Fine Arts wing behind a conductor's stand and a socket wrench.
+Two years ago on the highway out of Kentucky, the world outside our blackout curtains had held zero safe men. By the first week of August it had held two, down in the Fine Arts wing behind a conductor's stand and a socket wrench.
 
-Now, rolling back toward the sunlit cafeteria windows where half a dozen other brothers and sisters were holding the exact same line at their own tables, my brain quietly logged a third name in stone right at the front door of the building.
+Now, after three slow summer steps from the blue awning to the brass kickstop—and twenty-five quiet minutes watching our principal shield my chair without ever raising his voice—my brain moved Bernard Morgan from *baseline green* to locked in stone right at the front door of the building.
 
 # Book 4: Silent Whispers
 
