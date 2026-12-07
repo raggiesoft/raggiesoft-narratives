@@ -1897,7 +1897,7 @@ Out slid a single-page freshman master schedule printed six weeks earlier than n
 
 Sarah picked up the schedule sheet, her eyebrows rising a millimeter behind her lenses. "Well. Somebody at Special Education headquarters called Northwood and told them not to touch Toby's folder without insulated gloves."
 
-She turned the page toward Samantha and me. Highlighted neatly in yellow were every single line item Abbey had dictated across the laminate table at Morrison Middle: Locker 118 in the Fine Arts corridor assigned jointly to rising junior Samantha Mercer and incoming freshman Tobias Mercer; synchronized third-bell lunch; an unrestricted student elevator keycard waiting at the front desk; private family automobile arrival and dismissal; Honors Geometry and self-paced Advanced Calculus testing clearance right inside Northwood; and seventh-period Symphonic Band — Front Ensemble.
+She turned the page toward Samantha and me. Highlighted neatly in yellow were every single line item Abbey had dictated across the laminate table at Morrison Middle: Locker 118 in the Fine Arts corridor assigned jointly to rising junior Samantha Mercer and incoming freshman Tobias Mercer; synchronized third-bell lunch; standing student-and-sibling elevator permission waiting at the front desk; private family automobile arrival and dismissal; Honors Geometry and self-paced Advanced Calculus testing clearance right inside Northwood; and seventh-period Symphonic Band — Front Ensemble.
 
 Samantha stared at the printed locker number, the tension she had been carrying in her shoulders since Tuesday's disaster at Galaxy Fitness finally loosening by an inch. "Locker 118 is thirty feet from the band room doors," she said softly. "Flat tile the whole way. Zero stairs."
 
@@ -2219,7 +2219,7 @@ Yet back inside that band room—because my sister had built the bridge ten minu
 
 ## Chapter 5: Fifteen Feet Under the Blue Awning (August 10 – 31, 2000)
 
-### Part 1: The Blue Awning & The Brass Elevator Key
+### Part 1: The Blue Awning & The Elevator Pass
 
 **Date:** 2000-08-10 at 08:45 America/New_York
 
@@ -2231,7 +2231,7 @@ Seven days had passed since Mr. Panoff penciled a quarter rest into measure twel
 
 Then Eleanor read the third checkbox down the orientation sheet aloud.
 
-"Student elevator key sign-out and duplicate-textbook authorization," Eleanor read evenly. "Main Administrative Office. Weekdays between eight-thirty and three."
+"Student elevator pass sign-out and duplicate-textbook authorization," Eleanor read evenly. "Main Administrative Office. Weekdays between eight-thirty and three."
 
 My left hand jerked hard against my lap tray before my brain could catch it, knocking my spoon sideways off my napkin onto the hardwood floor.
 
@@ -2241,11 +2241,11 @@ None of them needed me to type why those three words—*Main Administrative Offi
 
 A band room with twenty-foot ceilings and open bay doors wasn't an office. An office had narrow walls, laminate counters, closed wooden doors, and adult men in ties holding folders with my name on them. Four months ago at Morrison Middle School, an eighth-grade counselor named Mr. Harrison had summoned me into an administrative office without my family, shut the door behind my wheelchair, and leaned into my face telling me I didn't need to follow my big sister around anymore. Even knowing Northwood's principal had mailed my highlighted schedule back in July, the thought of rolling past a front counter toward another male administrator's doorway made my ribs feel two sizes too small for my lungs.
 
-"Samantha and I can sign for the elevator key ourselves while Tobias stays in the car with Sarah," Abbey offered at once, already routing around the obstacle.
+"Samantha and I can sign for the elevator pass ourselves while Tobias stays in the car with Sarah," Abbey offered at once, already routing around the obstacle.
 
 Samantha shook her head slowly, pushing her rectangular glasses up the bridge of her nose as she watched my breathing level out beneath her hand.
 
-"That gets us through August, Abbey, not September," Samantha said quietly. "Principal Morgan is out in the Commons every single morning during bell change. He walks the lunch lines, he checks the bus loop, and his office sits ten feet inside the only unlocked front door in the building. If Toby sees him in a tie on the first day of school with two thousand kids yelling in the foyer and hasn't mapped his face or his voice yet, Toby's going to freeze right inside the airlock."
+"That gets us through August, Abbey, not September," Samantha said quietly. "There isn't even a physical key on the Stairway A elevator—it's just normal push-buttons like any regular elevator, and the only thing stopping two thousand kids from riding it is getting yelled at or written up if a teacher catches you stepping out without permission. Having our dual pass keeps hall monitors off my back when I ride with Toby, sure—but Principal Morgan is out in the Commons every single morning during bell change. He walks the lunch lines, he checks the bus loop, and his office sits ten feet inside the only unlocked front door in the building. If Toby sees him in a tie on the first day of school with two thousand kids yelling in the foyer and hasn't mapped his face or his voice yet, Toby's going to freeze right inside the airlock."
 
 Grandmother Eleanor studied me for three calm seconds. Then she folded her linen napkin, stood up from her chair, and walked over to the corded wall telephone beside the china cabinet.
 
@@ -2253,7 +2253,7 @@ Grandmother Eleanor studied me for three calm seconds. Then she folded her linen
 
 She dialed the seven digits printed at the top of the orientation sheet. When the front-desk secretary answered and transferred the line, Eleanor didn't raise her voice, and she didn't lead with Richmond statutes.
 
-"Good morning, Principal Morgan. This is Eleanor Whitmore, calling regarding incoming ninth-grader Tobias Mercer," Eleanor said clearly. "Yes, we received your July schedule packet, and it was thoroughly prepared. I am calling regarding the elevator key sign-out. Tobias is non-verbal, utilizes a manual wheelchair, and carries a documented trauma startle response around unfamiliar adult men and enclosed administrative offices—exacerbated considerably in April by an unscheduled guidance-office incident at his middle school. Pushing him cold into your office suite is counterproductive."
+"Good morning, Principal Morgan. This is Eleanor Whitmore, calling regarding incoming ninth-grader Tobias Mercer," Eleanor said clearly. "Yes, we received your July schedule packet, and it was thoroughly prepared. I am calling regarding the elevator permission pass sign-out. Tobias is non-verbal, utilizes a manual wheelchair, and carries a documented trauma startle response around unfamiliar adult men and enclosed administrative offices—exacerbated considerably in April by an unscheduled guidance-office incident at his middle school. Pushing him cold into your office suite is counterproductive."
 
 Eleanor paused, listening.
 
@@ -2265,7 +2265,7 @@ Eleanor hadn't even reached her second paragraph, and whoever was speaking on th
 
 She hung up the receiver and turned back toward the table, looking almost faintly surprised.
 
-"He did not ask us to come inside at all," Eleanor told me directly. "He said he has worked with non-verbal students in manual wheelchairs for years, that administrative offices feel like traps when your eye level sits at thirty-six inches, and that he will bring the elevator key out to the sidewalk himself so you remain ten feet from our car door in open air."
+"He did not ask us to come inside at all," Eleanor told me directly. "He said he has worked with non-verbal students in manual wheelchairs for years, that administrative offices feel like traps when your eye level sits at thirty-six inches, and that he will bring the laminated elevator pass out to the sidewalk himself so you remain ten feet from our car door in open air."
 
 My shoulders stayed tight, still waiting for the catch—yet slowly, cautiously, I reached over to my board and tapped one word.
 
@@ -2285,25 +2285,25 @@ At nine-thirty on the dot, the far-left glass entrance door clicked open.
 
 One man stepped out onto the walkway alone.
 
-He was Black, somewhere in his early sixties, with neatly trimmed salt-and-pepper hair receding slightly at the temples, a thick dark mustache, and the unhurried, grounded posture of someone who had walked school hallways for decades without ever needing to rush. Because it was August and classes were out, he wasn't wearing a heavy suit jacket—just a crisp short-sleeve white dress shirt, a muted earth-tone tie, pressed tan slacks, and a gold wristwatch. In his right hand he carried a plain tan ceramic mug; in his left hung a shiny brass elevator key clipped to a royal-purple Northwood lanyard.
+He was Black, somewhere in his early sixties, with neatly trimmed salt-and-pepper hair receding slightly at the temples, a thick dark mustache, and the unhurried, grounded posture of someone who had walked school hallways for decades without ever needing to rush. Because it was August and classes were out, he wasn't wearing a heavy suit jacket—just a crisp short-sleeve white dress shirt, a muted earth-tone tie, pressed tan slacks, and a gold wristwatch. In his right hand he carried a plain tan ceramic mug; in his left hung a laminated white-and-gold elevator permission pass clipped to a royal-purple Northwood lanyard.
 
 My hands clamped instantly onto my armrests as my brainstem ran threat geometry on his stride.
 
 Ten paces out from the glass doors—still a full fifteen feet away from my front casters, on the far side of a low red-brick planter wall supporting one of the blue awning posts—Principal Bernard Morgan stopped walking completely.
 
-He didn't lean over the brick wall. He didn't extend a hand toward Grandmother Eleanor or Samantha to shake, because walking closer to shake their hands would have cut my fifteen-foot buffer in half. Instead, he set the purple lanyard and its brass key neatly down on the flat brick cap of the planter wall halfway between us, stepped smoothly back to his fifteen-foot mark, and wrapped *both* hands loosely around his ceramic mug at chest height.
+He didn't lean over the brick wall. He didn't extend a hand toward Grandmother Eleanor or Samantha to shake, because walking closer to shake their hands would have cut my fifteen-foot buffer in half. Instead, he set the purple lanyard and its laminated pass neatly down on the flat brick cap of the planter wall halfway between us, stepped smoothly back to his fifteen-foot mark, and wrapped *both* hands loosely around his ceramic mug at chest height.
 
 Even through the static humming behind my ears, the mechanics of that tiny choice registered like clean math. Both of his hands were occupied, visible, and still.
 
 "Morning, Mrs. Whitmore. Morning, Samantha," Principal Morgan said, his voice a warm, unhurried baritone pitched deliberately at half conversational volume so it wouldn't echo off the metal awning overhead. He glanced once toward me—not staring, not bending down at the waist with a big performative grin, just giving the exact calm, respectful nod you give a neighbor across a driveway. "Morning, Toby."
 
-![In bright August morning sunlight beneath Northwood High School's royal-blue metal Lions Way walkway awning, Principal Bernard Morgan stands calmly fifteen feet back on the empty sidewalk holding a ceramic mug in both hands after setting a purple-lanyard brass elevator key on a low red-brick planter wall, while fourteen-year-old Toby Mercer watches cautiously from his manual wheelchair beside Samantha, Grandmother Eleanor, and six-foot-four twins Abbey and Sarah Callahan near their parked sedan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e003-c005-p001-bernard-lions-way-awning-key.jpg#fullwidth)
+![In bright August morning sunlight beneath Northwood High School's royal-blue metal Lions Way walkway awning, Principal Bernard Morgan stands calmly fifteen feet back on the empty sidewalk holding a ceramic mug in both hands after setting a purple-lanyard laminated elevator pass on a low red-brick planter wall, while fourteen-year-old Toby Mercer watches cautiously from his manual wheelchair beside Samantha, Grandmother Eleanor, and six-foot-four twins Abbey and Sarah Callahan near their parked sedan.]({{CDN}}/raggiesoft-books/images/scenes/samantha/e003-c005-p001-bernard-lions-way-awning-pass.jpg#fullwidth)
 
 "Good morning, Mr. Morgan," Eleanor replied evenly. "These are Tobias and Samantha's cousins and co-guardians, Abigail and Sarah Callahan."
 
 Principal Morgan didn't blink or gawk at two six-foot-four twenty-year-olds flanking our sedan—he simply offered Abbey and Sarah the same polite, unruffled nod.
 
-"Glad to meet you both," he said calmly. "I put the Stairway A Dover key on a breakaway lanyard on the brick there so Samantha can grab it on your way out, and my custodian already pulled a duplicate set of Honors Geometry and ninth-grade English hardcovers to stay upstairs in Rooms 212 and 204 so Toby never has to balance ten pounds of paper on his lap tray. Your orientation checklist stays marked complete in my drawer—nobody needs to come inside the office building today."
+"Glad to meet you both," he said calmly. "I put Toby and Samantha's joint elevator pass on a breakaway lanyard on the brick there—the Stairway A elevator just uses standard call and floor buttons with no key lock, so clipping that to his bag or Samantha's lanyard just lets hall teachers see at a glance that both of them have standing office permission—and my custodian already pulled a duplicate set of Honors Geometry and ninth-grade English hardcovers to stay upstairs in Rooms 212 and 204 so Toby never has to balance ten pounds of paper on his lap tray. Your orientation checklist stays marked complete in my drawer; nobody needs to come inside the office building today."
 
 Samantha's shoulders eased half an inch beside my wheel. "Thank you, Mr. Morgan," she said. "Is the building open after front-ensemble camp in two weeks if Toby and I just want to practice the elevator turn into Stairway A while the halls are empty?"
 
@@ -2317,11 +2317,11 @@ He turned cleanly, pulled open the far-left glass door, and walked back inside *
 
 For ten seconds, only the cicadas hummed in the crape myrtles.
 
-Samantha stepped forward to the low brick planter wall, picked up the purple lanyard with its gleaming brass Dover key, and laid it gently across my lap tray. Beside the rear bumper, Sarah glanced down at her wristwatch and met Abbey's eyes behind their wire-rimmed glasses.
+Samantha stepped forward to the low brick planter wall, picked up the purple lanyard with its laminated pass card, and laid it gently across my lap tray. Beside the rear bumper, Sarah glanced down at her wristwatch and met Abbey's eyes behind their wire-rimmed glasses.
 
 "Fifteen feet the whole time," Sarah murmured quietly. "Hands on the mug. Walked inside first."
 
-I stared down at the cool brass key resting against my cargo shorts, waiting for the familiar delayed adrenaline tremor to hit my wrists.
+I stared down at the smooth plastic pass resting against my cargo shorts, waiting for the familiar delayed adrenaline tremor to hit my wrists.
 
 Nothing shook. He hadn't asked me a single question, hadn't stepped an inch past the brick planter, and hadn't made me set one wheel inside an office—which meant two Thursdays from now, rolling inside the empty Commons wouldn't feel like walking blind into a trap.
 
@@ -2331,9 +2331,9 @@ Nothing shook. He hadn't asked me a single question, hadn't stepped an inch past
 
 #### 1:15 PM — Thursday, August 24: Fresh Hydraulic Oil & Saving Syllables
 
-Two Thursdays later, my brass key slid into the brushed-steel call plate inside the Stairway A alcove and turned with a crisp, frictionless click.
+Two Thursdays later, I rolled into the Stairway A alcove and pressed the round brushed-steel up button with my own right knuckle, watching the pale indicator ring light up at once.
 
-For twenty minutes after early-afternoon pit sectionals wrapped up, Samantha and I had the cavernous ground floor of Northwood High School almost entirely to ourselves while Abbey and Sarah waited on a shaded concrete bench just outside the glass vestibule doors. Starting from Locker 118 outside the band room, I had propelled my own push-rims down the thin industrial carpet of the Blue Mile—feeling the slight rolling drag in my triceps—practiced turning ninety degrees into the Stairway A alcove, rode the hydraulic Dover elevator cab up to Room 212 to verify my standalone accessible table by the window, and ridden smoothly back down without a single bell ringing overhead.
+For twenty minutes after early-afternoon pit sectionals wrapped up, Samantha and I had the cavernous ground floor of Northwood High School almost entirely to ourselves while Abbey and Sarah waited on a shaded concrete bench just outside the glass vestibule doors. Starting from Locker 118 outside the band room, I had propelled my own push-rims down the thin industrial carpet of the Blue Mile—feeling the slight rolling drag in my triceps—practiced turning ninety degrees into the Stairway A alcove, pressed button 2 inside the hydraulic Summit Vector elevator cab to verify my standalone accessible table by the window in Room 212, and ridden smoothly back down without needing a key or hearing a single bell ring overhead.
 
 As we rolled back out through the electromagnet fire doors into the wide-open Commons, however, my hands braked instinctively to half-speed on my push-rims.
 
@@ -2413,7 +2413,7 @@ Deliberately—because *I* wanted to test how my synthesized voice sounded insid
 
 Just like Mr. Panoff behind his conductor's stand on August third, Bernard didn't beam like a proud game-show host, didn't soften his tone into syrup, and didn't shift an inch closer across the desk. A genuine, crinkly fatherly smile touched beneath his mustache, and he nodded once at me like one practical man thanking another for an inspection report.
 
-"Glad to hear it, Toby," Bernard said evenly. "And if a single hinge, key, or classroom desk in this building ever gives you grief, that brass kickstop stays down on my door from seven in the morning till four. You just roll up to the carpet line and let me know. See you all Tuesday morning."
+"Glad to hear it, Toby," Bernard said evenly. "And if a single hinge, call button, or classroom desk in this building ever gives you grief, that brass kickstop stays down on my door from seven in the morning till four. You just roll up to the carpet line and let me know. See you all Tuesday morning."
 
 Two minutes later, rolling back out beneath the blue metal awning of Lions Way toward our parked car, my ribs felt completely light inside my t-shirt.
 

@@ -1523,7 +1523,7 @@ Dr. Carter's face warmed with an immediate, reassuring smile.
 
 Dr. Carter pulled three prescription and accommodation forms from her folder and signed them right on the bedside tray table.
 
-"First," Dr. Carter said, "I have signed an urgent hospital prescription for two SwiftChair compact, portable take-apart power wheelchairs—small-footprint motorized chairs with ten-inch drive wheels, right-hand armrest joysticks, and removable battery boxes and seats that you can break down to fit inside the trunk of your sedan, David, along with a smooth composite transfer sliding board so Nathaniel and Katie can slide horizontally from their wheelchair seats onto the back seat of the car or onto their beds without ever putting weight on their legs. Second, Hospital Physical Therapy is bringing up two loaner wheelchairs and a transfer board right now so Dad can take you home safely tonight until the custom powerchairs are delivered in two weeks. And third, here is your updated Section 504 Plan for Northwood High School: elevator keys, duplicate classroom textbooks so you never lift a heavy bag, and full-time wheelchair access starting Monday morning."
+"First," Dr. Carter said, "I have signed an urgent hospital prescription for two SwiftChair compact, portable take-apart power wheelchairs—small-footprint motorized chairs with ten-inch drive wheels, right-hand armrest joysticks, and removable battery boxes and seats that you can break down to fit inside the trunk of your sedan, David, along with a smooth composite transfer sliding board so Nathaniel and Katie can slide horizontally from their wheelchair seats onto the back seat of the car or onto their beds without ever putting weight on their legs. Second, Hospital Physical Therapy is bringing up two loaner wheelchairs and a transfer board right now so Dad can take you home safely tonight until the custom powerchairs are delivered in two weeks. And third, here is your updated Section 504 Plan for Northwood High School: official elevator permission, duplicate classroom textbooks so you never lift a heavy bag, and full-time wheelchair access starting Monday morning."
 
 Dad picked up the signed forms, then leaned down between our two hospital beds and wrapped one arm around Katie and one arm around me, kissing the top of Katie's head and then mine just above our bruised foreheads.
 
@@ -1687,7 +1687,7 @@ Out in the cavernous hub of the Commons beneath the blue steel roof trusses, thr
 
 For two autistic sixteen-year-olds whose ten-inch drive wheels rattled like jackhammers over the deep grout lines of the Commons tiles, forty-five minutes in that roaring echo chamber was out of the question.
 
-Thankfully, clipped behind our brass elevator keys were two laminated Section 504 library passes. Steering side by side across the Commons to the tall glass-walled entrance of the Northwood High School Library, I pushed the accessible door plate, and Katie and I glided inside.
+Thankfully, clipped behind our laminated elevator permission passes were two Section 504 library passes. Steering side by side across the Commons to the tall glass-walled entrance of the Northwood High School Library, I pushed the accessible door plate, and Katie and I glided inside.
 
 Crossing that threshold was like rolling through an airlock into outer space.
 
@@ -1757,7 +1757,7 @@ Waiting until she was ten feet away, Katie leaned sideways across our armrests, 
 
 **Date:** 2001-10-15 at 07:10 America/New_York
 
-#### Monday, October 15, 2001, 7:10 AM — Rolling the "Blue Mile" & The Brass Elevator Key
+#### Monday, October 15, 2001, 7:10 AM — Rolling the "Blue Mile" & Pushing the Call Button
 
 "Keep your speed dial on two until we clear the Commons tiles, Nate, or the vibration is going to rattle our teeth right out of our heads," Katie said with a wry smile on Monday morning as the two of us rolled our compact SwiftChair power wheelchairs through the pinned-open double fire doors of Northwood High School.
 
@@ -1767,21 +1767,21 @@ It was the start of our second full week navigating eleventh grade on four wheel
 
 ![Inside the sunlit locker-lined hallway of Northwood High School in Virginia Beach in October 2001, sixteen-year-old blonde fraternal twins Katie and Nathaniel Prairie roll side by side in their compact SwiftChair power wheelchairs holding inner hands with warm, confident smiles]({{CDN}}/raggiesoft-books/images/scenes/katie/b003/oct_2001_northwood_high_four_wheels_hallway_katie_nathaniel.jpg)
 
-Back in September, walking from the morning bus loop to first period had left our calves cramping, our knees trembling, and our shoulders aching from the weight of our backpacks before the first bell even rang. Now, thanks to the Section 504 Medical Mobility Plan that Dr. Carter had signed and Dad had walked into the principal's office, neither Katie nor I carried a single textbook between classes. A duplicate set of our Junior-year textbooks sat on a designated shelf in each of our classrooms, and clipped to our lanyard ID badges alongside our house keys were two shiny brass Vanguard Elevator keys issued by the school custodian.
+Back in September, walking from the morning bus loop to first period had left our calves cramping, our knees trembling, and our shoulders aching from the weight of our backpacks before the first bell even rang. Now, thanks to the Section 504 Medical Mobility Plan that Dr. Carter had signed and Dad had walked into the principal's office, neither Katie nor I carried a single textbook between classes. A duplicate set of our Junior-year textbooks sat on a designated shelf in each of our classrooms, and clipped to our lanyard ID badges alongside our house keys were two laminated purple-and-gold Main Office elevator passes.
 
 Socially, however, showing up to your Junior year of high school in matching power wheelchairs was like dropping a boulder into the middle of a swimming pool.
 
 As Katie and I glided side by side down the right-hand lane of the Blue Mile with our right index fingers resting lightly on our armrest joysticks, the noisy wall of lockers ahead of us reacted the exact same way it had all last week. Conversations dropped to sudden, awkward whispers as we rolled past. Kids who had known us since sixth grade either stared straight down at their sneakers as if looking at a power wheelchair might be rude, or leaped three feet out of our path against the lockers as though we were driving runaway forklifts.
 
-When we reached the B-Wing stairwell at the end of the hall—where two hundred students were jostling up the concrete steps toward the second floor—I pulled my brass key on its retractable lanyard reel, inserted it into the keyhole beside the heavy gray door of the school's service elevator, and turned it clockwise.
+When we reached the stairwell alcove—where two hundred students were jostling up the concrete steps toward the second floor because riding the elevator without permission meant getting yelled at or written up on the spot—I simply rolled up to the wall panel and pressed the ordinary round call button beside the heavy gray door of the school's hydraulic elevator.
 
-With a slow mechanical clunk, the sliding metal door rattled open, releasing the familiar scent of lemon floor wax and damp mop buckets. Katie and I rolled our compact power chairs straight inside side by side, and as the door slid shut, sealing out the roar of the stairwell, Katie reached her left hand across the two inches between our armrests and laced her fingers through mine.
+With a slow mechanical clunk, the sliding metal door rattled open, releasing the familiar scent of lemon floor wax and damp mop buckets. Katie and I rolled our compact power chairs straight inside side by side, I pressed button 2 on the cab panel, and as the door slid shut, sealing out the roar of the stairwell, Katie reached her left hand across the two inches between our armrests and laced her fingers through mine.
 
 "Did you see Todd Jenkins jump into the water fountain alcove when we turned the corner by the trophy case?" I asked as the old hydraulic elevator groaned upward toward the second floor at roughly half a mile an hour.
 
 "He nearly knocked his own varsity jacket off his shoulder," Katie laughed, squeezing my hand as the floor indicator light blinked from 1 to 2. "Remind me again why we used to be afraid of using this elevator?"
 
-"Because we didn't know how nice it was to get to first block without our legs shaking," I said honestly as the elevator chimed and the door rattled open onto the upstairs landing. "See you at ten-fifty-five at our table?"
+"Because getting caught pressing that button without a pass gets you yelled at from halfway down the hall—and we didn't know how nice it was to get to first block without our legs shaking," I said honestly as the elevator chimed and the door rattled open onto the upstairs landing. "See you at ten-fifty-five at our table?"
 
 "Count on it," Katie smiled, giving my hand one last squeeze before we released our fingers and steered in opposite directions down the hall—Katie toward first-block Chemistry on Gold Days, and me toward first-block English.
 

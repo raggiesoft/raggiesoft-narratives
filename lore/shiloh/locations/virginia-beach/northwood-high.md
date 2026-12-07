@@ -69,10 +69,11 @@ era: "Fall 1999 - Spring 2003"
 *   **Flooring:** Thin industrial carpet. Transitioning from the Commons tile to this carpet creates immediate "drag" (rolling resistance).
 *   **Traffic Physics:** The hallway is lined with blue lockers. When open, the navigable width shrinks, forcing a wheelchair user to stay in the "Center Lane," acting as a pace car for all traffic behind them.
 
-### Vertical Access
+### Vertical Access (`Zero Physical Key — Permission & Disciplinary Deterrence`)
 *   **Location:** Stairway A alcove.
-*   **The Machine:** A single Dover elevator (hydraulic model).
-*   **Risk:** It is a single point of failure. If it breaks, the second floor is effectively deleted from the map for the twins.
+*   **The Machine:** A single **Summit Vector** hydraulic passenger elevator with ordinary exterior call buttons and interior `1` / `2` floor buttons (**there is NO physical key or keycard activating the elevator**).
+*   **Permission Rule:** Students are strictly prohibited from riding the elevator without documented Main Office disability/medical permission (`laminated elevator pass`); nothing physically stops an unauthorized student from pressing the call button except the certainty of getting yelled at or written up if caught.
+*   **Risk:** It is a single point of failure (and automatically recalls/locks out on fire-alarm activation). If it breaks, the second floor is effectively deleted from the map for wheelchair users.
 
 
 *   **The Main Office:** Located right of the Main Entrance. The checkpoint for late arrivals.

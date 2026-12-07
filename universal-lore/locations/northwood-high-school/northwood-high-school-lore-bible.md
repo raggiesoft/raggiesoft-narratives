@@ -153,14 +153,15 @@
   in the "Center Lane," acting as a pace car for all traffic behind
   them. 
 
-**Vertical Access**
+**Vertical Access (`Zero Physical Key — Permission & Disciplinary Deterrence`)**
 
-- **Location:** Stairway A alcove. 
+- **Location:** Stairway A alcove.
 
-- **The Machine:** A single **Dover** elevator (hydraulic model). 
+- **The Machine:** A single **Summit Vector** hydraulic passenger elevator operated like any standard commercial elevator via ordinary exterior call buttons and interior `1` / `2` floor buttons. **There is NO physical key or keycard to activate the elevator.**
 
-- **Risk:** It is a single point of failure. If it breaks, the second
-  floor is effectively deleted from the map for the twins. 
+- **Permission Rule:** Normally, students are strictly prohibited from using the elevator without documented Main Office disability/medical permission (`laminated elevator pass`); nothing physically stops an unauthorized student from pressing the call button except the fear of getting yelled at or written up if caught.
+
+- **Risk:** It is a single point of failure (and recalls/locks out automatically during fire alarms). If it breaks, the second floor is effectively deleted from the map for wheelchair users.
 
 **IV. The Administrative Zone & Hygiene**
 
