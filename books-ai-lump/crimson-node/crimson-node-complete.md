@@ -922,6 +922,8 @@ She closed her eyes, resting her chin on top of Ryan's floppy blonde hair. Her s
 
 ![Inside the chandelier-lit Crystal Affairs Banquet Hall ballroom at 10:30 PM on May 15, 1999—seconds before the interruption and before any crown is reached—smiling Matt Miller propels his manual wheelchair across the polished hardwood into a warm golden spotlight toward Courtney Evans standing frozen under a second spotlight while applauding Northwood High seniors and Sarah Miller watch from the perimeter.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-spotlight-before-halt.jpg)
 
+![Seconds later under the glaring Crystal Affairs spotlight, stern dark-suited District Risk Manager Richard Sterling steps behind Matt Miller's manual wheelchair and grips both rear push handles to haul the chair to a sudden stop while barking an order over his shoulder—jolting Matt's radiant smile into wide-eyed, bewildered hurt and confusion as Courtney presses both hands over her mouth in horror across the hardwood and six-foot-four Sarah Miller strides sharply forward from the back edge.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-wheelchair-halt-shock.jpg)
+
 #### 3:30 PM — The Request
 
 The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard’s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner provided a steady drone underneath the steady, rhythmic breathing of Arthur Vance, who stood quietly near the door. 
@@ -1119,6 +1121,8 @@ That second pull—being dragged backward against his will under the searing whi
 ### Part 2: The Aftermath
 
 **Date:** 1999-05-15 at 22:35 America/New_York
+
+![Under the harsh white spotlight cone on the Crystal Affairs Banquet Hall dance floor, eighteen-year-old Matt Miller sobs in heartbreaking sensory overwhelm while gripping the padded armrests of his manual wheelchair as a rattled Richard Sterling steps back behind him, towering six-foot-four sister Sarah Miller charges across the parquet from the left, tearful Courtney Evans hikes up her slate-blue prom gown to sprint toward him from the right, and stricken classmates watch in heartbreak from the tables.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-ballroom-sensory-meltdown-charge.jpg)
 
 ![On the polished hardwood dance floor of Crystal Affairs Banquet Hall with zero crowns anywhere in sight, Courtney Evans kneels at eye level in her slate-blue satin prom gown gently cradling tear-streaked, exhausted Matt Miller's hands to steady his breathing while six-foot-four older sister Sarah Miller stands tall directly behind his manual wheelchair as an unbreakable protective perimeter and Principal Bernard Morgan calmly gestures a dark-suited administrator out the distant rear exit doors.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-ballroom-grounding-perimeter.jpg)
 
