@@ -4,7 +4,7 @@ title: "Crimson Node"
 
 # Book 1: The Illusion
 
-## Chapter 1: The Approach &ndash; Friday, April 23, 1999
+## Chapter 1: The Approach – Friday, April 23, 1999
 
 ### Anomalies
 
@@ -43,7 +43,7 @@ Courtney's face lit up with a brilliant, triumphant smile. The connection was ma
 ![Courtney hugging Matt in the hallway]({{CDN}}/raggiesoft-lore/shiloh/images/story/log-02.jpg#fullwidth)
 <div class="text-muted small mt-2 text-center fst-italic">Courtney unexpectedly embraces Matt after he accepts her movie invitation.</div>
 
-## Chapter 2: The Core Ecosystem &ndash; Friday, April 30, 1999
+## Chapter 2: The Core Ecosystem – Friday, April 30, 1999
 
 ### The Commons & The Fallout
 
@@ -192,7 +192,7 @@ Sarah squeezed him tighter, rocking him slightly. "Hey," she said softly, forcin
 
 Matt closed his eyes, leaning into the only anchor he had left as the storm raged on outside.
 
-## Chapter 3: The Triple Birthday &ndash; Sunday, May 2, 1999
+## Chapter 3: The Triple Birthday – Sunday, May 2, 1999
 
 ### Part 1: The Morning Routine & Player Two
 
@@ -433,7 +433,7 @@ Sandwiched between the two fiercely protective women who anchored his entire exi
 
 Matt closed his eyes, his breathing slowing to match the steady rhythm of his sister and cousin. It was the perfect end to a monumental milestone. Good night, you three birthday kids.
 
-## Chapter 4: The Failed Apology &ndash; Monday, May 3, 1999
+## Chapter 4: The Failed Apology – Monday, May 3, 1999
 
 ### Part 1: The Band Room Hallway & The Charlottesville Plan
 
@@ -898,7 +898,7 @@ Courtney pulled the heavy blanket up over the three of them. She wrapped one arm
 
 She closed her eyes, resting her chin on top of Ryan's floppy blonde hair. Her social standing was gone. Her cheerleading legacy was erased. Her bedroom door had been taken off its hinges. But as she held her brothers tightly against the storm, Courtney Evans finally stopped mourning the superficial girl she used to be, and took the first, quiet step toward becoming the fiercely protective woman they needed her to be.
 
-## Chapter 6: The Senior Prom &ndash; May 1999
+## Chapter 6: The Senior Prom – May 1999
 
 ### Part 1: The Request & The Assault
 

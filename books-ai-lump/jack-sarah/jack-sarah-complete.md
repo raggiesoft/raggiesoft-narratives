@@ -1520,7 +1520,7 @@ Sarah said, “Yeah, about that. When I twisted my ankle, Jack helped me with ev
 
 Clare said, “Then no need for privacy. Probably for the best since this tent is so small.”
 
-## Delores
+## Clarissa
 
 ### University Open House & The Move
 
@@ -1564,11 +1564,11 @@ Jack found an empty bench outside the Sinclair Center and collapsed onto it, the
 
 He looked up. A young woman in a VDU polo shirt and khaki pants was standing in front of him, a look of friendly concern on her face. She looked like one of the official tour guides.
 
-“Is there anything I can help you with? Any questions I can answer?” Delores asked, sitting down beside him without waiting for an invitation. She launched into a series of well-rehearsed, generic questions about his interests, seeming to answer his unspoken questions about the university with an easy confidence. Jack, still overwhelmed, was just grateful for the quiet, one-on-one attention after the chaos of the group tour.
+“Is there anything I can help you with? Any questions I can answer?” Clarissa asked, sitting down beside him without waiting for an invitation. She launched into a series of well-rehearsed, generic questions about his interests, seeming to answer his unspoken questions about the university with an easy confidence. Jack, still overwhelmed, was just grateful for the quiet, one-on-one attention after the chaos of the group tour.
 
 After talking for a few minutes, Jack asked, “Where is the nearest restroom?”
 
-A small, predatory glint appeared in Delores’s eyes, so quick that Jack missed it. “This building right next to us. Chemistry. Here, I’ll show you,” she said, her voice full of helpfulness. She led him to the doors, and as they stepped inside, the bright January sunlight was replaced by a deep, disorienting gloom. She escorted him down a hallway that was almost completely dark. “They’ve been trying to fix the lights in here for a while now,” she said, her voice a low murmur in the darkness.
+A small, predatory glint appeared in Clarissa’s eyes, so quick that Jack missed it. “This building right next to us. Chemistry. Here, I’ll show you,” she said, her voice full of helpfulness. She led him to the doors, and as they stepped inside, the bright January sunlight was replaced by a deep, disorienting gloom. She escorted him down a hallway that was almost completely dark. “They’ve been trying to fix the lights in here for a while now,” she said, her voice a low murmur in the darkness.
 
 “I can’t see very well,” Jack said, instinctively slowing down.
 
@@ -1586,7 +1586,7 @@ They stepped out of the building and back into the bright, sunny afternoon. Jack
 
 “Whoa,” he said, shielding his eyes. “That was really dark in there.”
 
-“I told you,” Delores said with a small laugh, watching him. “So, when you’re not getting blinded by faulty university lighting, what do you do? Do you have a job?”
+“I told you,” Clarissa said with a small laugh, watching him. “So, when you’re not getting blinded by faulty university lighting, what do you do? Do you have a job?”
 
 “Yeah, I work part-time,” Jack said, his vision starting to clear. “I’m a clerk-cashier at the front desk at Fairlawn Recreation Center over in Virginia Beach.”
 
@@ -1594,7 +1594,7 @@ They stepped out of the building and back into the bright, sunny afternoon. Jack
 
 “It’s okay,” Jack shrugged. “My sister works there too, she's one of the lifeguards, so it’s not so bad.”
 
-At the mention of his sister, Delores’s friendly, professional demeanor subtly shifted. The tour guide mask began to slip, replaced by something more personal, more intense.
+At the mention of his sister, Clarissa’s friendly, professional demeanor subtly shifted. The tour guide mask began to slip, replaced by something more personal, more intense.
 
 “You’re really close with your family, aren’t you?” she asked, her voice a little softer now. “That’s… really nice.” She moved a little closer to him on the sidewalk. “It must be nice to have people you can always count on.”
 
@@ -1604,19 +1604,19 @@ The conversation slowly turned away from the university and became focused entir
 
 #### 12:00 PM — Lunch in the Lion's Den
 
-Feeling disoriented from the sudden shift from darkness to bright sunlight, Jack was about to suggest they head back to the Sinclair Center when Delores put a light hand on his arm.
+Feeling disoriented from the sudden shift from darkness to bright sunlight, Jack was about to suggest they head back to the Sinclair Center when Clarissa put a light hand on his arm.
 
 “I don’t know about you, but all that walking made me starving,” she said with an easy smile. “The open house is providing lunch for everyone in the main cafeteria. My treat. Come on, it’ll give us a chance to talk more.”
 
-Before Jack could protest, she was gently guiding him toward another large building. His defenses were down, and the idea of a simple, public lunch felt safe enough. Inside, the cafeteria was a loud, bustling space. Delores navigated the lines with a practiced ease, and soon they were sitting at a small table in a slightly quieter corner, trays of surprisingly decent food in front of them.
+Before Jack could protest, she was gently guiding him toward another large building. His defenses were down, and the idea of a simple, public lunch felt safe enough. Inside, the cafeteria was a loud, bustling space. Clarissa navigated the lines with a practiced ease, and soon they were sitting at a small table in a slightly quieter corner, trays of surprisingly decent food in front of them.
 
-Here, in the bright, open space, Delores turned the full force of her attention on him. The tour guide persona was completely gone, replaced by a captivating intensity. She asked him about his family, his friends, his favorite classes at the community college. She leaned in when he spoke, her eyes locked on his, making him feel like he was the only person in the crowded room.
+Here, in the bright, open space, Clarissa turned the full force of her attention on him. The tour guide persona was completely gone, replaced by a captivating intensity. She asked him about his family, his friends, his favorite classes at the community college. She leaned in when he spoke, her eyes locked on his, making him feel like he was the only person in the crowded room.
 
 She was a master at creating a bubble of intimacy. When he mentioned his love for astronomy, she didn’t just nod; she asked him to explain the difference between a nebula and a galaxy. When he talked about the comfort of working with his sister at Fairlawn, she didn’t belittle it; she sighed and said how lucky he was to have a family that close, her voice tinged with a carefully crafted hint of sadness that made him feel a pang of sympathy for her.
 
 For the first time all day, Jack felt his exhaustion and anxiety begin to melt away. He was used to being the quiet one, the observer. He wasn’t used to being the subject of such focused, intelligent interest. He found himself opening up, talking more than he had all day, lulled into a sense of comfort by her seemingly genuine fascination with him. He was so engrossed in their conversation that he didn’t notice she was subtly isolating him, creating an "us against the world" feeling right there in the middle of a crowded cafeteria.
 
-“This has been… amazing,” Delores said as they were finishing, her voice a low, intimate murmur. “I feel like I could talk to you for hours. It’s so loud in here, though.” She leaned in a little closer. “I know a place we could go that’s a little more private, where we could actually hear each other think.”
+“This has been… amazing,” Clarissa said as they were finishing, her voice a low, intimate murmur. “I feel like I could talk to you for hours. It’s so loud in here, though.” She leaned in a little closer. “I know a place we could go that’s a little more private, where we could actually hear each other think.”
 
 Jack, caught in the web of the connection she had so expertly woven, heard himself agree before he’d even had a chance to think about it. The guard he had up just an hour ago was now completely, foolishly, down.
 
@@ -1624,11 +1624,11 @@ Jack, caught in the web of the connection she had so expertly woven, heard himse
 
 #### 12:00 PM — A Private Tour
 
-"Come on," Delores said, a conspiratorial smile on her face as she stood up from the cafeteria table. "I want to show you one of the best-kept secrets on campus. It's much quieter than this."
+"Come on," Clarissa said, a conspiratorial smile on her face as she stood up from the cafeteria table. "I want to show you one of the best-kept secrets on campus. It's much quieter than this."
 
 Lulled into a sense of comfort after their long lunch conversation, Jack followed her without question. They left the noise of the Sinclair Center behind, walking down a path that led away from the main academic quad and towards a quieter, more residential part of the university. The crowds thinned out, and the feeling of being at a massive open house event began to fade, replaced by a sense of quiet intimacy.
 
-Delores kept up a steady, charming stream of conversation, pointing out different buildings, but her focus remained entirely on him. She walked a little closer than a normal tour guide would, her arm occasionally brushing against his.
+Clarissa kept up a steady, charming stream of conversation, pointing out different buildings, but her focus remained entirely on him. She walked a little closer than a normal tour guide would, her arm occasionally brushing against his.
 
 They stopped in front of a handsome brick building that looked more like a modern apartment complex than a traditional dorm. It was quiet, with no students coming or going.
 
@@ -1650,17 +1650,17 @@ The apartment was stunning. Jack had expected a typical dorm room—cinderblock 
 
 “This is part of the university?” Jack asked, impressed.
 
-“Yeah. Nice, isn’t it?” Delores said. She didn’t show him the kitchen or the living room. Instead, she led him straight to the bedroom and patted the neatly made bed. “We could do things in here together, since no one is here.”
+“Yeah. Nice, isn’t it?” Clarissa said. She didn’t show him the kitchen or the living room. Instead, she led him straight to the bedroom and patted the neatly made bed. “We could do things in here together, since no one is here.”
 
 The suggestion was so direct it took Jack’s breath away. A current of heat went through him, a simple, primal response. This was the kind of thing that happened to other people, not to him. But here was this pretty, intense girl, offering him an escape from the overwhelming day. He was caught in the momentum, a passenger on a ride she was driving.
 
 He let her pull him down to sit on the bed. “I guess I don’t want to push you too far,” he said, but the protest was weak, and he knew it.
 
-“You’re not pushing me,” Delores said, her eyes locked on his. “I’m pulling you.”
+“You’re not pushing me,” Clarissa said, her eyes locked on his. “I’m pulling you.”
 
 She leaned in and kissed him. It wasn’t gentle; it was deep and immediate, a kiss that was trying to stake a claim. For a moment, Jack was lost in it, kissing her back as she guided him to lie back on the unfamiliar mattress.
 
-Things moved quickly then. With a practiced speed that made his head spin, Delores straddled his hips and pulled her VDU polo shirt over her head in one smooth motion, tossing it aside. She was topless now, leaning over him, her hair falling around her face. She was breathing heavily, a triumphant little smile on her lips as she waited, expecting him to admire her, to be overcome with desire.
+Things moved quickly then. With a practiced speed that made his head spin, Clarissa straddled his hips and pulled her VDU polo shirt over her head in one smooth motion, tossing it aside. She was topless now, leaning over him, her hair falling around her face. She was breathing heavily, a triumphant little smile on her lips as she waited, expecting him to admire her, to be overcome with desire.
 
 And in that split second, with her leaning over him, Jack’s eyes focused on hers. He was expecting to see passion, or excitement, or maybe even the same nervous curiosity he felt.
 
@@ -1672,19 +1672,19 @@ The heat vanished, replaced by an ice-cold dread. This wasn’t connection. This
 
 “Wait,” Jack said, his voice coming out hoarse. He put his hands on her shoulders, gently but firmly stopping her.
 
-Delores froze, her smile faltering. “What? What’s wrong?”
+Clarissa froze, her smile faltering. “What? What’s wrong?”
 
 “Stop. Just… stop,” he said, sitting up and swinging his legs off the bed. The air in the room suddenly felt thick and suffocating. He reached for his jacket.
 
-“I don’t understand,” Delores said, her voice shifting from seductive to sharp and pouty. “I thought you wanted this.”
+“I don’t understand,” Clarissa said, her voice shifting from seductive to sharp and pouty. “I thought you wanted this.”
 
 “I was wrong. This is… this is too fast,” he said. He pulled out his phone, turning away from her and quickly sending a text to Clare: Ready to be picked up.
 
-“Too fast?” Delores let out a short, bitter laugh. “There’s no such thing.”
+“Too fast?” Clarissa let out a short, bitter laugh. “There’s no such thing.”
 
 “For me, there is,” he said, finally turning to face her. She was still sitting on the bed, her arms crossed over her chest, watching him with a look of cold, profound injury. “I have to go,” he said softly. “My ride is almost here.”
 
-He didn't wait for her reply. He walked out of the dorm, leaving her alone in the silent apartment. As Delores, now completely alone, reached for her shirt, she realized her mistake. She had pushed too hard, too fast. But it was too late. He was already gone.
+He didn't wait for her reply. He walked out of the dorm, leaving her alone in the silent apartment. As Clarissa, now completely alone, reached for her shirt, she realized her mistake. She had pushed too hard, too fast. But it was too late. He was already gone.
 
 ## Red Flags and Safe Harbors
 
@@ -1704,7 +1704,7 @@ He was pale, and she could see the tension in his shoulders. This was not the ha
 
 Clare hugged him back, her concern growing. "Okay, you're definitely not fine," she said gently as they pulled apart. "What happened? I thought you were on a tour."
 
-"I was," Jack said, his voice muffled as he stared out the window. "It just... got weird. The tour guide, Delores… she was really intense." He trusted Clare completely, but the full story was too mortifying to share just yet. He was still processing the whiplash of going from a seemingly normal conversation to a deeply uncomfortable, predatory situation in a matter of minutes. "She gave me this private tour, and it was just... a lot. Too fast. I don't think I'm going to see her again."
+"I was," Jack said, his voice muffled as he stared out the window. "It just... got weird. The tour guide, Clarissa… she was really intense." He trusted Clare completely, but the full story was too mortifying to share just yet. He was still processing the whiplash of going from a seemingly normal conversation to a deeply uncomfortable, predatory situation in a matter of minutes. "She gave me this private tour, and it was just... a lot. Too fast. I don't think I'm going to see her again."
 
 Clare, sensing his deep distress and his reluctance to share the details, didn't push. She knew from his tone and the way he was avoiding her gaze that something had genuinely scared him. "Okay," she said softly, putting the car in gear. "I'm sorry that happened. Well, I'm glad you're out of there now. Let's go swimming. It'll clear your head. We can talk about it later if you want."
 
@@ -1728,7 +1728,7 @@ As the Lead Lifeguard on duty, Sarah was not in one of the high stands. Jack and
 
 He gave his sister a hug, and Clare said to Sarah, "I think your brother had a weird afternoon. He'll tell you about it later.”
 
-Jack’s cheeks flushed slightly. He had already decided that tonight, once they were all home, he would tell them everything—the whole bizarre, creepy story about Delores and the empty dorm room. He needed their collective wisdom and support.
+Jack’s cheeks flushed slightly. He had already decided that tonight, once they were all home, he would tell them everything—the whole bizarre, creepy story about Clarissa and the empty dorm room. He needed their collective wisdom and support.
 
 Sarah gave him a questioning, concerned look but just squeezed his arm in support. "Okay. Well, I'm glad you're here now. I just have to run these tests really quick, then I'll be right back out."
 
@@ -1766,29 +1766,29 @@ The front lobby of Fairlawn Recreation Center was quiet at 4:51 PM on a Saturday
 
 Behind the desk, the closing-time rhythm was underway. Gary, the acting shift supervisor, was quietly counting one of the cash drawers, his register already shut down. Olivia, Jason’s younger sister, had finished with her register as well and was tidying up the counters. Only Jason’s register was still technically open, though there were no patrons left to serve.
 
-The main doors slid open, and Jason was the first to look up, his customer service smile ready. A young woman he didn't recognize walked in, her eyes scanning the lobby. Delores’s gaze swept past the empty tables and landed on Jason, the only open cashier. She gave him a quick, dismissive side-eye, a look that cataloged and filed him away in an instant: *a potential backup, in case this doesn't work out*. Olivia, standing nearby, caught the look. Her expression hardened slightly, a flicker of sisterly protectiveness rising in her. She was prepared to step in if this woman gave her brother any trouble.
+The main doors slid open, and Jason was the first to look up, his customer service smile ready. A young woman he didn't recognize walked in, her eyes scanning the lobby. Clarissa’s gaze swept past the empty tables and landed on Jason, the only open cashier. She gave him a quick, dismissive side-eye, a look that cataloged and filed him away in an instant: *a potential backup, in case this doesn't work out*. Olivia, standing nearby, caught the look. Her expression hardened slightly, a flicker of sisterly protectiveness rising in her. She was prepared to step in if this woman gave her brother any trouble.
 
-Then, Delores saw Jack at the scan station, and her focus narrowed. Her target was here. She bypassed the main counter and walked directly to him, her expression shifting from predatory assessment to nervous vulnerability. Sarah, watching from her table, saw Jack’s posture shift instantly. His shoulders, relaxed just a moment before, were now tense.
+Then, Clarissa saw Jack at the scan station, and her focus narrowed. Her target was here. She bypassed the main counter and walked directly to him, her expression shifting from predatory assessment to nervous vulnerability. Sarah, watching from her table, saw Jack’s posture shift instantly. His shoulders, relaxed just a moment before, were now tense.
 
-From behind the desk, Jack felt the air change. When he looked up, a knot of ice formed in his stomach. It was Delores. The dread he’d felt in that dorm room came rushing back. He immediately straightened up, his hands resting on the counter, the shield of professionalism his only defense.
+From behind the desk, Jack felt the air change. When he looked up, a knot of ice formed in his stomach. It was Clarissa. The dread he’d felt in that dorm room came rushing back. He immediately straightened up, his hands resting on the counter, the shield of professionalism his only defense.
 
 “Can I help you?” he asked, his voice even and cool.
 
-“Hi, Jack,” Delores said softly. “I… I came to apologize. For the other day.”
+“Hi, Jack,” Clarissa said softly. “I… I came to apologize. For the other day.”
 
 Sarah leaned back slightly in her chair, her typing forgotten. Across the lobby, Gary paused his counting, and Jason and Olivia exchanged a quick, subtle glance. They could all feel the sudden shift in the atmosphere.
 
 Jack didn’t respond. He just watched her, his mind a battlefield between memory and her seemingly remorseful performance.
 
-“You were right to leave,” Delores continued, her voice gaining a slight tremor. “I was completely out of line. I scared you. I am so, so sorry.” Her eyes looked shiny. “The truth is,” she leaned in slightly, “I just got out of a really... controlling relationship. A guy who... he tried to isolate me, didn't like me having friends...”
+“You were right to leave,” Clarissa continued, her voice gaining a slight tremor. “I was completely out of line. I scared you. I am so, so sorry.” Her eyes looked shiny. “The truth is,” she leaned in slightly, “I just got out of a really... controlling relationship. A guy who... he tried to isolate me, didn't like me having friends...”
 
 Sarah’s eyes narrowed. *A controlling ex? How convenient.* The story sounded like a perfectly crafted script.
 
-Delores focused back on Jack. “When we were talking, you were just so kind, and I haven’t felt that comfortable with someone in a long time. I completely misread everything and got carried away. That’s not who I am.”
+Clarissa focused back on Jack. “When we were talking, you were just so kind, and I haven’t felt that comfortable with someone in a long time. I completely misread everything and got carried away. That’s not who I am.”
 
 Jack felt a flicker of uncomfortable empathy. His gut was screaming that this was a performance, but his heart ached for anyone who had been hurt that way.
 
-“I was just hoping,” Delores’s plea came, soft and desperate, “you’d give me one chance to prove I’m not that person. Just one cup of coffee. Five minutes. If you still think I’m a total creep, I will disappear and never, ever bother you again. Please?”
+“I was just hoping,” Clarissa’s plea came, soft and desperate, “you’d give me one chance to prove I’m not that person. Just one cup of coffee. Five minutes. If you still think I’m a total creep, I will disappear and never, ever bother you again. Please?”
 
 The word "coffee" landed with an almost audible thud in the quiet lobby. Behind the desk, Gary stopped counting and shared a brief, knowing look with Jason, who subtly shook his head. Olivia had to quickly turn away to hide a smirk. Every single one of them knew about Jack’s well-established preference for hot chocolate. They’d seen him make it in the break room a hundred times. This girl, with her dramatic apology, clearly didn’t know the first thing about him.
 
@@ -1796,15 +1796,15 @@ That detail solidified it for Sarah. This was all a lie. But she watched her bro
 
 He let out a slow breath. “Okay,” he heard himself say, the word tasting like a mistake. “Just coffee.”
 
-A brilliant, relieved smile flashed across Delores’s face, and for a split second, both Jack and Sarah saw it—that triumphant, hollow intensity in her eyes. Then it was gone, replaced by a look of overwhelming gratitude. “Thank you,” she breathed. “You won’t regret it.”
+A brilliant, relieved smile flashed across Clarissa’s face, and for a split second, both Jack and Sarah saw it—that triumphant, hollow intensity in her eyes. Then it was gone, replaced by a look of overwhelming gratitude. “Thank you,” she breathed. “You won’t regret it.”
 
-As they exchanged numbers, Delores glanced down at the ID badge clipped to Jack’s belt. Her eyes flickered over his city-issued ID, which clearly read JACK BENNETT, and then to the simple plastic name tag above it that just said JACK. It was the first time she had ever seen his last name. The information registered with a detached coolness, a data point she was finally acquiring, far too late in the game.
+As they exchanged numbers, Clarissa glanced down at the ID badge clipped to Jack’s belt. Her eyes flickered over his city-issued ID, which clearly read JACK BENNETT, and then to the simple plastic name tag above it that just said JACK. It was the first time she had ever seen his last name. The information registered with a detached coolness, a data point she was finally acquiring, far too late in the game.
 
-Sarah said nothing. She watched Delores leave, her expression hardening from suspicion to a cold, quiet certainty. She knew manipulation when she heard it. She knew her brother. And she knew, with absolute conviction, that this woman was dangerous. She saved her document, closed her laptop, and began to pack her bag.
+Sarah said nothing. She watched Clarissa leave, her expression hardening from suspicion to a cold, quiet certainty. She knew manipulation when she heard it. She knew her brother. And she knew, with absolute conviction, that this woman was dangerous. She saved her document, closed her laptop, and began to pack her bag.
 
-She is so lucky Jack is who he is, Sarah thought, her anger a cold, hard knot in her stomach. He could have turned to Gary and had her asked to leave the second she started her act. Instead, he’s giving her a chance she never earned, all because he wouldn't know how to hurt someone. She shook her head. Whatever Delores had done at the university to make Jack look like he’d seen a ghost, she was now trying to cover it up with the worst performance Sarah had ever seen. The ride home was going to be a very, very serious conversation.
+She is so lucky Jack is who he is, Sarah thought, her anger a cold, hard knot in her stomach. He could have turned to Gary and had her asked to leave the second she started her act. Instead, he’s giving her a chance she never earned, all because he wouldn't know how to hurt someone. She shook her head. Whatever Clarissa had done at the university to make Jack look like he’d seen a ghost, she was now trying to cover it up with the worst performance Sarah had ever seen. The ride home was going to be a very, very serious conversation.
 
-Behind the front desk, Olivia and Jason shared a similar thought as they watched Delores exit. *She has no idea how good she just got it,* Olivia thought, remembering the predatory way Delores had looked at her brother. *Jack’s too nice. Anyone else would have shut that down immediately.*
+Behind the front desk, Olivia and Jason shared a similar thought as they watched Clarissa exit. *She has no idea how good she just got it,* Olivia thought, remembering the predatory way Clarissa had looked at her brother. *Jack’s too nice. Anyone else would have shut that down immediately.*
 
 At precisely 5:00 PM, Gary looked over at Olivia. "Go ahead, Olivia."
 
@@ -1828,9 +1828,9 @@ At 5:08 PM, everything was balanced and locked up. “Alright, that’s us,” G
 
 Jack clocked out, grateful for the familiar, grounding routine and for his supervisor’s unspoken support. He grabbed his things and met Sarah by the door. At the same time, Jason and Olivia finished their own closing duties and headed for the exit as well.
 
-As they walked out into the cold January night, Sarah, still feeling unsettled and protective after the encounter with Delores, put her arm around Jack’s shoulders, pulling him into a comforting side-hug. Jack immediately responded in kind, wrapping his own arm around her waist, leaning into her familiar, safe presence as they walked toward their car.
+As they walked out into the cold January night, Sarah, still feeling unsettled and protective after the encounter with Clarissa, put her arm around Jack’s shoulders, pulling him into a comforting side-hug. Jack immediately responded in kind, wrapping his own arm around her waist, leaning into her familiar, safe presence as they walked toward their car.
 
-Olivia, walking a few feet behind them with her brother, saw the easy, physical affection between the siblings. A small giggle escaped her lips. She imagined what that strange, intense woman, Delores, would think if she saw them now. She’d probably assume the worst, completely incapable of understanding what Olivia saw so clearly: two very close siblings who loved each other and were not afraid to show it with simple, non-sexual affection. Feeling her own surge of sisterly protectiveness after witnessing the strange encounter, Olivia moved a little closer to Jason as they walked, a small, silent gesture of solidarity and protection for her own brother.
+Olivia, walking a few feet behind them with her brother, saw the easy, physical affection between the siblings. A small giggle escaped her lips. She imagined what that strange, intense woman, Clarissa, would think if she saw them now. She’d probably assume the worst, completely incapable of understanding what Olivia saw so clearly: two very close siblings who loved each other and were not afraid to show it with simple, non-sexual affection. Feeling her own surge of sisterly protectiveness after witnessing the strange encounter, Olivia moved a little closer to Jason as they walked, a small, silent gesture of solidarity and protection for her own brother.
 
 ***
 
@@ -1858,7 +1858,7 @@ Jack hesitated, glancing at Sarah. “Actually, yeah. That girl from the VDU ope
 
 Clare’s voice sharpened with immediate recognition over the speaker. “Wait, the ‘intense’ one? The one you told me about? What did she want?”
 
-Sarah took a deep breath. As the sole witness, she knew it was her turn. She recounted the entire scene—Delores’s hesitant entrance, her carefully worded apology, the perfectly crafted sob story about a controlling ex.
+Sarah took a deep breath. As the sole witness, she knew it was her turn. She recounted the entire scene—Clarissa’s hesitant entrance, her carefully worded apology, the perfectly crafted sob story about a controlling ex.
 
 Over the speaker, Clare scoffed. “A controlling ex? That sounds way too convenient. That’s exactly the kind of manipulative vibe you were telling me about, Jack.”
 
@@ -1886,7 +1886,7 @@ There was a brief silence on the line. Then, Sarah spoke, her voice full of unde
 
 “Okay, enough about that weirdo,” Clare announced, her tone shifting back to business. “Back to the move. Who gets the bedroom with the bigger closet in the new house, because Molly is already trying to claim it…”
 
-The conversation shifted back to logistics, the impending danger of Delores acknowledged, assessed, and contained by their collective vigilance. Jack drove on, listening to their familiar, loving arguments, feeling profoundly safe in their circle of protection.
+The conversation shifted back to logistics, the impending danger of Clarissa acknowledged, assessed, and contained by their collective vigilance. Jack drove on, listening to their familiar, loving arguments, feeling profoundly safe in their circle of protection.
 
 ### Part 2: A Safe Harbor & Coffee Date
 
@@ -1902,7 +1902,7 @@ He sat on the edge of his bed, and they gathered around him, their presence a si
 
 “Okay, Jack,” Sarah said gently. “We’re all here. What really happened?”
 
-He took a shaky breath and began to tell them everything. He told them about the private tour, the dark hallway, and the long lunch where Delores had so expertly lowered his guard. And then he got to the hardest part, his voice dropping, his gaze fixed on the floor.
+He took a shaky breath and began to tell them everything. He told them about the private tour, the dark hallway, and the long lunch where Clarissa had so expertly lowered his guard. And then he got to the hardest part, his voice dropping, his gaze fixed on the floor.
 
 “She took me to this empty apartment-style dorm,” he stammered. “And she… she led me straight to the bedroom. She said we could… you know… do things there.” He couldn’t bring himself to say the word sex. “I think… I think she was going to let me have a highly inappropriate encounter with her.”
 
@@ -1932,27 +1932,27 @@ She moved to sit beside him on the bed, and Molly and Clare closed in, their own
 
 The coffee shop in the Virginia Dominion University library was quiet for a Saturday afternoon. Jack pushed the door open, the scent of roasted coffee beans and old books filling the air. He felt a familiar knot of dread in his stomach. The conversation he’d had with Sarah and his cousins in the car echoed in his mind: *It sounded like a script... She doesn’t know the first thing about you.* He was here to end this, not to start it.
 
-He saw Delores at a small table in the corner. She looked up and gave him a small, hopeful smile that didn’t quite reach her eyes. He walked to the counter, his hands shoved in his pockets.
+He saw Clarissa at a small table in the corner. She looked up and gave him a small, hopeful smile that didn’t quite reach her eyes. He walked to the counter, his hands shoved in his pockets.
 
 “Hey,” she said, joining him in the short line. “Thanks for coming. My treat, I insist.”
 
 “I can get my own,” Jack said politely but firmly.
 
-At the register, Delores ordered a black coffee. The barista turned to Jack. “Can I get for you?”
+At the register, Clarissa ordered a black coffee. The barista turned to Jack. “Can I get for you?”
 
 “A hot chocolate, please,” Jack said. “With milk, and whipped cream and chocolate syrup on top.”
 
-He pulled out his wallet to pay. Delores started to protest, her hand moving forward. “No, really, I—” she began, her tone insistent, but she caught herself, quickly masking the controlling impulse. She forced a small, apologetic laugh. “Sorry. Habit. My ex always made a big deal about who paid. You just go ahead.”
+He pulled out his wallet to pay. Clarissa started to protest, her hand moving forward. “No, really, I—” she began, her tone insistent, but she caught herself, quickly masking the controlling impulse. She forced a small, apologetic laugh. “Sorry. Habit. My ex always made a big deal about who paid. You just go ahead.”
 
 Jack noticed the brief flash of annoyance in her eyes before she covered it. It was a tiny crack in her performance, but it was there. It was the same hollow intensity he’d seen in the dorm. He paid for his decadent drink, the transaction feeling like a small but necessary victory for his own autonomy.
 
-They sat down, and an awkward silence stretched between them. Delores was the one to break it, leaning forward earnestly.
+They sat down, and an awkward silence stretched between them. Clarissa was the one to break it, leaning forward earnestly.
 
 “Look, Jack,” she began, “I just want to apologize again. For how I came on so strong. I told you I just got out of a really controlling relationship,” she said, launching into the projected version of her history with Leo. “He tried to isolate me, made me feel like I was always walking on eggshells. I guess I just forgot how to act around someone who is actually a good, gentle person.”
 
 Jack listened, his guard fully up. He heard the words, but all he could think was, *Sarah was right. This is a performance.* The story pricked at his empathy, but the memory of her irritation at the counter was a fresh warning. His inability to be cruel was warring with every self-preservation instinct he had.
 
-“I know I messed up our first impression,” Delores said, her eyes pleading. “But I would really like to get to know you, Jack. For real this time. No pressure. Please, just give me a second chance. One real date.”
+“I know I messed up our first impression,” Clarissa said, her eyes pleading. “But I would really like to get to know you, Jack. For real this time. No pressure. Please, just give me a second chance. One real date.”
 
 He looked at her, at the practiced vulnerability in her expression. His gut was screaming no. His sister and cousins’ worried voices were a chorus in his head. But the thought of looking this person in the eye and saying, “No, I don’t believe you, go away,” felt impossibly cruel. He wouldn’t even know how to form the words.
 
@@ -1960,13 +1960,13 @@ A long, tense moment passed. He stared into his mug of whipped cream and chocola
 
 “Okay,” he said, the word feeling heavy and wrong. “One date.”
 
-The relief that washed over Delores’s face was immediate, and again, for just a second, he saw that flash of triumph, of victory. She quickly hid it behind a grateful smile.
+The relief that washed over Clarissa’s face was immediate, and again, for just a second, he saw that flash of triumph, of victory. She quickly hid it behind a grateful smile.
 
 “Thank you,” she said, her voice soft. “You won’t regret it.”
 
 But as Jack sat there, finishing his hot chocolate while she talked about a class she was taking, he knew he already did.
 
-## A Date with Delores
+## A Date with Clarissa
 
 ### Part 1: An Unassuming Dinner & The Debrief
 
@@ -1974,107 +1974,107 @@ But as Jack sat there, finishing his hot chocolate while she talked about a clas
 
 #### 6:00 PM • Molly Bennett — An Unassuming Dinner
 
-The drive to Delores’s apartment was quiet, with Jack and his cousin Molly sharing the front seat of her car. As Molly pulled into a parking spot, she glanced at Jack. His face was a mask of polite neutrality, but she could see the tension in his shoulders. “You sure about this?” she asked softly.
+The drive to Clarissa’s apartment was quiet, with Jack and his cousin Molly sharing the front seat of her car. As Molly pulled into a parking spot, she glanced at Jack. His face was a mask of polite neutrality, but she could see the tension in his shoulders. “You sure about this?” she asked softly.
 
 Jack just shrugged, his eyes not meeting hers. “It’s just dinner. I told her I would.”
 
 As they got out and walked towards the apartment building’s main door, Molly instinctively started to loop her arm through Jack’s, a familiar gesture of comfort and closeness between them. But she stopped herself, letting her hand drop to her side. Jack’s unease about this girl was palpable, and Molly needed to be an impartial set of eyes, taking mental notes without the distraction of their usual closeness. Her guard was already up on his behalf.
 
-When they arrived, Delores met them at the door, her smile a little too bright. Inside, the apartment was meticulously clean but felt impersonal. An older woman with Delores’s intense eyes emerged from the kitchen.
+When they arrived, Clarissa met them at the door, her smile a little too bright. Inside, the apartment was meticulously clean but felt impersonal. An older woman with Clarissa’s intense eyes emerged from the kitchen.
 
-“You must be Jack,” she said. “I’m Robyn, Delores’s mother. And you are?”
+“You must be Jack,” she said. “I’m Darlene, Clarissa’s mother. And you are?”
 
 “My cousin, Molly,” Jack said. “She drove me.”
 
-“Well, come in, both of you!” Robyn said with a practiced politeness that felt brittle. Molly was the only one who noticed it—a subtle, sharp tension emanating from Robyn that was directed not at her guests, but at her own daughter. She kept the observation to herself, another mental note in a growing list.
+“Well, come in, both of you!” Darlene said with a practiced politeness that felt brittle. Molly was the only one who noticed it—a subtle, sharp tension emanating from Darlene that was directed not at her guests, but at her own daughter. She kept the observation to herself, another mental note in a growing list.
 
-“You’re just in time. Delores, set another place for Molly. You have to stay and try my world-famous lasagna.”
+“You’re just in time. Clarissa, set another place for Molly. You have to stay and try my world-famous lasagna.”
 
 “Oh, you don’t have to—” Molly started to protest.
 
-“Nonsense!” Delores insisted. “Mom’s lasagna is legendary. You have to stay.”
+“Nonsense!” Clarissa insisted. “Mom’s lasagna is legendary. You have to stay.”
 
-Molly, not wanting to make a scene, reluctantly agreed. They ate in the small dining area. As Robyn served the main course, Molly noticed the foil tray it came from—a family-sized portion from the freezer aisle at ValueMart. She kept a neutral expression, but made a mental note. *Mental Note #1: "World-famous" lasagna comes from the freezer aisle.* Jack, oblivious, simply accepted the food.
+Molly, not wanting to make a scene, reluctantly agreed. They ate in the small dining area. As Darlene served the main course, Molly noticed the foil tray it came from—a family-sized portion from the freezer aisle at ValueMart. She kept a neutral expression, but made a mental note. *Mental Note #1: "World-famous" lasagna comes from the freezer aisle.* Jack, oblivious, simply accepted the food.
 
 ***
 
-#### 6:00 PM • Molly Bennett — Dinner with Robyn and Delores
+#### 6:00 PM • Molly Bennett — Dinner with Darlene and Clarissa
 
-Robyn returned from the kitchen bearing a steaming casserole dish, the scent of tomato and cheese filling the small dining area. As she served generous, perfectly rectangular portions onto their plates, Molly confirmed her suspicion. The layers were a little too uniform, the sauce a little too generic. It was definitely a high-quality frozen lasagna from ValueMart, heated and served as homemade. She took a bite, offering a polite smile. *Mental Note #2: They lie about small, pointless things.*
+Darlene returned from the kitchen bearing a steaming casserole dish, the scent of tomato and cheese filling the small dining area. As she served generous, perfectly rectangular portions onto their plates, Molly confirmed her suspicion. The layers were a little too uniform, the sauce a little too generic. It was definitely a high-quality frozen lasagna from ValueMart, heated and served as homemade. She took a bite, offering a polite smile. *Mental Note #2: They lie about small, pointless things.*
 
-“It’s very good, Robyn. Thank you,” Molly said, her voice neutral.
+“It’s very good, Darlene. Thank you,” Molly said, her voice neutral.
 
-“Isn’t it?” Delores chimed in, beaming at Jack. “My mom’s lasagna is the best. She’s been making this recipe for years.”
+“Isn’t it?” Clarissa chimed in, beaming at Jack. “My mom’s lasagna is the best. She’s been making this recipe for years.”
 
-“Well, it’s nice to have someone in this house who appreciates a home-cooked meal,” Robyn said, her voice sweet but with a sharp edge. Her gaze flicked toward Delores for a fraction of a second before settling back on Jack. The comment hung in the air, a clear but unspoken accusation.
+“Well, it’s nice to have someone in this house who appreciates a home-cooked meal,” Darlene said, her voice sweet but with a sharp edge. Her gaze flicked toward Clarissa for a fraction of a second before settling back on Jack. The comment hung in the air, a clear but unspoken accusation.
 
 Molly’s eyes narrowed slightly. *Mental Note #3: There’s serious tension between them. That wasn't a joke.* Jack, oblivious to the undercurrent, simply took another bite of lasagna.
 
-Robyn then turned her full, intense focus onto Jack. “And Jack, Delores tells me you work at Fairlawn. It’s good you have a steady job. Responsibility is so important in a young man. Some people just don't seem to understand that making foolish choices has consequences that can follow you for a very long time.” Again, her eyes flickered to Delores, a silent judgment passing between mother and daughter.
+Darlene then turned her full, intense focus onto Jack. “And Jack, Clarissa tells me you work at Fairlawn. It’s good you have a steady job. Responsibility is so important in a young man. Some people just don't seem to understand that making foolish choices has consequences that can follow you for a very long time.” Again, her eyes flickered to Clarissa, a silent judgment passing between mother and daughter.
 
-Molly saw it clearly this time. The subtext was thick with a history Molly didn't know, but its weight was palpable. Robyn wasn't just talking about a job; she was making a pointed, veiled reference to some significant, costly mistake from Delores's recent past. The barb was personal, and it was sharp. *Mental Note #4: The mother is deeply angry at Delores about something that sounds like it cost a lot of money, and she's using Jack to punish her for it.*
+Molly saw it clearly this time. The subtext was thick with a history Molly didn't know, but its weight was palpable. Darlene wasn't just talking about a job; she was making a pointed, veiled reference to some significant, costly mistake from Clarissa's recent past. The barb was personal, and it was sharp. *Mental Note #4: The mother is deeply angry at Clarissa about something that sounds like it cost a lot of money, and she's using Jack to punish her for it.*
 
 Jack, caught in the middle, just felt a prickle of discomfort, unsure why the compliments felt so loaded. “It’s a good job,” he said simply.
 
-Delores, ignoring the silent jab, doubled down on her praise for Jack, her laughter a little too loud. “He’s so responsible. Not like some people.”
+Clarissa, ignoring the silent jab, doubled down on her praise for Jack, her laughter a little too loud. “He’s so responsible. Not like some people.”
 
-The passive-aggressive volley was dizzying. The conversation continued in this vein—superficially pleasant but lacking any real depth. Delores talked about a professor she liked at VDU. Robyn asked Jack about the types of programs the rec center offered. Jack and Molly gave polite, brief answers, volunteering little. Every topic felt like a carefully managed performance by Delores and her mother, designed to present a picture of perfect, unthreatening normalcy. Molly continued to observe, her initial unease solidifying with every rehearsed question and overly bright smile. This wasn’t a family dinner; it was an audition, and she was watching a silent, ugly war play out right in front of her.
+The passive-aggressive volley was dizzying. The conversation continued in this vein—superficially pleasant but lacking any real depth. Clarissa talked about a professor she liked at VDU. Darlene asked Jack about the types of programs the rec center offered. Jack and Molly gave polite, brief answers, volunteering little. Every topic felt like a carefully managed performance by Clarissa and her mother, designed to present a picture of perfect, unthreatening normalcy. Molly continued to observe, her initial unease solidifying with every rehearsed question and overly bright smile. This wasn’t a family dinner; it was an audition, and she was watching a silent, ugly war play out right in front of her.
 
 ***
 
 #### 6:00 PM • Molly Bennett — The Interrogation
 
-The dinner conversation remained superficially pleasant, but Molly felt like she was watching a play. Every word from Delores and Robyn felt rehearsed, every question designed to gather information.
+The dinner conversation remained superficially pleasant, but Molly felt like she was watching a play. Every word from Clarissa and Darlene felt rehearsed, every question designed to gather information.
 
 “We were thinking of going to that new sci-fi movie next weekend,” Molly said, turning to Jack with a familiar, easy smile. “All four of us, if you’re not working.”
 
-“Oh, that’s so sweet that you’re all still so close,” Delores interjected, her voice dripping with artificial sugariness. As she spoke, she placed her hand on Jack’s forearm, a gesture that looked like affection but felt like an anchor. “It’s important for a man to have his own life, though. Not to just be tied to his family all the time.”
+“Oh, that’s so sweet that you’re all still so close,” Clarissa interjected, her voice dripping with artificial sugariness. As she spoke, she placed her hand on Jack’s forearm, a gesture that looked like affection but felt like an anchor. “It’s important for a man to have his own life, though. Not to just be tied to his family all the time.”
 
 The jab was subtle but clear. Jack tensed at her touch, a flash of annoyance cutting through his polite demeanor. Molly’s smile tightened. *Mental Note #5: She’s possessive and actively belittles his family bond.*
 
-After the meal, Molly stood up. “Thank you for dinner, Robyn. It was lovely. But I should get going.” She turned to Jack. “Text me whenever you’re ready to be picked up, okay?”
+After the meal, Molly stood up. “Thank you for dinner, Darlene. It was lovely. But I should get going.” She turned to Jack. “Text me whenever you’re ready to be picked up, okay?”
 
 “Will do,” Jack said, standing to walk her to the door.
 
-In the entryway, Molly gave her cousin a firm, comforting hug. “Call if you need anything,” she whispered. “Anything at all.” Over Jack’s shoulder, she saw Delores watching them, her polite smile frozen, but her eyes were cold and hard.
+In the entryway, Molly gave her cousin a firm, comforting hug. “Call if you need anything,” she whispered. “Anything at all.” Over Jack’s shoulder, she saw Clarissa watching them, her polite smile frozen, but her eyes were cold and hard.
 
-As Molly walked to her car, her instincts screamed. The passive-aggressive digs from Robyn, Delores's possessive comment about their family, the frozen stare during their goodbye hug—it was all wrong. *She’s not leaving him here,* Molly decided. She drove down the block, parked where she had a clear view of the apartment building’s entrance, and settled in to wait.
+As Molly walked to her car, her instincts screamed. The passive-aggressive digs from Darlene, Clarissa's possessive comment about their family, the frozen stare during their goodbye hug—it was all wrong. *She’s not leaving him here,* Molly decided. She drove down the block, parked where she had a clear view of the apartment building’s entrance, and settled in to wait.
 
-Back inside, Jack returned to the living room to find Robyn staring at him. Her expression had shifted. Her eyes softened in a way that was deeply strange, her lips parting in a small, familiar smile that felt entirely inappropriate. She was looking at him, but as if she were picturing his father. It made his skin crawl.
+Back inside, Jack returned to the living room to find Darlene staring at him. Her expression had shifted. Her eyes softened in a way that was deeply strange, her lips parting in a small, familiar smile that felt entirely inappropriate. She was looking at him, but as if she were picturing his father. It made his skin crawl.
 
-“I know your father, Jermaine, from work, you know,” she said, her voice taking on a cooing quality. “Same employer, different offices. I heard through the grapevine about his difficult divorce.” She leaned forward, her gaze unwavering and unnervingly intimate. Robyn was still seething over the trouble Delores had brought to their door—the screaming phone calls from her sister, the humiliation, and most of all, the massive, unpayable debt Delores now owed to that Porter family after the disastrous trip to Washington state. But looking at Jack, a new, opportunistic thought took root. A single man, a good job… maybe *he* was the solution. Or rather, his father was. If Jermaine was lonely, maybe he’d be grateful for some company, grateful enough to help with a little financial trouble… a meal ticket.
+“I know your father, Jermaine, from work, you know,” she said, her voice taking on a cooing quality. “Same employer, different offices. I heard through the grapevine about his difficult divorce.” She leaned forward, her gaze unwavering and unnervingly intimate. Darlene was still seething over the trouble Clarissa had brought to their door—the screaming phone calls from her sister, the humiliation, and most of all, the massive, unpayable debt Clarissa now owed to that Porter family after the disastrous trip to Washington state. But looking at Jack, a new, opportunistic thought took root. A single man, a good job… maybe *he* was the solution. Or rather, his father was. If Jermaine was lonely, maybe he’d be grateful for some company, grateful enough to help with a little financial trouble… a meal ticket.
 
 “How is he *really* doing?” she pressed. “It must be so hard on him, being all alone now.”
 
 “He’s getting by,” Jack said, his answer clipped. He felt a desperate need to protect his father’s privacy from this strange, invasive questioning.
 
-“You have your father’s eyes,” Robyn continued, her voice a low purr. “He always has such a kind, handsome look about him at those company functions. A man like that… he shouldn’t be alone for long. Has he… started to get out at all? Seeing people?”
+“You have your father’s eyes,” Darlene continued, her voice a low purr. “He always has such a kind, handsome look about him at those company functions. A man like that… he shouldn’t be alone for long. Has he… started to get out at all? Seeing people?”
 
-The questions were too personal, too invasive. And the way she was looking at him, with that strange, lovesick expression, was profoundly creepy. Delores watched them from the sofa, a small, knowing smirk on her face, enjoying his discomfort. This wasn’t a date; it was an interrogation with a bizarre, unsettling agenda. He felt the overwhelming urge to leave.
+The questions were too personal, too invasive. And the way she was looking at him, with that strange, lovesick expression, was profoundly creepy. Clarissa watched them from the sofa, a small, knowing smirk on her face, enjoying his discomfort. This wasn’t a date; it was an interrogation with a bizarre, unsettling agenda. He felt the overwhelming urge to leave.
 
 ***
 
 #### 6:15 PM • Jack Bennett — The Manipulation
 
-The questions were too personal, too invasive. The way Robyn was looking at him with that strange, lovesick expression was profoundly creepy. And Delores, watching from the sofa with a small, knowing smirk, was enjoying his discomfort. It was in that moment that another detail from earlier clicked into place for Jack: the cold, hard look in Delores’s eyes when he had hugged Molly goodbye. It hadn't just been a fleeting expression; it was a flash of raw, possessive anger. *Mental Note: She hates it when I hug my cousins.*
+The questions were too personal, too invasive. The way Darlene was looking at him with that strange, lovesick expression was profoundly creepy. And Clarissa, watching from the sofa with a small, knowing smirk, was enjoying his discomfort. It was in that moment that another detail from earlier clicked into place for Jack: the cold, hard look in Clarissa’s eyes when he had hugged Molly goodbye. It hadn't just been a fleeting expression; it was a flash of raw, possessive anger. *Mental Note: She hates it when I hug my cousins.*
 
 That was it. He was done. The creepy interrogation from the mother and the memory of his girlfriend's silent rage were the final red flags he needed.
 
 “Wow, look at the time,” Jack said, forcing a casual tone as he stood up. “I should probably get going.”
 
-“Oh, don’t be silly,” Delores said, moving from her chair to block his path to the door. Her hand rested on his arm. Internally, she was seething. *The way that girl hugged him, so familiar. Like she owned him. He’s mine.* But her voice was a soft purr. “Mom’s just being nosy. Don’t mind her. The night's still young.”
+“Oh, don’t be silly,” Clarissa said, moving from her chair to block his path to the door. Her hand rested on his arm. Internally, she was seething. *The way that girl hugged him, so familiar. Like she owned him. He’s mine.* But her voice was a soft purr. “Mom’s just being nosy. Don’t mind her. The night's still young.”
 
 Jack felt a prickle of panic. He gently removed her hand. “No, really, I should go.”
 
-“Please, Jack?” Delores said, her voice dropping, her expression shifting to one of profound hurt. “Don’t let my weird mom scare you off. I’m so sorry about that. I promise, I’ll never go too fast for you. I’ll go at whatever pace you’re comfortable with.”
+“Please, Jack?” Clarissa said, her voice dropping, her expression shifting to one of profound hurt. “Don’t let my weird mom scare you off. I’m so sorry about that. I promise, I’ll never go too fast for you. I’ll go at whatever pace you’re comfortable with.”
 
 Her promise felt wrong, like another line from a script. His gut told him to run. He pulled out his phone, turning away from her slightly, and sent a quick text to Molly: Ready now.
 
-Delores saw the motion, and her eyes narrowed. “Are you texting your cousin to come get you? Already?” Her voice was no longer soft; it was wounded and accusatory.
+Clarissa saw the motion, and her eyes narrowed. “Are you texting your cousin to come get you? Already?” Her voice was no longer soft; it was wounded and accusatory.
 
 Caught, Jack stammered, “Uh, yeah, she’s just waiting…”
 
-“Wow,” Delores said, taking a step back and wrapping her arms around herself as if she were cold. “Okay. I get it. My mom was weird, and I was weird, and now you’re bailing. It’s… it’s actually exactly what my ex used to do.”
+“Wow,” Clarissa said, taking a step back and wrapping her arms around herself as if she were cold. “Okay. I get it. My mom was weird, and I was weird, and now you’re bailing. It’s… it’s actually exactly what my ex used to do.”
 
 The guilt trip was so sudden and sharp it felt like a physical blow. Jack froze.
 
@@ -2084,13 +2084,13 @@ The accusation hit him precisely where she intended. He hated the idea of being 
 
 Just then, the apartment’s buzzer rang, a sharp, insistent sound. Molly was downstairs.
 
-Delores flinched at the sound, a single tear tracing a path down her cheek. “Please,” she whispered, her voice breaking. “I know tonight was a disaster. My mom ruined it. Just… one more chance. Not here. A walk in the park. In the daytime. Just to prove to you I’m not… this. Please don’t let me think all guys are the same.”
+Clarissa flinched at the sound, a single tear tracing a path down her cheek. “Please,” she whispered, her voice breaking. “I know tonight was a disaster. My mom ruined it. Just… one more chance. Not here. A walk in the park. In the daytime. Just to prove to you I’m not… this. Please don’t let me think all guys are the same.”
 
-The buzzer rang again. Molly was waiting. Delores was crying. Jack felt a dizzying wave of guilt and confusion. The request was so small. A walk. To refuse now would be a deliberate, final act of hurting her. He couldn't do it. It wasn't in him.
+The buzzer rang again. Molly was waiting. Clarissa was crying. Jack felt a dizzying wave of guilt and confusion. The request was so small. A walk. To refuse now would be a deliberate, final act of hurting her. He couldn't do it. It wasn't in him.
 
 “Okay,” he breathed, the word feeling like a surrender. “One walk. Next week.”
 
-He fled the apartment, Delores’s whispered “Thank you” following him down the hall. He felt her eyes on him the whole way, a mixture of victory and possession that he was too flustered to fully register.
+He fled the apartment, Clarissa’s whispered “Thank you” following him down the hall. He felt her eyes on him the whole way, a mixture of victory and possession that he was too flustered to fully register.
 
 ***
 
@@ -2098,9 +2098,9 @@ He fled the apartment, Delores’s whispered “Thank you” following him down 
 
 The buzzer rang, a sharp, insistent sound that cut through the thick, manipulative atmosphere of the apartment. Molly was here. A wave of immense, profound relief washed over Jack, so potent it almost made him dizzy.
 
-Delores flinched at the sound, her performance kicking into high gear as a single, perfect crocodile tear traced a path down her cheek. "Please," she whispered, her voice breaking. "I know tonight was a disaster. My mom ruined it. Just… one more chance. Not here. A walk in the park. In the daytime. Just to prove to you I’m not… this. Please don’t let me think all guys are the same."
+Clarissa flinched at the sound, her performance kicking into high gear as a single, perfect crocodile tear traced a path down her cheek. "Please," she whispered, her voice breaking. "I know tonight was a disaster. My mom ruined it. Just… one more chance. Not here. A walk in the park. In the daytime. Just to prove to you I’m not… this. Please don’t let me think all guys are the same."
 
-The buzzer rang again, a welcome, insistent call from the real world. Molly was waiting. Delores was crying. Internally, Delores was seething with a white-hot fury. Her plan was in ruins. She had wanted him in her bed, vulnerable and obligated. She had wanted a repeat of the dorm room, but with a different outcome. She had failed. This pathetic, tearful plea was her last-ditch effort to keep him on the hook.
+The buzzer rang again, a welcome, insistent call from the real world. Molly was waiting. Clarissa was crying. Internally, Clarissa was seething with a white-hot fury. Her plan was in ruins. She had wanted him in her bed, vulnerable and obligated. She had wanted a repeat of the dorm room, but with a different outcome. She had failed. This pathetic, tearful plea was her last-ditch effort to keep him on the hook.
 
 Jack, trapped between his own kindness and the waiting headlights of his escape, felt his resolve crumble. The request was so small. A walk. To refuse now would be a deliberate, final act of hurting her. He couldn't do it.
 
@@ -2138,13 +2138,13 @@ Molly gestured to the flip phone in the center console. Jack picked it up, held 
 
 “Mental notes?” Clare asked, intrigued.
 
-“Yeah,” Molly said, her voice grim. “Note one: the ‘world-famous’ lasagna was from the ValueMart freezer aisle. They lie about small, pointless things. Note two: Robyn, the mom, is still furious with Delores over something big, and she kept taking passive-aggressive shots at her all through dinner. Note three: Robyn is using Jack to punish Delores. She kept praising him for being responsible and then giving Delores a look like, ‘Why can’t you be like him?’ Note four: Robyn completely controls the conversation and has zero interest in anything Delores has to say.”
+“Yeah,” Molly said, her voice grim. “Note one: the ‘world-famous’ lasagna was from the ValueMart freezer aisle. They lie about small, pointless things. Note two: Darlene, the mom, is still furious with Clarissa over something big, and she kept taking passive-aggressive shots at her all through dinner. Note three: Darlene is using Jack to punish Clarissa. She kept praising him for being responsible and then giving Clarissa a look like, ‘Why can’t you be like him?’ Note four: Darlene completely controls the conversation and has zero interest in anything Clarissa has to say.”
 
 “Wow,” Sarah breathed over the speaker. “What a mess.”
 
-“It gets worse,” Jack said, his voice quiet. “I have a mental note of my own. When Molly hugged me goodbye, Delores had this look on her face… like she was furious. Like she hated that Molly was even touching me.”
+“It gets worse,” Jack said, his voice quiet. “I have a mental note of my own. When Molly hugged me goodbye, Clarissa had this look on her face… like she was furious. Like she hated that Molly was even touching me.”
 
-“I saw that too!” Molly confirmed. “Her eyes were like ice. Which brings me to Mental Note number five: Delores is possessive and she actively belittles your family. She made some snide comment about you needing your own life and not just being tied to us.”
+“I saw that too!” Molly confirmed. “Her eyes were like ice. Which brings me to Mental Note number five: Clarissa is possessive and she actively belittles your family. She made some snide comment about you needing your own life and not just being tied to us.”
 
 A cold silence fell on the speakerphone.
 
@@ -2170,7 +2170,7 @@ Jack picked up the phone, held down the side button, and waited for the beep. �
 
 “Yeah, we’re heading home now,” Molly said. “Listen, you two, the date was a total disaster. I was taking mental notes the whole time.”
 
-For the next ten minutes, they recounted the entire evening for Sarah and Clare—the freezer-aisle lasagna, Delores’s possessive comments, and the deeply unsettling interrogation from Robyn about their father.
+For the next ten minutes, they recounted the entire evening for Sarah and Clare—the freezer-aisle lasagna, Clarissa’s possessive comments, and the deeply unsettling interrogation from Darlene about their father.
 
 “I knew it,” Sarah said, her voice tight with anger. “I knew she was trouble. I’m so sorry you had to go through that, Jack.”
 
@@ -2198,7 +2198,7 @@ They retreated to the privacy of Jack’s bedroom, the four of them creating a f
 
 “I don’t think she’s just messed up,” Sarah countered, her voice sharp with a protective fury honed by what she had witnessed at the rec center. “I think she’s a user. She saw you, Jack, saw how kind and maybe a little overwhelmed you were, and decided you were an easy target. That whole story about the ‘controlling ex’ is a line, a script she uses to make her targets feel sorry for her. She doesn't want a boyfriend; she wants someone she can control. She’s mad at us because she knows a strong family is the one thing that can see through her act.”
 
-This theory felt chillingly accurate, a close second place to the real truth. It explained Delores's behavior perfectly based on what Sarah had seen. But Molly, who had been quiet, processing all her mental notes from the dinner, had one more piece to add.
+This theory felt chillingly accurate, a close second place to the real truth. It explained Clarissa's behavior perfectly based on what Sarah had seen. But Molly, who had been quiet, processing all her mental notes from the dinner, had one more piece to add.
 
 “Okay, this is going to sound crazy,” she began, “but what if you’re both right? What if she’s a user, like you said, Sarah… but what if her story about the controlling ex is true, she just got the roles mixed up?”
 
@@ -2210,13 +2210,13 @@ A stunned silence fell over the room as the pieces clicked into place.
 
 “And now,” Molly finished, her voice barely a whisper, “she’s freaking out because she lost control. So she’s trying to find someone new—you, Jack—to be a replacement. She’s trying to do it all over again, only this time she thinks she can get it ‘right.’ It would explain everything—why she’s so intense, why she lies about everything, and why her mom is so angry. The last one ended in a huge disaster, and she doesn't want a repeat.”
 
-Jack stared at his cousin, a chill running down his spine. It was a horrifying theory, but it made perfect, terrible sense. It explained the hollow, hungry look in Delores’s eyes. It explained the way her mother used him as a weapon. He wasn’t a person to them; he was a project. A do-over. The thought was sickening.
+Jack stared at his cousin, a chill running down his spine. It was a horrifying theory, but it made perfect, terrible sense. It explained the hollow, hungry look in Clarissa’s eyes. It explained the way her mother used him as a weapon. He wasn’t a person to them; he was a project. A do-over. The thought was sickening.
 
 ***
 
 #### 7:15 PM • Jack Bennett, Molly Bennett — The New Normal Begins
 
-The weight of the day's events, from the unsettling encounter with Delores to Jack's emotional confession, settled over the four of them in the quiet of his bedroom. The horrifying truth of Molly's theory hung in the air, solidifying their collective resolve.
+The weight of the day's events, from the unsettling encounter with Clarissa to Jack's emotional confession, settled over the four of them in the quiet of his bedroom. The horrifying truth of Molly's theory hung in the air, solidifying their collective resolve.
 
 "Well," Molly said, finally breaking the silence as she stood up, "it's getting late, and we should probably head home."
 
@@ -2288,43 +2288,43 @@ They were just about to claim a newly vacated table when a voice, dripping with 
 
 “Well, hello, Molly.”
 
-Jack and Clare froze. It was Delores. She stood directly in front of them, her eyes fixed on Clare with a look of pure disdain.
+Jack and Clare froze. It was Clarissa. She stood directly in front of them, her eyes fixed on Clare with a look of pure disdain.
 
-*Unbelievable,* Delores thought, a surge of resentment rising in her. *Still attached at his hip, I see.*
+*Unbelievable,* Clarissa thought, a surge of resentment rising in her. *Still attached at his hip, I see.*
 
-The young woman with Jack looked at Delores, her expression one of polite, genuine confusion. Clare knew exactly who this was from Jack's stories and the family debriefs, but this was her first time laying eyes on the infamous Delores. A spark of mischief and protective anger lit within her; she decided to play dumb. “I’m sorry, have we met?” Clare asked, her tone open and friendly.
+The young woman with Jack looked at Clarissa, her expression one of polite, genuine confusion. Clare knew exactly who this was from Jack's stories and the family debriefs, but this was her first time laying eyes on the infamous Clarissa. A spark of mischief and protective anger lit within her; she decided to play dumb. “I’m sorry, have we met?” Clare asked, her tone open and friendly.
 
-Delores’s smile faltered. She looked from Clare's face to Jack's. This was a trick. It had to be. "Very funny," she scoffed. "You know we met. At my apartment. You're Jack's cousin, Molly."
+Clarissa’s smile faltered. She looked from Clare's face to Jack's. This was a trick. It had to be. "Very funny," she scoffed. "You know we met. At my apartment. You're Jack's cousin, Molly."
 
 Clare just tilted her head, her expression still one of complete, innocent bewilderment. She was enjoying this immensely. “Molly?” she repeated, her brow furrowed in feigned thought. “I’m sorry, I don’t think I know a Molly. Is she a friend of yours?”
 
-“Stop it,” Delores hissed, her frustration growing. “You look exactly like her.”
+“Stop it,” Clarissa hissed, her frustration growing. “You look exactly like her.”
 
 “I do?” Clare said, her eyes wide with feigned surprise. “Wow, that’s so weird! I’ll have to tell her you said that, if I ever meet her. Small world!”
 
-Delores stared, her mind unable to process the situation. Was this girl really this dumb? Or was she an incredible actor? Her manipulative plan was dissolving into a puddle of pure, flustered confusion. She was about to say something truly nasty when a new voice came from behind her.
+Clarissa stared, her mind unable to process the situation. Was this girl really this dumb? Or was she an incredible actor? Her manipulative plan was dissolving into a puddle of pure, flustered confusion. She was about to say something truly nasty when a new voice came from behind her.
 
 "Hey guys, sorry that took forever. The line was insane."
 
-Delores froze. She turned around slowly. Standing there, holding a tray laden with burgers and drinks, was Molly. She took in the scene in a split second: Delores, furious and bewildered; her identical twin sister, Clare, looking the picture of wide-eyed innocence; and Jack, standing by, a barely suppressed grin on his face. Molly immediately understood what was happening. *Oh, I see,* she thought, a spark of amusement in her eyes. *Clare is playing Twin Magic. Perfect. Let's help her out.*
+Clarissa froze. She turned around slowly. Standing there, holding a tray laden with burgers and drinks, was Molly. She took in the scene in a split second: Clarissa, furious and bewildered; her identical twin sister, Clare, looking the picture of wide-eyed innocence; and Jack, standing by, a barely suppressed grin on his face. Molly immediately understood what was happening. *Oh, I see,* she thought, a spark of amusement in her eyes. *Clare is playing Twin Magic. Perfect. Let's help her out.*
 
-She looked at Delores with the same cool, analytical gaze Delores remembered from the dinner. "Oh," Molly said, her voice perfectly neutral. "Hello again." Then, she deliberately shifted her energy, mimicking her sister's more open and proactive demeanor. She turned to Clare, her expression bright and engaging. "Clare, you will not *believe* who I just saw over by the pretzel stand!"
+She looked at Clarissa with the same cool, analytical gaze Clarissa remembered from the dinner. "Oh," Molly said, her voice perfectly neutral. "Hello again." Then, she deliberately shifted her energy, mimicking her sister's more open and proactive demeanor. She turned to Clare, her expression bright and engaging. "Clare, you will not *believe* who I just saw over by the pretzel stand!"
 
-Delores’s brain seemed to short-circuit. She looked from Molly to Clare, then back to Molly. They were identical. Their voices were identical. And now, the one she thought was the quiet, analytical one was acting just as bubbly as the one pretending to be a complete airhead. She couldn't tell them apart at all.
+Clarissa’s brain seemed to short-circuit. She looked from Molly to Clare, then back to Molly. They were identical. Their voices were identical. And now, the one she thought was the quiet, analytical one was acting just as bubbly as the one pretending to be a complete airhead. She couldn't tell them apart at all.
 
-Jack, who could easily see the subtle differences in his cousins' base mannerisms, was thoroughly enjoying watching them get one over on Delores. He decided to play along.
+Jack, who could easily see the subtle differences in his cousins' base mannerisms, was thoroughly enjoying watching them get one over on Clarissa. He decided to play along.
 
 "So, which one of you is driving us home?" Jack asked, looking from one twin to the other with a playful, questioning look, as if he himself couldn't tell.
 
 "I am!" they both said in perfect, cheerful unison.
 
-Delores stared, completely adrift in a sea of identical faces, voices, and now, mannerisms. The ground beneath her feet felt like it had vanished. She had come here to assert control, to manipulate, and instead, she had been rendered utterly powerless by the simple, baffling existence of two people who looked and sounded exactly the same.
+Clarissa stared, completely adrift in a sea of identical faces, voices, and now, mannerisms. The ground beneath her feet felt like it had vanished. She had come here to assert control, to manipulate, and instead, she had been rendered utterly powerless by the simple, baffling existence of two people who looked and sounded exactly the same.
 
 "I... you..." she sputtered, her face flushing a deep, embarrassed red.
 
-Clare took the tray from Molly. "Well," she said brightly, turning back to Delores, her act of innocent confusion dropped now that the prank was complete. "It was... interesting to meet you. We should get our table before our food gets cold."
+Clare took the tray from Molly. "Well," she said brightly, turning back to Clarissa, her act of innocent confusion dropped now that the prank was complete. "It was... interesting to meet you. We should get our table before our food gets cold."
 
-With that, the three of them—Jack flanked by his two identical, smiling cousins—simply walked away, leaving Delores standing alone in the middle of the food court, completely disarmed, utterly humiliated, and finally, blessedly, defeated.
+With that, the three of them—Jack flanked by his two identical, smiling cousins—simply walked away, leaving Clarissa standing alone in the middle of the food court, completely disarmed, utterly humiliated, and finally, blessedly, defeated.
 
 ## Sarah Bennett, Reporting for Duty
 
@@ -2338,7 +2338,7 @@ The alarm clock on the nightstand blared at 6:15 AM, a harsh, unwelcome sound in
 
 “Time to get up,” Sarah murmured, her voice thick with sleep.
 
-Jack just groaned again, pulling the covers a little tighter. For the past few weeks, ever since the disastrous date, Sarah had been sleeping in bed with him. Her presence was a profound comfort, a solid, safe anchor against the anxiety that had been his constant companion. But this morning, even her closeness couldn’t completely ward off the specific dread he felt for the evening to come: the family dinner at the Peking Duck Inn, where Delores would meet everyone for the first time.
+Jack just groaned again, pulling the covers a little tighter. For the past few weeks, ever since the disastrous date, Sarah had been sleeping in bed with him. Her presence was a profound comfort, a solid, safe anchor against the anxiety that had been his constant companion. But this morning, even her closeness couldn’t completely ward off the specific dread he felt for the evening to come: the family dinner at the Peking Duck Inn, where Clarissa would meet everyone for the first time.
 
 “Come on,” Sarah said, sitting up. “Big day for both of us.”
 
@@ -2398,7 +2398,7 @@ Jack settled into one of the uncomfortable plastic chairs in the empty break roo
 
 He sank back into the chair, a bone-deep weariness settling over him that felt heavier than just a poor night's sleep. *Probably just stress,* he thought, rubbing his temples. *Worrying about tonight is draining.* He felt a vague but heavy sense of doom that had been clinging to him for the past day, a feeling that something terrible was on the horizon. *The dinner,* he told himself firmly. *It's just the dinner.*
 
-He pulled a well-worn science fiction paperback from his bag: *The Destruction of Veridia Prime*. He opened it to his bookmarked page, hoping to lose himself in the story. He was at the part where the hero twins, Kael and Lyra, having survived the annihilation of their world and a desperate firefight, had finally collapsed onto the deck of the freighter, the *Stargazer*. He read about their exhaustion, their grief, and their profound relief at finally reaching a safe harbor. The story of their escape resonated deeply, a mirror of his own desperate need to find a sanctuary from Delores. But the words blurred on the page. His mind kept drifting back to her fake, cloying smile and the look of cold fury he’d seen in her eyes.
+He pulled a well-worn science fiction paperback from his bag: *The Destruction of Veridia Prime*. He opened it to his bookmarked page, hoping to lose himself in the story. He was at the part where the hero twins, Kael and Lyra, having survived the annihilation of their world and a desperate firefight, had finally collapsed onto the deck of the freighter, the *Stargazer*. He read about their exhaustion, their grief, and their profound relief at finally reaching a safe harbor. The story of their escape resonated deeply, a mirror of his own desperate need to find a sanctuary from Clarissa. But the words blurred on the page. His mind kept drifting back to her fake, cloying smile and the look of cold fury he’d seen in her eyes.
 
 He sighed, giving up on reading. The anxiety was too much. Instead, he pulled out his MP3 player, slipping on his headphones. He scrolled to one of his favorite bands, Fractured Prisms, and selected the gentle, reassuring melody of "Wherever You Go". He turned up the volume, letting the song's promise of unwavering loyalty create a protective barrier, a shield against his own churning thoughts. He closed his eyes, completely unaware that he was trying to block out not just his thoughts, but the first, faint, desperate warning signals from his own body.
 
@@ -2466,9 +2466,9 @@ In the break room, Jack sank into one of the chairs with a heavy sigh, pulling o
 
 “I’m fine,” he said, but the words lacked conviction. “Just… really tired today, I guess.” He paused, looking at his sister. “And I just feel… weird. Anxious. I can't shake it.”
 
-Sarah’s expression softened with empathy. Of course he was anxious. They both were. “It’s Delores, isn’t it?” she said, her voice full of understanding. “This whole situation is a mess. It’s completely normal that you’d be feeling anxious and drained before the dinner tonight.”
+Sarah’s expression softened with empathy. Of course he was anxious. They both were. “It’s Clarissa, isn’t it?” she said, her voice full of understanding. “This whole situation is a mess. It’s completely normal that you’d be feeling anxious and drained before the dinner tonight.”
 
-Jack nodded, latching onto the logical explanation. It had to be Delores. The stress was just getting to him.
+Jack nodded, latching onto the logical explanation. It had to be Clarissa. The stress was just getting to him.
 
 Just then, Olivia, the young part-time cashier, came into the break room to grab a drink from the vending machine. She offered them a shy smile. "Hey, you two." As she passed their table, she also noticed the deep weariness on Jack's face. He looked pale, almost grey, under the fluorescent lights. Her smile faltered into a look of concern, a silent echo of Sarah's own worry. She didn't say anything, not wanting to intrude, but she made a mental note. Jack did not look well at all.
 
@@ -2526,7 +2526,7 @@ At 4:30 PM, the report was finished. With a half-hour left on her own shift, Sar
 
 "Happy to have you," Arthur said with a smile.
 
-She spent the rest of the afternoon there, a quiet, supportive presence. She watched Jack as he greeted patrons, his face a pale mask of polite professionalism. She could see the deep weariness in his eyes, the same exhaustion from their lunch break, and her own anxiety simmered just below the surface. She was glad she was here, close by, keeping a watchful, loving eye on the brother she knew was still struggling with a sense of doom, an anxiety she hoped would vanish the moment they finally dealt with Delores for good.
+She spent the rest of the afternoon there, a quiet, supportive presence. She watched Jack as he greeted patrons, his face a pale mask of polite professionalism. She could see the deep weariness in his eyes, the same exhaustion from their lunch break, and her own anxiety simmered just below the surface. She was glad she was here, close by, keeping a watchful, loving eye on the brother she knew was still struggling with a sense of doom, an anxiety she hoped would vanish the moment they finally dealt with Clarissa for good.
 
 At 4:45 PM, Olivia’s voice came over the PA system, her tone clear and professional: "May I have your attention please: the time is now 4:45 PM and Fairlawn Recreation Center will be closing in 15 minutes. If you need to make arrangements for a ride, please do so at this time. Again, the time is now 4:45 PM and Fairlawn Recreation Center will be closing in 15 minutes. If you need to make arrangements for a ride, please do so at this time.”
 
@@ -2540,7 +2540,7 @@ At 5:06 PM, the report was filed and the safe was locked. “That’s us,” Art
 
 He met Sarah, who had been waiting patiently after being officially dismissed by Rebecca a few moments earlier. They walked to the time clock together, and they both clocked out at 5:12 PM. As far as the city's payroll system was concerned, with its rounding to the nearest quarter-hour, they had both finished at 5:15 PM.
 
-They walked out to the car together, the chilly February air a welcome change. True to her word, Sarah got into the driver's seat. She drove them away from the rec center and towards the Peking Duck Inn, where the rest of their family was already waiting. As they pulled into the bustling parking lot, they saw Delores getting out of her mother's car, her face a mask of polite neutrality. The stage was set for the first, and final, meeting between Delores and the Bennett clan.
+They walked out to the car together, the chilly February air a welcome change. True to her word, Sarah got into the driver's seat. She drove them away from the rec center and towards the Peking Duck Inn, where the rest of their family was already waiting. As they pulled into the bustling parking lot, they saw Clarissa getting out of her mother's car, her face a mask of polite neutrality. The stage was set for the first, and final, meeting between Clarissa and the Bennett clan.
 
 ***
 
@@ -2548,35 +2548,35 @@ They walked out to the car together, the chilly February air a welcome change. T
 
 The Peking Duck Inn was a riot of festive color and cheerful noise on Sunday, February 11th. Simon, the owner, had decorated the day before for the upcoming Chinese New Year, and vibrant red lanterns and gold good luck symbols hung from the ceiling, casting a warm, celebratory glow over the bustling dining room.
 
-The entire Bennett clan arrived together after Jack and Sarah’s long shift at the rec center. It was the first time Jermaine, Devin, and Sam would meet Delores. Simon, a kind man in his late 50s with a warm smile and a hint of a British Hong Kong accent, greeted them at the door like family.
+The entire Bennett clan arrived together after Jack and Sarah’s long shift at the rec center. It was the first time Jermaine, Devin, and Sam would meet Clarissa. Simon, a kind man in his late 50s with a warm smile and a hint of a British Hong Kong accent, greeted them at the door like family.
 
 "Jermaine! Devin! Sam! So good to see you all!" he boomed, before his eyes fell on Jack. "And Jack, my boy, you look tired! Long day at the rec?"
 
-"You know it, Simon," Jack said with a weary smile. He then gestured to the young woman standing awkwardly beside him. "Simon, this is my girlfriend, Delores. Delores, this is our good friend, Simon. He owns the place."
+"You know it, Simon," Jack said with a weary smile. He then gestured to the young woman standing awkwardly beside him. "Simon, this is my girlfriend, Clarissa. Clarissa, this is our good friend, Simon. He owns the place."
 
-"A pleasure to meet you, Delores," Simon said with a polite, professional smile, though his experienced gaze took in the subtle tension around her. He then led them to a pair of rectangular tables he had already pushed together in the center of the room.
+"A pleasure to meet you, Clarissa," Simon said with a polite, professional smile, though his experienced gaze took in the subtle tension around her. He then led them to a pair of rectangular tables he had already pushed together in the center of the room.
 
-The seating arrangement was a subtle, coordinated dance. The four cousins took one side, with Jack and Sarah in the middle, flanked by Molly and Clare. On the other side, Jermaine sat in the middle of his father and brother. This left one open seat, directly across from Molly, for Delores. The family had their analyst in the perfect position to observe.
+The seating arrangement was a subtle, coordinated dance. The four cousins took one side, with Jack and Sarah in the middle, flanked by Molly and Clare. On the other side, Jermaine sat in the middle of his father and brother. This left one open seat, directly across from Molly, for Clarissa. The family had their analyst in the perfect position to observe.
 
 Simon returned to the table, his pen and pad ready. "The usual for everyone?" he asked the Bennett clan.
 
 "You know it, Simon," Jermaine said with a grateful smile.
 
-Simon then turned to Delores, a single, elegant menu in his hand. "And for you, miss? Since it's your first time here, please, take a look."
+Simon then turned to Clarissa, a single, elegant menu in his hand. "And for you, miss? Since it's your first time here, please, take a look."
 
-Delores just stared, bewildered. *Doesn't he have menus for them?* she thought, looking at the family as they all nodded in agreement. *How do they even know what they want?*
+Clarissa just stared, bewildered. *Doesn't he have menus for them?* she thought, looking at the family as they all nodded in agreement. *How do they even know what they want?*
 
-The family conversation flowed freely as they waited for their food, a comfortable and chaotic mix of work stories, jokes about the upcoming move, and plans for Sarah's birthday. Delores sat in a pocket of resentful silence, a clear outsider to their easy intimacy.
+The family conversation flowed freely as they waited for their food, a comfortable and chaotic mix of work stories, jokes about the upcoming move, and plans for Sarah's birthday. Clarissa sat in a pocket of resentful silence, a clear outsider to their easy intimacy.
 
 She shifted constantly in her chair, the hard wood of the seat aggravating the dull, heavy ache that had started in her lower back an hour ago. She crossed and uncrossed her legs, trying to find a position that didn't make her want to scream. She felt bloated, cramped, and cornered.
 
-It was Devin who unintentionally lit the fuse, trying to be polite. "So, Delores," he asked, "Jack mentioned you’re a student at VDU. Do you have any siblings?"
+It was Devin who unintentionally lit the fuse, trying to be polite. "So, Clarissa," he asked, "Jack mentioned you’re a student at VDU. Do you have any siblings?"
 
-Delores froze, a flicker of something dark and panicked in her eyes. A sharp cramp seized her abdomen, forcing a grimace she tried to hide behind her water glass. "No," she said, a little too quickly. "I'm an only child."
+Clarissa froze, a flicker of something dark and panicked in her eyes. A sharp cramp seized her abdomen, forcing a grimace she tried to hide behind her water glass. "No," she said, a little too quickly. "I'm an only child."
 
 The lie was sharp and sudden, but plausible enough. However, a few moments later, Jermaine, trying again to include her, asked, "So growing up, was it just you and your parents then?"
 
-The physical pain flared again, syncing perfectly with her irritation at the intrusive questions. "No!" Delores snapped, the word exploding out of her louder than she intended as she shifted abruptly to relieve the pressure.
+The physical pain flared again, syncing perfectly with her irritation at the intrusive questions. "No!" Clarissa snapped, the word exploding out of her louder than she intended as she shifted abruptly to relieve the pressure.
 
 "I mean, yes. It's just... it's complicated. It’s hard when you have people who are always interfering, always judging you, like my last boyfriend's precious sisters, or... or like..." She stopped abruptly, her eyes wide.
 
@@ -2588,55 +2588,55 @@ A profound, telling silence fell over the Bennett side of the table. Every singl
 
 Molly, watching from directly across the table, had noticed the physical tell, too. The wince before the snap. The constant shifting. *She’s uncomfortable,* Molly noted, filing the data away. *She's in pain, and she's losing control of her temper because of it.*
 
-The conversation after that was polite, but the dynamic had irrevocably shifted. The family continued to talk freely amongst themselves, their laughter and easy banter a wall that Delores could not penetrate. When they did address her, their questions were clipped, their responses short. Delores could feel it. She was on very, very thin ice, and she had no one to blame but herself.
+The conversation after that was polite, but the dynamic had irrevocably shifted. The family continued to talk freely amongst themselves, their laughter and easy banter a wall that Clarissa could not penetrate. When they did address her, their questions were clipped, their responses short. Clarissa could feel it. She was on very, very thin ice, and she had no one to blame but herself.
 
 ***
 
 #### 6:00 PM • Jack Bennett, Molly Bennett — A Dinner on Thin Ice
 
-Simon returned from the kitchen a few minutes later, the wonderful aroma of the food preceding him. He placed a steaming bowl of wonton soup and a plate of crispy shrimp egg rolls in front of Jack, a familiar, comforting sight. He then served the other Bennetts their own "usuals" before setting a plate of what Delores had ordered in front of her.
+Simon returned from the kitchen a few minutes later, the wonderful aroma of the food preceding him. He placed a steaming bowl of wonton soup and a plate of crispy shrimp egg rolls in front of Jack, a familiar, comforting sight. He then served the other Bennetts their own "usuals" before setting a plate of what Clarissa had ordered in front of her.
 
-"Enjoy, everyone," Simon said with a warm, genuine smile for the family and a polite, professional nod for their guest. He then engaged in a bit of quick, easy banter with Jermaine and Sam, a comfortable back-and-forth that was full of shared history and in-jokes that Delores couldn't possibly follow. She just watched, a tight, forced smile on her face, feeling more like an outsider than ever.
+"Enjoy, everyone," Simon said with a warm, genuine smile for the family and a polite, professional nod for their guest. He then engaged in a bit of quick, easy banter with Jermaine and Sam, a comfortable back-and-forth that was full of shared history and in-jokes that Clarissa couldn't possibly follow. She just watched, a tight, forced smile on her face, feeling more like an outsider than ever.
 
-As the family began to eat, the conversation flowed freely again, but Delores barely touched her food. She was on high alert, acutely aware that she was on very thin ice after her earlier outburst. Her mind was a chaotic jumble. She had to be polite, had to be charming, but the sight of Molly and Clare, sitting side-by-side in their identical outfits, was deeply unsettling. She remembered the mall, the dizzying confusion of the "Twin Magic" prank, and a fresh wave of resentment and frustration washed over her.
+As the family began to eat, the conversation flowed freely again, but Clarissa barely touched her food. She was on high alert, acutely aware that she was on very thin ice after her earlier outburst. Her mind was a chaotic jumble. She had to be polite, had to be charming, but the sight of Molly and Clare, sitting side-by-side in their identical outfits, was deeply unsettling. She remembered the mall, the dizzying confusion of the "Twin Magic" prank, and a fresh wave of resentment and frustration washed over her.
 
 She struggled to keep her composure, forcing herself to take small, meaningless bites of her food, pecking at it like a bird. But it wasn't just the social tension. Every few minutes, a subtle, sharp grimace would cross her face, and she would shift her weight in the chair, looking physically uncomfortable. At one point, she stopped eating entirely, her hand going instinctively to her lower abdomen, pressing firmly against her waistband as she squeezed her eyes shut for a second.
 
-Molly, ever the analyst, noticed. Seated directly across from Delores, she had a perfect view of the other woman's tense posture and untouched plate. She watched Delores wince again, her knuckles white as she gripped her napkin under the table.
+Molly, ever the analyst, noticed. Seated directly across from Clarissa, she had a perfect view of the other woman's tense posture and untouched plate. She watched Clarissa wince again, her knuckles white as she gripped her napkin under the table.
 
 She's not eating, Molly thought, logging another mental note. And she’s in pain.
 
-Molly observed the sudden pallor in Delores's cheeks and the way her irritability seemed to spike every time she shifted in her seat. The pieces clicked into place—the short fuse earlier, the snapping at Jermaine, the physical discomfort now.
+Molly observed the sudden pallor in Clarissa's cheeks and the way her irritability seemed to spike every time she shifted in her seat. The pieces clicked into place—the short fuse earlier, the snapping at Jermaine, the physical discomfort now.
 
 Mental Note #6: She’s starting her period. And judging by the look on her face, it was a bad one.
 
-Molly took a sip of her tea, keeping her expression neutral. It wasn't exactly polite dinner conversation to point out that their guest was dealing with menstrual cramps, especially with her dad and uncle right there. She kept the observation to herself, but it added a layer of context to the evening. Delores wasn't just mean; she was miserable.
+Molly took a sip of her tea, keeping her expression neutral. It wasn't exactly polite dinner conversation to point out that their guest was dealing with menstrual cramps, especially with her dad and uncle right there. She kept the observation to herself, but it added a layer of context to the evening. Clarissa wasn't just mean; she was miserable.
 
-Delores was caught in a trap of her own making. She had to be the perfect, polite girlfriend in front of Jack's father, uncle, and grandfather, but the very presence of his happy, close-knit family, especially the identical twin cousins who had so recently humiliated her, was a constant, grating irritant. The festive, happy atmosphere of the restaurant only served to highlight her own profound sense of isolation and anger.
+Clarissa was caught in a trap of her own making. She had to be the perfect, polite girlfriend in front of Jack's father, uncle, and grandfather, but the very presence of his happy, close-knit family, especially the identical twin cousins who had so recently humiliated her, was a constant, grating irritant. The festive, happy atmosphere of the restaurant only served to highlight her own profound sense of isolation and anger.
 
 ***
 
 #### 7:00 PM • Jack Bennett — The Aftermath
 
-The dinner ended with a polite, strained quiet. When the check arrived, Grandpa Sam simply placed his credit card on the tray without a word. The rest of the family maintained their masks of civility, but underneath, a collective, silent animosity for Delores had solidified. They hated the way she made Jack tense, but they also respected his agency as an adult; he had a plan, and they would be his "wall" when he chose to execute it.
+The dinner ended with a polite, strained quiet. When the check arrived, Grandpa Sam simply placed his credit card on the tray without a word. The rest of the family maintained their masks of civility, but underneath, a collective, silent animosity for Clarissa had solidified. They hated the way she made Jack tense, but they also respected his agency as an adult; he had a plan, and they would be his "wall" when he chose to execute it.
 
-Outside, in the chilly night air of the parking lot, Delores's mother was waiting. As the family said their goodbyes, Jack, needing the reassurance of his safe harbor, gave Sarah a tight hug, followed by equally warm hugs for Molly and Clare. Delores, standing by her mother’s car, watched the easy, physical affection, her face a mask of polite indifference. Internally, however, she was seething. *Look at them,* she thought, her mind twisting their innocent comfort into a personal affront. *All over him. It's not normal. He doesn't need them when he has me.* She forced a bright, false smile as Jack approached for a stiff, obligatory goodbye hug.
+Outside, in the chilly night air of the parking lot, Clarissa's mother was waiting. As the family said their goodbyes, Jack, needing the reassurance of his safe harbor, gave Sarah a tight hug, followed by equally warm hugs for Molly and Clare. Clarissa, standing by her mother’s car, watched the easy, physical affection, her face a mask of polite indifference. Internally, however, she was seething. *Look at them,* she thought, her mind twisting their innocent comfort into a personal affront. *All over him. It's not normal. He doesn't need them when he has me.* She forced a bright, false smile as Jack approached for a stiff, obligatory goodbye hug.
 
-As Delores was about to get into her mother's car, she heard Jack's voice, clear and honest, carry across the quiet parking lot. He looked directly at his sister.
+As Clarissa was about to get into her mother's car, she heard Jack's voice, clear and honest, carry across the quiet parking lot. He looked directly at his sister.
 
 "Sarah?" he asked, his voice full of the exhaustion and anxiety from the evening. "After tonight... I really don't want to be alone. Will you please sleep in my bed with me tonight?"
 
-Delores froze, her hand on the car door, listening.
+Clarissa froze, her hand on the car door, listening.
 
 Sarah didn't hesitate for a second. She put a comforting hand on her brother's arm. "Yes, Jack," she said, her voice a warm, unwavering promise. "Absolutely. Of course, I will."
 
-The words hit Delores like a physical blow. It wasn't just a hug. It was a direct, verbal request for a level of intimacy and comfort that completely excluded her. He wasn't just tolerating his sister; he was actively choosing her, seeking her out for the night. The anger that had been simmering all evening boiled over into a silent, venomous rage. She yanked the car door open and slid into the seat, slamming the door shut behind her, the sound sharp in the quiet night. She didn't look back as her mother drove away, but her mind was a storm of jealousy and fury. The wall Jack's family had built around him was higher and stronger than she had ever imagined.
+The words hit Clarissa like a physical blow. It wasn't just a hug. It was a direct, verbal request for a level of intimacy and comfort that completely excluded her. He wasn't just tolerating his sister; he was actively choosing her, seeking her out for the night. The anger that had been simmering all evening boiled over into a silent, venomous rage. She yanked the car door open and slid into the seat, slamming the door shut behind her, the sound sharp in the quiet night. She didn't look back as her mother drove away, but her mind was a storm of jealousy and fury. The wall Jack's family had built around him was higher and stronger than she had ever imagined.
 
 ***
 
 #### 7:00 PM • Sarah Bennett — A Safe Harbor at Home
 
-The drive back from the Peking Duck Inn was quiet. The festive atmosphere of the restaurant, a place that usually felt like a second home, had been soured by Delores’s tense, resentful presence. Back at the house, the three of them—Jermaine, Sarah, and Jack—retreated to the living room, the unspoken weight of the evening settling around them.
+The drive back from the Peking Duck Inn was quiet. The festive atmosphere of the restaurant, a place that usually felt like a second home, had been soured by Clarissa’s tense, resentful presence. Back at the house, the three of them—Jermaine, Sarah, and Jack—retreated to the living room, the unspoken weight of the evening settling around them.
 
 Jack sank into the corner of the sofa, looking pale and utterly drained. Sarah immediately sat beside him, pulling him into a tight, protective hug. He leaned into her, his head resting on her shoulder, a shudder running through him.
 
@@ -2648,7 +2648,7 @@ Jermaine, who had been watching them from his armchair, leaned forward, his expr
 
 Jack considered the plan. The Quad. A sanctuary built for them, by them. It would give him all the safe, non-sexual female contact he could ever want, with his three most favorite women in the world. He thought of their easy hugs, their shared laughter, the uncomplicated comfort of their presence. That was safety. That was home.
 
-And yet, Delores represented something different, something he thought he was supposed to want, something he could never receive from his sister or his cousins: romantic affection. But after tonight, after seeing the coldness in her eyes, the possessiveness, the barely concealed rage… was this what he really wanted? The contrast between Delores's toxic intensity and the pure, unconditional love he felt from his family was a chasm.
+And yet, Clarissa represented something different, something he thought he was supposed to want, something he could never receive from his sister or his cousins: romantic affection. But after tonight, after seeing the coldness in her eyes, the possessiveness, the barely concealed rage… was this what he really wanted? The contrast between Clarissa's toxic intensity and the pure, unconditional love he felt from his family was a chasm.
 
 A wave of profound exhaustion, deeper than anything he'd felt before, washed over him, making it hard to even think. "I… I think I need to go to bed," he mumbled, looking at Sarah. It was only 7:22 PM, far earlier than his usual 9:30 bedtime, but the emotional and physical toll of the day had completely spent him.
 
@@ -2658,7 +2658,7 @@ She helped him up from the sofa and followed him into the bedroom that had, over
 
 A few minutes later, they were both in the queen bed. Jack rolled onto his side, his back to her, a silent indication of his vulnerability. Sarah moved in behind him, wrapping her arm around his waist and pulling him into a secure, comforting embrace, spooning him just as she had on other difficult nights.
 
-"Try to rest," she whispered into his ear. "And remember the promise of the Quad. A place with all of us. A place where you're safe. You could never, ever have that with Delores."
+"Try to rest," she whispered into his ear. "And remember the promise of the Quad. A place with all of us. A place where you're safe. You could never, ever have that with Clarissa."
 
 Jack didn't respond, but she felt the tension in his shoulders begin to release as he leaned back into her embrace. She held him, her own heart heavy with worry, and together, in the quiet darkness of the room, they both slowly, finally, drifted off to sleep.
 
@@ -2680,7 +2680,7 @@ He groaned, the sound muffled by his pillow. It took him a long, weary moment to
 
 "Here, let me," Sarah said, her voice even and matter-of-fact. She moved in front of him and quickly buttoned his shirt, her own anxiety simmering just below the surface.
 
-This whole thing with Delores is tearing him apart, she thought, her worry solidifying.
+This whole thing with Clarissa is tearing him apart, she thought, her worry solidifying.
 
 Downstairs in the kitchen, their father, Jermaine, was already at the table, sipping a cup of coffee and looking through the morning paper. He looked up as they entered, his smile fading slightly as he took in his son's appearance.
 
@@ -2696,21 +2696,21 @@ He stared down at his favorite cereal, picked up his spoon, and began pushing th
 
 Jermaine caught Sarah's eye, his expression grim. "That dinner last night really did a number on him," he said in a low voice, certain he was identifying the source of his son's distress.
 
-Sarah nodded, her own face tight with worry. "I know, Dad. He barely slept. The stress of that girl... it's just eating him alive". They both watched Jack poke at his untouched breakfast, their shared worry settling between them like a heavy weight. For them, the conclusion was as logical as it was obvious: the ugly confrontation with Delores was taking a severe toll on him, and they would have to help him through it.
+Sarah nodded, her own face tight with worry. "I know, Dad. He barely slept. The stress of that girl... it's just eating him alive". They both watched Jack poke at his untouched breakfast, their shared worry settling between them like a heavy weight. For them, the conclusion was as logical as it was obvious: the ugly confrontation with Clarissa was taking a severe toll on him, and they would have to help him through it.
 
 ***
 
 #### 9:00 AM • Jack Bennett, Sarah Bennett — A Day of Confusion
 
-The day after the disastrous dinner at the Peking Duck Inn, the entire family was on high alert. The morning routine was quiet, a stark contrast to the usual cheerful chaos. Jack was withdrawn, the profound exhaustion from the weekend clinging to him like a shroud. He picked at his breakfast, his appetite gone, a symptom Molly and Sarah exchanged a worried look over. They both attributed his lack of hunger to the immense stress of the Delores situation .
+The day after the disastrous dinner at the Peking Duck Inn, the entire family was on high alert. The morning routine was quiet, a stark contrast to the usual cheerful chaos. Jack was withdrawn, the profound exhaustion from the weekend clinging to him like a shroud. He picked at his breakfast, his appetite gone, a symptom Molly and Sarah exchanged a worried look over. They both attributed his lack of hunger to the immense stress of the Clarissa situation .
 
 At the rec center, the day was a struggle. It was a short-staffed Monday, with just Jack on a register and Olivia at the Scan Station, while Chloe, Melissa’s assistant, stayed in the back office, observing how Jack handled the responsibility of running the desk largely on his own. Jack, usually so patient and steady, found himself easily irritated by the normal, everyday demands of the front desk. The constant phone ringing, the cheerful chatter of patrons, the bright fluorescent lights—it was all a low-grade sensory assault that left his nerves feeling raw and exposed. He was clumsy, dropping a stack of registration forms and fumbling with the cash drawer, his fine motor skills seemingly betraying him. Everyone assumed he was just reeling from the awful family dinner.
 
-That evening, the family gathered, their conversation circling around how to best support Jack in the upcoming, inevitable breakup. In the middle of their discussion, Jack's phone rang. His face went pale when he saw the caller ID. It was Delores.
+That evening, the family gathered, their conversation circling around how to best support Jack in the upcoming, inevitable breakup. In the middle of their discussion, Jack's phone rang. His face went pale when he saw the caller ID. It was Clarissa.
 
 He retreated to his and Sarah's shared bedroom for a semblance of privacy. "Hello?" he answered, his voice barely a whisper.
 
-"Hey," Delores's voice was a purr on the other end, completely ignoring the tension from the previous night. "I was just thinking... with Valentine's Day coming up on Wednesday, we should do something really special. Just us. No family." Her words were carefully chosen, a gentle poison. "I found this romantic little Italian place. We could have a proper date, just the two of us, and really connect, you know?"
+"Hey," Clarissa's voice was a purr on the other end, completely ignoring the tension from the previous night. "I was just thinking... with Valentine's Day coming up on Wednesday, we should do something really special. Just us. No family." Her words were carefully chosen, a gentle poison. "I found this romantic little Italian place. We could have a proper date, just the two of us, and really connect, you know?"
 
 The suggestion caught Jack completely off guard. A fancy Italian dinner? This was the girl who seemed to subsist on VDU cafeteria food and whose financial situation was, to put it mildly, precarious. The gesture was so out of character that it could only be a performance, a grand, manipulative attempt to love-bomb him.
 
@@ -2748,7 +2748,7 @@ A moment later, the door opened quietly. It was Melissa, his main supervisor, he
 
 After a few more minutes, under the steady pressure of his sister's embrace, Jack's meltdown began to subside. His sobs lessened into shuddering breaths. He finally pulled back, wiping his eyes, looking utterly spent. "I'm sorry," he whispered. "It was just… too much. Too loud."
 
-"It's okay," Sarah said, rubbing his back. "It's the stress, Jack. This whole thing with Delores is tearing you apart. But it's almost over. We'll deal with her, and this will stop."
+"It's okay," Sarah said, rubbing his back. "It's the stress, Jack. This whole thing with Clarissa is tearing you apart. But it's almost over. We'll deal with her, and this will stop."
 
 He took a few more deep breaths, his body still trembling, but the worst of the storm had passed. "I think... I think I can go back out," he said, wanting the normalcy of his routine.
 
@@ -2762,7 +2762,7 @@ Sarah looked at him, her heart aching, but she respected his resolve. She gave h
 
 #### 8:15 AM — Off to Work
 
-Jack woke up slowly, the grogginess of sleep giving way to a dull, anxious weight in his chest. For a moment, he didn't know where he was. Then he felt a gentle, steady breathing beside him and remembered. He was in his own bed, and Sarah was there, a solid, comforting presence beside him. The memory of the the creepy interrogation, Delores’s manipulative tears, and the horrifying accuracy of Molly’s theory—came flooding back. He was grateful he hadn't been alone.
+Jack woke up slowly, the grogginess of sleep giving way to a dull, anxious weight in his chest. For a moment, he didn't know where he was. Then he felt a gentle, steady breathing beside him and remembered. He was in his own bed, and Sarah was there, a solid, comforting presence beside him. The memory of the the creepy interrogation, Clarissa’s manipulative tears, and the horrifying accuracy of Molly’s theory—came flooding back. He was grateful he hadn't been alone.
 
 They got ready for work in a quiet, shared rhythm. The new normal of their shared space was unspoken but understood. Sarah drove them to Fairlawn, the Stark Paladin a familiar bubble of safety against the world.
 
@@ -2870,11 +2870,11 @@ The ambulance lurched forward, the siren finally wailing to life. The ride was a
 
 The ambulance dropped Jack off at the emergency department of Crossroads Memorial Hospital, and he was transferred to a hospital gurney. He was taken to a triage room where paramedics began explaining his condition to a nurse. It wasn’t too long before Sarah arrived, her face etched with worry. “Dad is on the way. How are you feeling?” she asked, her hand finding his.
 
-“My breathing seems to have calmed down a little with the oxygen,” Jack said, his voice still a bit shaky. “I’m just waiting for them to start conducting a few tests.” He squeezed her hand, grateful she was there. A pang of obligation went through him. He and Delores were supposed to be on a Valentine's Day date tonight. He should probably let her know. He fumbled for his phone and sent a quick, simple text: Had to go to the hospital. At Crossroads. Chest pain. I’m okay.
+“My breathing seems to have calmed down a little with the oxygen,” Jack said, his voice still a bit shaky. “I’m just waiting for them to start conducting a few tests.” He squeezed her hand, grateful she was there. A pang of obligation went through him. He and Clarissa were supposed to be on a Valentine's Day date tonight. He should probably let her know. He fumbled for his phone and sent a quick, simple text: Had to go to the hospital. At Crossroads. Chest pain. I’m okay.
 
 A nurse then helped him move from the gurney to an oversized recliner chair in a bay separated only by a privacy curtain, which was left open as he didn't need privacy at the moment.
 
-A few minutes later, Delores rushed into the bay, her eyes wide. She was putting on a mask of frantic concern to hide her genuine annoyance at the inconvenience. This was her last chance to prove to Jack that she was a good, caring person, and she knew it.
+A few minutes later, Clarissa rushed into the bay, her eyes wide. She was putting on a mask of frantic concern to hide her genuine annoyance at the inconvenience. This was her last chance to prove to Jack that she was a good, caring person, and she knew it.
 
 “Jack! Oh my God, your text… I came as soon as I could,” she said, her voice a little too breathless. “What happened? Are you okay?”
 
@@ -2884,65 +2884,65 @@ A few minutes later, Delores rushed into the bay, her eyes wide. She was putting
 
 Before Jack could answer, Sarah stepped in, her voice calm and even. “He’s stable for now. We’re waiting for the doctors to run some tests.”
 
-Delores’s smile tightened slightly at the calm interruption, her frantic performance momentarily undercut by Sarah’s quiet authority. Delores leaned closer to Jack, lowering her voice so only he could hear. “I was just so looking forward to tonight… We had plans, remember?” she whispered. Her tone was one of disappointment, but to Jack, it felt like a guilt trip. He was in a hospital chair with an unknown heart issue, and she was talking about their canceled date. The final red flag he had been waiting for was waving right in front of him. He knew now, with absolute certainty, that Molly, Clare, and Sarah had been right all along.
+Clarissa’s smile tightened slightly at the calm interruption, her frantic performance momentarily undercut by Sarah’s quiet authority. Clarissa leaned closer to Jack, lowering her voice so only he could hear. “I was just so looking forward to tonight… We had plans, remember?” she whispered. Her tone was one of disappointment, but to Jack, it felt like a guilt trip. He was in a hospital chair with an unknown heart issue, and she was talking about their canceled date. The final red flag he had been waiting for was waving right in front of him. He knew now, with absolute certainty, that Molly, Clare, and Sarah had been right all along.
 
-A doctor came by, and Delores fell silent as he explained to Jack that they had found something concerning and wanted to run more tests.
+A doctor came by, and Clarissa fell silent as he explained to Jack that they had found something concerning and wanted to run more tests.
 
 “Listen,” Jack said to the doctor, his voice clear. “I have an appointment with my primary care doctor soon for a stress test. If you don’t find anything definitive, I’m fine leaving and following up with her. But… if you find something seriously wrong, and you feel in good medical conscience that discharging me is a bad idea, then I’ll agree to stay.”
 
 The doctor nodded. “That’s a very reasonable approach, Jack. Let’s see what the tests show.”
 
-Delores’s frustration was palpable. Her plans for the evening were ruined, and now Jack was setting conditions for staying. Jermaine arrived then, his expression a mixture of fear and determination. After getting a quick update from Jack, a new doctor came by.
+Clarissa’s frustration was palpable. Her plans for the evening were ruined, and now Jack was setting conditions for staying. Jermaine arrived then, his expression a mixture of fear and determination. After getting a quick update from Jack, a new doctor came by.
 
 "Jack," the doctor said, his expression serious. "The initial tests and the EKG show some significant irregularities. In our medical opinion, it would be a very bad idea to discharge you. We need to admit you to the main hospital’s cardiac unit immediately for monitoring and more tests."
 
 Jack looked at his father, then at Sarah, and nodded. "Okay," he said to the doctor. "I'll stay."
 
-"Stay?" Delores repeated, her voice a sharp, incredulous hiss the moment the doctor was out of earshot. "You're going to *stay* here? We had plans, Jack! Real plans!"
+"Stay?" Clarissa repeated, her voice a sharp, incredulous hiss the moment the doctor was out of earshot. "You're going to *stay* here? We had plans, Jack! Real plans!"
 
-Delores ignored Sarah and Jermaine, her focus entirely on Jack. "This is ridiculous. You're fine. You're just being dramatic. I had a whole evening planned, a way to make things... special." She leaned closer, her voice dropping to a low, venomous whisper meant only for him. "I was even going to offer to finally fix your little virginity problem tonight. But I guess you'd rather lie here and be coddled by your sister."
+Clarissa ignored Sarah and Jermaine, her focus entirely on Jack. "This is ridiculous. You're fine. You're just being dramatic. I had a whole evening planned, a way to make things... special." She leaned closer, her voice dropping to a low, venomous whisper meant only for him. "I was even going to offer to finally fix your little virginity problem tonight. But I guess you'd rather lie here and be coddled by your sister."
 
-A bolt of white-hot fury shot through Jermaine. His hands clenched into fists at his sides, every protective instinct screaming at him to step forward, grab this cruel, disrespectful young woman by the arm, and throw her out of the hospital himself. Sarah, standing beside him, went rigid, her face a mask of cold, silent rage. Her own protective instincts were roaring, and she took a half-step forward, ready to verbally tear Delores apart for daring to attack her brother when he was at his most vulnerable.
+A bolt of white-hot fury shot through Jermaine. His hands clenched into fists at his sides, every protective instinct screaming at him to step forward, grab this cruel, disrespectful young woman by the arm, and throw her out of the hospital himself. Sarah, standing beside him, went rigid, her face a mask of cold, silent rage. Her own protective instincts were roaring, and she took a half-step forward, ready to verbally tear Clarissa apart for daring to attack her brother when he was at his most vulnerable.
 
 But they both stopped. They caught each other's eye, a silent, agonizing agreement passing between them. Jack was an adult. This was, for the moment, his relationship. As much as they hated it, as much as every fiber of their being wanted to intervene, they had to respect his autonomy to handle it himself.
 
-Delores leaned back, a cruel smirk on her face, completely oblivious to the violent storm she had just unleashed in the other two adults in the room. She expected to see a flush of shame on Jack's face. Instead, he just looked at her with a completely blank, genuinely confused expression. The word "virgin" registered, but only in the academic context he knew.
+Clarissa leaned back, a cruel smirk on her face, completely oblivious to the violent storm she had just unleashed in the other two adults in the room. She expected to see a flush of shame on Jack's face. Instead, he just looked at her with a completely blank, genuinely confused expression. The word "virgin" registered, but only in the academic context he knew.
 
 He tilted his head slightly. "Virgin?" he repeated, his voice quiet and questioning. "Like... a Vestal Virgin? From ancient Rome? The priestesses who tended the sacred fire for the goddess Vesta?" He was genuinely trying to understand her reference. "Or are you talking about the concept in Islam, the Houris who are companions to the faithful in paradise? I read about that in my 'World Religions' class..."
 
-Delores just stared at him, her smirk faltering, replaced by a look of utter bafflement. Her insult had clattered uselessly to the floor. "You're... you're unbelievable," she finally sputtered.
+Clarissa just stared at him, her smirk faltering, replaced by a look of utter bafflement. Her insult had clattered uselessly to the floor. "You're... you're unbelievable," she finally sputtered.
 
 Standing by the side of the room, Sarah couldn't help it. A single, sharp giggle escaped her, which she tried to stifle behind her hand.
 
-Delores's head snapped toward her. "What's so funny?" she demanded.
+Clarissa's head snapped toward her. "What's so funny?" she demanded.
 
 Sarah lowered her hand, her expression once again calm and unreadable. "Oh, nothing," she said, her voice cool and even. "You wouldn't get it."
 
-"What wouldn't I get?" Delores rounded on her, her face a mask of fury.
+"What wouldn't I get?" Clarissa rounded on her, her face a mask of fury.
 
 "You wouldn't get that the insult you just tried to use didn't land because it doesn't mean to him what it means to you," Sarah said calmly. "You wouldn't get that trying to shame him is pointless because he has nothing to be ashamed of. You wouldn't get that this," she gestured to Jack, the IV stand, the heart monitor, "is a medical emergency, not an inconvenience. But mostly," she took a small step forward, her voice dropping to a low, final, and utterly dismissive tone, "you just wouldn't get *him*. At all. And you never will."
 
-She held Delores's furious gaze for another beat, then turned her back, pointedly returning her attention to her brother, signaling that as far as she was concerned, Delores and the conversation were completely, irrevocably over.
+She held Clarissa's furious gaze for another beat, then turned her back, pointedly returning her attention to her brother, signaling that as far as she was concerned, Clarissa and the conversation were completely, irrevocably over.
 
 Across the room, Jermaine watched the entire, ugly exchange, a cold fury settling in his gut. His hand was clenched into a fist at his side. He had half a mind to step in and throw this disrespectful, cruel young woman out of the room himself. But he stopped, his gaze falling on his son. Jack was an adult. This was his relationship, his decision to make. As much as every protective instinct screamed at him to intervene, he knew he had to respect Jack's agency.
 
-Delores was lucky, in that moment, that the family did not dismiss her. She was lucky that Jermaine chose to honor his son’s autonomy over his own powerful impulse to protect him.
+Clarissa was lucky, in that moment, that the family did not dismiss her. She was lucky that Jermaine chose to honor his son’s autonomy over his own powerful impulse to protect him.
 
 ***
 
 #### 8:30 AM — Transfer to Main Hospital
 
-The transport team arrived with a gurney, and the process of moving Jack from the oversized recliner began. As they prepared to wheel him out, Jack’s eyes found Sarah’s, a silent plea for stability in a world that was spinning out of control. He reached out his hand, not towards Delores, but directly and only to his sister.
+The transport team arrived with a gurney, and the process of moving Jack from the oversized recliner began. As they prepared to wheel him out, Jack’s eyes found Sarah’s, a silent plea for stability in a world that was spinning out of control. He reached out his hand, not towards Clarissa, but directly and only to his sister.
 
 Sarah took his hand without a second’s hesitation, her grip firm and reassuring. “I’m right here, Jack,” she said softly. “We’re not going anywhere.”
 
 The journey from the ER to the main hospital was a long, surreal trek through a maze of sterile hallways. Jack lay on the gurney, staring up at the ceiling tiles flicking past, the only constant being the steady, warm pressure of Sarah’s hand in his. She walked beside the gurney the entire way, her presence a silent, unwavering anchor.
 
-Jermaine walked on Jack's other side, his face a mask of worried resolve. Delores trailed a few steps behind them, her face a frozen picture of polite concern. Internally, however, she was seething.
+Jermaine walked on Jack's other side, his face a mask of worried resolve. Clarissa trailed a few steps behind them, her face a frozen picture of polite concern. Internally, however, she was seething.
 
 *He’s holding her hand?* she thought, her eyes fixed on their linked fingers. *His sister’s hand? Not mine? What is this? She’s treating him like a child, and he’s letting her.* The intimacy of the gesture, the clear preference he showed for his sister’s comfort over hers in this moment of crisis, felt like a profound and personal insult. But she knew she was being watched by Jermaine, by the nurses. She kept her opinions locked behind a tight, false smile.
 
-As they continued, a new, uglier thought began to worm its way into Delores's mind, a suspicion born from her own toxic worldview and her experience with Leo's "precious sisters." *This is… weird. The way they touch, the way he looks at her. It’s not normal. Is there more to this? Are they… you know?* The thought was a disgusting, jealous whisper, a complete misreading of their innocent, platonic bond, but in Delores's mind, it was a plausible explanation for her exclusion. It was a seed of suspicion that, for her, explained everything.
+As they continued, a new, uglier thought began to worm its way into Clarissa's mind, a suspicion born from her own toxic worldview and her experience with Leo's "precious sisters." *This is… weird. The way they touch, the way he looks at her. It’s not normal. Is there more to this? Are they… you know?* The thought was a disgusting, jealous whisper, a complete misreading of their innocent, platonic bond, but in Clarissa's mind, it was a plausible explanation for her exclusion. It was a seed of suspicion that, for her, explained everything.
 
 Through fluorescent-lit corridors, past bustling nurses' stations, and into a large, echoing elevator, Jack never let go of Sarah’s hand. The simple, physical connection was the only thing keeping his rising panic at bay.
 
@@ -2950,15 +2950,15 @@ Through fluorescent-lit corridors, past bustling nurses' stations, and into a la
 
 #### 8:45 AM — Rooming It at the Hospital
 
-Jack was moved by stretcher from the emergency room to the main hospital where a bed was waiting for him. The plan was to do a few more tests to see how the hospital wanted to tackle the cause of this. Delores set herself up on the hospital sofa while Sarah stood at Jack’s side, her mission to comfort her frightened brother. Meanwhile, Delores sighed and checked her phone, functioning as if being in the hospital was an inconvenience to her plans for the day.
+Jack was moved by stretcher from the emergency room to the main hospital where a bed was waiting for him. The plan was to do a few more tests to see how the hospital wanted to tackle the cause of this. Clarissa set herself up on the hospital sofa while Sarah stood at Jack’s side, her mission to comfort her frightened brother. Meanwhile, Clarissa sighed and checked her phone, functioning as if being in the hospital was an inconvenience to her plans for the day.
 
 “You can always go home if you want,” Jack said, noticing her impatience. “My father and my sister can take care of me while I’m in the hospital, since you don’t seem to be happy here.”
 
-Delores gave Jack a snooty look, about to retort, when Jermaine spoke, his voice low and firm. “Young lady, if that is how you’re going to treat my son, then I’m not sure if I can give you my blessing.”
+Clarissa gave Jack a snooty look, about to retort, when Jermaine spoke, his voice low and firm. “Young lady, if that is how you’re going to treat my son, then I’m not sure if I can give you my blessing.”
 
 Sarah added, her own voice quiet but solid, “There’s no reason to be rude to my brother like that. I’m in full agreement with my father and you won’t have my blessing either.”
 
-Delores froze, the united front of Jack's family catching her completely off guard. She saw the look on Jermaine’s face and the unwavering resolve in Sarah’s. She was on thin ice. She realized she was about to make a huge mistake and quickly masked her true feelings, despite still seething that Jack had wanted to hold Sarah’s hand during the transfer. She forced a look of contrition. “You’re right,” she said, her voice suddenly soft. “I’m so sorry. I’m just… worried and stressed, and it’s coming out all wrong. I’m sorry, Jack.”
+Clarissa froze, the united front of Jack's family catching her completely off guard. She saw the look on Jermaine’s face and the unwavering resolve in Sarah’s. She was on thin ice. She realized she was about to make a huge mistake and quickly masked her true feelings, despite still seething that Jack had wanted to hold Sarah’s hand during the transfer. She forced a look of contrition. “You’re right,” she said, her voice suddenly soft. “I’m so sorry. I’m just… worried and stressed, and it’s coming out all wrong. I’m sorry, Jack.”
 
 Jermaine just gave a curt nod, unconvinced. The conversation shifted as a nurse came in to explain the next step. "The doctor has ordered an ultrasound of your heart to get a better look."
 
@@ -2968,9 +2968,9 @@ Jermaine just gave a curt nod, unconvinced. The conversation shifted as a nurse 
 
 Jack’s eyebrows raised. “Wow. I honestly thought they were just for pregnant women. You learn something new every day, I guess.”
 
-Delores just nodded, feigning interest. Internally, she was ready to explode. An ultrasound? Like for a baby? Of course. He holds his sister’s hand like a toddler, they talk to him like a child, and now they’re giving him a baby test. This is ridiculous. She kept the thought locked behind a polite, neutral expression, knowing she was being watched.
+Clarissa just nodded, feigning interest. Internally, she was ready to explode. An ultrasound? Like for a baby? Of course. He holds his sister’s hand like a toddler, they talk to him like a child, and now they’re giving him a baby test. This is ridiculous. She kept the thought locked behind a polite, neutral expression, knowing she was being watched.
 
-A few moments later, a stretcher was brought into the room. Jack was moved onto it, still on hospital-ordered bed rest. Jermaine, Delores, and Sarah followed as a transporter wheeled him down the hall until they got to the double doors of the nuclear medicine suite. The doctor asked them to wait outside.
+A few moments later, a stretcher was brought into the room. Jack was moved onto it, still on hospital-ordered bed rest. Jermaine, Clarissa, and Sarah followed as a transporter wheeled him down the hall until they got to the double doors of the nuclear medicine suite. The doctor asked them to wait outside.
 
 The world became a series of unsettling moments. The doors swished open, and he was wheeled into a room that was dark and cold. Strange, large machines with blinking lights loomed in the corners. A person in scrubs moved him from the gurney to a narrow, hard table. They pulled his gown aside and squeezed a cold, thick goo onto his chest that made him flinch. The person then took a wand-like thing and began pressing it firmly against his skin, moving it around. On a monitor he could see out of the corner of his eye, blurry black-and-white shapes swirled like storm clouds or TV static. He had no idea what he was looking at. The person in scrubs would occasionally say, “Okay, hold your breath,” or “Now, turn onto your left side a little.” The silence was punctuated by the rhythmic beeping of a machine somewhere behind him. It felt like it took forever, and yet no time at all. Finally, the goo was wiped off his chest, and he was moved back to the gurney, feeling dazed and vulnerable. He was brought back to his room while the hospital made plans to have an operating room available for him the next day.
 
@@ -2980,7 +2980,7 @@ The world became a series of unsettling moments. The doors swished open, and he 
 
 Back in the quiet of his new room on the cardiac floor, a nurse helped get Jack settled, explaining the various buttons on the bed and the call remote. "The sofa pulls out into a bed for one overnight guest," she mentioned kindly before leaving them to rest. "Just let us know if you need linens".
 
-The words hung in the air, creating a sudden, thick tension. Delores, who had been sitting on the sofa, straightened up, a flicker of proprietary expectation in her eyes. *Perfect,* she thought. *It’s my duty as his girlfriend. He has to pick me.*
+The words hung in the air, creating a sudden, thick tension. Clarissa, who had been sitting on the sofa, straightened up, a flicker of proprietary expectation in her eyes. *Perfect,* she thought. *It’s my duty as his girlfriend. He has to pick me.*
 
 But Jack’s eyes didn’t go to her. They immediately found Sarah’s, and his expression was a mask of sheer panic. He didn’t have to say a word. His look was a clear, desperate plea: Please don’t make me be alone with her. I need you.
 
@@ -2988,13 +2988,13 @@ Sarah understood his intentions perfectly. She gave him a small, warm nod, her e
 
 Of course. I'm not going anywhere.
 
-Delores observed the entire silent exchange, and a familiar surge of cold fury washed over her. *He didn’t even look at me,* she seethed internally. He looked right at HER. His SISTER? Over ME? What is wrong with him?!
+Clarissa observed the entire silent exchange, and a familiar surge of cold fury washed over her. *He didn’t even look at me,* she seethed internally. He looked right at HER. His SISTER? Over ME? What is wrong with him?!
 
 Trapped by his own non-confrontational nature, Jack knew he had to verbalize the choice he’d already made with his eyes. He took a shaky breath and looked at his sister. “Sarah?” he asked, his voice quiet but firm. “Will you… will you stay with me tonight?”
 
 “Yes, Jack,” Sarah said immediately, her voice a warm, unwavering promise. “Absolutely. Of course, I will.”
 
-Delores felt the rejection like a physical blow, but she knew she was being watched by Jermaine. She couldn’t make a scene. She quickly masked her true feelings, forcing a bright, considerate smile.
+Clarissa felt the rejection like a physical blow, but she knew she was being watched by Jermaine. She couldn’t make a scene. She quickly masked her true feelings, forcing a bright, considerate smile.
 
 "Oh, that's wonderful!" she said, her voice dripping with artificial sweetness. "Jack, you should absolutely have Sarah stay with you. You need to be comfortable. I would just be in the way. I'll head home and stop by tomorrow to see how you are."
 
@@ -3010,19 +3010,19 @@ Now that the immediate threat was gone, the emotional toll of the day crashed do
 
 "You made the right choice, son," Jermaine said simply from his chair.
 
-Jack nodded against his sister’s shoulder, the truth of his own feelings finally cutting through the fog of guilt. "I know. I think... I think I'm done with Delores." The events of the day—her annoyance, her focus on their canceled date, her possessive jealousy—played back in his mind. Then, the chilling thought he’d had earlier clicked into place with terrifying certainty. Her story about the controlling ex… she wasn't describing a boyfriend. She was describing herself.
+Jack nodded against his sister’s shoulder, the truth of his own feelings finally cutting through the fog of guilt. "I know. I think... I think I'm done with Clarissa." The events of the day—her annoyance, her focus on their canceled date, her possessive jealousy—played back in his mind. Then, the chilling thought he’d had earlier clicked into place with terrifying certainty. Her story about the controlling ex… she wasn't describing a boyfriend. She was describing herself.
 
 “Good,” Jermaine said firmly. “She’s not right for you”.
 
 “She should definitely be kicked to the curb,” Sarah added, her agreement absolute as she gently pulled back from the hug.
 
-With Delores gone and the truth settling in, it was time to get settled into this room, his new home for at least tonight, with the daunting reality of surgery scheduled for tomorrow.
+With Clarissa gone and the truth settling in, it was time to get settled into this room, his new home for at least tonight, with the daunting reality of surgery scheduled for tomorrow.
 
 ***
 
 #### 2:00 PM — A Quiet Vigil
 
-The emotional storm of the afternoon settled into a quiet, anxious vigil. With Delores gone, the hospital room became a small sanctuary for the Bennett family. Sarah pulled the sofa out into its bed configuration, setting up her space for the night, while Jermaine sat in a chair by his son’s side.
+The emotional storm of the afternoon settled into a quiet, anxious vigil. With Clarissa gone, the hospital room became a small sanctuary for the Bennett family. Sarah pulled the sofa out into its bed configuration, setting up her space for the night, while Jermaine sat in a chair by his son’s side.
 
 The rhythm of the hospital soon took over. A nurse came in periodically for routine vital checks, her movements efficient and practiced. The squeak of the blood pressure cart, the soft beep of the thermometer, the gentle pinch of the pulse oximeter on Jack’s finger—these became the new sounds of their reality. Jack submitted to it all with a weary resignation, the seriousness of his situation sinking in with each check-up.
 
@@ -3142,11 +3142,11 @@ The non-emergency ambulance dropped Jack off at the sprawling main Heart Hospita
 
 Jermaine looked around at the advanced monitoring equipment, his expression grim. “This must be serious if you’re at this hospital,” he said, his voice low. He sat down beside his son’s bed. “Jack, the doctors are saying you’re going to be getting bypass surgery, like Uncle Devin had.”
 
-The words settled heavily in the quiet room. Bypass. Jack stared at the ceiling, the full weight of his situation pressing down on him. In the face of something so real, so life-altering, all the other anxieties of the past few weeks suddenly seemed small and foolish. The stress, the confusion, the dread he felt around Delores… it was a distraction from what truly mattered. His family. His life. The clarity was sharp and absolute. He found his courage.
+The words settled heavily in the quiet room. Bypass. Jack stared at the ceiling, the full weight of his situation pressing down on him. In the face of something so real, so life-altering, all the other anxieties of the past few weeks suddenly seemed small and foolish. The stress, the confusion, the dread he felt around Clarissa… it was a distraction from what truly mattered. His family. His life. The clarity was sharp and absolute. He found his courage.
 
-“Dad,” Jack said, his voice quiet but firm. “There’s something else. I feel like I’ve had it with Delores. I’m not happy anymore.”
+“Dad,” Jack said, his voice quiet but firm. “There’s something else. I feel like I’ve had it with Clarissa. I’m not happy anymore.”
 
-He turned his head to look at his sister, who was standing on the other side of his bed. “Sarah, being in the hospital with you yesterday… it made me realize something. The way Delores is, how she acts… it felt like a sick, twisted version of what a family is supposed to be. I felt like I was getting to know my own sister for the first time, and it made me realize just how wrong and unhealthy my relationship with Delores felt.”
+He turned his head to look at his sister, who was standing on the other side of his bed. “Sarah, being in the hospital with you yesterday… it made me realize something. The way Clarissa is, how she acts… it felt like a sick, twisted version of what a family is supposed to be. I felt like I was getting to know my own sister for the first time, and it made me realize just how wrong and unhealthy my relationship with Clarissa felt.”
 
 Sarah’s eyes filled with relieved tears. She reached out and squeezed his hand. “Oh, Jack. I’m so sorry you went through that with her, but I’m so glad you see it now. We all did.”
 
@@ -3154,41 +3154,41 @@ Jermaine let out a long breath, a look of profound relief on his face. “Son, I
 
 “I want to come home – without her – when this hospital discharges me,” Jack said, the decision feeling like a massive weight lifting off his chest. “But Dad… I can’t face her. Not now. I’m scared of what she’ll say, how she’ll react. Can you do me a favor? While I’m in surgery tomorrow… can you be the one to break the news to her? Tell her it’s over, and that she’s not to come back here.”
 
-Jermaine’s expression hardened with protective resolve. “Consider it done, Jack. You don’t worry about her for one more second. You just focus on getting through tomorrow. I will handle Delores.”
+Jermaine’s expression hardened with protective resolve. “Consider it done, Jack. You don’t worry about her for one more second. You just focus on getting through tomorrow. I will handle Clarissa.”
 
 ***
 
 #### 9:00 AM — Off to the Operating Room
 
-The morning of the surgery was a quiet, tense vigil in Jack's hospital room. Jermaine, Sarah, Grandpa Sam, and Uncle Devin were all gathered, their conversation soft and subdued, trying to keep a brave face for Jack. The door opened, and Delores swept in, a look of practiced concern on her face.
+The morning of the surgery was a quiet, tense vigil in Jack's hospital room. Jermaine, Sarah, Grandpa Sam, and Uncle Devin were all gathered, their conversation soft and subdued, trying to keep a brave face for Jack. The door opened, and Clarissa swept in, a look of practiced concern on her face.
 
 "I came as soon as I could," she announced, placing her purse on the sofa. "I was worried sick all night. How are you feeling, baby?"
 
 A wave of forced politeness went through the family. They knew what was coming, that Jermaine would be handling this in a few short hours, and they were all determined to respect Jack's wish to avoid a pre-surgery confrontation. Their happiness at seeing her was a carefully constructed mask.
 
-"Hi, Delores," Sarah said, her voice neutral.
+"Hi, Clarissa," Sarah said, her voice neutral.
 
-"Delores, good morning," Jermaine added, his smile not quite reaching his eyes.
+"Clarissa, good morning," Jermaine added, his smile not quite reaching his eyes.
 
 Jack managed a weak smile from his bed. "Hey. I'm okay. Just nervous."
 
-Delores moved to his bedside, placing a proprietary hand on his arm. "Of course, you are. But I'm here now. We'll get through this."
+Clarissa moved to his bedside, placing a proprietary hand on his arm. "Of course, you are. But I'm here now. We'll get through this."
 
-Just then, the door opened again. The stretcher arrived, and the transport techs worked to get Jack from his hospital bed to the gurney. Delores got up forcefully, her arms crossed, as if the entire process were a personal imposition. Sarah, Jermaine, and Grandpa Sam rose quietly to follow.
+Just then, the door opened again. The stretcher arrived, and the transport techs worked to get Jack from his hospital bed to the gurney. Clarissa got up forcefully, her arms crossed, as if the entire process were a personal imposition. Sarah, Jermaine, and Grandpa Sam rose quietly to follow.
 
-“Well, this is it,” Delores said, her voice laced with an impatient attitude. “We will probably not see you until tomorrow.”
+“Well, this is it,” Clarissa said, her voice laced with an impatient attitude. “We will probably not see you until tomorrow.”
 
-“Yeah,” Jack said, his gaze avoiding hers. “They say you’ll be allowed to see me after surgery, but I won’t know you’re here.” The hospital staff began to wheel him down the hall. He looked past Delores, his eyes finding his sister’s. “Sarah? Promise you will be here when the hospital says I wake back up?”
+“Yeah,” Jack said, his gaze avoiding hers. “They say you’ll be allowed to see me after surgery, but I won’t know you’re here.” The hospital staff began to wheel him down the hall. He looked past Clarissa, his eyes finding his sister’s. “Sarah? Promise you will be here when the hospital says I wake back up?”
 
 “Promise,” Sarah replied, her voice unwavering. “I wouldn’t miss it for the world.”
 
-She took her brother’s hand as they entered the elevator, walking with him and the transport team. Delores, forced to stand close, shot Sarah an angry glare, which both Sarah and Grandpa Sam noticed. Jack, wanting to maintain the peace, gently tried to take Delores’s hand as well, but she snatched it away.
+She took her brother’s hand as they entered the elevator, walking with him and the transport team. Clarissa, forced to stand close, shot Sarah an angry glare, which both Sarah and Grandpa Sam noticed. Jack, wanting to maintain the peace, gently tried to take Clarissa’s hand as well, but she snatched it away.
 
 “He wants to hold your hand too,” Sarah whispered. “He wants one last chance before surgery.”
 
-Delores rebuffed him again, and for the first time, Jack felt a profound sense of detachment. He didn’t care.
+Clarissa rebuffed him again, and for the first time, Jack felt a profound sense of detachment. He didn’t care.
 
-As they walked the final stretch towards the surgical suite, Delores’s anger boiled over. “Why didn’t you hold my hand in there?” she asked forcefully.
+As they walked the final stretch towards the surgical suite, Clarissa’s anger boiled over. “Why didn’t you hold my hand in there?” she asked forcefully.
 
 “He offered to hold your hand,” Sarah said calmly.
 
@@ -3196,9 +3196,9 @@ They arrived at the large double doors of the operating room. "This is as far as
 
 "One last hug," Sarah said to her brother.
 
-He hugged Delores first; it was stiff and brief. Then he turned to Sarah, and his arms wrapped around her fiercely, lingering because he didn’t like how Delores had snapped at him.
+He hugged Clarissa first; it was stiff and brief. Then he turned to Sarah, and his arms wrapped around her fiercely, lingering because he didn’t like how Clarissa had snapped at him.
 
-The doors opened, and he was taken into the operating room. As he was wheeled away, he thought he heard a commotion start behind him—Delores’s sharp voice, “What do you mean?” followed by the low, firm, and unmistakable sound of his father’s voice. Then the doors swished shut.
+The doors opened, and he was taken into the operating room. As he was wheeled away, he thought he heard a commotion start behind him—Clarissa’s sharp voice, “What do you mean?” followed by the low, firm, and unmistakable sound of his father’s voice. Then the doors swished shut.
 
 The world inside was cold and smelled of antiseptic. A huge light loomed over a narrow table. A woman with kind eyes leaned over him. “Hi, Jack. I’m from anesthesia. I just need you to count backward from ten for me.”
 
@@ -3208,21 +3208,21 @@ He stared up at the blinding light, his last conscious thought of his sister’s
 
 The edges of his vision softened, and the bright light dissolved into a peaceful, welcoming darkness.
 
-The surgical waiting room was a sterile, quiet pocket of anxiety. Jermaine, Sarah, Grandpa Sam, and Uncle Devin sat in tense silence, their eyes fixed on the digital board that read <aac>Bennett, jack - in surgery.</aac> Delores sat apart from them, furiously flipping through a magazine, radiating an impatient energy that was starkly out of place.
+The surgical waiting room was a sterile, quiet pocket of anxiety. Jermaine, Sarah, Grandpa Sam, and Uncle Devin sat in tense silence, their eyes fixed on the digital board that read <aac>Bennett, jack - in surgery.</aac> Clarissa sat apart from them, furiously flipping through a magazine, radiating an impatient energy that was starkly out of place.
 
 After letting her stew for a few minutes, Jermaine knew it was time to honor his son's request. He stood and walked over to where she sat.
 
-"Delores," he said, his voice low and firm. "We need to talk."
+"Clarissa," he said, his voice low and firm. "We need to talk."
 
 She looked up, her expression a mixture of impatience and defiance. "What?"
 
 "On Jack's behalf," Jermaine continued, his gaze unwavering, "I need to tell you that your relationship is over. He's made it clear that he does not want to see you again. He has asked that you not return to his room after this.”
 
-Delores stared at him, her face slack with disbelief for a second before it hardened into a mask of pure rage. "You can't be serious," she hissed, getting to her feet. "You can't do that! He's in surgery! He's scared! He needs *me*!" 
+Clarissa stared at him, her face slack with disbelief for a second before it hardened into a mask of pure rage. "You can't be serious," she hissed, getting to her feet. "You can't do that! He's in surgery! He's scared! He needs *me*!" 
 
 Jermaine stepped forward, his voice low and devoid of any warmth, cutting her off before Devin could even speak. "No," he said, his gaze unwavering. "He needs his family. And let me tell you something else, young lady, something everyone in this family knows perfectly well. When my son wakes up from this surgery, if only one person is allowed in that room, it won't be me, his own father. The first face he is going to want to see is Sarah's. His sister."
 
-Delores recoiled as if struck, the statement a direct and undeniable hit against her perceived importance. The thought that she, the girlfriend, would be secondary not only to the family in general but specifically to a mere sister—and that his own father knew and accepted this—was a profound insult that made her seethe with a fresh wave of impotent fury.
+Clarissa recoiled as if struck, the statement a direct and undeniable hit against her perceived importance. The thought that she, the girlfriend, would be secondary not only to the family in general but specifically to a mere sister—and that his own father knew and accepted this—was a profound insult that made her seethe with a fresh wave of impotent fury.
 
 "This is you!" she shrieked, her rage now finding its original target, pointing a trembling finger at Sarah. "You and those cousins! You've been poisoning him against me from the start! You can't stand that he has someone else!" 
 
@@ -3232,9 +3232,9 @@ His calm authority seemed to enrage her further. "Don't you talk down to me!" sh
 
 "I had Leo right where I wanted him!" she screamed, the words raw and full of a venom that shocked them. "Completely under my thumb, and his precious sisters ruined everything! I will NOT let you people do it to me again with Jack!"
 
-The Bennetts exchanged confused, alarmed glances. "Who the hell is Leo?" Sarah asked, her voice a sharp whisper. The name, completely unknown, hung in the air. But as she said it, a cold dread washed over her. She remembered the conversation in Jack’s bedroom just a few nights ago, the four of them trying to make sense of Delores's behavior. She remembered Molly's horrifying theory: *What if she was the abuser, and this guy—whoever he was—finally managed to get away from her?* In that moment, hearing the raw, possessive fury in Delores's voice as she spoke that name, Sarah knew. *Oh my God,* she thought, her blood running cold. *Molly was right. She was a monster to him, too.*
+The Bennetts exchanged confused, alarmed glances. "Who the hell is Leo?" Sarah asked, her voice a sharp whisper. The name, completely unknown, hung in the air. But as she said it, a cold dread washed over her. She remembered the conversation in Jack’s bedroom just a few nights ago, the four of them trying to make sense of Clarissa's behavior. She remembered Molly's horrifying theory: *What if she was the abuser, and this guy—whoever he was—finally managed to get away from her?* In that moment, hearing the raw, possessive fury in Clarissa's voice as she spoke that name, Sarah knew. *Oh my God,* she thought, her blood running cold. *Molly was right. She was a monster to him, too.*
 
-Delores froze. She saw the looks on their faces—the confusion hardening into dawning horror. She realized her mistake. She had said his name. She had said too much, her rage betraying her. Her anger dissolved instantly, replaced by a desperate, calculated panic. She crumpled, her face dissolving into tears.
+Clarissa froze. She saw the looks on their faces—the confusion hardening into dawning horror. She realized her mistake. She had said his name. She had said too much, her rage betraying her. Her anger dissolved instantly, replaced by a desperate, calculated panic. She crumpled, her face dissolving into tears.
 
 “No, wait,” she sobbed, the tears now flowing freely. “I… I didn’t mean that. I’m just so upset, I don’t know what I’m saying! I’m just so scared for Jack…”
 
@@ -3246,7 +3246,7 @@ Grandpa Sam stood up, his tall frame radiating a final, absolute authority. He w
 
 “I am not going to ask you again,” Grandpa Sam stated, his tone like granite. “Either you walk out of this waiting room on your own, or I will pick up that phone and have hospital security escort you out. The choice is yours.”
 
-The tears stopped instantly. Delores’s face, stripped of all pretense, twisted into a mask of pure hatred. With a final, hate-filled glare that promised a bitterness that would never fade, she snatched her purse and stormed out of the waiting room.
+The tears stopped instantly. Clarissa’s face, stripped of all pretense, twisted into a mask of pure hatred. With a final, hate-filled glare that promised a bitterness that would never fade, she snatched her purse and stormed out of the waiting room.
 
 The family was left in the ringing silence, shaken but resolute. Their worry for Jack was now compounded by the terrifying knowledge of the monster he had narrowly escaped.
 
@@ -3262,9 +3262,9 @@ Jermaine and Devin listened, their expressions hardening. Then Molly spoke, her 
 
 The three men looked at her, confused.
 
-"Think about what we saw," Molly continued, laying out the evidence. "Her mom is furious with her over some big, 'costly' mistake from her last relationship. Delores is possessive, she lies about small things, and she can't stand seeing Jack show affection to anyone else. And then just now… the way she talked about that boy, Leo. 'Completely under my thumb.' She wasn't the victim in that story. She was the abuser. And when he got away, she went looking for a replacement. She went looking for Jack."
+"Think about what we saw," Molly continued, laying out the evidence. "Her mom is furious with her over some big, 'costly' mistake from her last relationship. Clarissa is possessive, she lies about small things, and she can't stand seeing Jack show affection to anyone else. And then just now… the way she talked about that boy, Leo. 'Completely under my thumb.' She wasn't the victim in that story. She was the abuser. And when he got away, she went looking for a replacement. She went looking for Jack."
 
-A heavy, horrified silence fell over the waiting room as the full, ugly truth of Molly's theory settled upon them. It wasn't just a theory anymore. They had all just heard the proof spill from Delores's own mouth.
+A heavy, horrified silence fell over the waiting room as the full, ugly truth of Molly's theory settled upon them. It wasn't just a theory anymore. They had all just heard the proof spill from Clarissa's own mouth.
 
 "My God," Jermaine breathed, running a hand over his face. "So she wasn't just a bad girlfriend. She was... hunting."
 
@@ -3302,7 +3302,7 @@ Now that the immediate sensory threat was gone, he could finally ask the questio
 
 The world snapped into sharp, clear focus.
 
-"Where is Delores?" he rasped, his voice rough, but full of a desperate hope. "Did she... finally leave?"
+"Where is Clarissa?" he rasped, his voice rough, but full of a desperate hope. "Did she... finally leave?"
 
 Jermaine and Sarah exchanged a gentle look. "Yes, son. She’s gone," Jermaine said, his voice quiet but firm. "I handled it. Just like you asked me to."
 
@@ -3314,7 +3314,7 @@ A slow, small smile started to crack Jack’s tired face. The weight he hadn't f
 
 Seeing his relief, Sarah whispered, “She was none too happy when we told her that you also agreed that she was history.”
 
-Jack started to think about it, the fog in his mind clearing. He remembered the date with Molly, the possessive way Delores had belittled his family. He remembered her roaring with anger when he had wanted to have a simple sibling and cousin day with Sarah, Molly, and Clare. “I couldn’t even have a family day with my three favorite women,” he murmured, the memory validating his decision completely.
+Jack started to think about it, the fog in his mind clearing. He remembered the date with Molly, the possessive way Clarissa had belittled his family. He remembered her roaring with anger when he had wanted to have a simple sibling and cousin day with Sarah, Molly, and Clare. “I couldn’t even have a family day with my three favorite women,” he murmured, the memory validating his decision completely.
 
 Just then, there was a knock on the door, and a hospital worker popped his head in. “Good news,” he said after introductions. “We have a bed for you on the recovery floor. We can get you out of intensive care.”
 
@@ -3330,29 +3330,29 @@ He looked at his sister, his anchor, and nodded, taking a shaky breath. She was 
 
 A beautiful, tearful smile broke across Sarah's face. "Oh, Jack," she whispered, her own voice unwavering. "I love you, too. Always."
 
-"What is WRONG with you people?" a voice shrieked from the doorway. Delores stood there, her face a mask of fury, unexpected, uninvited, and unwelcome. The sudden explosion of rage made everyone flinch. "You just had major surgery, and you're saying 'I love you' to your SISTER? In front of your GIRLFRIEND? It's sick! It's not normal!"
+"What is WRONG with you people?" a voice shrieked from the doorway. Clarissa stood there, her face a mask of fury, unexpected, uninvited, and unwelcome. The sudden explosion of rage made everyone flinch. "You just had major surgery, and you're saying 'I love you' to your SISTER? In front of your GIRLFRIEND? It's sick! It's not normal!"
 
-Jermaine, who had been watching Delores with a cold, simmering anger, stood up, fully prepared to end this himself. But he stopped. He saw a change in his son.
+Jermaine, who had been watching Clarissa with a cold, simmering anger, stood up, fully prepared to end this himself. But he stopped. He saw a change in his son.
 
 A strange, quiet strength was settling over Jack's face. The trauma of the surgery, the clarity of his near-death experience, and the unwavering support of his family had forged something new in him. He was done being afraid.
 
-Holding Sarah's hand tightly, feeling her presence as a sudden surge of emotional strength, he turned his head on the pillow to look Delores square in the eye as best he could from his bed in the ICU. His voice was still a weak rasp, but it was filled with an unshakeable, newfound finality. “Get… out,” Jack rasped, his voice still struggling to find itself.
+Holding Sarah's hand tightly, feeling her presence as a sudden surge of emotional strength, he turned his head on the pillow to look Clarissa square in the eye as best he could from his bed in the ICU. His voice was still a weak rasp, but it was filled with an unshakeable, newfound finality. “Get… out,” Jack rasped, his voice still struggling to find itself.
 
-Delores stared, her face a mask of disbelief and fury. "You can't do this! You're just confused from the surgery! It's them! They're poisoning you against me! Jack, tell them you love me!"
+Clarissa stared, her face a mask of disbelief and fury. "You can't do this! You're just confused from the surgery! It's them! They're poisoning you against me! Jack, tell them you love me!"
 
 "No," Sarah said, her voice now like ice. "He's not confused at all. You heard him. Get out."
 
-"You can't make me!" Delores spat.
+"You can't make me!" Clarissa spat.
 
 "The only woman in this room that I love is my sister," Jack’s voice cut through her anger, a weak but unwavering rasp from the bed. "Now, get out."
 
-The rejection snapped something deep inside Delores. The facade of the worried girlfriend didn't just crack; it exploded.
+The rejection snapped something deep inside Clarissa. The facade of the worried girlfriend didn't just crack; it exploded.
 
 "You ungrateful little cripple!" she shrieked.
 
 Then, she moved.
 
-It wasn't a retreat. It was an attack. With a feral snarl, Delores lunged toward the bed, her hand raised high, fingers curled into claws. She wasn't aiming for his face; she was aiming for the center of his chest—directly for the fresh, terrifyingly vulnerable sternotomy incision that was currently holding his ribcage together.
+It wasn't a retreat. It was an attack. With a feral snarl, Clarissa lunged toward the bed, her hand raised high, fingers curled into claws. She wasn't aiming for his face; she was aiming for the center of his chest—directly for the fresh, terrifyingly vulnerable sternotomy incision that was currently holding his ribcage together.
 
 Jack flinched, his eyes going wide with terror, unable to move or defend himself against the incoming blow that could literally kill him.
 
@@ -3360,29 +3360,29 @@ Jack flinched, his eyes going wide with terror, unable to move or defend himself
 
 The roar came from Jermaine. He didn't just stand up; he exploded from his chair.
 
-In a blur of motion, Jermaine threw his body between Delores and the bed. He caught her descending wrist in mid-air, his grip like a steel vice, stopping her hand inches from Jack's chest.
+In a blur of motion, Jermaine threw his body between Clarissa and the bed. He caught her descending wrist in mid-air, his grip like a steel vice, stopping her hand inches from Jack's chest.
 
 At the exact same moment, Sarah had thrown herself over Jack's upper body, shielding his incision with her own back, acting as a human shield against the blow.
 
-The room froze. The only sound was Delores's ragged breathing and the frantic, accelerated beeping of Jack's heart monitor.
+The room froze. The only sound was Clarissa's ragged breathing and the frantic, accelerated beeping of Jack's heart monitor.
 
-Jermaine stared down at Delores, his face inches from hers. His eyes were no longer just angry; they were terrifying. He twisted her arm away from the bed, forcing her back a step, physically neutralizing the threat but not letting go.
+Jermaine stared down at Clarissa, his face inches from hers. His eyes were no longer just angry; they were terrifying. He twisted her arm away from the bed, forcing her back a step, physically neutralizing the threat but not letting go.
 
 "You were going to hit him," Jermaine said, his voice dropping to a whisper that was far scarier than any shout. "He has a sawed-open chest... and you were going to hit him."
 
-Delores stared back, her chest heaving, the adrenaline of the attempted assault fading into a sudden, cold realization of what she had almost done—and who had stopped her.
+Clarissa stared back, her chest heaving, the adrenaline of the attempted assault fading into a sudden, cold realization of what she had almost done—and who had stopped her.
 
 Jermaine released her wrist with a shove that sent her stumbling back toward the door, putting distance between her and his children. But he didn't scream at her to leave yet. Instead, he turned his head, looking back at the bed where Sarah was slowly peeling herself off Jack, checking him for damage with trembling hands.
 
-He wanted Delores to see who was really in charge. He wanted her to see the wall she had failed to break.
+He wanted Clarissa to see who was really in charge. He wanted her to see the wall she had failed to break.
 
 "Sarah," Jermaine said, his voice steady and commanding, handing the power directly to his daughter.
 
 Sarah looked up, her eyes burning with a cold, protective fury. She reached out and placed her hand firmly on the red nurse call button on the bed rail.
 
-"Jack has made his wishes clear," Jermaine said to Delores, his eyes never leaving hers, but his words empowering his daughter. "You can either walk out of this room on your own two feet right now, or my daughter will press that button, and we will have hospital security escort you out in handcuffs. The choice is yours."
+"Jack has made his wishes clear," Jermaine said to Clarissa, his eyes never leaving hers, but his words empowering his daughter. "You can either walk out of this room on your own two feet right now, or my daughter will press that button, and we will have hospital security escort you out in handcuffs. The choice is yours."
 
-Delores looked from Jermaine's granite expression to Sarah's finger hovering over the button, and finally to Jack, who was safe behind the barrier of his family.
+Clarissa looked from Jermaine's granite expression to Sarah's finger hovering over the button, and finally to Jack, who was safe behind the barrier of his family.
 
 There was no weakness to exploit. The wall was absolute.
 
@@ -3398,7 +3398,7 @@ Jack was trembling, his monitor still blaring a high-tempo rhythm, but he nodded
 
 Just then, the room was flooded with blue scrubs.
 
-Three ICU nurses rushed in, breathless and wide-eyed, responding to the frantic, high-pitched alarm of Jack’s heart monitor, which was still screaming a warning about his dangerous spike in heart rate. They nearly collided with the fleeing Delores in the hallway but didn't stop to question her; their eyes were fixed on the patient.
+Three ICU nurses rushed in, breathless and wide-eyed, responding to the frantic, high-pitched alarm of Jack’s heart monitor, which was still screaming a warning about his dangerous spike in heart rate. They nearly collided with the fleeing Clarissa in the hallway but didn't stop to question her; their eyes were fixed on the patient.
 
 "We have a rate spike! What happened?" the lead nurse demanded, rushing to the bedside and immediately checking the display. "Jack? Jack, can you hear me?"
 
@@ -3430,7 +3430,7 @@ She leaned over the bed, careful of the nurses and wires, and they shared a deep
 
 The transport team waited patiently, respectfully giving the siblings their moment before beginning the next step of the journey.
 
-Jack held Sarah's hand during the entire transport to his recovery room, his grip tight. He was profoundly glad that Delores wasn't waiting for him in the hallway; now, he truly did not want to see her or hear from her ever again. He was safe, and he was moving forward.
+Jack held Sarah's hand during the entire transport to his recovery room, his grip tight. He was profoundly glad that Clarissa wasn't waiting for him in the hallway; now, he truly did not want to see her or hear from her ever again. He was safe, and he was moving forward.
 
 ## The Day of Surgery
 
@@ -3440,7 +3440,7 @@ Jack held Sarah's hand during the entire transport to his recovery room, his gri
 
 #### 9:00 AM • Jack Bennett — The Last Meal
 
-The first light of February 15th, 2007, filtered into the hospital room, grey and muted. Jack was already awake when a nurse brought in his breakfast tray. Sarah stirred on the sofa bed, awakened by the quiet sounds. In the chaos and terror of the past 24 hours—her brother having a heart attack, the tense confrontation with Delores, the sleepless night—she had completely forgotten what day it was.
+The first light of February 15th, 2007, filtered into the hospital room, grey and muted. Jack was already awake when a nurse brought in his breakfast tray. Sarah stirred on the sofa bed, awakened by the quiet sounds. In the chaos and terror of the past 24 hours—her brother having a heart attack, the tense confrontation with Clarissa, the sleepless night—she had completely forgotten what day it was.
 
 “Good morning,” she murmured, sitting up. She looked at the tray placed in front of her brother: a small bowl of watery oatmeal, a piece of dry toast, and a carton of apple juice.
 
@@ -3456,7 +3456,7 @@ She returned a few minutes later with a breakfast sandwich wrapped in foil and a
 
 “It will,” Sarah said with a confidence she didn’t fully feel. “The doctors are the best. And I’ll be right here in the waiting room the whole time. I’ll be the first person you see when you wake up.”
 
-He gave her a small, grateful smile. He took another bite of oatmeal, his expression hardening with resolve. “After this is over,” he said, his voice firm, “we need to deal with Delores.”
+He gave her a small, grateful smile. He took another bite of oatmeal, his expression hardening with resolve. “After this is over,” he said, his voice firm, “we need to deal with Clarissa.”
 
 Sarah nodded, her own expression serious. “Absolutely. We deal with her together.”
 
@@ -3482,7 +3482,7 @@ The words hit her with the force of a physical blow. Her birthday. It was her 23
 
 “No,” she cut him off gently but fiercely. “You listen to me. The only birthday present I want this year is for you to get through this and get better. That's it. You being okay is my gift. So you just focus on that, okay?”
 
-He squeezed her hand, a silent thank you passing between them. The plan for Delores was set. Now, all that was left was to face the surgery.
+He squeezed her hand, a silent thank you passing between them. The plan for Clarissa was set. Now, all that was left was to face the surgery.
 
 ***
 
@@ -3490,7 +3490,7 @@ He squeezed her hand, a silent thank you passing between them. The plan for Delo
 
 The quiet of the morning was broken by a cheerful but firm knock. A hospital transporter entered the room with a gurney, the squeak of its wheels sharp in the tense silence. "Morning, Jack. Time to get you ready to go."
 
-The moment had arrived. As the transporter and a nurse began the process of preparing him for the move, Jack glanced around the room. He was surprised Delores hadn't shown up, but he caught Sarah's eye and saw his own feeling reflected there: they were both not complaining.
+The moment had arrived. As the transporter and a nurse began the process of preparing him for the move, Jack glanced around the room. He was surprised Clarissa hadn't shown up, but he caught Sarah's eye and saw his own feeling reflected there: they were both not complaining.
 
 As the transporter began to wheel him out, Jack reached out his hand, not towards the door, but directly to his sister. Sarah took it without a second’s hesitation, her grip firm and reassuring, just as she had during the long trek from the emergency room the day before.
 
@@ -3672,7 +3672,7 @@ Just then, three familiar faces popped into the hospital room. “Molly! Clare! 
 
 “Makes sense. You look like you’ve been through a lot,” Clare said, her eyes full of sympathy.
 
-“Yeah,” Jack said, a new resolve hardening his voice. He looked around at his family, his safety net. “You know, could one of you do me a favor? On the emergency contacts on my hospital profile: Delores’s name needs to be removed. Immediately. I would like to have all of you listed, but get rid of her, please,” Jack said adamantly.
+“Yeah,” Jack said, a new resolve hardening his voice. He looked around at his family, his safety net. “You know, could one of you do me a favor? On the emergency contacts on my hospital profile: Clarissa’s name needs to be removed. Immediately. I would like to have all of you listed, but get rid of her, please,” Jack said adamantly.
 
 “We can get that taken care of right now,” Jermaine said, placing a firm hand on his son’s shoulder. “I made my child a promise that he could come home whenever he wanted, and I am honoring my promise as soon as this hospital is ready to discharge you. You won't have to worry about her ever again.”
 
@@ -3684,9 +3684,9 @@ The hospital room was quiet now that their family had left for the night. Sarah 
 
 “So, you’re offering to spend the night with me,” Jack asked from the bed, his voice quiet.
 
-“Yep,” his sister replied, turning to him with a soft smile. “Dad thinks it is best if someone is with you, and I volunteered. Especially since Delores is out of the picture.”
+“Yep,” his sister replied, turning to him with a soft smile. “Dad thinks it is best if someone is with you, and I volunteered. Especially since Clarissa is out of the picture.”
 
-It started dawning on Jack that he was newly single, and he began thinking out loud. “I won’t lie,” he said, his gaze distant. “If I had to choose a roommate right now, I would so much rather live with you than her. Back home you would let me climb into bed with you and cuddle up when things were bad. I think I’m glad you’re my first bed partner in all of this, and not Delores.”
+It started dawning on Jack that he was newly single, and he began thinking out loud. “I won’t lie,” he said, his gaze distant. “If I had to choose a roommate right now, I would so much rather live with you than her. Back home you would let me climb into bed with you and cuddle up when things were bad. I think I’m glad you’re my first bed partner in all of this, and not Clarissa.”
 
 He started to have tears in his eyes as the full weight of the day, and his sister’s unwavering love, really began to hit him. He was so grateful, so overwhelmed. “Come here,” he managed to squeak out as he started losing control of his emotions.
 
@@ -3696,7 +3696,7 @@ He started to have tears in his eyes as the full weight of the day, and his sist
 
 “And I promise I’m not going anywhere. Not tonight,” she said, her grip firm and steady. She noticed that her brother did not want to let go of her hand. “When we get to Uncle Devin’s place, we will all be there for you. Promise.”
 
-Jack was getting overwhelmed at just how much his sister cared about him. Shooing Delores away was not the first time she had shooed problems away from him. At least while recovering from surgery, he wanted his sister to be the one to take care of him. Not his ex. He never wanted to see or hear from Delores ever again. He agreed with what his father and sister had said: he could do so much better.
+Jack was getting overwhelmed at just how much his sister cared about him. Shooing Clarissa away was not the first time she had shooed problems away from him. At least while recovering from surgery, he wanted his sister to be the one to take care of him. Not his ex. He never wanted to see or hear from Clarissa ever again. He agreed with what his father and sister had said: he could do so much better.
 
 Sarah offered Jack a gentle hug, careful of his chest. “I’ll always be here for you,” she whispered. “Tomorrow, I must go to work, but honestly, with the threat of snow they’re talking about, we’ll probably close early. They say we’re getting into a full-blown blizzard. I would so much rather be trapped here at the hospital with you. I’d rather you have someone here at your side.”
 
@@ -3728,13 +3728,13 @@ Mandy stepped further into the room, her presence a quiet and welcome connection
 
 "Thank you," Jack said, genuinely touched. "That's... that's really nice of you to stop by."
 
-The conversation was quiet, centered on safe, professional topics. Mandy asked how he was feeling, and he gave a tired but honest answer. Looking at her kind face and easy smile, a thought flickered in Jack's mind, quiet and unexpected. *She's so nice. She's easy to talk to. If things were different... if I was different... maybe...* He weighed the small, warm feeling her presence sparked against the profound, unshakeable safety he felt with his family. After Delores, the safety was what mattered more. But the small, warm feeling lingered.
+The conversation was quiet, centered on safe, professional topics. Mandy asked how he was feeling, and he gave a tired but honest answer. Looking at her kind face and easy smile, a thought flickered in Jack's mind, quiet and unexpected. *She's so nice. She's easy to talk to. If things were different... if I was different... maybe...* He weighed the small, warm feeling her presence sparked against the profound, unshakeable safety he felt with his family. After Clarissa, the safety was what mattered more. But the small, warm feeling lingered.
 
-Buoyed by that warmth, he decided to share the other piece of his recovery. "There is some good news, though," he said, his voice a little stronger. "Delores... we're not together anymore. It's over. For good."
+Buoyed by that warmth, he decided to share the other piece of his recovery. "There is some good news, though," he said, his voice a little stronger. "Clarissa... we're not together anymore. It's over. For good."
 
 A look of immense, genuine happiness washed over Mandy's face. "Oh, Jack," she said, her voice full of a sincere warmth. "That's wonderful. I'm so glad to hear that." She knew the stress that relationship had caused him. "You just focus on getting better now."
 
-As Mandy prepared to find a quiet corner of a waiting room to settle in for the night, Jack felt a sudden, powerful urge. A hug. It was the way he and his family communicated comfort, gratitude, and safety. And in this moment, he wanted to offer that same comfort to Mandy, a thank you for her kindness, for being a friendly face in the middle of this storm. It was the closest he had ever come to wanting to offer her a hug. But he stopped himself. Hugs were for Sarah, Molly, and Clare. They were for his inner circle, his "wall." Mandy, as kind as she was, was still a coworker, and after Delores, the lines had to be clearer, safer. He didn't want to send the wrong signal, to make things awkward. So he just watched her, the unspoken gesture dying before it could be born.
+As Mandy prepared to find a quiet corner of a waiting room to settle in for the night, Jack felt a sudden, powerful urge. A hug. It was the way he and his family communicated comfort, gratitude, and safety. And in this moment, he wanted to offer that same comfort to Mandy, a thank you for her kindness, for being a friendly face in the middle of this storm. It was the closest he had ever come to wanting to offer her a hug. But he stopped himself. Hugs were for Sarah, Molly, and Clare. They were for his inner circle, his "wall." Mandy, as kind as she was, was still a coworker, and after Clarissa, the lines had to be clearer, safer. He didn't want to send the wrong signal, to make things awkward. So he just watched her, the unspoken gesture dying before it could be born.
 
 Mandy smiled, a true, honest smile. "Thanks, Sarah. I might just take you up on that." She gave them both a final wave and walked out, leaving the siblings to face the long, snowbound night ahead.
 
@@ -3898,7 +3898,7 @@ He sang the second verse, but as the powerful chorus began again, something shif
 
 A sister's love, a burning light…
 
-He looked at Sarah, truly saw her sitting there, his unwavering protector. She *was* the burning light. The song wasn't about Kaelan and Kaela anymore. It was about him. It was about how his sister's platonic, unconditional love was the force that had truly rescued him from Delores.
+He looked at Sarah, truly saw her sitting there, his unwavering protector. She *was* the burning light. The song wasn't about Kaelan and Kaela anymore. It was about him. It was about how his sister's platonic, unconditional love was the force that had truly rescued him from Clarissa.
 
 The realization was a sudden, overwhelming emotional overload. His voice cracked, and he stopped singing abruptly. The joy on his face crumpled, replaced by a look of raw, dawning anguish. A choked sob escaped him, his body beginning to tremble.
 
@@ -3908,7 +3908,7 @@ David, the nurse, immediately saw the shift from joy to distress. Sarah was alre
 
 He couldn't speak. He just looked at her, his eyes swimming with tears, and sobbed. As Sarah moved to hug him, Jack did something that surprised everyone, including himself. His free hand, the one not holding Sarah's, reached out, trembling, not towards his sister, but towards Mandy.
 
-His eyes, full of a raw, pleading vulnerability, met hers. It was an unspoken question, a desperate, instinctual request for comfort that went against every rule of self-preservation he had built since Delores.
+His eyes, full of a raw, pleading vulnerability, met hers. It was an unspoken question, a desperate, instinctual request for comfort that went against every rule of self-preservation he had built since Clarissa.
 
 Mandy didn't hesitate for a second. She moved to his other side, her heart aching for him. Sarah, seeing her brother's silent plea and Mandy's immediate, gentle response, gave a small, almost imperceptible nod of approval. The wall was opening, just a crack, and she would not stand in the way of a trusted friend offering her brother comfort.
 
@@ -3928,7 +3928,7 @@ He tried to tell her how scared he had been, how relieved he was, but all that c
 
 "I know," she murmured, her own voice thick with tears as she held him, understanding his unspoken pain. "I know. But it's over now. You're safe."
 
-But in the middle of his silent, emotional storm, one clear, terrifying, and undeniable thought cut through the chaos: *I need Mandy to hold me, too.* It was an impulse that went against every rule of self-preservation he had built since Delores. It made no sense. But it was there, a desperate, undeniable need.
+But in the middle of his silent, emotional storm, one clear, terrifying, and undeniable thought cut through the chaos: *I need Mandy to hold me, too.* It was an impulse that went against every rule of self-preservation he had built since Clarissa. It made no sense. But it was there, a desperate, undeniable need.
 
 He pulled back from Sarah just enough to look past her, his eyes, swimming with tears, finding Mandy's. She was standing a few feet away, her own face streaked with empathetic tears, looking like she wanted to run to him but was frozen by a deep respect for their sibling bond.
 
@@ -3940,7 +3940,7 @@ Jack looked from Sarah to Mandy, his expression a mask of pure, pleading vulnera
 
 And they did. Carefully, mindful of his surgical incision, Sarah and Mandy enveloped him in a double-sided hug, a cocoon of pure, uncomplicated comfort and support. Jack buried his face in his sister's shoulder and just cried, his other hand gripping Mandy's arm as if she were a lifeline.
 
-He cried for the fear Delores had inflicted on him, for the relief of being free, and for the sudden, overwhelming realization that he might, just possibly, be able to trust someone again who wasn't family. The thought was terrifying. It was a crack in the wall he had so carefully constructed. But in the warm, steady, and completely safe embrace of these two kind, gentle women, it also felt, for the first time, like a fragile, terrifying, and desperately needed glimmer of hope.
+He cried for the fear Clarissa had inflicted on him, for the relief of being free, and for the sudden, overwhelming realization that he might, just possibly, be able to trust someone again who wasn't family. The thought was terrifying. It was a crack in the wall he had so carefully constructed. But in the warm, steady, and completely safe embrace of these two kind, gentle women, it also felt, for the first time, like a fragile, terrifying, and desperately needed glimmer of hope.
 
 Slowly, carefully, they were able to calm him. The ragged, overwhelming sobs subsided into shuddering breaths. The violent trembling eased into a slight tremor. He was still crying, but the storm was passing, leaving a quiet, cleansing rain in its wake.
 
@@ -4124,7 +4124,7 @@ The four of them worked as a seamless team. Clare got the shower bench ready whi
 
 The shower was completed, and Jack was helped onto the toilet so he could be dried off. As Sarah gently patted him dry with a towel, she grabbed her own pajamas from Molly. Without a hint of self-consciousness, she began to change out of her day clothes right there, a decision they’d all made in the hospital to prioritize care over any awkward notions of privacy.
 
-Molly chuckled. “You know, I think Delores’s head would have actually exploded if she saw this.”
+Molly chuckled. “You know, I think Clarissa’s head would have actually exploded if she saw this.”
 
 “Total system failure,” Clare added with a grin.
 
@@ -4136,7 +4136,7 @@ He was helped, not into a small bed, but onto the magnificent Alaskan King. Moll
 
 As his cousins went to their side of the massive bed, Sarah slid in beside Jack. They settled in for their first night in their sanctuary, arranged just as they had always imagined: from left to right, it was Molly, Jack, Sarah, and Clare, with Jack and Sarah bookended by the protective presence of the twins.
 
-Jack lay on his side, but his mind started to churn, thinking of the coldness in Delores’s eyes, the sharp edges of her anger. A shudder ran through him.
+Jack lay on his side, but his mind started to churn, thinking of the coldness in Clarissa’s eyes, the sharp edges of her anger. A shudder ran through him.
 
 Sarah, ever attuned to him, sensed his distress in the darkness. “Hey,” she whispered. “Scoot a little closer.”
 
@@ -4144,7 +4144,7 @@ He shifted slightly, and she moved in behind him. With extreme care for his surg
 
 “It’s okay,” she murmured into his hair. “You’re safe now. We’ve all got you.”
 
-And in the circle of his sister’s arms, on a bed big enough for them all, feeling completely protected, the thoughts of Delores finally faded, held at bay by the unwavering barrier of his family’s love. He was home.
+And in the circle of his sister’s arms, on a bed big enough for them all, feeling completely protected, the thoughts of Clarissa finally faded, held at bay by the unwavering barrier of his family’s love. He was home.
 
 ## A Taste of Home
 
@@ -4174,7 +4174,7 @@ Sam handed mugs to Sarah, Molly, and Clare. The four cousins/siblings held their
 
 “Definitely,” Molly added, taking a sip. “No disastrous coffee dates here.”
 
-The four of them shared a look, a silent toast. In that moment, the simple, sweet act of drinking hot chocolate together became an act of solidarity. They were reclaiming Jack’s comfort, erasing the memory of Delores’s impersonal and manipulative gesture with a taste of home, a flavor that was uniquely theirs. Jack took a deep, happy sip, the rich, sweet taste a confirmation that he was safe, loved, and finally free.
+The four of them shared a look, a silent toast. In that moment, the simple, sweet act of drinking hot chocolate together became an act of solidarity. They were reclaiming Jack’s comfort, erasing the memory of Clarissa’s impersonal and manipulative gesture with a taste of home, a flavor that was uniquely theirs. Jack took a deep, happy sip, the rich, sweet taste a confirmation that he was safe, loved, and finally free.
 
 ***
 
@@ -4254,11 +4254,11 @@ The walk from the parking lot was long, and Jack, still easily exhausted, draped
 
 As they approached the main entrance of the building, a familiar figure exited, nearly colliding with them.
 
-It was Delores.
+It was Clarissa.
 
 She stopped short, a flicker of surprise followed by a familiar look of cold disdain crossing her face. Jack, Sarah, and Sam all tensed. But this time was different. They were not just facing a manipulative ex-girlfriend; they were facing a known predator, the abuser of an unknown boy named Leo, and their stance was no longer just protective—it was a silent, unified wall of absolute condemnation.
 
-Delores didn't try to win Jack back. She just looked at Jack, pale and weak, with his arm draped over his sister’s shoulders, and a cruel, snide smirk twisted her lips.
+Clarissa didn't try to win Jack back. She just looked at Jack, pale and weak, with his arm draped over his sister’s shoulders, and a cruel, snide smirk twisted her lips.
 
 “Well, look at this,” she said, her voice dripping with venom. “Still can’t stand on your own two feet without your big sister holding you up? Some things never change.”
 
@@ -4266,19 +4266,19 @@ Before Jack or Sarah could even react, Grandpa Sam stepped forward, his calm, st
 
 “And some things do, young lady,” Sam said, his voice quiet but cutting. He looked her directly in the eye. “He is standing on his own two feet, surrounded by a family that loves him. That is something you clearly know nothing about. Now, I suggest you walk away and do not look back.”
 
-The words were a final, absolute dismissal. Delores stared at the three of them—Jack, silent and resolute; Sarah, protectively supporting her brother; Sam, an immovable patriarch whose eyes held a cold fury she hadn't seen before. There was no weakness to exploit. A cold dread, a feeling she remembered all too well, began to creep up her spine. This felt familiar. This felt like the Porters. This was another family that would close ranks, another family that would protect their own. And she knew what came next.
+The words were a final, absolute dismissal. Clarissa stared at the three of them—Jack, silent and resolute; Sarah, protectively supporting her brother; Sam, an immovable patriarch whose eyes held a cold fury she hadn't seen before. There was no weakness to exploit. A cold dread, a feeling she remembered all too well, began to creep up her spine. This felt familiar. This felt like the Porters. This was another family that would close ranks, another family that would protect their own. And she knew what came next.
 
 *They’ll get a restraining order,* she thought, the fear sharp and immediate. *Just like that psycho Stella Porter threatened to. They’ll do it, too.* The fight was over before it began. As much as she wanted a boyfriend, she knew better than to mess with Jack again.
 
 For the first time, she truly admitted defeat. In her mind, a switch flipped. *Fine. It's over. He's old news anyway.* Her obsession snapped back with a vengeance to its original target. *It's time to get Leo back.*
 
-Without another word, Delores turned on her heel and stormed away, finally and forever out of their lives. Jack watched her go, a profound sense of relief washing over him. He leaned a little more heavily on Sarah, and together, the three of them turned and walked into the administration building, leaving the past behind them.
+Without another word, Clarissa turned on her heel and stormed away, finally and forever out of their lives. Jack watched her go, a profound sense of relief washing over him. He leaned a little more heavily on Sarah, and together, the three of them turned and walked into the administration building, leaving the past behind them.
 
 ***
 
 #### 8:30 AM — Building a Sanctuary
 
-The days following the final encounter with Delores were filled with a profound and healing peace. With the threat gone for good, the family could finally focus on the future they had planned. While Jermaine, Devin, and Sam handled the heavy lifting of moving furniture into the main house, the four cousins turned their attention to their own special project: transforming the converted garage into The Quad.
+The days following the final encounter with Clarissa were filled with a profound and healing peace. With the threat gone for good, the family could finally focus on the future they had planned. While Jermaine, Devin, and Sam handled the heavy lifting of moving furniture into the main house, the four cousins turned their attention to their own special project: transforming the converted garage into The Quad.
 
 Jack, under strict doctor's orders for bed rest, was already installed in his designated spot on the magnificent, nine-foot-by-nine-foot Alaskan King bed. Propped up on a mountain of pillows, he was the undisputed project manager, a role he took on with a quiet, happy seriousness.
 
@@ -4466,7 +4466,7 @@ Jack took a bite of the salmon. It was good, cooked perfectly. But as he chewed,
 
 After dinner, as he was handing his empty plate to his father, he made a quiet decision. "Dad," he said, his voice a little hesitant. "The salmon was really good. Thank you. But... I don't think I'm a big fan of it. Maybe next time we could try something else?"
 
-Jermaine smiled, a look of profound, gentle understanding on his face. "Of course, son. You tried it, and that's all that matters. There are plenty of other healthy things we can make." He glanced at Sarah and Molly, a silent, knowing look passing between them. They were all thinking the same thing. Jack, even in his recovery and with his new, restricted diet, had politely eaten a meal he didn't particularly like without a single complaint. The contrast to Delores, who would have looked at the plate, declared it disgusting, and refused to even touch it, was a stark and powerful reminder of the kind, gentle, and respectful young man he was. It was a small moment, but it was a perfect encapsulation of why they all loved him so much.
+Jermaine smiled, a look of profound, gentle understanding on his face. "Of course, son. You tried it, and that's all that matters. There are plenty of other healthy things we can make." He glanced at Sarah and Molly, a silent, knowing look passing between them. They were all thinking the same thing. Jack, even in his recovery and with his new, restricted diet, had politely eaten a meal he didn't particularly like without a single complaint. The contrast to Clarissa, who would have looked at the plate, declared it disgusting, and refused to even touch it, was a stark and powerful reminder of the kind, gentle, and respectful young man he was. It was a small moment, but it was a perfect encapsulation of why they all loved him so much.
 
 ***
 
@@ -4490,7 +4490,7 @@ With their sanctuary now properly watched over, the four of them began the quiet
 
 Soon, all four of them were in their pajamas, and one by one, they climbed into the magnificent bed. They settled into their now-established arrangement: Molly on the far left, then Jack, then Sarah, and finally Clare on the far right, a perfect, protective bookend of twins around the two siblings.
 
-Jack lay back against his pillows, a profound sense of peace and contentment washing over him. He was cocooned, physically and emotionally, by the three women he trusted more than anyone in the world. He was in a bed large enough for them all, in a room that was truly theirs, with the heroes of his favorite story watching over him from the wall. He was safe. The hugs he would get here were safe, not just for his healing chest, but for his healing heart. They were hugs from his family, not from a predator like Delores. He was finally, truly ready to rest.
+Jack lay back against his pillows, a profound sense of peace and contentment washing over him. He was cocooned, physically and emotionally, by the three women he trusted more than anyone in the world. He was in a bed large enough for them all, in a room that was truly theirs, with the heroes of his favorite story watching over him from the wall. He was safe. The hugs he would get here were safe, not just for his healing chest, but for his healing heart. They were hugs from his family, not from a predator like Clarissa. He was finally, truly ready to rest.
 
 ### Part 2: The Biological Deadline
 
@@ -4500,7 +4500,7 @@ The room was quiet, save for the hum of the mini-fridge and the soft, rhythmic b
 
 Jack was safe, warm, and surrounded by his wall. But across the mattress, on the far left, Molly was staring at the ceiling, her mind whirring like a computer processor working through a complex algorithm.
 
-She couldn't sleep. The "mental notes" she had collected—the dinner, the confrontation at the hospital, Delores's scream about "precious sisters"—were swirling, trying to form a cohesive picture. There was one variable that still didn't fit: the speed.
+She couldn't sleep. The "mental notes" she had collected—the dinner, the confrontation at the hospital, Clarissa's scream about "precious sisters"—were swirling, trying to form a cohesive picture. There was one variable that still didn't fit: the speed.
 
 "Jack?" Molly’s voice cut through the darkness, soft but sharp with intent.
 
@@ -4712,9 +4712,9 @@ Jack listened as Emily, the kind patron from his high school days, finished her 
 
 The words hung in the air, polite and direct. But for Jack, they were like a sudden, blinding spotlight. He could feel the eyes of the other patrons. He could feel Mandy's gaze from the register beside him. But Mandy's gaze wasn't a source of anxiety anymore; it was the steady, comforting presence of a trusted friend. His autistic brain, desperate to find the "correct" social script for a gentle but firm refusal, still began running a million disastrous simulations at once.
 
-He was frozen, his processor overloaded, his face a blank mask. He stared just past Emily's shoulder, unable to make eye contact, the silence stretching into an awkward, painful eternity. This was how Delores had trapped him—by presenting a simple question for which he had no safe, pre-written answer.
+He was frozen, his processor overloaded, his face a blank mask. He stared just past Emily's shoulder, unable to make eye contact, the silence stretching into an awkward, painful eternity. This was how Clarissa had trapped him—by presenting a simple question for which he had no safe, pre-written answer.
 
-*Could Emily be like Mandy?* The thought was a sudden, unexpected variable in his frantic calculations. The blizzard in the hospital had changed things. Mandy had seen him at his most vulnerable, and she had responded with nothing but kindness and respect. She had become a friend, someone outside the family wall that he knew he could trust. He looked at Emily, at her kind, open face, and for the first time, a new question entered his mind: *Could I trust her, too?* But the fear, the ingrained self-preservation from Delores, was still too strong. The risk was too great.
+*Could Emily be like Mandy?* The thought was a sudden, unexpected variable in his frantic calculations. The blizzard in the hospital had changed things. Mandy had seen him at his most vulnerable, and she had responded with nothing but kindness and respect. She had become a friend, someone outside the family wall that he knew he could trust. He looked at Emily, at her kind, open face, and for the first time, a new question entered his mind: *Could I trust her, too?* But the fear, the ingrained self-preservation from Clarissa, was still too strong. The risk was too great.
 
 Just as the silence was becoming truly unbearable, the sound of wet flip-flops slapping against the tile announced a welcome arrival. Sarah came down the massive concrete spiral ramp from the natatorium, a towel slung over her shoulder, ready for her lunch break.
 
