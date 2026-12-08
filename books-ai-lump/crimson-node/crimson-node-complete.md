@@ -918,6 +918,10 @@ She closed her eyes, resting her chin on top of Ryan's floppy blonde hair. Her s
 
 **Date:** 1999-05-14 at 15:30 America/New_York
 
+![Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before leaving for Senior Prom, eighteen-year-old Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin prom gown as six-foot-four sister Sarah Miller smiles behind his chair and Valerie Evans snaps a 35mm film photo from the archway.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg)
+
+![Inside the chandelier-lit Crystal Affairs Banquet Hall ballroom at 10:30 PM on May 15, 1999—seconds before the interruption and before any crown is reached—smiling Matt Miller propels his manual wheelchair across the polished hardwood into a warm golden spotlight toward Courtney Evans standing frozen under a second spotlight while applauding Northwood High seniors and Sarah Miller watch from the perimeter.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-spotlight-before-halt.jpg)
+
 #### 3:30 PM — The Request
 
 The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard’s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner provided a steady drone underneath the steady, rhythmic breathing of Arthur Vance, who stood quietly near the door. 
@@ -1116,6 +1120,10 @@ That second pull—being dragged backward against his will under the searing whi
 
 **Date:** 1999-05-15 at 22:35 America/New_York
 
+![On the polished hardwood dance floor of Crystal Affairs Banquet Hall with zero crowns anywhere in sight, Courtney Evans kneels at eye level in her slate-blue satin prom gown gently cradling tear-streaked, exhausted Matt Miller's hands to steady his breathing while six-foot-four older sister Sarah Miller stands tall directly behind his manual wheelchair as an unbreakable protective perimeter and Principal Bernard Morgan calmly gestures a dark-suited administrator out the distant rear exit doors.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-ballroom-grounding-perimeter.jpg)
+
+![Late at night in the quiet burgundy-draped lobby of Crystal Affairs Banquet Hall, a calm but exhausted Matt Miller sits in his manual wheelchair holding tightly onto kneeling Courtney Evans's hand like a lifeline while six-foot-four Sarah Miller rests grounding hands on his shoulders and exchanges a quiet, resolved look with Valerie Evans.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-lobby-lifeline-sanctuary.jpg)
+
 Matt’s cries tore through the Crystal Affairs ballroom—not angry, not defiant, just raw, ragged, utterly defenseless heartbreak echoing into every corner of the dead-silent room. Pinned under the glaring white spotlight, he thrashed against his lap belt, hot tears spilling down his cheeks onto the stiff white front of his tuxedo shirt as his hands slapped frantically against the padded armrests, trying to escape a grip behind his head that he couldn't reach and a sensory nightmare he couldn't shut off.
 
 Around the edge of the dance floor, the air went completely out of the senior class. Five seconds earlier they had been cheering their Prom King; now three hundred teenagers stood stricken, watching a boy without a single mean bone in his body—a classmate who had simply rolled out smiling to pick up his plastic crown—sobbing in sheer terror while a stranger in a suit held his wheelchair hostage. Along the front tables, girls in satin gowns clapped hands over their mouths as tears sprang into their own eyes, and varsity athletes who had spent four years trading hallway high-fives with Matt stared in sickened disbelief, their celebratory cups hanging forgotten at their sides.
@@ -1154,11 +1162,15 @@ Bernard walked over to them, his face pale and drawn. He looked at Matt with dee
 
 "Sarah," Bernard said quietly. "I want to formally apologize on behalf of this school. What Richard did tonight was inexcusable. When the Superintendent reads my incident report on Monday morning, Sterling is going to have his head on a platter. He'll likely be suspended pending termination."
 
-Sarah crossed her arms, her protective fury simmering just beneath the surface. "He put his hands on my patient, Bernard. If this wasn't a school function, I would have had him arrested."
+Sarah didn't unclench her jaw, her voice dropping to a low, clinical edge so she wouldn't startle Matt. "Is he still on this property, Bernard?"
 
-"I know," Bernard nodded quickly. "And you have three hundred witnesses to back up whatever lawsuit you decide to file. But Sarah... please remember what I told you and Valerie at the mall today. If you both walk that Joint Liability Release into the Superintendent's office on Monday... he will sign it immediately to keep you from going to the press about tonight."
+"No," Bernard answered immediately. "Venue security walked him out the back service doors to his car twenty minutes ago before the seniors tore him apart."
 
-Sarah absorbed the information, her eyes narrowing thoughtfully. She gave Bernard a curt nod. The principal turned and walked back into the ballroom to help the chaperones disperse the remaining students. 
+Sarah glanced down at her brother—still trembling finely in his tuxedo, flinching even at the low cadence of another adult man's voice—before looking back up at the principal with cold, unblinking clarity. "Good. Because he didn't just overstep a policy tonight, Bernard. He committed battery on a disabled adult. And the only reason I didn't dial Virginia Beach Police the second I shoved his hands off that chair is sitting right here. If I bring patrol cruisers with flashing strobes, crackling radios, and uniformed strangers into this lobby at midnight to take statements, Matt goes straight back into a second medical crisis. Tonight, my patient needs a dark van and his own bed. Everything else can wait until he's safe."
+
+"You're doing the right thing by getting him home," Bernard nodded gravely. "You have three hundred witnesses—and my signed incident report—whenever your family is ready to take the next step. Just remember what I told you and Valerie at the mall today, Sarah. Walk that Joint Liability Release into the Superintendent's office first thing Monday morning. Get his signature on that waiver before Central Office's lawyers realize what Sterling exposed them to and circle the wagons."
+
+Sarah absorbed the warning, her eyes narrowing with quiet, tactical precision. Lock in the waiver first; deal with Richard Sterling right after. She gave Bernard a curt nod, and the principal turned to walk back into the ballroom and help the chaperones disperse the remaining students. 
 
 Sarah looked down at her brother. He was exhausted, but the moment Sarah reached for the handles of his wheelchair, Matt’s grip on Courtney’s hand tightened into a vice. He squeezed his eyes shut, a soft, panicked whimper escaping his throat.
 
@@ -1166,7 +1178,7 @@ Sarah looked down at her brother. He was exhausted, but the moment Sarah reached
 
 "Valerie," Sarah said, her voice dropping to a serious, protective whisper. "He is absolutely terrified right now. If I separate them tonight, he's going to spend the next eight hours in a panic attack."
 
-Valerie looked from Sarah down to her daughter. Courtney was still wearing her silver tiara, kneeling in a crumpled prom dress, holding onto the boy she loved like a lifeline. The anger and fear that had driven Valerie to enforce the order for the past month completely evaporated. 
+Valerie looked from Sarah down to her daughter. Courtney was kneeling on the lobby carpet in her crumpled prom dress, her blonde hair messy and tear-dampened, holding onto the boy she loved like a lifeline. The anger and fear that had driven Valerie to enforce the order for the past month completely evaporated. 
 
 "I'll follow you in my car," Valerie said quietly. "We can stop by our house so she can pack a bag."
 
@@ -1376,15 +1388,51 @@ The Superintendent took the document. He didn't check the font size. He didn't a
 
 "It's done," the Superintendent said, handing the document back to her. "The order is dissolved. I'll fax a memo to Principal Morgan immediately."
 
-Sarah took the paper, a massive wave of relief washing over her. She looked down at Matt, who was staring up at her with wide, hopeful eyes. 
+Sarah slid the signed waiver carefully back into her manila folder and snapped her purse shut, a quiet, surgical wave of relief settling in her chest. The No Contact Order was dead in wet ink, and Central Office couldn't claw it back. She looked down at Matt, who was staring up at her with wide, hopeful eyes.
 
-"Come on, Matty," Sarah smiled, turning his wheelchair toward the exit. "Let's go to school."
+"One more stop right across the complex, Matty," Sarah said softly, resting a steady hand on his shoulder as she turned his wheelchair toward the glass exit doors. "Then we go to school."
+
+***
+
+#### 8:15 AM — The Magistrate's Window
+
+The thick ballistic glass of the Virginia Beach Magistrate's Office service window hummed faintly beneath the recessed fluorescent tubes of the small concrete vestibule off Nimmo Parkway.
+
+Two blocks across the Municipal Center campus from the School Administration Building, the weekday-morning lobby adjacent to the courts and correctional complex was cool, unhurried, and mercifully quiet. There were no wailing sirens, no strobing red-and-blue cruiser bars reflecting off ballroom glass, and no crowd of strangers shouting questions over Matt's head—none of the midnight chaos that would have shattered him in the Crystal Affairs lobby on Saturday night. Aside from a uniformed deputy reading the morning paper behind an inner security door, Sarah and Matt had the waiting area entirely to themselves.
+
+Matt sat calmly beside the accessible low counter, his hands resting loose and unafraid on his handrims now that the signed waiver dissolving the No Contact Order was locked safely inside Sarah's purse.
+
+Behind the stainless-steel speaking grille, a silver-haired magistrate in a white dress shirt and dark tie finished reading the certified Circuit Court co-guardianship order and Sarah's Virginia Board of Nursing license, setting them neatly beside the two-page handwritten Criminal Complaint she had just passed through the steel document tray. Because no police officer had witnessed Saturday night's incident in person, Virginia law placed the right to initiate a misdemeanor prosecution directly in the hands of a sworn eyewitness before a magistrate—and a private civil school-interaction waiver did nothing to absolve a grown man of a crime against the Commonwealth.
+
+"Ms. Miller," the magistrate said evenly through the grille, picking up his stamp pen. "Please stand and raise your right hand."
+
+Sarah kept her left hand resting lightly on Matt's shoulder and raised her right palm.
+
+"Do you solemnly swear or affirm that the facts set forth in this written complaint are the truth, the whole truth, and nothing but the truth, so help you God?"
+
+"I do," Sarah said clearly.
+
+She lowered her hand while the magistrate read methodically down her clinical narrative line by line—ten-thirty-five on Saturday night at Crystal Affairs Banquet Hall; Richard Sterling, District Director of Risk Management, stepping up behind an occupied manual wheelchair without warning or consent, seizing the rear push handles, violently yanking an eighteen-year-old non-verbal autistic adult backward to a dead stop, and triggering an acute neurological and medical crisis in full view of Principal Bernard Morgan, a dozen faculty chaperones, and three hundred high school seniors—topped off by Sterling's own loud admission in the School Administration lobby forty minutes earlier that he had grabbed the chair to enforce a policy.
+
+The magistrate glanced once through the glass down at Matt, then tapped the edge of the paper stack flush against his desk blotter.
+
+"Under Section 18.2-57 of the Code of Virginia, an occupied wheelchair is legally an extension of the rider's person," the magistrate stated in the measured, neutral cadence of the bench. "Seizing and yanking it by force without lawful authority satisfies probable cause for Class 1 Misdemeanor Assault and Battery. Given that the complainant's ward is a legally protected disabled adult who suffered an acute medical crisis, I am issuing a Warrant of Arrest rather than a summons."
+
+The heavy mechanical thud of the judicial seal hit the cream-colored warrant form twice. For the next hour, Sarah waited quietly beside Matt on the cushioned bench—keeping a gentle, rhythmic thumb moving across his shoulder while the clerk logged the witness addendum, indexed Principal Morgan's contact line at Northwood High, and routed the signed arrest warrant through the inner door to the Police Warrant Division for service at Richard Sterling's residence. Before supper, uniformed officers would knock on Sterling's front door, place him in custody, and transport him right back to this building for fingerprinting, a booking photograph, and a bail hearing ahead of trial in General District Court.
+
+At five minutes to ten, the magistrate slid a stamped yellow complainant's case-number slip through the stainless-steel tray. Sarah tucked it into the manila folder right behind the Superintendent's signed waiver.
+
+Outside on the sunlit sidewalk along Nimmo Parkway, the warm mid-May breeze smelled like cut grass. As Sarah lowered the van's side lift ramp, Matt looked up at her, his shoulders completely relaxed, and reached across to tap two buttons on the AAC device mounted beside his armrest.
+
+<aac>"School now,"</aac> the synthesized voice announced brightly into the morning air.
+
+Sarah grinned, feeling the last knot of Saturday night finally let go in her chest. "School now, buddy. Let's go get your friend."
 
 ***
 
 #### 10:30 AM — The Victory
 
-By the time Sarah and Matt arrived at Northwood High School, first period was already halfway over. The hallways were quiet as Sarah wheeled Matt past the front security desk and directly toward the main office. 
+By the time Sarah and Matt arrived at Northwood High School, third period was already underway. The hallways were quiet as Sarah wheeled Matt past the front security desk and directly toward the main office. 
 
 Matt’s anxiety had completely vanished during the drive. The terrified teenager who had refused to get out of bed that morning was now practically vibrating with excitement. He gripped the handrims of his wheelchair, pushing himself alongside Sarah as they approached the administrative suite.
 
@@ -1396,7 +1444,7 @@ But when she saw Matt wheeling through the door with a massive, unrestrained smi
 
 Bernard leaned forward, resting his elbows on his desk, and slid a freshly printed piece of paper across the wood. 
 
-"I just received a very interesting fax from the District Office," Bernard said gently, looking at Courtney and then up at Sarah. "It seems the paperwork your families drafted yesterday cleared the legal department in record time. The Superintendent signed it twenty minutes ago."
+"I just received a very interesting fax from the District Office," Bernard said gently, looking at Courtney and then up at Sarah. "It seems the paperwork your families drafted yesterday cleared the legal department in record time. The Superintendent signed off on it first thing this morning and sent the dissolution memo straight to my desk."
 
 Courtney stopped breathing, her eyes darting to the paper and back to Bernard. "Mr. Morgan... does that mean...?"
 
