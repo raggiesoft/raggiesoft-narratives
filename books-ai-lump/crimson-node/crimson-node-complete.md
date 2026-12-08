@@ -1478,7 +1478,7 @@ Sarah smiled quietly from the doorway, leaning against the frame. Behind his des
 
 ## Chapter 9: Senior Honors Night – June 2–3, 1999
 
-### The Fitting, The Wire & Eighty-Two T-Shirts
+### The Fitting & Eighty-Two T-Shirts
 
 **Date:** 1999-06-02 at 16:30 America/New_York
 
@@ -1548,62 +1548,11 @@ Knowing that a Central Office usher blocking Matt's wheelchair at the stage ramp
 
 ***
 
-#### Wednesday, June 2 (8:45 PM) — The Wire
-
-[Note to the AI: Omni-Q is the canonical in-universe equivalent of 1999 ICQ—complete with numeric user IDs, the bottom-right system-tray status icon, multi-recipient contact-list message blasts, and the classic high-pitched "Uh-Oh!" incoming message chime.]
-
-Back in her own upstairs bedroom four hours later, Courtney sat at her desk towel-drying her blonde hair while the CRT monitor hummed in front of her. Across the room on a padded hanger hung the floor-length navy evening dress she had planned to wear tomorrow night. Looking at its satin sheen now made her stomach turn.
-
-Down in the bottom-right system tray of her screen, a tiny yellow message icon began blinking over her green Omni-Q status emblem as her desktop speakers popped with the familiar high-pitched *Uh-Oh!* chime.
-
-<div class="card bg-body-tertiary text-body font-monospace p-3 my-4 border border-secondary shadow-sm">
-    <div class="border-bottom border-secondary pb-2 mb-3">
-        <strong class="text-success">System:</strong> Chatting with MarcusR99 (Senior Class President).
-    </div>
-    <div>
-        <span class="text-primary fw-bold">MarcusR99:</span> Hey Court! Quick heads up for Senior Honors tomorrow—the AP History and Calc medalists are meeting by the courtyard steps at 6:10 in suits and dresses for group photos before check-in. Tell Matt to bring his camera!<br>
-    </div>
-</div>
-
-Courtney stared at the blinking cursor for five seconds. Five weeks ago, the old Courtney Evans would have typed back a breezy excuse to keep everything sounding picture-perfect.
-
-Instead, she thought of Matt's fingers clawing desperately at a clip-on bow tie in front of his closet mirror—and she typed the plain truth.
-
-<div class="card bg-body-tertiary text-body font-monospace p-3 my-4 border border-secondary shadow-sm">
-    <div>
-        <span class="text-info fw-bold">Court99:</span> Marcus, Matt isn't wearing a tux or a suit tomorrow, and I'm ditching my formal dress too.<br>
-        <span class="text-primary fw-bold">MarcusR99:</span> Wait what happened? Is he okay?<br>
-        <span class="text-info fw-bold">Court99:</span> He's okay now, resting at home with Sarah. Nobody knew—not even Matt—until Sarah helped him try on a tuxedo this afternoon for tomorrow night. The second the bow tie and black jacket went on and he saw himself in the mirror, his body flashed straight back to Richard Sterling yanking his wheelchair under the spotlight at Prom. He went into a massive panic attack.<br>
-        <span class="text-info fw-bold">Court99:</span> I'm catching Bernard before doors open tomorrow to ask for a medical waiver so Matt can wear a soft t-shirt and sneakers. If Central Office tries to keep him off the ramp over dress code, I'm sitting out in the hallway with him.<br>
-    </div>
-</div>
-
-For twelve seconds, the chat window sat completely still.
-
-Marcus Reid had been standing ten feet from the DJ booth at Crystal Affairs Banquet Hall three weeks ago. Like all three hundred seniors in that ballroom, he still couldn't hear the words *Prom King* without remembering the sound of Matt Miller's heart breaking across a dead-silent floor.
-
-The *Uh-Oh!* chime fired twice in rapid succession.
-
-<div class="card bg-body-tertiary text-body font-monospace p-3 my-4 border border-secondary shadow-sm">
-    <div>
-        <span class="text-primary fw-bold">MarcusR99:</span> Nobody is sitting in the hallway, Court. And Matt is not rolling in there tomorrow night as the only kid in a t-shirt.<br>
-        <span class="text-primary fw-bold">MarcusR99:</span> Don't tell him yet—don't put any pressure on him. Just get him there. Leave the rest of the class to me.<br>
-    </div>
-</div>
-
-Before nine o'clock, Marcus Reid had opened his narrow vertical Omni-Q contact list across town, checked every online and offline Northwood senior in his roster, and fired off a multi-recipient message blast that set *Uh-Oh!* chimes popping off bedroom speakers from Kempsville to Princess Anne. By nine-thirty, corded bedroom telephones were ringing down hallways for everyone whose dial-up modem wasn't connected—varsity baseball captains calling National Merit finalists, band section leaders calling AP Biology medalists, theater seniors three-way calling student council reps.
-
-Nobody treated it like gossip, and nobody made a joke out of it. Every single time a classmate asked *Wait, why no suits tomorrow?* the answer passed quietly and furiously down the wire: *Matt Miller tried on a tux today and got triggered right back to what that district suit did to him on the Prom floor. He can only wear a soft t-shirt and sneakers. Pass it on—zero formalwear tomorrow night.*
-
-All day Thursday at Northwood High—while Matt rested peacefully on the living room sofa across town with Sarah, completely oblivious—the word finished sweeping silently from locker bay to locker bay, through AP History, down the band hallway, and across every sixth-period lunch table in the Commons until all eighty-two seniors on the Honors Night program knew the plan by heart. Not one of them breathed a word of it within earshot of a single administrator.
-
-***
-
 #### Thursday, June 3 (6:25 PM) — Eighty-Two T-Shirts
 
 Warm golden early-evening light washed across the red-brick courtyard of Northwood High School when Sarah eased the accessible van into the curb lane beside the auditorium side entrance at six twenty-five. True to Courtney's prediction, Bernard had unlocked the loading doors at five-thirty sharp after returning from the Municipal Center; fifteen minutes later, Courtney had rung the Miller kitchen landline from the lobby payphone to say she was already inside saving their seats and that Matt was cleared.
 
-As the hydraulic platform hummed down to the concrete sidewalk, Matt glanced down once at his soft, washed-out heather-gray crew-neck cotton t-shirt, loose dark athletic pants, and everyday sneakers. Even knowing Bernard had granted him a waiver, Matt's fingers tightened slightly around his armrests. He had zero idea what had been buzzing across phone lines and computer screens for the last twenty-two hours. In his mind, he was about to roll into a formal auditorium packed with starched white collars, dark suit jackets, neckties, and shimmering satin dresses—sticking out in the front row as the only senior in the building who couldn't handle dressing up.
+As the hydraulic platform hummed down to the concrete sidewalk, Matt glanced down once at his soft, washed-out heather-gray crew-neck cotton t-shirt, loose dark athletic pants, and everyday sneakers. Even knowing Bernard had granted him a waiver, Matt's fingers tightened slightly around his armrests. In his mind, he was about to roll into a formal auditorium packed with starched white collars, dark suit jackets, neckties, and shimmering satin dresses—sticking out in the front row as the only senior in the building who couldn't handle dressing up.
 
 One of the heavy exterior courtyard doors swung open, propped from the inside by Principal Bernard Morgan in his tan suit and patterned tie.
 
