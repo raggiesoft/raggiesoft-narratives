@@ -16176,13 +16176,13 @@ Because there was no public bus stop anywhere inside Charlestowne Lakes South—
 
 **Date:** 2003-11-17 at 18:00 America/New_York
 
-The tension following the hijacked Sibling Weekend lingered heavily in the small Portsmouth apartment. Communication between Leo and his sisters became even more strained, monitored, or intercepted. Clarissa, perhaps sensing Leo pulling away emotionally or simply seeking another avenue of control after the failed visit, came to him just days later – only a couple of weeks before Thanksgiving in November 2003 – with a sudden, impulsive idea, presented as an escape or an adventure. She carefully omitted mentioning these specific cross-country plans to her own mother, Darlene, likely giving Darlene the vague impression they would simply be spending the holiday week locally.
+The tension following the hijacked Sibling Weekend lingered heavily in the small Portsmouth apartment. Phone calls between Leo and his sisters grew shorter and stiffer whenever Clarissa hovered nearby—until, just days before CCHR's Thanksgiving recess in mid-November 2003, Clarissa walked into the living room with a sudden, bright smile and two printed schedules in her hand.
 
 "Leo, I've got a great idea!" Clarissa announced, her voice full of forced brightness. "Let's go visit my aunt Maureen in Kent, Washington – you know, near Seattle – for Thanksgiving! We can stay with her for a bit." Clarissa painted a picture of a welcoming relative eager for their company. "I looked into it," she continued, steamrolling potential objections, "flying is crazy expensive right now, but we could take the bus! Pathfinder Bus Lines has this deal, like $99 each way. It's a long ride, like four days, but think of it as an adventure! We could leave early next week, spend Thanksgiving out there, see some sights, and come back."
 
 She waved away any potential logistical concerns he might have gestured toward. "And don't worry about the bus and your chair – I already called them. You have to call ahead a few days for the wheelchair lifts anyway, so I gave them the route. They said they'll make sure accessible buses are ready for us at all the changes. It's all set." She presented the accessibility arrangement as proof the trip was feasible and planned.
 
-An adventure. A chance to get away, maybe reset things with Clarissa after the awful weekend. Seeing a new part of the country sounded exciting. Leo, trusting her implicitly about the travel plans as she presented them and unaware she hadn't told her mother the real plan, readily agreed. The idea of an "adventure" and a trip away felt like a welcome break, a potential positive turn he hoped for.
+An adventure. A chance to get away for the holiday break, maybe reset things with Clarissa after the awful October weekend, and see the Pacific Northwest again before returning for final exams. Trusting the round-trip Thanksgiving plan exactly as she laid it out in front of him, Leo readily nodded yes—hoping a change of scenery might finally bring back the easy warmth she had shown on the first day of class.
 
 ### Part 2: Four Days on the Bus
 
@@ -16263,17 +16263,19 @@ Heart hammering against his ribs as he glanced once toward the crowded food-cour
 
 *DIALING COLLECT PLEASE HOLD*
 
-Nine hundred miles east in Virginia Beach—where Stella and Luna had spent forty-eight frantic hours calling Portsmouth after discovering Leo's empty classroom seat at CCHR and Darlene Pritchard's evasive excuses—Luna lunged across the MagnaByte table for the ringing landline on the very first chime while Stella picked up the kitchen extension simultaneously.
+Nine hundred miles east on Daniel Maloney Drive—where CCHR had just let out for Thanksgiving break and neither Stella nor Luna had the faintest idea Leo had left Virginia, simply assuming he was twenty minutes away across the Elizabeth River in Portsmouth with Clarissa—Stella reached casually for the ringing kitchen receiver while Luna looked up from her MagnaByte keyboard.
 
 *OPERATOR COLLECT CALL FROM LEO PORTER VIA TTY RELAY WILL YOU ACCEPT CHARGES*
 
-"YES! Yes, I accept, do not disconnect!" Stella shouted into the receiver, tears of fierce, instant focus springing into her eyes as Luna clapped both hands over her mouth in a silent sob of relief. "Leo! Leo, baby, it's Stella and Luna—where are you right now?!"
+Stella's spine went bolt upright, the blood draining out of her face at the words *TTY Relay*. "Yes! Yes, operator, I accept—connect us right now! Lu, pick up the living-room handset, it's Leo on a TTY!"
 
-Watching his sister's words scroll in glowing green capitals across the Nashville terminal screen felt like oxygen flooding back into a sealed room. Leo typed back without wasting a single keystroke:
+Watching his sister's voice transcribe in glowing green capitals across the Nashville terminal display felt like oxygen flooding back into a sealed vault. Leo typed back as fast as his aching fingers could hit the keys:
 
-*NASHVILLE TN PATHFINDER BUS STATION GATE 6 CLARISSA TAKING ME TO WASHINGTON STATE WITHOUT PERMISSION HURRY SHE IS AT FOOD COUNTER GA*
+*NASHVILLE TN PATHFINDER BUS STATION GATE 6 ON BUS WITH CLARISSA TO WASHINGTON STATE WANT TO COME HOME PLEASE HELP SHE IS AT FOOD COUNTER GA*
 
-"Stay right beside that glass booth, Leo!" Stella's voice came through the operator's swift transcription like pure steel. "Look through the glass at the station dispatcher right now and knock on his window—I am calling Metro Nashville Police and the Pathfinder terminal supervisor on my cell phone this second!"
+For two seconds, stunned silence hung on the Virginia Beach end of the line before Luna let out a horrified, strangled gasp—"NASHVILLE?! Stella, he's in *Tennessee*?! How is he on a bus to Washington state?!"—and Stella's voice came roaring back through the relay transcript like pure cold steel:
+
+"Stay right beside that glass booth, Leo! We didn't even know you weren't in Portsmouth—do not let her put you back on that bus! Knock on the station dispatcher's window right now while I call Metro Nashville Police and the Pathfinder terminal supervisor on my cell phone!"
 
 Leo rapped his knuckles hard against the dispatcher's glass pane and pointed down at his laminated Virginia Circuit Court guardianship emergency card. Inside twenty seconds, the burly gray-mustached terminal supervisor stepped out through the steel Dutch door, took one look at the active Tennessee Relay transcript scrolling across the TTY screen and Stella's notarized court-order card in Leo's palm, and keyed his shoulder radio for the two uniformed Metro Nashville Transit officers standing forty yards away by the baggage carousel.
 
@@ -16297,7 +16299,7 @@ Thanks to the terminal supervisor arranging an ADA roll-in hotel room three bloc
 
 "You remembered every single step, buddy," Stella whispered fiercely, kissing his temple. "You saved yourself, and Clarissa Pritchard is never coming within a hundred yards of you again."
 
-Two hours later, cruising smoothly eastward at thirty-one thousand feet toward Norfolk, Leo leaned his head against Stella's shoulder and watched the Appalachian ridges roll beneath the wing in complete peace. Back on the ground in Virginia, Stella's family attorney Sarah Jenkins wasted zero time: Monday morning in Virginia Beach Circuit Court, armed with the Nashville Metro Police incident report and Pathfinder's interstate passenger manifest, Sarah secured an immediate emergency protective order barring Clarissa Pritchard from CCHR's Norfolk campus and every property owned by the Porter and Bennett family.
+Two hours later, cruising smoothly eastward at thirty-one thousand feet toward Norfolk, Leo leaned his head against Stella's shoulder and watched the Appalachian ridges roll beneath the wing in complete peace—and the second he rolled through the front door on Daniel Maloney Drive that afternoon, Luna dropped onto his chest crying hard and holding onto him with all her strength, trembling as she confessed that the moment they learned Clarissa had secretly spirited him out of Virginia toward Washington state without telling a soul, she had been terrified she would never see her twin brother ever again. Back on the ground in Virginia, Stella's family attorney Sarah Jenkins wasted zero time: Monday morning in Virginia Beach Circuit Court, armed with the Nashville Metro Police incident report and Pathfinder's interstate passenger manifest, Sarah secured an immediate emergency protective order barring Clarissa Pritchard from CCHR's Norfolk campus and every property owned by the Porter and Bennett family.
 
 Best of all, when Stella called Lynnwood, Washington on Saturday night to tell Olivia what had happened in Nashville, twenty-one-year-old Olivia didn't wait until spring break. Within forty-eight hours she finalized her mid-year transfer paperwork, shipped her books east, and walked six-foot-four and beaming off the jetway at Norfolk International Airport Gate A5 on Wednesday evening, November 26—kneeling straight down beside Leo, Luna, and Stella to turn Thanksgiving Day in Virginia Beach into a joyous, unbroken four-person homecoming with Québécois French lessons waiting right around the corner in December.
 
@@ -16329,7 +16331,7 @@ At a brief, desolate stop in Colby, Kansas—little more than a designated pull-
 
 Leo watched her through the thick, smudged glass. She stood near the front bumper of the coach, staring back east, back the way they had come. Her arms were crossed tightly over her chest, a deep, furious frown creasing her brow. She kicked absently at a loose piece of gravel, her posture radiating an intense, bitter frustration. 
 
-It wasn't just annoyance at the long trip. It was resentment. Leo could see it in the rigid set of her shoulders and the dark glare she cast toward the horizon. She had dragged him along on this grand gesture, this supposed romantic move across the country, but the reality of traveling with him—of dealing with his physical needs, his wheelchair, and the constant logistical hurdles—had finally breached her self-delusion. 
+It wasn't just annoyance at the long trip. It was resentment. Leo could see it in the rigid set of her shoulders and the dark glare she cast toward the horizon. She had talked him into this cross-country holiday trip like some grand romantic getaway, yet the reality of traveling with him—of dealing with his physical needs, his wheelchair, and every rest-stop logistical hurdle—had visibly soured her mood into bitter irritation. 
 
 She hated this. She hated the inconvenience of him. And as she stood there in the dusty Kansas wind, Leo realized with a cold certainty that she, too, thought this trip was a terrible mistake. But rather than taking responsibility for her own impulsive, controlling actions, she was blaming him for ruining it. 
 
@@ -16343,16 +16345,16 @@ Leo's fingers hovered trembling above the keys of his Quantum Communicator—Ste
 
 #### Story Crossroads — The Relief Driver's Quiet Question: Hand Over Stella's Guardianship Card or Stay Silent Into the Rockies? {#crossroads-colby-travel-plaza-2003}
 
-*While Clarissa stands thirty feet out in the dusty Kansas wind glaring back east in bitter resentment, the veteran westbound relief driver pauses beside Leo's wheelchair bay, sees his pale exhaustion, and offers twelve quiet minutes to step into the plaza office and place a phone call before closing the door for Denver. With Stella's laminated guardianship card in his jacket pocket, does Leo tap out a plea for rescue right now, or stay silent?*
+*While Clarissa stands thirty feet out in the dusty Kansas wind glaring back east in bitter resentment, the veteran westbound relief driver pauses beside Leo's wheelchair bay, sees his pale exhaustion, and offers twelve quiet minutes to step into the plaza office and place a phone call before closing the door for Denver. With Stella's laminated guardianship card in his jacket pocket, does Leo tap out a plea to go home right now, or stay silent?*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Show Stella's Laminated Guardianship Card & Ask the Driver to Call Police**](#crossroads-path-colby-plaza-rescue-2003) — Veteran driver Harlan Vance latches the pneumatic coach door shut in front of Clarissa, summons Kansas Highway Patrol Troop D two exits down Interstate 70, and keeps Leo safe until Stella and Luna fly out to bring him home whole for Thanksgiving.
-2. [**Freeze as Clarissa Marches Back Up the Steps Toward Denver and Washington**](#crossroads-path-endure-pathfinder-to-kent-2003) — Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, locking in the agonizing climb over the Rockies, Salt Lake City, Pasco, Kent, and Olivia's pre-dawn rescue across Puget Sound.
+1. [**Show Stella's Laminated Guardianship Card & Ask the Driver to Call Virginia Beach**](#crossroads-path-colby-plaza-rescue-2003) — Veteran driver Harlan Vance latches the pneumatic coach door shut in front of Clarissa, summons Kansas Highway Patrol Troop D two exits down Interstate 70, and keeps Leo safe until Stella and Luna fly out to bring him home whole for Thanksgiving.
+2. [**Freeze as Clarissa Marches Back Up the Steps Toward Denver and Washington**](#crossroads-path-endure-pathfinder-to-kent-2003) — Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, carrying the westbound coach onward across the Rockies, Salt Lake City, and Pasco toward Kent, Washington.
 
 ***
 
-# Story Path: Show Stella's Laminated Guardianship Card & Ask the Driver to Call Police {#crossroads-path-colby-plaza-rescue-2003}
+# Story Path: Show Stella's Laminated Guardianship Card & Ask the Driver to Call Virginia Beach {#crossroads-path-colby-plaza-rescue-2003}
 
 *Veteran driver Harlan Vance latches the pneumatic coach door shut in front of Clarissa, summons Kansas Highway Patrol Troop D two exits down Interstate 70, and keeps Leo safe until Stella and Luna fly out to bring him home whole for Thanksgiving.*
 
@@ -16376,19 +16378,21 @@ Leo didn't freeze.
 
 Reaching into his zippered jacket pocket with stiff fingers, Leo pulled out the laminated blue emergency card Stella had tucked behind his Virginia ID and held it angled cleanly toward Harlan's eyes while his right hand tapped rapidly across the keys of his Quantum Communicator:
 
-<aac>Help me please. Taken across state lines without guardian permission. Call sister Stella Porter on card.</aac>
+<aac>Help me please. Want to go home to Virginia Beach. Call my sister and legal guardian Stella Porter on card.</aac>
 
 Harlan read the laminated court summary once—*PLENARY GUARDIAN & CONSERVATOR: STELLA PORTER, VIRGINIA BEACH CIRCUIT COURT*—looked out through the tinted glass at Clarissa kicking gravel by the front bumper, and gave one firm, decisive nod.
 
 "You've got my word, son," Harlan said quietly, reaching forward to pull the pneumatic door lever at the top of the stairwell so the heavy folding coach door hissed shut and latched with an airtight *thump*. "Nobody's rolling you another mile west on my coach."
 
-Unclipping his Motorola dispatch handset at the driver's seat while walking back to verify Leo's wheel locks, Harlan radioed Pathfinder Central Dispatch in Dallas and the Kansas Highway Patrol Troop D desk two exits west on I-70—then keyed his personal flip phone and dialed Stella's cell number straight off the laminated card.
+Unclipping his dispatch handset at the driver's seat while walking back to verify Leo's wheel locks, Harlan radioed Pathfinder Central Dispatch in Dallas and the Kansas Highway Patrol Troop D desk two exits west on I-70—then keyed his personal flip phone and dialed Stella's cell number straight off the laminated card.
+
+Thirteen hundred miles east in Virginia Beach, where Stella and Luna had spent a quiet Saturday afternoon assuming Leo was simply across the river in Portsmouth with Clarissa for the start of Thanksgiving break, Stella answered an unfamiliar area code—and nearly dropped the phone when a veteran Pathfinder driver explained he was standing beside Leo on Interstate 70 in Colby, Kansas, bound for Washington state.
 
 Two minutes later, when Clarissa marched back up to the closed coach door and pounded irritably on the glass demanding to be let aboard, Harlan didn't open the door. Two tan-and-blue Kansas Highway Patrol cruisers rolled smoothly off the exit ramp onto the travel-plaza apron, parking nose-in beside the silver bus as a tall KHP sergeant stepped out into the wind with his campaign hat level over calm gray eyes.
 
-Inside the coach, Harlan handed his flip phone gently to Leo and held it near the Quantum Communicator's speaker. Through the earpiece, Stella's fierce, trembling voice filled the quiet cabin alongside Luna's joyous gasp in the background:
+Inside the coach, Harlan handed his flip phone gently to Leo and held it near the Quantum Communicator's speaker. Through the earpiece, Stella's shocked, fierce voice filled the quiet cabin alongside Luna's terrified sob in the background:
 
-"Leo! Leo, we've got you—Luna and I are right here! Don't be scared, buddy, the Kansas troopers have my court order faxing into the travel-plaza office right now, and I'm booking the very next flight west to come get you!"
+"KANSAS?! Leo—Leo, baby, we thought you were in Portsmouth, we had no idea she took you out of Virginia! Don't be scared, buddy, Luna and I are right here—the Kansas troopers have my court order faxing into the travel-plaza office right now, and we're booking the very next flight west to come get you!"
 
 <aac>Safe on bus. Driver helped me,</aac> Leo typed back, a huge, shuddering breath of pure relief finally loosening the iron band around his chest as he watched the KHP sergeant outside firmly block Clarissa from the stairwell and gesture toward the eastbound ticket counter inside the plaza.
 
@@ -16402,7 +16406,7 @@ Because Leo had spoken up in Colby before the Pathfinder coach ever climbed into
 
 At ten-thirty Sunday morning, rapid footsteps echoed down the polished hospital corridor—and Stella and Luna burst through the curtain together, dropping straight onto either side of the raised bed to wrap Leo in a fierce three-sibling embrace that smelled of winter coats and home.
 
-"Never letting you out of our sight again, twin," Luna whispered thickly against his temple, pressing her round glasses briefly against his cheek before checking twice that his Quantum Communicator sat gleaming and completely unscratched on the rolling overbed tray.
+"Never letting you out of our sight again, twin," Luna sobbed hard against his chest, clutching Leo so tightly her knuckles went white—confessing through hot, shaking tears that when that driver called out of thin air to say Clarissa had secretly dragged him halfway to Washington state without anyone knowing, Luna had legitimately believed she might never see her brother ever again—before checking twice through tear-blurred lenses that his Quantum Communicator sat gleaming and unscratched on the rolling overbed tray.
 
 Flying home together from regional Kansas skies into Norfolk on Monday afternoon, Leo rolled back through Stella's front door in Virginia Beach whole, uninjured, and deeply anchored. While family attorney Sarah Jenkins immediately entered a permanent Virginia Beach Circuit Court protective order barring Clarissa Pritchard from contacting Leo or setting foot near his classes, twenty-one-year-old Olivia Walker reacted to Stella's Sunday-night phone call in Lynnwood by accelerating every plan she had quietly been nurturing all autumn—shipping her books east, boarding a cross-country jet into Norfolk International Airport Gate A5 on Thanksgiving Eve, and folding her six-foot-four frame straight around Leo, Luna, and Stella so all four pillars of the Fortress stood united under one roof before December's first French lesson began.
 
@@ -16416,7 +16420,7 @@ Back inside the quiet kitchen on Daniel Maloney Drive that first night home, Ste
 
 # Story Path: Freeze as Clarissa Marches Back Up the Steps Toward Denver and Washington {#crossroads-path-endure-pathfinder-to-kent-2003}
 
-*Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, locking in the agonizing climb over the Rockies, Salt Lake City, Pasco, Kent, and Olivia's pre-dawn rescue across Puget Sound.*
+*Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, carrying the westbound coach onward across the Rockies, Salt Lake City, and Pasco toward Kent, Washington.*
 
 *[← Return to the Story Crossroads](#crossroads-colby-travel-plaza-2003)*
 
@@ -16622,7 +16626,7 @@ Maureen turned from the sink. The pleasant "hostess" mask evaporated instantly, 
 
 She stood up, looming over the table.
 
-"And speaking of a few days... how exactly are you planning on getting home? You told me on the phone you bought one-way tickets because you were 'keeping it flexible.'"
+"And speaking of a few days... how exactly are you planning on getting home? You told me on the phone last night you only bought one-way tickets because you were 'keeping it flexible.'"
 
 Clarissa floundered, completely unprepared for the ambush. "I... we... my check comes on the first. We can get tickets then."
 
@@ -16728,7 +16732,7 @@ BUS TICKETS? WHEN DO WE GO HOME?
 
 Clarissa stared at the screen. The question—the proof that his only thought was escaping her—was the spark that lit the fuse.
 
-"Are you serious?" she hissed, her voice rising. "Is that all you can think about? Getting away from me? After everything I did for you?"
+"Are you serious?!" she hissed, her voice rising as the last veil of her Thanksgiving lie tore clean off in the dark. "Return tickets?! There *are* no return tickets, Leo! Did you really think I rode a bus for four straight days just to hand you right back to Stella and Luna next week?! We weren't going back to Virginia—we were staying out here so your precious sisters could never interfere with us again, and all you can think about is running back to them?!"
 
 She stepped closer to the bed, looming over him.
 
@@ -16894,7 +16898,7 @@ Finally, the bus pulled up to the arrivals level of the main SeaTac terminal bui
 
 ### Part 2: Maureen Looks for Leo
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 05:10 America/Los_Angeles
 
 Meanwhile, inside the house, the loud crash and Clarissa's vicious screaming had jolted Aunt Maureen awake. She threw on a robe and rushed into the living room, her face a mask of fury. "Clarissa Ann! What in God's name is going on?!"
 
@@ -16958,7 +16962,7 @@ The two sisters, united in their shared fury and disappointment, made a grim pac
 
 ### Part 3: The TTY Lifeline
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 06:00 America/Los_Angeles
 
 Meanwhile, at Sea-Tac Airport, Leo managed to find the signs for payphones near the restrooms. His heart sank slightly. Without his AAC device, how could he even call? He found a bank of phones. Relief warred with confusion as he saw the blue TTY symbol—a stylized phone with a keyboard—on one of the enclosures.
 
@@ -16986,7 +16990,7 @@ OK DIALING EMERGENCY COLLECT CALL TO \[Stella's Number\] PLS WAIT GA.
 
 Leo watched, his knuckles white as he gripped the receiver. The seconds stretched into an eternity.
 
-Thousands of miles away in Virginia Beach, the phone rang. Stella grabbed the receiver, her brow furrowing as the caller ID flashed OUT OF AREA.
+Three thousand miles east on Daniel Maloney Drive, nine o'clock Wednesday morning had begun in completely unsuspecting pre-Thanksgiving quiet—neither Stella nor Luna having the faintest clue Leo had ever left Virginia, both sisters simply assuming he was twenty minutes away across the Elizabeth River in Portsmouth with Clarissa until they finalized holiday pickup plans—when the kitchen landline rang and Stella grabbed the receiver, her brow furrowing as the caller ID flashed *OUT OF AREA*.
 
 "Hello?" Stella answered.
 
@@ -17092,7 +17096,7 @@ On the other end, all three women heard it. The sheer, naked happiness in that s
 
 ### Part 4: The Longest Hour
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 06:20 America/Los_Angeles
 
 The line clicked, and Olivia's voice was gone, replaced by the quiet, hollow hum of the open connection. Leo was still holding the receiver, his knuckles white. The TTY screen blinked back to life with the operator's sterile text.
 
@@ -17176,7 +17180,7 @@ The phone clearly transmitted the sound of Leo's raw, wordless cries of pure rel
 
 ### Part 5: Sanctuary in a Sterile Room & The Boarding Pass
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 07:35 America/Los_Angeles
 
 #### 10:00 AM — Sanctuary in a Sterile Room
 
@@ -17382,7 +17386,7 @@ He looked at the two slips of paper in Olivia's hand—his name and hers, side-b
 
 ### Part 6: Airside Sanctuary
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 08:15 America/Los_Angeles
 
 ![Past security in a quiet rain-streaked airport departure concourse at dawn, six-foot-four Olivia Walker kneels on one knee at eye level beside nineteen-year-old Leo Porter in his manual wheelchair, where he sits safe and warm in a clean grey sweatsuit holding a cup of hot chocolate in both hands.]({{CDN}}/raggiesoft-books/images/scenes/luna-leo/e012-c005-p006-seatac-airside-sanctuary-2003.jpg)
 
@@ -17428,7 +17432,7 @@ He was inside the fortress now. And he was safe.
 
 ### Part 7: Airside Mission – Clothing
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 08:35 America/Los_Angeles
 
 Once they were airside, Olivia’s first priority was to get Leo out of his cold, wet clothes. She quickly spotted a large airport gift shop that sold souvenir apparel. She wheeled Leo inside, parked him near a rack of thick sweatshirts, and dialed Stella.
 
@@ -17452,7 +17456,7 @@ Leo gave a small, resolute nod. They continued this way, with Leo selecting a fr
 
 ### Part 8: Restoring Dignity
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 09:00 America/Los_Angeles
 
 With the bag of new, warm clothes in hand, Olivia guided Leo to the nearest family restroom. The click of the lock behind them was the sound of another small sanctuary secured.
 
@@ -17500,7 +17504,7 @@ They sat there for a long time, not speaking, just watching the complex, powerfu
 
 ### Part 9: A Song of Homecoming
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 09:30 America/Los_Angeles
 
 As they sat in the quiet of the empty gate area, a steady stream of generic holiday music drifted from the overhead speakers, part of the airport's ambient soundscape they had been tuning out for hours. Then, a new song began that cut through the background noise. It started with a dramatic, slightly melancholic piano melody, quickly joined by swelling orchestral strings that built a sense of grand anticipation.
 
@@ -17536,7 +17540,7 @@ He used her phone, his fingers moving with a new steadiness, and typed out a ver
 
 ### Part 10: The Storm Before the Calm
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 10:15 America/Los_Angeles
 
 The quiet of their secluded gate area was a fragile peace. Though Leo had calmed after hearing the song, Olivia could see he was still vibrating with a powerful, unreleased emotion. He was masking, holding himself together with a discipline that she knew was costing him dearly. Their flight was soon. She knew he needed a final, private moment to reset before facing the confinement of the plane.
 
@@ -17588,7 +17592,7 @@ Olivia ended the call. They had weathered the storm. Now, all that was left was 
 
 ### Part 11: Flight 1138
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 11:05 America/Los_Angeles
 
 The hours passed in a quiet, healing blur. After a second, simple meal and another necessary trip to the family restroom, Olivia saw the time on her phone. It was just after noon.
 
@@ -17628,7 +17632,7 @@ With that, the final piece of the plan was in place. Olivia settled back into he
 
 ### Part 12: A Longing for Simplicity
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 13:30 America/Chicago
 
 The ascent was smooth, and soon the plane leveled off at cruising altitude. A chime echoed through the cabin, and the captain's voice came over the intercom, announcing that it was now safe to use approved portable electronic devices.
 
@@ -17654,7 +17658,7 @@ He looked out the window at the endless expanse of clouds below, the simple bag 
 
 ### Part 13: A Midway Dash
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 17:10 America/Chicago
 
 The moment Gateway Flight 1138 docked at the gate in Chicago Midway, a sense of urgent purpose took over. The ground crew was prompt, bringing Leo’s manual wheelchair right to the jet bridge door. With the same practiced efficiency as always, Olivia helped him transfer from the aisle chair back into the familiar comfort of his own.
 
@@ -17680,9 +17684,9 @@ With Olivia pushing his chair, they joined the pre-boarding line, fed, cared for
 
 ### Part 14: The Gate Pass
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 21:45 America/New_York
 
-Stella pulled her blue Holt Sentinel into the short-term parking garage at Norfolk International Airport (ORF). The garage was packed, a chaotic prelude to the terminal. Beside her, Luna was practically vibrating with anxiety.
+Stella pulled her blue Holt Sentinel into the short-term parking garage at Norfolk International Airport (ORF). The late-night Wednesday garage was packed with pre-Thanksgiving arrivals, a chaotic prelude to the terminal. Beside her in the passenger seat, Luna sat with both arms wrapped tightly around her own ribs, her jaw trembling and dark hollows beneath her red-rimmed eyes—still reeling from the sickening shock of waking up believing her twin brother was twenty minutes away in Portsmouth, only to learn out of thin air that Clarissa had secretly spirited him three thousand miles across the continent to Washington state without a single soul knowing. All afternoon and evening, a cold, suffocating terror had gripped Luna's chest and refused to let go: the legitimate, gut-hollowing belief that once Leo had been taken away to Washington state, she was never going to see her brother alive ever again.
 
 “Okay, let’s go,” Stella said, trying to inject a calm she didn’t feel into her voice. They hurried towards the terminal, their focus on one thing: getting to Leo.
 
@@ -17698,7 +17702,7 @@ Armed with the precious passes, she and Luna made their way through the TSA chec
 
 ### Part 15: Sanctuary
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 22:20 America/New_York
 
 ![Outside Gate A5 at Norfolk International Airport at night, exhausted Leo Porter in a grey sweatsuit sits in a wheelchair surrounded by his family sanctuary as weeping twin sister Luna embraces his chest, older sister Stella kneels kissing his hand, and six-foot-four Olivia stands tall beside them resting a steadying hand on Luna's shoulder.]({{CDN}}/raggiesoft-books/images/scenes/luna-leo/e012-c005-p015-orf-airport-reunion-gate-a5.jpg)
 
@@ -17706,13 +17710,15 @@ The light above the jet bridge door flickered, and a rush of cool, conditioned a
 
 He was pale, exhausted, and utterly overwhelmed by the sheer magnitude of the journey they had just survived. But as they emerged into the terminal, his eyes immediately caught sight of them.
 
-Stella and Luna. 
+Stella and Luna.
 
-They were surging to their feet, rushing toward the gate podium without a second thought. A choked sob echoed across the gate area—Luna's voice. Olivia stopped pushing, a wave of profound relief visibly crashing over her as she let go of his handles, giving his sisters the space they needed. 
+They surged to their feet before the wheelchair casters even cleared the carpet seam, rushing past the gate podium without a second thought. A raw, broken cry tore straight across the quiet late-night concourse—Luna's voice cracking wide open. Olivia stopped pushing at once, letting go of the handles to give his sisters every inch of space while resting one steadying hand atop Luna's trembling shoulder.
 
-Stella dropped to her knees in front of him, pulling him into a fierce, desperate hug and burying her face against his shoulder. Luna was right there a second later, enveloping them both, her tears flowing freely as she clung to her brother. 
+Luna reached him in two frantic strides, dropping straight onto her knees across Leo's chest and throwing both arms around her twin brother so tightly her knuckles went white—crying hard, deep, wrenching sobs into the grey cotton of his airport sweatsuit as her entire body shook against him. Until nine o'clock that morning, Luna and Stella had assumed Leo was simply across the river in Portsmouth with Clarissa; the second that relay call had shattered their morning with the unthinkable truth that Clarissa had secretly dragged him three thousand miles away to Washington state, Luna had legitimately believed inside the deepest, darkest corner of her heart that she would never see her brother ever again. Clinging to solid, breathing Leo under the Gate A5 lights—feeling his ribs rise and fall beneath her arms while Stella dropped to her knees right beside them, pressing Leo's cold hand fiercely against her lips before burying her face against his shoulder—fourteen hours of believing she had lost her twin forever broke open all at once.
 
-He was home. He was with them. He was safe.
+"I thought you were gone, Leo—I thought she took you and I'd never see you again," Luna sobbed brokenly against his collarbone, refusing to loosen her grip by half an inch even as Leo lifted one exhausted, trembling arm around her curls to hold her right back.
+
+He was home. He was in their arms. He was safe.
 
 "Leo, oh Leo," Stella whispered, pulling back to frantically scan his face, her hands gently framing his cheeks to check for any hurt.
 
@@ -17746,7 +17752,7 @@ He nodded again. Stella took the handles of his chair, her touch a promise of ab
 
 ### Part 16: Haven City
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 23:05 America/New_York
 
 Settled into the back seat of Stella’s familiar blue Holt Sentinel with Luna beside him and Olivia in the front passenger seat, Leo felt the tension finally begin to drain away. As Stella merged onto I-64, making the final stretch towards Virginia Beach, she turned the radio to the familiar Classic Hits station, Rock 107 The Wolf. The iconic, driving opening guitars of The Paper Wall's "Haven City" instantly filled the car. The explosive energy of the track and the soaring chorus—*Take. Me. Home.*—hit Leo with the force of a physical blow, but a fiercely cathartic one. Tears welled again, but these were tears of arrival, of absolute safety achieved. He was home. He instinctively leaned his head against Luna’s shoulder, and her arm came around him instantly, holding him close.
 
@@ -17794,7 +17800,7 @@ Olivia was beside him in an instant, wrapping him in a fierce, loving hug. He cl
 
 ### Part 17: The Contaminated Sanctuary & Later That Night
 
-**Date:** 2003-11-26 at 10:00 America/Los_Angeles
+**Date:** 2003-11-26 at 23:40 America/New_York
 
 #### 10:00 AM — The Contaminated Sanctuary
 

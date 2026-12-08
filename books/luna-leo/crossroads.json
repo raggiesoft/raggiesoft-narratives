@@ -421,11 +421,11 @@
             "trigger_part": "e012/c004/p004.md",
             "kicker": "Story Crossroads • Saturday, November 22, 2003, 1:45 PM — Interstate 70 Travel Plaza, Colby, KS",
             "title": "The Relief Driver's Quiet Question: Hand Over Stella's Guardianship Card or Stay Silent Into the Rockies?",
-            "prompt": "While Clarissa stands thirty feet out in the dusty Kansas wind glaring back east in bitter resentment, the veteran westbound relief driver pauses beside Leo's wheelchair bay, sees his pale exhaustion, and offers twelve quiet minutes to step into the plaza office and place a phone call before closing the door for Denver. With Stella's laminated guardianship card in his jacket pocket, does Leo tap out a plea for rescue right now, or stay silent?",
+            "prompt": "While Clarissa stands thirty feet out in the dusty Kansas wind glaring back east in bitter resentment, the veteran westbound relief driver pauses beside Leo's wheelchair bay, sees his pale exhaustion, and offers twelve quiet minutes to step into the plaza office and place a phone call before closing the door for Denver. With Stella's laminated guardianship card in his jacket pocket, does Leo tap out a plea to go home right now, or stay silent?",
             "options": [
                 {
                     "id": "colby-plaza-rescue-2003",
-                    "label": "Show Stella's Laminated Guardianship Card & Ask the Driver to Call Police",
+                    "label": "Show Stella's Laminated Guardianship Card & Ask the Driver to Call Virginia Beach",
                     "subtitle": "Veteran driver Harlan Vance latches the pneumatic coach door shut in front of Clarissa, summons Kansas Highway Patrol Troop D two exits down Interstate 70, and keeps Leo safe until Stella and Luna fly out to bring him home whole for Thanksgiving.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/colby-plaza-rescue-2003",
@@ -446,7 +446,7 @@
                 {
                     "id": "endure-pathfinder-to-kent-2003",
                     "label": "Freeze as Clarissa Marches Back Up the Steps Toward Denver and Washington",
-                    "subtitle": "Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, locking in the agonizing climb over the Rockies, Salt Lake City, Pasco, Kent, and Olivia's pre-dawn rescue across Puget Sound.",
+                    "subtitle": "Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, carrying the westbound coach onward across the Rockies, Salt Lake City, and Pasco toward Kent, Washington.",
                     "source_type": "inline_continuation",
                     "entry_part": "e012/c004/p005.md"
                 }
