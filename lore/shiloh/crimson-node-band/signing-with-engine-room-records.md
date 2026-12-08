@@ -21,7 +21,7 @@ The actual catalyst for the record deal had nothing to do with A&R scouting.
 *   **The Intervention:** Ryan O'Connell, who had been paralyzed from the waist down in a 1990 vehicle crash, spotted Matt in the crowd. Recognizing a fellow wheelchair user struggling with the environment, Ryan immediately wheeled over to help him reorient. 
 
 While talking to Matt, Ryan noticed a burned CD-R sitting on Matt's lap/gear setup.
-*   **The Raw Tracks:** When asked, Matt explained it was his family's self-produced, garage-recorded project from that summer. It was not a finished album, but an incomplete 5-track demo containing: *The Flight Path*, *Shiloh's Song* (Working title for *Player Two*), *Quality of Service*, *Terminal State*, and *Matt's Safetynet* (Working title for *Sarah and Shiloh*).
+*   **The Raw Tracks:** When asked, Matt explained it was his household's self-produced garage recordings burned onto a homemade CD-R since Winter Break. It was nowhere near a finished album—just an incomplete 6-track garage disc containing: *The Flight Path*, *Shiloh's Song* (working title for *Player Two*), *The Illusion: Syntax Error* (sung by Courtney), *Quality of Service*, *Terminal State* (recorded naturally earlier that spring before the CCC Crash), and *Matt's Safetynet* (working title for *Sarah and Shiloh*).
 *   **The Hook:** Ryan put on the headphones. Hearing the heavy, synth-driven, uncompromising rock produced in a modified Albemarle County garage instantly hooked him. Ryan waved his family over, and Cassidy, Evan, and Tyler all took turns listening, nodding in absolute approval.
 
 With the creative side of the family sold, the business side executed the strike.
