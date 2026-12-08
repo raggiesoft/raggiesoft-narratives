@@ -8,6 +8,8 @@ title: "Crimson Node"
 
 ### Anomalies
 
+**Date:** 1999-04-23 at 10:15 America/New_York
+
 The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high school hierarchy—broke formation to walk down the quiet end of the academic wing, people noticed.
 
 Her friends had been merciless about it all week. *"You like the guy in the wheelchair?" "Courtney, are you serious?" "He can't even talk to you."*
@@ -46,6 +48,8 @@ Courtney's face lit up with a brilliant, triumphant smile. The connection was ma
 ## Chapter 2: The Core Ecosystem – Friday, April 30, 1999
 
 ### The Commons & The Fallout
+
+**Date:** 1999-04-30 at 07:15 America/New_York
 
 #### 7:15 AM — The Commons
 
@@ -195,6 +199,8 @@ Matt closed his eyes, leaning into the only anchor he had left as the storm rage
 ## Chapter 3: The Triple Birthday – Sunday, May 2, 1999
 
 ### Part 1: The Morning Routine & Player Two
+
+**Date:** 1999-05-02 at 08:00 America/New_York
 
 #### 8:00 AM — The Morning Routine
 
@@ -383,6 +389,8 @@ Shiloh caught the keys smoothly out of the air, shooting Matt a warm grin. "You 
 
 ### Part 2: The Legal Baseline & The Triad
 
+**Date:** 1999-05-02 at 19:00 America/New_York
+
 #### 7:00 PM — The Legal Baseline
 
 By the time they arrived back at the house, the adrenaline from the movie had completely evaporated. The massive intake of sugar and the sheer sensory load of the afternoon left Matt profoundly, deeply exhausted.
@@ -436,6 +444,8 @@ Matt closed his eyes, his breathing slowing to match the steady rhythm of his si
 ## Chapter 4: The Failed Apology – Monday, May 3, 1999
 
 ### Part 1: The Band Room Hallway & The Charlottesville Plan
+
+**Date:** 1999-05-03 at 10:15 America/New_York
 
 #### 10:15 AM — The Band Room Hallway
 
@@ -661,6 +671,8 @@ Matt closed his eyes, leaning deeply into his sister’s embrace. Graduation cou
 
 ### Part 2: The Final Transfer
 
+**Date:** 1999-05-03 at 21:00 America/New_York
+
 By the time nine o'clock rolled around, the adrenaline and sheer emotional exhaustion of the day had finally caught up with the Miller household.
 
 Rather than his usual quick evening shower, Matt had made it clear through a series of insistent vocalizations and gestures that he wanted a full bath. The warm water was the ultimate sensory reset for his spastic muscles. Sarah, as always, happily obliged. She carefully helped him navigate the logistics of the tub, bathing him with a practiced, gentle efficiency while talking quietly about how they were going to decorate the Kids House in Charlottesville.
@@ -696,6 +708,8 @@ Anchored by the familiar warmth and steady heartbeat of his sister, the frantic 
 ## Interlude: The Reckoning
 
 ### The New Hierarchy & The Thunderstorm
+
+**Date:** 1999-05-04 at 15:00 America/New_York
 
 #### 3:00 PM — The New Hierarchy
 
@@ -902,6 +916,8 @@ She closed her eyes, resting her chin on top of Ryan's floppy blonde hair. Her s
 
 ### Part 1: The Request & The Assault
 
+**Date:** 1999-05-14 at 15:30 America/New_York
+
 #### 3:30 PM — The Request
 
 The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard’s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner provided a steady drone underneath the steady, rhythmic breathing of Arthur Vance, who stood quietly near the door. 
@@ -1056,9 +1072,13 @@ Matt perked up in his wheelchair, his hands resting eagerly on the handrims.
 
 "Your 1999 Prom King and Queen are... Matt Miller and Courtney Evans!"
 
-The ballroom erupted into deafening applause. Matt let out a loud, unmistakable squeal of pure, unadulterated delight. Completely unbound by district politics and radiating joy, he grabbed his wheels and immediately propelled himself onto the polished wood of the dance floor, heading straight for the center to claim his crown.
+The ballroom erupted into deafening applause. All around the perimeter of the dance floor, three hundred seniors—kids who had grown up sharing hallways and lunch tables with Matt for four years—cheered, whistled, and clapped his name.
 
-Across the floor, Courtney instinctively took two steps forward before the reality of the No Contact Order crashed down on her. She stopped dead in her tracks, frozen under the spotlight, staring in terror at Matt wheeling toward her. 
+Matt let out a loud, unmistakable squeal of pure, unadulterated delight. To him, the awful, confusing rules of the past month had just vanished. He had worn the stiff tuxedo collar without complaining, he had given up the stretch limousine, he had ridden in the van without his date, and he had waited patiently at the edge of the room all night like Sarah asked—and now the man with the microphone had called both of their names together. In Matt's mind, the adults were finally giving him his best friend back.
+
+Radiating joy, his face split by an enormous, unguarded grin, he leaned forward, grabbed his handrims, and propelled himself out onto the polished hardwood into the warm gold cone of the spotlight, rolling straight toward the center of the floor to claim his crown.
+
+Across the floor, Courtney instinctively took two steps forward before the reality of the No Contact Order crashed down on her. She stopped dead in her tracks, frozen under the second spotlight, staring in terror at Matt wheeling happily toward her. 
 
 Near the DJ booth, Principal Bernard's posture rigidified. He took a heavy breath and stepped onto the floor. "I have to stop him," Bernard murmured, terrified of the district's liability. 
 
@@ -1070,45 +1090,61 @@ Bernard stared at Sarah for three agonizing seconds, his mind rapidly calculatin
 
 But Richard Sterling had not.
 
-Furious that the principal had just backed down from enforcing a mandate, the District Risk Manager marched onto the floor, completely bypassing Sarah and Bernard. 
+Furious that the principal had just backed down from enforcing a mandate, the District Risk Manager marched out onto the hardwood, his dress shoes clicking sharply as he bypassed Sarah and Bernard altogether.
 
-Matt was halfway to Courtney, his face lit up with a massive smile, when Richard suddenly stepped behind him and violently grabbed the push handles of the wheelchair. With a sharp, aggressive yank, Richard forcibly pulled the chair to a dead halt. 
+Matt never even saw him coming. He was halfway across the floor, his eyes shining and fixed entirely on Courtney, when Richard stepped up behind him, slammed both hands onto the rear push handles of his wheelchair, and yanked backward with brutal force.
 
-"You are in violation of a district order," Richard snapped loudly, his voice carrying over the front rows of the crowd. "You need to exit this floor immediately."
+The rubber tires chirped against the waxed wood as the chair snapped to a dead halt. The sudden backward jolt threw Matt's shoulders and spine hard against the backrest, jerking his hands right off the handrims and knocking his bow tie askew. Someone had just seized his chair from behind—an extension of his own body—ripping his legs out from under him in the middle of the room.
 
-Matt was violently thrown back against his seat by the sudden stop. The joy vanished in an instant, replaced by sheer shock. An angry stranger had just physically assaulted him by grabbing his chair—an extension of his own body—and was yelling at him under the glaring spotlight. 
+"You are in violation of a district order!" Richard barked, his voice booming out over the front rows. "You need to exit this floor immediately!"
 
-The sensory overload, the sudden physical restraint, and the inexplicable rejection were too much. Matt's threshold completely shattered. He let out a piercing, terrified scream, thrashing against his seatbelt, the onset of a massive, public autistic meltdown echoing across the suddenly silent ballroom.
+Across the ballroom, the cheering didn't merely fade—it choked off row by row, dropping into a suffocating, pin-drop silence until the only sound left was the faint electric hum of the overhead spotlights.
+
+For two agonizing seconds, Matt didn't make a sound.
+
+He sat frozen in the blinding white glare at the center of the floor, his hands hovering helplessly an inch above his wheels, staring straight ahead in utter, stunned bewilderment. The huge Prom King smile stayed half-formed on his face for a heartbeat before slowly, visibly crumpling. His brow knitted together. He tried to twist his neck to see the angry stranger pinning his chair from behind, then looked desperately toward the DJ holding the two velvet-lined crowns, and finally back across the empty expanse of hardwood toward Courtney, who stood twenty feet away with both hands pressed over her mouth.
+
+He didn't understand. They had called his name. Everybody had been clapping for him. He had followed every rule all night long, and now a man in a dark suit was holding him trapped under the bright lights and yelling at him in front of his entire class like he had done something bad.
+
+In the dead hush of the ballroom, three hundred seniors watched Matt's face collapse. His chest hitched on a small, ragged breath, his lower lip trembling violently—the unmistakable, devastating sight of someone whose happiest moment had just been smashed in his hands without him having any idea why.
+
+Behind him, Richard tightened his grip on the rubber handles and yanked the wheelchair a foot backward to haul him off the floor.
+
+That second pull—being dragged backward against his will under the searing white spotlights, cut off from Courtney, with a stranger shouting over his head and hundreds of eyes staring—shattered every sensory threshold Matt had left. His breath broke, and he threw his head back with a raw, piercing scream of pure terror and heartbreak that rang off the crystal chandeliers, his body convulsing against his lap belt as a catastrophic autistic meltdown tore through the silent ballroom.
 
 ### Part 2: The Aftermath
 
-Matt’s screams tore through the Crystal Affairs ballroom, raw and utterly heartbroken. He thrashed in his wheelchair, his hands hitting the sides of the armrests as the sensory nightmare swallowed him whole. 
+**Date:** 1999-05-15 at 22:35 America/New_York
+
+Matt’s cries tore through the Crystal Affairs ballroom—not angry, not defiant, just raw, ragged, utterly defenseless heartbreak echoing into every corner of the dead-silent room. Pinned under the glaring white spotlight, he thrashed against his lap belt, hot tears spilling down his cheeks onto the stiff white front of his tuxedo shirt as his hands slapped frantically against the padded armrests, trying to escape a grip behind his head that he couldn't reach and a sensory nightmare he couldn't shut off.
+
+Around the edge of the dance floor, the air went completely out of the senior class. Five seconds earlier they had been cheering their Prom King; now three hundred teenagers stood stricken, watching a boy without a single mean bone in his body—a classmate who had simply rolled out smiling to pick up his plastic crown—sobbing in sheer terror while a stranger in a suit held his wheelchair hostage. Along the front tables, girls in satin gowns clapped hands over their mouths as tears sprang into their own eyes, and varsity athletes who had spent four years trading hallway high-fives with Matt stared in sickened disbelief, their celebratory cups hanging forgotten at their sides.
 
 Sarah moved faster than anyone else in the room. 
 
-She shoved past Bernard, her 6'4" steroid-free bodybuilder frame practically a blur, and marched directly up to Richard Sterling. With terrifying force, she physically shoved Richard’s hands off the push handles of Matt's wheelchair, placing her own body between the district administrator and her brother.
+She shoved past Bernard, her 6'4" steroid-free bodybuilder frame practically a blur, and charged straight across the hardwood to Richard Sterling. With terrifying force, she physically shoved Richard’s hands off the push handles of Matt's wheelchair, planting her own body like a wall between the district administrator and her brother.
 
-"Do not *ever* touch my patient!" Sarah screamed, her voice echoing off the chandeliers with absolute, venomous fury. 
+"Do not *ever* touch my patient!" Sarah screamed, her voice ringing off the chandeliers with absolute, venomous fury. 
 
-Richard stumbled back, his eyes wide in shock at the physical confrontation. "He is in violation—"
+Richard stumbled back a step, blinking in shock at the confrontation. "He is in violation—"
 
-"He is having a medical crisis because you assaulted him!" Sarah roared, completely towering over the terrified bureaucrat. She didn't give a damn about district liability, and she didn't care about the No Contact order. Her brother was trapped in a terrifying meltdown, and there was only one thing in the room that could ground him. 
+"He is having a medical crisis because you assaulted him!" Sarah roared, towering over the rattling bureaucrat. She didn't give a damn about district liability, and she didn't care about the No Contact Order. Her brother was drowning in sensory terror, his chest heaving on jagged, choking sobs, and there was only one person in the building who could reach him through it.
 
-Sarah turned away from Richard, her eyes scanning the frozen crowd until she found the Prom Queen standing paralyzed in the center of the floor. 
+Sarah whipped her head around, scanning the frozen ballroom until she found the Prom Queen standing paralyzed under the opposite spotlight with tears streaming down her cheeks. 
 
-"Courtney!" Sarah yelled, her voice cutting through Matt’s cries. "Get over here!"
+"Courtney!" Sarah yelled over Matt’s cries. "Get over here!"
 
-Courtney didn't hesitate. The fear of losing her graduation evaporated the second she saw Matt thrashing in his chair. She hiked up the skirt of her prom dress, sprinted across the polished wood floor, and dropped to her knees right in front of his wheelchair. 
+Courtney didn't hesitate for even half a breath. Every fear of expulsion or losing her walk across the graduation stage evaporated the instant she heard the anguish in Matt's voice. She hiked up the heavy skirt of her prom gown, sprinted across the polished hardwood, and dropped straight onto her knees on the floor right in front of his footrests.
 
-"Matty, it's me," Courtney said softly, ignoring the hundreds of staring eyes. She gently took his hands, stopping him from hitting the armrests, and looked up into his panicked, tear-streaked face. "I'm right here. You're okay. I'm right here."
+"Matty, it's me," Courtney said softly, blocking out the glaring room with her own face as she gently caught his trembling hands before his knuckles could strike the metal side-guards again. She held his fingers against hers, looking straight up into his panicked, tear-drenched eyes. "I'm right here. Nobody's mad at you, Matty. You didn't do anything wrong. You're okay. I'm right here."
 
-Slowly, the thrashing stopped. Matt’s screams dissolved into heavy, shuddering sobs. He squeezed her hands tightly, grounding himself in her presence, the only safe anchor in a room that had suddenly turned hostile. 
+At the sound of her voice—and the promise that he wasn't in trouble—the frantic thrashing began to falter. Matt pitched forward as far as his belt allowed, his fingers locking desperately around Courtney's hands as the piercing screams broke into heavy, hiccuping, body-wracking sobs. Every shoulder in the front row seemed to ache with him as he clung to her in his crooked bow tie, grounding himself in the one safe anchor left in a room that had turned terrifying without warning.
 
-The three hundred teenagers watching the scene didn't need an incident report to understand what had just happened. Matt was universally loved by his peers. They had just watched a man in a suit assault him, ruin his coronation, and trigger a meltdown, only for the "dangerous" restricted party to rush over and save him.
+The three hundred seniors watching didn't need an administrative incident report to understand what had just unfolded in front of their eyes. Matt was universally loved by his peers. Every single one of them had just watched a district suit ambush him in the middle of his finest moment and break his heart in public—only for the supposedly "dangerous" restricted student to drop to her knees in her prom dress and pull him back from the edge.
 
-The mood in the ballroom turned instantly, violently hostile toward Richard Sterling.
+Across the ballroom, collective heartbreak flipped in an instant into cold, boiling rage toward Richard Sterling.
 
-A smattering of boos started in the back row, rapidly swelling into a roar of anger. Students started shouting at the Risk Manager, demanding he get out. The animosity was so palpable that Principal Bernard and two other faculty chaperones had to physically step in—not to protect Matt from Courtney, but to form a protective wall around Richard Sterling, shielding the terrified administrator from a mob of furious teenagers.
+A low chorus of boos broke out along the back tables and swelled within seconds into a deafening roar. Seniors pushed back their chairs and stepped toward the edge of the hardwood, shouting at the Risk Manager to get out and leave Matt alone. The animosity surged so fiercely that Principal Bernard and two other faculty chaperones had to rush onto the floor—not to separate Courtney from Matt, but to form a physical barrier around a pale, shaken Richard Sterling, shielding him from three hundred furious eighteen-year-olds until venue security could hustle him out the back service doors.
 
 It took fifteen minutes for the tension to settle enough for a safe exit. Richard Sterling had been quietly, quickly escorted out the back doors by security to avoid the wrath of the senior class, leaving Principal Bernard Morgan to manage the fallout.
 
@@ -1171,6 +1207,8 @@ As Matt drifted toward sleep, anchored by the presence of his sister and the kno
 ## Chapter 7: The Blueprint
 
 ### A New Day & The Plan
+
+**Date:** 1999-05-16 at 08:00 America/New_York
 
 #### 8:00 AM — A New Day
 
@@ -1255,6 +1293,8 @@ The entire room laughed, the heavy weight of the past month finally lifting from
 ## Chapter 8: The Administration
 
 ### The Drop-Off & The Victory
+
+**Date:** 1999-05-17 at 06:30 America/New_York
 
 #### 6:30 AM — The Drop-Off
 
