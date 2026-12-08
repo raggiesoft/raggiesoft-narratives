@@ -2099,150 +2099,190 @@ Matt's eyes widened. Without needing Sarah's deadlift or a two-person countdown,
 
 Courtney, Shiloh, and Sarah walked down the textured non-slip tread right behind him.
 
-No cars were parked inside—and none ever would be. Stacked neatly along the cinderblock perimeter sat Rachel's battered dark-red acoustic drum shells, two unbranded black bass and guitar speaker cabinets, Shiloh's hardshell crimson guitar case, Jessica's two-tier folding keyboard stand holding a pair of heavy 1980s analog synthesizers she'd rescued and soldered back to life, a sturdy oak worktable positioned right at the foot of the wooden ramp with clear sightlines to the whole room, and four tall bales of dark-blue quilted moving blankets waiting beside boxes of charcoal acoustic foam tiles.
+Matt rolled right up to the center of the swept concrete floor, delighted by how effortlessly his chair handled the slope, and looked around the quiet two-car bay. No cars were parked inside—with eight young adults coming and going off Route 29, Uncle Casper had wisely decreed the wide asphalt driveway outside was for vehicles so nobody ever blocked Matt's ramp clearance indoors. Instead, neatly stacked along the cinderblock perimeter sat four tall bales of dark-blue quilted moving blankets left over from the rental truck, spare folding shelves, sealed plastic storage totes from Aunt Susan's attic, Rachel's old canvas-bagged drum shells from high school tucked behind the lawnmower, and two dusty cardboard crates of salvaged electronics Jessica had refused to throw out.
 
-Matt rolled right up to the oak worktable at the base of the ramp, tested how cleanly his wheelchair knees cleared the underside apron, and looked slowly around the echoing two-car bay—from the drum shells to the center concrete patch where a chrome microphone stand stood waiting, and straight back to Courtney standing beside his right wheel.
+"Dry passage straight out to the driveway apron whenever it pours, easy reach to the extra chest freezer, and zero concrete steps between you and any square foot of this house," Sarah said warmly, resting a proud hand on the smooth wooden handrail beside him.
 
-"Give Rachel, Jess, and me two weekends with a staple gun and weather-stripping," Emily promised, grinning down from the middle of the ramp, "and we won't wake Mom and Dad next door even at a hundred and ten decibels."
+Courtney rested her fingers lightly on the back of Matt's wrist—waiting until his two warm fingers tapped *tap, tap* against her knuckles before lacing her hand gently through his. "Every single room on this property actually fits you, Matty."
 
-Courtney rested her fingers lightly on the back of Matt's wrist—waiting until his two warm fingers tapped *tap, tap* against her knuckles before lacing her hand gently through his. "Guess you're going to need a whole lot of audio cables down here too, Mr. Producer."
-
-Matt looked from the chrome microphone stand to Courtney, then down at the red pointing stick gleaming softly in the center of his black keyboard, a quiet, electric spark already turning behind his dark eyes.
+Matt squeezed her fingers back, turning a full, effortless three-sixty circle on the smooth concrete slab with a quiet, contented hum before rolling smoothly back up the wooden ramp toward the smell of grilled burgers drifting in from the backyard.
 
 Five hours later, when twilight settled purple and cool across the Blue Ridge foothills and the backyard porch lights clicked off between the two houses, all eight residents of the Kids House converged on the living room in soft cotton sleep tees and plaid pajama pants. Following a quick wrist double-tap and a textbook two-person lift down onto the thick navy gymnastic mat, Matt stretched out comfortably amid a ring of floor bolsters—Courtney curling warmly into place along his right side with her hand resting in his, Sarah and Shiloh flanking his left within instant clinical reach, Rachel, Emily, Jessica, and Chloe claimed across the quilts with Kodiak draped like a seventy-five-pound weighted blanket over Matt's shins and Maverick wedged happily behind Courtney's knees.
 
-Even Echo and Admiral declared a truce through the hallway drywall. Listening to seven steady rhythms of breathing and three sleeping Huskies in the amber glow of the nightlight, Matt closed his eyes inside a fortress built to fit every wire of who he was—knowing the real noise down at the bottom of that kitchen ramp hadn't even started yet.
+Even Echo and Admiral declared a truce through the hallway drywall. Listening to seven steady rhythms of breathing and three sleeping Huskies in the amber glow of the nightlight, Matt closed his eyes inside a home built to fit every wire of who he was.
 
-## Chapter 2: The Red Pointing Stick – Saturday, December 18, 1999
+## Chapter 2: The Red Pointing Stick – December 18–20, 1999
 
-### Winter Break in the Garage, The Flight Path & Syntax Error
+### What We Want to Do With Our Lives, The Flight Path & Syntax Error
 
-**Date:** 1999-12-18 at 15:40 America/New_York
+**Date:** 1999-12-18 at 16:15 America/New_York
 
-![On a crisp Saturday afternoon on December 18, 1999 inside the sound-dampened Kids House garage studio lined with dark quilted moving blankets and charcoal acoustic foam at the foot of the custom wooden kitchen-to-garage wheelchair ramp, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her handwritten spiral lyric notebook as she pitches singing The Illusion: Syntax Error to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her analog keyboard rack and dark bass, Rachel Miller in her green plaid flannel behind the dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg)
+![Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her handwritten spiral lyric notebook as she pitches singing The Illusion: Syntax Error to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg)
 
-#### Saturday, December 18 (3:40 PM) — Done With Covers
+#### Saturday, December 18 (4:15 PM) — What Do We Want to Do With Our Lives?
 
-The final ringing power chord of a 1987 *Fractured Prisms* radio cover faded cleanly into the dark-blue quilted moving blankets lining the two-car garage walls, leaving only the warm tube hum of the unbranded speaker stacks and the faint click of frost-chilled pine branches tapping against the exterior siding outside.
+Cold Piedmont sleet ticked softly against the closed wooden blinds of the living room while eight steaming mugs of hot chocolate cooled on coasters around the perimeter of the navy gymnastic mat.
 
-Behind the dark-red acoustic drum kit, Rachel Miller tossed her right hickory drumstick three feet into the air, caught it backwards in her palm, and blew a loose strand of dark hair out of her eyes, pushing the sleeves of her green plaid flannel shirt up past her forearms.
+For the first time since July, nobody in the Kids House had an exam to cram for, a clinical skills checkoff at dawn, or a bus timetable taped to the refrigerator. Twenty-four hours earlier, Fall semester had finally let go of all of them—Courtney walking off the historic grounds of *The* University of the Piedmont after turning in her final freshman blue-book essay, Sarah and Chloe surviving pre-med labs and upper-level seminars on the same campus, Rachel and Emily logging off their seasonal work shifts, Jessica wrapping her autumn server builds, and Matt and Shiloh rolling off the northbound Route 7 bus after completing their first full term of computer labs up the hill at Charlottesville Community College.
 
-"Okay, full operational honesty," Rachel announced across the Oriental rug. "We've spent five months stapling moving blankets over cinderblock, weather-stripping bay doors so we don't rattle Uncle Casper's teacups next door, and blowing off Friday-night exam stress playing other people's eighties hits. Finals are officially dead until January. We've got three wide-open weeks of Winter Break, an eight-channel console wired straight into Matty's rig, and zero adult supervision on this side of the backyard fence. Why the hell aren't we writing our *own* songs?"
+Stretched out across a pile of patchwork quilts in the middle of the mat with seventy-five pounds of sleeping Kodiak draped warm and heavy across her shins and Matt's ankles, Emily stared up at the ceiling fan and let out a long, quiet breath that half the room seemed to have been holding since September.
 
-Over by the two-tier stand of rescued 1980s analog polyphonic synthesizers, nineteen-year-old Jessica Brooks looked up from her dark four-string bass with a slow, wicked grin. "Oh, look who finally caught up. I didn't solder new capacitors onto two vintage polysynths and wire a multi-track interface into Matt's desk just to play jukebox all winter."
+"Okay, serious question now that nobody's brain is leaking organic chemistry or network protocols," Emily said into the warm lamplight. "We actually pulled off moving up here. The house runs. Nobody burned down the kitchen. So... what do we actually want to *do* with our lives?"
 
-At the base of the wide wooden ramp descending from the interior kitchen doorway, Matt sat parked comfortably behind his oak production table, a soft charcoal-gray cotton t-shirt layered comfortably inside the heated garage. Resting his right index finger on the bright red rubber pointing stick nestled at the center of his black Vanguard LogicPad keyboard, he tapped his left hand twice on his armrest with an eager, grinning hum.
+Over against the left-wall bolsters, Rachel lowered her mug to her knee, raising one dark eyebrow. "Meaning career-wise, or meaning why do we suddenly have three whole weeks of Winter Break and don't know what to do with our hands?"
 
-From the top of the wooden ramp by the sunlit kitchen threshold, six-foot-four Sarah folded her arms across her chest with an amused smile. "Alright, rock stars—if you're retiring the cover set and recording original tracks onto Matt's hard drive, you need two things first. What are you calling the band on the session folder, and what are you actually going to write about?"
+"Both," Emily said honestly, propping her chin on her fist and looking around the circle of cousins—and straight over to where Matt sat propped comfortably against his wedge bolsters with Courtney curled beside his right hip and his Vanguard LogicPad resting open across his lap tray. "Look at the eight of us. Sarah's marching straight toward medical school. Shiloh's racking up credits right beside Matty toward her nursing license. Chloe's going to own half an academic department one day, Court's crushing her scholarship classes, Jess can make scrap silicon talk, and Rach and I can run logistics in our sleep. Everybody's got a track on paper. Every syllabus tells us which box to check next."
 
-Seated on the armless wooden studio stool three feet from Matt's right wheel with her unbranded crimson electric guitar resting across her jeans, Shiloh glanced sideways at Matt's hand—and standing beside the center condenser microphone stand with a college-ruled spiral notebook tucked under her arm, Courtney looked down at the exact same spot.
+Emily's gaze softened, landing squarely on Matt at eye level—with zero pity, just fierce, clear-eyed cousin honesty.
 
-Five months of Fall semester life in Northern Albemarle County had settled naturally onto all of them. Courtney had just turned in her final freshman blue-book exam on the historic grounds of *The* University of the Piedmont; Sarah and Chloe had survived pre-med labs and seminar papers on the same campus; Matt and Shiloh had spent the autumn mastering the weekday Route 7 bus run down Route 29 to the Downtown Transit Station and the hourly Route 1 climb up the hill to the concrete computer labs of Charlottesville Community College. And every single evening, all eight of them came back home through that kitchen door to the one person whose silent digital hub held the entire house in orbit.
+"Except checklists aren't a life," Emily continued quietly. "And I was thinking on the walk home yesterday—everybody outside this fence looks at Matty and sees the clinical checklist. The wheelchair, the nursing schedule, the guardianship binder. Even when things go right at school, the rest of the world acts like our whole job is just keeping Matty safe on the sidelines while the rest of us go off and build big adult lives. Screw that. What do we want to build *together*—something that isn't homework, isn't medical paperwork, and puts Matty's brain right in the driver's seat instead of the passenger seat?"
 
-"Look where his finger always sits," Courtney said warmly, nodding toward the tiny crimson nub gleaming between the black keys under Matt's index finger. "No matter how loud the room gets, everything routes through the red pointing stick."
+Silence fell across the gymnastic mat—not awkward silence, the kind of charged, wakeful quiet where eight people realize somebody just said out loud the exact unnamed restlessness sitting in everyone's chest.
+
+Beside Courtney, Matt's fingers stilled above his black keyboard. Looking around the warm circle of lamps—from Sarah's attentive dark eyes to Shiloh, Emily, Rachel, Chloe, Jessica, and Courtney watching him warmly beside his shoulder—Matt nudged the red rubber pointing stick nestled at the dead center of his keys and typed slowly, deliberately, from the deepest part of his logical processor.
+
+<aac>"My code runs quiet,"</aac> the synthesized voice spoke into the lamp-lit room. <aac>"Sometimes I wish I could make something loud with all of you. Like the eighties tapes Dad and Sarah played in the van."</aac>
+
+Courtney's breath caught softly, her fingers tightening gently around Matt's left hand on the quilt.
+
+Across the mat, nineteen-year-old Jessica sat bolt upright so fast Maverick lifted his head off a pillow with one ear cocked inside-out.
+
+"Hold everything," Jessica said, her dark eyes snapping wide beneath her wild mop of hair. "Say that again, Boss-man."
+
+Matt smiled—a small, slightly shy, electric grin—and tapped the red pointing stick twice to replay the second sentence. <aac>"Sometimes I wish I could make something loud with all of you."</aac>
+
+Jessica pointed both index fingers straight across Kodiak toward the kitchen hallway.
+
+"Do you guys realize what's literally sitting in plastic totes and canvas bags down at the bottom of the kitchen ramp right now?" Jessica demanded, scrambling up onto her knees on the navy foam. "Rachel's whole five-piece acoustic drum kit from high school has been sitting zipped behind the push mower since July! I've got two salvaged 1984 analog polyphonic synthesizers and an old four-string bass in my electronics crate that just need two evenings of soldering! Shiloh's crimson electric guitar is sitting in Bedroom 3's closet, Emily and Court can both sing the paint off drywall, and I have a spare eight-channel mixer and multi-track digital audio card sitting on my workbench in Bedroom 1 that plugs straight into Matt's LogicPad!"
+
+Rachel blinked, sitting straight up off her bolster as the circuit connected across her face. "Wait... you mean wire the mixer straight into Matty's computer? So Matty sets the tempos, routes the stems, cues the takes, and mixes the whole room from his pointing stick?"
+
+"His spoken audio is cut—so *we* act as his external speakers!" Jessica said, practically vibrating with sysadmin glee. "And look at the storage bay! We don't even have to buy soundproofing—there are four six-foot bales of heavy quilted moving blankets left over from the July truck still stacked against the garage cinderblock, plus two boxes of charcoal packing foam! Give us tomorrow with a staple gun and weather-stripping tape so we don't rattle Mom and Dad's windows next door, drag the spare oak table down the wooden ramp for Matt's rig, and we can spend all of Winter Break making whatever the hell kind of eighties stadium rock we want!"
+
+Shiloh let out a bright, astonished laugh, looking straight at Matt. "Nobody telling us how to sound, zero audience except us, and Player One running the board."
+
+Sarah grinned from behind her hot chocolate mug, raising both eyebrows at her little brother. "Well, Matty? You started this. Do you want to spend Winter Break turning our two-car garage into a noise factory?"
+
+Matt didn't even need the synthesized voice first—his whole torso rocked forward against his bolsters with a joyous, breathless laugh before his right index finger steered the red pointing stick across his screen.
+
+<aac>"Start tomorrow after breakfast,"</aac> Matt's rig declared.
+
+***
+
+#### Monday, December 20 (3:15 PM) — Naming the Folder & What We Write About
+
+Forty-eight hours of staple guns, rubber door sweeps, soldered capacitor leads, and cooperative heavy lifting completely transformed the concrete two-car bay at the foot of the wooden kitchen ramp.
+
+Nobody had set out back in July to form a band—and even standing on the faded Oriental rug they had unrolled over the garage concrete on Monday afternoon, nobody in the room was thinking about stage lights, record labels, or playing for strangers. Heavy dark-blue quilted moving blankets and squares of charcoal wedge foam now lined the cinderblock walls and insulated overhead bay doors, trapping the furnace warmth inside while sealing every decibel away from the Adults House next door.
+
+At the base of the wide wooden wheelchair ramp sat the spare oak worktable, angled so Matt had an unobstructed line of sight to every corner of the room: Jessica's two-tier stand of soldered 1980s analog keyboards and dark four-string bass on the left, Rachel's unpacked dark-red acoustic drum kit centered against the back blankets, an armless wooden stool three feet from Matt's right wheel where Shiloh sat tuning her unbranded crimson electric guitar, and a single studio condenser microphone with a round nylon pop filter standing center-right.
+
+From the top of the wooden ramp in the open kitchen doorway, six-foot-four Sarah leaned against the jamb with her arms crossed and a proud smile across her face, keeping watch while the soup pot simmered behind her.
+
+"Input channels one through eight are green and zero-hum!" Jessica announced, straightening up from behind the small analog mixer patched into Matt's Vanguard LogicPad. Tapping the blank session directory open on Matt's angled black screen, she grinned down at him. "Alright, Mr. Executive Producer—before we hit record on our very first homemade track, I refuse to label our CD-R spindle *Garage Noise Test*. If this is actually a band now, what are we calling ourselves?"
+
+Shiloh paused with her tuning peg between her fingers. Emily looked over from beside the drum riser. Standing next to the center microphone stand with a college-ruled spiral notebook held lightly against her black camisole layered over a white cotton tee, Courtney followed everyone's eyes down to Matt's right hand resting at the center of his keyboard.
+
+Everything they had talked about on the gymnastic mat Saturday evening—refusing to let Matt be sidelined while everyone else grew up, routing five voices and four instruments through the silent, mathematical brilliance of his mind—came down to one bright crimson rubber nub gleaming beneath his index finger.
+
+"Everything in here routes through the red pointing stick," Courtney said softly, smiling at Matt.
 
 Jessica snapped her fingers. "Crimson Node."
 
-Rachel struck a booming tom-and-crash accent that made the nylon pop filter shiver on the center mic stand. "Sold. Put that on a burned CD-R with a black marker."
+Rachel hit a crisp, booming snare-and-cymbal accent in her green plaid flannel shirt, grinning around her sticks. "Oh, hell yes. *Crimson Node* it is."
 
-Beaming, Matt steered the red pointing stick across his angled LCD screen, created a brand-new root folder named *CRIMSON_NODE_GARAGE_DEMOS*, and tapped out his approval through the studio monitors.
+Beaming, Matt steered the red pointing stick to type *CRIMSON_NODE_WINTER_1999* at the top of his session tree, then tapped a single cheerful confirmation out over the studio monitors.
 
-<aac>"Name locked in,"</aac> the synthesized voice declared. <aac>"Now give me something real to mix."</aac>
+<aac>"Folder created. What do we sing about?"</aac>
 
-***
+That question hung warm and wide open in the blanket-lined room.
 
-#### Saturday, December 18 (4:05 PM) — *The Flight Path* & Courtney's Notebook
+"Well, if we're doing this purely for ourselves," Emily said, stepping up beside Rachel's floor tom, "first off, nobody gets stuck playing permanent lead singer—all five of us can trade the vocal mic depending on who fits the song. And second, let's not write fake radio songs pretending we live somebody else's life. Let's write eighty-foot-tall eighties arena rock out of what *actually* happens under our roof—coded so big only we know the real blueprint underneath."
 
-Emily dropped down cross-legged onto an amplifier road-case beside Shiloh's stool, leaning elbows on her knees.
+"Give me Exhibit A," Jessica challenged, resting her forearm on her upper synthesizer.
 
-"Well, if we're writing our own stuff just for us," Emily said, "rule number one is we don't force one person to play permanent frontwoman—we've got five voices in this garage between me, Jess, Court, Shiloh, and Rach shouting hooks off the snare mic, so whoever fits a song takes the booth. And rule number two: zero fake Top-Forty clichés about convertibles in California. If we're making huge eighties arena rock down here, let's write about what actually happens inside *this* house—translated so massive nobody outside these walls would even realize what the code means unless they lived here."
+Emily smiled, nodding toward Matt's wheelchair brakes, Shiloh's grounded stool, and Sarah standing six-foot-four at the top of the wooden ramp.
 
-"Like what?" Shiloh asked, thumbing a warm, chorus-drenched fifth chord on her crimson strings.
+"Think about how we move Matty twelve times a day," Emily said, counting out the cadence on her palm. "To an outsider, it's a medical transfer. To us, it's a launch sequence. Rachel's naval clock ticking in our heads. Calling every coordinate out loud so we never startle his space. Holding a hand out in open air and waiting—because nobody in this house *ever* launches without the two-finger double-tap green light on our wrist. Shiloh's the grounded anchor on the floor, Sarah's the heavy crane on the line, and when the storm hits at night, weighted pressure brings him home. Write that like an eighties aviation-and-starship anthem called *'The Flight Path,'* and we've got Song Number One."
 
-Emily grinned, gesturing between Sarah at the top of the ramp, Shiloh on the stool, Rachel behind the drums, and Matt's locked wheelchair brakes.
+Rachel's eyes lit up, her right foot immediately thumping a steady, pounding stadium kick-drum heartbeat while Shiloh found a soaring open-fifth chord progression on her crimson guitar that made Matt let out an excited, approving hum behind his screen.
 
-"Think about what we do twelve times a day before anybody moves Matty an inch off the gymnastic mat or out of that chair," Emily said, her eyes lighting up as the rhythm locked together in her head. "Rachel and I run it like a naval flight-deck launch. We calculate the angles. We call the coordinates out loud so there's never a surprise in his space. We hold a forearm out in the open air and wait—because nobody on earth launches in this house without the two-finger wrist double-tap green light. Shiloh anchors the floor, Sarah's the heavy crane on the line, and when his system overloads, we drop weighted pressure in the dark to bring him home."
+"Shiloh's already got the chords for a *'Player Two'* song about sharing a May second birthday and using leverage instead of brute force," Rachel grinned across her snare, "and Jess has been threatening all morning to write a synth-punk track about choking our network ping down to zero whenever Matty's rig demands *'Quality of Service.'* Anybody else bring real ammunition?"
 
-Rachel sat bolt upright on her drum throne, tapping a driving, stadium-sized four-on-the-floor pulse against her hi-hat. "Write it like an eighties aerospace launch anthem! Call it *'The Flight Path'*—anyone hearing it thinks it's about breaking gravity in a starship, and every single line is literally our two-person clinical lift!"
+Beside the center condenser microphone stand, Courtney took a slow, steady breath.
 
-Matt let out an exuberant, crowing laugh, slapping his palm flat on the oak desk in immediate endorsement while Jessica grabbed a notepad atop her upper synthesizer and scribbled *01 — THE FLIGHT PATH (EMILY LEAD)* across the top sheet.
+Opening her spiral notebook past the back of her freshman *University of the Piedmont* history notes, she turned to two pages filled with tight, crossed-out, rewritten blue-ink stanzas she had stayed up writing by booklight on the corner of the dining table the night before.
 
-"Oh, now we're cooking," Jessica grinned. "Shiloh's already got that killer warm guitar progression she's been noodling all month for a *'Player Two'* track, and you *know* I'm writing three minutes of pure synth-punk fury about choking Rachel and Emily's network ping down to zero whenever Matt's rig demands *'Quality of Service.'* What else?"
+"I stayed up writing something last night," Courtney said clearly.
 
-Across the faded Oriental rug beside the center microphone stand, Courtney drew a slow, steady breath.
+The playful chatter around the instruments quieted at once—not tense, just attentive and warm—as Courtney stepped half a pace closer to Matt's oak desk, holding the open spiral notebook with one hand while her other palm came up flat against her chest just above her small silver butterfly pendant.
 
-Flipping open the cardboard cover of her spiral notebook—tucked behind thirty pages of freshman *University of the Piedmont* lecture notes—she turned to two pages covered in tight, crossed-out, rewritten blue-ink stanzas she had been working on quietly at the dining room table all week since finishing her last exam.
+"When Emily asked on Saturday what we want to do with our lives, and Matt said he wanted to make something loud and real with all of us," Courtney said, keeping her gaze steady on Matt even as an honest flush warmed her cheeks, "I started thinking about where you and I actually started back in April at Northwood High. Loving the bright, easy morning-hallway surface of 'School Matt' where Mr. Vance quietly handled everything out of sight, without ever looking down at all the heavy cables running underground. Panicking over an Omni-Q message when Sarah was coming to *The Paradigm*, Sarah printing the logs in black and white, and Sarah and Shiloh standing shoulder-to-shoulder in that band-room hallway locking the perimeter shut."
 
-"I wrote one," Courtney said clearly.
+From the top of the wooden ramp, Sarah spoke gently. "Court, sweetheart, nobody in this family holds last May over your head. You don't owe anybody penance on a microphone."
 
-The garage grew warm and quiet as everyone turned to look at her. Stepping forward between the condenser microphone and Matt's oak desk, Courtney kept her chin up even as an honest flush warmed her cheeks beneath her straight golden-blonde bob.
+"It isn't penance—I *want* this snapshot of our high school life in our music," Courtney said earnestly, looking from Sarah straight back down into Matt's dark eyes. "That crash is part of our real story. If we skip it, we skip how brave Matt was when he told me no, and we skip how hard this family stood like heavy steel and solid rock to protect him until I actually grew up enough to belong here. And..."
 
-"If we're writing real snapshots of our life instead of pretending everything started clean," Courtney said, looking straight at Matt first and then up toward Sarah on the ramp, "then I don't want us skipping last spring in Virginia Beach. April thirtieth and May third at Northwood High. Me loving the easy morning-hallway demo of 'School Matt' where Mr. Vance handled all the heavy cables underground out of sight. Me panicking like a selfish idiot on Omni-Q when Sarah was coming to *The Paradigm*, Sarah printing the logs while the ink dried in black and white, and Sarah and Shiloh standing shoulder-to-shoulder in that band-room hallway shutting the perimeter down cold."
+Courtney lowered her left hand to wrap her fingers around the chrome microphone stand beside the pop filter.
 
-Up at the kitchen doorway, Sarah's expression softened instantly. "Court, you've lived in our nest for five months and pulled two-thirty-in-the-morning cramp duty without blinking. Nobody here needs to drag last May back out of the drawer."
+"...when we record it, I really think I should be the one to sing it," she added softly. "If somebody else sings *'You only wanted the illusion'* and *'Access denied,'* it's just yelling at an outsider. If *I* sing it—every line of what I got wrong, and every line of the guardians holding the wall—then I'm owning it out loud with you."
 
-"I'm not dragging it out as punishment, Sarah—I *want* this snapshot of our high school life in our music," Courtney answered earnestly, resting one palm flat over her collarbone above her small silver butterfly pendant. "That week is the exact reason I grew up. If we leave it out, we erase how strong Matt was when he looked right at me and said no, and we erase the wall of heavy steel you and Shiloh threw around him when I wasn't safe to be let inside yet. And..."
+For three quiet seconds nobody in the garage moved. Behind the drums, Rachel set her sticks against her snare rim with unmistakable respect; over by the keyboards, Jessica smiled warmly without a word.
 
-Courtney reached out with her free hand and wrapped her fingers around the black steel shaft of the center microphone stand.
+Kneeling beside Matt's oak desk so the notebook angled naturally into his line of sight, Courtney showed him the top margin where she had printed *THE ILLUSION: SYNTAX ERROR* above *You liked the surface when the screen was bright / The easy demo in the morning light...*
 
-"...I really feel like I should be the one to sing it," she added quietly. "If Emily or Jess sings *'You only wanted the illusion'* and *'Access denied,'* it's just a song yelling at a girl who doesn't exist anymore. If *I* step up to that mic and sing every word of it myself, then it belongs to both of us."
+Matt read every stanza down both pages—the underground cables, the dry ink of the printed logs, the architects running the clock, and the half-time bridge *Access denied. The perimeter is locked. The guardians are standing, shoulder to shoulder*—all the way down to *System locked.*
 
-For three full seconds nobody made a sound except the soft winter furnace clicking on inside the kitchen behind Sarah.
+When he finished the last line, Matt didn't hesitate for half a heartbeat.
 
-Behind the snare drum, Rachel lowered both sticks with a slow, fierce nod of respect. Over by the synthesizer rack, Jessica smiled without a single sarcastic quip. Courtney knelt beside Matt's oak desk and tilted the open spiral notebook squarely toward Matt's eyes—angled right into his natural line of sight—showing *THE ILLUSION: SYNTAX ERROR* printed across the top rule above *You liked the surface when the screen was bright / The easy demo in the morning light...*
-
-Matt read every stanza down both pages—from the underground cables and printed logs to *We are the architects, we run the clock / We are the heavy steel, the solid rock* and the half-time bridge *Access denied. The perimeter is locked. The guardians are standing, shoulder to shoulder.*
-
-When his eyes reached the bottom line—*System locked*—Matt didn't hesitate for half a second.
-
-Reaching across the edge of the oak desk toward Courtney's resting forearm, Matt tapped two firm, warm fingers cleanly against her wrist.
+Lifting his right hand from his keyboard palm-rest, Matt reached across the oak desk toward Courtney's forearm and tapped two firm, warm fingers cleanly against her wrist.
 
 *Tap, tap.*
 
-Swinging his right hand back onto his Vanguard LogicPad, he nudged the red pointing stick to arm Channel One on the center condenser mic and fired his producer cue out over the studio monitors.
+Then he steered the red pointing stick across his mixer screen to arm Channel One on the center condenser microphone and sent his producer cue out through the studio speakers.
 
-<aac>"Courtney has the mic,"</aac> Matt's rig announced brightly. <aac>"Track it right now."</aac>
+<aac>"Courtney sings first,"</aac> Matt's rig announced brightly. <aac>"Let's make it loud."</aac>
 
 ***
 
-#### Saturday, December 18 (4:40 PM) — *Syntax Error* on the Hard Drive
+#### Monday, December 20 (4:00 PM) — First Track on the Blank CD-R
 
-"You heard the Boss—plug in and warm up!" Jessica barked joyfully, flipping both tiers of her analog keyboards active and dropping her dark bass strap over her head. "D-minor, low storm-cloud synth drone into eighth-note palm-muted chugs, half-time judicial stomp on the bridge, and Shiloh rips a twenty-eight-second solo right out of the final *'Access denied!'* Rach, bring the artillery!"
+"Alright, first official noise test of *Crimson Node*!" Jessica grinned, flipping both tiers of her rescued analog keyboards live and slinging her dark four-string bass strap over her shoulder. "D-minor, storm-cloud synth drone into eighth-note palm-muted chugs, half-time stomp on the bridge, and Shiloh takes twenty-eight seconds of wide-open lead right out of the final *'Access denied!'* Rach, count us in!"
 
-Slipping the closed-back studio headphones over her blonde bob and squaring her sneakers on the rug three inches behind the pop filter, Courtney looked left across the oak desk. Matt rested his index finger on the red pointing stick, gave her one steady, anchoring grin, and clicked *RECORD*.
+Slipping the closed-back studio headphones over her chin-length blonde bob and planting her sneakers shoulder-width apart behind the nylon pop filter, Courtney looked four feet left across the oak desk. Matt rested his index finger squarely on the red pointing stick, gave her one radiant, grounding nod, and clicked *RECORD*.
 
-A low, ominous analog synthesizer drone swelled out of Jessica's upper keyboard, filling the moving-blanket walls with dark electric tension—until Rachel cracked a thunderous four-count across her toms and Shiloh's crimson guitar locked dead onto Jessica's driving bassline and a razor-sharp 1980s synth hook.
+A low, ominous analog synthesizer drone swelled out of Jessica's top keyboard against the dark quilted moving blankets—until Rachel cracked a four-count fill across her toms and Shiloh's crimson guitar slammed into a tight, palm-muted eighth-note chug locked dead onto Jessica's bassline and a bright 1980s synth lead melody.
 
-Thirty-five seconds into the pounding intro, the lead synth pulled back—and Courtney leaned into the pop filter and bit straight into Verse One.
+Thirty-five seconds into the driving intro, the lead synth pulled back—and Courtney leaned into the pop filter and bit straight into Verse One.
 
 *"You liked the surface when the screen was bright—"*
 *"The easy demo in the morning light!"*
 
-There was nothing hesitant or delicate about how it came out of her; her voice cut crisp, tight, and unflinchingly rhythmic over the palm-muted chugs, owning every line of *You walked the halls but you never looked down / At all the heavy cables running underground / You wanted the magic, but you hated the wire / You couldn't handle the electric fire!* before gripping the stand with both hands and driving her pre-chorus belt higher and higher into a ringing cry on *"We see the truth right through the alibi—"*
+Her voice didn't come out hesitant or sweet; it cut through the garage monitors crisp, tight, and fiercely rhythmic, owning every syllable of *You walked the halls but you never looked down / At all the heavy cables running underground / You wanted the magic, but you hated the wire / You couldn't handle the electric fire!* before gripping the stand with both hands and climbing straight up the pre-chorus scale into a fearless high rock cry on *"We see the truth right through the alibi—"*
 
-Rachel's crash cymbals exploded, and Courtney unleashed the full weight of her chest into the chorus.
+Rachel detonated the crash cymbals, and Courtney threw her entire chest into the chorus.
 
-*"You only wanted the illusion!"* she roared with Emily and Rachel punching stadium harmonies behind her. *"The easy version of the code! You caused a massive system fusion—and now you're pushed off the road! We built a wall you cannot break, a syntax error you can't fake—"*
+*"You only wanted the illusion!"* she belted at full power while Emily and Rachel roared harmony backups behind her. *"The easy version of the code! You caused a massive system fusion—and now you're pushed off the road! We built a wall you cannot break, a syntax error you can't fake—"*
 
-Right on the turn of the measure, Rachel choked the cymbals dead and Shiloh muted all six strings with her palm—leaving a breathless split-second vacuum where Courtney dropped her delivery into a crystalline, hauntingly quiet whisper—*"You only wanted the illusion..."*—before the heavy riff slammed back in for Verse Two.
+Right on the turn of the measure, Rachel choked both cymbals dead and Shiloh muted her strings with the heel of her palm—dropping the room into a split-second vacuum where Courtney let the line fall to a crystalline, exposed whisper—*"You only wanted the illusion..."*—before the palm-muted guitars slammed back in like a steel door for Verse Two.
 
-At the three-minute mark, when the arrangement dropped into heavy half-time drum strikes, Courtney leaned an inch from the mesh and flattened her voice into an icy, machine-cold firewall command—*"Access denied. The perimeter is locked. You step to the line, you get blocked"*—then tore straight out of the frost at full rock power:
+At the three-minute mark, when Rachel halved the beat into heavy, deliberate tom strikes, Courtney stepped an inch from the mesh and flattened her tone into an icy, clipped firewall warning—*"Access denied. The perimeter is locked. You step to the line, you get blocked"*—before tearing straight back out of the cold at full-throated rock power:
 
 *"The guardians are standing, shoulder to shoulder! The temperature is dropping, growing colder—ACCESS DENIED!"*
 
-On Matt's two-finger point toward the wooden stool, Shiloh closed her eyes beneath the crimson par lamp and shredded a blistering twenty-eight-second 1980s guitar solo over Rachel's double-kick thunder, handing the baton straight back to Courtney for one final, soaring chorus, a sky-high sustained belt on *"you can't FAKE!"*, and the cold, quiet final lock:
+On Matt's sharp two-finger point toward the wooden stool, Shiloh closed her eyes under the red clamp-lamp and ripped into a scorching twenty-eight-second 1980s guitar solo over Rachel's double-kick thunder, handing the final downbeat straight back to Courtney for one last soaring chorus, a sky-high sustained belt on *"you can't FAKE!"*, and the quiet, locked-down final verdict:
 
 *"Access denied... You only wanted the illusion... System. Locked."*
 
 *CRACK!*
 
-Snare and downstroke cut off on the exact same beat. For two heartbeats the only sound in the garage was five people catching their breath while the green *CLIP FREE* indicator glowed steadily beside Matt's elbow.
+Snare and muted guitar cut off on the exact same millisecond, leaving five people breathing hard inside the warm moving-blanket walls while the green *CLIP FREE* LED glowed steadily beside Matt's elbow.
 
-"WHERE IN THE NAME OF TIDEWATER WERE YOU HIDING *THAT* VOICE?!" Jessica shouted over her keyboards, throwing both arms up while Rachel vaulted around her floor tom to pull a laughing, breathless Courtney into a bear hug and Sarah and Emily cheered from the wooden ramp.
+"WHERE IN THE HELL WERE YOU HIDING *THAT* VOICE, EVANS?!" Jessica yelled over her synthesizers, throwing both fists up while Rachel bounded around her floor tom to sweep a breathless, laughing Courtney off her sneakers and Sarah and Emily cheered wildly from the wooden ramp.
 
-Slipping the headphones down around her neck, Courtney stepped straight over to the oak desk first. Matt's whole face was lit up with pride as he steered the red pointing stick to click *EXPORT WAV*, slid a blank silver CD-R out of the spindle beside his mixer to burn their first winter-break session disc for the house stereo, and held his right palm up across the desk for Courtney's hand.
+Slipping the headphones down around her collarbone, Courtney stepped straight over to the oak desk first. Matt's cheeks were flushed bright with pure joy as he steered the red pointing stick to click *SAVE WAV*, pulled a blank silver CD-R off the spindle beside his mixer so they could burn their Winter Break songs for the living-room stereo upstairs, and reached his right hand palm-up across the desk for hers.
 
-<aac>"First take stays,"</aac> Matt's rig announced warmly. <aac>"Best garage band in Albemarle County."</aac>
+<aac>"First take stays,"</aac> Matt's rig announced proudly. <aac>"Now let's try The Flight Path."</aac>
 
-Courtney laced her fingers through his and squeezed gently, glancing back across the warm crimson-and-amber room where Emily was already sketching vocal cues on a legal pad for *"The Flight Path"* while Shiloh retuned her B-string for take two. Nobody in that garage was thinking about record labels, outside stages, or anybody beyond their own shared backyard fence. They had three weeks of December break before January syllabi and morning bus runs started back up, a fresh spindle of blank CD-Rs on Matt's desk, and a hundred-and-ten-decibel room where every single thing they had survived together could finally sing out loud.
+Courtney laced her fingers warmly into Matt's and gave his hand a gentle squeeze while Emily stepped eagerly toward the microphone with her legal pad and Shiloh checked her tuning beside Matt's wheel. Two days earlier on the gymnastic mat, none of them had even planned on becoming a band—they had only asked what kind of life they wanted to build together where Matt's quiet mind got to lead from the center of the room. Standing at the foot of the kitchen ramp with a fresh silver CD-R waiting on the desk and twenty more days of December break ahead of them, the answer was already shaking the garage walls.
 
