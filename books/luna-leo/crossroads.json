@@ -153,16 +153,80 @@
             ]
         },
         {
-            "id": "sibling-weekend-saturday-kitchen-2003",
+            "id": "friday-night-sofa-rule-2003",
             "trigger_part": "e012/c003/p002.md",
+            "kicker": "Story Crossroads • Friday, October 10, 2003, 9:45 PM — The Hallway Arch, Daniel Maloney Drive",
+            "title": "Four Pillows & One Pull-Out Sofa: Enforce the Living-Room Sofa Rule or Fold to Avoid a Scene?",
+            "prompt": "At quarter to ten Friday night, Clarissa hoists her canvas overnight bag and starts wheeling Leo straight down the hallway toward his bedroom—where Luna's two pillows and patchwork quilt still sit folded beside Leo's from every night Luna moved in to cuddle her heartbroken twin to sleep after Seattle. Standing by the linen closet holding fresh sheets, does Stella block the hallway and insist Clarissa sleep on the living-room pull-out sofa, or fold and ask Luna to vacate Leo's room?",
+            "options": [
+                {
+                    "id": "stella-enforces-sofa-rule-2003",
+                    "label": "Stella Blocks the Hallway — Clarissa Sleeps Alone on the Living-Room Pull-Out Sofa",
+                    "subtitle": "Stella hands Clarissa the folded sheets and refuses to let an uninvited guest take over Leo's bedroom under her roof—prompting Clarissa's nasty sneer when she spots Luna's pillows on Leo's bed.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/stella-enforces-sofa-rule-2003",
+                    "entry_part": "paths/stella-enforces-sofa-rule-2003/e012/c003/p001.md"
+                },
+                {
+                    "id": "clarissa-claims-leos-bedroom-2003",
+                    "label": "Ask Luna to Take Her Own Room & Fold as Clarissa Locks Leo's Bedroom Door",
+                    "subtitle": "Reluctant to trigger a ten-o'clock bedroom tug-of-war, Stella quietly asks furious Luna to take her pillows across the hall for appearances' sake while Clarissa shuts and locks Leo's bedroom door behind them.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e012/c003/p003.md"
+                }
+            ]
+        },
+        {
+            "id": "luna-appearances-request-2003",
+            "trigger_part": "paths/stella-enforces-sofa-rule-2003/e012/c003/p001.md",
+            "kicker": "Story Crossroads • Friday, October 10, 2003, 9:50 PM — Outside Leo's Open Bedroom Door",
+            "title": "'Strictly for Appearances' Sake': Does Luna Outright Refuse to Leave Leo's Room, or Stand Sentry Across the Hall?",
+            "prompt": "With Clarissa firmly ordered onto the living-room pull-out sofa yet eyeing Luna's pillows on Leo's bed with a poisonous sneer, cautious Stella quietly asks Luna to sleep three feet across the hall in her own room tonight 'strictly for appearances' sake.' Does Luna outright refuse to be chased out of her twin brother's room in her own house, or stand guard across the hall for one night?",
+            "options": [
+                {
+                    "id": "luna-refuses-own-room-sleeps-with-leo-2003",
+                    "label": "Luna Outright Refuses — Sleep Cuddled Up With Leo While Clarissa Fumes on the Couch!",
+                    "subtitle": "Refusing to act ashamed of comforting her twin brother inside their own home, Luna sleeps in Leo's room while Clarissa stews on the pull-out sofa—until Clarissa's ugly Saturday-morning APS threat triggers Stella's immediate eviction drop-off at Kemps River Drive.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/luna-refuses-own-room-sleeps-with-leo-2003",
+                    "entry_part": "paths/luna-refuses-own-room-sleeps-with-leo-2003/e012/c003/p001.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "luna-sleeps-across-hall-clarissa-on-sofa-2003",
+                    "label": "Keep Clarissa Exiled on the Sofa & Stand Sentry Across the Hall Until Morning",
+                    "subtitle": "Trading one pillow across three feet of hallway strictly to keep Clarissa locked out on the living-room couch away from Leo, Luna watches the open hallway stripe all night until Saturday's 8:15 AM kitchen confrontation.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/luna-sleeps-across-hall-clarissa-on-sofa-2003",
+                    "entry_part": "paths/luna-sleeps-across-hall-clarissa-on-sofa-2003/e012/c003/p001.md",
+                    "rejoin_part": "e012/c003/p003.md"
+                }
+            ]
+        },
+        {
+            "id": "sibling-weekend-saturday-kitchen-2003",
+            "trigger_part": "e012/c003/p003.md",
             "kicker": "Story Crossroads • Saturday, October 11, 2003, 8:15 AM — The Grey Kitchen, Stella's House, Virginia Beach",
             "title": "Round Two in the Saturday Kitchen: Summon Grandpa Arthur & Evict Clarissa Before 9:00 AM, or Hold Back Again?",
-            "prompt": "After watching Clarissa steal Leo's accessible front car seat, insult their home, block Leo from his MagnaByte Opus, and lock him behind his own bedroom door overnight, Luna confronts Stella in the eight-fifteen grey kitchen trembling with incandescent hatred—pointing down the hallway to remind Stella that Leo is inside their house right now and their joint-and-several plenary Guardianship and Conservatorship gives her every right to kick Clarissa out before nine o'clock. Does Stella listen to Luna and call Grandpa Arthur over right now, or disagree a second time?",
+            "prompt": "After watching Clarissa steal Leo's accessible front car seat, insult their home, block Leo from his MagnaByte Opus, and displace their sibling sanctuary under their own roof, Luna confronts Stella in the eight-fifteen grey kitchen trembling with incandescent hatred—reminding Stella that Leo is inside their house right now and their joint-and-several plenary Guardianship and Conservatorship gives her every right to kick Clarissa out before nine o'clock. Does Stella listen to Luna and call Grandpa Arthur over right now, or disagree a second time?",
             "options": [
                 {
                     "id": "stella-kicks-clarissa-out-saturday-morning-2003",
                     "label": "Stella Agrees, Calls Co-Guardian Grandpa Arthur, & Evicts Clarissa at 9:00 AM",
-                    "subtitle": "Realizing Wednesday's excuse is gone now that Leo is under her roof, Stella summons Grandpa Arthur before the bedroom door opens; together they revoke Portsmouth residency at nine o'clock, send Clarissa packing to the corner bus stop, clear Portsmouth with police standby, and walk the sunlit Elizabeth River Trail.",
+                    "subtitle": "Realizing Wednesday's excuse is gone now that Leo is under her roof, Stella summons Grandpa Arthur before nine o'clock; together they revoke Portsmouth residency, drop Clarissa at Indian River Road and Kemps River Drive, clear Portsmouth with police standby, and walk the sunlit waterfront trail.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/stella-kicks-clarissa-out-saturday-morning-2003",
                     "entry_part": "paths/stella-kicks-clarissa-out-saturday-morning-2003/e012/c003/p003.md",
@@ -186,21 +250,45 @@
                     "label": "Stella Disagrees Again & Asks Luna to Hold Her Temper Through the Weekend",
                     "subtitle": "Worried about Leo's clothes and textbooks still sitting in Portsmouth and reluctant to trigger a living-room scene before breakfast, Stella hushes Luna a second time—leaving Luna's twice-bottled fury coiled to burst as Saturday wears on.",
                     "source_type": "inline_continuation",
-                    "entry_part": "e012/c003/p003.md"
+                    "entry_part": "e012/c003/p004.md"
                 }
             ]
         },
         {
             "id": "sibling-weekend-2003",
-            "trigger_part": "e012/c003/p004.md",
-            "kicker": "Story Crossroads • Saturday, October 11, 2003, 5:10 PM — Columbus Day Sibling Weekend, Virginia Beach",
-            "title": "Clarissa Grabs Leo's Forearms: Scream 'GET OUT!' & Invoke Guardianship, or Freeze Until Tuesday?",
-            "prompt": "After twice having her warnings overruled while Clarissa vetoed their waterfront walk, stalked Leo's call with Olivia, mocked their MagnaBytes, shrieked at their dot-matrix printer, demanded Stella's legal guardianship, and insulted Luna's Kaleidoscope Sun flute melody, Clarissa clamps both hands around Leo's forearms to yank him onto her lap. Does Luna's twice-bottled rage detonate across the living room while Stella drops the plenary guardianship hammer on the spot, or do both sisters freeze in dread of closed-door retaliation?",
+            "trigger_part": "e012/c003/p005.md",
+            "kicker": "Story Crossroads • Saturday, October 11, 2003, 5:10 PM — Charlestowne Lakes South, Virginia Beach",
+            "title": "Clarissa Grabs Leo's Forearms: Let Luna's Twice-Bottled Rage Explode ('GET OUT!'), or Freeze Until Tuesday?",
+            "prompt": "After twice having her warnings overruled while Clarissa vetoed their waterfront walk, stalked Leo's call with Olivia, mocked their MagnaBytes, shrieked at their dot-matrix printer, demanded Stella's legal guardianship, and insulted Luna's Kaleidoscope Sun flute melody, Clarissa clamps both hands around Leo's forearms to yank him onto her lap. Does Luna's twice-bottled hatred detonate across the living room right now, or do both sisters freeze in dread of closed-door retaliation?",
+            "options": [
+                {
+                    "id": "luna-erupts-get-out-2003",
+                    "label": "Luna's Twice-Bottled Rage Explodes: Scream 'GET OUT!' & Block Clarissa",
+                    "subtitle": "Crashing her desk chair onto the carpet, Luna charges between Clarissa and Leo's footrests and unleashes forty-eight hours of white-hot hatred straight into Clarissa's face—forcing Clarissa to whirl furiously toward Stella in the kitchen doorway.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/luna-erupts-get-out-2003",
+                    "entry_part": "paths/luna-erupts-get-out-2003/e012/c003/p001.md"
+                },
+                {
+                    "id": "endure-sibling-weekend-2003",
+                    "label": "Freeze in Dread of Retaliation & Whisper the Emergency TTY Lifeline Before Tuesday",
+                    "subtitle": "Terrified of what Clarissa might do behind a locked apartment door if challenged unprepared, Stella and Luna hold their tongue through Columbus Day and secretly teach Leo how to dial an operator-assisted TTY collect call.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e012/c003/p006.md"
+                }
+            ]
+        },
+        {
+            "id": "stella-reaction-to-get-out-2003",
+            "trigger_part": "paths/luna-erupts-get-out-2003/e012/c003/p001.md",
+            "kicker": "Story Crossroads • Saturday, October 11, 2003, 5:12 PM — The Kitchen Doorway, Daniel Maloney Drive",
+            "title": "Clarissa Demands Stella Rein Luna In: Back Luna 100% With Plenary Guardianship, or Scold Luna to Keep the Peace?",
+            "prompt": "With Clarissa's hands jerked off Leo's sleeves in shock and Luna standing like a blazing shield in front of her twin brother's wheelchair, Clarissa points a trembling finger and demands to know whether Stella is going to let her 'little sister scream in my face like a lunatic.' Standing in the kitchen doorway, does Stella step shoulder-to-shoulder beside Luna and invoke plenary guardianship right now, or panic at the explosion and send Luna to her room?",
             "options": [
                 {
                     "id": "luna-screams-get-out-2003",
-                    "label": "Scream 'GET OUT!' & Throw Clarissa Off the Porch Permanently",
-                    "subtitle": "Luna plants herself between Clarissa and Leo's wheelchair, Stella sets Clarissa's overnight bag on the front stoop under plenary Virginia Circuit Court authority, Grandpa Arthur and Portsmouth Police clear Leo's belongings Tuesday morning, and the siblings reclaim their weekend.",
+                    "label": "Stella Agrees With Luna 100% & Drops Clarissa at Kemps River Drive (5:25 PM)",
+                    "subtitle": "Stella backs every word Luna shouted, revokes Portsmouth residency under plenary Circuit Court authority, and drops Clarissa at Indian River Road and Kemps River Drive at 5:25 PM—leaving her to catch the final 6:15 PM Route 12 and get stranded in Downtown Portsmouth at 7:30 PM after the last 7:00 PM Route 47 has already departed.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/luna-screams-get-out-2003",
                     "entry_part": "paths/luna-screams-get-out-2003/e012/c003/p003.md",
@@ -220,11 +308,74 @@
                     ]
                 },
                 {
-                    "id": "endure-sibling-weekend-2003",
-                    "label": "Freeze in Dread of Retaliation & Whisper the Emergency TTY Lifeline Before Tuesday",
-                    "subtitle": "Terrified of what Clarissa might do behind a locked apartment door if challenged unprepared, Stella and Luna hold their tongue through Columbus Day and secretly teach Leo how to dial an operator-assisted TTY collect call.",
-                    "source_type": "inline_continuation",
-                    "entry_part": "e012/c003/p005.md"
+                    "id": "stella-scolds-luna-get-out-2003",
+                    "label": "Stella Panics & Disagrees — Ordering Betrayed Luna to Her Bedroom",
+                    "subtitle": "Afraid a sudden screaming match will shut Leo down while his textbooks and clothes remain in Portsmouth, Stella scolds Luna for screaming at a guest and orders her to her room while Clarissa smirks in gloating triumph.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/stella-scolds-luna-get-out-2003",
+                    "entry_part": "paths/stella-scolds-luna-get-out-2003/e012/c003/p001.md"
+                }
+            ]
+        },
+        {
+            "id": "after-stella-disagrees-2003",
+            "trigger_part": "paths/stella-scolds-luna-get-out-2003/e012/c003/p001.md",
+            "kicker": "Story Crossroads • Saturday, October 11, 2003, 5:18 PM — Behind Luna's Locked Bedroom Door",
+            "title": "Three Ways Forward After Stella Scolds Luna: Call Grandpa Arthur, Let Clarissa Overplay Her Hand, or Lock Out Everyone?",
+            "prompt": "Standing furiously inside her locked bedroom while Clarissa gloats in the living room, Luna stares at her nightstand extension phone beside a framed photo of Grandpa Arthur and Grandma Eleanor—who hold plenary Guardianship and Conservatorship over both twins jointly and severally with Stella. Does Luna dial her grandparents directly, lock her door until emboldened Clarissa pushes too far tonight, or freeze Stella out in bitter silence through Tuesday?",
+            "options": [
+                {
+                    "id": "luna-calls-arthur-and-eleanor-2003",
+                    "label": "Call Joint-and-Several Co-Guardians Grandpa Arthur & Grandma Eleanor (6:25 PM Drop-Off)",
+                    "subtitle": "Arthur and Eleanor arrive on Daniel Maloney Drive at 5:55 PM, gently overrule Stella under their joint-and-several plenary authority, and drop Clarissa at Indian River Road and Kemps River Drive at 6:25 PM—ten minutes after the final 6:15 PM Route 12, stranding her in Virginia Beach after dark while humbled Stella apologizes to Luna.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/luna-calls-arthur-and-eleanor-2003",
+                    "entry_part": "paths/luna-calls-arthur-and-eleanor-2003/e012/c003/p001.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "clarissa-overplays-sunday-kemps-river-2003",
+                    "label": "Clarissa Overplays Her Hand Behind the Latch — Sunday No-Bus Kemps River Drop-Off",
+                    "subtitle": "Convinced Stella is weak, Clarissa crosses the line behind Leo's locked door at 10:15 PM until Leo blasts his nightstand communicator alarm—snapping Stella awake to apologize to Luna and dump Clarissa at Kemps River Drive at 10:30 AM Sunday without knowing Route 12 never runs on Sundays.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/clarissa-overplays-sunday-kemps-river-2003",
+                    "entry_part": "paths/clarissa-overplays-sunday-kemps-river-2003/e012/c003/p001.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "bitter-rift-into-tuesday-2003",
+                    "label": "Lock the Door in Cold Heartbreak Through Tuesday's Departure Back to Portsmouth",
+                    "subtitle": "Betrayed after three ignored warnings, Luna refuses to sit at Stella's table while Clarissa gloats all weekend—memorizing the emergency TTY protocol solely for Leo's sake before Tuesday's silent Kemps River drop-off leads into November's cross-country crisis.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/bitter-rift-into-tuesday-2003",
+                    "entry_part": "paths/bitter-rift-into-tuesday-2003/e012/c003/p001.md",
+                    "rejoin_part": "e012/c004/p001.md"
                 }
             ]
         },

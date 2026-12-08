@@ -14030,7 +14030,7 @@ He returned a few minutes later and, with a quiet, practiced efficiency, transfo
 
 After the attendant left, Stella managed to coax a still-sobbing Luna into the lower bunk. She then sat with Leo, holding a simple turkey sandwich for him. He was too lost in his grief to eat, but after several long, patient minutes, he finally took a small, mechanical bite. It wasn't a sign of recovery, but it was a start. It was a tiny victory in the middle of a long and brutal war.
 
-### Part 3: The Long Night Begins & The Feast of Homecoming
+### Part 3: The Long Night Begins & A Sanity of a Sponge Bath
 
 **Date:** 2003-08-21 at 21:00 America/Los_Angeles
 
@@ -14160,69 +14160,9 @@ Once they were all clean, the process was reversed. Stella helped Leo get dresse
 
 Stella took one last look around the small, private sanctuary they had created. She walked to the door and, with a final, decisive click, slid the panel back, covering the red "PRIVACY" indicator and revealing the green "SERVICE" sign to the world outside. They were ready to face the day, a broken but resilient fortress, held together by the quiet, unbreakable bonds of their shared care.
 
-***
-
-#### September 18, 2004 • 10:00 AM — Reckoning and Reunion
-
-Stella ended the call with a decisive click, plunging the room into a heavy silence. She stood there, receiver in hand, trembling slightly. The full weight of the confrontation, the raw relief of having Leo home, and a sudden, piercing wave of self-reproach crashed over her. *I could have stopped this sooner,* she thought, the realization a physical blow. *That Sibling Weekend... I knew she was manipulating him, but I backed down. I have the legal authority, and I didn't use it forcefully enough.*
-
-The strength she had projected on the phone dissolved. Her breath hitched, and tears of anger, relief, and guilt began to stream down her face. She sank onto a kitchen chair, burying her face in her hands as choked sobs escaped her.
-
-Luna and Olivia rushed to her side, wrapping their arms around her shaking shoulders. "Stella? It's okay, you got him home," Luna whispered.
-
-Leo wheeled closer, his face etched with concern, and rested a hand on Stella's arm. Arthur and Eleanor, who had listened to the entire call with hardening expressions, approached not with questions, but with action.
-
-"Stella, honey, look at me," Eleanor said gently, kneeling beside her chair while Arthur stood protectively nearby, his face grim.
-
-Stella looked up, her face streaked with tears. "I'm so sorry, Leo," she choked out. "I should have seen how bad it was getting... I let her hurt you."
-
-Before she could continue, Arthur cut in, his voice a low, resolute rumble that left no room for argument. "No," he said firmly, placing a hand on Stella’s shoulder. "There is no blame here. There is only action. Eleanor and I are his co-guardians and co-conservators. We have the authority to act, and we are acting now."
-
-He looked from Stella’s tear-streaked face to the rest of the family, taking command. "First thing tomorrow morning, Eleanor and I are going to the bank to retrieve the guardianship papers. Then we are going directly to Sarah Jenkins’s office. Stella, you will call her first thing and tell her to expect us. We are filing charges. For the financial costs, for the destruction of property, and for kidnapping. This is not up for debate."
-
-His decisive, immediate plan cut through Stella's grief and self-reproach, replacing it with a shared, steely resolve. She wiped her eyes, her gaze clearing. Leo, hearing his grandfather’s powerful declaration, looked from Stella to Arthur, a wave of profound relief washing over him. He wasn't just protected by his sister; he was protected by his entire family, legally and unequivocally. He typed on Luna's device: *NOT YOUR FAULT STELLA. GRANDPA RIGHT. WE ACT NOW. THANK YOU.*
-
-"You did what you had to do when it counted most, sweetheart," he said, his voice gruff but kind. He then turned his warm, proud gaze to Olivia. "The two of you... you brought him home. Stella, you made the plan, and Olivia, you executed it perfectly. That took incredible strength from you both." He looked back at the entire family. "We are all incredibly proud. Now, we finish the job. Together."
-
-Their unwavering, proactive support enveloped Stella. Her resolve, now forged in the fire of this moment, was absolute. She looked at her grandparents, then at Olivia.
-
-"There's one more thing," she said, her voice steady. "This has made it clear... Grandpa, Grandma, I need to add Olivia to the legal paperwork. As a co-guardian and co-conservator for both Luna and Leo."
-
-Olivia, her own emotions raw, met Stella's gaze. "Of course, Stel," she said without hesitation. "It would be an honor."
-
-"A very wise decision," Eleanor affirmed, her voice full of authority. "We will discuss the petition with Sarah tomorrow as well. We will get the process started immediately."
-
-The confrontation had been jarring, but the family's response was a swift, unified legal counter-offensive. The fortress of protection around Luna and Leo was now being permanently and legally reinforced. The kitchen still smelled wonderfully of Thanksgiving, a promise of warmth and safety that now felt absolute.
-
-***
-
-#### September 18, 2004 • 10:00 AM — The Feast of Homecoming
-
-Arthur’s toast and Leo’s heartfelt typed message hung in the warm air, weaving threads of gratitude and relief around the laden dining room table. Now, finally, it was time to simply be together, to savor the normalcy of a shared holiday meal.
-
-The table itself was a testament to Eleanor’s and Arthur’s loving efforts. The turkey, roasted to a perfect golden brown, took center stage, surrounded by bowls overflowing with mashed potatoes, gravy, fragrant sage stuffing, and green bean casserole. Eleanor had carefully slid the jellied cranberry sauce out onto a small dish, where it stood proudly displaying the clear ridges from the can.
-
-Plates were filled generously. For the first time in years, the siblings weren’t navigating a tense holiday overshadowed by their parents' neglect. Here, there was only warmth. Leo ate with an appetite Stella hadn't seen in a long time, his eyes lighting up with particular delight as Stella spooned a generous, perfectly shaped slice of the jellied cranberry sauce onto his plate. Luna, catching his expression, chuckled. "Still your favorite part, huh Leo?" He gave an enthusiastic nod before diving into it first.
-
-Arthur, playing the cheerful patriarch, kept the conversation flowing, while Olivia, sitting between Leo and Luna, kept a quiet, watchful eye on her best friend, her presence a comforting constant. She made sure his water glass was full and passed him the rolls, her focus entirely on his well-being.
-
-Stella leaned back in her chair, savoring not just the delicious food but the atmosphere itself. She watched her siblings interacting comfortably, saw the genuine affection exchanged across the table, and glanced at Olivia, whose easy, natural presence felt as if she had always been there. This simple, loving normalcy was the very thing she had fought so hard to give them.
-
-As they gathered around the table, a moment of profound, grateful quiet settled over them.
-
-Arthur cleared his throat, raising his water glass. "To Stella," he said, his voice thick with pride, "and to Olivia. For bringing our family home." Eleanor echoed the sentiment, her eyes shining.
-
-As everyone murmured their agreement, Olivia leaned closer to Leo. "I meant what Stella and I talked about, Leo," she said softly, so only he and Luna could hear. "I take being a co-guardian very seriously. I'll always be here to help protect you and Luna. Always."
-
-Leo looked at her, his expression one of profound gratitude and relief. He reached for Luna's AAC device. The synthesized voice was quiet but clear: THANK YOU LIV. MEANS A LOT. GLAD YOU ARE HERE.
-
-Luna, who had heard Olivia’s promise, put her arm around her friend's shoulder. "We're both glad," she said, her voice full of a deep, sisterly affection. "It's good to have you on the team. Officially."
-
-Here, surrounded by unconditional love, having faced down the fear and been brought home, there was no need for a painted smile. The relief wasn't just about escaping danger; it was the profound freedom of finally being able to let the mask fall, to simply be, safe and accepted, with the people who truly saw him. He didn't have to pretend anymore. He was home.
-
 ## Homecoming Shadows
 
-### The Shadow on the Platform
+### The Shadow on the Platform & Luna Moves Into Leo's Room
 
 **Date:** 2003-08-22 at 18:00 America/New_York
 
@@ -14244,6 +14184,26 @@ They knew. They didn't need to be told the details of what had happened at King 
 
 There were no questions, no demands for happy stories. The grandparents simply and quietly took charge. Arthur took the handles of Leo's wheelchair, while Eleanor wrapped a supportive arm around Luna. They gathered the luggage and led their broken, silent grandchildren to the car. The great North American excursion was over. The long, difficult process of healing was just beginning.
 
+***
+
+#### August 22, 2003 • 10:15 PM — Two Pillows Across the Hall
+
+By ten o'clock that Friday night back inside Stella's quiet house in Charlestowne Lakes South, the suitcases sat unopened by the foyer closet and Arthur and Eleanor had whispered tender goodnights at the front door.
+
+Lying flat beneath his sheet in his dim bedroom after Stella helped him transfer out of his wheelchair, eighteen-year-old Leo stared up at the dark ceiling plaster with tears slipping silently into the hair above his ears. For two straight months across North America, four voices had filled every waking hour; tonight, three thousand miles of empty continent yawned between Virginia Beach and Puget Sound, and the quiet inside his bedroom felt suffocatingly vast.
+
+Across the narrow hallway, floorboards creaked once.
+
+Leo's bedroom door pushed inward into the soft amber slice of the hall nightlight—and there stood Luna in her oversized *Fractured Prisms* sleep shirt, both arms piled chin-high with both of her bed pillows, her folded patchwork quilt, her silver flute case, and an entire stack of folded pajamas from her dresser.
+
+She didn't ask permission. Walking straight across the rug to the empty left half of Leo's full-sized mattress, Luna dropped her pillows squarely beside his, spread her quilt double-thick over top of his sheet, kicked off her slippers, and climbed right under the covers beside her twin brother.
+
+Sliding across the mattress without a single word of fuss, Luna curled warmly onto her side against Leo's left ribs, tucked her head right into the hollow of his shoulder, and draped her arm securely across his chest—the exact steady, lifelong twin anchor that had carried them through childhood storms and held him together across Montana thirty-six hours earlier.
+
+"I'm moving in here with you, Leo," Luna whispered fiercely into the quiet dark, tightening her hug as Leo's trembling right arm came gratefully up around her shoulders and held on like a drowning swimmer reaching dry timber. "You don't have to sleep in an empty room missing Liv by yourself. Not tonight, and not any night while she's gone. I've got you."
+
+Passing down the hallway two minutes later with a glass of water, Stella paused outside the half-open doorway, took one look at the two pairs of sandy curls resting temple to temple in the dim glow—Luna's unoccupied sage-green bedroom stripped of its pillows across the hall—and felt a rush of pure, aching sisterly awe warm the back of her throat. Turning off the hallway lamp without making a sound, Stella left the greatest act of sisterly love she had ever witnessed undisturbed.
+
 # The Clarissa Nightmare
 
 ## A Grieving Start
@@ -14256,7 +14216,7 @@ There were no questions, no demands for happy stories. The grandparents simply a
 
 #### August 25, 2003 • 8:00 AM — A Grieving Start
 
-The morning of Monday, August 25th, 2003, was bright and full of the nervous, excited energy of the first day of college. For Leo Porter, however, the world was a muted shade of gray. The two weeks since the heartbreaking farewell to Olivia at Seattle's King Street Station had been a blur of quiet, aching grief.
+The morning of Monday, August 25th, 2003, was bright and full of the nervous, excited energy of the first day of college. For Leo Porter, however, the world was a muted shade of gray. The quiet days since the heartbreaking farewell to Olivia at Seattle's King Street Station had been a blur of aching grief—made bearable at night strictly because Luna had moved her pillows and quilt permanently into Leo's bedroom, sleeping cuddled up beside her twin every single night so he never had to face the dark alone.
 
 Stella pulled her blue Holt Sentinel to the curb in front of the Martin Building on the bustling downtown campus of the Community College of Hampton Roads (CCHR). She turned in her seat, her expression a mixture of pride and deep, maternal concern. "Okay, guys," she said softly. "First day. You're going to be great."
 
@@ -14328,7 +14288,7 @@ Students began to gather their bags, the rustling of backpacks and the scraping 
 
 ***
 
-#### November 1, 2003 • 10:00 AM — The Separation
+#### August 25, 2003 • 10:30 AM — The Separation
 
 As students began to file out of the American Literature class, the reality of the next part of the day hit Leo with a jolt of raw panic. He looked at his schedule, then at Luna's. Her next class was just down the hall. His was a 90-minute College Algebra I class, across the street in the Andrews Building.
 
@@ -14376,7 +14336,7 @@ For the first time since he had said goodbye to his best friend, a fragile glimm
 
 ***
 
-#### November 1, 2003 • 10:00 AM — An Unexpected Addition
+#### August 25, 2003 • 12:00 PM — An Unexpected Addition
 
 The 90-minute algebra class felt like an eternity, but it finally ended. Leo packed his bag, the earlier glimmer of hope from Clarissa's offer a small, fragile shield against his exhaustion. As he wheeled himself out of the classroom and into the bustling hallway of the Andrews Building, he saw a familiar, welcome sight.
 
@@ -14410,7 +14370,7 @@ As the three of them—Luna pushing Leo's chair, Clarissa walking beside them, c
 
 ***
 
-#### November 1, 2003 • 10:00 AM — The First Red Flag
+#### August 25, 2003 • 12:20 PM — The First Red Flag
 
 The third-floor food court of the mall was a noisy, bustling hub of lunchtime activity. Stella was waiting for them at a table near the windows, and her face lit up the moment she saw them approaching. The twins immediately broke away from Clarissa and enveloped their sister in fierce, loving hugs, a much-needed moment of connection after their first, separate classes.
 
@@ -14446,7 +14406,7 @@ The moment was small, almost unnoticeable. But Stella, whose "guardian bear" sen
 
 ***
 
-#### November 1, 2003 • 10:00 AM — A Cautious Assessment
+#### August 25, 2003 • 1:10 PM — A Cautious Assessment
 
 As the remnants of their lunch were cleared away, Stella glanced at her watch. "Alright, team, the salt mines are calling. I've got to get back to the office," she said, a note of reluctance in her voice.
 
@@ -14658,7 +14618,7 @@ There was a stunned, perfect silence in the living room in Virginia. Leo stared 
 
 <aac>I love you too.</aac>
 
-They hung up, and the silence that filled the room felt vast and empty, but also full of a new, powerful warmth. The call had been a lifeline, and it was a turning point. Across the country, Olivia was left with a profound and unsettling question about the choice she had made. And in Stella's quiet living room, staring down at the scrap of notebook paper bearing Clarissa Pritchard's Portsmouth phone number beside his Quantum Communicator while Luna's warning—*Compared to Olivia, this feels off*—echoed clearly in his head, Leo faced a clean choice before Tuesday morning's algebra bell.
+They hung up, and the silence that filled the room felt vast and empty, but also full of a new, powerful warmth. The call had been a lifeline, and it was a turning point. Across the country, Olivia was left with a profound and unsettling question about the choice she had made. And in Stella's quiet living room, staring down at the scrap of notebook paper bearing Clarissa Pritchard's Portsmouth phone number beside his Quantum Communicator while Luna's warning—*Compared to Olivia, this feels off*—echoed clearly in his head and both of their pillows waited side by side on Leo's mattress down the hall, Leo faced a clean choice before Tuesday morning's algebra bell.
 
 ***
 
@@ -14717,6 +14677,8 @@ Leo, Luna, and Stella rolled two miles along the sunlit Elizabeth River waterfro
 
 Three thousand miles away in Washington state, hearing the easy, protected laughter of the three siblings—and feeling every single evening how deeply her own heart belonged back in that Virginia Beach living room—Olivia quietly opened her desk drawer in Lynnwood and began pricing a one-way eastbound plane ticket home for Thanksgiving.
 
+And every night when the speakerphone clicked off at ten o'clock, Luna walked right down the hallway into Leo's bedroom where her pillows had stayed since August twenty-second—curling up cuddled against her twin brother's side until his breathing slowed into deep, untroubled sleep so not one night of autumn ever felt lonely.
+
 ### Part 3: The Unspoiled Thanksgiving Surprise at the Front Door
 
 **Date:** 2003-11-26 at 18:15 America/New_York
@@ -14730,6 +14692,8 @@ When the front doorbell chimed at a quarter past six and Stella swung the oak do
 Ducking slightly beneath the top of the doorframe with two rain-speckled suitcases at her sneakers stood six-foot-four Olivia Walker—home from Washington state not just for a four-day holiday, but for good, having wrapped up her semester obligations in Puget Sound early with her parents' full blessing to transfer straight into CCHR Virginia Beach for Spring 2004.
 
 Leo let out his unmistakable high, joyful vocalization, rolling straight across the hardwood foyer into Olivia's kneeling, laughing embrace while his Quantum Communicator gleamed whole and unbroken on its mount and Stella and Luna cheered from the kitchen doorway. That Friday after Thanksgiving, all four of them gathered around Stella's desktop computer to lock in identical Spring 2004 schedules at the CCHR Virginia Beach campus—English 111 in Kempsville, History in Pungo, and Intro to Web Design—ready to step into December whole, safe, and permanently reunited.
+
+That night, smiling ear to ear with proud, quiet fulfillment after three unbroken months of keeping her twin brother warm through every dark night of Olivia's absence, Luna cheerfully carried her two pillows and patchwork quilt three paces back across the hall into her own sage-green bedroom—handing the nightly watch smoothly back to Olivia now that all four pillars of the Fortress stood home under one roof.
 
 ***
 
@@ -14763,7 +14727,7 @@ The daily phone calls with Olivia were his lifeline, but they were also a painfu
 
 #### 10:00 AM — The Unveiling
 
-By the fourth week of their "friendship," Leo was spending most of his free time at Clarissa's apartment. It was during one of these weekends in late September that Clarissa decided to escalate, to forge a new kind of intimacy she believed would secure her control.
+By the fourth week of their "friendship," Clarissa had pulled Leo into staying overnight across the river at her mother's Portsmouth apartment—abruptly severing the nightly sanctuary back on Daniel Maloney Drive where Luna had moved into Leo's bedroom after Seattle to sleep cuddled up beside her twin every night, leaving Luna's pillows sitting untouched beside an empty mattress in Virginia Beach while her resentment toward Clarissa hardened into cold fire. It was during one of these weekends in late September that Clarissa decided to escalate, to forge a new kind of intimacy she believed would secure her control.
 
 The evening had a strange, tense energy. When Leo arrived, Clarissa was all smiles, the apartment dimly lit and smelling of scented candles. What he didn't know was that she had just finished a glass of wine, hiding the bottle and glass before he got there. She was well aware of his aversion to alcohol and was careful to erase any evidence of it. She was trying to create a "romantic" atmosphere, but her efforts felt cloying and performative to Leo.
 
@@ -14919,7 +14883,7 @@ The color drained from Clarissa's face, but it was quickly replaced by a flush o
 
 Darlene looked at her daughter, at the complete, unshakeable delusion in her eyes, and knew she was fighting a losing battle. She had laid out the stark, terrifying truth, and Clarissa had simply refused to believe it, twisting it into another grievance against her perceived rival. The warning had been given, but it had not been heard.
 
-### Part 2: A Sleepless Resolve & A Fragile Normalcy
+### Part 2: A Sleepless Resolve, A Fragile Normalcy, & The Forgotten Badge
 
 **Date:** 2003-09-25 at 10:00 America/New_York
 
@@ -14954,6 +14918,38 @@ When he arrived at the CCHR campus, he was just happy to be back in a familiar e
 "Ready for another riveting lecture on transcendentalism?" she asked, her voice full of a forced, cheerful energy that mirrored his own fragile peace.
 
 He gave a genuine, relieved smile. They headed into the building for their shared American Literature class, with Luna grateful for every moment she had with Leo, safely away from Clarissa's suffocating presence. For a blissful fifty minutes, they were just twins again, a small, two-person fortress in a quiet classroom, and the tension of their other reality felt, for a moment, a world away.
+
+***
+
+#### 8:15 PM — The Forgotten Badge
+
+Three evenings later, rain drummed steadily against the Portsmouth apartment windows as Darlene grabbed her umbrella for an overnight billing shift at the clinic and pulled the front deadbolt shut behind her.
+
+Inside the small bedroom, twenty-year-old Leo sat propped against the headboard in his buttoned flannel shirt with his algebra binder open across his knees. The second Darlene's sedan faded down the wet parking lot below, Clarissa didn't pick up her pencil. Instead, she walked across the carpet, clicked the brass privacy lock on her bedroom door, and switched off the overhead fixture so only the amber desk lamp remained.
+
+Leo stiffened instantly, his fingers freezing above his binder rings.
+
+"My mom thinks a piece of paper in Virginia Beach means your sister owns every inch of your life," Clarissa murmured, sitting down way too close on the edge of the mattress and sliding the heavy algebra binder clean off Leo's lap onto the floor. Her eyes had that cold, brittle intensity that always preceded a storm. "We're both twenty years old, Leo. Nobody is here tonight, and nobody gets to tell a real boyfriend and girlfriend what we're allowed to do."
+
+Reaching across the quilt before Leo could pull his shoulders back against the headboard, Clarissa hooked her fingers onto the top plastic button of his flannel shirt and tugged it through the buttonhole, her other hand moving toward the second button at his sternum.
+
+Every terrifying syllable Leo had overheard through the thin drywall three nights earlier—*incapacitated... cannot legally consent... felony... prison*—detonated inside his chest at once. He squeezed his eyes shut, turning his chin sharply away toward the wall with a choked, panicked shake of his head while his spine went rigid as iron against the pillows, his right hand groping blindly across the bedspread for his Quantum Communicator—which Clarissa had deliberately set out of reach atop the dresser.
+
+"Stop acting scared of me," Clarissa hissed softly, her thumb brushing the third button before pausing—her own pulse suddenly hammering as Leo's trembling terror collided head-on with her mother's whispered word *prison*.
+
+Right at that razor-thin instant, heavy brass keys rattled loudly inside the front apartment deadbolt twenty feet away.
+
+The front door swung open against the rubber doorstop, and Darlene's wet umbrella thumped onto the foyer linoleum as crisp footsteps clicked straight toward the kitchen counter.
+
+"Clarissa Ann?" Darlene called out sharply down the short hallway, snatching her laminated clinic ID badge off the microwave stand where she had left it. "Why is your bedroom door locked while Leo is in here?"
+
+Clarissa jerked both hands off Leo's flannel collar as if the fabric had turned to white-hot iron. Scrambling off the edge of the mattress in pure, cold-sweat panic—her mother's felony warning flashing like police strobes behind her glasses—Clarissa snatched the algebra binder off the carpet, twisted the bedroom lock open, and yanked the door ajar with a breathless, brittle smile.
+
+"It wasn't locked, Mom, the latch just stuck! We're reviewing quadratic equations!"
+
+Darlene stood in the hallway for three long, suspicious seconds—looking past her daughter's flushed cheeks to Leo sitting rigid against the headboard clutching the top of his unfastened collar together with both trembling hands—before narrowing her eyes in a silent, unmistakable warning at Clarissa. "Keep this door wide open until you walk him to the guest futon at nine-thirty. I mean it, Clarissa."
+
+When the front deadbolt clicked a second time, Clarissa didn't dare come back near the bed. Scowling furiously at her own trembling fingers, she tossed Leo's algebra binder onto his lap from three feet away and stalked out to the living-room television—leaving Leo shaking against the pillows, acutely aware of just how narrow a margin had saved him tonight.
 
 ## The Hijacked Plan
 
@@ -15098,7 +15094,7 @@ Best of all, late Sunday night with autumn rain pattering softly against the fro
 
 The arrival board above the Norfolk International Airport concourse clicked from *LANDED* to *AT GATE*, and Leo felt his fingers tighten eagerly around the push-rims of his wheelchair right beside the red velvet rope.
 
-Six peaceful autumn weeks had passed since Luna's furious guardianship wake-up call had led Stella and Grandpa Arthur to bar Clarissa Pritchard at the CCHR curb and clear Portsmouth out for good. Working side by side at the dual MagnaByte Opus corner every evening in Virginia Beach—with zero hovering criticism, zero locked bedroom doors, and regular tutoring hours in the CCHR Academic Support Lab—Leo's midterm grades had climbed straight back to solid A's and B's. Yet every evening when the cordless phone rang at seven o'clock from Lynnwood, Washington, all four of them had felt the three-thousand-mile gap tugging across the continent. By the first week of November, Olivia had quietly withdrawn from her spring NPU housing contract, shipped two taped book cartons ahead to her parents' house in Virginia Beach, and booked a one-way ticket home for Thanksgiving Eve.
+Six peaceful autumn weeks had passed since Luna's furious guardianship wake-up call had led Stella and Grandpa Arthur to bar Clarissa Pritchard at the CCHR curb and clear Portsmouth out for good. With Luna moving her pillows and patchwork quilt right back into Leo's bedroom the very night Clarissa was banished—sleeping cuddled up beside her twin every night to keep him safe and anchored until Olivia came home—and working side by side at the dual MagnaByte Opus corner every evening in Virginia Beach—with zero hovering criticism, zero locked bedroom doors, and regular tutoring hours in the CCHR Academic Support Lab—Leo's midterm grades had climbed straight back to solid A's and B's. Yet every evening when the cordless phone rang at seven o'clock from Lynnwood, Washington, all four of them had felt the three-thousand-mile gap tugging across the continent. By the first week of November, Olivia had quietly withdrawn from her spring NPU housing contract, shipped two taped book cartons ahead to her parents' house in Virginia Beach, and booked a one-way ticket home for Thanksgiving Eve.
 
 Passengers began streaming out of the carpeted jetway tunnel in winter coats and rolling carry-ons—and then a wavy dirty-blonde ponytail appeared a full head above every businessman in the aisle.
 
@@ -15134,7 +15130,7 @@ After the dishes were stacked and the autumn rain began tapping softly against t
 
 ## The Hijacked Plan
 
-### Part 2: The Stolen Front Seat, Friday Night Siege, & Saturday Kitchen Fury
+### Part 2: The Stolen Front Seat, Friday Dinner, & The Pull-Out Sofa Line
 
 **Date:** 2003-10-10 at 15:30 America/New_York
 
@@ -15144,7 +15140,7 @@ After the dishes were stacked and the autumn rain began tapping softly against t
 
 Forty-four hours later, idling outside the Andrews Building on CCHR's Norfolk campus that Friday afternoon, Luna sat rigid as iron in the back seat of the blue Holt Sentinel with her headphones clamped over her ears, angry rock guitars thrumming faintly through the foam pads while her stomach churned with pure, undiluted loathing.
 
-Through the windshield, Leo wheeled out the automatic glass doors with his backpack slung across his push-handles—his face lighting up for one heartbreaking second at the sight of Stella's car before twenty-year-old Clarissa marched straight out behind him clutching an oversized canvas overnight bag like a conquering warden.
+Through the windshield, Leo wheeled out the automatic glass doors with his backpack slung across his push-handles—his face lighting up for one heartbreaking second at the sight of Stella's car before Clarissa marched straight out behind him clutching an oversized canvas overnight bag like a conquering warden.
 
 Stella stepped out to the curb, forcing a tight smile. "Hey, Leo! Ready for the weekend?"
 
@@ -15168,42 +15164,249 @@ Clarissa's jaw clenched with a flash of venomous rage; her mouth actually opened
 
 ***
 
-#### Friday Evening — An Occupying Force
+#### Friday Evening, 9:45 PM — Four Pillows & One Pull-Out Sofa
 
-Bringing Clarissa across Stella's threshold felt like letting toxic smoke into a clean room. Within five minutes, Clarissa looked down her nose at the living room ("It's... small. Are you sure there's room for all of us?"), shadowed Leo straight over to the dual MagnaByte Opus corner when he wheeled eagerly toward his beloved clicky keyboard ("Leo, maybe you should rest instead of playing on that old thing?"), complained loudly at dinner about the pizza toppings, commandeered the sofa and the television remote, called Leo away from his computers to sit helplessly beside her wheelchair-locked by the couch while Luna powered up her MagnaByte drive in pointed defiance, and finally shut—and *locked*—Leo's own bedroom door behind the two of them for the night.
+Bringing Clarissa across the threshold on Daniel Maloney Drive felt like letting acrid smoke into a clean room. Within five minutes, Clarissa looked down her nose at the living room ("It's... small. Are you sure there's room for all of us?"), shadowed Leo straight over to the dual MagnaByte Opus corner when he wheeled eagerly toward his beloved clicky keyboard ("Leo, maybe you should rest instead of playing on that old thing?"), complained loudly at dinner about the pizza toppings, commandeered the sofa and the television remote, and called Leo away from his computers to sit parked helplessly beside the couch while Luna powered up her MagnaByte drive in pointed defiance.
+
+At a quarter to ten, Clarissa clicked off the television with an air of complete domestic ownership, stood up stretching, hoisted her canvas overnight bag off the rug, and stepped behind Leo's push-handles to wheel him straight down the short hallway toward his bedroom—where Luna's two pillows and patchwork quilt still sat folded neatly beside Leo's from every night Luna had moved in to cuddle her twin brother to sleep before Portsmouth.
+
+"Come on, Leo, time for bed," Clarissa announced breezily over her shoulder.
+
+Down the hall by the linen closet, Stella froze with a freshly folded stack of white cotton sheets and a fleece blanket balanced in her arms—watching Clarissa march straight toward Leo's open bedroom doorway expecting to shut herself inside Leo's bed under his legal guardian's roof, balanced on a knife-edge between blocking the hallway arch right now to insist Clarissa sleep alone on the living-room pull-out sofa, or quietly asking Luna to take her own room for appearances' sake and retreating rather than sparking a ten-o'clock bedroom war.
 
 ***
 
+#### Story Crossroads — Four Pillows & One Pull-Out Sofa: Enforce the Living-Room Sofa Rule or Fold to Avoid a Scene? {#crossroads-friday-night-sofa-rule-2003}
+
+*At quarter to ten Friday night, Clarissa hoists her canvas overnight bag and starts wheeling Leo straight down the hallway toward his bedroom—where Luna's two pillows and patchwork quilt still sit folded beside Leo's from every night Luna moved in to cuddle her heartbroken twin to sleep after Seattle. Standing by the linen closet holding fresh sheets, does Stella block the hallway and insist Clarissa sleep on the living-room pull-out sofa, or fold and ask Luna to vacate Leo's room?*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Stella Blocks the Hallway — Clarissa Sleeps Alone on the Living-Room Pull-Out Sofa**](#crossroads-path-stella-enforces-sofa-rule-2003) — Stella hands Clarissa the folded sheets and refuses to let an uninvited guest take over Leo's bedroom under her roof—prompting Clarissa's nasty sneer when she spots Luna's pillows on Leo's bed.
+2. [**Ask Luna to Take Her Own Room & Fold as Clarissa Locks Leo's Bedroom Door**](#crossroads-path-clarissa-claims-leos-bedroom-2003) — Reluctant to trigger a ten-o'clock bedroom tug-of-war, Stella quietly asks furious Luna to take her pillows across the hall for appearances' sake while Clarissa shuts and locks Leo's bedroom door behind them.
+
+***
+
+# Story Path: Stella Blocks the Hallway — Clarissa Sleeps Alone on the Living-Room Pull-Out Sofa {#crossroads-path-stella-enforces-sofa-rule-2003}
+
+*Stella hands Clarissa the folded sheets and refuses to let an uninvited guest take over Leo's bedroom under her roof—prompting Clarissa's nasty sneer when she spots Luna's pillows on Leo's bed.*
+
+*[← Return to the Story Crossroads](#crossroads-friday-night-sofa-rule-2003)*
+
+# The Pull-Out Sofa Line
+
+## Linens for the Couch & 'For Appearances' Sake'
+
+### The Pull-Out Sofa Line & 'For Appearances' Sake'
+
+**Date:** 2003-10-10 at 21:48 America/New_York
+
+#### Friday, October 10, 2003, 9:48 PM — Not Past This Hallway
+
+Stella didn't step aside at the linen closet.
+
+Planting herself squarely in the center of the hallway arch with the folded white sheets and fleece blanket held crisp against her chest, Stella blocked Clarissa three paces short of Leo's bedroom threshold.
+
+"Hold right there, Clarissa," Stella said evenly. "You're a guest under my roof, and I am Leo's court-appointed legal guardian. These sheets are for the pull-out sofa in the living room. Leo sleeps in his bedroom, and you sleep out on the sofa."
+
+Clarissa stopped so abruptly her sneaker squeaked on the hardwood, her jaw dropping in offended disbelief before a hot, ugly flush crept up her collar. "Excuse me?! Stella, we are twenty years old—he's my *boyfriend*, and he stays at my apartment in Portsmouth all the time! You're seriously putting me on a pull-out couch?!"
+
+"In my house, yes, I am," Stella replied without yielding an inch, handing the stack of sheets straight into Clarissa's free arm. "That isn't up for negotiation."
+
+Seething, Clarissa craned her neck past Stella's shoulder through Leo's open bedroom door—and her eyes narrowed sharply behind her rectangular lenses as they landed on the four pillows, the double-layered patchwork quilt, and Luna's silver concert-flute case sitting beside the nightstand where Luna had moved in after Seattle to keep her heartbroken twin company every night.
+
+"Wait a second," Clarissa drawled, a slow, nasty, insinuating sneer curling the corner of her mouth as she looked from Leo's bed straight to Luna standing behind Leo's right wheel. "Why are *Luna's* quilt and pillows on Leo's bed? Don't tell me his eighteen-year-old sister sleeps in there with him while *I'm* stuck on the couch?"
+
+Heat flashed instantaneously up Stella's neck—every protective guardian nerve firing at the exact tone of outsider suspicion she dreaded most. Dropping her voice low as she turned half a shoulder toward Luna, Stella reached gently toward Luna's elbow with an anxious, pleading look.
+
+"Clarissa is sleeping on the sofa, end of discussion," Stella said firmly over her shoulder before murmuring quietly to Luna, "Lu—just while we have company visiting this weekend, why don't we grab your pillows and have you sleep across the hall in your own room tonight, strictly for appearances' sake?"
+
+Every muscle in Luna's body locked rigid with white-hot indignation—staring from Clarissa's smug, poisonous smirk to Stella's anxious eyes, balanced on a knife-edge between roaring an outright refusal to abandon her twin brother's bedside in her own house for the sake of an uninvited snake's dirty mind, or gritting her teeth across the three-foot hallway strictly to deny Clarissa gossip while keeping Clarissa exiled on the living-room couch.
+
+***
+
+#### Story Crossroads — 'Strictly for Appearances' Sake': Does Luna Outright Refuse to Leave Leo's Room, or Stand Sentry Across the Hall? {#crossroads-luna-appearances-request-2003}
+
+*With Clarissa firmly ordered onto the living-room pull-out sofa yet eyeing Luna's pillows on Leo's bed with a poisonous sneer, cautious Stella quietly asks Luna to sleep three feet across the hall in her own room tonight 'strictly for appearances' sake.' Does Luna outright refuse to be chased out of her twin brother's room in her own house, or stand guard across the hall for one night?*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Luna Outright Refuses — Sleep Cuddled Up With Leo While Clarissa Fumes on the Couch!**](#crossroads-path-luna-refuses-own-room-sleeps-with-leo-2003) — Refusing to act ashamed of comforting her twin brother inside their own home, Luna sleeps in Leo's room while Clarissa stews on the pull-out sofa—until Clarissa's ugly Saturday-morning APS threat triggers Stella's immediate eviction drop-off at Kemps River Drive.
+2. [**Keep Clarissa Exiled on the Sofa & Stand Sentry Across the Hall Until Morning**](#crossroads-path-luna-sleeps-across-hall-clarissa-on-sofa-2003) — Trading one pillow across three feet of hallway strictly to keep Clarissa locked out on the living-room couch away from Leo, Luna watches the open hallway stripe all night until Saturday's 8:15 AM kitchen confrontation.
+
+***
+
+# Story Path: Luna Outright Refuses — Sleep Cuddled Up With Leo While Clarissa Fumes on the Couch! {#crossroads-path-luna-refuses-own-room-sleeps-with-leo-2003}
+
+*Refusing to act ashamed of comforting her twin brother inside their own home, Luna sleeps in Leo's room while Clarissa stews on the pull-out sofa—until Clarissa's ugly Saturday-morning APS threat triggers Stella's immediate eviction drop-off at Kemps River Drive.*
+
+*[← Return to the Story Crossroads](#crossroads-luna-appearances-request-2003)*
+
+# Unapologetic Twin Sanctuary
+
+## "Hell No" — Twin Cuddle & Saturday Morning Eviction
+
+### Part 1: "Not for One Second" — Twin Sanctuary & Clarissa's Fatal Smear
+
+**Date:** 2003-10-10 at 21:52 America/New_York
+
+#### Friday, October 10, 2003, 9:52 PM — Zero Apologies in Our Own House
+
+"No," Luna said out loud—clear, ringingly loud, and without lowering her voice half a decibel.
+
+Stella blinked. Clarissa's smug smirk froze mid-curl.
+
+"Not a chance in hell, Stella," Luna declared, stepping straight around Clarissa's elbow to grip both handles of Leo's wheelchair herself while glaring daggers straight through Clarissa's rectangular glasses. "I moved into this room the night we got back from Seattle so my twin brother wouldn't have to lie awake in the dark missing Olivia alone, and I am *not* being chased out of my brother's room inside *our* own house for 'appearances' in front of an uninvited jerk with a dirty mind!"
+
+Looking straight at Stella—seeing how Leo's tense shoulders immediately dropped two inches at the certainty that his twin wasn't abandoning him tonight—Luna lifted her chin fiercely. "We haven't done one wrong thing in our entire lives, Stel, and I refuse to act ashamed of hugging my brother under our own roof. Clarissa has sheets. She knows how a sofa unfolds."
+
+For two seconds Stella looked from Leo's grateful eyes to Clarissa's venomous scowl—and instead of arguing with Luna, unexpected pride straightened Stella's spine right back up.
+
+"You heard her, Clarissa," Stella said coolly, stepping back out toward the living room and pulling the metal frame of the sofabed out with one brisk yank. "Bathroom's down on the left when the twins are finished brushing their teeth. Goodnight."
+
+Ten minutes later, safe inside Leo's lamp-lit bedroom with the door latched firmly against the living room, Leo lay comfortably in his clean flannel pajamas while Luna climbed right under the patchwork quilt beside him, curling into their warm, lifelong L-shaped twin anchor with her head resting on his shoulder and his right arm draped peacefully around her upper back.
+
+<aac>Best sister. Missed sleeping safe,</aac> Leo had typed before setting his communicator on the nightstand, falling into eight hours of deep, nightmare-free sleep inside four minutes—while thirty feet away in the dark living room, Clarissa lay rigid and seething atop the thin pull-out sofa mattress, humiliated fury festering in her chest until dawn.
+
+***
+
+#### Saturday, October 11, 2003, 8:40 AM — The Line You Never Cross With Stella Porter
+
+When Luna and Leo emerged smiling into the sunny smell of Stella's coffee at eight-forty Saturday morning, Clarissa was sitting bolt upright on the unmade pull-out sofabed with dark circles beneath her glasses and pure, reckless malice coiled on her tongue.
+
+"Well, I hope the two of you had a cozy little night together," Clarissa sneered loudly across the rug, loud enough to make Stella freeze at the stove with the spatula in her hand. "Honestly, Stella, locking his actual girlfriend out on a couch while his eighteen-year-old sister climbs into bed with him all night? Do you have any idea what Adult Protective Services or people at CCHR would say if I told them how *creepy* and unnatural this house is?"
+
+Every drop of sound drained out of the kitchen.
+
+Clarissa thought she had finally found a lever sharp enough to shame Stella into submission. Instead, she had just stepped squarely onto the single deadliest landmine in Stella Porter's universe.
+
+Setting the metal spatula flat onto the stove grate with a sharp *clink*, Stella walked out of the kitchen with a face carved out of white marble.
+
+"Pick up your bag, Clarissa," Stella said—so dangerously quiet that Leo locked his wheels instantly beside Luna.
+
+Clarissa's smirk faltered half an inch. "What? I'm just saying—"
+
+"You just threatened to weaponize a disgusting lie against my brother and sister's lifelong, innocent care under my roof," Stella said, snatching Clarissa's canvas overnight bag off the end of the pull-out frame and flinging the front oak door wide open onto the porch stoop. "Grandpa Arthur, Grandma Eleanor, and I hold court-appointed plenary Guardianship and Conservatorship over both Leo and Luna jointly and severally. Effective eight-forty-two this morning, your permission to host Leo in Portsmouth is revoked forever. Get your shoes on and get in the back of my car so I can drop you at the bus sign out on Indian River Road before I call Virginia Beach Police and my family attorney right now."
+
+"Leo, tell her!" Clarissa shrieked, whirling desperately toward Leo's wheelchair—only to find Luna standing shoulder-to-shoulder beside Stella while Leo looked Clarissa dead in the eye and tapped his communicator without flinching:
+
+<aac>Nobody insults Luna. Get out.</aac>
+
+Six icy, silent minutes up Centerville Turnpike and west along Indian River Road deposited Clarissa and her canvas bag onto the concrete sidewalk beside the CVTA pole at Indian River Road and Kemps River Drive before nine o'clock—Stella having zero knowledge or concern for Hampton Roads bus schedules as she drove straight back home, leaving Clarissa to slog across four Saturday buses (Route 12 to Liberty Street, Route 6 into Downtown Norfolk, Route 45 to Downtown Portsmouth, and Route 47 out to Churchland Square) only to discover weekday-only Route 85 wasn't running and call her furious mother Darlene from the plaza curb.
+
+### Part 2: Portsmouth Cleared, The Waterfront Trail, & Gate A5 Thanksgiving
+
+**Date:** 2003-10-11 at 10:30 America/New_York
+
+#### Saturday, October 11 – Thursday, November 27, 2003 — Unashamed & Unbroken
+
+When Stella walked back through the front door on Daniel Maloney Drive at nine-fifteen Saturday morning, she folded the living-room sofabed shut, tossed the guest sheets straight into the washing machine, and pulled Luna into the tightest, proudest hug of the autumn.
+
+"Thank goodness you stood your ground last night, Lu," Stella exhaled fiercely. "She showed her true face before breakfast, and she is never coming near either of you again."
+
+By noon, Grandpa Arthur and a uniformed Portsmouth Police civil-standby officer had collected both boxes of Leo's textbooks, clothes, and floppy disks from Darlene Pritchard's apartment in nineteen clean minutes while Stella, Luna, and Leo rolled happily along the sunlit waterfront trail, talked to cheering Olivia on speakerphone for three hours, printed their English papers on the roaring MagnaByte GraphiPrint, and spun Fractured Prisms records all Columbus Day weekend. Every night for the next six weeks, Luna kept sleeping cuddled safely beside her twin in Leo's room so he never faced a lonely night—until Thanksgiving Eve, November 26, when six-foot-four Olivia Walker strode beaming off her flight at Norfolk International Airport Gate A5 to move permanently under their Virginia Beach roof ahead of December's Québécois French lessons.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e013-c005-p001) • [← Return to the Story Crossroads](#crossroads-luna-appearances-request-2003)*
+
+# Story Path: Keep Clarissa Exiled on the Sofa & Stand Sentry Across the Hall Until Morning {#crossroads-path-luna-sleeps-across-hall-clarissa-on-sofa-2003}
+
+*Trading one pillow across three feet of hallway strictly to keep Clarissa locked out on the living-room couch away from Leo, Luna watches the open hallway stripe all night until Saturday's 8:15 AM kitchen confrontation.*
+
+*[← Return to the Story Crossroads](#crossroads-luna-appearances-request-2003)*
+
+# Sentry Across the Hall
+
+## Clarissa on the Pull-Out Sofa & Guard Duty Across the Hall
+
+### Exiled to the Pull-Out Sofa & Sentry Across the Hall
+
+**Date:** 2003-10-10 at 21:55 America/New_York
+
+#### Friday, October 10, 2003, 9:55 PM — Guard Duty Across Three Feet of Oak
+
+Boiling behind her glasses yet refusing to hand a manipulative snake like Clarissa a single cheap excuse to smear Leo, Luna made a cold tactical trade: if sleeping three feet across the hallway for one night meant Clarissa stayed exiled alone out on the living-room sofabed where she couldn't touch a hair on Leo's head, Luna would stand sentry.
+
+"Fine," Luna bit out stiffly, lifting strictly her own top pillow off Leo's mattress after helping Stella settle Leo comfortably under his quilt with his bedroom door latched cleanly from the inside. Turning in the hallway arch to lock an unblinking, ice-cold glare onto Clarissa standing sullenly beside the unfolded living-room sofabed, Luna pointed two fingers at her own eyes and then at Leo's closed doorknob. "My bedroom door stays open right across this hall all night long. Don't even think about walking down here."
+
+Clarissa scoffed under her breath and snatched the white sheets out of Stella's hands, spending a miserable, sleepless Friday night tossing on the thin sofa springs in bitter resentment at having her bedroom takeover blocked—while Luna lay wide awake until two in the morning watching the empty hallway stripe, her fury only sharpening by the hour as grey Saturday drizzle crept across the kitchen glass.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e012-c003-p003) • [← Return to the Story Crossroads](#crossroads-luna-appearances-request-2003)*
+
+***
+
+*End of Story Path: Stella Blocks the Hallway — Clarissa Sleeps Alone on the Living-Room Pull-Out Sofa. [← Return to the Story Crossroads](#crossroads-friday-night-sofa-rule-2003)*
+
+# Story Path: Ask Luna to Take Her Own Room & Fold as Clarissa Locks Leo's Bedroom Door {#crossroads-path-clarissa-claims-leos-bedroom-2003}
+
+*Reluctant to trigger a ten-o'clock bedroom tug-of-war, Stella quietly asks furious Luna to take her pillows across the hall for appearances' sake while Clarissa shuts and locks Leo's bedroom door behind them.*
+
+*[← Return to the Story Crossroads](#crossroads-friday-night-sofa-rule-2003)*
+
+***
+
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e012-c003-p003}
+
+***
+
+# The Clarissa Nightmare
+
+## The Hijacked Plan
+
+### Part 3: Saturday Kitchen Fury & The Second Guardianship Warning
+
+**Date:** 2003-10-11 at 08:15 America/New_York
+
 #### Saturday, October 11, 2003, 8:15 AM — Second Warning in the Grey Kitchen
 
-Cold, cheerless grey drizzle streaked the kitchen windowpane when Stella padded out of her bedroom unrested at eight-fifteen Saturday morning.
+*[On other Story Paths:]*
 
-Luna was already standing beside the counter. She wasn't eating. Both hands were clamped so hard around a cardboard box of cornflakes that the sides had buckled inward, her knuckles bloodless, her gaze locked down the short hallway toward the closed, locked door of Leo's bedroom like a rifle sight.
+"Lu, please—just take your pillow back into your own room across the hall for the weekend for appearances' sake so we don't have an ugly scene tonight," Stella had pleaded quietly by the linen closet Friday at quarter to ten—folding when Clarissa claimed Leo was used to her "helping him at night in Portsmouth" and watching helplessly as Clarissa carried her canvas bag straight into Leo's bedroom and clicked the brass privacy lock shut behind them.
+
+Ten sleepless, incandescent hours later, cold grey drizzle streaked the kitchen windowpane when Stella padded out of her bedroom unrested at eight-fifteen Saturday morning.
+
+Luna was already standing beside the counter—her two displaced pillows sitting stacked like an indictment on the hallway chair behind her. She wasn't eating. Both hands were clamped so hard around a cardboard box of cornflakes that the sides had buckled inward, her knuckles bloodless, her gaze locked down the short hallway toward the closed, locked door of Leo's bedroom like a rifle sight.
 
 The second Stella stepped past the refrigerator, Luna spun on her heel, marched right up to her older sister, and spoke in a low, furious hiss trembling with every ounce of hatred she had swallowed since Wednesday night.
 
-"Don't you *dare* tell me to put my headphones back on today, Stella," Luna snarled, jabbing one trembling finger down the hall toward Leo's closed bedroom door. "Wednesday night you told me you couldn't pull rank because Leo was across the river in Portsmouth. Look down that hallway! He's in *your* house right now! And what did that evil little witch do the second you let her in? She stole his front seat in the car so he banged his knee, she insulted our house, she tried to block him from touching his own MagnaByte, she treated us like intruders at our own dinner table, and she *locked my twin brother behind a closed door inside our own home*!"
+"Don't you *dare* tell me to put my headphones back on today, Stella," Luna snarled, jabbing one trembling finger down the hall toward Leo's closed bedroom door. "Wednesday night you told me you couldn't pull rank because Leo was across the river in Portsmouth. Look down that hallway! He's in *your* house right now! And what happened the second you let that evil little witch inside? She stole his front seat in the car so he banged his knee, she insulted our house, she blocked him from his MagnaByte, you kicked *me* out of my twin brother's room for 'appearances,' and she *locked Leo behind his own bedroom door inside our home*!"
 
-Luna's voice cracked higher, fierce and burning with raw, unvarnished rage. "I *hate* her, Stella! Look at Leo's face—he looks terrified to even breathe without asking her permission! Clarissa isn't misguided, she's *evil*, and she does NOT belong at our Sibling Weekend! You, Grandpa Arthur, and Grandma Eleanor hold joint and several plenary Guardianship and Conservatorship over *both* of us—I live under that exact same court paper every day of my life, and I know for a fact you can walk down that hall right now, pick up the phone, call Grandpa Arthur over here in twenty minutes, throw her bag out on the wet sidewalk, and *free Leo from her forever* before nine o'clock!"
+* * *
 
-Stella froze beside the coffeemaker, staring down the dim hallway at the closed bedroom latch while Luna's furious challenge hung like live electricity between them—one decision away from picking up the wall phone to summon Grandpa Arthur and end Clarissa's reign over Leo before breakfast, or shushing Luna one more time in the fragile hope of keeping the peace until Leo's Portsmouth belongings and Monday classes could be untangled smoothly.
+*[If continuing from Story Path: Luna Sleeps Across Hall Clarissa On Sofa 2003:]*
+
+Cold, cheerless grey drizzle streaked the kitchen windowpane when Stella padded quietly out of her master bedroom at eight-fifteen Saturday morning, careful to step around the corner of the hallway arch while Clarissa still lay sprawled beneath a tangled fleece blanket out on the living-room pull-out sofabed.
+
+Luna was already standing beside the kitchen counter. She wasn't eating. Both hands were clamped so hard around a cardboard box of cornflakes that the sides had buckled inward, her knuckles bloodless, her eyes burning behind her round glasses after spending an entire sleepless night exiled three feet across the hall from Leo's bedroom purely for "appearances" while an uninvited predator camped on their living-room couch.
+
+The second Stella stepped past the refrigerator, Luna spun on her heel, marched right up to her older sister, and spoke in a low, furious hiss trembling with every ounce of hatred she had swallowed since Wednesday night.
+
+"Don't you *dare* ask me to tiptoe around my own living room today, Stella," Luna snarled, jabbing one trembling finger toward the hallway arch beyond which Clarissa lay snoring on the pull-out mattress. "Wednesday night you told me you couldn't pull rank because Leo was across the river in Portsmouth. Look down that hallway! Leo is safe inside his own bedroom right now, and she made you kick *me* across the hall for 'appearances' after stealing his car seat, insulting our house, and blocking him from his MagnaByte!"
+
+
+Luna's voice cracked higher, fierce and shaking with raw, unvarnished rage. "I *hate* her, Stella! Look at Leo's face whenever she's near him—he looks terrified to even breathe without asking her permission! Clarissa isn't misguided, she's *evil*, and she does NOT belong at our Sibling Weekend! You, Grandpa Arthur, and Grandma Eleanor hold joint and several plenary Guardianship and Conservatorship over *both* of us—I live under that exact same court paper every day of my life, and I know for a fact you can pick up that wall phone right now, call Grandpa Arthur over here in twenty minutes, haul her out to the bus sign on Indian River Road, and *free Leo from her forever* before nine o'clock!"
+
+Stella froze beside the coffeemaker, staring toward the hallway while Luna's furious challenge hung like live electricity between them—one decision away from picking up the wall phone to summon Grandpa Arthur and end Clarissa's reign over Leo before breakfast, or shushing Luna one more time in the fragile hope of keeping the peace until Leo's Portsmouth belongings and Monday classes could be untangled smoothly.
 
 ***
 
 #### Story Crossroads — Round Two in the Saturday Kitchen: Summon Grandpa Arthur & Evict Clarissa Before 9:00 AM, or Hold Back Again? {#crossroads-sibling-weekend-saturday-kitchen-2003}
 
-*After watching Clarissa steal Leo's accessible front car seat, insult their home, block Leo from his MagnaByte Opus, and lock him behind his own bedroom door overnight, Luna confronts Stella in the eight-fifteen grey kitchen trembling with incandescent hatred—pointing down the hallway to remind Stella that Leo is inside their house right now and their joint-and-several plenary Guardianship and Conservatorship gives her every right to kick Clarissa out before nine o'clock. Does Stella listen to Luna and call Grandpa Arthur over right now, or disagree a second time?*
+*After watching Clarissa steal Leo's accessible front car seat, insult their home, block Leo from his MagnaByte Opus, and displace their sibling sanctuary under their own roof, Luna confronts Stella in the eight-fifteen grey kitchen trembling with incandescent hatred—reminding Stella that Leo is inside their house right now and their joint-and-several plenary Guardianship and Conservatorship gives her every right to kick Clarissa out before nine o'clock. Does Stella listen to Luna and call Grandpa Arthur over right now, or disagree a second time?*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Stella Agrees, Calls Co-Guardian Grandpa Arthur, & Evicts Clarissa at 9:00 AM**](#crossroads-path-stella-kicks-clarissa-out-saturday-morning-2003) — Realizing Wednesday's excuse is gone now that Leo is under her roof, Stella summons Grandpa Arthur before the bedroom door opens; together they revoke Portsmouth residency at nine o'clock, send Clarissa packing to the corner bus stop, clear Portsmouth with police standby, and walk the sunlit Elizabeth River Trail.
+1. [**Stella Agrees, Calls Co-Guardian Grandpa Arthur, & Evicts Clarissa at 9:00 AM**](#crossroads-path-stella-kicks-clarissa-out-saturday-morning-2003) — Realizing Wednesday's excuse is gone now that Leo is under her roof, Stella summons Grandpa Arthur before nine o'clock; together they revoke Portsmouth residency, drop Clarissa at Indian River Road and Kemps River Drive, clear Portsmouth with police standby, and walk the sunlit waterfront trail.
 2. [**Stella Disagrees Again & Asks Luna to Hold Her Temper Through the Weekend**](#crossroads-path-stella-holds-back-saturday-morning-2003) — Worried about Leo's clothes and textbooks still sitting in Portsmouth and reluctant to trigger a living-room scene before breakfast, Stella hushes Luna a second time—leaving Luna's twice-bottled fury coiled to burst as Saturday wears on.
 
 ***
 
 # Story Path: Stella Agrees, Calls Co-Guardian Grandpa Arthur, & Evicts Clarissa at 9:00 AM {#crossroads-path-stella-kicks-clarissa-out-saturday-morning-2003}
 
-*Realizing Wednesday's excuse is gone now that Leo is under her roof, Stella summons Grandpa Arthur before the bedroom door opens; together they revoke Portsmouth residency at nine o'clock, send Clarissa packing to the corner bus stop, clear Portsmouth with police standby, and walk the sunlit Elizabeth River Trail.*
+*Realizing Wednesday's excuse is gone now that Leo is under her roof, Stella summons Grandpa Arthur before nine o'clock; together they revoke Portsmouth residency, drop Clarissa at Indian River Road and Kemps River Drive, clear Portsmouth with police standby, and walk the sunlit waterfront trail.*
 
 *[← Return to the Story Crossroads](#crossroads-sibling-weekend-saturday-kitchen-2003)*
 
@@ -15253,9 +15456,11 @@ Behind Luna's protective shoulders, Leo looked from his sister's fearless stance
 
 "You're all sick—every single one of you!" Clarissa spat, snatching her canvas bag by the straps as Stella swung the heavy front door wide open onto the damp concrete stoop. "His sisters and his precious family are going to keep him trapped forever!"
 
-"The corner CVTA bus runs east toward Norfolk in nine minutes, Ms. Pritchard," Grandpa Arthur said calmly, checking his wristwatch while holding the screen door open. "At eleven o'clock this morning, a uniformed Portsmouth Police officer will meet me at your mother's apartment so I can collect Leo's belongings peacefully. Do not call this house, and do not approach my grandson on campus again."
+"Save the theatrics for the car ride out to Indian River Road, Ms. Pritchard," Grandpa Arthur said calmly, rattling his sedan keys as he gestured down the front walk toward his silver Holt parked behind Stella's Sentinel. Neither Arthur nor Stella knew a single bus route number or timetable in Hampton Roads—they were a driving family, and there wasn't a public bus stop anywhere inside the quiet residential streets of Charlestowne Lakes South—only that blue-and-white CVTA stop signs stood three miles up Centerville Turnpike and west along Indian River Road by Kemps River Drive. How Clarissa got herself across the water from there was none of their concern. "I am driving you six minutes out to the bus stop at Indian River Road and Kemps River Drive right now, and at eleven o'clock a uniformed Portsmouth Police officer is meeting me at your mother's apartment so I can collect Leo's belongings peacefully. Do not call this house, and do not approach my grandson on campus again."
 
-Snarling under her breath as she stomped down the wet front steps toward the street corner, Clarissa vanished past the hedge—and Stella swung the oak door shut, turning the brass deadbolt home with a resounding *clunk* while Luna spun around and dropped straight to her knees to wrap her twin brother in a fierce, triumphant hug.
+Fuming in humiliated silence through the silent six-minute ride out of Daniel Maloney Drive, Clarissa yanked her overnight bag out onto the concrete sidewalk at Indian River Road and Kemps River Drive and slammed Arthur's passenger door—left standing alone beside the CVTA pole for a grueling four-bus Saturday-morning slog across three cities: Route 12 to Liberty Street, Route 6 into Downtown Norfolk, Route 45 under the river to Downtown Portsmouth, and Route 47 out to Churchland Square, where discovering that her weekday-only Route 85 bus to Gateway Drive and Sugar Creek didn't run on Saturdays at all left her stranded on the plaza curb having to pull out her cell phone and call her livid mother Darlene for a pickup.
+
+Back inside the house in Charlestowne Lakes South, the second Arthur's taillights had cleared the curb, Stella swung the oak door shut and turned the brass deadbolt home with a resounding *clunk* while Luna spun around and dropped straight to her knees to wrap her twin brother in a fierce, triumphant hug.
 
 ### Part 4: Sunlight on the Elizabeth River Trail & Reclaiming Saturday
 
@@ -15289,7 +15494,7 @@ All through Sunday's pepperoni-and-garlic-knot pizza feast and Columbus Day Mond
 
 The arrival board above the Norfolk International Airport concourse clicked from *LANDED* to *AT GATE*, and Leo felt his fingers tighten eagerly around the push-rims of his wheelchair right beside the red velvet rope.
 
-Six peaceful autumn weeks had passed since Luna's blistering Saturday-morning kitchen showdown had spurred Stella and Grandpa Arthur to evict Clarissa Pritchard before breakfast and clear Portsmouth out for good. Working side by side at the dual MagnaByte Opus corner every evening in Virginia Beach—with zero hovering criticism, zero locked bedroom doors, and regular tutoring hours in the CCHR Academic Support Lab—Leo's midterm grades had climbed straight back to solid A's and B's. Yet every evening when the cordless phone rang at seven o'clock from Lynnwood, Washington, all four of them had felt the three-thousand-mile gap tugging across the continent. By the first week of November, Olivia had quietly withdrawn from her spring NPU housing contract, shipped two taped book cartons ahead to her parents' house in Virginia Beach, and booked a one-way ticket home for Thanksgiving Eve.
+Six peaceful autumn weeks had passed since Luna's blistering Saturday-morning kitchen showdown had spurred Stella and Grandpa Arthur to evict Clarissa Pritchard before breakfast and clear Portsmouth out for good. With Luna moving her pillows and patchwork quilt right back into Leo's bedroom the very night Clarissa was banished—sleeping cuddled up beside her twin every night to keep him safe and anchored until Olivia came home—and working side by side at the dual MagnaByte Opus corner every evening in Virginia Beach—with zero hovering criticism, zero locked bedroom doors, and regular tutoring hours in the CCHR Academic Support Lab—Leo's midterm grades had climbed straight back to solid A's and B's. Yet every evening when the cordless phone rang at seven o'clock from Lynnwood, Washington, all four of them had felt the three-thousand-mile gap tugging across the continent. By the first week of November, Olivia had quietly withdrawn from her spring NPU housing contract, shipped two taped book cartons ahead to her parents' house in Virginia Beach, and booked a one-way ticket home for Thanksgiving Eve.
 
 Passengers began streaming out of the carpeted jetway tunnel in winter coats and rolling carry-ons—and then a wavy dirty-blonde ponytail appeared a full head above every businessman in the aisle.
 
@@ -15325,7 +15530,7 @@ After the dishes were stacked and the autumn rain began tapping softly against t
 
 ## The Hijacked Plan
 
-### Part 3: Saturday Under Siege, Olivia's Call, & MagnaByte Conflict
+### Part 4: Saturday Under Siege, Olivia's Call, & MagnaByte Conflict
 
 **Date:** 2003-10-11 at 09:00 America/New_York
 
@@ -15333,9 +15538,11 @@ After the dishes were stacked and the autumn rain began tapping softly against t
 
 "Lower your voice before she hears you through the drywall, Lu," Stella whispered back tightly across the kitchen counter, raising both palms in tense, exhausted caution. "All of Leo's textbooks, clothes, and college notes are still sitting across the river in Darlene's apartment, and if we turn this hallway into a screaming police scene before he's even eaten breakfast, Leo is the one who shuts down in panic. Give me the weekend to handle her calmly and document what we need—please."
 
-For two full seconds, Luna stared at her older sister with such blistering, betrayed disgust that Stella actually flinched. Setting the crushed cereal box down onto the Formica with deliberate, rigid control, Luna turned and stalked toward her bedroom—every drop of twice-dismissed fury coiling tighter and hotter behind her ribs right as the brass latch on Leo's bedroom door clicked open down the hall.
-
-Clarissa stepped out first at nine o'clock, stretching both arms overhead with smug, unmistakable ownership of the hallway. Leo wheeled out a moment behind her looking pale, hollow-eyed, and careful not to meet anyone's gaze.
+For two full seconds, Luna stared at her older sister with such blistering, betrayed disgust that Stella actually flinched. Setting the crushed cereal box down onto the Formica with deliberate, rigid control, Luna turned and stalked toward her bedroom—every drop of twice-dismissed fury coiling tighter and hotter behind her ribs <!-- @if-path: luna-sleeps-across-hall-clarissa-on-sofa-2003 -->
+right as Clarissa shuffled loudly into the hallway archway from the living-room pull-out sofabed at nine o'clock, stretching both arms overhead in sullen irritation before rapping sharply on Leo's door as Leo wheeled out looking pale, hollow-eyed, and careful not to meet anyone's gaze.
+<!-- @else -->
+right as the brass latch on Leo's bedroom door clicked open down the hall at nine o'clock, Clarissa stepping out first and stretching both arms overhead with smug ownership of the hallway while Leo wheeled out behind her looking pale, hollow-eyed, and careful not to meet anyone's gaze.
+<!-- @endif -->
 
 "Morning," Clarissa chirped toward the kitchen as if Stella were running a bed-and-breakfast. "Leo needs his breakfast. What are you making?"
 
@@ -15393,7 +15600,7 @@ Luna spun around in her chair like a gunshot, every ounce of morning fury blazin
 
 Rolling her eyes with theatrical disdain, Clarissa strolled back to the couch—leaving Luna breathing hard beside her twin at the keyboard, twice-ignored warnings and forty-eight hours of white-hot hatred trembling like a lit fuse inside her chest.
 
-### Part 4: Printer Rage, Guardianship Questions, and the Flute Signal
+### Part 5: Printer Rage, Guardianship Questions, and the Flute Signal
 
 **Date:** 2003-10-11 at 16:30 America/New_York
 
@@ -15445,78 +15652,107 @@ Across the room at the MagnaByte desk, Luna's head snapped up—watching Clariss
 
 ***
 
-#### Story Crossroads — Clarissa Grabs Leo's Forearms: Scream 'GET OUT!' & Invoke Guardianship, or Freeze Until Tuesday? {#crossroads-sibling-weekend-2003}
+#### Story Crossroads — Clarissa Grabs Leo's Forearms: Let Luna's Twice-Bottled Rage Explode ('GET OUT!'), or Freeze Until Tuesday? {#crossroads-sibling-weekend-2003}
 
-*After twice having her warnings overruled while Clarissa vetoed their waterfront walk, stalked Leo's call with Olivia, mocked their MagnaBytes, shrieked at their dot-matrix printer, demanded Stella's legal guardianship, and insulted Luna's Kaleidoscope Sun flute melody, Clarissa clamps both hands around Leo's forearms to yank him onto her lap. Does Luna's twice-bottled rage detonate across the living room while Stella drops the plenary guardianship hammer on the spot, or do both sisters freeze in dread of closed-door retaliation?*
+*After twice having her warnings overruled while Clarissa vetoed their waterfront walk, stalked Leo's call with Olivia, mocked their MagnaBytes, shrieked at their dot-matrix printer, demanded Stella's legal guardianship, and insulted Luna's Kaleidoscope Sun flute melody, Clarissa clamps both hands around Leo's forearms to yank him onto her lap. Does Luna's twice-bottled hatred detonate across the living room right now, or do both sisters freeze in dread of closed-door retaliation?*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Scream 'GET OUT!' & Throw Clarissa Off the Porch Permanently**](#crossroads-path-luna-screams-get-out-2003) — Luna plants herself between Clarissa and Leo's wheelchair, Stella sets Clarissa's overnight bag on the front stoop under plenary Virginia Circuit Court authority, Grandpa Arthur and Portsmouth Police clear Leo's belongings Tuesday morning, and the siblings reclaim their weekend.
+1. [**Luna's Twice-Bottled Rage Explodes: Scream 'GET OUT!' & Block Clarissa**](#crossroads-path-luna-erupts-get-out-2003) — Crashing her desk chair onto the carpet, Luna charges between Clarissa and Leo's footrests and unleashes forty-eight hours of white-hot hatred straight into Clarissa's face—forcing Clarissa to whirl furiously toward Stella in the kitchen doorway.
 2. [**Freeze in Dread of Retaliation & Whisper the Emergency TTY Lifeline Before Tuesday**](#crossroads-path-endure-sibling-weekend-2003) — Terrified of what Clarissa might do behind a locked apartment door if challenged unprepared, Stella and Luna hold their tongue through Columbus Day and secretly teach Leo how to dial an operator-assisted TTY collect call.
 
 ***
 
-# Story Path: Scream 'GET OUT!' & Throw Clarissa Off the Porch Permanently {#crossroads-path-luna-screams-get-out-2003}
+# Story Path: Luna's Twice-Bottled Rage Explodes: Scream 'GET OUT!' & Block Clarissa {#crossroads-path-luna-erupts-get-out-2003}
 
-*Luna plants herself between Clarissa and Leo's wheelchair, Stella sets Clarissa's overnight bag on the front stoop under plenary Virginia Circuit Court authority, Grandpa Arthur and Portsmouth Police clear Leo's belongings Tuesday morning, and the siblings reclaim their weekend.*
+*Crashing her desk chair onto the carpet, Luna charges between Clarissa and Leo's footrests and unleashes forty-eight hours of white-hot hatred straight into Clarissa's face—forcing Clarissa to whirl furiously toward Stella in the kitchen doorway.*
 
 *[← Return to the Story Crossroads](#crossroads-sibling-weekend-2003)*
+
+# Twice-Bottled Fury
+
+## "GET OUT!" — The Living-Room Detonation
+
+### "GET OUT!" — Twice-Bottled Rage Across the Carpet
+
+**Date:** 2003-10-11 at 17:10 America/New_York
+
+#### Saturday, October 11, 2003, 5:10 PM — The Dam Shatters
+
+The wooden desk chair behind the MagnaByte Opus didn't merely slide back—it crashed flat onto the carpet behind Luna's heels.
+
+Wednesday night across the dining table, Stella had overruled her. Eight-fifteen this very morning in the grey kitchen, glaring down the hall at Leo's locked bedroom door, Stella had hushed her a second time. All Friday afternoon in the back seat of the Holt Sentinel after Clarissa stole Leo's accessible front seat, all Friday night while Clarissa insulted their house and hogged the remote, all Saturday while Clarissa vetoed their walk, patrolled Leo's phone call with Olivia like a prison warden, called their beloved MagnaBytes antique junk, shrieked at their dot-matrix printer, brazenly told Stella to hand over Leo's legal guardianship, and mocked the *Kaleidoscope Sun* flute melody that belonged strictly to Luna and her twin—every drop of twice-bottled hatred had been superheating behind Luna's ribs like magma under thin rock.
+
+Watching Clarissa clamp both hands around Leo's forearms to yank him out of his wheelchair right in front of them blew the mountain apart.
+
+"GET OUT!" Luna screamed at the top of her lungs, her voice tearing across the living room on Daniel Maloney Drive with such volcanic, ear-ringing force that the framed record sleeves along the hallway wall rattled against the plaster.
+
+Clarissa jumped backward as if she had grabbed a live high-voltage wire, both hands jerking clean off Leo's sleeves in pure shock.
+
+Before Clarissa could draw half a breath, Luna crossed the rug in three furious strides and planted herself squarely between Clarissa and Leo's footrests—chest heaving, fists clenched white at her sides, eyes blazing pure, unfiltered loathing behind her round wire glasses.
+
+"Don't you *dare* put your filthy hands on my twin brother!" Luna roared straight into Clarissa's face. "This was supposed to be *our* Sibling Weekend—just Leo, me, and Stella! You invited yourself into our car, you stole his front seat so he banged his knee, you insulted our home, you locked him behind his own door, you screamed at our printer, you had the nerve to ask for Stella's court guardianship, and now you think you can yank him out of his chair right in front of me?! You are *evil*, I *hate* you, and I want you OUT OF OUR HOUSE RIGHT NOW!"
+
+Clarissa's pale cheeks went blotchy scarlet with cornered, humiliated fury. Expecting the cautious, conflict-averse older sister who had bitten her tongue in the campus parking lot yesterday afternoon to step in and rescue polite decorum, Clarissa whipped her head past Luna's shoulder straight toward the kitchen doorway where Stella stood holding a damp dish towel.
+
+"Stella, are you seriously going to stand there and let your unhinged little sister scream in my face like a lunatic?!" Clarissa demanded shrilly, pointing one shaking finger at Luna. "Tell her to apologize to me right now, or Leo and I are packing up!"
+
+In the sudden, breathless hush vibrating across the living room—with Leo staring wide-eyed from his locked wheelchair and Luna standing chest-out like a furious shield in front of his knees—everything in the house hung on whether Stella stepped forward to back her sister up with the full force of their plenary guardianship, or panicked at the explosion and ordered Luna to stand down.
+
+***
+
+#### Story Crossroads — Clarissa Demands Stella Rein Luna In: Back Luna 100% With Plenary Guardianship, or Scold Luna to Keep the Peace? {#crossroads-stella-reaction-to-get-out-2003}
+
+*With Clarissa's hands jerked off Leo's sleeves in shock and Luna standing like a blazing shield in front of her twin brother's wheelchair, Clarissa points a trembling finger and demands to know whether Stella is going to let her 'little sister scream in my face like a lunatic.' Standing in the kitchen doorway, does Stella step shoulder-to-shoulder beside Luna and invoke plenary guardianship right now, or panic at the explosion and send Luna to her room?*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Stella Agrees With Luna 100% & Drops Clarissa at Kemps River Drive (5:25 PM)**](#crossroads-path-luna-screams-get-out-2003) — Stella backs every word Luna shouted, revokes Portsmouth residency under plenary Circuit Court authority, and drops Clarissa at Indian River Road and Kemps River Drive at 5:25 PM—leaving her to catch the final 6:15 PM Route 12 and get stranded in Downtown Portsmouth at 7:30 PM after the last 7:00 PM Route 47 has already departed.
+2. [**Stella Panics & Disagrees — Ordering Betrayed Luna to Her Bedroom**](#crossroads-path-stella-scolds-luna-get-out-2003) — Afraid a sudden screaming match will shut Leo down while his textbooks and clothes remain in Portsmouth, Stella scolds Luna for screaming at a guest and orders her to her room while Clarissa smirks in gloating triumph.
+
+***
+
+# Story Path: Stella Agrees With Luna 100% & Drops Clarissa at Kemps River Drive (5:25 PM) {#crossroads-path-luna-screams-get-out-2003}
+
+*Stella backs every word Luna shouted, revokes Portsmouth residency under plenary Circuit Court authority, and drops Clarissa at Indian River Road and Kemps River Drive at 5:25 PM—leaving her to catch the final 6:15 PM Route 12 and get stranded in Downtown Portsmouth at 7:30 PM after the last 7:00 PM Route 47 has already departed.*
+
+*[← Return to the Story Crossroads](#crossroads-stella-reaction-to-get-out-2003)*
 
 # The Fortress Reclaimed
 
 ## Throwing Clarissa Out & Reclaiming the Weekend
 
-### Part 3: 'GET OUT!' — Throwing Clarissa Off the Porch & Locking the Door Forever
+### Part 3: Stella Backs Luna — Five-Twenty-Five at Kemps River Drive
 
-**Date:** 2003-10-11 at 17:10 America/New_York
+**Date:** 2003-10-11 at 17:12 America/New_York
 
-#### Saturday, October 11, 2003, 5:10 PM — "GET OUT!"
-
-The wooden desk chair behind the MagnaByte Opus didn't just slide back—it crashed onto the carpet behind Luna's heels.
-
-All Friday afternoon in the back seat of the Holt Sentinel, all Friday night while Clarissa hogged the remote and complained about the pizza, all Saturday morning while Clarissa vetoed the Elizabeth River Trail, stalked Leo's phone call with Olivia, shrieked at their dot-matrix printer, told Stella to hand over Leo's legal guardianship, and mocked the *Kaleidoscope Sun* flute melody that belonged strictly to Luna and her twin—every single drop of poison had been stacking behind Luna's ribs like water pressing against a dam.
-
-Watching Clarissa clamp both hands around Leo's forearms to yank him out of his own wheelchair in front of them shattered the concrete in half a heartbeat.
-
-"GET OUT!" Luna screamed at the top of her lungs, her voice tearing across the small living room with such raw, volcanic force that the framed record sleeves along the hallway wall seemed to rattle.
-
-Clarissa jumped backward as if she had touched a live wire, her hands jerking off Leo's sleeves in pure shock.
-
-Before Clarissa could even draw a breath to snap back, Luna crossed the carpet in three furious strides and planted herself squarely between Clarissa and Leo's footrests, her chest heaving, both fists trembling at her sides, her eyes blazing straight into Clarissa's face.
-
-"Don't you *dare* put your hands on my brother!" Luna shouted, every syllable ringing clear and ferocious off the ceiling. "This was supposed to be *our* weekend! Just Leo, me, and Stella! You invited yourself into our car, you stole his front seat, you insulted our house, you screamed at our printer, you tried to keep him off the phone with his best friend, and now you think you can grab him out of his chair right in front of us?! GET OUT OF OUR HOUSE!"
-
-Clarissa's pale face flushed blotchy red with sudden, cornered fury. She looked straight past Luna toward the kitchen doorway, expecting the older, measured sister to step in, apologize for Luna's temper, and smooth everything back down the way polite people always did when Clarissa pushed them.
-
-"Stella, are you seriously going to let your little sister scream in my face like a lunatic?!" Clarissa demanded shrilly, taking half a step back toward Leo's chair. "Leo and I are leaving—come on, Leo, get your backpack—"
+#### Saturday, October 11, 2003, 5:12 PM — Shoulder to Shoulder
 
 Stella didn't scold Luna.
 
-Drying her hands once on a dish towel and tossing it onto the counter, Stella walked into the living room and stood shoulder to shoulder beside Luna in front of Leo's wheelchair, her jaw set like granite.
+Drying her hands once on the dish towel and tossing it calmly onto the Formica counter, Stella walked out of the kitchen and planted herself shoulder to shoulder beside Luna directly in front of Leo's wheelchair, her jaw set like New England granite.
 
-"Leo isn't going a single inch with you, Clarissa," Stella said, her voice quieter than Luna's scream and ten times colder. "Luna said every word I should have said in the parking lot yesterday afternoon."
+"Leo isn't packing a single sock with you, Clarissa," Stella said, her voice ten decibels quieter than Luna's scream and twenty degrees colder. "Luna just said every single word I should have told you Wednesday night on the telephone—and again at eight-fifteen this morning."
 
-Clarissa blinked, stunned, before her lip curled in venomous disbelief. "Excuse me? He's my boyfriend, Stella! He lives with me and my mom in Portsmouth! You can't just—"
+Clarissa blinked, momentarily derailed, before her upper lip curled in venomous disbelief. "Excuse me?! He's my boyfriend, Stella! He lives with me and my mom in Portsmouth! You can't just—"
 
-"Watch me," Stella cut her off flatly, reaching down beside the end of the sofa, grabbing Clarissa's zipped canvas overnight bag by both straps, and carrying it four paces to the front door. Pulling the heavy wooden door wide open to the crisp October twilight, Stella set Clarissa's bag squarely outside on the concrete porch stoop. "Read the Virginia Circuit Court order you were just lecturing me about five minutes ago, Clarissa. I am Leo's court-appointed plenary guardian and conservator, and this is my home. Leo's residential placement in Portsmouth ends right this second. He stays here with his sisters—permanently."
+"Watch me," Stella cut her off flatly, reaching down beside the sofa arm, snatching Clarissa's zipped canvas overnight bag by both straps, and carrying it four paces to the front oak door. Pulling the door wide open to the crisp October dusk, Stella set Clarissa's bag squarely onto the concrete stoop and lifted her car keys off the brass entryway hook. "Read the Virginia Beach Circuit Court order you were lecturing me about five minutes ago, Clarissa. Grandpa Arthur, Grandma Eleanor, and I hold plenary Guardianship and Conservatorship over both Leo and Luna jointly and severally, and this is my home. Leo's residential arrangement in Portsmouth ends right this second."
 
-Clarissa stared from her overnight bag on the stoop back to Leo, whose wide eyes were fixed on his two sisters standing like an unbreakable wall in front of his chair—the hollow, fearful tension in his shoulders suddenly giving way to stunned, dawning relief as he reached down and clicked both wheel locks tight with his own hands, shaking his head firmly at Clarissa before typing two clear words on his Quantum Communicator:
+Clarissa stared wildly from her overnight bag on the stoop back to Leo—whose hollow, fearful tension suddenly broke into dawning, incandescent relief as he watched his two sisters standing like an unbreakable wall in front of his footrests. Reaching down with both hands, Leo clicked his wheel locks tight, shook his head firmly at Clarissa, and tapped two crisp words onto his Quantum Communicator:
 
 <aac>Go away.</aac>
 
-Hearing that synthesized voice back his sisters up broke the last shred of Clarissa's composure.
+"You're crazy—all three of you!" Clarissa hissed, her voice cracking with humiliated rage as she stalked toward the open doorway. "You can't keep him locked up with his precious sisters forever! You're ruining everything we had!"
 
-"You're crazy—all three of you!" Clarissa hissed, her voice cracking with humiliated rage as she stalked toward the open doorway, glaring venomously at Luna and Stella. "You can't keep him locked up with his precious sisters forever! You're ruining everything we had!"
+"Step off my porch and get in the car so I can drop you at the bus sign out on Indian River Road, or walk the three miles yourself before I dial Virginia Beach Police for criminal trespass," Stella answered without flinching, while Luna stood like an immovable sentry guarding Leo's chair. Stella didn't know a single CVTA route number or timetable—Stella always drove, and there wasn't a bus stop anywhere inside the quiet streets of Charlestowne Lakes South—only that a blue-and-white CVTA sign stood three miles out Centerville Turnpike and west along Indian River Road by Kemps River Drive, and whatever happened once Clarissa's sneakers hit that concrete was none of their concern. "Do not call this landline, do not show up at his CCHR classes, and do not ever come near my brother again. Move."
 
-"Step off my porch before I dial Virginia Beach Police for criminal trespass and file for an emergency protective order Monday morning," Stella answered without flinching, holding the door open with one steady arm. "The Saturday CVTA bus stops at the corner in twelve minutes. Do not call this landline, do not show up at his community college classes, and do not ever come near my brother again. Get out."
+Refusing to utter another syllable through the icy six-minute drive out of Daniel Maloney Drive, Clarissa yanked her overnight bag onto the sidewalk at Indian River Road and Kemps River Drive at five-twenty-five as Stella pulled away without a backward glance—leaving Clarissa to wait fifty fuming minutes on the curb for the final six-fifteen Saturday Route 12 bus to Liberty Street, transfer at six-forty-five onto Route 6 into Downtown Norfolk by seven-fifteen, and ride Route 45 under the river into Downtown Portsmouth at seven-thirty, only to discover that the last Saturday Route 47 out toward Churchland had already departed at seven o'clock sharp, stranding her in Downtown Portsmouth after dark to pull out her cell phone and beg her livid mother Darlene for a ride home.
 
-Snatching her overnight bag off the concrete stoop with a snarl that echoed down the quiet street, Clarissa spun on her heel and stormed down the front walk toward the corner bus stop without looking back.
+Twelve minutes after dropping Clarissa at the bus sign, Stella pulled back into her driveway on Daniel Maloney Drive, swung the front door shut behind her, turned the heavy brass deadbolt until it seated with a solid steel *clunk*, and slid the security chain home.
 
-Stella swung the front door shut, turned the heavy brass deadbolt until it seated with a solid steel *clunk*, and slid the security chain into its track.
+For two glorious seconds, the house was completely silent—no blaring sitcoms, no mocking sighs, no predatory eyes watching from the sofa.
 
-For two full seconds, the small house was completely, gloriously silent—no blaring sitcoms, no mocking sighs, no hostile eyes watching from the couch.
-
-Then Luna spun around, dropped straight to her knees beside Leo's wheelchair, and threw both arms fiercely around her twin brother's shoulders, burying her face against his flannel collar as hot tears of pure relief finally spilled over her eyelashes. Leo didn't hesitate for a millisecond—both of his arms came tightly around Luna, holding onto his twin sister as if he had just surfaced from deep underwater, before Stella knelt right down on the rug on his other side and wrapped both of them inside her arms together.
+Then Luna spun around, dropped straight to her knees beside Leo's wheelchair, and threw both arms fiercely around her twin brother's shoulders, burying her face against his flannel collar as hot tears of pure relief finally spilled over her lashes while Leo hugged her back with every ounce of strength he had and Stella knelt right down on the rug to wrap both of them inside her arms together.
 
 ### Part 4: A Brother, His Twin Sister, and His Older Sister — Vinyl Records & Clearing Out Portsmouth
 
@@ -15570,7 +15806,7 @@ Back across the river in Virginia Beach, however, neither Clarissa nor her mothe
 
 The arrival board above the Norfolk International Airport concourse clicked from *LANDED* to *AT GATE*, and Leo felt his fingers tighten eagerly around the push-rims of his wheelchair right beside the red velvet rope.
 
-Six peaceful autumn weeks had passed since Luna's furious shout and Stella's brass deadbolt had banished Clarissa Pritchard permanently from their lives. Working side by side at the dual MagnaByte Opus corner every evening in Virginia Beach—with zero hovering criticism, zero locked bedroom doors, and regular tutoring hours in the CCHR Academic Support Lab—Leo's midterm grades had climbed straight back to solid A's and B's. Yet every evening when the cordless phone rang at seven o'clock from Lynnwood, Washington, all four of them had felt the three-thousand-mile gap tugging across the continent. By the first week of November, Olivia had quietly withdrawn from her spring NPU housing contract, shipped two taped book cartons ahead to her parents' house in Virginia Beach, and booked a one-way ticket home for Thanksgiving Eve.
+Six peaceful autumn weeks had passed since Luna's furious shout and Stella's brass deadbolt had banished Clarissa Pritchard permanently from their lives. With Luna moving her pillows and patchwork quilt right back into Leo's bedroom the very night Clarissa was banished—sleeping cuddled up beside her twin every night to keep him safe and anchored until Olivia came home—and working side by side at the dual MagnaByte Opus corner every evening in Virginia Beach—with zero hovering criticism, zero locked bedroom doors, and regular tutoring hours in the CCHR Academic Support Lab—Leo's midterm grades had climbed straight back to solid A's and B's. Yet every evening when the cordless phone rang at seven o'clock from Lynnwood, Washington, all four of them had felt the three-thousand-mile gap tugging across the continent. By the first week of November, Olivia had quietly withdrawn from her spring NPU housing contract, shipped two taped book cartons ahead to her parents' house in Virginia Beach, and booked a one-way ticket home for Thanksgiving Eve.
 
 Passengers began streaming out of the carpeted jetway tunnel in winter coats and rolling carry-ons—and then a wavy dirty-blonde ponytail appeared a full head above every businessman in the aisle.
 
@@ -15594,7 +15830,265 @@ After the dishes were stacked and the autumn rain began tapping softly against t
 
 ***
 
-*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e013-c005-p001) • [← Return to the Story Crossroads](#crossroads-sibling-weekend-2003)*
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e013-c005-p001) • [← Return to the Story Crossroads](#crossroads-stella-reaction-to-get-out-2003)*
+
+# Story Path: Stella Panics & Disagrees — Ordering Betrayed Luna to Her Bedroom {#crossroads-path-stella-scolds-luna-get-out-2003}
+
+*Afraid a sudden screaming match will shut Leo down while his textbooks and clothes remain in Portsmouth, Stella scolds Luna for screaming at a guest and orders her to her room while Clarissa smirks in gloating triumph.*
+
+*[← Return to the Story Crossroads](#crossroads-stella-reaction-to-get-out-2003)*
+
+# The Guardian's Flinch
+
+## Stella Disagrees & Silences Luna
+
+### "Go to Your Room, Luna" — The Betrayal in the Living Room
+
+**Date:** 2003-10-11 at 17:12 America/New_York
+
+#### Saturday, October 11, 2003, 5:12 PM — The Flinch
+
+In the kitchen doorway, Stella looked at Leo—shrinking pale and rigid into his wheelchair cushion at the deafening volume of the shouting—and every cautious, conflict-avoidant instinct in Stella's brain misfired at once.
+
+All of Leo's clothes, medications, textbooks, and CCHR notebooks were still sitting across the Elizabeth River inside Darlene Pritchard's Portsmouth apartment. Panicking that an unplanned five-o'clock living-room blowup would send Leo into a full sensory shutdown and provoke Darlene and Clarissa into holding Leo's college gear hostage on Monday, Stella hurried forward—not to throw Clarissa out, but to step squarely in front of *Luna*.
+
+"Luna, STOP IT!" Stella snapped sharply, catching Luna lightly by the upper arm to pull her half a pace back from Clarissa. "That is completely out of line! You do *not* scream at a guest in this house like that—go to your bedroom right now and cool down!"
+
+For three heartbeats, every sound in the universe vanished inside Luna's ears.
+
+Luna stared up at her older sister as if Stella had just slapped her across the mouth. Past Stella's shoulder, Clarissa's blotchy anger smoothed instantaneously into a slow, poisonous, victorious smirk—folding her arms smugly across her chest and tilting her chin up at Luna while resting one possessive hand right back onto Leo's push-handle.
+
+"You're defending *her*?!" Luna whispered, her voice trembling with such raw, shattered betrayal and white-hot rage that her glasses fogged at the edges. "She just grabbed Leo's arms right in front of your face after trying to steal our guardianship, I tried *three times* to warn you she's evil, and you're sending *me* to my room?!"
+
+"Bedroom, Luna—*now*, before you upset Leo even worse!" Stella insisted tightly, turning an exhausted, appeasing glance back toward Clarissa. "Clarissa, let's everybody just take ten minutes and lower the temperature before dinner."
+
+"Thank you, Stella," Clarissa purred in syrupy, gloating triumph. "Somebody around here finally has some common sense."
+
+Spinning on her heel before Stella could touch her elbow again, Luna marched ten furious paces down the hallway into her sage-green bedroom, slammed the door hard enough to shake the framing, and twisted the privacy lock shut.
+
+Standing alone in the middle of her rug at five-eighteen in the afternoon—hands shaking uncontrollably, jaw clenched so hard her molars ached, listening through the closed door to Clarissa's smug voice reclaiming the living-room television—Luna stared at the cordless extension handset sitting on her nightstand beside her framed childhood photo of Grandpa Arthur and Grandma Eleanor.
+
+Arthur and Eleanor Bennett held plenary Guardianship and Conservatorship over both her and Leo *jointly and severally* on the exact same court paper Stella had just been too afraid to use—leaving Luna caught between picking up that receiver right now to summon the grandparents who wouldn't flinch, locking her door and letting Stella see firsthand how ugly an emboldened Clarissa became overnight, or shutting everyone out in bitter, heartbroken silence through Tuesday morning.
+
+***
+
+#### Story Crossroads — Three Ways Forward After Stella Scolds Luna: Call Grandpa Arthur, Let Clarissa Overplay Her Hand, or Lock Out Everyone? {#crossroads-after-stella-disagrees-2003}
+
+*Standing furiously inside her locked bedroom while Clarissa gloats in the living room, Luna stares at her nightstand extension phone beside a framed photo of Grandpa Arthur and Grandma Eleanor—who hold plenary Guardianship and Conservatorship over both twins jointly and severally with Stella. Does Luna dial her grandparents directly, lock her door until emboldened Clarissa pushes too far tonight, or freeze Stella out in bitter silence through Tuesday?*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Call Joint-and-Several Co-Guardians Grandpa Arthur & Grandma Eleanor (6:25 PM Drop-Off)**](#crossroads-path-luna-calls-arthur-and-eleanor-2003) — Arthur and Eleanor arrive on Daniel Maloney Drive at 5:55 PM, gently overrule Stella under their joint-and-several plenary authority, and drop Clarissa at Indian River Road and Kemps River Drive at 6:25 PM—ten minutes after the final 6:15 PM Route 12, stranding her in Virginia Beach after dark while humbled Stella apologizes to Luna.
+2. [**Clarissa Overplays Her Hand Behind the Latch — Sunday No-Bus Kemps River Drop-Off**](#crossroads-path-clarissa-overplays-sunday-kemps-river-2003) — Convinced Stella is weak, Clarissa crosses the line behind Leo's locked door at 10:15 PM until Leo blasts his nightstand communicator alarm—snapping Stella awake to apologize to Luna and dump Clarissa at Kemps River Drive at 10:30 AM Sunday without knowing Route 12 never runs on Sundays.
+3. [**Lock the Door in Cold Heartbreak Through Tuesday's Departure Back to Portsmouth**](#crossroads-path-bitter-rift-into-tuesday-2003) — Betrayed after three ignored warnings, Luna refuses to sit at Stella's table while Clarissa gloats all weekend—memorizing the emergency TTY protocol solely for Leo's sake before Tuesday's silent Kemps River drop-off leads into November's cross-country crisis.
+
+***
+
+# Story Path: Call Joint-and-Several Co-Guardians Grandpa Arthur & Grandma Eleanor (6:25 PM Drop-Off) {#crossroads-path-luna-calls-arthur-and-eleanor-2003}
+
+*Arthur and Eleanor arrive on Daniel Maloney Drive at 5:55 PM, gently overrule Stella under their joint-and-several plenary authority, and drop Clarissa at Indian River Road and Kemps River Drive at 6:25 PM—ten minutes after the final 6:15 PM Route 12, stranding her in Virginia Beach after dark while humbled Stella apologizes to Luna.*
+
+*[← Return to the Story Crossroads](#crossroads-after-stella-disagrees-2003)*
+
+# Joint and Several Cavalry
+
+## Calling Grandpa Arthur & Six-Twenty-Five at Kemps River Drive
+
+### Part 1: The Joint-and-Several Cavalry & Six-Twenty-Five at Kemps River Drive
+
+**Date:** 2003-10-11 at 17:20 America/New_York
+
+#### Saturday, October 11, 2003, 5:20 PM — Going Over Stella's Head
+
+Luna didn't crawl under her bedspread and cry.
+
+Snatching the cordless extension handset off her nightstand at five-twenty sharp, fingers flying furiously across the keypad she had known by heart since second grade, Luna dialed Grandpa Arthur and Grandma Eleanor's house across Virginia Beach.
+
+Arthur picked up on the second ring. "Hello?"
+
+"Grandpa, I need you and Grandma over at Stella's house *right now*, and bring your certified copy of our Guardianship and Conservatorship paper!" Luna hissed into the receiver, keeping her voice pitched below the hum of her bedroom fan while pure, righteous fury vibrated through every syllable.
+
+Across the line, she heard Arthur straighten in his armchair instantly. "Luna-girl? Slow down—what happened? Are you and Leo alright?"
+
+In eight razor-sharp minutes, Luna laid out every single fact without sparing anyone—including Stella: how Clarissa had hijacked their Sibling Weekend, stolen Leo's front car seat, locked him behind his bedroom door Friday night, shrieked at their dot-matrix printer, demanded Stella surrender Leo's guardianship to her, mocked their *Kaleidoscope Sun* distress signal, and clamped both hands onto Leo's forearms to yank him onto her lap—and how, when Luna screamed *GET OUT!* to defend her twin, Stella had panicked, scolded *Luna*, and sent Luna to her room while Clarissa gloated on the couch.
+
+"Stella's scared to pull rank because Leo's textbooks are in Portsmouth, Grandpa, and Clarissa thinks she owns this house!" Luna finished fiercely. "You and Grandma Eleanor hold plenary Guardianship and Conservatorship over Leo and me *jointly and severally*—the exact same power Stella has! Please don't leave Leo in that living room with her tonight!"
+
+"Keep your bedroom door latched for twenty-five minutes, sweetheart," Arthur's deep New England voice came back like rolled battleship steel, Grandma Eleanor already calling from the hall closet behind him for her coat and the leather court portfolio. "Your grandmother and I are backing out of the garage right now."
+
+***
+
+#### 5:55 PM — Overruled on Daniel Maloney Drive
+
+At five-fifty-five, two brisk raps sounded against the front oak door—followed immediately by Arthur's spare brass house key turning the lock.
+
+Out in the living room, Clarissa looked up irritably from the sofa where she had been flipping channels three feet from Leo's trapped wheelchair, while Stella hurried out of the kitchen in bewildered surprise as both grandparents stepped inside out of the cool October twilight.
+
+"Grandpa? Grandma?" Stella blinked, glancing nervously toward the sofa. "I didn't know you two were coming over tonight—"
+
+"Luna called us," Grandma Eleanor said quietly, walking straight past Clarissa without so much as a nod to lay a warm, steadying hand atop Leo's tense shoulder—and down the hall, Luna flung her bedroom door wide open to march right back out beside her grandmother.
+
+Arthur didn't sit down. Standing six feet tall in the center of the rug in his wool jacket, he opened his leather binder to the gold-embossed Second Judicial Circuit decree and looked first at Stella—not cruelly, but with unmistakable grandfatherly gravity.
+
+"Stella, you carry a massive load for your brother and sister every day of the year, and we love you for it," Arthur said evenly. "Tonight, however, your sister saw a predator clearly when you tried to buy peace at your brother's expense. Under Paragraph Two of this Circuit Court order, Eleanor and I act *jointly and severally* alongside you as plenary guardians and conservators for both Leo and Luna. And Eleanor and I are exercising that authority right now."
+
+Color flooded Stella's cheeks—guilt and sudden, liberating relief colliding in her eyes as she looked from Leo's miserable posture to Clarissa's stiffening jaw.
+
+Arthur turned squarely toward the sofa. "Ms. Pritchard, stand up and zip your bag. Your permission to host my grandson in Portsmouth is revoked permanently, and you are leaving this property in my car in two minutes."
+
+Clarissa shot off the cushions in blotchy outrage, looking wildly to Stella expecting a repeat of five-fifteen. "Stella! Tell them! He's my boyfriend—you just told Luna ten minutes ago—"
+
+"I made a mistake twenty minutes ago, Clarissa, and I'm done making it," Stella said, her voice steadying back into hard iron as she walked straight across the rug, wrapped one apologetic arm firmly around Luna's shoulders, and picked up Clarissa's canvas bag off the floor. "Listen to my grandfather. You're finished here."
+
+<aac>Thank you Grandpa. Bye Clarissa,</aac> Leo typed onto his Quantum Communicator, locking both wheels tight behind Grandma Eleanor and Luna as Clarissa snatched her bag with a furious snarl.
+
+By the time Arthur walked Clarissa out to his silver Holt sedan at six-eighteen and drove the six silent minutes out of Charlestowne Lakes South up Centerville Turnpike and west along Indian River Road, dusk had already deepened into dark coastal purple. Neither Arthur nor anyone else in the Bennett-Porter family knew a single CVTA bus route or Saturday cutoff hour—they always drove—so when Arthur pulled up beside the blue-and-white CVTA pole at Indian River Road and Kemps River Drive at six-twenty-five, waited until Clarissa slammed his passenger door on the sidewalk, and drove calmly back home, neither of them had any idea that the final Saturday Route 12 bus in both directions had already rolled past Kemps River Drive ten minutes earlier at six-fifteen sharp.
+
+Left standing alone beneath a strip-plaza streetlight on Indian River Road as twenty empty minutes ticked into forty without a single pair of bus headlights appearing out of the dark, Clarissa finally realized in sputtering, humiliated rage that she was completely stranded in Virginia Beach—forcing her to flip open her cell phone and endure a blistering earful from her mother Darlene all the way across the water before Darlene grudgingly drove forty minutes out from Portsmouth to haul her home.
+
+Back inside the warm living room on Daniel Maloney Drive, meanwhile, Stella had barely waited for Arthur's sedan to clear the curb before turning to Luna with shining, remorseful eyes and pulling her little sister into a tight hug.
+
+"I am so, so sorry I shut you down, Lu," Stella whispered thickly against Luna's curls. "You were right Wednesday night, you were right at eight-fifteen this morning, and you were right at five-ten. I will never ignore your instincts again—I promise."
+
+### Part 2: Grandma's Cocoa, Monday Civil Standby, & Gate A5 Thanksgiving
+
+**Date:** 2003-10-12 at 10:00 America/New_York
+
+#### Sunday, October 12 – Thursday, November 27, 2003 — Four Guardians Strong
+
+Grandma Eleanor stayed an extra hour Saturday night just to simmer real whole-milk hot chocolate on Stella's stove while Arthur ordered an extra-large pepperoni-and-sausage pizza with garlic knots to reset the Sibling Weekend properly. Curled in their familiar L-shaped twin anchor on the sofa listening to Fractured Prisms spin across Stella's turntable—with zero tension left between Stella and Luna and every window aired clean—Leo felt his shoulders drop two full inches for the first time since August.
+
+Tuesday morning after the Columbus Day holiday, Arthur and Stella met a uniformed Portsmouth Police civil-standby officer at Darlene Pritchard's apartment and retrieved every stitch of Leo's textbooks, sweaters, and computer disks in nineteen crisp minutes. Studying side by side with Luna at the dual MagnaByte Opus desk every evening and checking in daily on speakerphone with Olivia in Lynnwood, Leo sailed through midterms healthy, rested, and whole—until Wednesday evening, November 26, when six-foot-four Olivia Walker strode beaming off the jetway at Norfolk International Airport Gate A5 with her canvas duffel slung over her shoulder, dropping straight to her knees to wrap Leo, Luna, and Stella in one unbroken Thanksgiving embrace before December's Québécois French lessons began.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e013-c005-p001) • [← Return to the Story Crossroads](#crossroads-after-stella-disagrees-2003)*
+
+# Story Path: Clarissa Overplays Her Hand Behind the Latch — Sunday No-Bus Kemps River Drop-Off {#crossroads-path-clarissa-overplays-sunday-kemps-river-2003}
+
+*Convinced Stella is weak, Clarissa crosses the line behind Leo's locked door at 10:15 PM until Leo blasts his nightstand communicator alarm—snapping Stella awake to apologize to Luna and dump Clarissa at Kemps River Drive at 10:30 AM Sunday without knowing Route 12 never runs on Sundays.*
+
+*[← Return to the Story Crossroads](#crossroads-after-stella-disagrees-2003)*
+
+# The Sunday Bus Sign
+
+## Clarissa Overplays Her Hand & Stranded on a No-Bus Sunday
+
+### Part 1: The Nightstand Alarm & Sunday Morning on Indian River Road
+
+**Date:** 2003-10-11 at 22:15 America/New_York
+
+#### Saturday, October 11, 2003, 10:15 PM — Hubris Behind the Latch
+
+Locking her bedroom door from the inside after dinner without touching the plate Stella left outside her threshold, Luna let the cold, accusing silence down the hallway speak for itself.
+
+Out in the living room, however, Stella's five-fifteen reprimand of Luna had gone straight to Clarissa's head like cheap wine. Convinced that Stella Porter was too timid and conflict-averse to enforce her court order even under her own roof, Clarissa strutted down the hall at ten o'clock, wheeled Leo into his bedroom without letting him tell Stella goodnight, and clicked the brass privacy lock shut with a triumphant snap.
+
+Ten minutes later, once Leo lay propped in his flannel pajama shirt against the pillows, Clarissa didn't stay on her side of the quilt. Switching off the lamp so only faint orange streetlight filtered through the blinds, she climbed halfway across the mattress, braced one forearm beside Leo's pillow, and curled her left hand around the cotton hem of his pajama top.
+
+"Did you see how fast Stella put your twin in her place tonight?" Clarissa purred softly in the dark, arrogance overriding every ounce of caution her mother Darlene had hammered into her back in Portsmouth. "Even your big sister knows she can't get between us anymore, baby. Nobody's going to interrupt us tonight—and it's past time you acted like a real twenty-year-old boyfriend."
+
+Every word of Darlene's terrified living-room warning—*incapacitated... cannot consent... prison*—flashed like cold lightning inside Leo's chest as Clarissa tugged his pajama hem upward toward his ribs.
+
+This time, Leo's Quantum Communicator wasn't across the room on a dresser. It was sitting plugged into its charger twelve inches from his right elbow on the nightstand—with its external speaker volume still cranked all the way up from Saturday afternoon's living-room din.
+
+Twisting his torso sideways away from Clarissa's grip in pure, desperate refusal, Leo thrust his right hand straight across the nightstand and slammed his palm onto the red emergency quick-phrase tile at the top corner of his keyboard grid.
+
+<aac>NO! STOP! STELLA HELP ME!</aac>
+
+The synthesized voice blasted at full living-room volume straight through the hollow-core bedroom door down the quiet Virginia Beach hallway.
+
+Clarissa gasped aloud, her fingers freezing instantly as Darlene's hissed word *felony* slammed back into her brain like a wrecking ball—and two seconds later, rapid footsteps thundered down the oak hallway from *both* directions at once as Luna's bedroom door flew open alongside Stella's.
+
+*BANG! BANG! BANG!*
+
+"CLARISSA, UNLOCK THIS DOOR THIS SECOND OR I AM TAKING THE KNOB OFF WITH A HAMMER!" Stella roared through the wood, every trace of cautious appeasement incinerated in half a heartbeat while the brass doorknob rattled furiously under her hand.
+
+White-faced and trembling with sudden, cold-sweat terror of prison bars, Clarissa scrambled backward off the mattress, yanked the privacy lock open, and stumbled two steps back as Stella and furious, pajama-clad Luna burst into the room together and flicked the overhead light switch on.
+
+"He—he just had a bad nightmare and bumped his talker!" Clarissa stammered shrilly, smoothing her sleeves with shaking hands.
+
+Sitting upright against the headboard clutching his pajama shirt flat over his chest, Leo looked straight past Clarissa into Stella's horrified eyes and typed swiftly across his nightstand keyboard:
+
+<aac>Not dream. She tried to pull my shirt off. Said even Stella could not stop her. Luna was right. Make her leave.</aac>
+
+Silence dropped across the bedroom like a guillotine blade. Stella looked at Leo's trembling hands, looked at Clarissa's guilty, bloodless face, and then looked at Luna standing fierce and vindicated beside the doorframe.
+
+"Pack every item you brought into this house right now and sit on the living-room sofa where I can see you until sunrise," Stella said, her voice so cold and lethal that Clarissa didn't dare utter a syllable of protest as she snatched her canvas bag off the chair and scurried out of the bedroom. Turning straight to Luna and Leo, Stella knelt between them with hot tears stinging her lashes. "Nobody goes near you again, buddy—Luna and I are staying right in here with you all night, and first thing tomorrow morning she is gone forever."
+
+***
+
+#### Sunday, October 12, 2003, 10:30 AM — The No-Service Curb
+
+After standing watch in shifts while Leo slept safely anchored between both sisters behind a wedged chair, Stella didn't wait for Monday, and she certainly didn't offer Clarissa a thirty-minute chauffeur ride across the river to Portsmouth.
+
+At ten-twenty Sunday morning—after wrapping Luna in a tearful, fiercely contrite kitchen hug ("You warned me three times, Lu, and you saved him—I am so sorry I ever doubted you")—Stella opened the front door, tossed Clarissa's zipped overnight bag onto the back floorboard of the blue Holt Sentinel, and pointed one rigid finger toward the rear door.
+
+"Get in," Stella ordered flatly. "I am dropping you at the bus stop out on Indian River Road, my grandfather and Portsmouth Police are picking up Leo's boxes tomorrow, and if you ever dial our number or come within fifty yards of Leo at CCHR, my lawyer is walking your statement from last night straight into the Commonwealth's Attorney's office."
+
+Six icy, wordless minutes up Centerville Turnpike and west along Indian River Road brought the blue Sentinel to the concrete sidewalk beside the blue-and-white CVTA pole at Indian River Road and Kemps River Drive at ten-thirty Sunday morning. Because Stella Porter drove everywhere she went and didn't know a single Hampton Roads transit route or weekend timetable—knowing only that buses stopped by that blue sign during the week—Stella waited strictly until Clarissa climbed out onto the sunny curb with her bag, locked all four doors with an audible *clack*, and made a clean U-turn back toward Charlestowne Lakes South.
+
+Left standing beside the strip-center intersection glaring after Stella's taillights, Clarissa marched smugly over to the metal signpost expecting a twenty-minute wait into Norfolk—only for her stomach to drop clean through her sneakers as she read the small printed aluminum placard bolted beneath the route number: *ROUTE 12 — MONDAY THROUGH SATURDAY SERVICE ONLY. NO SUNDAY OR HOLIDAY SERVICE.*
+
+Not one single bus was coming down Indian River Road all Sunday long. Marooned miles out in suburban Virginia Beach with heavy canvas straps digging into her shoulder and zero options left, Clarissa had to pull out her cell phone on the empty sidewalk and endure her mother Darlene's volcanic Sunday-morning fury before Darlene drove all the way across from Portsmouth to drag her home in disgrace.
+
+### Part 2: Sibling Weekend Reset & Gate A5 Thanksgiving
+
+**Date:** 2003-10-12 at 11:30 America/New_York
+
+#### Sunday, October 12 – Thursday, November 27, 2003 — Healed & Unbroken
+
+When Stella walked back through the front door on Daniel Maloney Drive at ten-forty-five Sunday morning, the first thing she did was strip every sheet off Leo's bed for the wash, open the windows wide to the crisp autumn breeze, and hand Luna complete command of the Sibling Weekend reset menu—extra-cheese pizza, whole-milk hot cocoa, three unhurried hours on speakerphone with cheering Olivia in Lynnwood, loud MagnaByte GraphiPrint fanfold runs, and every Fractured Prisms LP on the shelf through Columbus Day Monday.
+
+After Grandpa Arthur and Stella cleared Leo's belongings out of Portsmouth with a uniformed civil-standby officer Tuesday morning, the three Porter siblings moved through October and November closer and more united than ever—culminating on Thanksgiving Eve, November 26, when six-foot-four Olivia Walker stepped beaming off her flight at Norfolk International Airport Gate A5 into Leo's open arms to complete their four-walled Virginia Beach household ahead of December's Québécois French lessons.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e013-c005-p001) • [← Return to the Story Crossroads](#crossroads-after-stella-disagrees-2003)*
+
+# Story Path: Lock the Door in Cold Heartbreak Through Tuesday's Departure Back to Portsmouth {#crossroads-path-bitter-rift-into-tuesday-2003}
+
+*Betrayed after three ignored warnings, Luna refuses to sit at Stella's table while Clarissa gloats all weekend—memorizing the emergency TTY protocol solely for Leo's sake before Tuesday's silent Kemps River drop-off leads into November's cross-country crisis.*
+
+*[← Return to the Story Crossroads](#crossroads-after-stella-disagrees-2003)*
+
+# The Fractured Weekend
+
+## Locked Doors, Cold Silence, & Tuesday at Kemps River Drive
+
+### Three Warnings Ignored & Tuesday at Kemps River Drive
+
+**Date:** 2003-10-11 at 18:00 America/New_York
+
+#### Saturday Night, October 11 – Tuesday, October 14, 2003 — Cold Hallway
+
+Luna didn't unlock her bedroom door for dinner, and when Stella knocked softly at eight o'clock holding a warm plate of reheated spaghetti, Luna's voice came through the painted wood flat, low, and sharper than broken glass.
+
+"Leave it on the hall table, Stella. I tried Wednesday night, I tried at eight-fifteen this morning, and I tried when she grabbed his arms. You chose keeping a snake comfortable over your own sister. Don't ask me to sit out there and watch her gloat."
+
+Out in the living room, Clarissa savored every second of the rift she had wedged between the two Porter sisters—sitting curled beside Leo's wheelchair with a smug little half-smile, tilting his chin up to press a hard, possessive kiss against his mouth right when Stella walked back out of the hallway, and checking the CVTA website after supper only to scoff aloud when she discovered Columbus Day Monday ran a Saturday schedule without Portsmouth's weekday-only Route 85.
+
+"We'll wait for regular weekday buses Tuesday morning," Clarissa declared stiffly, refusing Stella's offer to drive them across the river Monday.
+
+Behind Leo's locked bedroom door late Saturday night, emboldened by her living-room victory, Clarissa leaned across Leo in the dark and hooked her fingers under the cotton hem of his t-shirt, whispering fiercely that nobody in this house could keep them apart—until Stella's restless footsteps paced right past the thin hollow-core bedroom door in the quiet hallway outside, freezing Clarissa's hand mid-inch as her mother Darlene's terrified Portsmouth warning (*incapacitated... felony... prison*) slammed cold water straight through her veins and forced her to drop his shirt hem and roll irritably away.
+
+Late Sunday night, too heartbroken at Stella to sleep in the master bedroom yet refusing to abandon her twin's safety even through a rift, Luna slipped quietly into Stella's doorway just long enough to hear—and memorize word for word—Stella's urgent whispered contingency about accepting a three-way operator-assisted TTY collect call from Leo at any hour of the day or night, nodding once with fierce, tear-bright eyes before returning silently to her room.
+
+At seven o'clock Tuesday morning, Stella knelt swiftly beside Leo's wheelchair while Clarissa tapped her sneaker in the foyer, whispering the exact same zero-collect emergency TTY protocol to Leo (`<aac>Operator call. Maybe TTY phone if AAC broken. Understand</aac>`). Because there was no bus stop anywhere near Daniel Maloney Drive in Charlestowne Lakes South—and Stella refused to let Clarissa push Leo three miles along Centerville Turnpike and Indian River Road—Stella drove them six suffocatingly silent minutes out to the blue-and-white CVTA pole at Indian River Road and Kemps River Drive.
+
+On the concrete curb beside Kemps River Drive, Luna finally threw open the rear car door and wrapped Leo in a fierce, desperate hug that trembled with unspoken warning, shooting Stella one raw, aching look before Clarissa yanked Leo's push-handles toward the signpost for Route 12 to Liberty Street and the five-bus slog back to Portsmouth—leaving Stella staring through the windshield with a cold, sickening dread twisting in her stomach that Luna had been right all along.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e012-c004-p001) • [← Return to the Story Crossroads](#crossroads-after-stella-disagrees-2003)*
+
+***
+
+*End of Story Path: Stella Panics & Disagrees — Ordering Betrayed Luna to Her Bedroom. [← Return to the Story Crossroads](#crossroads-stella-reaction-to-get-out-2003)*
+
+***
+
+*End of Story Path: Luna's Twice-Bottled Rage Explodes: Scream 'GET OUT!' & Block Clarissa. [← Return to the Story Crossroads](#crossroads-sibling-weekend-2003)*
 
 # Story Path: Freeze in Dread of Retaliation & Whisper the Emergency TTY Lifeline Before Tuesday {#crossroads-path-endure-sibling-weekend-2003}
 
@@ -15606,7 +16100,7 @@ After the dishes were stacked and the autumn rain began tapping softly against t
 
 ## The Hijacked Plan
 
-### Part 5: A Forceful Kiss, Locked Doors, & Tuesday Morning Departure
+### Part 6: A Forceful Kiss, Locked Doors, & Tuesday Morning Departure
 
 **Date:** 2003-10-11 at 17:15 America/New_York
 
@@ -15634,7 +16128,15 @@ The rest of Sunday passed under an oppressive cloud. At dinner, Stella served re
 
 "Absolutely not," Clarissa snapped. "We are *not* getting back in the car with you or Luna. We'll wait for the regular weekday service on Tuesday morning."
 
-Minutes after the lock clicked shut on Leo's bedroom door for the night, a soft knock sounded at Stella's master bedroom. Luna stood in the hallway clutching her pillow, her face small and miserable. "Stella? Can I stay in here tonight with you? Knowing she's still here... I just can't."
+Behind the locked hollow-core door of Leo's old bedroom, Clarissa's fury over the holiday bus banner curdled into reckless, territorial defiance. Once Leo lay flat under the sheet in his t-shirt and flannel pajama pants, Clarissa clicked off the lamp, leaned heavily across his chest in the dark, and curled her fingers around the cotton hem of his shirt.
+
+"Your sisters think locking me under their roof until Tuesday gives them power over us," Clarissa whispered against his ear, her breath hot and trembling with spite as she tugged the cotton hem two inches upward. "You belong to *me*, Leo—not Stella, and not Luna."
+
+Leo went stone-rigid beneath the quilt, turning his face away with a ragged, terrified hitch in his throat—and right on cue, two oak floorboards creaked clearly three feet outside the thin hollow-core bedroom door as footsteps paused in the quiet hallway.
+
+Clarissa froze, her fingers locking mid-inch. Through the narrow gap beneath the door frame, soft hallway light shifted across the carpet—Luna walking past with her pillow, followed two seconds later by Stella's clear, alert voice opening the master bedroom door twenty feet away. Sitting inside the home of Leo's plenary court-appointed legal guardian with thin drywall on every side, Darlene's terrified hiss from Portsmouth slammed straight into Clarissa's ribs: *A judge has said he can't consent... It's called rape, and they put you in prison for a very, very long time.* Realizing one muffled cry or one bumped wall would bring Stella and the Virginia Beach Police crashing through that latch inside five minutes, Clarissa lost her nerve completely, dropped Leo's shirt hem with a bitter exhale, and rolled tightly to the far edge of the mattress with her back turned.
+
+Out in the hallway, that soft knock had just sounded at Stella's master bedroom. Luna stood in the hallway clutching her pillow, her face small and miserable. "Stella? Can I stay in here tonight with you? Knowing she's still here... I just can't."
 
 "Of course you can," Stella whispered, pulling her sister onto the king-sized bed. After holding Luna while she whispered how fiercely she hated what Clarissa was doing to her twin, Stella propped herself up on one elbow in the dim light.
 
@@ -15658,7 +16160,15 @@ At seven o'clock Tuesday morning, while Clarissa paced impatiently in the hall w
 
 <aac>Operator call. You pay. Maybe use TTY phone if AAC broken. Okay. Understand,</aac> Leo typed, nodding earnestly before Clarissa pounded on the door yelling about the bus.
 
-Minutes later, after Stella and Luna wrapped Leo in tight goodbye hugs at the threshold, Clarissa yanked his wheelchair handles down the ramp toward the CVTA stop to begin the long multi-bus transfer back across the water to Portsmouth—Leo glancing back once over his shoulder at his two sisters before disappearing around the corner.
+Because there was no public bus stop anywhere inside Charlestowne Lakes South—and Stella flatly refused to let Clarissa push Leo's manual wheelchair three miles along the narrow shoulders of Centerville Turnpike and Indian River Road in rush-hour traffic—Clarissa grudgingly endured six minutes of dead, arctic silence in the back seat of the Holt Sentinel while Leo rode safely up front one last time out to the CVTA sign at Indian River Road and Kemps River Drive. After Stella and Luna climbed out on the sidewalk to wrap their brother in fierce goodbye hugs, Clarissa yanked Leo's push-handles toward the curb pole to wait for Route 12 toward Liberty Street and the grueling five-bus transfer back to Portsmouth—Leo glancing back once over his shoulder at his two sisters as the Sentinel pulled reluctantly away.
+
+***
+
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e012-c004-p001}
+
+***
+
+# The Clarissa Nightmare
 
 ## The Trip Proposal
 
@@ -15791,6 +16301,10 @@ Two hours later, cruising smoothly eastward at thirty-one thousand feet toward N
 
 Best of all, when Stella called Lynnwood, Washington on Saturday night to tell Olivia what had happened in Nashville, twenty-one-year-old Olivia didn't wait until spring break. Within forty-eight hours she finalized her mid-year transfer paperwork, shipped her books east, and walked six-foot-four and beaming off the jetway at Norfolk International Airport Gate A5 on Wednesday evening, November 26—kneeling straight down beside Leo, Luna, and Stella to turn Thanksgiving Day in Virginia Beach into a joyous, unbroken four-person homecoming with Québécois French lessons waiting right around the corner in December.
 
+*[If continuing from Story Path: Bitter Rift Into Tuesday 2003:]*
+
+Back inside the quiet kitchen on Daniel Maloney Drive that first night home, Stella pulled Luna into a fierce, tearful hug before either of them took off their coats—apologizing from the bottom of her heart for scolding Luna back on Sibling Weekend when Luna had tried three times to warn her how evil Clarissa truly was, healing every trace of October's rift for good.
+
 ***
 
 *Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e013-c005-p001) • [← Return to the Story Crossroads](#crossroads-nashville-terminal-tty-2003)*
@@ -15891,6 +16405,10 @@ At ten-thirty Sunday morning, rapid footsteps echoed down the polished hospital 
 "Never letting you out of our sight again, twin," Luna whispered thickly against his temple, pressing her round glasses briefly against his cheek before checking twice that his Quantum Communicator sat gleaming and completely unscratched on the rolling overbed tray.
 
 Flying home together from regional Kansas skies into Norfolk on Monday afternoon, Leo rolled back through Stella's front door in Virginia Beach whole, uninjured, and deeply anchored. While family attorney Sarah Jenkins immediately entered a permanent Virginia Beach Circuit Court protective order barring Clarissa Pritchard from contacting Leo or setting foot near his classes, twenty-one-year-old Olivia Walker reacted to Stella's Sunday-night phone call in Lynnwood by accelerating every plan she had quietly been nurturing all autumn—shipping her books east, boarding a cross-country jet into Norfolk International Airport Gate A5 on Thanksgiving Eve, and folding her six-foot-four frame straight around Leo, Luna, and Stella so all four pillars of the Fortress stood united under one roof before December's first French lesson began.
+
+*[If continuing from Story Path: Bitter Rift Into Tuesday 2003:]*
+
+Back inside the quiet kitchen on Daniel Maloney Drive that first night home, Stella pulled Luna into a fierce, tearful hug before either of them took off their coats—apologizing from the bottom of her heart for scolding Luna back on Sibling Weekend when Luna had tried three times to warn her how evil Clarissa truly was, healing every trace of October's rift for good.
 
 ***
 
@@ -16164,7 +16682,7 @@ Something in her face changed. It wasn't pity. It was repulsion.
 
 Her fantasy of the "grateful, adoring boyfriend" shattered against the reality of his fear. She realized that if she continued, she wouldn't be making love; she would be assaulting a helpless person who was terrified of her.
 
-The reality of it—the ugliness of it—suddenly pierced her narcissism. She got cold feet.
+At that exact second, the old box-spring coils let out a sharp metallic groan—and right outside the thin guest-room door, Aunt Maureen's slippers paused audibly on the upstairs hallway runner before knocking once against the trim ('Clarissa? Everything alright in there?'). Between Leo's raw terror beneath her hands, her aunt standing two feet beyond the latch, and Darlene's hissed promise of a felony prison cell roaring back into her ears, the ugliness and catastrophic peril of what she was doing pierced straight through her narcissism. She got cold feet.
 
 "Ugh," she groaned, a sound of pure frustration and disgust.
 
@@ -17429,6 +17947,10 @@ Exhausted but content, the four of them convened once more in Stella's bedroom. 
 "Okay," Stella murmured drowsily, reaching for the nightstand. "Alarm clock... Set for... 4:00 AM? Gotta hit those 5 AM doorbuster sales!"
 
 A sleepy groan came from Luna, but Olivia just chuckled softly. Leo just snuggled deeper between Luna and Olivia, a small, contented sigh escaping him. Safe, loved, and finally home, surrounded by his entire protective circle, he drifted off to sleep almost instantly, the promise of new clothes and a haircut a pleasant thought, but secondary to the profound peace of simply being right where he belonged.
+
+*[If continuing from Story Path: Bitter Rift Into Tuesday 2003:]*
+
+Out in the quiet hallway once Leo's breathing had finally steadied into deep Thanksgiving sleep beside Olivia, Stella reached out with trembling fingers, caught Luna's sleeve beneath the hall nightlight, and pulled her little sister into a fierce, tear-choked embrace. "You told me three times in October what she was, Lu, and I silenced you when I should have thrown her out that door," Stella whispered raggedly against Luna's hair. "I am so, so sorry. Never stop shouting when your gut goes off—I will never doubt you again as long as I live." Feeling the last shard of October ice melt clean out of her chest, Luna hugged her older sister tight and nodded once in the warm dark.
 
 ## Black Friday Restoration
 
@@ -19475,7 +19997,7 @@ Olivia looked on, a sense of awe washing over her. She had just witnessed someth
 
 The Virginia Beach Circuit Courtroom was a place of quiet mahogany paneling and measured procedure—worlds removed from the noisy college hallways outside. At the petitioner's table sat Sarah Jenkins alongside Stella and six-foot-four Olivia Walker, while Luna, Leo, Arthur, and Eleanor sat together in the front oak bench directly behind the brass rail.
 
-<!-- @if-path: stella-invokes-guardianship-friday-pickup-2003, stella-kicks-clarissa-out-saturday-morning-2003, luna-screams-get-out-2003, nashville-tty-extraction-2003, colby-plaza-rescue-2003 -->
+<!-- @if-path: stella-invokes-guardianship-friday-pickup-2003, luna-refuses-own-room-sleeps-with-leo-2003, stella-kicks-clarissa-out-saturday-morning-2003, luna-screams-get-out-2003, luna-calls-arthur-and-eleanor-2003, clarissa-overplays-sunday-kemps-river-2003, nashville-tty-extraction-2003, colby-plaza-rescue-2003 -->
 First on the morning docket, the presiding judge reviewed the certified law-enforcement and guardianship record documenting Clarissa Pritchard's unauthorized interference the previous autumn and signed a permanent Virginia Circuit Court protective order barring Clarissa Pritchard from initiating contact with Leo Porter or setting foot near his classes or residence. With that iron boundary entered permanently into the Commonwealth record, the clerk called the second caption on Sarah Jenkins's filing.
 
 * * *
