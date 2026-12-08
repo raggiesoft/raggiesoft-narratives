@@ -8,18 +8,19 @@ tags:
   - ghost-hugs
   - one-person-protocol
 title: "The Gastric Emptying Crisis (The Ghost Hugs)"
-date_in_universe: "Future Timeline"
-location: "Hospital Outpatient Nuclear Medicine Department"
+date_in_universe: "Post-May 2009 (After Heather's CCHR Nuclear Medicine Graduation in Virginia Beach)"
+location: "UP Medical Outpatient Nuclear Medicine Department (Charlottesville, VA)"
 characters_present:
   - Matt Miller (The Patient)
   - Shiloh Brooks (Player Two / In-Room Advocate)
-  - Heather Bouchard (The Technologist / Former Safe Person)
+  - Heather Bouchard (The Technologist / Former 1999–2000 CCC Safe Person, Returned After 2007–2009 CCHR)
   - Sarah Miller (The Charge Nurse / Waiting Room)
+  - Courtney Evans (Partner & Kids House Recovery Anchor)
 status: canonical
 ---
 
-Suffering from severe, unexplained nausea and an inability to process his meticulously predictable meals, Matt Miller is scheduled for an outpatient Gastric Emptying Study. 
-*   **The Intelligence Failure:** The family operates with a zero-risk geographic routing policy. Had Chloe or Sarah known that Heather Bouchard was employed as a technologist at this specific hospital, the facility would have been instantly blacklisted. They would have driven Matt completely out of Charlottesville to execute the procedure. Because hospital staffing schedules are private, the family walked blindly into the trap.
+Suffering from severe, unexplained nausea and an inability to process his meticulously predictable meals, Matt Miller is scheduled for a four-hour outpatient Gastric Emptying Study. 
+*   **The Cross-Novel Intelligence Failure (`CCC` $\rightarrow$ `CCHR` $\rightarrow$ `UP Medical`):** Following the Spring 2000 CCC Crash in Charlottesville, Heather and Hailey Bouchard had eventually moved down to Virginia Beach—where Heather completed her Nuclear Medicine Technology degree at **Community College of Hampton Roads (`CCHR`)** from `2007–2009` (`/books/rachel` `e018`)—before quietly moving *back* to Charlottesville to take a hospital technologist job at UP Medical. The Miller/Brooks family operates with a zero-risk geographic routing policy: had Chloe, Courtney, or Sarah known Heather Bouchard had returned from Tidewater and was employed as a Nuclear Medicine Technologist at this hospital, the facility would have been instantly blacklisted and they would have driven Matt out of Charlottesville for the scan. Because hospital staffing schedules are private, the family walked blindly into the trap.
 *   **The Division of Forces:** When Matt is called back from the main outpatient waiting room by a general radiology assistant, the family executes their standard "One-Person" protocol. 
 *   **The Anchor:** Sarah Miller, functioning as the overarching "Charge Nurse," remains in the main hospital waiting area. 
 *   **Player Two:** Shiloh Brooks pushes Matt's manual wheelchair through the double doors and into the isolated, sterile Nuclear Medicine camera suite. The assistant informs them the technologist will be right in, and closes the heavy door.
@@ -40,8 +41,8 @@ Once Matt's vocal meltdown subsides into exhausted, heavy breathing, the true ps
 *   **The Rejection of Physics:** Every single time she touches him, his muscle memory instinctively begs him to lean forward and hug her. He is forced to actively, physically fight his own dyspraxic body and his emotional exhaustion to remain perfectly rigid for the camera. And the exact second his posture is squared, Heather's hands vanish, leaving him completely exposed while Shiloh tightly holds his hand.
 
 The most agonizing aspect of the four-hour procedure is Matt's inability to logically process his own grief. His internal architecture dictates that if a system is whole, it should not output error codes.
-*   **The Optimized System:** Matt’s current reality is flawlessly optimized. He is surrounded by his fiercely protective matriarchal phalanx. Furthermore, the Pelletier twins have successfully earned their clearance, integrating into the flock so deeply that they routinely sleep on the living room gymnastic mat. The sanctuary is complete.
-*   **The Mathematical Disconnect:** To his logical processor, the void left by Heather's departure was successfully filled by the Pelletier twins. Therefore, his brain cannot compute why seeing Heather again still triggers an immediate, visceral `Err 6 - Overflow` meltdown. 
+*   **The Optimized System:** Matt’s current reality is flawlessly optimized. He lives surrounded by Courtney and his fiercely protective matriarchal phalanx, and Elise and Elodie Pelletier have earned their second and third non-family clearances to integrate seamlessly into the flock on the living room gymnastic mat. The sanctuary is complete.
+*   **The Mathematical Disconnect:** To his logical processor, his life with Courtney, his cousins, and the Pelletier twins is whole and overflowing with love. Therefore, his brain cannot compute why seeing Heather again years later still triggers an immediate, visceral `Err 6 - Overflow` meltdown. 
 *   **The Phantom Pain:** He does not understand that human heartbreak defies Visual Basic architecture. Because Heather's departure lacked any logical cause or closure, the original `Syntax Error` was never successfully debugged. Her presence in the imaging room forces his processor to endlessly loop an unresolvable equation, causing a deep, exhausting phantom pain that no amount of current system stability can overwrite.
 
 When the heavy doors finally open, Shiloh pushes a completely shattered Matt out into the waiting room. His system is completely depleted, his battery at zero percent, and he is physically trembling from the exhaustion of the four-hour procedure and his `Err 6` meltdown. 
@@ -52,8 +53,8 @@ When the heavy doors finally open, Shiloh pushes a completely shattered Matt out
 The exact second the front door of the house clicks shut behind them, the sterile trauma of the hospital is neutralized by the absolute warmth of the family ecosystem. 
 *   **The Triage:** Sarah and Shiloh do not even bother transferring Matt to his usual command center. They bypass the PC setup entirely and move him straight to the living room. 
 *   **The Gymnastics Mat:** Matt is carefully lowered out of his wheelchair and onto the large, foam gymnastics mat. This is the designated safe zone. 
-*   **The Absolute Embrace:** The rest of the women in the house immediately deploy. There are no questions asked; they recognize the catastrophic drop in his baseline. Chloe and Jessica flank him, while Elise and Elodie Pelletier—having fully earned their clearance in the core sanctuary—seamlessly integrate into the recovery effort. 
-*   **The True Hugs:** In stark, healing contrast to the clinical "ghost hugs" he endured for four hours, the flock surrounds him in a literal pile of deep-pressure therapy. The twins, the cousins, and the Husky pack provide the grounded, unconditional, tactile safety that Heather refused to give him, slowly bringing his system back online.
+*   **The Absolute Embrace:** The rest of the women in the house immediately deploy. There are no questions asked; they recognize the catastrophic drop in his baseline. Courtney drops straight onto the mat beside him to cradle his hands, Chloe and Jessica flank him, and Elise and Elodie Pelletier—having earned their second and third non-family clearances in the core sanctuary—seamlessly integrate into the recovery effort. 
+*   **The True Hugs:** In stark, healing contrast to the clinical "ghost hugs" he endured for four hours, Courtney, the cousins, the Pelletier twins, and the Husky pack surround him in a literal pile of unconditional deep-pressure therapy, slowly bringing his system back online.
 
 When the four-hour procedure finally concludes, Shiloh pushes Matt's manual wheelchair out through the heavy double doors into the main outpatient waiting room. 
 *   **The Immediate Read:** Sarah Miller—functioning as the 6'4" Charge Nurse and Primary Protector—takes one look at her brother. Seeing his locked jaw, exhausted posture, and the shattered look in his eyes, she instantly knows the perimeter was breached. 
@@ -75,8 +76,8 @@ The exact second the front door of the house clicks shut behind them, the steril
 *   **Kodiak's Anchor:** Kodiak, the stoic 75-pound anchor of the pack, instantly recognizes the catastrophic drop in Matt's baseline. Operating with clinical precision, he is the first one on the mat, heavily draping his entire body weight across Matt’s legs to provide immediate, grounding deep-pressure therapy. 
 *   **The Unspoken Truce:** The house falls into an uncharacteristic, profound silence. Echo, the highly vocal Husky who typically fills the halls with dramatic yodels and screams, completely drops her theatrics. Recognizing the emergency, she abandons her usual post outside Bedroom 2 and silently curls up against Matt's side. 
 *   **The Apex Ceasefire:** Even the Vivarium in Bedroom 5 respects the lockdown. Admiral, the highly territorial Tokay Gecko who routinely engages in deafening acoustic warfare with Echo, emits no territorial barks. The apex predator suspends his lectures on the chain of command, allowing the house to remain perfectly, peacefully quiet for Matt's processor to reboot.
-*   **The Tactical Puppy Pile:** Maverick, the hyper-athletic instigator, deliberately wedges himself directly into the growing pile on the mat. He refuses to move until he is comfortably anchored against Matt and the Pelletier twins, completing the physical perimeter. 
-*   **The True Hugs:** In stark, healing contrast to the cold, clinical "ghost hugs" he endured for four hours, Matt is completely engulfed. The twins, the cousins, and the unified Husky pack provide the grounded, unconditional, tactile safety that Heather could not give him, slowly bringing his system back online.
+*   **The Tactical Puppy Pile:** Maverick, the hyper-athletic instigator, deliberately wedges himself directly into the growing pile on the mat. He refuses to move until he is comfortably anchored against Matt, Courtney, and the Pelletier twins, completing the physical perimeter. 
+*   **The True Hugs:** In stark, healing contrast to the cold, clinical "ghost hugs" he endured for four hours, Matt is completely engulfed. Courtney, the cousins, the Pelletier twins, and the unified Husky pack provide the grounded, unconditional, tactile safety that Heather could not give him, slowly bringing his system back online.
 
 Six months later, Sarah and Shiloh pack up the Vanguard LogicPad and drive the 70-mile tactical convoy down Interstate 64 to MCV in Richmond for the repeat study. 
 *   **The Clean Environment:** With Heather completely removed from the geographic equation, Matt is able to remain in a regulated, parasympathetic state during the procedure. 

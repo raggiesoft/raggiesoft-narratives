@@ -20,6 +20,7 @@ The University of the Piedmont serves as the prestigious, historic flagship publ
 *   **The Tenured Anchor:** Dr. Katrina Brooks is a Tenured Professor at The University of the Piedmont. Her long-standing presence commands immense respect, making her family's formidable reputation an open secret among the staff.
 *   **The Academic Strategist:** Chloe Brooks navigates the campus with absolute unbothered energy, completely unfazed by the Greek life or the campus rumors about her family.
 *   **The Medical Pipeline:** As Sarah Miller pursues her future MD, the university's massive Hospital system serves as the ultimate academic and clinical backdrop for her ruthless ambition.
+*   **The Merit Scholar (`Fall 1999+`):** **Courtney Evans** attends *The* University of the Piedmont on an academic merit scholarship while living off-campus at **The Kids House**—attending daytime lectures at `UP` while Matt and Shiloh commute to `Charlottesville Community College (CCC)` during `1999–2000`, then reuniting with them on the `UP` grounds when Matt and Shiloh transfer in `Fall 2000`.
 
 The university's athletic culture is defined by an elite, historic arrogance and a very specific, deeply entrenched terminology.
 *   **The Official Mascot (The Chancellors):** Officially, the university's athletic teams are the **Chancellors**, donning pristine Navy Blue and Old Gold uniforms. 

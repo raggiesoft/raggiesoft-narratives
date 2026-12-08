@@ -7,7 +7,7 @@ tags:
   - the-safe-variable
   - husky-diplomat
   - pelletier-twins
-  - life-partners
+  - clearance-protocol
 character_names: ["Elise Pelletier", "Elodie Pelletier"]
 aliases: ["The Safe Variable (Elise)", "The Husky Diplomat (Elodie)"]
 creation_date: "1980" (Approximate)
@@ -18,8 +18,8 @@ status: active
 *   **Physiology:** Dicephalic parapagus twins (Two distinct minds sharing a single physical chassis)
 *   **Gender:** Female 
 *   **Heritage:** French-Canadian
-*   **Affiliation:** Charlottesville Community College (CCC)
-*   **Role:** Life Partners to Matt Miller / Honorary Flock Members
+*   **Affiliation:** Charlottesville Community College (CCC) & *The* University of the Piedmont (UP)
+*   **Role:** Trusted Inner-Circle Best Friends to Matt & Courtney (2nd & 3rd Non-Family Clearances After Courtney Evans) / Honorary Flock & *Crimson Node* Collaborators
 
 While they occupy a single physical form with a standard female footprint, Elise and Elodie operate as two completely independent legal and psychological entities with a complex, highly specialized internal architecture.
 *   **Skeletal Structure & The Inner Pair:** They have two completely separate spinal columns running parallel all the way down, anchoring into a massive, fused pelvic ring with four distinct hip sockets. The two inner sockets house "The Inner Pair" (the tripodes)—vestigial inner legs that terminate just below the knee. When seated, these inner legs rest comfortably on the cushion between their functional outer legs without dragging on the floor.
@@ -40,13 +40,11 @@ The twins are permanently embedded in the "One of the Girls" protocol, seamlessl
 *   **Pack Acceptance:** The dogs view both twins as authorized flock members. Kodiak uses their shared lower body as a secondary weighted blanket, draping his massive 75-pound frame across their legs. 
 *   **Echo's Protocol:** Echo, the highly vocal siren, initially mirrored Elodie's tilted head in canine confusion. Now, she accepts it. Elodie routinely engages in mock-serious debates with the dog, using calm French-Canadian logic to counter Echo's deafening yodels.
 
-Because Matt is legally incapacitated and unable to sign a marriage license, Elise and Elodie bypassed legal bureaucracy to become his permanent, chosen life partners. 
-*   **The Child-Free Consensus:** Recognizing that an infant would introduce catastrophic, unpredictable variables into Matt's environment, they consciously remain child-free. This clinically pragmatic choice prioritizes his neurological safety and protects their own physiological baseline from massive systemic strain.
-*   **The Three-Ring Consensus:** To honor their distinct identities and unified devotion, they exchanged three rings during a formal commitment ceremony. Matt placed a ring on Elise's right hand and Elodie's left hand, while the twins coordinated their hands to slide a ring onto Matt's finger. These rings serve as a permanent, tangible data point of safety for Matt's autistic processing.
-*   **The Tactile First Dance:** During their banquet reception, their "first dance" bypassed traditional footwork to accommodate Matt's dyspraxia. Sitting at eye level with his manual wheelchair, they provided a sustained, rhythmic deep-pressure hug as they swayed, communicating their love entirely through his native tactile language. 
+Alongside Courtney Evans (Matt's partner and the first non-family member to earn Kids House clearance), Elise and Elodie earned permanent honorary-sister status inside the Albemarle sanctuary as the **second and third** non-family members ever granted unrestricted solo trust with Matt.
+*   **Unshakeable Platonic Loyalty:** Completely respecting Matt and Courtney's bond as well as Sarah and Shiloh's guardianship hierarchy, Elise and Elodie bring zero social drama—only steady, rock-solid companionship in UP labs, on the living-room gymnastic mat, and inside the Garage Studio (where they lay down guest duet vocals and dual-synthesizer parts on Track 14, *"The Clearance Protocol"*).
+*   **Tactile Grounding Fluency:** Sitting at eye level beside Matt's manual wheelchair whenever the campus or outside world grows loud, the twins use his native double-tap confirmation protocol and calm, synchronized verbal cues to keep his sensory baseline steady.
 
 The family's acceptance of the twins extends to the highest levels of medical and personal trust.
-*   **Dual MAR Profiles:** Despite sharing a bloodstream and a synchronized physical cycle, Sarah honors their individual legal and psychological identities by maintaining two entirely separate Medication Administration Record (MAR) profiles on the Archway 2000 Essential desktop. 
-*   **Baseline Regulation:** Their birth control is strictly managed and logged within these separate MAR profiles, ensuring physiological regulation and minimizing chaotic hormonal variables. 
-*   **The Ultimate Trust:** The family's trust in Elise and Elodie is absolute. Even though Matt's legal incapacity means he may never be formally granted permission for sexual intimacy, the family implicitly trusts the twins completely with his most vulnerable boundaries. They are no longer just emergency proxies; they are the core of his ecosystem.
-*   **The Inner Circle Firewall:** By choosing Matt, they structurally upgraded their status. They are the *only* non-family females to completely bypass Sarah's zero-tolerance firewall and be granted unrestricted inner-circle status
+*   **Dual MAR Profiles:** Whenever Elise and Elodie stay over at the Kids House during marathon study or recording weekends, Sarah honors their individual legal and psychological identities by maintaining two entirely separate emergency medical and Medication Administration Record (MAR) profiles on the Archway 2000 Essential desktop.
+*   **Baseline Regulation:** Their synchronized medication schedule is logged across those separate profiles so Sarah and Shiloh can support them seamlessly if ever needed.
+*   **The Ultimate Trust:** The family's trust in Elise and Elodie is absolute. Together with Courtney (`Clearance #1`), Elise (`Clearance #2`) and Elodie (`Clearance #3`) are the *only* non-family women to bypass Sarah's zero-tolerance firewall and hold unrestricted inner-circle solo clearance in Matt's ecosystem.

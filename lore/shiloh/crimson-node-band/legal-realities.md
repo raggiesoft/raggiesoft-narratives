@@ -20,7 +20,7 @@ While Crimson Node exists narratively as an all-female band operating out of a 1
 *   **The Session Band:** Suno AI serves as the project's digital session band, executing the musical generation based strictly on the parameters, lyrics, and prompts engineered by the human architect.
 
 The project maintains a strict ethical guardrail regarding vocal generation. 
-*   **Synthetic Female Vocals:** To represent the in-universe female roster (Emily, Jessica, Rachel, and Shiloh), all tracks utilize purely generated, synthetic female vocals. 
+*   **Synthetic Female Vocals:** To represent the in-universe rotating female vocal roster (Emily, Jessica, Courtney, Rachel, and Shiloh, plus guest vocalists Elise and Elodie Pelletier), all tracks utilize purely generated, synthetic female vocals. 
 *   **Zero-Cloning Policy:** This methodology ensures that the project never accidentally or intentionally clones the voice, likeness, or acoustic signature of a real-life human female.
 
 The project operates on a rigid Dual Timeline to reconcile the in-universe lore with real-world intellectual property laws.

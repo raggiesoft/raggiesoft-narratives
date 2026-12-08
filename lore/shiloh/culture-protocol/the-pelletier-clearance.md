@@ -12,8 +12,8 @@ location: "The Kids House & CCC Campus"
 status: canonical
 ---
 
-Within the Miller and Brooks family ecosystem, Matt Miller is never left unattended with outsiders. The family's joint-and-several guardianship structure ensures that a biologically related, legally authorized proxy is always within physical reach to execute pivot transfers, translate his tactile communication, or block external threats. 
-*   **The Exception:** Elise and Elodie Pelletier are the sole, unprecedented exceptions to this rule. They are the only non-family members legally and socially permitted to be alone with Matt.
+Within the Miller and Brooks family ecosystem, Matt Miller is never left unattended with unvetted outsiders. The family's joint-and-several guardianship structure ensures that a biologically related, legally authorized proxy—or a battle-tested inner-circle anchor—is always within physical reach to execute pivot transfers, translate his tactile communication, or block external threats. 
+*   **The Three Non-Family Exceptions:** After **Courtney Evans** earned the very first non-family inner-circle clearance through her Senior Prom rescue, Senior Honors Night solidarity, and move into the Kids House as Matt's partner, **Elise and Elodie Pelletier** became **only the second and third non-family members in history** legally and socially permitted to be alone with Matt.
 
 This clearance was not granted instantly; it was earned through a grueling, silent vetting process overseen primarily by Sarah and Shiloh.
 *   **Phase 1 - The CCC Proving Ground:** The vetting began at the Charlottesville Community College cafeteria. The twins proved they could hold space without demonstrating neurotypical pity, treating Matt's dyspraxia and non-verbal status as standard operating reality rather than a tragedy.
@@ -21,5 +21,5 @@ This clearance was not granted instantly; it was earned through a grueling, sile
 *   **Phase 3 - The Tactile Mastery:** The final test was communication. The twins demonstrated absolute fluency in Matt's tactile language. They learned to wait for his specific double-tap green light before initiating contact and could accurately identify the tense jaw and shallow breathing that precede an `Err 6 - Overflow` meltdown.
 
 With their clearance officially stamped by the matriarchs, the twins function as fully integrated, trusted variables.
-*   **The Stand-In Rule:** If Shiloh needs to leave the room or Sarah runs an errand, Elise or Elodie can safely monitor Matt without triggering a system panic.
+*   **The Stand-In Rule:** If Shiloh needs to leave the room, Courtney is in class, or Sarah runs an errand, Elise or Elodie can safely monitor Matt without triggering a system panic.
 *   **Emergency Trust:** The family trusts the twins' judgment implicitly. If Matt were to experience distress while alone with them, the family knows Elise and Elodie would perfectly execute his required deep-pressure therapy while immediately triggering the Beeper Code protocol to summon the phalanx.

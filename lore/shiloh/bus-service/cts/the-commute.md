@@ -14,7 +14,7 @@ status: canonical
 ---
 
 The Miller/Brooks compound is strategically located in a quiet, established subdivision in northern Albemarle County, perfectly positioned within walking distance of the Route 29 North transit corridor. 
-*   **The Baseline:** Every weekday morning, Shiloh pushes Matt's manual wheelchair to the stop to catch **CTS Route 7**. 
+*   **The Baseline:** While Courtney Evans heads to daytime classes at ***The* University of the Piedmont (`UP`)** on her merit scholarship (reuniting with Matt back at the Kids House every evening), Shiloh—who registers as a fully enrolled student in every class Matt takes so zero classroom medical-aide accommodations are required—pushes Matt's manual wheelchair to the stop every weekday morning to catch **CTS Route 7**. 
 *   **The 15-Minute Safety Net:** Along with the Free Trolley, Route 7 is the backbone of the city, running a relentless 15-minute continuous loop, 7 days a week. For Matt's highly structured brain, this frequency is a vital safety net. If a morning ADL transfer runs long, there is zero system panic; the next bus is always exactly 15 minutes away.
 
 While Route 7 offers ultimate flexibility, Charlottesville Community College (CCC) is located on the far edge of the grid and is serviced exclusively by **CTS Route 1**.

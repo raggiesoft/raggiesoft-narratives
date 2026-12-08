@@ -16,10 +16,10 @@ status: canonical
 
 Located in northern Albemarle County, the Kids House is a standard 5-bedroom, 3-bathroom suburban home situated on a shared property directly adjacent to the "Adults House." It is connected to the main house via a shared, fenced backyard equipped with heavy-duty dog doors to accommodate the roaming pack of Siberian Huskies. 
 
-Because the house is occupied by seven young adults (Matt, Sarah, Shiloh, Chloe, Rachel, Emily, and Jessica), the concept of privacy has been entirely eradicated. The traditional floor plan has been radically repurposed to support Matt's physical accessibility, medical needs, and the family's communal lifestyle. 
+Because the house is occupied by eight young adults (Matt, Courtney, Sarah, Shiloh, Chloe, Rachel, Emily, and Jessica), the concept of privacy has been entirely eradicated. The traditional floor plan has been radically repurposed to support Matt's physical accessibility, medical needs, his relationship with Courtney, and the family's communal lifestyle. 
 
 The central living areas balance clinical pragmatism with traditional family structure.
-*   **The Living Room (The Hub):** Traditional beds and heavy furniture have been removed. A massive, heavy-duty foam gymnastic mat covers the floor, creating a wall-to-wall "puppy pile" that eliminates fall risks for Matt and allows the Huskies to provide deep-pressure therapy at night.
+*   **The Living Room (The Hub / The Nest):** Traditional beds and heavy furniture have been removed. A massive, heavy-duty foam gymnastic mat covers the floor, creating a wall-to-wall communal nest ("puppy pile") that eliminates fall risks for Matt and allows the Huskies to provide deep-pressure therapy at night. Every night, **Courtney climbs into the nest and sleeps curled right at Matt's side** alongside Sarah, Shiloh, the cousins, and the Huskies—honoring the strict legal boundaries of Matt's guardianship and conservatorship (`no sexual relations, no civil marriage`) while actively helping with his daily `ADLs` and tactile grounding.
 *   **The Dining Room:** In contrast to the radically altered living room, the dining room retains a traditional, massive wooden table with sturdy chairs. While Chinese takeout occasionally migrates to the mat, the dining table remains the primary gathering space for actual meals.
 *   **The Kitchen (Husky-Free Logistics):** The kitchen is heavily utilized by the cousins. To prevent absolute chaos and territorial riots, all dog food and bulk pet supplies are strictly banned from this space and managed next door in the Adults House. However, heavy-duty water bowls are maintained in the kitchen (and throughout both houses) to ensure the roaming pack remains hydrated.
 
@@ -45,10 +45,10 @@ Since no one actually sleeps in the bedrooms, the five rooms have been highly sp
 *   **Function:** A highly themed, sealed ecosystem dedicated entirely to the family's collection of fish and lizards. 
 *   **Environment:** This room operates on its own separate, climate-controlled node. The door opens into a hot, sweltering, heavily humid simulated jungle. The room is dominated by a complex, custom-built network of interconnected aquariums, terrariums, and vivariums that simulate a single, massive continuous ecosystem.
 
-With seven residents, the home's three bathrooms are fiercely divided by function.
+With eight residents, the home's three bathrooms are fiercely divided by function.
 *   **The Master Bath (Matt's Zone):** Exclusively retrofitted for Matt's survival. It features a roll-in shower, a two-person transfer bench (allowing Shiloh to assist without losing her balance), and reinforced grab bars. 
-*   **The Cousins' Baths:** The remaining two bathrooms are domains of pure, unadulterated chaos where the six women battle daily for hot water, mirror space, and hair products.
+*   **The Women's Baths:** The remaining two bathrooms are domains of pure, unadulterated chaos where Courtney and the six cousins battle daily for hot water, mirror space, and hair products.
 
 The attached garage has been entirely sealed, weather-proofed, and covered in acoustic dampening foam to serve as the family's dedicated recording studio. 
-*   **Music Production:** The space is outfitted with mixing desks and recording hardware for the family's 1980s-inspired pop and rock band, **Crimson Node**. 
-*   **The Vocal Booth:** The center of the studio features a dedicated, high-end microphone setup configured specifically for the band's female lead singer, allowing the cousins to lay down vocal tracks completely isolated from the ambient noise of the house.
+*   **Music Production:** The space is outfitted with mixing desks and recording hardware for the household's 1980s-inspired pop and rock band, **Crimson Node**. 
+*   **The Vocal Booth:** The center of the studio features a dedicated, high-end microphone setup configured specifically for the band's rotating female vocalists—Emily, Jessica, Courtney, Shiloh, and Rachel—allowing them to lay down vocal tracks completely isolated from the ambient noise of the house.

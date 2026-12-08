@@ -12,10 +12,10 @@ location: "Virginia Beach, Virginia (Miller Family Home & Northwood High School)
 characters_present:
   - Matt Miller (The VIP)
   - Sarah Miller (The Primary Protector)
-  - Courtney (The Antagonist / Ex-Girlfriend)
+  - Courtney Evans (High School Girlfriend — Pre-Redemption Crash & Eventual Kids House Partner)
   - David Miller (The Patriarch)
   - Linda Miller (The Matriarch)
-  - Retired Male Aide (Northwood High School Paraprofessional)
+  - Arthur Vance (Retired Male Nurse / Northwood High School Paraprofessional)
 tone: "Heartbreaking, fiercely protective, legally absolute, triumphant"
 core_conflict: "Neurotypical ignorance vs. Absolute familial protection and disability reality"
 catalyst: "A transparent message regarding medical accommodations for a movie date triggers a toxic, ableist explosion."
@@ -51,9 +51,7 @@ When David (6'11")returned home, Sarah handed them the printed Omni-Q logs. The 
 
 On Sunday, May 2, 1999, Matt officially turned 18. This activated the joint-and-several legal guardianship and conservatorship, legally empowering David, Linda, and Sarah to act unilaterally on his behalf. Matt and Sarah went to see *The Matrix* alone, celebrating their shared birthday in peace.
 
-Courtney’s attempts to backtrack the following Tuesday resulted in her systematic dismantling.
+Courtney’s desperate, peer-pressured attempt to "fix" the breakup at school the following Monday (`May 3, 1999`) triggered a sweeping district fallout—and ultimately forced the painful self-reckoning that sparked her genuine redemption.
 
-*   **The Morning Incident (Northwood High School):** Egged on by her friends, Courtney cornered Matt at school and offered a sexual encounter as a desperate apology. Matt, having zero concept of sexual subtext and viewing her purely as a threat, fiercely rejected her. When Courtney ignored his "no," the retired male paraprofessional physically stepped between them, shutting down the harassment.
-*   **The Afternoon Execution (The Mall):** Courtney attempted to confront Matt again later that afternoon at a local mall. This time, Sarah intercepted her. The physical disparity was staggering—Courtney (5'3") had to crane her neck to look up at Sarah (6'4"). Sarah did not yell. Leveraging her newly activated, court-appointed guardianship, she calmly informed Courtney that she was causing her ward emotional distress and threatened an immediate restraining order and harassment charges. 
-
-Courtney retreated for good, and Sarah and Matt began planning their escape to Charlottesville.
+*   **The Stage Closet Incident & Suspension (`Northwood High School`):** Egged on by shallow peers, Courtney cornered Matt in the band room hallway by the auditorium stage closet and offered a "hookup" as an apology. Matt, wanting his friend rather than a secret transaction, said no; Principal Bernard Morgan placed Courtney in the ISS trailer, suspended her for three days, stripped her cheerleading spot, and issued a zero-tolerance Administrative No Contact Order.
+*   **Accountability, Prom Rescue & Moving to The Kids House:** Grounded at home by her mother Valerie and confronted by the disappointment of her younger brothers Jason and Ryan (`e001/c005`), Courtney dropped every ounce of superficial teenage armor. When District Risk Manager Richard Sterling violently yanked Matt's wheelchair under the spotlight at Senior Prom on May 15 (`e001/c006`), Courtney threw away her fear of expulsion, sprinted across the hardwood in her gown, and grounded Matt out of a catastrophic meltdown—uniting both families to dissolve the No Contact Order (`e001/c007`–`c008`) and rallying the Class of 1999 to wear eighty-two cotton t-shirts on Senior Honors Night (`e001/c009`). Following graduation, Courtney moves with Matt and Sarah into **The Kids House** in northern Albemarle County as Matt's devoted partner and one of the rotating vocalists of **Crimson Node**—explicitly blessing Track 4 (*"The Illusion: Syntax Error"*) as an unflinching, raw musical snapshot of this May 1999 firewall crash and the person she chose to outgrow.

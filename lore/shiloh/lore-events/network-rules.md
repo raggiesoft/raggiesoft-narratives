@@ -20,7 +20,7 @@ Sharing a single, early-adopter 1.5 Mbps commercial cable modem across two disti
 *   **The Trench:** Casper Brooks manually trenched a weatherproof PVC conduit beneath the Albemarle County grass, running a heavy-duty Cat5 Ethernet cable to physically link the two houses. 
 *   **Internal Wiring:** Both houses utilize commercial-grade 10/100 Mbps Fast Ethernet switches. Dedicated Cat5 lines are fished through the drywall, ensuring every bedroom and the main living room has a hardwired network jack.
 
-Commercial routers in 1999 are incapable of reliably handling the simultaneous heavy traffic of seven young adults. 
+Commercial routers in 1999 are incapable of reliably handling the simultaneous heavy traffic of eight young adults. 
 *   **The Headless Rig:** Jessica Brooks operates a scrapped, monitor-less PC acting as the dedicated NAT (Network Address Translation) and DHCP server for the compound.
 *   **Command-Line Enforcement:** Bypassing bloated graphical interfaces, Jessica runs a lightweight Linux distribution on the server. She manages routing tables, IP leases, and network traffic natively using POSIX-compliant text utilities, executing all configurations via secure SSH terminal connections.
 

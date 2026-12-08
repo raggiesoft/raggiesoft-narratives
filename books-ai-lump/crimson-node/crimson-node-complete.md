@@ -1659,3 +1659,367 @@ Two seats down, Marcus Reid grinned and gave a quiet thumbs-up without missing a
 
 Forty minutes later, under the warm, even glow of the auditorium chandeliers—with zero spotlights and zero satin lapels anywhere in the room—Mr. Harrison called Matthew Miller's name. Wearing his soft heather-gray t-shirt and broken-in sneakers, Matt gripped his handrims, rolled effortlessly up the gentle cedar ramp to accept the bronze medallion into his palm, and looked out over eighty-two kids in street clothes rising to their feet in a warm, steady standing ovation.
 
+## Chapter 10: Commencement – Saturday, June 12, 1999
+
+### Caps, Cotton & The Albemarle Blueprint
+
+**Date:** 1999-06-12 at 09:45 America/New_York
+
+![Outside the sunlit brick-and-glass plaza of the Tidewater Convention Center on Saturday morning, June 12, 1999, eighteen-year-old Matt Miller in his manual wheelchair and kneeling eighteen-year-old Courtney Evans beam cheek-to-cheek in a joyful graduation hug wearing loose royal-blue Northwood High School commencement caps and gowns unzipped comfortably over soft cotton crew-neck t-shirts and sneakers while holding their navy leather diploma folders, bronze History medallion, and gold Academic Excellence cord, cheered proudly behind them by brothers Jason and Ryan, six-foot-four Sarah Miller, six-foot-eleven David Miller, Valerie Evans, Linda Miller, and Senior Class President Marcus Reid.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c010-p001-northwood-graduation-charlottesville-reveal.jpg)
+
+#### 9:45 AM — Caps, Cotton & The Quiet Countdown
+
+Cool air-conditioned draft swept down the concrete marshaling tunnel beneath the Tidewater Convention Center, fluttering three hundred royal-blue polyester commencement hems as the Northwood High School Class of 1999 lined up two abreast in alphabetical order.
+
+Parked neatly in the accessible slot between Mason and Monroe in the M column, Matt rested his palms lightly on his aluminum handrims and tugged once at the front zipper of his royal-blue graduation gown. Sarah had left the top four inches of the zipper open on purpose. Underneath the loose, billowing academic robe, there wasn't a stiff collar, a button placket, or a necktie anywhere near his throat—just his softest washed-out heather-gray crew-neck cotton t-shirt, dark cotton athletic pants, and broken-in sneakers, with his bronze History Department Senior Medallion resting lightly against the blue fabric over his sternum.
+
+Thirty feet ahead in the E column, Courtney turned around on tiptoe to find him through the sea of flat royal-blue mortarboard caps. Her four-year gold Academic Excellence cord gleamed brightly across her shoulders. Catching Matt's eye, she grinned, pinched the front hem of her blue robe, and lifted it two inches off the concrete—flashing the toes of her favorite white canvas sneakers and the hem of her faded blue jeans underneath before tapping two fingers against her collarbone where a soft cotton tee peeked above her zipper.
+
+Matt let out a warm, breathy laugh, his shoulders loosening against his backrest as he returned a quick wave.
+
+Up near the tunnel entrance, Arthur Vance—dressed in a Sunday navy blazer instead of his weekday polo shirt—stepped down the line one last time before taking his seat with the faculty. Stopping beside Matt's chair, the veteran paraprofessional crouched down to eye level so nobody stood towering over him in the echoey corridor.
+
+"End of the line for high school, buddy," Vance said quietly, offering his big, calloused hand. "Four years, zero grease-trap referrals from Mrs. DeMarco, and one heck of a History medal. It's been an honor riding shotgun with you, Matt."
+
+Matt reached out without hesitation, pressing his palm firmly into Vance's handshake before tapping a pre-saved button on his wheelchair-mounted Vanguard LogicPad.
+
+<aac>"Thank you, Mr. Vance. Safe perimeter,"</aac> the clear synthesized voice spoke beneath the murmur of three hundred seniors.
+
+Vance blinked hard once, cleared his throat with a gruff smile, and gave Matt's forearm a steady pat before heading out onto the arena floor. Behind Matt's chair, wearing a clean white blouse, slacks, and her laminated floor-access medical pass, Sarah rested one warm hand briefly against Matt's shoulder—never grabbing the push handles, just letting him feel her anchor at his back.
+
+"Ten minutes and you're officially an alumnus, Matty," Sarah smiled.
+
+Matt nodded, trying his best to keep his smile bright.
+
+Everybody around him—Sarah, his parents out in the reserved floor section, Senior Class President Marcus Reid adjusting his purple-and-gold tassel up at the front of the tunnel—assumed today was pure, unshadowed triumph. And part of it was. After surviving the spring meltdown, the ballroom nightmare, Monday morning at the Municipal Center, and Thursday night's eighty-two t-shirts, crossing that stage felt real.
+
+Yet underneath the excitement, one quiet, heavy equation had been looping relentlessly inside Matt's chest all week long.
+
+Back on the first Monday afternoon of May—the same afternoon Courtney had been sent out to the suspension trailer, back when Matt had believed with complete certainty that their friendship was over forever—his mom and dad had sat him down on the living-room sofa and told him the plan. They were selling the Virginia Beach house. Right after graduation, the whole family was moving two hundred miles west up Interstate 64 to northern Albemarle County, outside Charlottesville, where his parents had bought the five-bedroom house right next door to Aunt Katrina, Uncle Casper, Aunt Susan, and Uncle Peter. The adults would live in one house, and Matt, Sarah, Shiloh, and his older female cousins would have the house next door all to themselves—the Kids House.
+
+Back on May third, leaving Virginia Beach behind had sounded like pure rescue.
+
+Yesterday afternoon, however, two workmen in a pickup truck had driven a tall white wooden real-estate post into the front grass beside the Miller mailbox. Flatten-folded stacks of brown cardboard moving boxes were already leaning against the dining-room wall at home.
+
+Looking thirty feet up the concrete tunnel at Courtney laughing with two girls from AP Calculus, Matt felt his fingers tighten slowly around his padded armrests. He had already lost his best friend once this spring, and the memory of those two empty weeks without her still ached behind his ribs like a bruise. Now the clock on high school was down to its final hour—and in Matt's literal, pattern-seeking mind, graduation meant packing his Vanguard LogicPad into the back of Sarah's accessible van and rolling two hundred miles away into the Blue Ridge foothills while Courtney stayed behind at the beach.
+
+Before he could reach for his keyboard to ask Sarah what happened after June, the heavy double curtains at the mouth of the tunnel parted. Out across the bright, evenly lit convention floor—bathed in warm overhead arena chandeliers with zero harsh spotlights—the Northwood High School Symphonic Band struck the opening brass chords of the processional march.
+
+Three thousand parents, grandparents, and siblings rose to their feet in a wave of applause and popping 35mm camera flashes.
+
+Forty minutes later, after Marcus Reid delivered a crisp, heartfelt welcome from the podium that drew an unmistakable roar of senior-class pride across the front rows, Principal Bernard Morgan stepped up beside the leather diploma table in his academic regalia.
+
+The alphabetical roll moved steadily down the rows until the reading dean called clearly into the microphone: "Courtney Marie Evans—*With Academic Distinction.*"
+
+Down in the accessible family section along the right aisle, Valerie Evans, Jason, Ryan, David, Linda, and Sarah all cheered together as Courtney climbed the carpeted side steps in her white canvas sneakers. At center stage, Bernard handed Courtney her navy leather diploma folder with both hands—no trace of the disappointed father from his walnut office five weeks earlier, only deep, unmistakable educator pride.
+
+"Proud of the woman you chose to become, Courtney," Bernard told her quietly beneath the applause.
+
+"Thank you, Bernard," Courtney whispered back, hugging him quickly before descending the far wooden ramp—where, at a subtle nod from the stage marshal, she stepped cleanly to the side of the lower landing and waited instead of returning immediately to the E row.
+
+Six minutes later, the M column reached the base of the ramp. Sarah walked steadily three paces behind on the floor carpet—close enough for clinical backup, far enough back that the stage belonged entirely to her brother.
+
+"Matthew David Miller."
+
+The reaction didn't just come from the family seats. Across the center of the arena floor, three hundred graduating seniors in royal-blue robes exploded onto their feet at once—clapping, whistling, and cheering their classmate's name until the rafters of the Tidewater Convention Center hummed.
+
+Squaring his shoulders inside his loose royal-blue gown and soft cotton t-shirt, Matt gripped both handrims and pushed smoothly up the long, gentle wooden ramp under his own power. At the center of the stage, Bernard didn't wait behind the tall wooden lectern; he stepped three paces forward onto the flat boards to meet Matt squarely at eye level, extending the navy leather diploma folder into Matt's hands.
+
+"Congratulations, Matthew," Bernard said warmly over the sustained roar of the senior class, giving Matt's wrist a gentle, respectful tap. "Charlottesville has no idea how lucky it's about to get."
+
+Matt beamed, letting out a bright, triumphant hum as he tucked the leather folder securely against his LogicPad mount and rolled smoothly down the exit ramp—straight into Courtney waiting at the bottom with both arms wide open. She dropped to one knee right off the ramp apron and hugged him fiercely, their mortarboard tassels tangling together as David's camera flash popped from ten feet away.
+
+Even inside that warm embrace, Matt held on half a second tighter than usual—trying to memorize it while she was still in the same zip code.
+
+***
+
+#### 2:15 PM — The Cream Envelope
+
+By quarter past two, the humid June heat outside had yielded to the cool hum of central air and the smell of grilled burgers drifting in from the Miller back deck.
+
+Inside the wood-paneled house, both households moved around one another like a single extended crew. Out by the patio grill, six-foot-eleven David Miller and Courtney's brothers Jason and Ryan were debating burger toppings over a cooler of ice-cold sodas and lemonade, while Linda and Valerie arranged slices of blue-and-gold graduation sheet cake across the oak dining table. Caps and royal-blue robes had been shed two hours ago; Matt was back in his heather-gray t-shirt and athletic pants, and Courtney was wearing her faded blue cotton tee and jeans.
+
+Yet while laughter drifted in through the sliding glass screen door, Sarah—standing by the kitchen counter pouring a tall glass of cold chocolate milk for her brother—caught sight of Matt parked quietly beside the front living-room window.
+
+His navy diploma folder sat unopened beside his elbow. Instead of eating his burger, Matt was staring silently through the open blinds at the white wooden real-estate post standing in the front grass by the curb, his brow drawn tight and his fingers resting motionless beside the red pointing stick at the center of his Vanguard LogicPad.
+
+Across the kitchen island, Sarah caught Courtney's eye, then glanced toward Linda and Valerie by the dining table. A quiet, knowing look passed among all four women—and out on the threshold of the screen door, David stepped inside, wiping his hands on a dish towel as he read his son's posture in half a second.
+
+For the past three weeks—ever since final scholarship packets and housing waivers had begun flying back and forth by fax between Virginia Beach and northern Albemarle County—both sets of parents and Sarah had agreed to keep one massive piece of news quiet until final exams were behind Courtney and both diplomas were safely in hand. Looking at Matt staring at that real-estate post, none of them wanted to wait another thirty seconds.
+
+Sarah carried the cold glass of chocolate milk into the living room, set it gently on a coaster on the end table, and knelt down beside Matt's right wheel.
+
+"Hey, graduate," Sarah said softly. "You haven't touched your burger, and you've been staring a hole through that yard sign for ten minutes. Talk to me, buddy. What's running in your head?"
+
+Matt looked away from the window. His eyes traveled past Sarah to the stacks of flattened cardboard moving boxes leaning against the dining-room wall, then over to Courtney standing by the archway with her canvas shoulder bag looped across her hip.
+
+Slowly, deliberately, Matt moved his right index finger to the sensitive red pointing stick at the center of his keyboard and tapped out two quiet sentences.
+
+<aac>"We move to Charlottesville soon,"</aac> the synthesized voice said into the hushed living room. <aac>"Lost Courtney once. Do not want to lose my friend again."</aac>
+
+Every bit of casual party chatter in the dining room stopped dead. Behind the table, Linda pressed two fingers softly over her lips, her eyes shining instantly wet. Beside her, Valerie reached over and squeezed Linda's forearm.
+
+Courtney didn't wait for anyone else to speak. Crossing the rug in four quick steps, she dropped straight onto her knees on the carpet in front of Matt's footrests, resting one warm hand over his forearm while reaching into her canvas shoulder bag with the other.
+
+She pulled out a thick, heavy cream envelope stamped in the upper-left corner with an embossed navy-blue and old-gold crest—*The University of the Piedmont, Office of Undergraduate Admissions & Merit Fellowships*—and laid the open letter flat across Matt's LogicPad tray angled directly toward his eyes.
+
+"You aren't losing me, Matty," Courtney said softly, her voice thick with emotion even as a huge, radiant smile broke through her tears. "Not ever again."
+
+Matt blinked down at the navy-and-old-gold letterhead, his brow furrowing as he scanned the bolded header line: *CHANCELLOR'S ACADEMIC MERIT SCHOLARSHIP — FALL 1999 ACCEPTANCE CONFIRMED (OFF-CAMPUS COUNTY RESIDENCY WAIVER APPROVED).*
+
+He looked sharply up into Courtney's eyes, a short, questioning hum catching in his throat.
+
+"Remember that gold Academic Excellence cord on my gown this morning?" Courtney asked, laughing softly as she wiped her cheek with the back of her wrist. "When I rewrote all my college plans last month, I sent my final transcripts up to *The* University of the Piedmont in Charlottesville. Two weeks ago they offered me a four-year academic merit scholarship. And your mom, your dad, Sarah, and my mom already called your Aunt Katrina and Uncle Casper to file an off-campus family residency waiver so I don't have to live in a freshman dorm."
+
+Courtney leaned in, catching both of Matt's hands in hers.
+
+"Look at the mailing address on the second line, Matty. Northern Albemarle County. When you and Sarah load up the van for the Kids House next month... I'm coming with you."
+
+For three full seconds, Matt sat completely still in his wheelchair while his internal processor ran the sentence twice to verify there wasn't a single misread word.
+
+*Charlottesville.*
+
+*The Kids House.*
+
+*Courtney was coming with him.*
+
+A loud, soaring squeal of pure, unfiltered joy burst out of Matt's chest. Before Courtney could even brace herself on the carpet, Matt leaned forward as far as his lap belt allowed and threw both arms fiercely around her neck—hugging her so hard he nearly toppled her backward onto the living-room rug. Laughing through tears, Courtney locked both arms tightly around his shoulders, burying her face against his soft gray cotton t-shirt while David, Linda, Sarah, and Valerie broke into warm, relieved applause from the archway.
+
+Out by the screen door, Jason and Ryan peeked inside with half-eaten burgers in their hands—and for the first time since April, both brothers grinned wholeheartedly at their older sister without a shred of skepticism left.
+
+***
+
+#### 4:00 PM — Rules of the Nest
+
+By four o'clock, Jason and Ryan had carried a football out to the backyard shade beneath the pines, leaving the oak dining table clear for coffee, iced tea, and the practical family blueprint that made the whole move real.
+
+Matt sat parked right at the head of the table with Courtney seated close on his right, his left fingers still laced contentedly through hers on top of the polished oak. Across from them sat Sarah, David, Linda, and Valerie, with a thin manila folder containing a photocopy of Matt's May second Virginia Beach Circuit Court guardianship and conservatorship order resting neatly beside Sarah's elbow.
+
+Nobody lowered their voices or asked Matt to roll into another room; in the Miller household, nothing about Matt's life was ever decided behind Matt's back.
+
+"Alright, Court," David began warmly, folding his massive hands on the tabletop. "You already know how proud Linda and I are to have you coming up to Albemarle County with the kids. Having Katrina on the faculty at *The* University of the Piedmont—and you earning that merit scholarship on your own steam—takes tuition completely off your mother's shoulders, and there is plenty of room under the Kids House roof without charging you rent."
+
+"Which I am still sending grocery money up for every single month, David Miller, so don't even argue with me," Valerie put in firmly, though her smile was warm.
+
+David chuckled and inclined his head in surrender before his expression grew steady and serious. "What we do have to lay out completely straight today—with all six of us at the same table—are the legal rules of living with Matt under a court-ordered Guardianship and Conservatorship. Because once you move into the Kids House, those rules govern every adult under that roof."
+
+Courtney straightened in her chair, squeezing Matt's hand gently without pulling away. "Tell me all of them, Mr. Miller. I want to get it right."
+
+"First, the good news on the financial and benefits side," Linda said clearly. "A lot of disabled adults on government programs—Medicaid, Supplemental Security Income, food stamps—get penalized or lose their healthcare if they live under the same roof with a partner as if they were married. We don't have that problem. Matt doesn't draw a single dollar of government assistance—zero Medicaid, zero SSI, zero food stamps. Everything is privately covered through our family healthcare and our own accounts, so no agency on earth can ever claw anything back because the two of you share a home and love each other."
+
+"The rules you *do* have to live under," Sarah picked up, leaning forward on her forearms and looking Courtney squarely in the eyes—not hostile, just carrying the crystal-clear clinical precision of Matt's co-guardian and charge nurse—"come straight from the Circuit Court judge's plenary order. Linda, Dad, Shiloh, and I are sworn fiduciaries to the court, and the family actively gives the two of you full permission to be together as romantic partners—inside four non-negotiable guardrails."
+
+Courtney didn't blink or look down. "Go ahead, Sarah."
+
+"Guardrail one is the legal boundary we don't ever fudge," Sarah said evenly. "Under Virginia guardianship law, Matt does not have legal capacity to enter a marriage contract or legally consent to sexual activity—and as you already know, his brain doesn't wire romance that way to begin with. That means you two can hold hands anywhere you want, hug all day long, kiss his cheek or his forehead, and be each other's partner for as long as you both want—but there is no sex and no civil marriage license. Ever. And under the conservatorship, finances stay completely separate—no joint bank accounts, no co-signed leases. Uncle Casper, Aunt Katrina, Mom, and Dad handle every household bill out of the Adults House next door so there's never a legal conflict of interest."
+
+Courtney nodded immediately, her voice steady and completely free of the defensive pride she had worn back in April. "I understand completely. I don't want a piece of paper or anything that crosses his boundaries, Sarah. I just want to be with him."
+
+"Guardrail two is how we sleep at the Kids House," Sarah continued, a small grin tugging at the corner of her mouth. "Wait till you see the living room up there—we pulled every sofa and bedframe out of the main room and laid down a wall-to-wall heavy-duty foam gymnastic mat. Nobody sleeps behind closed bedroom doors at night; all eight of us—plus three seventy-five-pound Siberian Huskies—pile onto the living-room mat together so Matt has zero fall risk, deep-pressure grounding whenever his legs spasm, and clinical ears ten feet away twenty-four-seven. You are one hundred percent welcome to climb right into the nest every night and sleep curled up at Matt's side along with everyone else."
+
+Beside Courtney, Matt gave an enthusiastic double-nod, tapping his free hand happily against the edge of his tray at the thought of Courtney and Kodiak in the exact same puppy pile.
+
+"Guardrail three is the weekday college schedule so you never lose your merit scholarship trying to play full-time daytime aide," Sarah said. "During the week this fall, I'm on the medical campus at *The* University of the Piedmont during the day, and you'll be right across the grounds in your freshman merit-scholarship lectures. Matt and Shiloh are starting across town at Charlottesville Community College—we toured *The* UP grounds over Memorial Day and those steep brick hills and twenty-thousand-student crowds are way too overwhelming for Matt's first semester out of high school. Shiloh finished her own senior year up in Albemarle this week, and she came up with a brilliant move: instead of filing mountains of college disability paperwork to get a non-student medical aide cleared into Matt's classrooms, Shiloh simply enrolled as a full credit-earning student in the exact same computer and general-ed classes Matt is taking. She sits right next to his chair on the Charlottesville Transit bus and in every lab as his classmate, and then at suppertime all eight of us come back together at the Kids House every single night."
+
+Courtney smiled, relief warming her shoulders—and then she leaned forward slightly, looking straight across the oak grain at Sarah.
+
+"And what about at home in the mornings and evenings?" Courtney asked quietly. "Back in April, I acted like a total coward because I couldn't handle what it actually takes to take care of him. I don't ever want to sit in the other room pretending his daily care doesn't exist, Sarah. If you and Shiloh are willing to teach me, I want to help with his daily routines too."
+
+For a long heartbeat, nobody spoke. Across the table, Linda's eyes softened with deep maternal pride, and even six-foot-four Sarah's clinical expression melted into unmistakable respect.
+
+"You really mean that, don't you?" Sarah asked softly.
+
+"Every word," Courtney answered.
+
+"Alright," Sarah nodded decisively. "Guardrail four—ADL training and clinical chain of command. Whenever Shiloh or I make a medical call during a sensory crash or a clinic issue, our word is final on the spot. Outside of emergencies, once we get up to Albemarle, Shiloh and I will train you from scratch on his daily care—with two house rules you need to know right up front."
+
+Sarah held up one finger. "First: transfers. Nobody in that house—and I mean *nobody*—attempts to solo deadlift Matt out of his chair or off the mat except me. Carrying him straight up in my arms is his favorite ride on earth, because I'm six-foot-four and built like a forklift. You're five-three, Court, just like Shiloh. If you try solo-lifting a hundred-and-fifty-pound dyspraxic adult, you'll blow out your lumbar spine or drop him. When you transfer him solo from chair to bench, you lock the wheel brakes, wait for his double-tap green light on your wrist, and use a clinical pivot transfer—or you grab Chloe, Emily, or Rachel to anchor his legs for a two-person floor lift. We'll drill the leverage angles until they're muscle memory."
+
+Matt grinned wickedly at Courtney and tapped a single teasing word on his screen: <aac>"Forklift."</aac>
+
+Sarah rolled her eyes affectionately before holding up a second finger. "Second—and don't blush, Mrs. Evans, because Court needs the honest Kids House briefing before she opens a bathroom door up there—bathing and toileting take the highest earned trust in Matt's entire world. Nobody touches that routine until Matt himself gives the green light. Once you earn that level of trust with him on the roll-in shower bench in the master bath, we don't wash him cold and clinical like strangers in an institution—anyone Matt trusts to bathe him washes him thoroughly and gently, with real human warmth and dignity. And because there are seven women and zero modesty left in that house, whoever assists Matt with his bath or shower usually strips down too so she can take her own shower right after getting him dried and dressed. Don't overthink it—to Matt's brain, seeing an adult caregiver undressed in the master bathroom doesn't register as sexual for half a second. It just signals that it's probably time for his bath, and whoever's helping him is taking a shower right after."
+
+Right on cue, Matt gave a completely calm, matter-of-fact nod—zero embarrassment, zero subtext, pure daily physics—and tapped out a brisk confirmation: <aac>"Bath first, then caregiver showers. Logical."</aac>
+
+Valerie Evans blinked once, looked at Matt's utterly earnest expression, and burst into a genuine, musical laugh over her iced tea glass. Courtney's cheeks turned pink for all of two seconds before a bright, unburdened laugh escaped her too—every last shred of awkward teenage mystery stripped away and replaced by honest, lived-in family trust.
+
+"Pivot transfers only, double-tap before lifting, Sarah and Shiloh have final medical command, and don't be surprised by the shower queue," Courtney said warmly, turning her head to smile straight at Matt. "I'm in. All the way in."
+
+Sarah reached across the oak dining table—the exact same table where she had laid printed Omni-Q logs in cold fury six Fridays ago—and held out her hand.
+
+"Welcome to the Kids House, Courtney," Sarah said.
+
+Courtney shook Sarah's hand firmly with her right hand while keeping her left hand anchored tightly around Matt's fingers.
+
+Looking around the sunlit room—at his navy Northwood High diploma folder, at the embossed *University of the Piedmont* scholarship letter resting beside his elbow, at his parents and Valerie smiling side by side, and at his best friend sitting right where she belonged—Matt felt the last anxious knot behind his ribs dissolve completely into the warm June afternoon. Moving his right hand back to the red pointing stick at the center of his keyboard, he tapped out the final line of high school and the first line of the rest of their lives.
+
+<aac>"Going home to Charlottesville. Together."</aac>
+
+## Chapter 11: The Virginia Beach Test Drive – June 13–14, 1999
+
+### Two Duffel Bags, Clinical Boot Camp & Two-Twenty-Five in the Dark
+
+**Date:** 1999-06-13 at 13:30 America/New_York
+
+![On a sunny Sunday afternoon on June 13, 1999 inside the sunlit white-walled Miller bedroom in Virginia Beach—with Matt's abstract waxy crayon drawings taped above the wooden headboard, a white box fan in the white-trimmed window, and The Paradigm movie posters above the dresser—eighteen-year-old Courtney Evans smiles warmly beside her packed navy duffel bags as seated eighteen-year-old Matt Miller in his manual wheelchair taps his two-finger double-tap green light onto her outstretched forearm while newly arrived cousin Shiloh Brooks and six-foot-four Charge Nurse sister Sarah Miller coach beside them.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c011-p001-virginia-beach-test-drive-move-in.jpg)
+
+#### Sunday, June 13 (1:30 PM) — Two Duffel Bags & Player Two
+
+The front screen door clicked against its brass pneumatic closer, and the heavy canvas bottom of an overstuffed navy duffel bag thumped gently onto the entryway parquet of the Miller house.
+
+"One trunk load down, one laundry basket of shoes to go!" Jason Evans called cheerfully over his shoulder, setting a cardboard box holding Courtney's *University of the Piedmont* orientation binder, alarm clock, and favorite quilt beside the coat closet before jogging back out down the sunny front walk where Ryan and Valerie were closing the sedan's trunk.
+
+Adjusting the strap of her second canvas bag across her shoulder, Courtney stepped inside out of the bright Sunday afternoon glare—officially eighteen, officially graduated, and moving under the Miller roof for the final summer weeks in Virginia Beach before the July closing so everyone could test-drive daily life together inside Matt's familiar home before shifting two hundred miles west to Albemarle County.
+
+Parked six feet down the wood-paneled hallway in his heather-gray cotton t-shirt and athletic pants, Matt didn't wait for anyone to announce her. The instant Courtney cleared the threshold, his face lit up from ear to ear and he rolled smoothly forward to meet her.
+
+Right behind Matt's left wheel, leaning one hip lightly against the kitchen doorframe with an ice-cold can of Polar Cola in her hand, stood Shiloh Brooks.
+
+Matt's maternal cousin had driven down Interstate 64 from Charlottesville late Saturday evening, hours after picking up her own high school diploma up in Albemarle County, ready to spend the next three weeks helping pack the house and completing her full caregiving certification under Sarah's eye. Wearing a soft slate-blue crew-neck t-shirt, dark jeans, and supportive sneakers that steadied her mild diplegic gait, Shiloh had her straight chestnut-brown hair tucked behind her ears—and for two quiet, unblinking seconds, she studied the blonde girl who had broken Matt's heart six weeks earlier.
+
+Back on their May second triple birthday, Shiloh had only known Courtney Evans as a cruel streak of printed Omni-Q lines on the kitchen table.
+
+Courtney didn't look away, didn't flash a rehearsed cheerleader grin, and didn't pretend April hadn't happened. Setting her duffel bag carefully beside the baseboard so it wouldn't narrow Matt's turning radius in the hall, she reached down first to give Matt's extended fingers a warm, grounding squeeze, then looked straight up at Shiloh with genuine humility.
+
+"Hi, Shiloh," Courtney said quietly. "Sarah told me you drove in last night after your graduation—congratulations. And... thank you for coming down to be with Matt on his birthday back in May when I acted like an idiot and hurt him. I'm really glad I get to learn from you and Sarah before we move."
+
+Shiloh watched Matt's relaxed shoulders—zero jaw tension, zero defensive hum, just calm, unmistakable happiness as his thumb traced the back of Courtney's knuckles—and whatever last trace of protective skepticism Shiloh had carried down from Charlottesville vanished on the spot.
+
+"Anyone who sprinted across a ballroom in satin to get between Matt and a Central Office suit is alright in my book," Shiloh replied warmly, stepping forward with her slight, practiced hip-shift to offer Courtney a solid one-arm hug. "Good to finally meet the real you, Court. Drop your bags by the dresser and grab some water—Charge Nurse Sarah starts clinical boot camp at two o'clock sharp, and she grades harder than AP Chemistry."
+
+Down the hallway, emerging from the linen closet with a stack of fresh cotton towels, a spare foam positioning bolster, and a clipboard tucked under one muscular forearm, six-foot-four Sarah grinned.
+
+"Heard that, Player Two," Sarah called. "Say goodbye to your mom and brothers on the porch, Court. Ten minutes and both of you report to the bedroom."
+
+***
+
+#### Sunday, June 13 (2:15 PM) — Clinical Boot Camp & The Double-Tap
+
+Afternoon sunlight slanted across the white-walled shared bedroom in warm golden bars while the white metal box fan hummed steadily inside the open window frame. Above the light-oak headboard, Matt's thick, vibrant abstract crayon drawings remained taped proudly in their gallery rows—Sarah had already decreed that those sheets of paper, along with *The Paradigm* posters above the dark wooden dresser, would be the absolute last items taken down on moving morning.
+
+Courtney's two navy canvas duffel bags rested neatly on the beige carpet. Standing side by side near the window in soft t-shirts, jeans, and sneakers, Shiloh and Courtney faced Matt's parked manual wheelchair while Sarah stood beside the bed in full Charge-Nurse mode.
+
+"Here's why we're doing all of this right here in Virginia Beach instead of waiting until August," Sarah began, her voice calm, clear, and completely anchored. "Moving Matt into a brand-new five-bedroom house in Albemarle County is already going to throw a hundred new room echoes, doorway angles, and Husky footsteps at his sensory processor all at once. If we wait until moving day to figure out how Courtney lives under the same roof with him—and how the two of you handle his physical care when I'm stuck in an afternoon gross-anatomy lab at *The* University of the Piedmont—we're asking for an overload. So starting today, this house is our live test drive."
+
+Matt gave a crisp, approving nod from his wheelchair, tapping his travel keyboard once: <aac>"Smart architecture. Test in sandbox first."</aac>
+
+Shiloh snorted softly. "Spoken like a future computer major."
+
+"Lesson one before either of you touches a brake lever or a chest strap," Sarah said, turning to Courtney. "Shiloh grew up with this rule, and now it's yours too: the double-tap green light. Even though Dad, Mom, Shiloh, and I hold plenary legal guardianship, Matt's body is still Matt's body. Unless the ceiling is literally caving in, nobody in our family ever grabs his chair or lifts his torso unannounced. You step into his line of sight, hold your forearm out six inches above his armrest, tell him out loud where you're moving him so his inner ear isn't ambushed, and wait. Two taps on your wrist means the lane is clear."
+
+"Show me on a dry run," Courtney nodded, stepping calmly into Matt's view without crowding him. Holding her right forearm steady at chest height, she spoke in an easy, unhurried register. "Hey, Matty. Ready to practice a transfer over onto the edge of the mattress?"
+
+Matt looked straight up into her eyes, smiled, and reached out to tap two deliberate fingers—*tap, tap*—against the inside of Courtney's wrist.
+
+"Clean," Sarah approved. "Now watch why nobody in this room except me ever attempts a solo deadlift."
+
+Stepping smoothly to the front of the chair after Matt tapped twice on her forearm, Sarah snapped both wheel brakes down, swung the footrests outward, bent at the knees, hooked her thick, powerful arms cleanly beneath Matt's shoulder blades and knees, and stood straight up—lifting all hundred and fifty pounds of her eighteen-year-old brother effortlessly against her chest as if he weighed no more than a folded quilt. Matt let out an immediate, delighted upward hum, his whole frame relaxing against his big sister's collarbone on his favorite ride on earth before Sarah lowered him smoothly onto the mattress and pivoted him right back into the chair for the trainees.
+
+"I've got sixty-plus pounds of dense muscle and eleven inches of height leverage on both of you," Sarah said without an ounce of brag—just pure hospital biomechanics. "Shiloh navigates her own spastic diplegia in her legs, and Courtney, you're five-foot-three. If either of you tries lifting dead weight straight off the floor solo, somebody hits the carpet. Your solo move from chair to bed or shower bench is a locked-brake clinical pivot transfer. Shi, run the first rep so Court can watch your foot placement."
+
+Shiloh stepped forward with quiet, methodical confidence. Positioning Matt's wheelchair at a tight thirty-five-degree angle flush against the side of the mattress, she verified both wheel locks with a firm tug on the frame, folded both footrest plates completely flat so nothing could scrape Matt's shins, and waited for his double-tap against her forearm. Setting her own feet slightly wider than shoulder-width to give her diplegic calves a rock-solid base, Shiloh gently braced her knees in front of Matt's knees so an unexpected extensor spasm couldn't buckle his legs, leaned Matt's upper torso forward over his hips so center of gravity did seventy percent of the work, and pivoted smoothly from her hips—guiding Matt cleanly onto the quilt in one fluid, unhurried arc.
+
+Courtney watched every detail like she was memorizing sheet music. "You barely lifted upward at all—you shifted your own weight backward and let the pivot carry him across the gap."
+
+"Leverage beats brute force every day of the week," Shiloh smiled, breathing evenly as she squared Matt's hips comfortably against the pillows before transferring him back into the chair so Courtney could take the controls.
+
+Courtney took one slow breath, shook out her shoulders, and stepped up to the wheelchair.
+
+She checked the thirty-five-degree angle against the mattress. She snapped the left brake lever, snapped the right brake lever, and tugged the aluminum upright once to verify zero roll. Folding both footrests cleanly out of the path, she held out her forearm: "Matty, pivoting from your chair onto the bed."
+
+*Tap, tap.*
+
+Squatting with a flat back just the way Shiloh had modeled, Courtney braced her denim knees gently against Matt's shins, let him lean forward until his chin rested lightly near her shoulder, hooked her hands securely beneath his gait belt and shoulder blades, and shifted her hips smoothly back—pivoting Matt across the four-inch gap and settling him squarely onto the mattress without a single jolt to his spine.
+
+For a second Courtney kept one steadying palm against his sternum until she was sure his balance was centered, her heart thumping with focus. "How was that?"
+
+Matt grinned brightly up at her, reaching across the quilt toward his portable keyboard resting by the pillow.
+
+<aac>"Smooth landing,"</aac> the synthesized voice declared. <aac>"Ten out of ten."</aac>
+
+Courtney let out a bright, triumphant breath as Shiloh held up a hand for a crisp high-five.
+
+Over the next two hours, Sarah didn't skip a single real-world detail. On the mattress, Shiloh and Courtney practiced synchronized two-person floor-and-bed lifts together—Shiloh sitting firmly across Matt's hips as the lower-body counterweight anchor just like Chloe did up in Albemarle while Courtney elevated his torso on a quiet *"One, two, lift"* count to practice slipping a spare cotton t-shirt cleanly off and on without yanking spastic shoulder joints.
+
+From there, the three of them moved Matt into the wide hallway bathroom for the full hardware and hygiene walkthrough. Building on the fifteen-minute theater-restroom lesson Shiloh had taken back on May second, Sarah walked both eighteen-year-olds side by side through twenty-second antibacterial hand-scrubbing at the sink, checking and draining Matt's urinary leg bag so the soft silicone tubing never kinked beneath a waistband or lap strap, laying out sterile MACE supplies in left-to-right clinical sequence, seating his padded chest harness flush without pinching skin, and locking the padded shower transfer bench before running a warm bath. Nothing was whispered, rushed, or treated like an embarrassing chore. By four-thirty, when all four of them washed their hands side by side at the vanity mirror, the abstract terror that had once made April-thirtieth Courtney panic over a movie date had been completely replaced by calm, competent muscle memory.
+
+***
+
+#### Sunday, June 13 (9:15 PM) — Endorsing the Night Test
+
+By nine-fifteen that evening, supper dishes were dried and put away, David and Linda had turned in at the far end of the hall after hugging all three young adults goodnight, and the warm hallway bathroom steam from Matt's evening bath and Sarah's post-routine shower had faded into the cool quiet of the house.
+
+Inside the shared bedroom, the high-output electric pump shut off with a click. Right across the carpet parallel to Matt's wide bed—barely three feet from the edge of his mattress—sat a freshly inflated Queen-sized camp air mattress made up with crisp cotton sheets and two pillows for Sarah and Shiloh.
+
+Sitting propped comfortably against his headboard in a soft washed cotton sleep tee and loose flannel pajama pants, Matt watched curiously as Sarah folded an extra summer blanket at the foot of the bed and sat down sideways on the edge of his mattress to talk to him eye to eye.
+
+Courtney stood quietly beside the oak dresser in an oversized faded-blue cotton t-shirt and plaid drawstring sleep pants, her damp blonde hair brushed straight over her shoulders, keeping her hands relaxed at her sides so she wouldn't crowd Matt's decision by half an inch.
+
+"Alright, Matty, second half of the test drive," Sarah said gently, resting one open palm on the quilt beside his knee. "Hanging out together all afternoon is easy. Sleeping next to somebody new for eight straight hours in the dark—when your legs catch at two in the morning or you wake up disoriented and can't roll over on your own—is a whole different ballgame. Up until tonight, the only people who have ever slept in a bed with you through the night are me and Shiloh."
+
+Matt listened intently, his dark eyes steady and focused on his sister.
+
+"Before we pack up and expect you to sleep beside Courtney every night on the gymnastic-mat nest in Albemarle County," Sarah continued, "I want to test-drive Courtney sleeping in the bed with you right here at home first—strictly to make sure *you* are genuinely comfortable with it. Shiloh and I are sleeping right down here on the floor mattress three feet away all night long. If you feel crowded, if your sensory battery starts buzzing, or if anything feels weird in the middle of the night, one tap and I swap right back in beside you. Zero pressure, zero hurt feelings. What do you say, Boss?"
+
+Across the carpet, Courtney offered Matt a soft, completely open smile. "Whatever feels safest for you, Matty. Truly. I can take the living-room sofa anytime."
+
+Matt didn't need ten seconds to deliberate, and he didn't look toward the living room.
+
+Looking straight from Sarah to Courtney with a warm, unmistakable glow in his eyes, Matt reached over to the Vanguard LogicPad resting on his nightstand swing-arm, nudged the red pointing stick with his index finger, and tapped out his verdict cleanly into the quiet room.
+
+<aac>"Endorse the test,"</aac> the synthesized voice announced. <aac>"Want Courtney right here."</aac>
+
+Swinging the laptop tray smoothly back out of the way until its latch clicked against the nightstand mount, Matt lifted his right hand and patted the open space of the mattress beside him twice—*pat, pat*—with his flat palm.
+
+Shiloh let out a quiet laugh from the floor air mattress, fluffing her pillow. "Well, Charge Nurse, I believe the patient just signed the work order."
+
+A soft, happy breath escaped Courtney's chest. Stepping over to the right side of the bed, she pulled back the light summer quilt and climbed gently onto the mattress, leaving a respectful, uncrowded hand's breadth of breathing space along Matt's right side so he never felt trapped against the sheets. Turning onto her left side facing him, she held her wrist loosely across the pillow between them.
+
+"Right here, Matty," Courtney whispered.
+
+Matt smiled, tapped two gentle fingers against her wrist in the lamplight, and slid his hand forward until his fingers laced warmly into hers on top of the sheet.
+
+Standing beside the nightstand, Sarah checked the cylindrical foam knee bolster placed within easy reach at the foot of the bed, verified that the box fan was set on low white-noise speed two, and clicked off the brass bedside lamp—plunging the bedroom into cool June shadow broken only by faint amber slats of streetlight through the blinds. Dropping down onto the floor air mattress beside Shiloh three feet away, Sarah pulled her sheet up to her shoulders, leaving her clinical radar quietly tuned to the dark above her.
+
+***
+
+#### Monday, June 14 (2:25 AM) — Two-Twenty-Five in the Dark
+
+For five uninterrupted hours, the only sound inside the bedroom was the steady, rhythmic drone of the window box fan and four sets of slow, even breathing.
+
+Then, at twenty-five minutes past two in the morning, a routine nocturnal flexor spasm knotted the hamstring and hip tendon down Matt's right leg beneath the summer sheet.
+
+He didn't cry out, and it wasn't a panic attack—just the sharp, involuntary neuromuscular lock that hit his legs three or four nights a week whenever deep REM sleep cooled his joints. Still, unable to bend forward and massage his own calf or shift his locked hip off the pressure point, Matt stiffened against the mattress, a low, tight catch of breath vibrating in his throat.
+
+Three feet below on the floor air mattress, twenty years of big-sister wiring snapped Sarah awake between one second and the next.
+
+Moving without a rustle of cotton, Sarah propped herself silently up onto one muscular forearm in the dark, already gathering her legs to rise and relieve the cramp—and froze halfway up when she saw the shadow on the right side of the bed stir first.
+
+Courtney was already awake.
+
+Even pulled straight out of deep sleep at two-twenty-five in the morning, Courtney didn't bolt upright, didn't gasp, and didn't yank the covers or grab blindly at Matt in the dark. Rising smoothly onto one elbow so her face stayed dimly visible in the faint streetlight slats, she spoke in a low, unhurried whisper pitched right beneath the hum of the box fan.
+
+"Hey, Matty, it's Court," she murmured softly. "You're home in bed. Right leg locking up on you? Tap my palm once for yes."
+
+Against her open palm on the sheet, Matt's fingers tapped once—*tap*—tight with the ache of the cramp.
+
+Down on the floor air mattress, Shiloh's eyes had opened too. Catching Sarah's raised hand holding a silent *wait and watch* signal in the shadows, neither cousin made a sound.
+
+Up on the bed, Courtney moved through the dark like she had been running night watch for years. Reaching smoothly down toward the foot of the quilt with her free hand, she located the cylindrical foam positioning bolster right where Sarah had staged it.
+
+"I've got your knee bolster, Matty," Courtney whispered calmly, holding her left wrist three inches above his forearm so he could feel the air of her sleeve in the dark. "Going to ease your right knee up over the foam so that hamstring can let go, okay?"
+
+A half-second pause—then two unmistakable taps against her wrist. *Tap, tap.*
+
+Sliding one palm gently beneath Matt's right calf—never pulling against the locked joint, just supporting the natural arc of the limb the exact way Sarah and Shiloh had coached that afternoon—Courtney glided the firm foam cylinder smoothly under the crook of his knee until the hip angle softened and the tendon slackened. Keeping her movements slow and predictable, she settled back onto her side facing him and rested one warm, open palm steadily across his left shoulder blade, applying quiet, rhythmic deep-pressure grounding while matching her own slow breathing to his.
+
+Ten seconds passed. Twenty.
+
+Beneath Courtney's palm, the iron cable of spastic tension across Matt's back and hip melted away inch by inch. A long, grateful sigh whispered out of Matt's lungs into the quiet bedroom. Instead of pulling back toward the center of the mattress, Matt used the fresh leverage of the knee bolster to shimmy half an inch *closer* to Courtney in the dark—resting his forehead comfortably right against her collarbone while his hand curled loosely over her wrist and his breathing dropped straight back into deep, untroubled sleep.
+
+Courtney didn't pull her arm back an inch. Pulling the light summer sheet gently up over Matt's shoulder so the box fan breeze wouldn't chill his relaxed leg, she rested her cheek lightly against the crown of his buzzed hair and closed her eyes.
+
+Three feet below in the shadows on the air mattress, Shiloh turned her head on her pillow, caught Sarah's silhouette in the faint window glow, and lifted one silent, emphatic thumbs-up in the dark.
+
+Sarah lowered herself slowly back onto her pillow, letting out a completely silent breath as a fierce, peaceful smile settled across her face. There wasn't a single question mark left in Virginia Beach. The test drive was passed, Player Two and Courtney were dialed in on the exact same frequency, and when that moving van pointed west up Interstate 64 toward Albemarle County, her brother wasn't losing a single thing—he was taking his whole world home with him.
+
