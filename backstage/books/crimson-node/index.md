@@ -8,7 +8,7 @@ location: "Virginia Beach & Northern Albemarle County / Charlottesville, Virgini
 relatedBookUrl: "https://books.raggiesoft.com/crimson-node"
 relatedBookLabel: "Read Crimson Node on RaggieSoft Books"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg"
-imageAlt: "Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller pauses his manual wheelchair in wide-eyed astonishment with six-foot-four sister Sarah Miller beaming behind him as Courtney Evans and all eighty-two senior honorees greet him in everyday cotton t-shirts, jeans, khakis, and sneakers."
+imageAlt: "Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller pauses his manual wheelchair in wide-eyed astonishment with six-foot-four sister Sarah Miller beaming behind him as Courtney Evans and all eighty-two senior honorees greet him in everyday jeans, cotton t-shirts, and sneakers."
 summary: "Official RaggieSoft Backstage companion archive for Crimson Node—preserving behind-the-scenes classmate operations, off-screen phone trees, and supplementary dossiers so mainline chapters stay unspoiled inside Matt Miller's lived point of view."
 ---
 

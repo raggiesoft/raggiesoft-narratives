@@ -1482,7 +1482,7 @@ Sarah smiled quietly from the doorway, leaning against the frame. Behind his des
 
 **Date:** 1999-06-02 at 16:30 America/New_York
 
-![Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller—wearing a heather-gray cotton t-shirt, dark athletic pants, and sneakers—pauses his manual wheelchair in wide-eyed astonishment with six-foot-four sister Sarah Miller beaming behind him as Courtney Evans and the entire senior honoree section greet him in everyday cotton t-shirts, jeans, khakis, and sneakers while Principal Bernard Morgan holds up a firm palm to shut down two fuming Central Office administrators in pinstripe suits.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg)
+![On a sunny late Wednesday afternoon on June 2, 1999 inside Matt Miller's sunlit white-walled bedroom in Virginia Beach—with his abstract waxy crayon drawings taped above the wooden headboard, a white box fan in the window, The Paradigm posters above the dresser, his manual wheelchair and yellow ceremony notice beside the bed, and the zipped tuxedo garment bag hooked over the open closet door behind them—eighteen-year-old Matt sits safely in a soft heather-gray cotton t-shirt and dark athletic pants on the edge of his mattress as six-foot-four sister Sarah wraps a protective arm around his shoulders and Courtney Evans kneels on the carpet in jeans and a cotton t-shirt holding both of his hands.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-wednesday-tuxedo-fitting-grounding.jpg)
 
 #### Wednesday, June 2 (4:30 PM) — The Fitting
 
@@ -1522,7 +1522,7 @@ A high, strangled gasp tore out of Matt's chest. His eyes went wide and unfocuse
 
 "Courtney!" Sarah called toward the open bedroom door. "In here—now!"
 
-Sneakers thudded at a dead run down the hallway. While Courtney burst through the doorway, Sarah moved with practiced clinical speed. She unhooked the metal clasp of the black bow tie in a single flick, popped the top three buttons of the white dress shirt open to free his throat, peeled the black tuxedo jacket and starched shirt cleanly off his arms, and balled the entire formal outfit back into the black vinyl garment bag—hurling it out into the hall linen closet and pulling the door shut so he couldn't even see the black vinyl.
+Sneakers thudded at a dead run down the hallway. While Courtney burst through the doorway, Sarah moved with practiced clinical speed. She unhooked the metal clasp of the black bow tie in a single flick, popped the top three buttons of the white dress shirt open to free his throat, peeled the black tuxedo jacket and starched shirt cleanly off his arms, and zipped the entire formal outfit back inside its hanging garment bag—hooking it over the back of the closet door well behind Matt's line of sight.
 
 Courtney didn't ask a single question. Reading the sheer terror on Matt's face, she dropped onto her knees on the bedroom carpet right in front of the mattress, catching both of his icy, shaking hands in hers at eye level.
 
@@ -1570,7 +1570,9 @@ Matt blinked, his gaze sweeping past her across the first four reserved rows of 
 
 Not a single senior in the entire auditorium was wearing formalwear.
 
-There wasn't one tuxedo, one suit jacket, one necktie, one bow tie, one pair of stiff leather dress shoes, or one evening gown anywhere in those four rows. All eighty-two eighteen-year-olds were dressed in everyday street clothes—soft washed cotton t-shirts, faded Northwood Lions tees, plain crew-necks, jeans, cotton khakis, and broken-in sneakers—out of quiet, unanimous respect for his needs.
+There wasn't one tuxedo, one suit jacket, one necktie, one bow tie, one pair of stiff leather dress shoes, or one evening gown anywhere in those four rows. All eighty-two eighteen-year-olds were dressed in everyday jeans and t-shirts—soft washed cotton crew-necks, faded Northwood Lions tees, blue denim, and broken-in sneakers—out of quiet, unanimous respect for his needs.
+
+![Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller—wearing a heather-gray cotton t-shirt, dark athletic pants, and sneakers—pauses his manual wheelchair in wide-eyed astonishment with six-foot-four sister Sarah Miller beaming behind him as Courtney Evans and the entire senior honoree section greet him in everyday jeans, cotton t-shirts, and sneakers while Principal Bernard Morgan holds up a firm palm to shut down two fuming Central Office administrators in pinstripe suits.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg#fullwidth)
 
 Two seats down from Courtney, Senior Class President Marcus Reid—wearing a soft maroon cotton t-shirt, jeans, and scuffed running shoes—caught Matt's wide-eyed stare. Marcus didn't make a loud spectacle that would overwhelm him; he simply smiled and tapped two fingers quietly against the front of his own cotton t-shirt: *Same uniform tonight, brother.* All across the front four rows, classmates turned and offered Matt warm, easy smiles and small waves, treating eighty-two t-shirts at a formal district ceremony as the most natural thing in the world.
 
