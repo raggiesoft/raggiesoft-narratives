@@ -1216,9 +1216,17 @@ David’s face darkened with a quiet, dangerous rage. He looked at Matt, then lo
 
 Linda nodded in understanding. While David went to the linen closet to grab extra blankets and a pillow for the couch, Sarah helped Matt navigate into the quiet house and through his evening ADL routine. 
 
-Once he was changed into his pajamas and settled in the large bed they shared, Sarah climbed in beside him. She turned off the bedside lamp, wrapping an arm gently around him in the dark. In the living room, Courtney curled up on the sofa, finally safe under the Miller family's roof. 
+Once he was changed into his soft cotton pajamas and settled in the large bed they shared, Sarah climbed in beside him. She turned off the bedside lamp, wrapping a steady arm around his shoulders in the dark. Down the hall in the living room, Courtney curled up under a quilt on the sofa, finally safe under the Miller family's roof.
 
-As Matt drifted toward sleep, anchored by the presence of his sister and the knowledge that his best friend was just down the hall, Sarah stared at the ceiling. She knew exactly what she was going to do tomorrow. She was going to sit down with Valerie and her parents, and they were going to draft a piece of paper that would tear the district bureaucracy to shreds.
+For a few quiet minutes in the dark, Matt lay awake staring at the faint glow of the streetlight through the blinds, his exhausted mind still trying to find a shape for what had just happened to him on that dance floor. Words had always been slippery when adults talked about policies and liabilities, so whenever the real world stopped making sense, Matt's brain searched through the movies he knew by heart until it found a picture that fit.
+
+Out on the living-room shelf past Courtney's sofa sat a worn Majestic Pictures VHS tape he had watched dozens of times since middle school, *The Colossal Kid*. Lying against his pillow, Matt pictured the ending under the bright neon canyon of Las Vegas, where giant two-year-old Benny Kowalski had plucked the towering eighty-foot neon electric guitar sign off the front of the Rockhouse Cafe and stood in the middle of the street happily strumming it like a toy. Up in a helicopter overhead, the angry Halcyon Labs executive in the dark suit, Dr. Halvorsen, had ignored every warning from Benny's father and opened fire anyway.
+
+Matt could still hear the crackle of blue sparks bursting across the shattered neon tubes, electrocuting the giant toddler's fingers until Benny let out a small, startled *"Ouch!"* The broken neon guitar had dropped straight out of his hands and crashed onto the pavement. For a couple of agonizing seconds, Benny had just stood there completely stunned, staring down in wide-eyed silence because he didn't understand why someone had hurt him—and then his lower lip had crumpled and he had started crying so hard that every single bystander all the way down the street stopped dead in their tracks, realizing at the exact same moment that he was never a monster trying to destroy Las Vegas. He was just a two-year-old boy playing guitar whose toy had been blown apart.
+
+Under the warm weight of Sarah's arm, a long, uneven sigh finally let go inside Matt's chest. That was what had happened under the white spotlight tonight. He hadn't broken a rule, and he hadn't done anything bad. He had just been rolling across the floor toward his friend—and the second he started crying, Courtney and all three hundred seniors in that ballroom had known it too.
+
+As Matt finally drifted toward sleep, anchored by the steady rhythm of his sister's breathing and the knowledge that his best friend was safe down the hall, Sarah stared up at the dark ceiling. She knew exactly what she was going to do tomorrow. She was going to sit down at the dining table with Valerie and her parents, and they were going to draft a piece of paper that would tear the district bureaucracy to shreds.
 
 ## Chapter 7: The Blueprint
 
