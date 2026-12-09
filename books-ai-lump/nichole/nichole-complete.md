@@ -437,7 +437,7 @@ Ellen looked at Nichole. She thought about the dark parking lots, the crosswalks
 
 Tom handed the paper back to his son. "Okay. While you boys do the engineering run, your mother and I need to figure out how to see Grandma Helen."
 
-"She's at the apartment on Pond Avenue," Mark said. <aac>3c.</aac>
+"She's at the apartment on Pond Avenue," Mark said. "3C."
 
 "Exactly," Tom sighed. "Third floor. No elevator. Just that narrow winding staircase. There is no way we are carrying Nichole up three flights of spiral stairs. It’s not safe for her or us."
 
@@ -768,7 +768,7 @@ Grandma Helen stood in front of the stone. She held her purse with both hands. S
 
 She reached into her canvas library tote and pulled out a small, stiff-bristled hand broom and a plastic bottle of water. She knelt down. It was a slow, stiff movement, her knees cracking in the quiet air. Tom stepped forward instantly, his hand reaching out. "Mom, let me—" She waved him off without looking up. "I have it, Thomas."
 
-The group fell silent. The only sound was the wind in the oak leaves and the distant *caw* of a crow. Helen uncapped the water. She poured it carefully over the name *William*. The water darkened the gray stone, making the engraved letters turn sharp and black. She took the broom. She swept away the grass clippings from the mower. She scrubbed the dust of the summer out of the groove of the <aac>B.</aac> She wiped away a spot of bird droppings near the date.
+The group fell silent. The only sound was the wind in the oak leaves and the distant *caw* of a crow. Helen uncapped the water. She poured it carefully over the name *William*. The water darkened the gray stone, making the engraved letters turn sharp and black. She took the broom. She swept away the grass clippings from the mower. She scrubbed the dust of the summer out of the groove of the *B.* She wiped away a spot of bird droppings near the date.
 
 It wasn't just cleaning. It was caretaking. It was the only way she could still touch him.
 
@@ -1046,7 +1046,7 @@ Nichole shook her head violently. *No.*
 
 She pointed to the old computer keyboard gathering dust on the shelf.
 
-<aac>Qwerty?</aac> Patrick asked.
+"QWERTY?" Patrick asked.
 
 Nichole nodded. *Yes.*
 
@@ -1055,7 +1055,7 @@ Nichole nodded. *Yes.*
 
 It took three hours.
 
-Patrick placed every sticker, using high-visibility yellow vinyl mailbox letters—the kind meant to survive a hurricane. Across the center of the board, he taped off the full number and QWERTY rows above a wide, open black strip along the bottom for a real spacebar. Along the left and right flanks, Patrick had the idea to lay down wide strips of green and red electrical tape to form massive <aac>Yes</aac> and <aac>No</aac> landing strips, ensuring she could hit them cleanly even when her hands were shaking. In the four corners, Ellen insisted on adding dedicated spaces for immediate needs: *Bathroom. Pain. Thirst. Move Me.*
+Patrick placed every sticker, using high-visibility yellow vinyl mailbox letters—the kind meant to survive a hurricane. Across the center of the board, he taped off the full number and QWERTY rows above a wide, open black strip along the bottom for a real spacebar. Along the left and right flanks, Patrick had the idea to lay down wide strips of green and red electrical tape to form massive "YES" and "NO" landing strips, ensuring she could hit them cleanly even when her hands were shaking. In the four corners, Ellen insisted on adding dedicated spaces for immediate needs: *Bathroom. Pain. Thirst. Move Me.*
 
 When it was done, it looked industrial. It was heavy. It was rugged.
 
@@ -1367,7 +1367,7 @@ It was a desperate, physical "thank you." Don't let go.
 Patrick didn't let go. He stayed there, kneeling in the dirt, holding his sister while she held him back, anchored together while 600 students watched from the assembly lines.  
 
 
-<aac>Patrick bennett!</aac>
+"PATRICK BENNETT!"
 
 Principal Valenti was storming across the field, flanked by a frantic Mrs. Gable and a clipboard-wielding secretary. The grass was wet, and Valenti’s polished shoes were slipping, fueling his anger.
 
@@ -2732,7 +2732,7 @@ Nichole stopped pushing. Her arms burned from fighting the foam. She dropped her
 
 *Use your words.*
 
-The phrase was a jagged rock. Nichole couldn't find the words. Her brain felt sticky, processing speed dropping to zero. The menu on her VocaLink seemed miles deep. It would take too long to find <aac>Stop.</aac>
+The phrase was a jagged rock. Nichole couldn't find the words. Her brain felt sticky, processing speed dropping to zero. The menu on her VocaLink seemed miles deep. It would take too long to find "STOP."
 
 She retreated. She hunched her shoulders up to her ears, entering "Turtle Mode." A low, vibrating hum started in her chest: *Mmmmmmmmmm.*
 
@@ -3543,7 +3543,7 @@ Mrs. Albright, the Case Manager, smiled at Nichole. "Well, Nichole, your academi
 
 Nichole tapped her VocaLink.
 
-<aac>Thank. You. I. Want. Ap. Physics. Next. Year.</aac>
+<aac>Thank. You. I. Want. AP. Physics. Next. Year.</aac>
 
 "We have that noted," Mrs. Albright said, checking a box. "And we have Patrick scheduled for the same section to handle the lab work logistics. The academic plan is solid."
 
@@ -4635,7 +4635,7 @@ One moment, Nichole was floating—safe in the suspension of the *Titan AeroMoti
 
 She felt the chair lurch. The right wheel lifted off the polished wood.
 
-<aac>Watch it!</aac>
+"WATCH IT!"
 
 That was the last thing she heard. Patrick’s voice. A roar of warning that was instantly swallowed by the chaos.
 
@@ -7090,7 +7090,7 @@ WANT. NORMAL.
 
 It was the local giant. Located in Norfolk, a mere twenty-minute drive from their driveway. It was a sprawling, urban campus with Division I sports, rowdy fraternities, and a massive English department. It wasn't "special." It was the definition of average, chaotic college life.
 
-<aac>Vdu?</aac> Ellen asked, her maternal anxiety spiking. "Patrick, their dorms are traditional. Shared bathrooms, tiny rooms, no elevators in half the freshman housing..."
+"VDU?" Ellen asked, her maternal anxiety spiking. "Patrick, their dorms are traditional. Shared bathrooms, tiny rooms, no elevators in half the freshman housing..."
 
 "We wouldn't live in the dorms," Patrick realized, the idea locking into place. "We're eighteen. We could rent an apartment right off campus. Just the two of us."
 
@@ -7173,7 +7173,7 @@ The sidewalk was wide. The curb cuts were flush—perfectly graded. Patrick didn
 
 They weren't the only ones there. A small crowd had gathered near the glass doors of the Welcome Center. There were parents fanning themselves with brochures, and teenagers looking awkwardly at their shoes.
 
-A young woman in a bright blue polo shirt with <aac>Vdu ambassador</aac> embroidered on the chest spotted them. She didn't look at the wheelchair with panic. She didn't look for an aide. She just smiled and waved her clipboard.
+A young woman in a bright blue polo shirt with "VDU AMBASSADOR" embroidered on the chest spotted them. She didn't look at the wheelchair with panic. She didn't look for an aide. She just smiled and waved her clipboard.
 
 "Welcome to VDU!" she chirped, holding the door open for a family ahead of them. "Tour starts in five minutes! Come on in to the AC!"
 
@@ -9353,7 +9353,7 @@ Patrick clicked. The page loaded, displaying a photo of students in blue scrubs 
 
 "Wait," Patrick said, leaning closer to the screen. "This doesn't say 'Nursing Assistant.' This says Licensed Practical Nurse."
 
-<aac>Lpn?</aac> Carol asked. "That's different."
+"LPN?" Carol asked. "That's different."
 
 "How different?" Patrick asked.
 
@@ -9378,7 +9378,7 @@ It wasn't just a certificate. It was a shield. It was a way to force the world t
 
 She tapped her armrest.
 
-*<aac>Nuclear. Option.</aac>*
+<aac>Nuclear. Option.</aac>
 
 Patrick grinned. "Yeah. Nuclear option."
 
@@ -9417,7 +9417,7 @@ He bookmarked the page.
 
 Nichole tapped her armrest.
 
-*<aac>My. Nurse.</aac>*
+<aac>My. Nurse.</aac>
 
 Patrick laughed, the tension of the Vermont trip finally breaking. "Your nurse. Your mechanic. Your driver. I guess I'm wearing a lot of hats."
 
@@ -11526,7 +11526,7 @@ Nichole rolled forward. She didn't need Patrick to talk to the driver. As she re
 
 Nichole clicked her mouse.
 
-<aac>Bsu. Open. House.</aac>
+<aac>BSU. Open. House.</aac>
 
 "Go get 'em," Sal smiled.
 
@@ -12126,7 +12126,7 @@ He tucked the packet into his backpack next to his engineering notes.
 
 Nichole tapped her screen.
 
-*<aac>My. Medic.</aac>*
+<aac>My. Medic.</aac>
 
 "Damn right," Patrick said. "Let's go home."
 
@@ -12150,7 +12150,7 @@ Today, Patrick just pulled a folded paper schedule out of his back pocket.
 
 "Okay, Nikki," Patrick said calmly. "The Newport Flyer is grounded. So we take the long way around the bay. We need to get up to Braxton Central to catch the OSTA Route 14. That means we need the Sky Platform."
 
-Nichole tapped her screen. *<aac>Routing.</aac>*
+Nichole tapped her screen. <aac>Routing.</aac>
 
 They rolled over to the fare gates. Patrick held up Nichole’s BTA Zone 15 RegionLink smart card and tapped it against the glowing blue reader. He tapped his own. The gates parted.
 
@@ -12246,7 +12246,7 @@ Nichole looked at the glowing elevator doors down the hall, and then up at her u
 
 She tapped her screen.
 
-*<aac>I. Got. Into. College.</aac>*
+<aac>I. Got. Into. College.</aac>
 
 Mark smiled. He clapped Patrick on the shoulder.
 
@@ -12274,7 +12274,7 @@ Helen nodded.
 
 "Braxton State did that for an entire peninsula," Patrick explained, gesturing with his fork. "It’s called 'The Bull Run.' We walked from the engineering labs to the library, to the gym, and to the cafeteria without ever opening an exterior door. Completely climate-controlled tunnels."
 
-Nichole tapped her screen. *<aac>The. Mole. Lifestyle.</aac>*
+Nichole tapped her screen. <aac>The. Mole. Lifestyle.</aac>
 
 Mark chuckled from his seat at the end of the table. "Good engineering. Saves on heating costs and prevents ice slips. What about the financials, Tom? Did you hear back about the tuition?"
 
@@ -12288,13 +12288,13 @@ Tom did the math in his head. The tension in his shoulders visibly melted. "That
 
 Ellen stopped eating. She looked at her daughter. "They treated you like an adult?"
 
-Nichole smiled. She clicked her mouse. *<aac>The. President. Said. No. Passengers.</aac>*
+Nichole smiled. She clicked her mouse. <aac>The. President. Said. No. Passengers.</aac>
 
 "No passengers?" Ellen asked, confused.
 
 "The school mascot is the Bull," Patrick explained. "They pride themselves on hard work. 'Strength from the Earth.' The president gave a speech. He said he doesn't care if you have a disability or if you come from poverty. Everyone has to pull their weight. No passengers. Everyone drives."
 
-Nichole looked at her brother. *<aac>Tell. Them. The. Plan.</aac>*
+Nichole looked at her brother. <aac>Tell. Them. The. Plan.</aac>
 
 Patrick sat up straighter. "Okay. So, I’m applying for the College of Engineering and Computer Science. I want to build things. Mechanical, civil, structural."
 
@@ -12330,7 +12330,7 @@ Tom picked up the packet. He looked at the words *100% Pass Rate*. He looked at 
 
 "And I'd be the one giving the orders," Patrick said firmly.
 
-Nichole tapped her screen. *<aac>My. Medic.</aac>*
+Nichole tapped her screen. <aac>My. Medic.</aac>
 
 "My medic," Ellen repeated, tears welling up in her eyes. "My engineer. My writer. My God, you two..."
 
@@ -12340,7 +12340,7 @@ She reached across the table and put her hand over Nichole’s.
 
 Nichole looked around the table. At her father relaxing. At her grandmother who could visit the basement workshop. At her uncle who had built them a command center. And at her brother, her engine, who finally had a direction to run.
 
-She tapped her screen. *<aac>Thank. You. For. The. Fortress.</aac>*
+She tapped her screen. <aac>Thank. You. For. The. Fortress.</aac>
 
 "Anytime, Nikki," Mark winked, raising his own glass. "To the Bull Pass. And to Nurse Bennett."
 
@@ -13265,7 +13265,7 @@ The Gap Year wasn't a delay anymore. It was a foundation. The transit routes wer
 
 Nichole looked at the "RECEIVED" stamp on her receipt. She was officially in the queue.
 
-She tapped her screen. *<aac>We. Are. Ready.</aac>*
+She tapped her screen. <aac>We. Are. Ready.</aac>
 
 "Yeah," Patrick said, squeezing her shoulder. "We're ready. Now all we have to do is wait for the mail."
 
@@ -13310,7 +13310,7 @@ Patrick nodded. "Exactly. It connects right to The Bull Run. We could technicall
 
 Nichole made a low, tired grunt at the thought. It was three subway stops away. Doing that purely under their own physical power would take over an hour and leave them both exhausted before their first lecture.
 
-She tapped her screen. *<aac>The. Metro. Does. The. Heavy. Lifting.</aac>*
+She tapped her screen. <aac>The. Metro. Does. The. Heavy. Lifting.</aac>
 
 "Right," Patrick agreed. "The underground walk is the emergency backup. The primary route is taking the Blue Line from Foundry Square Station to the campus station. But to make this work, we need your help with the bureaucracy."
 
@@ -13346,7 +13346,7 @@ She walked over to the printer and pulled out a new, blank form. The header read
 
 Nichole let out a sharp, triumphant sound. She looked at Patrick, her eyes blazing with victory. They hadn't just dodged the system; they had used the system's own rigidity to protect themselves.
 
-She reached for her mouse. *<aac>Checkmate.</aac>*
+She reached for her mouse. <aac>Checkmate.</aac>
 
 "Checkmate indeed," Sarah laughed, handing Patrick the signed Hardship Waiver. "Go lease your fortress, you two."
 
@@ -13380,7 +13380,7 @@ Sarah stared at him. She had seen devoted siblings before, but she had never see
 
 "An Engineer and a Licensed Practical Nurse," Sarah murmured, shaking her head in amazement. "You're going to be the most overqualified freshman on this campus."
 
-Nichole tapped her screen, a proud smile lighting up her face. *<aac>My. Medic.</aac>*
+Nichole tapped her screen, a proud smile lighting up her face. <aac>My. Medic.</aac>
 
 "Yeah," Patrick grinned, zipping his bag. "Her medic. Her engineer. Her brother. I'm just covering all the bases."
 
@@ -13450,7 +13450,7 @@ She clicked on a folder on her desktop that she had named ARCHIVE. She found the
 
 She dragged it to the Recycle Bin.
 
-*<aac>Delete,</aac>* her synthetic voice announced.
+<aac>Delete,</aac> her synthetic voice announced.
 
 Patrick looked at the screen. He let out a short, sharp laugh.
 
@@ -13468,7 +13468,7 @@ They rolled out of the office and back into the tunnel.
 
 Nichole didn't look back. She looked forward, toward the subway station, toward the city, and toward the medical center where her brother would earn his rank.
 
-*<aac>Forward,</aac>* she tapped. *<aac>The. Machine. Moves. Forward.</aac>*
+<aac>Forward,</aac> she tapped. <aac>The. Machine. Moves. Forward.</aac>
 
 ### Part 2: The Triple Crown & The Bridge Fund
 
@@ -14795,7 +14795,7 @@ And most importantly, they had the absolute certainty that no matter how high th
 
 Nichole snuggled into Patrick’s side, resting her head on his shoulder as the opening crawl began.
 
-<aac>Let. It. Rain,</aac> she thought. <aac>We. Are. Ironclad.</aac>
+*Let. It. Rain,* she thought. *We. Are. Ironclad.*
 
 ***
 
@@ -14868,7 +14868,7 @@ He turned his head on the pillow to look at her silhouette.
 
 Nichole reached out and found his hand under the duvet. She squeezed it.
 
-<aac>And. Breaks,</aac> she thought, projecting the thought to him.
+*And. Breaks,* she thought, projecting the thought to him.
 
 Patrick squeezed back, as if he heard her.
 
@@ -15007,7 +15007,7 @@ Nichole gripped the armrests of her Titan AeroMotion. Her eyes widened. The over
 They navigated the maze of stanchions toward the tables marked CHECK-IN: A-C.
 
 
-They reached the front of the line. A cheerful sophomore in a bright yellow <aac>Orientation leader</aac> polo shirt smiled at them.
+They reached the front of the line. A cheerful sophomore in a bright yellow "ORIENTATION LEADER" polo shirt smiled at them.
 
 "Welcome to BSU! Name?"
 
@@ -15399,7 +15399,7 @@ Nichole snuggled into his side, feeling the tension of the day bleed out of her 
 
 She closed her eyes.
 
-<aac>Ready. For. Monday,</aac> she thought.
+*Ready. For. Monday,* she thought.
 
 But for now? For now, she was just ready for a nap.
 
@@ -16223,7 +16223,7 @@ Nichole looked at the nurse. The meltdown was receding, leaving her exhausted an
 
 She appreciated that they asked. Even after seeing her cling to him, they still asked. That was good. That meant the system worked.
 
-She reached for her <aac>Apex ConvertiBook</aac>. She typed slowly, her hand shaking from the adrenaline crash.
+She reached for her *Apex ConvertiBook*. She typed slowly, her hand shaking from the adrenaline crash.
 
 <aac>Pain. Scared. Me.</aac>
 
@@ -16528,7 +16528,7 @@ It was the "Post-Lunch Reboot." Nichole’s sensory battery was at 5%. She neede
 
 Then, the double doors at the far end of the room burst open.
 
-<aac>Go, go, go! Before the s.a.c. Narcs show up!</aac>
+"GO, GO, GO! BEFORE THE S.A.C. NARCS SHOW UP!"
 
 A guy in a backwards baseball cap—the ringleader—pushed a heavy cart into the room. He slammed the doors shut and wedged a chair under the handle.
 
@@ -16598,7 +16598,7 @@ Patrick didn't just push the hand away. He struck Kyle’s wrist with the back o
 
 Kyle yelped, recoiling instantly, clutching his wrist against his chest.
 
-<aac>Off,</aac> Patrick snarled.
+"OFF," Patrick snarled.
 
 The word wasn't spoken; it was barked.
 

@@ -349,9 +349,9 @@ Matt immediately sat up straighter, a massive, uncontainable smile spreading acr
 
 It was time for the *Majesty Express*.
 
-The legendary, fast-paced CGI roller coaster sequence blasted onto the screen. Instead of metal rails, the first-person "camera" locked onto a glowing, translucent celluloid filmstrip track. At the very bottom of the initial lift hill, a flashing electronic sign ordered <aac>No smoking.</aac> As the coaster slowly clattered upward, a futuristic, low-polygon dashboard popped up at the bottom of the screen to rapidly display the theater policies: <aac>Dispose of trash in trash cans. Gift certificates are available for any special occasion.</aac>
+The legendary, fast-paced CGI roller coaster sequence blasted onto the screen. Instead of metal rails, the first-person "camera" locked onto a glowing, translucent celluloid filmstrip track. At the very bottom of the initial lift hill, a flashing electronic sign ordered *"NO SMOKING."* As the coaster slowly clattered upward, a futuristic, low-polygon dashboard popped up at the bottom of the screen to rapidly display the theater policies: *"DISPOSE OF TRASH IN TRASH CANS. GIFT CERTIFICATES ARE AVAILABLE FOR ANY SPECIAL OCCASION."*
 
-At the top of the lift hill, a massive electronic sign suspended over the track alternated between <aac>Quiet please</aac> and <aac>No talking during movie,</aac> accompanied by a sharp, synthesized <aac>ding!</aac> sound with every flash.
+At the top of the lift hill, a massive electronic sign suspended over the track alternated between *"QUIET PLEASE"* and *"NO TALKING DURING MOVIE,"* accompanied by a sharp, synthesized *ding!* sound with every flash.
 
 Because of his severe dyspraxia and the fragile rigidity of his body, Matt could never safely ride a real roller coaster. The violent, physical G-forces would be far too dangerous for his frame. But here, anchored securely between the two women who loved him most, surrounded by the deafening surround sound and the massive screen filling his peripheral vision, Matt could safely surrender to the illusion.
 
@@ -1362,7 +1362,13 @@ David’s face darkened with a quiet, dangerous rage. He looked at Matt, then lo
 
 "Yeah, sofa is best," Sarah nodded. "Matt still needs me in the bed with him tonight. I have to monitor his breathing and heart rate until he fully calms down."
 
-Linda nodded in understanding. While David went to the linen closet to grab extra blankets and a pillow for the couch, Sarah helped Matt navigate into the quiet house and through his evening ADL routine. 
+For half a second, Courtney blinked in quiet surprise. Up until that exact sentence in the living-room doorway, she hadn't known that Matt didn't sleep alone—*Wait, he sleeps in bed with his sister?* Out of sheer lifelong habit, Sarah tensed almost imperceptibly at the handles of Matt's chair, braced for a high school outsider to look weirded out by an eighteen-year-old sharing a bed with his older sister.
+
+Instead, the surprise vanished from Courtney's face in the very next heartbeat, replaced by immediate, unbothered warmth. Neither Sarah nor Matt knew anything yet about thunderstorm nights over at the Evans house, where Courtney gladly pulled back her own comforter so Jason and Ryan could curl up on either side of her until the lightning passed. To Courtney, keeping your sibling close in the dark when they were scared wasn't strange at all—it was what real siblings did.
+
+"That makes complete sense," Courtney said softly, without a single trace of awkwardness in her eyes. "Keep him comfortable, Sarah. The couch is great for me."
+
+Sarah's shoulders visibly relaxed, one last defensive wall dropping quietly between them as Linda nodded in understanding. While David went to the linen closet to grab extra blankets and a pillow for the couch, Sarah helped Matt navigate into the quiet house and through his evening ADL routine. 
 
 Once he was changed into his soft cotton pajamas and settled in the large bed they shared, Sarah climbed in beside him. She turned off the bedside lamp, wrapping a steady arm around his shoulders in the dark. Down the hall in the living room, Courtney curled up under a quilt on the sofa, finally safe under the Miller family's roof.
 

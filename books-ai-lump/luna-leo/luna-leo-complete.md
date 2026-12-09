@@ -241,7 +241,7 @@ The words hung in the air. Neglect. It wasn't just Stella's gut feeling anymore;
 
 “I shouldn’t be telling you all this, Stella. If the administration knew… well, it breaks confidentiality rules. But I’ve watched these kids since elementary school liaised with their teachers, I *know* what they’re capable of with the right support, and I can’t stand by and watch them founder because their parents won’t provide it.”
 
-Stella felt a surge of protective anger towards her parents, quickly followed by a cold wave of determination. Ms. Evans’ explanation of <aac>why</aac> the MagnaByte was so important clicked everything into place. It wasn’t just about giving them <aac>a</aac> computer; it was about giving them the <aac>right</aac> kind of access.
+Stella felt a surge of protective anger towards her parents, quickly followed by a cold wave of determination. Ms. Evans’ explanation of *why* the MagnaByte was so important clicked everything into place. It wasn’t just about giving them *a* computer; it was about giving them the *right* kind of access.
 
 “Thank you, Ms. Evans,” Stella said, her voice low but firm. “Thank you for telling me. I… I understand. I need to do something.”
 
@@ -477,7 +477,7 @@ Ms. Albright spent over an hour with them in Stella’s small, accessible living
 
 Stella and Luna watched, hearts in their throats, as Leo was gently transferred into his new chair. The difference was immediate. He sat straighter, his posture more aligned. He tentatively placed his hands on the push rims. The chair responded smoothly, almost intuitively, to his slightest effort, gliding across the living room floor with an ease he’d never experienced before. A slow, wide, incredulous grin spread across his face. He looked up at Stella, his eyes shining with a mixture of surprise and triumph, then executed a small, joyful spin that made Luna clap her hands.
 
-<aac>So... Much... Better!</aac> he typed quickly onto Stella's laptop, which she’d set up on a small table for him to use while they awaited his own new AAC. The all-caps conveyed his exhilaration. <aac>Light! Moves easy!</aac> His fingers, despite the unfamiliar keyboard, flew with an eagerness to express his relief.
+<aac>SO... MUCH... BETTER!</aac> he typed quickly onto Stella's laptop, which she’d set up on a small table for him to use while they awaited his own new AAC. The all-caps conveyed his exhilaration. <aac>LIGHT! MOVES EASY!</aac> His fingers, despite the unfamiliar keyboard, flew with an eagerness to express his relief.
 
 "It’s designed to grow with you a bit too, Leo," Ms. Albright explained, smiling at his reaction. "This will make a world of difference for his comfort, health, and independence, especially starting high school."
 
@@ -635,13 +635,13 @@ They'd heard the upperclassmen's "Unofficial Orientation" earlier that morning. 
 
 They found a table, and as they settled in with their lukewarm pizza, the relative peace was shattered.
 
-<aac>Penis!</aac>
+"PENIS!"
 
 The shout, loud and arrogant, came from a few tables over. Luna nearly choked on her milk.
 
 "Seriously?" she muttered to Leo, her eyes wide. "First day?"
 
-Leo was already typing, his expression a mixture of disbelief and grim anticipation: JOSH RILEY. OF COURSE. THIS WILL BE... EDUCATIONAL.
+Leo was already typing, his expression a mixture of disbelief and grim anticipation: <aac>Josh Riley. Of course. This will be... educational.</aac>
 
 They watched as a formidable-looking woman – that must be Mrs. DeMarco, Luna realized with a jolt – began to walk with slow, deliberate steps towards Josh Riley’s table. The cafeteria hummed, then quieted. Josh, still smirking, was clearly oblivious to the doom approaching.
 
@@ -655,7 +655,7 @@ They watched as Josh's grin faltered. He tried to maintain his cool, offering a 
 
 Luna whispered to Leo, her eyes wide, "Did she just say she keeps a tally?"
 
-Leo typed, a new level of profound awe in his synthesized voice: THE LEGENDS ARE TRUE. SHE IS A TACTICAL GENIUS.
+Leo typed, a new level of profound awe in his synthesized voice: <aac>The legends are true. She is a tactical genius.</aac>
 
 Mrs. DeMarco wasn't finished. "Therefore, Mr. Riley," she announced, "allow me to be the first to officially welcome you to Northwood High's most exclusive after-school enrichment program. You, and your two equally misguided associates, will report to me, here in the cafeteria, promptly at 2:15 PM this afternoon, and every afternoon for the remainder of this week. You have all earned yourselves an intensive, four-day seminar in advanced sanitation techniques, commonly known as trash duty."
 
@@ -671,7 +671,7 @@ The silence was absolute. Not a single student dared to breathe too loudly.
 
 Luna let out a breath she hadn’t realized she was holding. "Okay," she whispered to Leo, who was using his Quantum Communicator XT with a grin. "Mrs. DeMarco is officially my new hero. Did you see Josh's face? He looked like he was going to wet his pants!"
 
-Leo typed, his own amusement evident: SHE IS VERY… EFFECTIVE. GOOD TO SEE BULLIES GET EXACTLY WHAT THEY DESERVE. THE TRASH DUTY PART IS BEAUTIFUL JUSTICE.
+Leo typed, his own amusement evident: <aac>She is very… effective. Good to see bullies get exactly what they deserve. The trash duty part is beautiful justice.</aac>
 
 Luna snickered. "Totally. I'm never, ever getting on her bad side."
 
@@ -691,7 +691,7 @@ Suddenly, a loud disruption cut through the ambient noise. Josh Riley, the bane 
 
 Then, an incredible sound erupted. The girl at the nearby table – Chloe Mason, Luna recalled hearing – was suddenly on her feet. Her voice was sharp and surprisingly fierce, unleashing a torrent of what sounded like… French? But a fiery, rapid-fire French Luna had never heard in her school classes.
 
-<aac>Tabarouette, riley!</aac> Chloe spat, continuing with a string of passionate, clearly insulting words.
+"TABAROUETTE, RILEY!" Chloe spat, continuing with a string of passionate, clearly insulting words.
 
 "Whoa," Luna breathed to Leo, completely forgetting her band story. "What language is that? She’s furious!"
 
@@ -709,7 +709,7 @@ Luna’s jaw physically dropped. She stared at Leo, who looked equally stunned. 
 
 Mrs. DeMarco addressed Chloe in flawless Parisian French, gently but firmly admonishing her language while acknowledging her indignation. Chloe, looking both chagrined and deeply respectful, replied in more formal French.
 
-Leo typed, his own usual wit momentarily deserting him: SHE... SHE REALLY SPEAKS FRENCH. TWO KINDS.
+Leo typed, his own usual wit momentarily deserting him: <aac>She... she really speaks French. Two kinds.</aac>
 
 Then, Mrs. DeMarco turned her icy gaze on Josh Riley, switching to perfect English. As she began to catalogue his offenses, Luna leaned closer to Leo, whispering, "Okay, I officially believe everything those seniors said. This is terrifying. And amazing."
 
@@ -719,17 +719,17 @@ Mrs. DeMarco’s head snapped towards him with the speed and precision of a stri
 
 Luna felt a shiver go down her spine. "German too?" she whispered to Leo. "Is there any language she doesn't know?"
 
-Leo typed, a new level of profound awe in his synthesized voice: MRS. DEMARCO IS NOT A CAFETERIA LADY. SHE IS A LINGUISTIC SUPERWEAPON. AND WE ARE ALL POTENTIAL TARGETS. NOTE TO SELF: DO NOT ATTEMPT SARCASM IN SWAHILI.
+Leo typed, a new level of profound awe in his synthesized voice: <aac>Mrs. DeMarco is not a cafeteria lady. She is a linguistic superweapon. And we are all potential targets. Note to self: do not attempt sarcasm in Swahili.</aac>
 
 The sentencing of both Josh and Kevin to a week of trash duty felt almost anticlimactic after the linguistic fireworks. But then, Mrs. DeMarco did something that made Luna’s respect for her solidify into something akin to hero-worship. She turned back to Chloe Mason and the boy in the wheelchair, Alex Miller, and spoke to Chloe softly, again in that beautiful Parisian French, "Tout va bien maintenant, mes enfants?" *(Is everything alright now, my children?)*
 
-Chloe replied, her gratitude evident. Alex Miller then used his own AAC device, and its synthesized English voice filled the small pocket of quiet: THANK YOU, MRS. DEMARCO. YOU ARE… AMAZING. TRULY. CHLOE IS A VERY GOOD FRIEND.
+Chloe replied, her gratitude evident. Alex Miller then used his own AAC device, and its synthesized English voice filled the small pocket of quiet: <aac>Thank you, Mrs. DeMarco. You are… amazing. Truly. Chloe is a very good friend.</aac>
 
 Mrs. DeMarco actually smiled at him, a tiny, genuine smile. And then, she addressed the entire cafeteria, asking if anyone else wanted trash duty. The silence was absolute.
 
 Luna let out a breath she hadn’t realized she was holding. "Okay," she whispered to Leo, who was using his Quantum Communicator XT with a grin. "Mrs. DeMarco is officially my new hero. Did you see that? French and German? Josh and Kevin looked like they were going to wet their pants!"
 
-Leo typed, his own amusement evident: SHE IS VERY… EFFECTIVE. AND CHLOE MASON… VERY BRAVE. LIKE YOU, LU. GOOD TO SEE BULLIES GET WHAT THEY DESERVE. THE TRASH DUTY PART IS FUNNY. HOPE THEY HAVE TO SORT RECYCLING.
+Leo typed, his own amusement evident: <aac>She is very… effective. And Chloe Mason… very brave. Like you, Lu. Good to see bullies get what they deserve. The trash duty part is funny. Hope they have to sort recycling.</aac>
 
 Luna snickered. "Totally. Maybe Mrs. DeMarco will make them do it in French."
 
@@ -845,7 +845,7 @@ Slowly at first, then with gathering momentum, they began to bridge the gaps. Co
 
 ![At a wide oak computer desk in Stella's warm lamplit living room in October 1999, fourteen-year-old twins Leo, in his manual wheelchair, and Luna sit side by side typing happily on two vintage beige MagnaByte Opus workstations flanking a tractor-feed GraphiPrint dot-matrix printer while Stella lowers a vinyl record onto her wooden turntable.]({{CDN}}/raggiesoft-books/images/scenes/luna-leo/e004-c008-p001-magnabyte-opus-setup-1999.jpg)
 
-One afternoon, sometime after the MagnaByte Opus machines had become the established homework hub, another vinyl exploration session was underway. Luna and Leo were taking turns choosing albums, their confidence growing with each successful placement of the needle. Stella watched, enjoying their shared enthusiasm. Leo, browsing through the box, pulled out an album with a bizarrely elaborate cover designed exactly like a folded, multi-page local newspaper: <aac>The The Dunmoor Gazette</aac>. It was Greensleeve's <aac>Dense as a Stone</aac>.
+One afternoon, sometime after the MagnaByte Opus machines had become the established homework hub, another vinyl exploration session was underway. Luna and Leo were taking turns choosing albums, their confidence growing with each successful placement of the needle. Stella watched, enjoying their shared enthusiasm. Leo, browsing through the box, pulled out an album with a bizarrely elaborate cover designed exactly like a folded, multi-page local newspaper: *The Dunmoor Gazette*. It was Greensleeve's *Dense as a Stone*.
 
 "What's this one?" Luna asked, leaning over Leo's shoulder to look at the dense print and parody articles filling the cover.
 
@@ -855,7 +855,7 @@ Leo unfolded the large cover carefully, spreading the "newspaper" out on the flo
 
 "Try reading some of it," Stella encouraged gently, remembering their past struggles but also seeing the spark of curiosity in their eyes, now amplified by the accompanying music.
 
-Hesitantly at first, Luna started sounding out a headline aloud. It was slow going, and Stella knelt beside her, quietly helping her sound out trickier words. Leo pointed to a picture caption, his eyes following the words intently. He then used his AAC device to type out a key word from the caption, looking to Stella for confirmation. "That's right!" Stella affirmed, pointing to the word on the page. Then, something seemed to click. Luna continued reading aloud with increasing confidence as Stella offered quiet prompts, while Leo pointed to sections and then typed related words or short summaries on his device, sharing triumphant looks with Stella when she confirmed his understanding. They stumbled occasionally, but the context of the parody newspaper, combined perhaps with the relaxed atmosphere, the engaging music, and Stella's patient help, seemed to unlock something. They weren't just decoding words; they were <aac>reading</aac> complex, varied text together. It felt warm, connected – a true family bonding moment wrapped in classic rock and shared effort.
+Hesitantly at first, Luna started sounding out a headline aloud. It was slow going, and Stella knelt beside her, quietly helping her sound out trickier words. Leo pointed to a picture caption, his eyes following the words intently. He then used his AAC device to type out a key word from the caption, looking to Stella for confirmation. "That's right!" Stella affirmed, pointing to the word on the page. Then, something seemed to click. Luna continued reading aloud with increasing confidence as Stella offered quiet prompts, while Leo pointed to sections and then typed related words or short summaries on his device, sharing triumphant looks with Stella when she confirmed his understanding. They stumbled occasionally, but the context of the parody newspaper, combined perhaps with the relaxed atmosphere, the engaging music, and Stella's patient help, seemed to unlock something. They weren't just decoding words; they were *reading* complex, varied text together. It felt warm, connected – a true family bonding moment wrapped in classic rock and shared effort.
 
 After several minutes engrossed in the fictional *The Dunmoor Gazette*, the music still playing softly, Luna looked up at Stella, her eyes shining. "We can read this!" she exclaimed, a note of genuine surprise and triumph in her voice.
 
@@ -895,7 +895,7 @@ Leo nodded vigorously, pointing towards Luna and then tapping his chest emphatic
 
 "I know this one's different," Stella said soothingly, trying to push down her own frustration on their behalf. "Let's see if we can figure out this indenting thing together for now, okay?"
 
-They managed to finish the report eventually, with Stella patiently guiding them through Word's quirks, but the relief on their faces when they finally closed the program was palpable. The frustration of the process lingered, solidifying Stella's quiet resolve to find a better way for them – a way that felt right, both on screen and under their fingertips. <aac>Maybe just finding a different keyboard could help in the meantime,</aac> she mused silently as she cleared the dinner plates later that evening. *Something with proper springs, that satisfying click they remembered. Weren't those old COMPUBLUE keyboards, the KeyMech things, still around somewhere? They used the standard connector, didn't they? Perhaps that could ease the typing part while she started the much harder search for the complete MagnaByte Opus systems she now knew they truly needed.*
+They managed to finish the report eventually, with Stella patiently guiding them through Word's quirks, but the relief on their faces when they finally closed the program was palpable. The frustration of the process lingered, solidifying Stella's quiet resolve to find a better way for them – a way that felt right, both on screen and under their fingertips. *Maybe just finding a different keyboard could help in the meantime,* she mused silently as she cleared the dinner plates later that evening. *Something with proper springs, that satisfying click they remembered. Weren't those old COMPUBLUE keyboards, the KeyMech things, still around somewhere? They used the standard connector, didn't they? Perhaps that could ease the typing part while she started the much harder search for the complete MagnaByte Opus systems she now knew they truly needed.*
 
 ## COMPUBLUE KeyMech
 
@@ -907,7 +907,7 @@ Finding a COMPUBLUE KeyMech keyboard, as Stella had considered, provided some ta
 
 Witnessing this solidified her decision. It wasn't enough to just fix the keyboard; she needed to recreate the setup where they truly thrived. Recognizing this wasn't just nostalgia, but about accommodating a genuine need tied to their neurotype, and knowing her steady job provided the means, Stella became determined to find not one, but two functional MagnaByte Opus computers – one for each twin – and a compatible MagnaByte GraphiPrint printer, despite the difficulty of sourcing such vintage hardware in the year 2000.
 
-It took several weeks of dedicated searching through online forums, classifieds, and countless InfoLink Trade listings. Finding one working MagnaByte Opus was tricky enough, but Stella was determined to find <aac>two</aac> – one for each twin to work simultaneously – plus a compatible printer. Eventually, her persistence paid off. She secured two fully functional MagnaByte Opus units, complete with monitors and drives, from different sellers. In a separate auction, she snagged a MagnaByte GraphiPrint II printer, the noisy but reliable workhorse often paired with the Opus. As a final piece, she tracked down a simple parallel port A/B switch box, allowing both computers to share the single printer.
+It took several weeks of dedicated searching through online forums, classifieds, and countless InfoLink Trade listings. Finding one working MagnaByte Opus was tricky enough, but Stella was determined to find *two* – one for each twin to work simultaneously – plus a compatible printer. Eventually, her persistence paid off. She secured two fully functional MagnaByte Opus units, complete with monitors and drives, from different sellers. In a separate auction, she snagged a MagnaByte GraphiPrint II printer, the noisy but reliable workhorse often paired with the Opus. As a final piece, she tracked down a simple parallel port A/B switch box, allowing both computers to share the single printer.
 
 The arrival day felt like Christmas, though the twins didn't know it yet. Several large, plain cardboard boxes arrived while Luna and Leo were at school; Stella had arranged to work from home that day specifically to receive the packages. She wrestled the heavy boxes inside, stacking them in the living room near the existing computer desk, but she resisted the urge to unpack them. She also left the boxes containing a new, larger rectangular table and two extra office chairs unopened. She wanted the twins to be there for the entire reveal and setup.
 
@@ -941,7 +941,7 @@ Stella inserted a MagnaSuite disk into each drive. The familiar whirring filled 
 
 Luna was beaming, already envisioning using this setup for her next history paper. It was the perfect bridge between their past comfort and their current needs, another testament to Stella's dedication to finding what truly worked best for them.
 
-Stella was determined to keep these three vintage machines – the two computers and the printer – operating for as long as possible. Being older, they would undoubtedly be a chore to maintain, sourcing parts and troubleshooting quirks, but she felt it was absolutely worth it every time she saw the faces of her brother and sister light up with focused comfort at the familiar screen of MagnaSuite. "Okay," she told them later that day, seeing them still exploring the machines, "here's the deal for big reports from now on. This computer," she patted the Quantum OS 98 machine, "has stuff like Quantum Multimedia Encyclopedia for research. It's good for looking things up. So, for your next paper, we'll use <aac>this</aac> machine together to find the facts and pictures. I'll help you navigate it. Then, you take your notes and go write the actual report over there," she nodded towards the newly christened MagnaByte Opus corner, "where you're comfortable. Deal?" The twins readily agreed, relieved to have a plan that used the best of both worlds.
+Stella was determined to keep these three vintage machines – the two computers and the printer – operating for as long as possible. Being older, they would undoubtedly be a chore to maintain, sourcing parts and troubleshooting quirks, but she felt it was absolutely worth it every time she saw the faces of her brother and sister light up with focused comfort at the familiar screen of MagnaSuite. "Okay," she told them later that day, seeing them still exploring the machines, "here's the deal for big reports from now on. This computer," she patted the Quantum OS 98 machine, "has stuff like Quantum Multimedia Encyclopedia for research. It's good for looking things up. So, for your next paper, we'll use *this* machine together to find the facts and pictures. I'll help you navigate it. Then, you take your notes and go write the actual report over there," she nodded towards the newly christened MagnaByte Opus corner, "where you're comfortable. Deal?" The twins readily agreed, relieved to have a plan that used the best of both worlds.
 
 Despite Stella's unwavering dedication to her siblings' well-being, the parents found out through the grapevine about her purchase of the vintage MagnaByte Opus computers. They tried to use this information as an excuse to claim that Stella did not care about the twins' well-being, arguing that she was more interested in outdated technology than their needs. However, this couldn't be further from the truth. The vintage MagnaByte machines were the reason why Luna and Leo were starting to thrive academically. The familiar interface and tactile feedback of the MagnaByte Opus allowed them to focus and excel in their schoolwork, proving Stella's deep understanding of their unique needs. The twins' academic progress was a testament to Stella's thoughtful and informed decision, highlighting the stark contrast between her genuine care and the parents' misguided accusations. Stella was prepared to go right back to her lawyer and get the restraining order enforced if she had to.
 
@@ -971,7 +971,7 @@ Leo reached over, trying to guide her hand on the mouse, but their combined unce
 
 "Scroll down?" Leo prompted via his device. Luna tentatively touched the mouse wheel. It scrolled too fast, zipping past the section they wanted. She tried clicking and dragging the scroll bar on the side of the window, another unfamiliar action compared to the simple arrow clicks in MagnaSuite. The page jumped unpredictably.
 
-"I can't... it's too fast!" Luna cried out, pulling her hand back from the mouse as if burned. "Why does it need two buttons <aac>and</aac> a wheel? The MagnaByte mouse just worked!" Tears welled in her eyes. The combination of the unfamiliar visual layout, the imprecise and overly complex mouse control, and the non-intuitive navigation was simply too much.
+"I can't... it's too fast!" Luna cried out, pulling her hand back from the mouse as if burned. "Why does it need two buttons *and* a wheel? The MagnaByte mouse just worked!" Tears welled in her eyes. The combination of the unfamiliar visual layout, the imprecise and overly complex mouse control, and the non-intuitive navigation was simply too much.
 
 Leo slammed his hand lightly on the desk beside his MagnaByte keyboard, his own frustration boiling over. He typed furiously on his AAC device: *"Hate this computer! Too hard! Want MagnaByte!"*
 
@@ -1017,13 +1017,13 @@ Quantum Multimedia Encyclopedia's multimedia wasn't overly flashy, but compared 
 
 Luna nodded, glancing at the notes she'd typed in MagnaSuite. Leo gave a thumbs-up, his mind clearly processing the differences between the game he loved and the history he'd just explored via Stella's navigation of Quantum Multimedia Encyclopedia.
 
-"Good," Stella smiled. "Time to turn fully to the MagnaBytes, then. Let's see what MagnaSuite makes of the <aac>real</aac> Oregon Trail."
+"Good," Stella smiled. "Time to turn fully to the MagnaBytes, then. Let's see what MagnaSuite makes of the *real* Oregon Trail."
 
 Soon, the only sounds in the room were the rhythmic, satisfying *clack-clack-clack* of two sets of buckling spring keys and the low hum of the color monitors displaying the MagnaSuite word processor with their reports coming along. The contrast to the tense struggle on the family PC just an hour earlier was stark.
 
 Luna, normally quiet when concentrating, had a small smile playing on her lips as she typed, occasionally pausing to consult her notes file in another MagnaSuite window. She started drafting her introduction, comparing the romanticized version often portrayed with the harsh realities they'd learned about in Quantum Multimedia Encyclopedia.
 
-Leo, focused and leaning slightly forward in his wheelchair, typed with deliberate precision. His report took a slightly different angle, focusing on the technological challenges – the wagons, the tools, the lack of medical knowledge that made diseases like dysentery so deadly, a fact that clearly resonated from his game experience. Though his typing speed wasn't blazing fast due to his cerebral palsy, his fluency on <aac>this</aac> keyboard, honed since childhood, was far greater than on the unfamiliar PC keyboard. He wasn't fighting the machine; he was simply writing.
+Leo, focused and leaning slightly forward in his wheelchair, typed with deliberate precision. His report took a slightly different angle, focusing on the technological challenges – the wagons, the tools, the lack of medical knowledge that made diseases like dysentery so deadly, a fact that clearly resonated from his game experience. Though his typing speed wasn't blazing fast due to his cerebral palsy, his fluency on *this* keyboard, honed since childhood, was far greater than on the unfamiliar PC keyboard. He wasn't fighting the machine; he was simply writing.
 
 Stella watched them from the doorway for a few minutes, a deep sense of satisfaction warming her. The elaborate effort to find these vintage machines, the chore she knew maintaining them would be – it was all validated in this moment. Seeing them comfortable, focused, and capably tackling a 10th-grade history assignment in the environment that allowed them to succeed was everything. She quietly placed a glass of water beside each of them and retreated, leaving them to their work.
 
@@ -1425,7 +1425,7 @@ It happened during the chaotic rush between classes a week or so after "The Talk
 
 "Hey, Leo," she said, her voice overly sweet. She leaned down conspiratorially, glancing around the bustling hall. "Listen, I know this place nobody ever goes. It's the big custodial closet down the science wing. Totally private." She smirked. "We could hang out there for a bit, you know?"
 
-Leo stared at her, confused at first, then alarmed as her implication sunk in. His mind flashed back instantly to Stella’s serious talk about consent, reinforced just days ago in health class: <aac>'No' means no. If someone can't say yes clearly, it's not consent.</aac> He didn't want to go anywhere with Mary, especially not a hidden closet. He felt a cold knot of panic form in his stomach. He needed to say no, but how? His AAC device was in his backpack hanging on the back of his chair, turned off to save the battery. Luna always understood his gestures, so he rarely needed it just for navigating hallways. Even if he could twist around to reach it (and he definitely didn't want to turn towards Mary right now), he knew he couldn't get it out, turned on, and type a message before she dragged him off somewhere.
+Leo stared at her, confused at first, then alarmed as her implication sunk in. His mind flashed back instantly to Stella’s serious talk about consent, reinforced just days ago in health class: *'No' means no. If someone can't say yes clearly, it's not consent.* He didn't want to go anywhere with Mary, especially not a hidden closet. He felt a cold knot of panic form in his stomach. He needed to say no, but how? His AAC device was in his backpack hanging on the back of his chair, turned off to save the battery. Luna always understood his gestures, so he rarely needed it just for navigating hallways. Even if he could twist around to reach it (and he definitely didn't want to turn towards Mary right now), he knew he couldn't get it out, turned on, and type a message before she dragged him off somewhere.
 
 Mary, oblivious to his internal panic and mistaking his silence for agreement, chirped, "Cool," and grabbed the handles of his wheelchair. "Come on, before the bell rings."
 
@@ -1512,11 +1512,11 @@ Luna looked questioningly at Stella. Leo shifted impatiently. "Is it broken?" Lu
 
 "Ah! That's it! That's the sound we want!" Stella exclaimed, relief flooding her voice. Luna and Leo leaned closer, fascinated by the bizarre electronic symphony.
 
-After about thirty seconds of the digital cacophony, the sounds abruptly stopped, replaced by a cheerful, slightly synthesized male voice from the computer speakers: <aac>"Welcome!"</aac> A moment later, it added: <aac>"You've got mail!"</aac>
+After about thirty seconds of the digital cacophony, the sounds abruptly stopped, replaced by a cheerful, slightly synthesized male voice from the computer speakers: *"Welcome!"* A moment later, it added: *"You've got mail!"*
 
 "We're *finally* in!" Stella declared triumphantly. On screen, the ILA main portal loaded – a busy, colorful interface with distinct boxes for news, weather, chat rooms, email, kids' sections, and a prominent search bar labeled 'Keywords'. The initial frustration was momentarily forgotten in the small victory of actually getting connected.
 
-"Okay, focus," Stella gently guided them, turning back to the task at hand. "Assignment first. You picked <aac>Cohen versus California</aac>, right? About the guy with the jacket?" The twins nodded, their interest rekindled now that they were actually online. "Let's try searching." Stella typed the case name into the ILA Keyword bar for them and hit enter.
+"Okay, focus," Stella gently guided them, turning back to the task at hand. "Assignment first. You picked *Cohen versus California*, right? About the guy with the jacket?" The twins nodded, their interest rekindled now that they were actually online. "Let's try searching." Stella typed the case name into the ILA Keyword bar for them and hit enter.
 
 The screen refreshed, showing a list of results – perhaps linking to an ILA resource area about government or history, or maybe offering web links. The web page links loaded noticeably slower than the built-in ILA content, the images painting down the screen line by line. After discussing the options briefly with the twins, Stella clicked on what looked like a promising link, maybe from a legal information site or an online encyclopedia.
 
@@ -2258,7 +2258,7 @@ Arthur turned in his seat to look at the twins. "Well? Don't keep us in suspense
 
 Leo tapped his screen, a mischievous grin spreading across his face.
 
-<aac>Latin was good. Lunch was loud. Josh riley is cleaning grease traps.</aac>
+<aac>Latin was good. Lunch was loud. Josh Riley is cleaning grease traps.</aac>
 
 Arthur’s eyebrows shot up. "Grease traps? That sounds... aromatic."
 
@@ -2524,7 +2524,7 @@ A ripple of laughter went through the crowd. The nickname stuck instantly. It wa
 
 Leo settled into his chair, adjusting his backpack. He looked up at Stella, then at the massive blue car looming behind her. He tapped his device again.
 
-<aac>Nice car. But luna is right. We look like narcs.</aac>
+<aac>Nice car. But Luna is right. We look like narcs.</aac>
 
 Stella just smiled, slamming the heavy trunk shut with a sound like a gavel coming down. "Let them talk," she said, giving them both a quick kiss on the forehead. "You guys are riding in the safest tank on the road. Go learn something."
 
@@ -2630,7 +2630,7 @@ They completed two full laps together, side-by-side, the rhythm soothing the sti
 
 Then, the shrill blast of a whistle cut through the noise.
 
-<aac>Alright! Line up! Squads on the lines!</aac>
+"ALRIGHT! LINE UP! SQUADS ON THE LINES!"
 
 The river of students fractured. The main body of the students headed toward the bleachers for roll call with the other four teachers. Luna and Leo broke away from the pack, heading toward the far corner of the gym where the heavy vinyl curtain was partially lowered.
 
@@ -3284,7 +3284,7 @@ Luna reached out and touched the smooth metal of the headjoint. "Thanks, Mr. T."
 
 #### 6:00 PM — The Embouchure Struggle
 
-The living room was quiet. Leo was parked at the MagnaByte station, working on a history paper, the rhythmic <aac>clack-clack-clack</aac> of his keyboard providing a steady backbeat.
+The living room was quiet. Leo was parked at the MagnaByte station, working on a history paper, the rhythmic *clack-clack-clack* of his keyboard providing a steady backbeat.
 
 Luna sat on the sofa, the assembled flute in her hands. She had the instruction book open to "Page 1: Forming the Embouchure."
 
@@ -3462,7 +3462,7 @@ Ten minutes later, they walked out to the Holt Sentinel. Luna sat in the front s
 
 In the back seat, Leo smiled. He tapped a message, though he didn't play it out loud, just holding the screen up for Luna to see in the rearview mirror.
 
-"NOW WE CAN PRACTICE THE SIGNAL FOR REAL."
+<aac>Now we can practice the signal for real.</aac>
 
 Luna nodded, clutching the bag tight. The fortress had a new voice—a professional, solid silver voice—and this time, they owned it free and clear.
 
@@ -3562,7 +3562,7 @@ Josh’s smirk finally faded, replaced by a flicker of surprise, then a defensiv
 
 “You’re pathetic,” Luna said, her voice dripping with contempt. She pressed the elevator call button with a sharp jab of her finger, refusing to give him the satisfaction of further engagement. The elevator doors dinged open almost immediately. She pushed Leo inside, turning her back on Josh and his now much quieter friends without another word.
 
-Inside the elevator, as the doors closed, Luna let out a shaky breath. Leo reached over and squeezed her hand reassuringly. He typed quickly on his Quantum Communicator XT: JOSH IS A JERK. IGNORE HIM. YOU WERE BRAVE, LU.
+Inside the elevator, as the doors closed, Luna let out a shaky breath. Leo reached over and squeezed her hand reassuringly. He typed quickly on his Quantum Communicator XT: <aac>Josh is a jerk. Ignore him. You were brave, Lu.</aac>
 
 Luna managed a weak smile. “Thanks, Leo. He’s just… ugh. Some guys are just the worst.” The ride down was silent, the memory of Josh’s insinuation leaving a sour taste.
 
@@ -3660,7 +3660,7 @@ Olivia chuckled softly, a pleasant sound. "Understatement of the year. I actuall
 
 Olivia blushed slightly. "Oh, it was nothing. I just… I hate bullies. And it was obvious he was making Leo really uncomfortable." She looked at Leo with genuine empathy. "Are you okay?"
 
-Leo met her gaze. There was no pity in her eyes, just sincere concern. BETTER NOW, he typed. YOUR HELP… AND LUNA’S… AND MS. DAVISON… MADE IT BETTER. THANK YOU AGAIN.
+Leo met her gaze. There was no pity in her eyes, just sincere concern. <aac>Better now,</aac> he typed. <aac>Your help… and Luna’s… and Ms. Davison… made it better. Thank you again.</aac>
 
 "You're very welcome, Leo," Olivia said softly. She paused for just a beat, and for a fleeting moment, a hint of something – perhaps slight surprise at her own impending action, or a touch of natural reserve – seemed to cross her features. Then, before Leo or Luna could quite process that subtle shift, Olivia’s expression settled into one of clear, kind intent. As if moved by an undeniable impulse, she reached out and offered Leo a gentle, almost tentative hug, right there in the lobby. It wasn't a big, encompassing squeeze, but a light, respectful, and incredibly warm gesture of peer-to-peer comfort and solidarity.
 
@@ -3692,11 +3692,11 @@ Olivia’s smile widened as she reached them, and her immediate focus went to Le
 
 "Good to see you too, Leo," Olivia replied, her gaze kind. "Feeling better after all that drama the other day?"
 
-YES. MUCH BETTER. THANKS TO YOU AND LUNA, he responded.
+<aac>Yes. Much better. Thanks to you and Luna,</aac> he responded.
 
 "Just glad everything worked out," Olivia said sincerely.
 
-Just then, Luna’s attention was drawn to a familiar, unwelcome sight nearby. Internally, a silent <aac>Jerk alert!!</aac> klaxon, a phrase that always sprang to her mind for people like him, blared with sudden intensity. Josh Riley and his two friends were emerging from the direction of the main office, their expressions sullen. Luna tensed instinctively. Josh’s eyes, still burning with resentment, immediately found Olivia and Leo, and he saw the tail end of their friendly interaction and the hug. His face contorted in a sneer of disbelief and fresh anger.
+Just then, Luna’s attention was drawn to a familiar, unwelcome sight nearby. Internally, a silent "JERK ALERT!!" klaxon, a phrase that always sprang to her mind for people like him, blared with sudden intensity. Josh Riley and his two friends were emerging from the direction of the main office, their expressions sullen. Luna tensed instinctively. Josh’s eyes, still burning with resentment, immediately found Olivia and Leo, and he saw the tail end of their friendly interaction and the hug. His face contorted in a sneer of disbelief and fresh anger.
 
 He nudged one of his goons – the one who had seemed less enthusiastic about the earlier bullying – and began to mutter loud enough for Luna, standing slightly behind Leo and now acutely aware of their presence, to overhear distinct, venomous fragments. His two friends exchanged weary, eye-rolling glances, clearly growing tired of his constant negativity and entitlement.
 
@@ -3710,7 +3710,7 @@ Luna glanced at Leo. Normally, after such a vile, albeit overheard, tirade, they
 
 "Yeah," Luna found herself saying, deciding not to let Josh’s filth ruin this. "Yeah, cafeteria sounds good today."
 
-Leo beamed at Olivia. YES. LUNCH WITH YOU WOULD BE NICE, OLIVIA.
+Leo beamed at Olivia. <aac>Yes. Lunch with you would be nice, Olivia.</aac>
 
 "Great!" Olivia's smile was genuine.
 
@@ -3742,7 +3742,7 @@ Leo nodded, a peaceful, almost radiant expression on his face. YES. REALLY AWESO
 
 "Come on," Luna said gently, her voice soft after the relative peace of their lunch with Olivia. "Let's get out of here before anything else happens."
 
-Leo gave a decisive nod. HOME SOUNDS GOOD.
+Leo gave a decisive nod. <aac>Home sounds good.</aac>
 
 Luna took the handles of Leo's chair, and they navigated out of the noisy cafeteria, giving the alcove where Josh and his goons had been lurking a wide berth. Fortunately, it appeared they had finally given up their vigil and departed. The twins made their way to the main office, the usual late-period quiet punctuated by the click of keyboards and the murmur of the attendance secretary on the phone. Luna efficiently signed them both out, a familiar routine.
 
@@ -3790,7 +3790,7 @@ Quickly, Olivia and Luna explained the situation: the storm’s sudden, severe o
 
 Luna beamed, despite the storm. "Yes! Olivia’s first official Porter sleepover!" she declared, trying to inject some lightness, especially for Leo's benefit. "Stella, you can make your emergency bad-weather pasta, and we can watch that cheesy alien invasion movie Olivia actually likes!"
 
-Leo looked from Stella’s reassuring face to Olivia’s, a mixture of profound relief that Olivia would be staying (especially with the storm escalating his anxiety) and his ever-present storm-induced fear churning within him. He typed on his communicator: <aac>Thank you, stella. Olivia, really glad you are staying. Much safer here with us.</aac>
+Leo looked from Stella’s reassuring face to Olivia’s, a mixture of profound relief that Olivia would be staying (especially with the storm escalating his anxiety) and his ever-present storm-induced fear churning within him. He typed on his communicator: <aac>Thank you, Stella. Olivia, really glad you are staying. Much safer here with us.</aac>
 
 ***
 
@@ -3806,7 +3806,7 @@ Olivia got the pillow and blanket set up for herself on the sofa. Meanwhile, Lun
 
 "Hey," she said softly, gently ruffling his hair, "Ready to try and get some sleep?"
 
-He nodded, then gestured towards his bed, then to her, a clear but hesitant invitation, his eyes full of fear. <aac>Will you... Sit with me? Just... Until I fall asleep? The thunder... It's really, really bad tonight.</aac>
+He nodded, then gestured towards his bed, then to her, a clear but hesitant invitation, his eyes full of fear. <aac>Will you... sit with me? Just... until I fall asleep? The thunder... it's really, really bad tonight.</aac>
 
 "Of course, Leo," Olivia Walker said without a moment's hesitation, her heart aching at his visible distress. "I'll stay right here." She saw the searching look in his eye that needed no explanation: Leo wanted Olivia to follow him into his bedroom.
 
@@ -3878,7 +3878,7 @@ The aroma of Stella’s pancakes soon filled the cozy house at Stella's house, a
 
 Olivia laughed. "I accept the title and the syrup! Though I think Leo was the brave one last night, facing down all that thunder." She gave Leo a warm, affectionate smile.
 
-Leo, munching happily on a pancake, typed on his Quantum Communicator XT: <aac>Was easier with you here, olivia. Thank you for staying.</aac>
+Leo, munching happily on a pancake, typed on his Quantum Communicator XT: <aac>Was easier with you here, Olivia. Thank you for staying.</aac>
 
 "Anytime, Leo. Honestly," Olivia said, her gaze sincere.
 
@@ -3886,7 +3886,7 @@ Stella, flipping a pancake, added, "Well, the good news is the power stayed on, 
 
 Luna’s eyes lit up. "Yes! A full weekend with Olivia! We can finish that Government presentation, Leo, and maybe finally subject Stella to 'Carnival of Cosmic Creeps'!" She winked at Olivia.
 
-Leo typed eagerly: <aac>Yes! Please stay, olivia. The whole weekend. We can finish the presentation.</aac> He paused, then a mischievous glint appeared in his eyes as he continued typing, directing his next comment more towards Olivia. <aac>And, yes, we must watch 'carnival of cosmic creeps'. I know how much you love that one.</aac>
+Leo typed eagerly: <aac>Yes! Please stay, Olivia. The whole weekend. We can finish the presentation.</aac> He paused, then a mischievous glint appeared in his eyes as he continued typing, directing his next comment more towards Olivia. <aac>And, yes, we must watch 'Carnival of Cosmic Creeps'. I know how much you love that one.</aac>
 
 Olivia gasped dramatically, a hand flying to her chest, her eyes wide with feigned horror and true delight. "'Carnival of Cosmic Creeps'! Oh, Leo, you *know* that's my ultimate guilty pleasure! The terrible rubber suits! The acting! The plot holes you could drive a Holt Sentinel through! It’s cinematic perfection!" She then grinned at Stella and Luna. "You guys haven't lived until you've seen the giant evil space clowns trying to turn people into cotton candy with ray guns."
 
@@ -3898,7 +3898,7 @@ Leo beamed. He wasn't a huge fan of B-movies himself, but Olivia's infectious en
 
 Olivia, sensing his affectionate indulgence, leaned over and gave his arm a playful nudge. "You just love my insightful commentary, admit it."
 
-<aac>The commentary is... Memorable,</aac> Leo typed, a clear tease in his message. <aac>The company is excellent.</aac>
+<aac>The commentary is... memorable,</aac> Leo typed, a clear tease in his message. <aac>The company is excellent.</aac>
 
 "You guys are the best," Olivia said, her heart warming at their genuine insistence for her to stay the whole weekend. "Okay, then. 'Cosmic Creeps' it is for tonight, after we conquer American Government. But I'll definitely need to run home for some things."
 
@@ -3946,13 +3946,13 @@ Intrigued, Olivia followed him. She had seen the vintage machines, of course, an
 
 He turned on the MagnaByte Opus. The familiar whir of the floppy drive, the satisfying click of the power switch, and then the colorful, icon-based MagnaDesk desktop appeared on the CRB monitor – a welcome sight that always filled him with a sense of comfort and competence. Instead of using his Quantum Communicator XT, he skillfully used the single-button mouse to open the MagnaSuite word processor, MagnaWriter. His fingers moved across the clicky, responsive keyboard with a fluency that always surprised those used to seeing him type on his more modern AAC device.
 
-<aac>This,</aac> the words appeared crisply on the graphical interface of MagnaWriter, <aac>Is how I first found my voice. Back in elementary school, at willow creek, when I was seven. Before this, words were trapped. Handwriting was so slow, so hard. But this keyboard... And this screen... It just made sense to my hands, to my brain.</aac>
+<aac>This,</aac> the words appeared crisply on the graphical interface of MagnaWriter, <aac>is how I first found my voice. Back in elementary school, at Willow Creek, when I was seven. Before this, words were trapped. Handwriting was so slow, so hard. But this keyboard... and this screen... it just made sense to my hands, to my brain.</aac>
 
 Olivia watched, fascinated and deeply moved, reading the words as he typed them, understanding the profound significance of what he was sharing.
 
-"STELLA SEARCHED FOR MONTHS, HIGH AND LOW, TO FIND THESE TWO WORKING MAGNABYTE Opus MACHINES AFTER SHE GOT GUARDIANSHIP," Leo continued typing in MagnaWriter. <aac>One for me, one for luna. We had one at brandon middle school, ms. Evans saved it for us, and it was so important. Stella knew how much it meant. She understood, even when other people thought it was just old junk.</aac>
+<aac>Stella searched for months, high and low, to find these two working MagnaByte Opus machines after she got guardianship,</aac> Leo continued typing in MagnaWriter. <aac>One for me, one for Luna. We had one at Brandon Middle School, Ms. Evans saved it for us, and it was so important. Stella knew how much it meant. She understood, even when other people thought it was just old junk.</aac>
 
-He paused, then added, his words carrying a weight of vulnerability and trust: "I GET REALLY FLUSTERED WITH MODERN COMPUTERS. STELLA'S QUANTUM OS PC... THE MOUSE IS WRONG, TOO MANY BUTTONS, TOO MANY MENUS, TOO MUCH FLASHING. IT'S CONFUSING AND OVERWHELMING FOR ME. BUT HERE," he patted the sturdy beige casing of the MagnaByte with genuine affection, "WITH MAGNADESK AND MAGNASUITE, EVERYTHING IS CLEAR. I CAN THINK. I CAN WRITE. I DO ALL MY SCHOOL ASSIGNMENTS ON THIS VERY OLD, BUT VERY WELL-LOVED MAGNABYTE Opus. IT’S MY SAFE PLACE FOR WORDS. MY REAL VOICE."
+He paused, then added, his words carrying a weight of vulnerability and trust: <aac>I get really flustered with modern computers. Stella's Quantum OS PC... the mouse is wrong, too many buttons, too many menus, too much flashing. It's confusing and overwhelming for me. But here,</aac> he patted the sturdy beige casing of the MagnaByte with genuine affection, <aac>with MagnaDesk and MagnaSuite, everything is clear. I can think. I can write. I do all my school assignments on this very old, but very well-loved MagnaByte Opus. It’s my safe place for words. My real voice.</aac>
 
 Olivia was deeply touched by his candid explanation, by the trust he was placing in her by sharing this integral part of himself. She reached out and gently placed her hand on his arm. "Leo, that makes so much sense. And it's absolutely amazing that Stella found these for you both. It’s not about how new something is; it’s about what works for *you*, what helps you be *you*. This isn't just a computer; it’s a part of your story, a part of your voice."
 
@@ -3992,7 +3992,7 @@ Dinner was another relaxed, comfortable affair in the cozy kitchen. They talked 
 
 After dinner, as Stella and Luna tackled the cleanup, Stella once again gently shooed Olivia away from helping. "Nope, you're still officially our guest of honor for the weekend, Olivia. Go on, you and Leo find something to do. Luna and I have this covered."
 
-Leo looked at Olivia, a hopeful question in his eyes. He typed on his Quantum Communicator XT: <aac>One more game of 'cosmic creeps annihilator' on the magnabyte before bed? Or maybe start that new board game grandma eleanor got us?</aac>
+Leo looked at Olivia, a hopeful question in his eyes. He typed on his Quantum Communicator XT: <aac>One more game of 'Cosmic Creeps Annihilator' on the MagnaByte before bed? Or maybe start that new board game Grandma Eleanor got us?</aac>
 
 Olivia grinned. "Lead the way, Leo. Though after yesterday's 'Carnival of Cosmic Creeps,' I think my brain can only handle one level of cheesy space aliens at a time. Board game sounds good!"
 
@@ -4110,7 +4110,7 @@ Stella studied her face for a long moment, searching for any hesitation. Finding
 
 Olivia arrived, spotting Leo and heading over with her calculus textbook. "Hey Leo! Sorry if I'm a few minutes late, that club meeting ran over. Ready to tackle Problem Set #7?"
 
-Leo, who had Ms. Albright for fifth period and was dreading this assignment, but always found Olivia’s explanations incredibly helpful, grinned in relief as she sat on the edge of a nearby bench, spreading her papers. He typed on his Quantum Communicator XT: READY AS I'LL EVER BE. YOU HAD HER THIRD PERIOD, RIGHT? ANY SURVIVAL TIPS? AND YES, VERY MUCH LOOKING FORWARD TO YOUR MOM'S FAMOUS LASAGNA ON FRIDAY. AND THEN 'CHRONOS SHIFT' ON SATURDAY!
+Leo, who had Ms. Albright for fifth period and was dreading this assignment, but always found Olivia’s explanations incredibly helpful, grinned in relief as she sat on the edge of a nearby bench, spreading her papers. He typed on his Quantum Communicator XT: <aac>Ready as I'll ever be. You had her third period, right? Any survival tips? And yes, very much looking forward to your mom's famous lasagna on Friday. And then 'Chronos Shift' on Saturday!</aac>
 
 "Survival tip number one: integrate by parts *first* on number three," Olivia said, tapping the problem sheet. "It simplifies the second term way easier. Then we can actually finish this beast before my mom’s birthday dinner on Friday absolutely wipes us out with good food." She beamed. "A weekend of good food, good company, and hopefully, giant alien robots. Perfect."
 
@@ -4120,7 +4120,7 @@ Josh Riley, from his vantage point, noticed Jessica heading towards Leo and Oliv
 
 "Hey, Leo!" Jessica chirped, pointedly directing her attention only to him and stepping directly in front of his chair, which momentarily obscured his view of Olivia. "Fancy meeting you here. I was just thinking," she leaned in a little, lowering her voice conspiratorially, "that new sci-fi movie, 'Chronos Shift'? Everyone says it's epic. I was wondering if you'd want to, you know, go see it with me? Maybe Friday night?"
 
-Leo looked up, startled. <aac>Chronos Shift? This Friday night? With HER?</aac> His mind immediately went to his existing, much-anticipated plans: Olivia’s mom’s birthday dinner, Olivia staying over, and then their group outing to see that exact movie on Saturday! The sheer audacity of Jessica suggesting the same movie, on a night he was already deeply committed to his best friend and her family, was almost laughable, if not so annoying. A wave of nervousness, mixed with this internal irony, washed over him. His hands tensed slightly, his fingers hovering over his AAC device.
+Leo looked up, startled. *Chronos Shift? This Friday night? With HER?* His mind immediately went to his existing, much-anticipated plans: Olivia’s mom’s birthday dinner, Olivia staying over, and then their group outing to see that exact movie on Saturday! The sheer audacity of Jessica suggesting the same movie, on a night he was already deeply committed to his best friend and her family, was almost laughable, if not so annoying. A wave of nervousness, mixed with this internal irony, washed over him. His hands tensed slightly, his fingers hovering over his AAC device.
 
 Olivia, instantly recognizing the movie title and the proposed night, caught the almost imperceptible flicker in Leo's eyes. She knew all about their packed Friday and Saturday plans. Sensing his immediate discomfort and the sheer awkwardness of Jessica's ill-timed invitation, she straightened up from the bench. With a natural, almost unconscious movement born of their close senior-year friendship, she moved slightly closer and casually draped an arm around Leo’s shoulders. Her touch was grounding for him. She offered Jessica a polite, neutral smile, but her eyes were watchful.
 
@@ -4136,7 +4136,7 @@ Jessica blinked, her smile faltering. She looked from the arm of the first unkno
 
 "Uh," Jessica began, the momentum of her invitation suddenly deflating. She looked from one calm, watchful female face to the other, then at Leo, who was now looking a little less nervous and a little more… buffered. "So… about the movie on Friday?" she finished lamely, her earlier confidence noticeably diminished.
 
-Leo, anchored by his two staunchest allies, and thinking of his <aac>actual</aac>, far superior, plans for not only Friday night but also for "Chronos Shift" on Saturday, finally managed to complete his message on his communicator. The synthesized voice was polite but incredibly firm: THANK YOU FOR THE INVITATION, JESSICA. BUT I AM ABSOLUTELY NOT AVAILABLE FRIDAY NIGHT.
+Leo, anchored by his two staunchest allies, and thinking of his *actual*, far superior, plans for not only Friday night but also for "Chronos Shift" on Saturday, finally managed to complete his message on his communicator. The synthesized voice was polite but incredibly firm: <aac>Thank you for the invitation, Jessica. But I am absolutely not available Friday night.</aac>
 
 Jessica stared at the three of them – Leo nestled between the two girls, both with their arms around him, presenting a clear, unspoken united front. Her confusion was palpable, mixed with a definite sense of irritation and being thwarted. *Who even ARE these girls?* she fumed internally. *And why are they all over him like that? It's like they own him. And "absolutely not available"? What's so important on a Friday night?* This was not how this was supposed to go. She’d clearly misjudged the situation. With a frustrated sigh, she decided she just might have to try asking Leo out another time, hopefully when he wasn't being so thoroughly… monopolized by these apparent strangers. *Maybe tomorrow morning*, she schemed, *if I can catch him before these two glue themselves to his side.*
 
@@ -4148,7 +4148,7 @@ As Jessica disappeared down the hallway, Olivia and Luna shared a quick, almost 
 
 Olivia gave Leo’s shoulder another gentle squeeze. "You okay there, calculus survivor? Talk about awkward timing on her part. Good thing you already have unbreakable plans for Friday night *and* for 'Chronos Shift' with a significantly better entourage."
 
-Leo let out a shaky breath, the tension slowly ebbing. He looked up at Olivia, then at Luna, a grateful smile touching his lips. YES. OKAY NOW. THANKS. BOTH OF YOU. DEFINITELY UNEXPECTED. CALCULUS IS STILL HARD, BUT YOU MAKE IT BETTER, LIV. AND YES, OUR FRIDAY AND SATURDAY ARE GOING TO BE MUCH, MUCH BETTER.
+Leo let out a shaky breath, the tension slowly ebbing. He looked up at Olivia, then at Luna, a grateful smile touching his lips. <aac>Yes. Okay now. Thanks. Both of you. Definitely unexpected. Calculus is still hard, but you make it better, Liv. And yes, our Friday and Saturday are going to be much, much better.</aac>
 
 Luna grinned. "That's what sisters and best friends are for, Leo. Human shields against terrible movie date proposals, especially when you're already booked solid with awesome people."
 
@@ -4198,13 +4198,13 @@ Olivia processed the near-miss instantly, her blood running cold. Luna, beside h
 
 "Well, maybe he changed his mind!" Jessica snapped, attempting to regain some bravado but failing miserably under their combined furious glares.
 
-Leo, hearing his protectors, opened his eyes fully. The relief that flooded him was so intense, he felt dizzy. He quickly typed on his communicator, his message clear and firm, now that he had his backup: JESSICA. I TOLD YOU YESTERDAY. I AM NOT AVAILABLE FRIDAY. I AM NOT INTERESTED. YOU WERE TRYING TO KISS ME. I DID NOT WANT THAT. PLEASE LEAVE ME ALONE.
+Leo, hearing his protectors, opened his eyes fully. The relief that flooded him was so intense, he felt dizzy. He quickly typed on his communicator, his message clear and firm, now that he had his backup: <aac>Jessica. I told you yesterday. I am not available Friday. I am not interested. You were trying to kiss me. I did not want that. Please leave me alone.</aac>
 
 Jessica’s face crumpled, then hardened with fury at the blatant, public rejection and accusation. "Fine!" she spat, all pretense gone. "Whatever! There are plenty of other guys who actually appreciate a girl who knows what she wants! You're missing out, Leo!" She spun on her heel and stormed off down the hallway, fuming.
 
 Olivia and Luna immediately turned to Leo, their expressions softening with concern. "Leo, are you okay?" Olivia asked gently, placing a comforting hand on his arm. "She was… that was completely out of line." "Did she actually kiss you? Did she hurt you?" Luna added, her voice tight with anger at Jessica.
 
-Leo let out a long, shaky breath. He looked from Olivia to Luna, his gratitude immense. He just wanted to hug Olivia, to feel that safe, platonic comfort after Jessica's violating attempt, but he knew this wasn't the time or place for that specific need with the first period bell about to ring. He typed: NO. SHE DID NOT KISS. YOU CAME. SHE WAS… TOO CLOSE. CONFUSING WORDS. TOUCHED MY FACE. DID NOT LIKE. SO GLAD YOU BOTH CAME. I… I REALLY NEEDED YOU. I JUST WANTED TO HUG OLIVIA.
+Leo let out a long, shaky breath. He looked from Olivia to Luna, his gratitude immense. He just wanted to hug Olivia, to feel that safe, platonic comfort after Jessica's violating attempt, but he knew this wasn't the time or place for that specific need with the first period bell about to ring. He typed: <aac>No. She did not kiss. You came. She was… too close. Confusing words. Touched my face. Did not like. So glad you both came. I… I really needed you. I just wanted to hug Olivia.</aac>
 
 Olivia’s heart ached at his vulnerability. She gave his arm a reassuring squeeze. "We’re here now, Leo. She won’t bother you again today if we can help it." Luna nodded fiercely. "Next time she even *looks* at you sideways, she’ll have to go through both of us. Seriously."
 
@@ -4224,7 +4224,7 @@ The band room door creaked open, and much to everyone’s annoyance, Jessica str
 
 "Hey, Leo," Jessica said, her voice a little too bright as she approached his table, completely ignoring Luna and Olivia. "Still hiding out in here? Listen, about that new movie, 'Chronos Shift'? I was still thinking, you and me, Friday night? My treat."
 
-Leo looked up, his pleasant thoughts of the weekend evaporating. <aac>Chronos Shift? Friday night? Again?</aac> It was the same movie, and the same night she’d cluelessly suggested before – the night he was having dinner with Olivia’s family for her mom’s birthday, before Olivia came to stay with them for the whole weekend. A wave of nervousness, mixed with renewed annoyance at her persistence, washed over him. His hand tensed slightly, his fingers hovering over his AAC device.
+Leo looked up, his pleasant thoughts of the weekend evaporating. *Chronos Shift? Friday night? Again?* It was the same movie, and the same night she’d cluelessly suggested before – the night he was having dinner with Olivia’s family for her mom’s birthday, before Olivia came to stay with them for the whole weekend. A wave of nervousness, mixed with renewed annoyance at her persistence, washed over him. His hand tensed slightly, his fingers hovering over his AAC device.
 
 Olivia watched Jessica, a wry, almost pitying thought crossing her mind. This girl just doesn't get it. Friday night is my Mom’s birthday, and then I'm at Leo’s for the weekend, which includes our group outing to see this exact movie on Saturday. Jessica thinks Leo is available, thinks he might be interested in her? If she only knew… If she had any clue about the countless nights I’ve already spent at his house, often sharing his bed in purely platonic comfort when he’s needed a friend through a storm, a tough homework assignment, or just to talk for hours because he couldn’t sleep. All with Stella and Luna’s complete understanding and approval because they trust us that much.
 
@@ -4240,7 +4240,7 @@ Luna's fingers, which had been moving through the lyrical melody of her concert 
 
 But Leo heard it. His head snapped up from looking at the exit sign, his eyes immediately finding Luna’s. The melody, even played so softly, cut through his anxiety with immediate clarity. It was Luna, offering him that familiar shield, that quiet reassurance. Olivia, catching the subtle shift in the melody and the look that passed between the twins, offered Leo a small, supportive smile.
 
-Empowered, Leo took a steadying breath. He turned his Quantum Communicator XT screen towards Jessica, his typed message appearing clear and firm: THANK YOU FOR THE INVITATION, JESSICA. BUT I AM STILL ABSOLUTELY NOT AVAILABLE FRIDAY NIGHT. OR ANY OTHER NIGHT WITH YOU.
+Empowered, Leo took a steadying breath. He turned his Quantum Communicator XT screen towards Jessica, his typed message appearing clear and firm: <aac>Thank you for the invitation, Jessica. But I am still absolutely not available Friday night. Or any other night with you.</aac>
 
 Before Jessica could fully process the even more direct rejection this time, Leo turned and pulled Olivia into a brief, warm hug, a spontaneous gesture of relief, affection, and perhaps a touch of defiance towards Jessica's obliviousness.
 
@@ -4252,7 +4252,7 @@ As Jessica began to turn, Olivia, whose Québécois heritage sometimes surfaced 
 
 The unexpected torrent of perfectly accented French, combined with Olivia’s suddenly formidable demeanor, clearly startled Jessica. She stared at Olivia, mouth slightly agape, comprehension dawning that she had severely misjudged the quiet girl. Without another word, Jessica spun on her heel and stormed out of the band room, the door slamming shut behind her, leaving a ringing silence.
 
-Leo let out a long, shaky breath, the tension slowly ebbing from his shoulders. He looked over at Luna, then at Olivia, his eyes filled with immense gratitude. He typed quickly on his device, his expression earnest as he turned the screen so only Luna and Olivia could see: SHE'S SO PUSHY. THAT SONG... FROM KALEIDOSCOPE SUN... WHEN YOU STARTED PLAYING THE FLUTE LIKE THAT, AFTER I LOOKED AT THE EXIT SIGN... I KNEW. I KNEW YOU SAW AND YOU WERE THERE. THANK YOU.
+Leo let out a long, shaky breath, the tension slowly ebbing from his shoulders. He looked over at Luna, then at Olivia, his eyes filled with immense gratitude. He typed quickly on his device, his expression earnest as he turned the screen so only Luna and Olivia could see: <aac>She's so pushy. That song... from Kaleidoscope Sun... when you started playing the flute like that, after I looked at the exit sign... I knew. I knew you saw and you were there. Thank you.</aac>
 
 Luna’s smile was warm and genuine. "Always, Leo," she mouthed back. Olivia reached out and gave his arm a reassuring squeeze. He had named it. Their signal, born from an intuitive hum and now christened by the very act of her playing, finally had a name between them. "Playing the Flute." It felt right.
 
@@ -4278,7 +4278,7 @@ They talked about their expectations for the sci-fi blockbuster – the rumored 
 
 The meal was easy, filled with laughter and the comfortable rhythm of their friendship. As they finished their fries, Stella checked her watch. "Alright, movie moguls, time to head to the theater. Don't want to miss the previews!"
 
-Gathering their things, the group made their way through the mall towards the cineplex. The posters outside proclaimed <aac>Sold out</aac> in bold red letters beneath the movie title, but Stella just smiled, her pre-purchased tickets a quiet reassurance. The anticipation was high, the promise of shared adventure hanging happily in the air as they prepared to immerse themselves in another world for a few hours.
+Gathering their things, the group made their way through the mall towards the cineplex. The posters outside proclaimed "SOLD OUT" in bold red letters beneath the movie title, but Stella just smiled, her pre-purchased tickets a quiet reassurance. The anticipation was high, the promise of shared adventure hanging happily in the air as they prepared to immerse themselves in another world for a few hours.
 
 ***
 
@@ -4288,7 +4288,7 @@ Their meal finished amidst laughter and excited chatter, the remnants of burgers
 
 As they began to gather their things, Luna, while helping Leo adjust his backpack on his chair, glanced up. Her eyes suddenly narrowed, her posture stiffening almost imperceptibly. Across the now slightly less crowded food court, a familiar figure had just walked in, flanked by a couple of giggling friends: Jessica.
 
-Luna’s internal <aac>Jerk alert!!</aac> klaxon blared. Instinctively, a defense mechanism honed by past unpleasant encounters involving Jessica’s unwelcome and often mocking attention towards Leo, Luna began to hum, very softly, almost under her breath – the searching, ethereal flute melody from Fractured Prisms' "Kaleidoscope Sun." It was so quiet, Stella, busy clearing her tray, likely didn't register it.
+Luna’s internal "JERK ALERT!!" klaxon blared. Instinctively, a defense mechanism honed by past unpleasant encounters involving Jessica’s unwelcome and often mocking attention towards Leo, Luna began to hum, very softly, almost under her breath – the searching, ethereal flute melody from Fractured Prisms' "Kaleidoscope Sun." It was so quiet, Stella, busy clearing her tray, likely didn't register it.
 
 Olivia, who had been chatting happily with Leo, caught the tail end of Luna’s soft hum. It was the same faint, almost mystical-sounding wisp of a melody she remembered hearing Luna hum in the assembly a few days before Josh Riley was removed. Her attention sharpened. Then, she noticed Leo’s reaction to the hum: he gave a small, almost imperceptible nod towards Luna, his expression shifting from relaxed anticipation to a more guarded, alert awareness, though his smile for Olivia didn't falter. Olivia didn't understand the specific signal, but she was starting to connect the dots: Luna’s quiet hum often preceded or coincided with Leo having a subtle but definite shift in his demeanor, especially if there was someone unpleasant nearby. She glanced in the direction Luna was subtly watching and saw Jessica, her face already contorting into a familiar sneer as she spotted Leo’s group. *Ah,* Olivia thought with dawning comprehension. *That explains the hum.*
 
@@ -4550,7 +4550,7 @@ Then, with an unspoken understanding born of many shared nights of platonic comf
 
 "Goodnight, Leo," Olivia would murmur, her voice sleepy, full of warmth. "Happy New Year, for real this time. So glad Stella called me."
 
-<aac>Goodnight, olivia. Happy new year,</aac> he would type back, his screen a dim glow in the dark before he set the communicator on his nightstand. <aac>So glad you're here. My best friend.</aac>
+<aac>Goodnight, Olivia. Happy New Year,</aac> he would type back, his screen a dim glow in the dark before he set the communicator on his nightstand. <aac>So glad you're here. My best friend.</aac>
 
 He closed his eyes, the familiar, comforting weight of Olivia beside him, her steady breathing a quiet rhythm in the peaceful room. The chaos of his paternal grandparents’ party, the fear, the sensory overload, all of it receded, replaced by a profound sense of safety, contentment, and gratitude. With Olivia here, sharing this quiet New Year's Eve dawn in the sanctuary of his home, surrounded by the unwavering love of his sisters, Leo felt truly peaceful, ready to face whatever the new year might bring, knowing he wasn't alone.
 
@@ -4707,7 +4707,7 @@ Olivia peered at the map. "And how are we getting around the city?"
 
 With the logistics settled, the fun part began. "So, what's on the must-see list?" Stella asked.
 
-Leo immediately picked up his Quantum Communicator, which he had been using for the trip. He typed with an excitement that was palpable. <aac>Air and space museum.</aac>
+Leo immediately picked up his Quantum Communicator, which he had been using for the trip. He typed with an excitement that was palpable. <aac>Air and Space Museum.</aac>
 
 "Definitely!" Luna chimed in. "And can we see the Lincoln Memorial at night? All lit up?"
 
@@ -5113,7 +5113,7 @@ Olivia stopped instantly, her happy, nostalgic mood evaporating. She saw the raw
 
 He was already fumbling for his Quantum Communicator, his hands trembling. He typed a short, panicked message.
 
-<aac>No! No liquor! No alcohol! Please olivia no!</aac>
+<aac>No! No liquor! No alcohol! Please Olivia no!</aac>
 
 The waitress, seeing his distress, took a respectful step back. Olivia's heart broke as she instantly understood the misunderstanding. She placed a gentle, steadying hand on his arm.
 
@@ -9011,7 +9011,7 @@ Olivia peered at the map. "And how are we getting around the city?"
 
 With the logistics settled, the fun part began. "So, what's on the must-see list?" Stella asked.
 
-Leo immediately picked up his Quantum Communicator, which he had been using for the trip. He typed with an excitement that was palpable. <aac>Air and space museum.</aac>
+Leo immediately picked up his Quantum Communicator, which he had been using for the trip. He typed with an excitement that was palpable. <aac>Air and Space Museum.</aac>
 
 "Definitely!" Luna chimed in. "And can we see the Lincoln Memorial at night? All lit up?"
 
@@ -9431,7 +9431,7 @@ Olivia stopped instantly, her happy, nostalgic mood evaporating. She saw the raw
 
 He was already fumbling for his Quantum Communicator, his hands trembling. He typed a short, panicked message.
 
-<aac>No! No liquor! No alcohol! Please olivia no!</aac>
+<aac>No! No liquor! No alcohol! Please Olivia no!</aac>
 
 The waitress, seeing his distress, took a respectful step back. Olivia's heart broke as she instantly understood the misunderstanding. She placed a gentle, steadying hand on his arm.
 
@@ -9671,7 +9671,7 @@ She squeezed it tightly, managing a small, grateful smile for Stella. "Understoo
 
 Leo, looking pale and exhausted but also resolute, shook his head. He had given in to his grief, and now he was determined to fight back, to salvage what precious time they had left. He picked up his Quantum Communicator.
 
-<aac>I'm okay. I want to go. To natural history museum. Please. Need to keep busy.</aac>
+<aac>I'm okay. I want to go. To Natural History Museum. Please. Need to keep busy.</aac>
 
 Stella, Luna, and Olivia exchanged a look of profound, aching love for him. Even in his pain, he was trying so hard.
 
@@ -9743,7 +9743,7 @@ Olivia stopped instantly, her happy, nostalgic mood evaporating. She saw the raw
 
 He was already fumbling for his Quantum Communicator, his hands trembling. He typed a short, panicked message.
 
-<aac>No! No liquor! No alcohol! Please olivia no!</aac>
+<aac>No! No liquor! No alcohol! Please Olivia no!</aac>
 
 The waitress, seeing his distress, took a respectful step back. Olivia's heart broke as she instantly understood the misunderstanding. She placed a gentle, steadying hand on his arm.
 
@@ -10181,7 +10181,7 @@ Their first full day in Pittsburgh began with a mission: to see the city from ab
 
 They rode the antique cable car up the steep slope of Mount Washington, the city's three rivers and its dense collection of bridges spreading out below them like a map. The view from the observation deck at the top was breathtaking. They spent a long time there, pointing out landmarks and taking pictures.
 
-Throughout the morning, Leo did his best to be present, to enjoy the new sights and the shared adventure. He smiled, he pointed, he typed enthusiastic comments on his Quantum Communicator. But it was a performance. It was masking. With every happy moment, the intrusive thought was there: <aac>one day closer to Seattle, one day less with Olivia</aac>.
+Throughout the morning, Leo did his best to be present, to enjoy the new sights and the shared adventure. He smiled, he pointed, he typed enthusiastic comments on his Quantum Communicator. But it was a performance. It was masking. With every happy moment, the intrusive thought was there: *one day closer to Seattle, one day less with Olivia*.
 
 Stella, Luna, and Olivia knew. They saw the slight tension in his shoulders, the way his smiles didn't quite reach his eyes. They recognized the immense emotional strength it cost him to maintain this facade of pure joy. In response, they tightened their fortress around him. Olivia stayed glued to his side, her hand often resting on his arm, a constant, grounding presence. Luna kept up a light, cheerful stream of chatter, a deliberate and loving distraction. Stella handled all the logistics, ensuring every part of their day was smooth and stress-free, removing any potential triggers for his anxiety.
 
@@ -10225,7 +10225,7 @@ Their first full day in Pittsburgh began with a mission: to see the city from ab
 
 They rode the antique cable car up the steep slope of Mount Washington, the city's three rivers and its dense collection of bridges spreading out below them like a map. The view from the observation deck at the top was breathtaking. They spent a long time there, pointing out landmarks and taking pictures.
 
-Throughout the morning, Leo did his best to be present, to enjoy the new sights and the shared adventure. He smiled, he pointed, he typed enthusiastic comments on his Quantum Communicator. But it was a performance. It was masking. With every happy moment, the intrusive thought was there: <aac>one day closer to Seattle, one day less with Olivia</aac>.
+Throughout the morning, Leo did his best to be present, to enjoy the new sights and the shared adventure. He smiled, he pointed, he typed enthusiastic comments on his Quantum Communicator. But it was a performance. It was masking. With every happy moment, the intrusive thought was there: *one day closer to Seattle, one day less with Olivia*.
 
 Stella, Luna, and Olivia knew. They saw the slight tension in his shoulders, the way his smiles didn't quite reach his eyes. They recognized the immense emotional strength it cost him to maintain this facade of pure joy. In response, they tightened their fortress around him. Olivia stayed glued to his side, her hand often resting on his arm, a constant, grounding presence. Luna kept up a light, cheerful stream of chatter, a deliberate and loving distraction. Stella handled all the logistics, ensuring every part of their day was smooth and stress-free, removing any potential triggers for his anxiety.
 
@@ -10321,8 +10321,7 @@ He couldn't look at her. If he looked at her, he would shatter completely. With 
 
 He turned the screen toward her. 
 
-THE RIVER IS GOING THE WRONG WAY.
-WE ARE RUNNING OUT OF TIME.
+<aac>The river is going the wrong way. We are running out of time.</aac>
 
 Olivia read the screen, and her heart broke. She didn't try to offer false platitudes or tell him it would be okay. She understood exactly what he meant. She moved her hands from the wheels to his knees, pressing down firmly to help regulate his breathing. 
 
@@ -14268,7 +14267,7 @@ The "get to know you" session moved alphabetically around the small classroom. L
 
 It was his turn. He hoped that what he had typed on his AAC would be good enough. His heart pounded as he took a deep breath and pressed the play button. The clear, synthesized voice filled the quiet classroom.
 
-<aac>Hello. My name is leo porter. I am from virginia beach. I live with my two sisters, stella and luna. My interests are classic rock music, especially the band origin, and computers. My best friend lives in washington state now. I miss her very much. Thank you.</aac>
+<aac>Hello. My name is Leo Porter. I am from Virginia Beach. I live with my two sisters, Stella and Luna. My interests are classic rock music, especially the band Origin, and computers. My best friend lives in Washington State now. I miss her very much. Thank you.</aac>
 
 The raw, honest sadness in his final sentences hung in the air for a moment. The professor's kind expression softened with a deep, compassionate understanding. "Thank you, Leo," he said gently. "We're very glad to have you with us." He then looked to Luna. "And... Porter, Luna?"
 
@@ -14328,7 +14327,7 @@ A wave of profound, almost dizzying relief washed over Leo. He stared at her, at
 
 He managed a small, genuine smile in return, the first real one of the day. He typed back, his fingers moving with a new, hopeful energy.
 
-<aac>Really? That would be... Amazing. Thank you.</aac>
+<aac>Really? That would be... amazing. Thank you.</aac>
 
 "Of course," she said, her smile widening. "What are classmates for?"
 
@@ -14348,7 +14347,7 @@ As promised, Luna was waiting for him. The moment she saw him, her face broke in
 
 Just then, Clarissa emerged from the classroom behind him. "Hey, Leo," she began, then stopped, her expression shifting to one of polite curiosity as she saw Luna.
 
-Leo, feeling a flush of social obligation, made the introductions. <aac>Luna, this is clarissa. She is in my algebra class. Clarissa, this is my sister, luna.</aac>
+Leo, feeling a flush of social obligation, made the introductions. <aac>Luna, this is Clarissa. She is in my algebra class. Clarissa, this is my sister, Luna.</aac>
 
 "Oh, hi!" Clarissa said, her smile warm and completely disarming. "It's so nice to meet you. Leo was just telling me he has two sisters."
 
@@ -14378,7 +14377,7 @@ The third-floor food court of the mall was a noisy, bustling hub of lunchtime ac
 
 "Barely," Luna groaned dramatically. "Algebra is the worst."
 
-Leo, now with Clarissa a few feet behind them, made the introduction with his Quantum Communicator. <aac>Stella, this is clarissa. A classmate from my algebra class. She is very good at math.</aac>
+Leo, now with Clarissa a few feet behind them, made the introduction with his Quantum Communicator. <aac>Stella, this is Clarissa. A classmate from my algebra class. She is very good at math.</aac>
 
 "It's so nice to meet you, Stella," Clarissa said, her smile a perfect picture of charm. "Leo has told me so much about you."
 
@@ -14396,7 +14395,7 @@ Even amidst the happy chatter, Stella could see it in Leo's eyes: he still reall
 
 Leo gave a small, sad nod. At the mention of the unfamiliar name, Clarissa's attention sharpened. <aac>Olivia,</aac> Leo typed, a new energy in his expression. He fumbled for his wallet, pulled it from his backpack, and carefully extracted a worn, folded photograph. He held it out proudly for Clarissa to see. It was a picture of him and a very tall, smiling girl, their arms wrapped around each other in a joyful, easy hug.
 
-<aac>This is olivia,</aac> his Communicator announced. <aac>She is my best friend.</aac>
+<aac>This is Olivia,</aac> his Communicator announced. <aac>She is my best friend.</aac>
 
 Clarissa's facial expression changed. The shift was almost imperceptible, a slight tightening around her eyes, a flicker of something cold and appraising. In her mind, the equation was simple: another female e must mean a romantic rival. The idea that this "best friend" was the source of the sadness she was trying to fill was a direct threat. But she knew she had to be careful.
 
@@ -14494,7 +14493,7 @@ When the instructor finally dismissed the class, most of the students quickly pa
 
 "We just wanted to explain... we're not new to computers," Luna said, trying to find the right words. "It's just... we're new to *these* computers."
 
-Leo nodded, picking up his Quantum Communicator to add his own voice. <aac>We grew up using magnabyte opus computers. We have two working ones at home. We do all our homework on magnasuite.</aac>
+Leo nodded, picking up his Quantum Communicator to add his own voice. <aac>We grew up using MagnaByte Opus computers. We have two working ones at home. We do all our homework on MagnaSuite.</aac>
 
 The instructor froze, a look of stunned, delighted recognition on his face. "MagnaByte Opus?" he repeated, a slow smile spreading. "You're kidding. You still have working ones? With MagnaSuite?"
 
@@ -14504,7 +14503,7 @@ The instructor chuckled, a warm, genuine sound. "I'll bet it is." He leaned agai
 
 Luna and Leo stared at him, their jaws dropping in unison. "That's our sister!" Luna exclaimed.
 
-Leo typed furiously, his excitement palpable. <aac>You're the one from infolink trade? You sold stella my opus?</aac>
+Leo typed furiously, his excitement palpable. <aac>You're the one from InfoLink Trade? You sold Stella my Opus?</aac>
 
 "Small world, isn't it?" the instructor said with a wide grin. "I'm so glad to know those machines went to a good home and are being put to such good use." His expression softened with a new, profound understanding. "Okay. This all makes sense now. You two aren't starting from scratch; you're translating from a completely different language."
 
@@ -14606,11 +14605,11 @@ The simple, heartfelt declaration hung in the air. Olivia's voice, when it came 
 
 They all laughed, a small, watery sound that broke the tension. They talked for a while, the three Porters recounting the highs and lows of their first day, including Leo's new, kind tutor. The conversation was a lifeline, but the reality of the distance was a constant, unspoken presence. For Leo, hearing Olivia's voice was a profound comfort, but it was not the same. He was hanging in there as best he could, but the ache of missing her was a physical thing.
 
-On the other end of the line, Olivia was feeling the exact same way. She tried to sound upbeat, but her heart ached. This obligation to her family was necessary, but it had torn her away from her best friend. As she listened to Leo's synthesized voice, a profound, gut-wrenching thought took root, the first seed of doubt: <aac>Is this right? Being away from him?</aac>
+On the other end of the line, Olivia was feeling the exact same way. She tried to sound upbeat, but her heart ached. This obligation to her family was necessary, but it had torn her away from her best friend. As she listened to Leo's synthesized voice, a profound, gut-wrenching thought took root, the first seed of doubt: *Is this right? Being away from him?*
 
 As the call wound down, the goodbyes were thick with unspoken emotion.
 
-<aac>I'll talk to you tomorrow, olivia,</aac> Leo typed, a promise that was also a desperate plea.
+<aac>I'll talk to you tomorrow, Olivia,</aac> Leo typed, a promise that was also a desperate plea.
 
 "You'd better," Olivia said, her voice a little choked. "Every day." She paused, and then the words came out, simple and true, the first time they had ever said them to each other. "I love you, Leo."
 
@@ -14897,7 +14896,7 @@ When Clarissa finally came back into the bedroom, her face was a mask of forced 
 
 Steeling himself, he reached for his Quantum Communicator. He had to try.
 
-<aac>I want to go home. To stella's. Please.</aac>
+<aac>I want to go home. To Stella's. Please.</aac>
 
 Clarissa looked at the message and let out a short, bitter laugh. "Oh, you're being ridiculous. You're not going anywhere. You live here now, remember?" Her tone was final, a clear warning.
 
@@ -16438,7 +16437,7 @@ Hours later, the landscape outside the wide windows of the Pathfinder coach shif
 
 The air in the cabin grew noticeably thinner. For a body already compromised and exhausted by days of rigid, upright sitting, the drop in oxygen felt like a heavy weight pressing down on his chest. Leo found himself taking short, shallow gasps, struggling to draw enough air into his lungs. The sensation was terrifying—a slow, creeping suffocation that he couldn't simply adjust his posture to fix. 
 
-He tapped frantically on his AAC device, the mechanical voice cutting through the hum of the engine. <aac>Hard to breathe. chest tight.</aac>
+He tapped frantically on his AAC device, the mechanical voice cutting through the hum of the engine. <aac>Hard to breathe. Chest tight.</aac>
 
 Clarissa, slouched in the seat beside him with a magazine, barely glanced up. "It's just the altitude, Leo. We're a mile high," she said, her tone dripping with bored condescension. "Everyone feels it. Just take deep breaths and stop panicking."
 
@@ -16452,7 +16451,7 @@ By the time the bus descended into Salt Lake City, the breathing difficulties ha
 
 During a transfer in the cramped, grimy bathroom of the Salt Lake City terminal, Leo felt the unmistakable, searing sting of a developing pressure sore on his hip. It wasn't just discomfort anymore; it was tissue damage. The kind of damage that, if left untreated and unrelieved, could quickly spiral into a life-threatening infection.
 
-He tried to communicate the severity of the situation to Clarissa the moment she wheeled him out of the stall. He pointed insistently at his hip, his face tight with pain and fear, typing furiously on his device. <aac>Sore. it is bad. need to lay flat. need medicine.</aac>
+He tried to communicate the severity of the situation to Clarissa the moment she wheeled him out of the stall. He pointed insistently at his hip, his face tight with pain and fear, typing furiously on his device. <aac>Sore. It is bad. Need to lay flat. Need medicine.</aac>
 
 Clarissa barely looked. She waved a hand dismissively, her attention already focused on finding the departure gate for the next leg of the trip. "Oh, stop complaining, Leo. It's just from sitting so long. It's nothing."
 
@@ -16476,7 +16475,7 @@ Clarissa didn't immediately move to help him. Instead, she stepped closer, leani
 
 Leo froze, completely paralyzed. The sheer physical vulnerability of being trapped in his chair, locked in a soundproof room with his abuser, washed over him in a sickening wave. She wasn't using physical force; she was using a far more insidious psychological trap. She was speaking to him with the honeyed tones of a lover, trying to coax and manipulate him into compliance, twisting his complete lack of agency into an assumption of consent. 
 
-<aac>No,</aac> his mind screamed, but his hands shook too violently to type it out on his AAC device. He couldn't push her away. He couldn't run. He was locked in a concrete box with a predator who was smiling at him.
+*No,* his mind screamed, but his hands shook too violently to type it out on his AAC device. He couldn't push her away. He couldn't run. He was locked in a concrete box with a predator who was smiling at him.
 
 She leaned in closer, the scent of her stale perfume suffocating him, her words continuing their vile, coercive rhythm. He was entirely at her mercy, seconds away from a violation he was physically powerless to stop.
 
@@ -16966,7 +16965,7 @@ The two sisters, united in their shared fury and disappointment, made a grim pac
 
 Meanwhile, at Sea-Tac Airport, Leo managed to find the signs for payphones near the restrooms. His heart sank slightly. Without his AAC device, how could he even call? He found a bank of phones. Relief warred with confusion as he saw the blue TTY symbol—a stylized phone with a keyboard—on one of the enclosures.
 
-<aac>TTY?</aac> The symbol triggered a memory, hazy through the fog of exhaustion and fear, but distinct: Stella, kneeling beside his chair that awful Tuesday morning. Her urgent voice explaining emergency options. <aac>"...if your AAC is broken... another special kind of phone sometimes found near payphones, especially in airports... called a TTY... use the TTY keyboard to type to the operator..."</aac> Could this be what she meant?
+*TTY?* The symbol triggered a memory, hazy through the fog of exhaustion and fear, but distinct: Stella, kneeling beside his chair that awful Tuesday morning. Her urgent voice explaining emergency options. *"...if your AAC is broken... another special kind of phone sometimes found near payphones, especially in airports... called a TTY... use the TTY keyboard to type to the operator..."* Could this be what she meant?
 
 It looked intimidating and nothing like his familiar device, but Stella had said it was a possibility. Desperation overriding uncertainty, he maneuvered closer.
 
@@ -16974,15 +16973,15 @@ The ambient noise of the landside terminal at 6:00 AM on the Wednesday before Th
 
 Beneath the announcements and the roar of the crowd, the airport's sound system piped in festive cheer that felt entirely at odds with Leo's terror. The upbeat, jingling pop-synth of Darla Vance’s *"Solo on Christmas Eve"* drifted through the concourse, a cheery soundtrack to his nightmare.
 
-He picked up the receiver, expecting a screen to light up, but was met only with a dial tone. Confused, he looked at the device built into the enclosure. It had a small keyboard and a tiny screen above it displaying a blinking cursor. <aac>How does this work?</aac> He tentatively tried typing Stella’s number, but nothing happened beyond letters appearing slowly on the tiny, dim screen. Frustration mounted. He scanned the minimal instructions printed beside the device, words blurring through his anxiety. <aac>Collect call? Operator?</aac>
+He picked up the receiver, expecting a screen to light up, but was met only with a dial tone. Confused, he looked at the device built into the enclosure. It had a small keyboard and a tiny screen above it displaying a blinking cursor. *How does this work?* He tentatively tried typing Stella’s number, but nothing happened beyond letters appearing slowly on the tiny, dim screen. Frustration mounted. He scanned the minimal instructions printed beside the device, words blurring through his anxiety. <aac>Collect call? Operator?</aac>
 
-At this point, a surge of desperate hope shot through him. <aac>Olivia!</aac> He knew she was here, somewhere in this state. If he could just call her, she would come. He squeezed his eyes shut, frantically trying to remember her Washington state phone number. He had seen it, typed it into his Communicator weeks ago. But now, under the crushing weight of exhaustion and terror, the number was a meaningless jumble in his mind, a piece of vital data stored on a hard drive that was now shattered and useless. It was no use. The number was gone.
+At this point, a surge of desperate hope shot through him. *Olivia!* He knew she was here, somewhere in this state. If he could just call her, she would come. He squeezed his eyes shut, frantically trying to remember her Washington state phone number. He had seen it, typed it into his Communicator weeks ago. But now, under the crushing weight of exhaustion and terror, the number was a meaningless jumble in his mind, a piece of vital data stored on a hard drive that was now shattered and useless. It was no use. The number was gone.
 
 The hope of a quick, local rescue vanished, replaced by a cold, grim resolve. There was only one option left. The long shot. The cross-country call to the numbers he knew by heart. He would have the Operator help him call Stella.
 
 He wiped sweat from his brow and followed the instruction to dial 0 for the operator. After a moment, the tiny screen flickered, and text began to appear, typed by someone else: HELLO OPR 934 GA.
 
-Leo stared, bewildered. <aac>What was GA?</aac> He hesitated, then driven by sheer panic, typed his urgent need, his fingers clumsy on the unfamiliar keys: EMERGENCY NEED COLLECT CALL PLEASE
+Leo stared, bewildered. *What was GA?* He hesitated, then driven by sheer panic, typed his urgent need, his fingers clumsy on the unfamiliar keys: EMERGENCY NEED COLLECT CALL PLEASE
 
 The screen responded: OK UNDERSTOOD EMERGENCY COLLECT CALL PLS TYPE NUMBER YOU ARE CALLING GA. Okay, GA again. Maybe it means 'Go Ahead'? Leo painstakingly typed Stella’s Virginia phone number.
 
@@ -17020,7 +17019,7 @@ Luna burst into tears in the background. "He's there! Stella, he's really there!
 
 Trembling, shaking with adrenaline and happy tears, Leo's clumsy fingers hit the rigid TTY keys. The operator’s clear, calm voice read his words to his sisters in real-time, contrasting sharply with the emotional chaos of the live microphone.
 
-(TTY OPERATOR): <aac>Leo is typing... Airport. Seattle. Need home. Clarissa left me. Please help. Ga.</aac>
+(TTY OPERATOR): "Leo is typing... Airport. Seattle. Need home. Clarissa left me. Please help. GA."
 
 He heard Stella's shocked gasp. A long, stunned silence. Then her voice, no longer just worried but sharp with a new, terrifying panic, exploded in his ear. "Seattle?! Leo, what are you talking about?! How did you get to Seattle?!"
 
@@ -17028,7 +17027,7 @@ In the background, Luna's voice was a confused echo. "Seattle? Huh? What's he do
 
 Stella's mind was a maelstrom. A thousand plans exploded at once. The surprise. The carefully orchestrated, life-altering reunion for Thanksgiving. It was all gone, replaced by a single, stark, and terrible clarity. *Olivia.*
 
-Luna's confusion sharpened into horrified understanding, her voice rising with a sudden, desperate urgency. <aac>Stella, wake olivia! Scrap the surprise!</aac>
+Luna's confusion sharpened into horrified understanding, her voice rising with a sudden, desperate urgency. "STELLA, WAKE OLIVIA! SCRAP THE SURPRISE!"
 
 The shared, frantic realization solidified their next move. When Stella's voice came back on the line, it was no longer just panicked. It was the focused, ice-cold voice of a general taking command.
 
@@ -17076,7 +17075,7 @@ After another furious burst of typing, her voice returned, sharp with success. "
 
 "G-W-seven-three-niner-K-L. Got it," Olivia repeated, the sound of scribbling audible over the line. "Stella, my bags are already packed. The moment I hang up, I'm calling a cab straight to the airport."
 
-Before Stella could say another word, the TTY operator's voice cut in again with Leo's own text. (TTY OPERATOR): <aac>Leo is typing... Wearing my favorite hooded navy blue sweatshirt. The one with my picture with luna. It is soaked. From the rain. I am shivering. And jeans. Ga.</aac>
+Before Stella could say another word, the TTY operator's voice cut in again with Leo's own text. (TTY OPERATOR): "Leo is typing... Wearing my favorite hooded navy blue sweatshirt. The one with my picture with Luna. It is soaked. From the rain. I am shivering. And jeans. GA."
 
 "Oh, Leo..." Stella's voice cracked. Her voice hardened with purpose. "Okay, Liv, listen. He's cold and he's hungry. First thing you do when you get him is go to one of those airport shops and buy him a new, warm sweatshirt. I don't care the cost. And get him a hot meal."
 
@@ -17814,7 +17813,7 @@ His sisters and Olivia froze, instantly recognizing this new, specific fear.
 
 He reached a trembling hand for Luna's AAC device, which she had placed on the nightstand. His fingers fumbled, his message a torrent of raw, fragmented panic.
 
-NO. NOT MY ROOM. NOT MY BED. SHE WAS THERE. CLARISSA. IN MY BED. VIOLATION. CAN'T. CAN'T SLEEP THERE. EVER AGAIN. TOO SCARED. PLEASE.
+<aac>No. Not my room. Not my bed. She was there. Clarissa. In my bed. Violation. Can't. Can't sleep there. Ever again. Too scared. Please.</aac>
 
 A profound, horrified silence fell over the room as the three women processed the words. It wasn't just the memory of Clarissa; it was the contamination of his one true sanctuary. She had been *in his bed*. The place he had always retreated to for safety was now the source of his greatest terror.
 
@@ -17852,7 +17851,7 @@ From his left, Olivia stirred, her own voice a sleepy but immediately alert murm
 
 Stella’s arm tightened around him from behind Luna. "We're here, Leo. She's not here."
 
-He fumbled for Luna’s AAC device on the nightstand. The faint glow illuminated their three concerned faces, a trinity of love and worry leaning over him. His fingers, clumsy with terror, typed: NEED TO SEE YOU. ARE YOU REAL? AFRAID SLEEP. AFRAID KENT AGAIN.
+He fumbled for Luna’s AAC device on the nightstand. The faint glow illuminated their three concerned faces, a trinity of love and worry leaning over him. His fingers, clumsy with terror, typed: <aac>Need to see you. Are you real? Afraid sleep. Afraid Kent again.</aac>
 
 "Oh, honey," Stella murmured. Olivia gently turned his face towards her, then towards Luna and Stella. "Look at us, Leo," Olivia said, her voice impossibly kind. "We are absolutely real. You are in Stella's bed, in Virginia Beach. Clarissa is thousands of miles away. She cannot touch you here."
 
@@ -17936,7 +17935,7 @@ Eleanor knelt beside him again, taking his hand. "Sleep well tonight, dear boy,"
 
 Arthur clapped Leo gently on the shoulder. "That's right. Couldn't be in better hands. You rest up now, son."
 
-After the grandparents left, a quiet calm enveloped the house. The emotional intensity of the day had left them all drained but deeply connected. As Stella began tidying the last few things, Leo wheeled closer to them. He looked from his sisters to Olivia, then used Luna’s AAC device. His request was simple, touching: SHOWER? BEFORE BED? ALL THREE HELP?
+After the grandparents left, a quiet calm enveloped the house. The emotional intensity of the day had left them all drained but deeply connected. As Stella began tidying the last few things, Leo wheeled closer to them. He looked from his sisters to Olivia, then used Luna’s AAC device. His request was simple, touching: <aac>Shower? Before bed? All three help?</aac>
 
 Stella and Luna exchanged soft smiles. After the intensive cleaning that morning, this request wasn't about hygiene. It was about comfort, routine, and reclaiming a piece of normalcy—the familiar, safe ritual of having his protectors help him. It was another way of affirming he was truly home.
 
@@ -18071,7 +18070,7 @@ The look of profound relief and gratitude that flooded Leo's face was instantane
 
 Leo's hopeful expression returned. He looked at Olivia's laptop, the complex interface a source of low-grade anxiety, then back at his sisters. He typed again, his question hopeful and specific.
 
-IS THERE SOMETHING SMALLER? JUST FOR TYPING? NOT A BIG COMPUTER? SOMETHING I CAN BUY TODAY?
+<aac>Is there something smaller? Just for typing? Not a big computer? Something I can buy today?</aac>
 
 Stella, Luna, and Olivia exchanged a look. He wasn't asking for his voice; he was asking for a notepad, a way to have his own words back in his own hands without having to borrow their devices.
 
@@ -18169,7 +18168,7 @@ Their next destination was Commonwealth Home & Apparel, a large department store
 
 He borrowed Olivia's phone and typed, his thumb moving with a slow, deliberate purpose that commanded their attention. He held the screen up for Stella and Luna to read.
 
-<aac>Stella? Luna? This... This is what I want. Olivia. In my room. With me. Not just for now. For always. Is that okay?</aac>
+<aac>Stella? Luna? This... this is what I want. Olivia. In my room. With me. Not just for now. For always. Is that okay?</aac>
 
 The question hung in the air, full of vulnerability and hope.
 
@@ -18209,7 +18208,7 @@ With the practiced ease of a tech-savvy student, she unboxed the device, connect
 
 "All yours," she said softly.
 
-Leo held the small device in his hands. It wasn't his full voice, but it was <aac>his</aac>. A tool of his own, free from the overwhelming complexity of a modern OS. The feeling of agency was immense.
+Leo held the small device in his hands. It wasn't his full voice, but it was *his*. A tool of his own, free from the overwhelming complexity of a modern OS. The feeling of agency was immense.
 
 The food arrived, and Leo's face lit up. In front of him sat the perfect burger. He took the first bite, a look of pure, unadulterated bliss on his face. As the group chatted and planned, he was no longer a passive observer. Happy and engaged, he picked up his new Scribe. Tapping the simple screen with the stylus, he wrote his own suggestion. The device's tinny, robotic voice spoke the words: <aac>Painting is a good idea. Can we put the shelves by the window?</aac>
 
@@ -18275,7 +18274,7 @@ As they all sat around the dining room table, enjoying the simple, perfect meal,
 
 The relaxed atmosphere at the table instantly tensed. Leo froze, the sandwich in his hand forgotten. The thought of returning to the CCHR Norfolk campus—the place where he'd met Clarissa—was a punch to the gut. As far as he knew, she was back in Virginia now, and he couldn't bear the thought of seeing her in the hallway or, worse, in the very class they had once shared.
 
-He reached for his new MagnaByte Scribe, his stylus tapping the screen with a new, frantic energy. The robotic voice was flat, but the words were filled with panic: <aac>No. Cannot go back. Not this semester. Clarissa... She will be there. We met in class. I cannot see her. Please.</aac>
+He reached for his new MagnaByte Scribe, his stylus tapping the screen with a new, frantic energy. The robotic voice was flat, but the words were filled with panic: <aac>No. Cannot go back. Not this semester. Clarissa... she will be there. We met in class. I cannot see her. Please.</aac>
 
 "Okay," Stella said instantly, her voice firm and reassuring, cutting off any potential for debate. "Okay, Leo. You don't have to go back. Not now. We'll call the school on Monday and officially withdraw you for the rest of the semester. We can cite medical reasons. Your safety is the only thing that matters. You will *not* have to see her."
 
@@ -18291,7 +18290,7 @@ A shuddering breath of pure relief escaped Leo. The fear of being forced back in
 
 The relief in the room was palpable. The pressure to return to a place of trauma was gone, but a new question of "what next?" hung in the air. After a moment of quiet thought, Leo picked up his MagnaByte Scribe. He looked at Stella, a new idea clearly forming. The robotic voice spoke his hopeful question:
 
-<aac>What about virginia beach? Cchr? We toured it... In high school. It was nice. Safe.</aac>
+<aac>What about Virginia Beach? CCHR? We toured it... in high school. It was nice. Safe.</aac>
 
 Stella's face brightened instantly. "The Virginia Beach campus... Leo, that's a brilliant idea! Of course! It's so much closer, and we all liked it when we toured it. It felt so much more open than the Norfolk campus."
 
@@ -18405,7 +18404,7 @@ Ready for the day, they headed out of their new sanctuary together, drawn by the
 
 The peaceful aftermath of breakfast settled over the house. Arthur and Eleanor had left for the day, leaving the four of them—Stella, Luna, Leo, and Olivia—to enjoy a quiet Saturday. As they relaxed in the living room, Leo, who had clearly been thinking about more than just the immediate day, broke the comfortable silence.
 
-He held up his MagnaByte Scribe, the robotic voice articulating the thought he and Olivia had obviously been discussing: <aac>Stella? Olivia and I were talking. About our room. We were wondering... Could we paint the walls? And maybe... Get new carpet? Make it really ours.</aac>
+He held up his MagnaByte Scribe, the robotic voice articulating the thought he and Olivia had obviously been discussing: <aac>Stella? Olivia and I were talking. About our room. We were wondering... could we paint the walls? And maybe... get new carpet? Make it really ours.</aac>
 
 Olivia chimed in immediately, her expression hopeful. "Yeah, Stel. We thought it would be a great project, to really make it our own space, you know? Completely fresh."
 
@@ -18575,13 +18574,13 @@ Leo's eyes flew open, a choked gasp tearing from his throat, the menacing stone 
 
 He flinched violently at her voice, still caught between realities. As he began to register her, solid and real beside him, Luna, feeling the shift as he returned to the present, slowly and gently released her hold, shifting off of him and back to her side of the bed. "Leo? We saw you shaking," she whispered, her voice full of worried warmth.
 
-The sudden release of pressure and the two voices on either side of him finally anchored him. He reached out desperately, fumbling for Luna’s AAC device on the nightstand. Olivia understood immediately and placed it in his trembling hands. A broken sob tore through him as he typed, needing confirmation, needing anchoring: WAS THAT REAL? KENT? BUS? PLANE? IS THIS THE DREAM???
+The sudden release of pressure and the two voices on either side of him finally anchored him. He reached out desperately, fumbling for Luna’s AAC device on the nightstand. Olivia understood immediately and placed it in his trembling hands. A broken sob tore through him as he typed, needing confirmation, needing anchoring: <aac>Was that real? Kent? Bus? Plane? Is this the dream???</aac>
 
 "Shhh, shhh!" Olivia reacted immediately, reading the terrified question as she wrapped her arms around him, hugging him as tightly as she could, pulling him close against her. Her own fear for him was palpable in the strength of her embrace. "No, Leo, no! *This* is real! You're here! You're safe!" she murmured fiercely into his hair, her voice thick with sleep but fiercely protective. "That was the nightmare! Just a bad dream! She's not here!". Stella reached across Leo from the other side, placing a steady, grounding hand on his back. "Olivia's right, Leo. This is real. You're home. You're safe. We're right here," Stella added softly, her voice a calm anchor. "You're safe, Leo, you're safe!".
 
 Olivia held him tight, rocking him gently on the undulating mattress, trying to absorb his trembling into her own body. Hearing Olivia and Stella insist this was real, feeling their solid presence, he clung to his best friend, utterly spent, the terror slowly receding, replaced by the profound, grounding reality of his sisters and his best friend surrounding him in the safe darkness of Stella's room.
 
-After a few more minutes, when his breathing had steadied, Leo gently shifted, reaching for the AAC device again. Cradled securely between Olivia and Stella, he began to type, needing to share the horror now that he knew it wasn't real. His fingers moved slowly as he recounted the nightmare's terrifying progression: ROOM CHANGED. PORTSMOUTH. THEN KENT. THEN... DUNGEON. STONE. WET. COLD. SPIKES ON CEILING. SHE CAME FROM SHADOW. FACE WRONG. EVIL. CHAINS GRABBED ME. ARMS, LEGS, NECK. SHE SAID... 'BELONG TO ME'... THEN 'AND NOW'... CHAINS GOT TIGHTER... SO SCARED... .
+After a few more minutes, when his breathing had steadied, Leo gently shifted, reaching for the AAC device again. Cradled securely between Olivia and Stella, he began to type, needing to share the horror now that he knew it wasn't real. His fingers moved slowly as he recounted the nightmare's terrifying progression: <aac>Room changed. Portsmouth. Then Kent. Then... dungeon. Stone. Wet. Cold. Spikes on ceiling. She came from shadow. Face wrong. Evil. Chains grabbed me. Arms, legs, neck. She said... 'belong to me'... then 'and now'... chains got tighter... so scared...</aac>
 
 Stella, Luna, and Olivia read the messages, their faces paling with shared horror. They held him tighter, murmuring fresh reassurances. "Oh, Leo, that sounds absolutely terrifying," Stella whispered, stroking his hair. "And yes, some of that fear comes from what really happened—she *did* leave you stranded out there in Washington, that part was horribly real. But look around now". Stella gently tilted his chin up. "THIS is real. You are SAFELY HOME in VIRGINIA, with us, where you BELONG. That nightmare was just twisting the terrible memory. She's miles away, and she is never, ever getting near you again". Luna leaned over Stella to gently touch his arm, needing to offer comfort after hearing the details.
 
@@ -18787,7 +18786,7 @@ The agents saw the flinch but waited, allowing him space. Agent Chen's voice bec
 
 Leo, shaking his head with frantic energy, began to type on his Scribe. The robotic voice that came out was flat, but the words were a torrent of denial.
 
-<aac>No. Never. She never touched me there. Never. That is... Disgusting. No.</aac>
+<aac>No. Never. She never touched me there. Never. That is... disgusting. No.</aac>
 
 The agents exchanged a look, this time one of dawning understanding. His flinch wasn't a memory of trauma; it was a reaction of pure horror to the concept. He wasn't reliving an act; he was repulsed by the suggestion of it.
 
@@ -18809,7 +18808,7 @@ Leo, who was at the table with her, Olivia, and Luna, was quiet for a moment. He
 
 The robotic voice that spoke was flat, but the words were a bombshell of personal growth.
 
-<aac>Is there a way... To put a real laptop... On my chair? Not a dedicated machine. I want to try... A real computer. With quantum os xn. The talker can be... An app.</aac>
+<aac>Is there a way... to put a real laptop... on my chair? Not a dedicated machine. I want to try... a real computer. With Quantum OS XN. The talker can be... an app.</aac>
 
 The room went silent. Stella, Luna, and Olivia stared at him, a wave of stunned pride washing over them. This was a monumental step. After years of relying on the safe, closed-off system of his dedicated devices, and after the trauma of having that voice violently taken from him, he wasn’t asking for a replacement. He was asking for an upgrade. He was choosing to face the very technology that had always been a source of anxiety.
 
@@ -18817,7 +18816,7 @@ Stella was the first to speak, her voice thick with admiration. "Wow, Leo... tha
 
 "Are you sure, Leo?" Luna asked softly, her own pride evident in her expression. "The Quantum OS is still... a lot."
 
-Leo looked at Olivia, who gave him a small, encouraging nod. He typed again on his Scribe. <aac>Olivia and stella's lessons help. I want to try. For school. For work. I need a real computer.</aac>
+Leo looked at Olivia, who gave him a small, encouraging nod. He typed again on his Scribe. <aac>Olivia and Stella's lessons help. I want to try. For school. For work. I need a real computer.</aac>
 
 "Then that's what we'll get you," Stella declared, her decision absolute. A brilliant, determined smile broke across her face. "That is an amazing and forward-thinking idea, Leo."
 
@@ -18897,7 +18896,7 @@ Olivia's face lit up, eager to share one of her favorite traditions. "It's a hug
 
 Leo, who had been listening intently, immediately lit up. He had been hoping she would say that. He grabbed his MagnaByte Scribe, his fingers moving with excited energy.
 
-<aac>Poutine! Like the kind we had in d.c.? The restaurant with the hockey jerseys?</aac>
+<aac>Poutine! Like the kind we had in D.C.? The restaurant with the hockey jerseys?</aac>
 
 Olivia laughed, her eyes sparkling. "The very same! The real deal."
 
@@ -18909,7 +18908,7 @@ Stella, ever the pragmatist, immediately jumped to the logistics. "Wait, but the
 
 Leo, seeing his dream was within reach, typed again, his message an enthusiastic demand.
 
-"WE HAVE TO HAVE POUTINE FOR THE RÉVEILLON! PLEASE?"
+<aac>We have to have poutine for the Réveillon! Please?</aac>
 
 "Absolutely," Olivia laughed, her heart swelling. "It wouldn't be a real Réveillon without it."
 
@@ -18974,7 +18973,7 @@ The familiar grid of his vocabulary pages appeared on the screen, a welcome sigh
 
 A clear, strong, and deeply familiar synthesized voice filled the living room.
 
-<aac>Hello. My name is leo porter. It is very good to have my voice back. Thank you for helping me.</aac>
+<aac>Hello. My name is Leo Porter. It is very good to have my voice back. Thank you for helping me.</aac>
 
 A collective, happy sigh of relief went through the room. Stella's eyes filled with tears. Luna rushed over and threw her arms around his shoulders in a fierce, joyful hug. Olivia simply reached out and squeezed his hand, her own eyes shining with pride.
 
@@ -19016,7 +19015,7 @@ While he was getting more comfortable with the Quantum OS XN interface, he still
 
 After one particularly funny mispronunciation, a thoughtful look crossed Leo's face. He typed a new message on his laptop, his question directed at Stella, the family's tech expert.
 
-"IS IT POSSIBLE... TO GET A QUÉBÉCOIS FRENCH VOICE? FOR MY TALKER?"
+<aac>Is it possible... to get a Québécois French voice? For my talker?</aac>
 
 Stella paused, a soft, sympathetic smile on her face. She immediately understood the technical challenge. "Oh, buddy. That's a really good question," she began gently. "I wish the answer was a simple 'yes'."
 
@@ -19046,7 +19045,7 @@ Stella, who hadn't considered taking a class herself, immediately loved the idea
 
 Leo, who had been listening intently, typed a message on his new laptop. His voice, clear and enthusiastic, filled the room.
 
-*<aac>Oui! French class. With everyone.</aac>* (Yes! French class. With everyone.)
+<aac>Oui! French class. With everyone.</aac> (Yes! French class. With everyone.)
 
 It was settled. Their shared schedule for the Spring 2004 semester would now include one more class, a testament to their commitment to building their new life together in every way possible.
 
@@ -19194,7 +19193,7 @@ Ms. Sharma, seeing his reaction but needing to be certain, rephrased the questio
 
 Leo, shaking his head with frantic energy, began to type on his laptop. The clear voice that came out was flat, but the words were a torrent of denial.
 
-<aac>No. Never. She never touched me there. Never. That is... Disgusting. No. She did not.</aac>
+<aac>No. Never. She never touched me there. Never. That is... disgusting. No. She did not.</aac>
 
 The agents and the prosecutor in the next room exchanged a look. His flinch wasn't a memory of trauma; it was a reaction of pure horror to the *concept*. He wasn't reliving an act; he was repulsed by the suggestion of it. They had their answer.
 
@@ -19236,7 +19235,7 @@ The aisle was silent for a moment. Stella and Luna stared, completely stunned bu
 
 Olivia took a deep, calming breath, the anger slowly receding, replaced by a weary grimace. "No," she said. "They wouldn't be. Those are *les sacres*."
 
-Leo typed on his new laptop, his voice quiet but curious. *<aac>Sacres?</aac>*
+Leo typed on his new laptop, his voice quiet but curious. <aac>Sacres?</aac>
 
 "It's... church words," Olivia tried to explain, a faint, dark humor in her voice as she gently squeezed Leo's shoulder. "Back in the day, the most offensive thing you could do in Québec was swear using holy words from the Catholic Church. *Tabarnak* from 'tabernacle,' *câlisse* from 'chalice,' *ostie* from 'host.' They're the worst curse words we have." She gave a wry smile. "My mom would wash my mouth out with soap if she heard me. But they're... useful. For when you're really, *really* angry." She looked at Leo, her expression softening. "It's the part of the language that's good for scaring off snakes."
 
@@ -19262,7 +19261,7 @@ He shook his head, then typed on his Scribe: <aac>No. What?</aac>
 
 "In Québec," she explained, her voice gentle, "it's what a girl calls her boyfriend. Her guy. The most important one."
 
-Leo stared at her, the meaning of her words sinking in. She wasn't just his best friend. She saw him as her <aac>chum</aac>. Her boyfriend. A warmth spread through his chest, pushing back the last of the fear. He liked that. He liked that very much. He typed again, a hopeful question on the screen.
+Leo stared at her, the meaning of her words sinking in. She wasn't just his best friend. She saw him as her *chum*. Her boyfriend. A warmth spread through his chest, pushing back the last of the fear. He liked that. He liked that very much. He typed again, a hopeful question on the screen.
 
 <aac>How do I say girlfriend? For you?</aac>
 
@@ -19466,7 +19465,7 @@ Leo smiled, genuinely happy about the celebration, but a flicker of anxiety cros
 
 He picked up his Scribe, his typing slow and a little hesitant.
 
-<aac>I am excited. Especially for poutine. But... Nervous. About staying up all night. I get scared when I am too tired.</aac>
+<aac>I am excited. Especially for poutine. But... nervous. About staying up all night. I get scared when I am too tired.</aac>
 
 The festive mood in the room shifted instantly, not to disappointment, but to one of quiet, focused concern. They had been so caught up in the joy of the new tradition that they had completely overlooked this crucial detail.
 
@@ -19604,7 +19603,7 @@ As the night wound down and the Canadian family prepared to head back to their g
 
 Leo, surrounded by his two families, his heart full and his stomach full of poutine, typed a final message on his Scribe, the robotic voice clear and steady in the quiet room.
 
-<aac>Best christmas ever.</aac>
+<aac>Best Christmas ever.</aac>
 
 It truly was. He was safe. He was loved. He was home.
 
@@ -19620,7 +19619,7 @@ Olivia, ever attuned to him, knelt by his side. "Hey, *mon chum*," she whispered
 
 Leo looked at her, then picked up his Scribe, his fingers moving slowly but with a clear purpose.
 
-<aac>I am so grateful,</aac> he typed. <aac>This is the nicest place ever. But... It's not home. I want to go home. I want to sleep in our bed. In our room.</aac>
+<aac>I am so grateful,</aac> he typed. <aac>This is the nicest place ever. But... it's not home. I want to go home. I want to sleep in our bed. In our room.</aac>
 
 The request was so simple, so pure. He had enjoyed the luxury, the pampering, the grand vacation his grandparents had gifted him. But after the trauma of being ripped from his safe world, what he craved more than anything was the deep, grounding comfort of the familiar. He wanted to be in the sanctuary he and Olivia had built together, the room with the deep blue walls they had painted themselves.
 
@@ -19770,7 +19769,7 @@ Next, it was Luna's turn. "Luna, what did you think of the turkey?"
 
 Then, all eyes turned to Leo. He looked at his new extended family, his expression open and happy. He lifted his MagnaByte Scribe and typed, the robotic voice clear and steady.
 
-"NOUS SOMMES TRÈS CONTENTS QUE VOUS SOYEZ ICI. MERCI BEAUCOUP." (We are very happy that you are here. Thank you very much.)
+<aac>Nous sommes très contents que vous soyez ici. Merci beaucoup.</aac> (We are very happy that you are here. Thank you very much.)
 
 The sincerity and warmth of his message, delivered with the help of his device, was deeply touching. The Canadian family was not just impressed; they were visibly moved and incredibly proud of how quickly and enthusiastically the Porter siblings had embraced their language and, by extension, them.
 
@@ -20932,7 +20931,7 @@ Luna sat up straighter. "We went to the Transfer Fair last month. We looked at V
 
 Leo tapped his screen. The synthesized voice cut through the room, clear and proud.
 
-<aac>Braxton state university.</aac>
+<aac>Braxton State University.</aac>
 
 Arthur’s eyebrows shot up. "Braxton? Up in New England? That's... that's home territory."
 
@@ -23213,7 +23212,7 @@ Sarah closed the binder. "I'll file the petition tomorrow. By the time you pack 
 
 Leo tapped his Quantum Communicator.
 
-<aac>Virginia is deleted. Rhode island is installed.</aac>
+<aac>Virginia is deleted. Rhode Island is installed.</aac>
 
 "System upgrade," Sarah agreed, shaking his hand. "You're going to love New England, Leo. I hear the trains are excellent."
 
@@ -23402,7 +23401,7 @@ It was a tight squeeze, but it was perfect. Leo let out a long breath, leaning h
 
 "Comfortable?" Stella asked from the middle row, buckling Eleanor in.
 
-<aac>Secure,</aac> Leo typed. <aac>No titan yet.</aac>
+<aac>Secure,</aac> Leo typed. <aac>No Titan yet.</aac>
 
 "Not yet," Stella promised, turning around to look at him. "Once we get to Rhode Island, we're going straight to the dealer to get your power chair. But for this ride? You get the cuddle seat."
 
@@ -23874,15 +23873,15 @@ He tapped his Quantum Communicator.
 
 "It is," Luna agreed. "But it's what we have."
 
-<aac>No,</aac> Leo typed. <aac>We have space. we have budget.</aac>
+<aac>No,</aac> Leo typed. <aac>We have space. We have budget.</aac>
 
 He rolled to the back wall. He spun his chair, measuring the width.
 
-<aac>I want a drum kit,</aac> he typed. <aac>A real one. like tyler wright plays.</aac>
+<aac>I want a drum kit,</aac> he typed. <aac>A real one. Like Tyler Wright plays.</aac>
 
 Luna’s eyes widened. "A full kit? Kick drum, snare, cymbals?"
 
-<aac>Yes. And a real glockenspiel. The oak one. The vanguard soloist.</aac>
+<aac>Yes. And a real glockenspiel. The oak one. The Vanguard Soloist.</aac>
 
 He pointed to the floor.
 
@@ -23974,7 +23973,7 @@ Leo turned to Stella. He mounted his MagnaByte Scribe.
 
 He pulled up a browser window he had saved earlier. It showed the Vanguard Soloist (the oak-cased glockenspiel) and a massive, gleaming Vanguard drum kit in "Midnight Sparkle" finish.
 
-<aac>I want to upgrade the rhythm section,</aac> Leo typed. <aac>Real drums. real steel.</aac>
+<aac>I want to upgrade the rhythm section,</aac> Leo typed. <aac>Real drums. Real steel.</aac>
 
 Stella looked at the screen. "Drums? In the house?"
 
@@ -24000,7 +23999,7 @@ He looked at his manual chair.
 
 He switched tabs to the Titan Mobility website. He showed the Titan X-Treme—the mid-wheel drive beast with the seat elevator and the transit tie-downs.
 
-<aac>I need the tank,</aac> Leo typed. <aac>It has a 20 mile range. i can go from the dorm to the lab to the train without stopping.</aac>
+<aac>I need the tank,</aac> Leo typed. <aac>It has a 20 mile range. I can go from the dorm to the lab to the train without stopping.</aac>
 
 Stella looked at the chair specs. She looked at the price tag (which was substantial). Then she looked at Leo’s shoulders, which were still slumped from the fatigue of the tunnel walk.
 
@@ -24606,13 +24605,13 @@ In the middle of the harbor, a bright orange catamaran was cutting through the w
 
 He tapped his MagnaByte Scribe.
 
-<aac>Vessel spotted,</aac> he typed. <aac>Bta ferry.</aac>
+<aac>Vessel spotted,</aac> he typed. <aac>BTA ferry.</aac>
 
 "That's the F2," Stella noted, checking the time. "It runs between here and the school. If we wanted to, we could take the boat back to the car instead of the bus."
 
 Leo considered it. The bus (Route 4) was efficient. But the boat... the boat was *adventure*.
 
-<aac>Sea route,</aac> he typed. <aac>No traffic. no stoplights.</aac>
+<aac>Sea route,</aac> he typed. <aac>No traffic. No stoplights.</aac>
 
 "And it accepts the LinkPass," Olivia added.
 
@@ -25098,7 +25097,7 @@ He typed into his computer.
 
 They walked out of the office, registered for a class Olivia could have taught, but one she refused to skip.
 
-<aac>"NEXT STOP: FLUENCY,"</aac> Leo typed.
+<aac>Next stop: fluency,</aac> Leo typed.
 
 "And citizenship," Olivia whispered to him, squeezing his shoulder. "Just in case."
 
@@ -25283,7 +25282,7 @@ He tapped his Quantum Communicator.
 
 "That works," Stella noted. "You have a gap on M/W/F from 2:00 to 4:00 while Luna is prepping for Symphony. You can hit the library."
 
-<aac>Or the machine shop,</aac> Leo corrected. <aac>I want to use the new cnc mills.</aac>
+<aac>Or the machine shop,</aac> Leo corrected. <aac>I want to use the new CNC mills.</aac>
 
 Olivia went next, transferring into the College of Arts and Sciences as a junior on the strength of her Virginia credits.
 
@@ -25317,7 +25316,7 @@ Leo looked at the spreadsheet. It wasn't just a schedule; it was a battle plan. 
 
 "Locked," Stella agreed. "Now, let's go buy the textbooks. I hear the Engineering books weigh fifty pounds."
 
-<aac>The m.u.l.e. will carry them,</aac> Leo typed, referencing the bracket system he was already designing in his head.
+<aac>The M.U.L.E. will carry them,</aac> Leo typed, referencing the bracket system he was already designing in his head.
 
 They packed up and headed for the bookstore, a fully integrated academic unit ready to take on the semester.
 
@@ -25530,7 +25529,7 @@ Leo rolled up to the table. He looked at the mountain of books.
 
 He pulled up the sketch he had started in the food court. He showed it to Olivia.
 
-<aac>Project m.u.l.e.,</aac> he typed. <aac>Modular universal load extender.</aac>
+<aac>Project M.U.L.E.,</aac> he typed. <aac>Modular Universal Load Extender.</aac>
 
 "You're going to build a cargo rack?" Olivia asked, looking at the diagram.
 
@@ -25555,7 +25554,7 @@ Leo rolled up to the digital departure board and checked their options.
 > ARTS COASTAL 94 (To Boston) — 10:45 AM<br>
 > BTA SOUTH SHORE (To Braxton) — 08:22 AM
 
-<aac>Timing mismatch,</aac> Leo typed on his Quantum Communicator. <aac>The silver train is later. the orange train is now.</aac>
+<aac>Timing mismatch,</aac> Leo typed on his Quantum Communicator. <aac>The silver train is later. The orange train is now.</aac>
 
 "That's the trade-off," Stella said. "The ARTS train stops here every time it runs, but it only runs every three hours. The BTA runs every thirty minutes. We take the commuter."
 
@@ -25930,7 +25929,7 @@ The schedule for tomorrow was set. The bags were packed. Now, it was time for th
 
 Leo rolled into his bedroom. He looked at Olivia. He tapped his chest.
 
-<aac>Bath,</aac> he typed. <aac>Deep clean. for the first day.</aac>
+<aac>Bath,</aac> he typed. <aac>Deep clean. For the first day.</aac>
 
 "Full scrub?" Olivia asked.
 
@@ -26388,7 +26387,7 @@ Leo’s eyes lit up. He minimized his notes window and opened a CAD file he had 
 
 He tilted the screen so Sarah and Amanda could see.
 
-<aac>Project m.u.l.e.,</aac> Leo typed.
+<aac>Project M.U.L.E.,</aac> Leo typed.
 
 Amanda leaned in, ignoring the lecture completely. "Cantilevered off the rear rail? That's smart. Keeps the center of gravity low over the axle. Good for static loads."
 
@@ -26485,7 +26484,7 @@ Leo tapped his Quantum Communicator.
 
 He pointed to his left.
 
-<aac>Sarah. Mechanical. She is in fr-q with us.</aac>
+<aac>Sarah. Mechanical. She is in FR-Q with us.</aac>
 
 He pointed to his right.
 
@@ -26745,7 +26744,7 @@ He turned back to the board.
 
 Olivia sat back down. She looked at Leo. She touched her ring against his armrest.
 
-<aac>Nice shooting, tex,</aac> Leo typed.
+<aac>Nice shooting, Tex,</aac> Leo typed.
 
 "Thanks," Olivia whispered. "He annoyed me."
 
@@ -27008,11 +27007,11 @@ They exchanged a look. Understood. He is safe here.
 
 Leo pulled back. He looked at Stella. He offered her a fist bump.
 
-<aac>Mission success,</aac> he typed on his Scribe. <aac>The m.u.l.e. Is designed.</aac>
+<aac>Mission success,</aac> he typed on his Scribe. <aac>The M.U.L.E. is designed.</aac>
 
 "Good," Stella said, not looking up from her code but smiling. "Did you measure twice?"
 
-<aac>Measured three times,</aac> Leo typed. <aac>Cutting thursday.</aac>
+<aac>Measured three times,</aac> Leo typed. <aac>Cutting Thursday.</aac>
 
 He gestured to the empty chairs. Sarah and Amanda sat down.
 
@@ -27420,7 +27419,7 @@ Leo looked at Olivia. He looked at Luna. He looked at Stella.
 
 He realized that his love for them was bigger than sex. His love was survival.
 
-<aac>System update,</aac> he typed. <aac>Definition a only. No sex. Only love.</aac>
+<aac>System update,</aac> he typed. <aac>Definition A only. No sex. Only love.</aac>
 
 "Only love," Olivia whispered, reaching out to take his hand again.
 
@@ -28053,7 +28052,7 @@ Leo tapped his Quantum Communicator.
 
 Sarah squeezed his hand. "He... he looked so mad. He's never been arrested. He always wins."
 
-<aac>Not here,</aac> Leo typed. <aac>In iron point, the bullies lose.</aac>
+<aac>Not here,</aac> Leo typed. <aac>In Iron Point, the bullies lose.</aac>
 
 Sarah’s legs gave out. She sank to the floor, right next to Leo’s chair. She buried her face in his armrest, sobbing.
 
@@ -28061,7 +28060,7 @@ Sarah’s legs gave out. She sank to the floor, right next to Leo’s chair. She
 
 Leo put his hand on Sarah’s head. He stroked her hair, awkward but gentle.
 
-<aac>You did not bring him,</aac> Leo typed. <aac>He hunted you. but the fortress walls held.</aac>
+<aac>You did not bring him,</aac> Leo typed. <aac>He hunted you. But the fortress walls held.</aac>
 
 Judge Miller walked back inside. He looked down at Sarah. He didn't look like a terrifying judge anymore; he looked like a grandfather.
 
@@ -28230,7 +28229,7 @@ Sarah looked at Leo. Leo was watching her, his face calm and steady.
 
 He tapped his Quantum Communicator.
 
-<aac>Name is just data,</aac> he typed. <aac>You are the hardware. the hardware is good.</aac>
+<aac>Name is just data,</aac> he typed. <aac>You are the hardware. The hardware is good.</aac>
 
 Sarah managed a weak smile. "Hardware is good."
 
@@ -28242,7 +28241,7 @@ Then she looked at the Fortress crew. The people who had saved her.
 
 "I don't know who I am yet," Sarah whispered. "But I know where I'm staying."
 
-<aac>You are staying here,</aac> Leo typed. <aac>In iron point.</aac>
+<aac>You are staying here,</aac> Leo typed. <aac>In Iron Point.</aac>
 
 "Exactly," Stella said. "Let's go home. We have a guest room with your name on it. Whatever name that is."
 
@@ -28331,7 +28330,7 @@ Leo rolled up to her. He raised his seat elevator to look her in the eye.
 
 He tapped his Quantum Communicator.
 
-<aac>Hello maya,</aac> the robotic voice said. <aac>Nice upgrade.</aac>
+<aac>Hello Maya,</aac> the robotic voice said. <aac>Nice upgrade.</aac>
 
 Maya smiled. It was a real smile.
 
@@ -28408,7 +28407,7 @@ The insurance office was wood-paneled and smelled of coffee. Mr. Russo, the agen
 
 "Maya Steele Porter," Stella said. She slid the brand-new, still-warm Rhode Island license across the desk.
 
-Russo typed the license number into his terminal. He hit <aac>Enter</aac>. He waited. He frowned. He hit <aac>Enter</aac> again.
+Russo typed the license number into his terminal. He hit *Enter*. He waited. He frowned. He hit *Enter* again.
 
 "Stella," Russo said, peering over his glasses. "The system is flagging this. It says 'No Record Found.' According to the DMV database, this license was issued... yesterday?"
 
@@ -28551,7 +28550,7 @@ They cruised past Exit 4 (Exeter) and Exit 5 (Liberty).
 
 Then came the signs. *EXIT 6 - US-1. LEFT LANE ENDS.*
 
-<aac>The funnel,</aac> Leo typed. <aac>Merge right. now.</aac>
+<aac>The funnel,</aac> Leo typed. <aac>Merge right. Now.</aac>
 
 Maya checked her blind spot. A massive delivery truck was barreling down the left lane, trying to beat the squeeze.
 
@@ -28581,7 +28580,7 @@ Maya slowed to 5 MPH. She rolled down the window. She tossed the token.
 The gate flew up. Maya accelerated up the massive span of the bridge, the bay sparkling 200 feet below.
 
 
-<aac>Take exit 12, "ADMIRAL KALBFUS RD / US NAVAL BASE,"</aac> Leo typed.
+<aac>Take Exit 12, "ADMIRAL KALBFUS RD / US NAVAL BASE,"</aac> Leo typed.
 
 Maya took the sharp exit ramp. It curled to the right like a cloverleaf loop, swinging them around 270 degrees and dropping them down to street level.
 
@@ -28593,7 +28592,7 @@ Directly across the intersection was the massive, hulking concrete structure of 
 
 His next instruction was to have Maya make a left onto Farewell Street. The streets of Newport were narrow, colonial, and crowded even in winter. Maya threaded the wide Sentinel through the traffic on America's Cup Avenue.
 
-<aac>Right on bellevue,</aac> Leo directed.
+<aac>Right on Bellevue,</aac> Leo directed.
 
 They turned onto the legendary avenue. The mansions rose up on either side—massive stone palaces behind iron gates.
 
@@ -28623,7 +28622,7 @@ Leo looked at the hospital. It was the origin point.
 
 They crossed into Middletown. They were on West Main Road—a busy, four-lane commercial strip with fast traffic.
 
-<aac>Destination on left,</aac> Leo typed. <aac>Bayview creamery.</aac>
+<aac>Destination on left,</aac> Leo typed. <aac>Bayview Creamery.</aac>
 
 Maya saw the sign. But it was on the other side of the road. There was no traffic light. She had to make a Left Turn across two lanes of oncoming traffic.
 

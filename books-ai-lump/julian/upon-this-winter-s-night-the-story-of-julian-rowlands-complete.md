@@ -1626,7 +1626,7 @@ Gabriel reached into the pocket of his denim jacket and pulled out the clear pla
 
 Julian’s eyes locked onto the cassette tape. He pointed a trembling finger at it, then aggressively tapped a single key on his device.
 
-<aac><lang="cy" trans="Play.">CHWARAE.</lang></aac>
+<aac><lang="cy" trans="Play.">Chwarae.</lang></aac>
 
 Gabriel looked around the sterile trauma room. "Julian, I... I don't have a player. We just brought the tape."
 
@@ -1664,7 +1664,7 @@ Gabriel let out a wet, startled laugh. "You got it, boss. We'll polish it up."
 
 Julian hit the CLEAR button on the device. He typed a single, definitive word and hit the speaker.
 
-<aac><lang="cy" trans="Home.">ADREF.</lang></aac>
+<aac><lang="cy" trans="Home.">Adref.</lang></aac>
 
 He looked up at his mother.
 
@@ -2146,13 +2146,13 @@ At the dining table, Eira watched the exchange, a profound, aching lump forming 
 
 A sharp, digitized BEEP echoed from the sofa. Julian had managed to pull his AAC device onto his lap with his free hand.
 
-<aac>HUNGRY.</aac> the robotic voice announced.
+<aac>Hungry.</aac> the robotic voice announced.
 
 "Okay, buddy," Gabriel said, stepping out of the hallway and leaning against the archway. "What do you want? Name it, and I'll go pick it up."
 
 Julian’s fingers moved across the keys.
 
-<aac>POUTINE.</aac>
+<aac>Poutine.</aac>
 
 Eira closed her eyes, letting out a soft, heartbroken sigh. Poutine was the ultimate comfort food—the taste of their extended family in Stanstead, Québec. It was exactly what his nervous system was craving: warm, heavy, and familiar.
 
@@ -2626,7 +2626,7 @@ Gabriel let out a massive, triumphant breath, his grip tightening proudly on his
 
 Julian looked down at his AAC device, completely ignoring the judge and the clerks. He deleted his previous sentence and typed a single, brand-new word.
 
-<aac>ROWLANDS.</aac>
+<aac>Rowlands.</aac>
 
 They had walked into the courthouse carrying the heavy, traumatizing shadow of their father. But as they turned their backs on the judge and walked out through the heavy oak doors, they left the monster completely behind them.
 
@@ -3940,7 +3940,7 @@ But in the center of their formation, Julian’s manual wheelchair jerked to a s
 
 Julian’s hands began patting his chest, then his lap, his eyes going wide with a sudden, frantic spike of panic. He looked toward Eira’s leather crossbody bag, his breathing turning shallow and rapid. He pulled his AAC device squarely onto his lap, his fingers hitting the keys with urgent, heavy strikes.
 
-<aac>PASSPORT.</aac> the robotic voice barked, the volume cutting through the ambient hum of the terminal. <aac>I do not have my passport.</aac>
+<aac>Passport.</aac> the robotic voice barked, the volume cutting through the ambient hum of the terminal. <aac>I do not have my passport.</aac>
 
 He remembered the ticketing desk in Richmond. He remembered his mother sliding the stack of dark-blue booklets across the counter to the agent. To his literal, anxious mind, the gate door was another insurmountable border. If he didn't have his passport in his hand right now, they were going to leave him behind.
 
@@ -4148,7 +4148,7 @@ Julian sat perfectly still in his chair. His mind was crystal clear, the prevent
 
 Julian’s breath hitched in his chest. It was the first time in nine years a government official had addressed him by his true name, in his own country. He reached down to his AAC device, his fingers trembling just slightly, and typed a single word using the English synthesizer.
 
-<aac>THANKS.</aac>
+<aac>Thanks.</aac>
 
 The officer offered a small smile, then looked back at Eira. "And the rest of your party, ma'am?"
 

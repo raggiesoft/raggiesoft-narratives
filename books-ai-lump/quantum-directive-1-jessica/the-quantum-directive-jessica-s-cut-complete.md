@@ -874,7 +874,7 @@ The next day, on the #253 eastbound bus across the SR 520 Bridge, the Quantum en
 
 Another, in a worn Quantum hoodie, nodded. “We’ll intercept it. Or bury it. Or make it so radioactive no one in HR will touch it.”
 
-The bus became a rolling council chamber, voices low but urgent, hashing out contingencies. By the time they reached the Quantum campus, the plan was already taking shape. Ten minutes later, they regrouped in a break room where someone had scrawled <aac>War council</aac> on the whiteboard above the coffee machine.
+The bus became a rolling council chamber, voices low but urgent, hashing out contingencies. By the time they reached the Quantum campus, the plan was already taking shape. Ten minutes later, they regrouped in a break room where someone had scrawled “WAR COUNCIL” on the whiteboard above the coffee machine.
 
 Jessica wheeled in, eyebrow raised. “Subtle,” she said.
 
@@ -930,7 +930,7 @@ Evan Rothwell strode into the fourth-floor loft, thinking the postal pickup had 
 
 He didn't stab an intercom button. He bellowed.
 
-<aac>Kelly!</aac>
+"KELLY!"
 
 From her desk by the stairwell, Kelly Madsen flinched and was on her feet in a second. She hurried into his office, her notebook in hand, heart pounding. Evan jabbed a furious finger at the screen, not even looking at her.
 
@@ -1052,7 +1052,7 @@ A convoy of battered sedans and hatchbacks began to form, streaming onto SR 520,
 
 #### A New Alliance
 
-The Quantum lobby was a controlled storm of arriving developers. The War Council was waiting—Jessica at the center, flanked by Quantineers, independents, and even a few allies who’d flown in overnight from Cupertino and Texas. The <aac>Not for sale</aac> pins were everywhere.
+The Quantum lobby was a controlled storm of arriving developers. The War Council was waiting—Jessica at the center, flanked by Quantineers, independents, and even a few allies who’d flown in overnight from Cupertino and Texas. The “NOT FOR SALE” pins were everywhere.
 
 Halfway through the arrivals, two Aurora devs wheeled in a battered rolling suitcase and a milk crate full of binders.
 
@@ -1504,7 +1504,7 @@ Jessica watched as a baggage cart zipped past their plane. "If Quantum is my hom
 
 She turned to them, her expression becoming more animated. "That's what this partnership is really about. It's not just two CEOs on a screen. It's about the people who build things, working together. And that's what you're about to see."
 
-She leaned in, her voice filled with a quiet excitement that was contagious. "That 'About' box you both wrote? The code you've been checking in for the past few weeks? You're about to walk into a MagnaByte development lab, on their campus, and see the code <aac>you wrote</aac> running live on their machines, on MagnaOS. You're going to see your work living in their world."
+She leaned in, her voice filled with a quiet excitement that was contagious. "That 'About' box you both wrote? The code you've been checking in for the past few weeks? You're about to walk into a MagnaByte development lab, on their campus, and see the code *you wrote* running live on their machines, on MagnaOS. You're going to see your work living in their world."
 
 The full weight of the trip seemed to land on Kelly and Ryan at that moment. This wasn't just a field trip. They were contributors. The lines of code they had so carefully crafted in their shared corner of Jessica's office had already crossed the country and were waiting for them in a lab in Cupertino.
 
@@ -1675,7 +1675,7 @@ David looked at the elegant lines of code she had written. "That's a senior-leve
 
 The MagnaByte cafeteria, affectionately known as Caffe Magna, was less like a corporate lunchroom and more like a high-end international food court. Stations for wood-fired pizza, fresh-made sushi, and authentic street tacos buzzed with activity. The cavernous, sunlit room was filled with the murmur of a dozen languages and the clatter of trays, all against a backdrop of ambient electronic music. For Kelly and Ryan, who were used to brown-bagging it at community college, it was a dazzling spectacle.
 
-David led them through the crowd to a large round table where Jessica was already talking with Kenji, the senior architect from her morning meeting. As they approached, a ripple of recognition moved through the nearby tables. Several MagnaByte developers—some of whom Kelly recognized from the DevNet threads—looked over, caught her eye, and gave her a small, supportive nod or a thumbs-up. They all knew her story, and the silent welcome was universal: <aac>You're safe here. We've got your back.</aac>
+David led them through the crowd to a large round table where Jessica was already talking with Kenji, the senior architect from her morning meeting. As they approached, a ripple of recognition moved through the nearby tables. Several MagnaByte developers—some of whom Kelly recognized from the DevNet threads—looked over, caught her eye, and gave her a small, supportive nod or a thumbs-up. They all knew her story, and the silent welcome was universal: *You're safe here. We've got your back.*
 
 "I was just telling Kenji you two are naturals," David said as they sat down, placing his tray on the table. "They tracked down a subtle rendering bug in the MagnaOS beta in under two hours. Clean fix, too. No hard-coded nonsense."
 

@@ -3672,7 +3672,7 @@ October arrived with a sharp drop in temperature, forcing the CCHR student body 
 
 My phone vibrated against the table. I picked it up, opening a text from Liz: *SVU midterms are officially a war crime. Send reinforcements.*
 
-I typed a quick reply, smiling slightly at the screen. <aac>Hold the line. Will drop supplies at Thanksgiving.</aac>
+I typed a quick reply, smiling slightly at the screen. *Hold the line. Will drop supplies at Thanksgiving.*
 
 I set the phone back down. When I looked up, Kristine was staring at me, her face pale and her eyes brimming with sudden, intense tears. 
 
@@ -3736,7 +3736,7 @@ I closed my bedroom door, sat on the edge of my mattress, and pulled my phone ou
 
 The screen was blank, but the lingering psychological weight of the afternoon was still heavy in my chest. Deleting Liz and the Delaneys' numbers in the coffee shop had been an incredibly effective tactical maneuver—it had instantly defused a massive emotional meltdown and kept Kristine anchored. But sitting here in the quiet isolation of my room, the absence of their contact files felt fundamentally wrong. 
 
-My fingers moved over the keypad automatically. I didn't even have to think about it. I navigated to the "Add New Contact" screen, typed in the name <aac>Liz Carter</aac>, and tapped out her Dayton cell phone number with flawless, rapid muscle memory. Then I repeated the exact same process for Erin, Megan, Shannon, and Kelly Delaney, and finally their Virginia Beach cousin, Meredith Delaney.
+My fingers moved over the keypad automatically. I didn't even have to think about it. I navigated to the "Add New Contact" screen, typed in the name *Liz Carter*, and tapped out her Dayton cell phone number with flawless, rapid muscle memory. Then I repeated the exact same process for Erin, Megan, Shannon, and Kelly Delaney, and finally their Virginia Beach cousin, Meredith Delaney.
 
 I hit save on all of them. 
 
@@ -4423,7 +4423,7 @@ I heard Liz sniffle loudly. "Cass, I don't know what to do. He needs all of us."
 
 "Liz, listen to me," Cassandra commanded. "What is your current GPA at SVU?"
 
-<aac>A 3.8,</aac> Liz sniffled from the earpiece. "Why?"
+"A 3.8," Liz sniffled from the earpiece. "Why?"
 
 "And David is sitting on a solid 3.5 at his community college," Cassandra continued. "It is Thanksgiving night, Elizabeth. The drop deadline for your schools passed in October. If either of you withdraw right now, you receive automatic Fs on your transcripts. That is an absolute non-starter."
 
@@ -8526,7 +8526,7 @@ She handed me a steaming mug of peppermint tea, and then handed one to Casey.
 
 "We're initiating the BRAT protocol," Liz agreed, walking into the kitchen to help Cassandra. 
 
-<aac>Brat?</aac> I asked, taking a tiny, cautious sip of the peppermint tea. The warmth instantly felt soothing against my battered throat. 
+"BRAT?" I asked, taking a tiny, cautious sip of the peppermint tea. The warmth instantly felt soothing against my battered throat. 
 
 "Bananas, Rice, Applesauce, and Toast," Cassandra listed off. "Bland, easily digestible carbohydrates that will give you energy without triggering your raw stomachs to reject it."
 
@@ -9576,7 +9576,7 @@ Several board members audibly gasped. It was the equivalent of placing a live ha
 
 She tapped the glass screen of the mPhone.
 
-"We maintain it by showing them an unavoidable software ecosystem," Cassandra answered flawlessly, deliberately avoiding the word <aac>monopoly</aac> with the precise caution of an executive who had personally cleaned up a federal antitrust lawsuit. "We transition our productivity suites to a subscription-based cloud model. Wall Street values recurring, predictable revenue infinitely more than they value the volatile supply-chain margins of physical smartphones. We make our software so frictionless and indispensable that MagnaByte and Omni users cannot function without it. It isn't a retreat, Evelyn. It is a Trojan horse. We will infiltrate their hardware and tax their users."
+"We maintain it by showing them an unavoidable software ecosystem," Cassandra answered flawlessly, deliberately avoiding the word *monopoly* with the precise caution of an executive who had personally cleaned up a federal antitrust lawsuit. "We transition our productivity suites to a subscription-based cloud model. Wall Street values recurring, predictable revenue infinitely more than they value the volatile supply-chain margins of physical smartphones. We make our software so frictionless and indispensable that MagnaByte and Omni users cannot function without it. It isn't a retreat, Evelyn. It is a Trojan horse. We will infiltrate their hardware and tax their users."
 
 The Board fell silent. The financial logic was airtight, and the sheer, terrifying competence radiating from her was impossible to ignore. She fielded five more questions—ranging from international server latency to employee retention—and systematically dismantled every single concern with mathematical precision.
 
@@ -10110,13 +10110,13 @@ David pulled out his LPN tablet, initiating the system shut-down. He quietly log
 
 Satisfied with the numbers, he handed her the nightly medications. The first was Guanfacine, an alpha-2 agonist meant to lower her blood pressure, treat ADHD rejection sensitive dysphoria (RSD), and effectively "turn off" her racing thoughts so her executive function could power down. The second was Gabapentin, a secondary nerve-blocker necessary to ensure the permanent internal scarring in her feet didn't wake her up with phantom impact pain.
 
-Once the medication was administered, David initiated the overnight Holter baseline setup. Because Vanguard Global's Key Person Insurance policy mandated continuous, uninterrupted operation of Cassandra’s Mobile Cardiac Telemetry (MCT) Holter monitor, David could not simply disconnect the device. He opened the secure medical portal on his LPN tablet. He sent a direct, coded ping to the Building 33 nurses on 24/7 duty monitoring the incoming server feed: <aac>VANCE_MCT Offline: Scheduled Hardware Maintenance - Battery Swap</aac>.
+Once the medication was administered, David initiated the overnight Holter baseline setup. Because Vanguard Global's Key Person Insurance policy mandated continuous, uninterrupted operation of Cassandra’s Mobile Cardiac Telemetry (MCT) Holter monitor, David could not simply disconnect the device. He opened the secure medical portal on his LPN tablet. He sent a direct, coded ping to the Building 33 nurses on 24/7 duty monitoring the incoming server feed: *VANCE_MCT Offline: Scheduled Hardware Maintenance - Battery Swap*.
 
 A few seconds later, the legal handshake returned from the occupational health desk. *Log Confirmed. Vanguard Timer Initiated.*
 
 With the fifteen-minute grace period officially active, David moved with the speed and precision of a pit crew. He carefully unclipped the depleted battery from her continuous Mobile Cardiac Telemetry (MCT) Holter monitor, placing it onto the charging base, and instantly slid a fresh battery into the unit.
 
-Within seconds, his tablet caught the Bluetooth handshake. The device re-established its connection, streaming her real-time EKG data straight to his screen. Once he visually confirmed her heart rate was stable, David pinged the nurses again: <aac>VANCE_MCT Online. Baseline Stable</aac>.
+Within seconds, his tablet caught the Bluetooth handshake. The device re-established its connection, streaming her real-time EKG data straight to his screen. Once he visually confirmed her heart rate was stable, David pinged the nurses again: *VANCE_MCT Online. Baseline Stable*.
 
 Almost instantly, the nurses at Quantum Corporate replied: *Confirmed. Telemetry receiving. Readouts are normal.*
 
@@ -10958,7 +10958,7 @@ Greg blinked, clutching his gold credit card against the glass gate. "The... the
 
 He didn't even know the bridge had a name. To Greg, the structure crossing the Potomac River was just an abstract stretch of water that sat between his luxury motorcade and his office.
 
-"Yes, Greg. *The. Charles. R. Fenwick. Bridge.*," Cassandra corrected, enunciating every single word with the exact same glacial, annoyed precision as Arthur Pendelton yelling <aac>A! Green! Kensington-royce!</aac> in *The Assassin With The Platinum Pistol*. "We are taking the Yellow Line across the river, transferring to the Blue or Orange Line at L'Enfant, and riding straight to Capitol South. We are deliberately avoiding taking the Blue Line the long way through Rosslyn, because unlike your logistics firm, we actually understand infrastructure topology."
+"Yes, Greg. *The. Charles. R. Fenwick. Bridge.*," Cassandra corrected, enunciating every single word with the exact same glacial, annoyed precision as Arthur Pendelton yelling *“A! GREEN! KENSINGTON-ROYCE!”* in *The Assassin With The Platinum Pistol*. "We are taking the Yellow Line across the river, transferring to the Blue or Orange Line at L'Enfant, and riding straight to Capitol South. We are deliberately avoiding taking the Blue Line the long way through Rosslyn, because unlike your logistics firm, we actually understand infrastructure topology."
 
 The silver Capital Transit train glided smoothly onto the platform above. 
 
@@ -11136,7 +11136,7 @@ It took less than five seconds.
 
 He withdrew the needle, applied a small sterile gauze pad with a piece of medical tape, and instantly deposited the used syringe into a compact, travel-safe sharps container inside his bag. Cassandra smoothly rolled her sleeve back down, completely unbothered, her focus never leaving the Senators.
 
-David picked up his tablet, navigating to jurisdictional MAR interface. He quickly and quietly typed out the entry: <aac>Medication administered. Site: Left upper arm. Vitals nominal (BP 112/72, HR 68, SpO2 99%). Patient baseline stable. No adverse reactions.</aac>
+David picked up his tablet, navigating to jurisdictional MAR interface. He quickly and quietly typed out the entry: *Medication administered. Site: Left upper arm. Vitals nominal (BP 112/72, HR 68, SpO2 99%). Patient baseline stable. No adverse reactions.*
 
 He closed the kit, zipped it shut, and rested his hands comfortably back in his lap, resuming his quiet overwatch.
 
@@ -11272,7 +11272,7 @@ The moment the device reconnected to the cellular network, it practically convul
 
 *Bzz. Bzz. BZZ-BZZ-BZZ-BZZ.*
 
-The haptic motor went into overdrive as the phone frantically downloaded an avalanche of missed calls, panicked voicemails, and dozens of text messages. Cassandra stopped her wheelchair near the entrance of the Apollo exhibit, letting out a sharp, annoyed sigh as she opened the <aac>Vance deployment - d.c.</aac> group thread.
+The haptic motor went into overdrive as the phone frantically downloaded an avalanche of missed calls, panicked voicemails, and dozens of text messages. Cassandra stopped her wheelchair near the entrance of the Apollo exhibit, letting out a sharp, annoyed sigh as she opened the "VANCE DEPLOYMENT - D.C." group thread.
 
 \[1:15 PM\] Greg (D.C. Lobbyist): Ms. Vance, your GPS signal just dropped off the map. Please confirm your location.
 

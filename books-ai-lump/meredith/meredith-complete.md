@@ -86,7 +86,7 @@ The screen flickered to life, loading his desktop. David felt an immediate, invo
 
 He clicked the mouse and launched Quantum Suite WritePad. The stark white document window snapped open, maximizing across the entire screen and completely covering Hannah’s face.
 
-David stretched his fingers and began jotting down a few preparatory notes. He typed out the name of his first class: <aac>SDV 100 - Student Development</aac>. He knew it was quite literally an introduction to college—a course designed to teach freshmen how to study, how to use the library, and how to survive higher education. He wanted to be ready.
+David stretched his fingers and began jotting down a few preparatory notes. He typed out the name of his first class: *SDV 100 - Student Development*. He knew it was quite literally an introduction to college—a course designed to teach freshmen how to study, how to use the library, and how to survive higher education. He wanted to be ready.
 
 A few minutes later, the sound of footsteps echoed in the hallway.
 
@@ -300,7 +300,7 @@ David focused on his screen, his fingers resting lightly on his laptop keyboard.
 
 "In high school, you had guardrails," Professor Hayes explained, pacing slowly across the front of the room. "You had teachers chasing you down for missing assignments. You had parents getting progress reports. You had a rigid, bell-to-bell schedule. Here at CCHR, all of that is gone. You are officially adults. If you skip class, no one is going to call your house. If you don't turn in a paper, I am not going to remind you. Your syllabus is your contract, and time management is entirely your responsibility."
 
-David typed the words <aac>Time Management</aac> and <aac>Self-Advocacy</aac> into his document. He felt a profound sense of validation washing over him. For his entire life, his schedule had been dictated by Individualized Education Programs, physical therapy appointments, and the deeply loving but unyielding protective perimeter of the Delaney Vanguard. Hearing a professor explicitly state that he was an adult responsible for his own success was exhilarating. It was the exact autonomy his father and cousins had promised him this morning.
+David typed the words *Time Management* and *Self-Advocacy* into his document. He felt a profound sense of validation washing over him. For his entire life, his schedule had been dictated by Individualized Education Programs, physical therapy appointments, and the deeply loving but unyielding protective perimeter of the Delaney Vanguard. Hearing a professor explicitly state that he was an adult responsible for his own success was exhilarating. It was the exact autonomy his father and cousins had promised him this morning.
 
 For the next half hour, Professor Hayes walked them through the survival mechanics of the Norfolk campus. She handed out detailed maps, circling the library in the Walker Building, the academic advising offices, and the campus tutoring center.
 
@@ -366,7 +366,7 @@ Vesper’s face instantly twisted into a look of dark, heavy skepticism. *Cousin
 
 But Meredith didn't. She noticed every single micro-expression.
 
-As the device spoke, David locked eyes with Meredith. He offered a very specific, tense double-blink. <aac>Be my bodyguard.</aac> He didn't know Vesper well enough to know if she was a good person, but the screaming in the elevator had set off every alarm bell in his head.
+As the device spoke, David locked eyes with Meredith. He offered a very specific, tense double-blink. *Be my bodyguard.* He didn't know Vesper well enough to know if she was a good person, but the screaming in the elevator had set off every alarm bell in his head.
 
 Meredith’s "Ice" protocol engaged instantly. She read David's tension, smoothly picked up her shopping bag, and offered Vesper a polite, chillingly perfect smile. "I'd love to."
 
@@ -502,7 +502,7 @@ David tapped a rhythmic acknowledgment on his laptop case. Hearing it from Tracy
 
 With the debrief complete, David settled deeper into Meredith's side, opening up his class portal to tackle his very first college assignment. Professor Hayes had assigned a "168-Hour Time Management Audit." He needed to map out exactly how he planned to spend every hour of the upcoming week—blocking out time for sleep, SDV 100, transportation, and homework.
 
-As he diligently typed out his schedule, blocking off the evening hours specifically for his daily Link chats with Hannah, he felt a profound sense of peace. He sincerely hoped Vesper would just take the hint and leave him alone. He didn't <aac>want</aac> to subject a stranger to the horrifying, fictional capabilities of Kate's medical equipment.
+As he diligently typed out his schedule, blocking off the evening hours specifically for his daily Link chats with Hannah, he felt a profound sense of peace. He sincerely hoped Vesper would just take the hint and leave him alone. He didn't *want* to subject a stranger to the horrifying, fictional capabilities of Kate's medical equipment.
 
 But as he looked at Morgan's fierce reflection in the mirror, he knew the Vanguard was ready. Vesper seemed exactly like the kind of person who would push the boundary, just to find out if the twins were bluffing.
 

@@ -20,7 +20,7 @@ For me, the sheer volume of that many people in one space felt like standing in 
 
 I anchored myself to the floor directly in front of the heavy, glowing CRT television to survive it.
 
-The grey, boxy Nova Entertainment System acted as the center of gravity for all of us. Maria and Katherine took turns with the heavy orange Light-Blaster. The loud <aac>clack-clack-clack</aac> of the plastic trigger echoed through the room as they played <aac>Fowl Sniper</aac>, usually followed by the synthesized laughing of the pixelated hunting dog when they missed.
+The grey, boxy Nova Entertainment System acted as the center of gravity for all of us. Maria and Katherine took turns with the heavy orange Light-Blaster. The loud *clack-clack-clack* of the plastic trigger echoed through the room as they played *Fowl Sniper*, usually followed by the synthesized laughing of the pixelated hunting dog when they missed.
 
 But my focus remained entirely dedicated to *Stone Age Sports*.
 
@@ -358,7 +358,7 @@ At thirteen, she was standing squarely on the other side of the childhood divide
 
 "They're eight and six, Dad," Jessica said, her voice dripping with teenage exasperation. "They're practically toddlers. They're just trying to—"
 
-<aac>I want to go to the arcade!</aac>
+"I WANT TO GO TO THE ARCADE!"
 
 The sudden, ear-piercing shriek echoed across the entire food court.
 
@@ -775,7 +775,7 @@ April nodded, absorbing all of it. Then, a playful, knowing smile tugged at the 
 
 "So," April said, leaning forward slightly. "Are we ready for the summer to be over? Are we excited to go back to school?"
 
-<aac>No!</aac>
+"NO!"
 
 The shout came from the entire garage in near-unison. The sheer volume of the rejection actually made Rachel flinch, but she quickly settled when April let out a loud, genuine laugh.
 
@@ -2613,7 +2613,7 @@ Rachel dropped back into the wide squat. She pulled her right fist back to her h
 
 Rachel stepped into the punch, driving her fist forward with her entire body weight behind it. She slammed her knuckles into the foam shield and opened her mouth.
 
-<aac>Kihap!</aac>
+"KIHAP!"
 
 The shout tore through the living room. It was incredibly raspy, the vocal cords still raw from their debut the night before, but it was loud, fierce, and completely unapologetic. It wasn't a squeak, and it wasn't a whisper. It was the battle cry of a Brown Belt who finally had all of her weapons online.
 
@@ -10121,7 +10121,7 @@ I watched my older sister fight a brutal, invisible war. The pulverized bones in
 
 She stared at the blinking black cursor on the white screen.
 
-<aac>Memory Routing Protocol - Phase 1.</aac> She typed the words slowly, her fingers heavy and uncoordinated on the mechanical keys.
+*Memory Routing Protocol - Phase 1.* She typed the words slowly, her fingers heavy and uncoordinated on the mechanical keys.
 
 She stopped, letting out a ragged, frustrated exhale. She closed her eyes, resting her head back against the pillow as a wave of chemical nausea washed over her.
 
@@ -11441,7 +11441,7 @@ I looked at the screen. It looked like the Matrix running backward.
 
 "Yes," Jessica said, her fingers hovering over the keyboard. "No variables. No safety nets. No compiler holding my hand. Just manually pushing data in and out of the CPU's physical registers. EAX, EBX, ECX. If I write the patch in pure Assembly, I can bypass the 16-bit foundation entirely. The executable will be microscopically small. It will run with zero overhead, and it will speak directly to the kernel."
 
-She typed a few lines of code, manually pushing parameters onto the system stack. <aac>PUSH EBP. MOV EBP, ESP.</aac>
+She typed a few lines of code, manually pushing parameters onto the system stack. *PUSH EBP. MOV EBP, ESP.*
 
 She stared at it for a long moment. Then, she hit backspace, deleting the lines.
 
@@ -13279,11 +13279,11 @@ It was a beautiful Saturday in August. The market was absolutely flooded with to
 
 As we pushed deeper into the main open-air arcade, the environment shifted from crowded to completely hostile. We hit the famous seafood stalls. The sheer volume of the noise spiked aggressively.
 
-<aac>Ice it! Ice it!</aac>
+"ICE IT! ICE IT!"
 
 Three burly men wearing heavy, bright orange rubber overalls were screaming at the top of their lungs, taking orders from a massive ring of tourists pushing against the glass counters.
 
-<aac>Twenty-pound king! Flying away!</aac>
+"TWENTY-POUND KING! FLYING AWAY!"
 
 One of the men reached into the crushed ice, hoisted a massive, slick king salmon directly over his head, and violently hurled it through the air. The heavy, wet carcass sailed right over the heads of the cheering tourists, caught flawlessly by another worker behind the register.
 
@@ -13757,7 +13757,7 @@ Musically, it was a profound stroke of luck. "The Solfeggio Steps" was literally
 
 Rachel looked at the paper, then down at the massive wooden keyboard in front of her. She raised her right mallet and struck the middle C, then the D, then the E. The heavy rosewood keys rang out with a warm, resonant *clack-clack-clack*.
 
-"Good. Now the pattern repeats, but it skips," I said, pointing to the next sequence. <aac>C, e, c, e.</aac>
+"Good. Now the pattern repeats, but it skips," I said, pointing to the next sequence. "C, E, C, E."
 
 She struck the keys again. *Clack, clack, clack, clack*.
 
@@ -22000,7 +22000,7 @@ I needed to hear her voice again. I couldn't handle the silence of the transit c
 
 "I’m at Kent," I told her as soon as she answered. "And this schedule on the pole says that there is a 565 in about five minutes."
 
-<aac>Ok,</aac> Jessica replied, her voice loud and clear over the background noise of her own transit center. "I will see you in Renton very, very soon. I promise you that I’m waiting right here at the Renton Transit Center."
+"OK," Jessica replied, her voice loud and clear over the background noise of her own transit center. "I will see you in Renton very, very soon. I promise you that I’m waiting right here at the Renton Transit Center."
 
 When the heavy, articulated TAPS bus finally pulled up and the doors opened, I climbed aboard, settling into a seat near the front.
 
@@ -22105,7 +22105,7 @@ Jessica didn't use words to answer. She just leaned forward, wrapping her arms a
 
 "Let me text Rachel," she said, pulling back. "When she gets up and calls, I’ll explain what happened. Don’t be upset, Michael. None of this is your fault. You are completely safe with me here in Renton."
 
-She quickly typed out a message to our younger sister: <aac>Delores dumped Michael – he is safe with me in Renton.</aac>
+She quickly typed out a message to our younger sister: *Delores dumped Michael – he is safe with me in Renton.*
 
 Jessica set her phone down and looked at me critically. "When you’re done with your breakfast, please take a shower. I’m sorry, but Delores was a disgusting slob, and I’d be surprised if that house didn’t fail a health inspection. You don’t need her. Didn’t you find it disgusting, all the cat shit on the floor? I am not mad at you; I am just worried about you."
 
@@ -23352,7 +23352,7 @@ I spun the avatar around on the screen, verifying the parameters. She was perfec
 
 I clicked the final confirmation box. The text cursor blinked, asking for the character's first name.
 
-I placed my hands on the keyboard and typed: <aac>Bug</aac>.
+I placed my hands on the keyboard and typed: *Bug*.
 
 Rachel gasped softly. The grip she had around my waist tightened significantly, pulling me completely flush against her side, mirroring the exact, heavy physical pressure of the hugs we always shared.
 
@@ -23411,7 +23411,7 @@ Rachel immediately picked up on the sudden drop in my emotional baseline. She sq
 
 "It's okay, Bear," Rachel promised, her raspy voice steady and reassuring. "She's standing up in the game, but it's still her. Look at the glasses. Look at the blazer. She's commanding the digital world just like she commands the real one. Jess will love it."
 
-I took a slow breath, absorbing the heavy pressure of my Bug's grip. She was right. I typed <aac>Jessica</aac> into the naming box and clicked save, immortalizing our big sister in the neighborhood bin right next to Rachel.
+I took a slow breath, absorbing the heavy pressure of my Bug's grip. She was right. I typed *Jessica* into the naming box and clicked save, immortalizing our big sister in the neighborhood bin right next to Rachel.
 
 I clicked 'Create New' one more time.
 
@@ -23435,7 +23435,7 @@ Rachel didn't offer empty platitudes. She didn't tell me it was going to be okay
 
 "She's not gone," Rachel rasped fiercely against my collarbone. "She's right there on the screen. You built her. She's in the pack."
 
-I typed <aac>Ashley</aac> into the box and hit save. The Sentinel joined the digital sanctuary. The perimeter was whole.
+I typed *Ashley* into the box and hit save. The Sentinel joined the digital sanctuary. The perimeter was whole.
 
 From down the hallway, the quiet, comforting sounds of domestic normalcy drifted into the bedroom. Kristin and Jessica were working together in the accessible kitchen. I could hear the clatter of plates, the hum of the microwave, and the quiet, easy banter between the Senior TPM and the retail worker.
 
@@ -24075,7 +24075,7 @@ But my analytical processor wasn't satisfied with my first pass.
 
 A small, translucent gray command console dropped down from the top edge of the screen.
 
-"I need to refine the architecture," I explained, my fingers flying across the keys. I typed in the developer-level cheat string: <aac>bool_prop edit_citizen true</aac>. I hit enter, and the console vanished.
+"I need to refine the architecture," I explained, my fingers flying across the keys. I typed in the developer-level cheat string: *bool_prop edit_citizen true*. I hit enter, and the console vanished.
 
 Holding down the shift key, I clicked directly on the digital version of Bug. A hidden pie-menu popped up, filled with raw data strings and debug commands. I selected *Force Create-A-Character*.
 
@@ -24868,7 +24868,7 @@ The live television broadcast was still thirty minutes away, but the AWE always 
 
 As a rookie tag team sprinted down the ramp to an upbeat rock track, high-fiving fans along the barricade, a booming, rhythmic voice cut through the ambient noise in our section.
 
-<aac>Popcorn! Peanuts! Ice cold beer! Get your ice cold beer here!</aac>
+"POPCORN! PEANUTS! ICE COLD BEER! GET YOUR ICE COLD BEER HERE!"
 
 A roving arena vendor was squeezing his way down the narrow aisle behind the second row, carrying a massive, plastic-wrapped tray suspended by a neck strap.
 
@@ -24950,7 +24950,7 @@ Sterling stepped into the ring and walked dead center. He raised a microphone to
 
 It started somewhere in the upper deck—a low, rhythmic rumble that quickly cascaded down through the lower bowl until all 14,000 fans were united in a single, deafening, hostile chant that shook the television cameras. It was the absolute centerpiece of our collective outrage.
 
-<aac>Ass-hole! Ass-hole! Ass-hole! Ass-hole!</aac>
+"ASS-HOLE! ASS-HOLE! ASS-HOLE! ASS-HOLE!"
 
 Through my heavy isolation headphones, the chant felt like a physical shockwave vibrating against my chest. Next to me, Kristin and Jessica were enthusiastically joining in, screaming the word right along with the rest of the arena. Rachel, fully understanding the assignment, pumped her foam finger to the exact rhythm of the profanity.
 
@@ -24964,23 +24964,23 @@ The crowd responded with another tidal wave of boos.
 
 "Portland, Oregon... Listen to yourselves," Sterling continued, pacing the canvas like a king surveying peasants. "You sound like a bunch of spoiled, ungrateful children."
 
-<aac>What?!</aac> the crowd fired back in absolute unison, executing the legendary, weaponized interruption perfectly.
+"WHAT?!" the crowd fired back in absolute unison, executing the legendary, weaponized interruption perfectly.
 
 Sterling paused, his left eye twitching just a fraction. He hated that chant. "You're angry..."
 
-<aac>What?!</aac>
+"WHAT?!"
 
 "You bought your tickets tonight expecting a flashy, expensive light show..."
 
-<aac>What?!</aac>
+"WHAT?!"
 
 "You wanted the explosions..."
 
-<aac>What?!</aac>
+"WHAT?!"
 
 "I said you wanted the explosions!" Sterling barked, his calm facade finally cracking as he pointed an angry finger at the front row. "But let me explain the real world to you mouth-breathers! AWE was bleeding money!"
 
-<aac>What?!</aac>
+"WHAT?!"
 
 "Stop saying what!" Sterling roared, his face flushing red as the Rose City Center erupted in mocking laughter. He took a deep breath, smoothing the lapels of his suit to regain his composure. He glared directly at the hard camera, completely unfazed by the vitriol raining down on him.
 
@@ -25038,7 +25038,7 @@ It was a strange, paradoxical moment for our section of the front row. We absolu
 
 The chant began immediately, rolling down from the upper deck and hitting the ring like a battering ram.
 
-<aac>Coward! Coward! Coward! Coward!</aac>
+"COWARD! COWARD! COWARD! COWARD!"
 
 Kristin, Jessica, and I joined right in, screaming at the top of our lungs. Rachel pumped her giant foam finger to the exact rhythm of the chant, completely lost in the magic of the show.
 
@@ -25539,13 +25539,13 @@ The massive screen flashed blindingly white.
 
 A gorgeous, high-definition 3D render of the gleaming gold AWE World Heavyweight Championship spun slowly on the screen. A deep, cinematic voiceover boomed over the heavy rock instrumental, vibrating the barricade just inches from our knees.
 
-<aac>Tonight. Two men. One championship. And the future of the resistance.</aac>
+"TONIGHT. TWO MEN. ONE CHAMPIONSHIP. AND THE FUTURE OF THE RESISTANCE."
 
 The screen split. On the left was Jaxson "The Outlaw" Vance, looking gritty, taped-up, and fiercely determined. On the right was "The Blueprint" Silas Thorne, looking arrogant, immaculate, and furious. In the center, the AWE World Championship spun gracefully above the *No Quarter* logo.
 
 The TitanTron faded to the live camera feed, showing the roaring crowd.
 
-<aac>Vance! Vance! Vance! Vance!</aac>
+"VANCE! VANCE! VANCE! VANCE!"
 
 The chant started immediately, rolling down from the upper deck and slamming into the ring like a physical wave. Portland was absolutely desperate to see their hometown boy win the gold and bring back the fireworks.
 
@@ -26789,7 +26789,7 @@ Kyle threw his hands up in the air with just a fraction too much dramatic flair,
 
 The table absolutely erupted.
 
-<aac>Pizza! Pizza! Pizza!</aac> the team chanted, pointing relentlessly at Kyle.
+"PIZZA! PIZZA! PIZZA!" the team chanted, pointing relentlessly at Kyle.
 
 "Alright, alright, I yield! Lunch is on me for the whole group!" Kyle laughed, pulling out his wallet. He caught Jessica's eye for a split second—a microscopic, knowing look passing between them—before pointing a finger at her, grinning deviously. "And yes, before you ask, I'm ordering one with extra anchovies just for our fearless TPM."
 
@@ -29540,7 +29540,7 @@ Then came the final movement of the sequence—the strike that required the spir
 
 Rachel chambered her fist at her hip. Her dark eyes burned with absolute, unyielding fire. She drove her fist forward into the empty air, her chest expanding.
 
-<aac>Kihap!</aac>
+"KIHAP!"
 
 The shout tore out of her throat with massive, concussive volume. It wasn't a raspy whisper, and it wasn't a panicked squeak. It was a full-power, resonant, deafening roar of pure, unfiltered spirit that echoed off the walls of the academy.
 

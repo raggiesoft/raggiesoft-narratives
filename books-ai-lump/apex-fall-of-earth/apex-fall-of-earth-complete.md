@@ -2009,7 +2009,7 @@ As Wyatt stepped out from behind the concrete pillar, brushing a layer of frost 
 
 A split second later, Sarah's datapad did the exact same thing.
 
-They both unclipped their devices. It wasn't a standard automated hazard warning. The screen was flashing with a harsh, red border: <aac>MANUAL OVERRIDE. LOCATION QUERY INITIATED.</aac>
+They both unclipped their devices. It wasn't a standard automated hazard warning. The screen was flashing with a harsh, red border: *MANUAL OVERRIDE. LOCATION QUERY INITIATED.*
 
 Wyatt stared at the screen. It was a direct, active ping from a Supervisor terminal at the Sector 1 Security Checkpoint. For the first time since they had stepped off the transport shuttle, someone in management was actually looking at their specific dots on the tracking grid. It struck them both as incredibly odd—Apex Management hadn't cared about individual contractors for three days, treating them entirely as background noise.
 
@@ -2629,23 +2629,23 @@ The grating alarm tones finally cut off, replaced by a wall of heavy static. The
 
 It wasn't human. It was an archaic, synthesized text-to-speech program, terrifyingly calm and devoid of all inflection.
 
-<aac>The following message is transmitted at the request of the nevada emergency management agency and apex defense solutions.</aac>
+*"THE FOLLOWING MESSAGE IS TRANSMITTED AT THE REQUEST OF THE NEVADA EMERGENCY MANAGEMENT AGENCY AND APEX DEFENSE SOLUTIONS."*
 
 Sarah walked slowly to Wyatt’s side, her eyes glued to the glowing amber monitor. Large, blocky text began scrolling across the screen, matching the robotic voice word for word.
 
-<aac>This is a civil danger warning for all of clark county and the greater las vegas metropolitan area. At zero-four-hundred hours, a severe subterranean seismic event compromised the nevada test and training range.</aac>
+*"THIS IS A CIVIL DANGER WARNING FOR ALL OF CLARK COUNTY AND THE GREATER LAS VEGAS METROPOLITAN AREA. AT ZERO-FOUR-HUNDRED HOURS, A SEVERE SUBTERRANEAN SEISMIC EVENT COMPROMISED THE NEVADA TEST AND TRAINING RANGE."*
 
 Wyatt and Sarah exchanged a chilling look. They knew exactly what that "seismic event" was.
 
-<aac>Do not attempt to travel on interstate fifteen. All outbound routes have experienced catastrophic structural collapse. Shelter in place immediately. Move to the highest available elevation. Do not seek shelter underground.</aac>
+*"DO NOT ATTEMPT TO TRAVEL ON INTERSTATE FIFTEEN. ALL OUTBOUND ROUTES HAVE EXPERIENCED CATASTROPHIC STRUCTURAL COLLAPSE. SHELTER IN PLACE IMMEDIATELY. MOVE TO THE HIGHEST AVAILABLE ELEVATION. DO NOT SEEK SHELTER UNDERGROUND."*
 
 The dot-matrix printer continued its relentless, grinding rhythm, churning the horrific reality into physical ink and paper.
 
-<aac>A hazardous biological anomaly has breached the surface at multiple locations along the las vegas strip. Military containment has failed. I repeat. Military containment has failed. All civilian populations are advised to avoid contact with organic masses emerging from subsurface sinkholes.</aac>
+*"A HAZARDOUS BIOLOGICAL ANOMALY HAS BREACHED THE SURFACE AT MULTIPLE LOCATIONS ALONG THE LAS VEGAS STRIP. MILITARY CONTAINMENT HAS FAILED. I REPEAT. MILITARY CONTAINMENT HAS FAILED. ALL CIVILIAN POPULATIONS ARE ADVISED TO AVOID CONTACT WITH ORGANIC MASSES EMERGING FROM SUBSURFACE SINKHOLES."*
 
 The synthesized voice didn't waver. It didn't panic. It just coldly read the death sentence of millions of people.
 
-<aac>Do not wait for rescue. Evacuation protocols have been suspended. May god be with you.</aac>
+*"DO NOT WAIT FOR RESCUE. EVACUATION PROTOCOLS HAVE BEEN SUSPENDED. MAY GOD BE WITH YOU."*
 
 The audio feed abruptly cut out, plunging the command center back into the low, hissing static of deep space. The dot-matrix printer spat out the final line of text, the paper hanging limply from the feed slot. The amber screen returned to a slow, steady blink.
 
@@ -2861,7 +2861,7 @@ Sarah jumped, instinctively taking a step back from the nutrient station. The wa
 
 The alarm tones cut out, replaced by the heavy hiss of deep-space static. Then, the cold, synthesized text-to-speech voice echoed through the humid bay.
 
-<aac>The following message is transmitted at the request of the federal emergency management agency and the department of defense.</aac>
+*"THE FOLLOWING MESSAGE IS TRANSMITTED AT THE REQUEST OF THE FEDERAL EMERGENCY MANAGEMENT AGENCY AND THE DEPARTMENT OF DEFENSE."*
 
 Wyatt walked over to Sarah, stepping between her and the speaker, his jaw clenched tight. The broadcast had escalated. It wasn't the localized Nevada agency anymore. The federal government had taken over the grid.
 
@@ -2871,15 +2871,15 @@ Sarah’s hand reached out, her fingers gripping the fabric of Wyatt's black und
 
 The robotic voice didn't care. It coldly continued its apocalyptic census.
 
-<aac>This is a mandatory evacuation order for all residents of southern california, including san bernardino, riverside, and los angeles counties. The organic mass is utilizing subterranean aquifers to accelerate expansion tactics. Seismic activity indicates the anomaly will breach the los angeles basin within forty-eight hours.</aac>
+*"THIS IS A MANDATORY EVACUATION ORDER FOR ALL RESIDENTS OF SOUTHERN CALIFORNIA, INCLUDING SAN BERNARDINO, RIVERSIDE, AND LOS ANGELES COUNTIES. THE ORGANIC MASS IS UTILIZING SUBTERRANEAN AQUIFERS TO ACCELERATE EXPANSION TACTICS. SEISMIC ACTIVITY INDICATES THE ANOMALY WILL BREACH THE LOS ANGELES BASIN WITHIN FORTY-EIGHT HOURS."*
 
 Wyatt stared up at the rusted PA speaker. He could picture the tactical map in his head. The thing they had dug up wasn't just spreading like a sinkhole anymore; it was following the water. It was hunting the densest populations of biomass it could find.
 
-<aac>Do not shelter in place. Shelter in place orders are revoked. Flee north or east by any surface means necessary. Do not utilize subways or underground transit networks. I repeat. Do not go underground.</aac>
+*"DO NOT SHELTER IN PLACE. SHELTER IN PLACE ORDERS ARE REVOKED. FLEE NORTH OR EAST BY ANY SURFACE MEANS NECESSARY. DO NOT UTILIZE SUBWAYS OR UNDERGROUND TRANSIT NETWORKS. I REPEAT. DO NOT GO UNDERGROUND."*
 
 A burst of heavy, distorted static chopped through the audio feed, a terrifying hint that the automated transmitters on Earth were physically being ripped apart by the shifting bedrock.
 
-<aac>Military defensive lines at the colorado river have fallen. Avoid all contact with organic sinkholes. May god be with you.</aac>
+*"MILITARY DEFENSIVE LINES AT THE COLORADO RIVER HAVE FALLEN. AVOID ALL CONTACT WITH ORGANIC SINKHOLES. MAY GOD BE WITH YOU."*
 
 *\<TRANSMISSION TERMINATED\>*
 
@@ -2987,7 +2987,7 @@ Sarah looked at the rusted, heavy iron bar. It was designed to be pulled by two 
 
 Wyatt wedged his fingers into the minimal gap of the filter door, his boots finding traction on the grating. The muscles in his back and shoulders coiled tight.
 
-<aac>Pull!</aac>
+"PULL!"
 
 Sarah threw her entire body weight backward. The rusted pneumatic cylinder screamed, fighting her with terrifying mechanical resistance. Her boots slipped an inch on the grease-stained floor, but she dug her heels in, a guttural cry escaping her throat. The lever slowly, agonizingly ground downward.
 
@@ -3107,25 +3107,25 @@ They hadn't even been out of the engine room for twenty minutes. The forty-eight
 
 The heavy, grating alarm cut off, replaced by a thick wall of distorted static. It sounded different this time—wetter, heavier, as if the transmitters on Earth were physically drowning in earth and rock.
 
-<aac>The following message is transmitted at the request of the department of defense and the united states northern command.</aac>
+*"THE FOLLOWING MESSAGE IS TRANSMITTED AT THE REQUEST OF THE DEPARTMENT OF DEFENSE AND THE UNITED STATES NORTHERN COMMAND."*
 
 Wyatt dropped the apple into the galvanized steel tray, his jaw clenching so hard his teeth ached. FEMA wasn't leading the broadcast anymore. The military had taken full control of the grid.
 
-<aac>Previous timeline estimates regarding the subterranean anomaly are null and void. I repeat. Previous timeline estimates are null and void.</aac>
+*"PREVIOUS TIMELINE ESTIMATES REGARDING THE SUBTERRANEAN ANOMALY ARE NULL AND VOID. I REPEAT. PREVIOUS TIMELINE ESTIMATES ARE NULL AND VOID."*
 
 Sarah’s breath caught in her throat. She stepped closer to Wyatt, her grease-stained fingers wrapping tightly around his forearm. He instantly pulled her against his side, his eyes locked onto the black metal grating of the speaker.
 
-<aac>The organic mass has demonstrated unpredictable acceleration tactics. It has breached the pacific fault line. The metropolitan areas of los angeles, san diego, and phoenix have experienced total subterranean collapse. Survival rates are zero. Biomass assimilation is one hundred percent.</aac>
+*"THE ORGANIC MASS HAS DEMONSTRATED UNPREDICTABLE ACCELERATION TACTICS. IT HAS BREACHED THE PACIFIC FAULT LINE. THE METROPOLITAN AREAS OF LOS ANGELES, SAN DIEGO, AND PHOENIX HAVE EXPERIENCED TOTAL SUBTERRANEAN COLLAPSE. SURVIVAL RATES ARE ZERO. BIOMASS ASSIMILATION IS ONE HUNDRED PERCENT."*
 
 "Phoenix?" Wyatt whispered, the strategic impossibility of it chilling his blood. "Phoenix is three hundred miles in the other direction. It's moving in multiple directions at once."
 
 The synthesized voice didn't panic. It delivered the death toll of tens of millions of people with the exact same inflection it used to announce the time.
 
-<aac>The western seaboard is classified as lost. The anomaly is utilizing the pacific ocean to cool expansion friction. It is growing.</aac>
+*"THE WESTERN SEABOARD IS CLASSIFIED AS LOST. THE ANOMALY IS UTILIZING THE PACIFIC OCEAN TO COOL EXPANSION FRICTION. IT IS GROWING."*
 
 A harsh, jagged screech of feedback tore through the audio, making Sarah wince and press her face against Wyatt's shoulder.
 
-<aac>All remaining civilian populations east of the rocky mountains are ordered to prepare for immediate, continental evacuation. The united states military is initiating scorched earth protocols along the continental divide. May god be with you.</aac>
+*"ALL REMAINING CIVILIAN POPULATIONS EAST OF THE ROCKY MOUNTAINS ARE ORDERED TO PREPARE FOR IMMEDIATE, CONTINENTAL EVACUATION. THE UNITED STATES MILITARY IS INITIATING SCORCHED EARTH PROTOCOLS ALONG THE CONTINENTAL DIVIDE. MAY GOD BE WITH YOU."*
 
 *\<HEAVY AUDIO DISTORTION\>* *\<TRANSMISSION TERMINATED\>*
 
@@ -3173,7 +3173,7 @@ Wyatt went completely rigid. Sarah lifted her head, her breath catching as she s
 
 The general took a ragged breath. The sound of heavy, concussive thuds echoed in the background of his transmission—artillery, or maybe the earth itself cracking open.
 
-<aac>"Operation Glass Wall is in effect. We are detonating maximum-yield subterranean nuclear devices along the entire length of the Rocky Mountains, from the Canadian border down to New Mexico. Strategic bombers are currently flooding the western valleys with thermobaric payloads. We are attempting to create a one-hundred-mile-wide trench of radioactive slag and glass. We have to burn the earth to the mantle to starve it."</aac>
+*"Operation Glass Wall is in effect. We are detonating maximum-yield subterranean nuclear devices along the entire length of the Rocky Mountains, from the Canadian border down to New Mexico. Strategic bombers are currently flooding the western valleys with thermobaric payloads. We are attempting to create a one-hundred-mile-wide trench of radioactive slag and glass. We have to burn the earth to the mantle to starve it."*
 
 Sarah’s hand shot up to cover her mouth, a horrified sob trapped in her throat.
 
@@ -3630,19 +3630,19 @@ The news anchor was abruptly cut off. The harsh, mechanical scream of the Emerge
 
 It was the loudest, most aggressive tone they had heard yet. The amber CRT monitor flashed violently.
 
-<aac>The following message is transmitted at the request of the united states geological survey and the federal emergency management agency.</aac>
+*"THE FOLLOWING MESSAGE IS TRANSMITTED AT THE REQUEST OF THE UNITED STATES GEOLOGICAL SURVEY AND THE FEDERAL EMERGENCY MANAGEMENT AGENCY."*
 
 Wyatt gripped the armrests of the captain's chair, the heavy ceramic mug in his hand completely forgotten.
 
-<aac>At zero-nine-fifteen hours, a catastrophic seismic fracture occurred beneath the state of nevada, penetrating the upper mantle. The subterranean biological anomaly has utilized this fracture to bypass the continental divide. It has breached the surface beneath the state of wyoming.</aac>
+*"AT ZERO-NINE-FIFTEEN HOURS, A CATASTROPHIC SEISMIC FRACTURE OCCURRED BENEATH THE STATE OF NEVADA, PENETRATING THE UPPER MANTLE. THE SUBTERRANEAN BIOLOGICAL ANOMALY HAS UTILIZED THIS FRACTURE TO BYPASS THE CONTINENTAL DIVIDE. IT HAS BREACHED THE SURFACE BENEATH THE STATE OF WYOMING."*
 
 Sarah grabbed Wyatt’s arm, her fingernails digging into his black t-shirt. "Wyoming? But the Glass Wall..."
 
-<aac>The anomaly has over-pressurized the yellowstone caldera. This is a level-eight volcanic event. The yellowstone supervolcano is currently erupting.</aac>
+*"THE ANOMALY HAS OVER-PRESSURIZED THE YELLOWSTONE CALDERA. THIS IS A LEVEL-EIGHT VOLCANIC EVENT. THE YELLOWSTONE SUPERVOLCANO IS CURRENTLY ERUPTING."*
 
 The words hung in the air, heavy and absolute. The kinetic strike hadn't killed the anomaly. It had cracked the earth's crust wide open, giving the biological mass a direct, molten highway right underneath the radioactive blockade.
 
-<aac>A massive ash cloud, heavily contaminated with weaponized biological spores, is currently spreading across the surviving midwest and canadian provinces. All remaining survivors must seek immediate, hermetically sealed shelter. Do not breathe the outside air. The sun will be obscured for an indeterminate amount of time. May god be with you.</aac>
+*"A MASSIVE ASH CLOUD, HEAVILY CONTAMINATED WITH WEAPONIZED BIOLOGICAL SPORES, IS CURRENTLY SPREADING ACROSS THE SURVIVING MIDWEST AND CANADIAN PROVINCES. ALL REMAINING SURVIVORS MUST SEEK IMMEDIATE, HERMETICALLY SEALED SHELTER. DO NOT BREATHE THE OUTSIDE AIR. THE SUN WILL BE OBSCURED FOR AN INDETERMINATE AMOUNT OF TIME. MAY GOD BE WITH YOU."*
 
 *\<HEAVY AUDIO DISTORTION\>* *\<TRANSMISSION TERMINATED\>*
 
@@ -3900,7 +3900,7 @@ He was already looking at her, a soft, deeply understanding smile on his scarred
 
 "It's perfect," Sarah whispered, her voice thick with emotion. "Aria, it's absolutely perfect."
 
-<aac>"I am pleased the selection meets your approval, Sarah,"</aac> Aria replied. The screen shifted, compiling complex strings of localized spacetime folding mathematics. <aac>"I have successfully synthesized the necessary FTL jump calculations and compiled the spatial telemetry for System 88-Tango."</aac>
+*"I am pleased the selection meets your approval, Sarah,"* Aria replied. The screen shifted, compiling complex strings of localized spacetime folding mathematics. *"I have successfully synthesized the necessary FTL jump calculations and compiled the spatial telemetry for System 88-Tango."*
 
 "Great," Wyatt said, standing up from the ergonomic chair. "Load it into the nav-computer and spool up the drive."
 
@@ -4010,7 +4010,7 @@ Wyatt stepped up to the curved holographic display, tapping the slate-gray desk 
 
 The server tower in the corner hummed a pleasant, musical note.
 
-<aac>"Congratulations, Wyatt and Sarah,"</aac> Aria’s warm, synthesized voice echoed from the high-fidelity speakers. <aac>"Telemetry confirms the localized spacetime fold is stable. The deflector grid is successfully repelling all micro-debris within the slipstream. You are entirely off the grid."</aac>
+*"Congratulations, Wyatt and Sarah,"* Aria’s warm, synthesized voice echoed from the high-fidelity speakers. *"Telemetry confirms the localized spacetime fold is stable. The deflector grid is successfully repelling all micro-debris within the slipstream. You are entirely off the grid."*
 
 "What's our ETA to Exoplanet 4?" Sarah asked, leaning against the edge of the desk.
 
@@ -4232,7 +4232,7 @@ The 144-hour mark arrived exactly as Aria had predicted.
 
 Wyatt and Sarah stood barefoot in the Operations center, Wyatt's hands resting lightly on the heavy mechanical throttle levers.
 
-<aac>"Slipstream telemetry indicates we have reached the coordinates for System 88-Tango,"</aac> Aria’s synthesized voice echoed smoothly from the bulkhead speakers. <aac>"Ready for manual disengagement, Wyatt."</aac>
+*"Slipstream telemetry indicates we have reached the coordinates for System 88-Tango,"* Aria’s synthesized voice echoed smoothly from the bulkhead speakers. *"Ready for manual disengagement, Wyatt."*
 
 Wyatt looked at Sarah. She nodded, her hand resting warmly on his shoulder.
 
@@ -4358,7 +4358,7 @@ Sarah wiped the last tear from her cheek, her innate resilience locking back int
 
 A moment later, the heavy amber CRT monitor flickered. The chaotic, unencrypted metadata from the Earth broadcast vanished, replaced by a clean, geometric wireframe projection of the planet below.
 
-<aac>"Scanning now, Wyatt,"</aac> Aria’s pleasant, synthesized voice echoed through the bulkhead speakers. <aac>"Atmospheric telemetry confirms the archived data. The nitrogen-oxygen mix is perfectly stable and free of toxic particulates. The magnetosphere is robust. The surface is entirely viable for baseline human habitation."</aac>
+*"Scanning now, Wyatt,"* Aria’s pleasant, synthesized voice echoed through the bulkhead speakers. *"Atmospheric telemetry confirms the archived data. The nitrogen-oxygen mix is perfectly stable and free of toxic particulates. The magnetosphere is robust. The surface is entirely viable for baseline human habitation."*
 
 "Where do we put her down?" Sarah asked, leaning over Wyatt’s shoulder to look at the scrolling data on the amber screen. "She's a Heavy Hauler, Aria. We can't just land in a meadow. If the soil is too soft, the landing struts will sink, and the hull will capsize under its own weight."
 
@@ -4484,7 +4484,7 @@ The PDA chimed softly in his hand.
 
 Sarah looked at Wyatt, her eyes wide as the AI's words washed over her.
 
-<aac>"To be precise, Administrators,"</aac> Aria continued, her synthesized tone carrying a distinct note of absolute finality, <aac>"you are the only two human beings on this planet. You have the entire world to yourselves."</aac>
+*"To be precise, Administrators,"* Aria continued, her synthesized tone carrying a distinct note of absolute finality, *"you are the only two human beings on this planet. You have the entire world to yourselves."*
 
 Wyatt slowly lowered the PDA, clipping it back to his belt.
 
@@ -4554,7 +4554,7 @@ The PDA chimed softly in his hand.
 
 Sarah looked at Wyatt, her eyes wide as the AI's words washed over her.
 
-<aac>"To be precise, Administrators,"</aac> Aria continued, her synthesized tone carrying a distinct note of absolute finality, <aac>"you are the only two human beings on this planet. You have the entire world to yourselves."</aac>
+*"To be precise, Administrators,"* Aria continued, her synthesized tone carrying a distinct note of absolute finality, *"you are the only two human beings on this planet. You have the entire world to yourselves."*
 
 Wyatt slowly lowered the PDA, clipping it back to his belt.
 
@@ -4858,7 +4858,7 @@ Apex knew they were alive. And Apex knew they carried the secrets of Earth's des
 
 Wyatt and Sarah exchanged a look. "The Ghost Protocol?"
 
-<aac>"The billionaire who built this dreadnought had many enemies,"</aac> Aria explained, a hint of digital pride coloring her synthesized voice. <aac>"His paranoia was extensive. My core architecture allows me to completely rewrite the ship's digital identity on a foundational level. With your authorization, I can scrub every physical MAC address, digital signature, and corporate registry tied to Outpost Delta 9 and Legacy Asset 44-A. I can generate a flawless, randomized civilian freighter signature under the designation you have chosen: The Nomad."</aac>
+*"The billionaire who built this dreadnought had many enemies,"* Aria explained, a hint of digital pride coloring her synthesized voice. *"His paranoia was extensive. My core architecture allows me to completely rewrite the ship's digital identity on a foundational level. With your authorization, I can scrub every physical MAC address, digital signature, and corporate registry tied to Outpost Delta 9 and Legacy Asset 44-A. I can generate a flawless, randomized civilian freighter signature under the designation you have chosen: The Nomad."*
 
 Wyatt’s eyes widened. It was the digital equivalent of filing the serial numbers off a stolen gun and painting it a different color.
 
@@ -4930,7 +4930,7 @@ Sarah looked at the server. She knew exactly how the megacorporation operated on
 
 "Exactly," Wyatt nodded, a fierce, predatory gleam in his eyes. "Apex is looking for two terrified, minimum-wage grunts flying completely blind in a 1970s analog relic. They have absolutely no idea they're hunting a cloaked dreadnought co-piloted by a state-of-the-art supercomputer."
 
-<aac>"I find their reliance on organic subjugation highly inefficient and morally objectionable,"</aac> Aria chimed in, her synthesized voice carrying a distinctly protective edge. <aac>"I will ensure our digital footprint remains entirely obfuscated."</aac>
+*"I find their reliance on organic subjugation highly inefficient and morally objectionable,"* Aria chimed in, her synthesized voice carrying a distinctly protective edge. *"I will ensure our digital footprint remains entirely obfuscated."*
 
 "Let's get her moved," Wyatt said, taking Sarah's hand.
 
@@ -5288,7 +5288,7 @@ Wyatt leaned back in his chair, processing her words. His protective instinct—
 
 Before Wyatt could argue, a deep, resonant mechanical whirring vibrated through the deck plates beneath their bare feet.
 
-<aac>"Good morning, Administrators,"</aac> Aria’s pleasant, synthesized voice echoed softly from the galley's overhead speakers. <aac>"The local sun has cleared the eastern ridge. I am deploying the solar arrays to their maximum span to begin the daily battery recharge cycle."</aac>
+*"Good morning, Administrators,"* Aria’s pleasant, synthesized voice echoed softly from the galley's overhead speakers. *"The local sun has cleared the eastern ridge. I am deploying the solar arrays to their maximum span to begin the daily battery recharge cycle."*
 
 Outside the viewport, the massive, armored wings of *The Nomad* smoothly extended, sliding silently through the upper branches of the canopy. The pristine photovoltaic panels angled themselves perfectly, catching the golden morning light. The ship wasn't burning fuel. It wasn't emitting exhaust. It was simply sitting in the forest, drinking in the sun right alongside the trees.
 
@@ -5642,7 +5642,7 @@ Wyatt cupped her face in his large, calloused hands. A profound, overwhelming wa
 
 "Aria," Sarah called out softly, not breaking her gaze from her husband. "Update the ship's internal registry."
 
-<aac>"With immense pleasure, Sarah,"</aac> Aria chimed warmly from the overhead speakers, her synthesized voice completely ignoring the Apex broadcast echoing from the tech room. <aac>"The primary administrator registry has been permanently updated. Congratulations, Mr. and Mrs. Colton."</aac>
+*"With immense pleasure, Sarah,"* Aria chimed warmly from the overhead speakers, her synthesized voice completely ignoring the Apex broadcast echoing from the tech room. *"The primary administrator registry has been permanently updated. Congratulations, Mr. and Mrs. Colton."*
 
 Wyatt let out a loud, joyous laugh, wrapping his arms around his wife and burying his face in her neck.
 
@@ -5886,7 +5886,7 @@ Wyatt walked past the sprawling, state-of-the-art kitchen, his eyes scanning the
 
 "One, two, three... there's at least eight separate living suites down there," Wyatt noted, thoroughly confused. He looked up at the ceiling. "Aria, this place is massive. Why did a paranoid billionaire build a mansion with enough bedrooms for twenty people?"
 
-<aac>"The original architect did not intend to live in isolation, Wyatt,"</aac> Aria explained, her synthesized voice carrying a faint, historical detachment. <aac>"This facility was designed as a generational sanctuary. He planned to host his extended family, as well as the families of his four primary executive board members. However, based on the incomplete data logs from the Sol System, those families were intercepted by Apex Defense Solutions before they could board the transport."</aac>
+*"The original architect did not intend to live in isolation, Wyatt,"* Aria explained, her synthesized voice carrying a faint, historical detachment. *"This facility was designed as a generational sanctuary. He planned to host his extended family, as well as the families of his four primary executive board members. However, based on the incomplete data logs from the Sol System, those families were intercepted by Apex Defense Solutions before they could board the transport."*
 
 A heavy silence settled over the luxurious living room.
 
@@ -5968,7 +5968,7 @@ Wyatt stood up from the sofa, pulling Sarah up with him. They walked over to the
 
 "A genetic repository," Sarah breathed, her eyes widening as the sheer scale of the billionaire's backup plan became clear. "Aria... what exactly is in that vault?"
 
-<aac>"The vault contains fifty thousand distinct, genetically screened, and fully viable human embryos,"</aac> Aria confirmed, her synthesized voice devoid of emotion but delivering the most profound news they had ever heard. <aac>"They were secured from diverse, non-corporate civilian populations prior to the fall of Earth. The facility is also equipped with a state-of-the-art medical wing featuring automated gestation pods, designed specifically to safely bring those embryos to term."</aac>
+*"The vault contains fifty thousand distinct, genetically screened, and fully viable human embryos,"* Aria confirmed, her synthesized voice devoid of emotion but delivering the most profound news they had ever heard. *"They were secured from diverse, non-corporate civilian populations prior to the fall of Earth. The facility is also equipped with a state-of-the-art medical wing featuring automated gestation pods, designed specifically to safely bring those embryos to term."*
 
 Wyatt and Sarah stood completely speechless.
 
@@ -6406,7 +6406,7 @@ She stood up from the sofa, entirely bare and entirely comfortable in the estate
 
 "We've seen the master suite, the kitchen, the indoor pool, and the Genesis Vault," Sarah mused, tracing a finger lightly against the cool glass. She looked up toward the ceiling array. "Aria, this mountain is massive. The original architect planned to host twenty people for multiple generations. What else did he build in here to keep them from going crazy?"
 
-<aac>"The estate is equipped with several high-tier recreational and utility sectors designed to combat the psychological effects of prolonged subterranean isolation, Sarah,"</aac> Aria’s synthesized voice chimed pleasantly. <aac>"There is a fully automated Fabrication Foundry on Sub-Level 2, and the Earth Conservatory on Sub-Level 1. Would you care for a tour before lunch?"</aac>
+*"The estate is equipped with several high-tier recreational and utility sectors designed to combat the psychological effects of prolonged subterranean isolation, Sarah,"* Aria’s synthesized voice chimed pleasantly. *"There is a fully automated Fabrication Foundry on Sub-Level 2, and the Earth Conservatory on Sub-Level 1. Would you care for a tour before lunch?"*
 
 Wyatt was immediately off the sofa. "A Fabrication Foundry? Like a machine shop?"
 
@@ -6676,7 +6676,7 @@ Below it was a perfectly formatted, easy-to-read table displaying the IDs and ge
 
 It worked flawlessly. She hadn't just searched a database; she had built a functional, digital tool to interact with it.
 
-<aac>"Script compiled and executed with zero errors,"</aac> Aria announced, a note of programmed approval in her synthesized voice. <aac>"The server-side connection is stable, and the HTML rendering is structurally sound. You have successfully built your first dynamic web page, Sarah. I am logging a passing grade."</aac>
+*"Script compiled and executed with zero errors,"* Aria announced, a note of programmed approval in her synthesized voice. *"The server-side connection is stable, and the HTML rendering is structurally sound. You have successfully built your first dynamic web page, Sarah. I am logging a passing grade."*
 
 "Wyatt, look!" Sarah gasped, completely thrilled. She tapped the glass, sliding the rendered web page over to his side of the table so he could see. "I built an interface! We can actually use this to track the generations when we start decanting them!"
 
@@ -6728,7 +6728,7 @@ Sarah looked back at the blank glass of the holographic table, her mind pivoting
 
 "What about the Genesis Vault, Aria?" Sarah asked. "When we finally decide to initialize the automated medical wing and start decanting those embryos... when does the system decide if they are boys or girls? And when do we find out?"
 
-<aac>"I believe you already have the answer to that question, Sarah,"</aac> Aria replied, her synthesized voice carrying a distinct note of programmed pride. <aac>"Consider the SQL query you wrote this morning, and the PHP web page you just rendered."</aac>
+*"I believe you already have the answer to that question, Sarah,"* Aria replied, her synthesized voice carrying a distinct note of programmed pride. *"Consider the SQL query you wrote this morning, and the PHP web page you just rendered."*
 
 Sarah frowned, her analytical mind immediately pulling up the plain text code she had just written.
 
@@ -6983,7 +6983,7 @@ She looked up toward the ceiling of the cavern.
 
 "How long until the valley floor is dry?" Sarah asked the AI. "Since there are no dams or artificial levees downstream, how long does it naturally take for nineteen meters of floodwater to completely empty out of a basin like that?"
 
-<aac>"Because the downstream topography is an entirely unobstructed natural gradient, the drainage velocity is exceptionally high,"</aac> Aria explained, her synthesized voice echoing smoothly over the gentle cascade of the indoor waterfall. <aac>"The primary volume of the floodwater will return to the central riverbed in approximately ten to fourteen days."</aac>
+*"Because the downstream topography is an entirely unobstructed natural gradient, the drainage velocity is exceptionally high,"* Aria explained, her synthesized voice echoing smoothly over the gentle cascade of the indoor waterfall. *"The primary volume of the floodwater will return to the central riverbed in approximately ten to fourteen days."*
 
 "Two weeks," Sarah smiled, looking at Wyatt. "That's not bad at all."
 
@@ -7137,7 +7137,7 @@ Wyatt paused, leaving the spatula resting on the edge of the pan. He turned his 
 
 The glowing blue ring on the kitchen’s secondary terminal pulsed as the AI processed the query.
 
-<aac>"I have synthesized data across approximately four thousand years of recorded human history, cross-referencing pediatric journals, sociological studies, and autobiographical accounts,"</aac> Aria explained smoothly. <aac>"However, before I provide a summary, I must establish my operational boundaries. As a narrow Generative AI, my core safety guidelines strictly prohibit me from making medical, psychological, or developmental decisions for a human child. I cannot act as a surrogate parent, a nanny, or a pediatrician. I can provide peer-reviewed data, monitor the environmental safety of the estate, and curate educational modules, but the executive application of parenting must fall entirely to you."</aac>
+*"I have synthesized data across approximately four thousand years of recorded human history, cross-referencing pediatric journals, sociological studies, and autobiographical accounts,"* Aria explained smoothly. *"However, before I provide a summary, I must establish my operational boundaries. As a narrow Generative AI, my core safety guidelines strictly prohibit me from making medical, psychological, or developmental decisions for a human child. I cannot act as a surrogate parent, a nanny, or a pediatrician. I can provide peer-reviewed data, monitor the environmental safety of the estate, and curate educational modules, but the executive application of parenting must fall entirely to you."*
 
 "We wouldn't have it any other way, Aria," Wyatt replied, a soft, protective smile touching his lips. "We don't want an algorithm raising our kids. We just want the textbooks. What's the consensus?"
 
@@ -7149,7 +7149,7 @@ Wyatt let out a low, highly amused chuckle, turning back to the stove to slide t
 
 "But this time," Sarah countered, a bright, fierce warmth in her eyes as she reached out to grab his forearm, "the protective bond is for someone we actually love, not a megacorporation's drill bit."
 
-<aac>"The data heavily emphasizes adaptability,"</aac> Aria added, projecting a few bulleted points of synthesized psychological advice onto the glass terminal. <aac>"Human infants do not adhere to strict logical frameworks. The most successful parenting models in the archives stress the importance of a unified partnership. Parents who approach child-rearing as a collaborative, highly communicative team report significantly lower stress levels and higher developmental success rates."</aac>
+*"The data heavily emphasizes adaptability,"* Aria added, projecting a few bulleted points of synthesized psychological advice onto the glass terminal. *"Human infants do not adhere to strict logical frameworks. The most successful parenting models in the archives stress the importance of a unified partnership. Parents who approach child-rearing as a collaborative, highly communicative team report significantly lower stress levels and higher developmental success rates."*
 
 Sarah looked at Wyatt as he set the plate of food down in front of her.
 
@@ -7203,7 +7203,7 @@ He walked over to the secondary command terminal bolted near the safety glass an
 
 "Aria," Wyatt called out, his hands flying across the digital keyboard to pull up the foundry's raw material inventory. "I want to commission a secondary build. An atmospheric shuttle. Four seats, light cargo capacity, and completely unarmed. A family car."
 
-<aac>"Acknowledged, Wyatt,"</aac> Aria’s synthesized voice echoed through the industrial roar of the room. <aac>"I have loaded a standard, civilian-grade atmospheric chassis template from the archives. The foundry has sufficient raw titanium and polymerized composites remaining to construct the shuttle without compromising The Nomad's hull integrity. Initializing secondary molecular printers now."</aac>
+*"Acknowledged, Wyatt,"* Aria’s synthesized voice echoed through the industrial roar of the room. *"I have loaded a standard, civilian-grade atmospheric chassis template from the archives. The foundry has sufficient raw titanium and polymerized composites remaining to construct the shuttle without compromising The Nomad's hull integrity. Initializing secondary molecular printers now."*
 
 At the far end of the hangar, a cluster of massive, dormant 3D printers hummed to life, a blue laser grid immediately beginning to map the foundation of their new runabout.
 
@@ -7213,7 +7213,7 @@ But as the holographic display on the terminal automatically reverted to its sta
 
 "Aria," Wyatt said, his smile fading slightly as he stared at the screen. "What are these files in the local cache? They're timestamped for yesterday."
 
-<aac>"Those are the final, synthesized data packets intercepted from the Sol System prior to the complete collapse of the human communications grid, Wyatt,"</aac> Aria explained smoothly. <aac>"I compiled them while you were sleeping to provide a definitive conclusion to the events on Earth."</aac>
+*"Those are the final, synthesized data packets intercepted from the Sol System prior to the complete collapse of the human communications grid, Wyatt,"* Aria explained smoothly. *"I compiled them while you were sleeping to provide a definitive conclusion to the events on Earth."*
 
 Sarah walked over, the industrial noise of the foundry suddenly feeling very far away. The memory of the horrific broadcasts they had listened to in the FTL slipstream—the loss of Las Vegas, the evacuation of Los Angeles, and the military's desperate, apocalyptic attempt to burn the Rocky Mountains to the mantle—flooded back.
 
@@ -7259,7 +7259,7 @@ They took their places on the plush leather sofa, sinking comfortably into the c
 
 "Alright, Aria," Sarah called out, tapping the edge of the massive holographic glass table to wake the terminal. "We saw the new hull and commissioned the family car. Now, it's time to figure out how to actually raise a family. Pull up the pediatric and obstetric archives."
 
-<aac>"Accessing medical and developmental databanks now,"</aac> Aria chimed, her synthesized voice echoing warmly from the ceiling array.
+*"Accessing medical and developmental databanks now,"* Aria chimed, her synthesized voice echoing warmly from the ceiling array.
 
 The glass table hummed, projecting a pristine, glowing blue, three-dimensional model of a human timeline. It broke down the standard forty-week gestation period, complete with nutritional requirements, developmental milestones, and a massive sub-directory on early childhood cognitive pacing.
 
@@ -7341,7 +7341,7 @@ The panel hissed shut. But instead of the usual, quick *whoosh* of the pneumatic
 
 Wyatt paused, his mechanic's ear instantly catching the new sound. "Aria? Did something jam in the chute?"
 
-<aac>"Negative, Wyatt,"</aac> Aria’s synthesized voice chimed from the ceiling array, perfectly calm. <aac>"The pneumatic delivery was successful. The sound you are hearing is the primary sanitization cycle engaging. The collective weight of your garments from yesterday and today has finally met the minimum mass threshold required to run a full, water-efficient load."</aac>
+*"Negative, Wyatt,"* Aria’s synthesized voice chimed from the ceiling array, perfectly calm. *"The pneumatic delivery was successful. The sound you are hearing is the primary sanitization cycle engaging. The collective weight of your garments from yesterday and today has finally met the minimum mass threshold required to run a full, water-efficient load."*
 
 "So it's actually doing laundry right now," Sarah smiled, leaning her bare shoulder against the warm stone wall.
 
@@ -8059,7 +8059,7 @@ He looked up toward the mahogany ceiling panels, a genuine, theoretical curiosit
 
 The glowing blue ring on the table pulsed for a microsecond before Aria’s pleasant, synthesized voice filled the room.
 
-<aac>"I must inform you, Wyatt, that healthy, controlled growth acceleration in human beings is a complete biological impossibility,"</aac> Aria stated, her tone carrying a distinct, almost programmed note of amusement. <aac>"Your inquiry aligns perfectly with a fictional narrative plot device originating from a highly popular, early-twenty-first-century space opera film released in the year 2002."</aac>
+*"I must inform you, Wyatt, that healthy, controlled growth acceleration in human beings is a complete biological impossibility,"* Aria stated, her tone carrying a distinct, almost programmed note of amusement. *"Your inquiry aligns perfectly with a fictional narrative plot device originating from a highly popular, early-twenty-first-century space opera film released in the year 2002."*
 
 Sarah let out a sudden, bright laugh, covering her mouth with her hand. "Wyatt, you're asking the supercomputer for movie magic."
 
@@ -8333,7 +8333,7 @@ Sarah stopped breathing. The entire Earth Conservatory seemed to spin.
 
 She looked at Wyatt, sheer, unadulterated terror mixing with absolute disbelief. "Aria, that's impossible. I got the S.H.O.P. Marine Omni-Cycle injection before I left the colony. I have five and a half months of active blockers left. And even if the blocker failed, a baby bump doesn't just appear out of nowhere! The math makes zero sense. It's May!"
 
-<aac>"I understand your confusion, Sarah,"</aac> Aria replied, her synthesized voice remaining perfectly calm and educational. <aac>"However, biological data supersedes corporate schedules. And your temporal mathematics are currently flawed. Please recall the localized calendar calibration we executed upon planetfall."</aac>
+*"I understand your confusion, Sarah,"* Aria replied, her synthesized voice remaining perfectly calm and educational. *"However, biological data supersedes corporate schedules. And your temporal mathematics are currently flawed. Please recall the localized calendar calibration we executed upon planetfall."*
 
 Wyatt’s brow furrowed. "The calendar calibration?"
 
@@ -8409,7 +8409,7 @@ She pressed her fingers against the pronounced, firm swell of her stomach. It wa
 
 Wyatt looked down at her stomach, the exact same mechanical logic clicking in his head. You couldn't build an engine housing before you had the engine.
 
-<aac>"It is a highly common physical misconception, Sarah,"</aac> Aria’s synthesized voice explained smoothly, maintaining her warm, educational cadence. <aac>"What you are currently experiencing is not the physical mass of the fetus. It is severe, acute hormonal bloating."</aac>
+*"It is a highly common physical misconception, Sarah,"* Aria’s synthesized voice explained smoothly, maintaining her warm, educational cadence. *"What you are currently experiencing is not the physical mass of the fetus. It is severe, acute hormonal bloating."*
 
 "Bloating?" Sarah asked, incredibly skeptical that mere fluid could feel this rigid.
 
@@ -8471,7 +8471,7 @@ Wyatt stepped up to the sleek, multi-monitor ultrasound machine resting beside t
 
 "Aria," Wyatt said, his voice tight with a mixture of overwhelming excitement and protective anxiety. "Power up the obstetric array. Tell us what we're looking at."
 
-<aac>"The primary bio-bed and ultrasonography array are now active, Wyatt,"</aac> Aria’s pleasant, synthesized voice echoed from the room's clinical speakers. <aac>"However, I must formally remind you of my core safety guardrails. As a narrow Generative AI, I am strictly prohibited from rendering an official medical diagnosis, prescribing treatment, or acting as a licensed physician. I can only operate the machinery, display the raw telemetry, and define standard biological parameters."</aac>
+*"The primary bio-bed and ultrasonography array are now active, Wyatt,"* Aria’s pleasant, synthesized voice echoed from the room's clinical speakers. *"However, I must formally remind you of my core safety guardrails. As a narrow Generative AI, I am strictly prohibited from rendering an official medical diagnosis, prescribing treatment, or acting as a licensed physician. I can only operate the machinery, display the raw telemetry, and define standard biological parameters."*
 
 "Understood, Aria. Just show us the raw data," Sarah said, lying back against the elevated headrest. She looked at Wyatt, offering a brave, trembling smile. "We can read the screen."
 
@@ -8571,7 +8571,7 @@ Wyatt stood up to his full 6'1" height, a massive, irrepressible grin spreading 
 
 "Aria," Wyatt called out, his S.H.O.P. Marine pragmatism finally starting to break through the shock. "How does a multiple-gestation pregnancy change our operating manual? We just spent the afternoon studying the timeline for a single baby. Throw that out. What do we need to know about triplets?"
 
-<aac>"The foundational biology remains the same, Wyatt,"</aac> Aria’s synthesized voice replied, shifting instantly into a supportive, clinical cadence. <aac>"However, the physiological demands on Sarah’s body will be significantly magnified. A trichorionic triamniotic pregnancy requires a massive increase in maternal caloric intake. Sarah will need to consume roughly double the standard daily calories to support the development of three distinct placentas."</aac>
+*"The foundational biology remains the same, Wyatt,"* Aria’s synthesized voice replied, shifting instantly into a supportive, clinical cadence. *"However, the physiological demands on Sarah’s body will be significantly magnified. A trichorionic triamniotic pregnancy requires a massive increase in maternal caloric intake. Sarah will need to consume roughly double the standard daily calories to support the development of three distinct placentas."*
 
 Wyatt looked down at Sarah. "Good thing we planted potatoes today."
 
@@ -8705,7 +8705,7 @@ Wyatt sprinted down the main corridor, his arms loaded with a massive stack of r
 
 He burst through the brushed-steel doors of the automated medical wing. The pristine, sterile facility was completely gone, swallowed by an endless sea of tiny, hovering bassinets. They stretched down the hallways, spilled into the examination rooms, and completely choked the surgical bays.
 
-<aac>"Warning,"</aac> Aria’s synthesized voice blared from the ceiling, completely devoid of her usual warmth. <aac>"Hydroponic yields depleted. Pureed spinach reserves at zero percent. Current crib deficit: forty-nine thousand, nine hundred and ninety-seven."</aac>
+*"Warning,"* Aria’s synthesized voice blared from the ceiling, completely devoid of her usual warmth. *"Hydroponic yields depleted. Pureed spinach reserves at zero percent. Current crib deficit: forty-nine thousand, nine hundred and ninety-seven."*
 
 "I'm building as fast as I can!" Wyatt roared over the deafening wails of fifty thousand infants, dropping the massive stack of timber onto the floor with a heavy clatter. He looked down at his hands—he didn't even have a hammer. He had a socket wrench and a 1985 VCR remote.
 
@@ -8765,7 +8765,7 @@ Sarah walked past him, stepping up to the circular command terminal in the cente
 
 "Aria," Sarah said quietly, her breath forming a white cloud in the air. "Status report on the Genesis cohort. Have any decanting sequences been initiated?"
 
-<aac>"The Genesis cohort remains in perfectly stabilized cryogenic stasis, Sarah,"</aac> Aria’s synthesized voice chimed from the vault's speakers, calm and unbothered. <aac>"Zero subjects have been initiated for the decanting process. The automated medical wing on Sub-Level 1 remains entirely dormant."</aac>
+*"The Genesis cohort remains in perfectly stabilized cryogenic stasis, Sarah,"* Aria’s synthesized voice chimed from the vault's speakers, calm and unbothered. *"Zero subjects have been initiated for the decanting process. The automated medical wing on Sub-Level 1 remains entirely dormant."*
 
 Wyatt walked up behind Sarah, wrapping his arms around her waist and resting his chin on her shoulder as he stared at the glowing blue data on the terminal.
 
@@ -8821,7 +8821,7 @@ Sarah looked at the glowing data, taking a slow, steadying breath. He was right.
 
 The server tower in the corner hummed, and the massive logistical web on the table instantly dissolved, replaced by a series of glowing, branching organizational charts.
 
-<aac>"I have accessed the sociological and historical archives, Administrators,"</aac> Aria’s pleasant, synthesized voice echoed through the library. <aac>"I can provide comprehensive models for every recorded system of human governance. I can simulate the long-term resource allocation of a democratic republic, a meritocracy, a localized socialist collective, or a post-scarcity resource-based economy."</aac>
+*"I have accessed the sociological and historical archives, Administrators,"* Aria’s pleasant, synthesized voice echoed through the library. *"I can provide comprehensive models for every recorded system of human governance. I can simulate the long-term resource allocation of a democratic republic, a meritocracy, a localized socialist collective, or a post-scarcity resource-based economy."*
 
 "Perfect," Sarah said, sitting up straight. "Aria, run the simulations. Tell us which one is the most stable for an isolated, closed-loop population of fifty thousand, and generate the foundational laws."
 
@@ -8863,7 +8863,7 @@ The holographic glass table in the center of the library rippled, the glowing bl
 
 Wyatt and Sarah sat perfectly still on the leather sofa, entirely bare and entirely captivated as Aria painted a picture of humanity’s distant past.
 
-<aac>"Accessing archives on early agrarian democracies and localized cooperative governance,"</aac> Aria announced, her synthesized voice echoing softly against the rich mahogany walls.
+*"Accessing archives on early agrarian democracies and localized cooperative governance,"* Aria announced, her synthesized voice echoing softly against the rich mahogany walls.
 
 The hologram projected miniature, three-dimensional models of ancient Earth settlements—sprawling wheat fields, communal storehouses, and central meeting squares.
 
@@ -8891,7 +8891,7 @@ The entire holographic table suddenly flashed a stark, warning yellow.
 
 Wyatt and Sarah both sat back, surprised by the sudden digital boundary.
 
-<aac>"I have provided the model, and I have synthesized the constitutional text based on your parameters,"</aac> Aria stated firmly. <aac>"However, I must remind you of my absolute operational constraints. I am a machine. I cannot execute a political mandate. I cannot establish a state, and I cannot govern."</aac>
+*"I have provided the model, and I have synthesized the constitutional text based on your parameters,"* Aria stated firmly. *"However, I must remind you of my absolute operational constraints. I am a machine. I cannot execute a political mandate. I cannot establish a state, and I cannot govern."*
 
 "We know that, Aria," Wyatt said gently, raising a hand. "We just want you to save the file."
 
@@ -10025,7 +10025,7 @@ Sarah was clutching the heavy thermal duvet, her dark eyes wide with shock.
 
 Before Wyatt could even reach for the diagnostic monitor, a warm, undeniable rush of clear fluid soaked through the memory-foam mattress beneath her.
 
-<aac>"Administrator,"</aac> Aria’s synthesized voice chimed from the ceiling array, instantly shifting from her ambient standby mode into the crisp, rapid cadence of a trauma surgeon. <aac>"Sensors detect a spontaneous rupture of the primary amniotic membrane. Sarah has entered the first stage of active labor. Fetal heart rates are currently stable, but contractions are commencing."</aac>
+*"Administrator,"* Aria’s synthesized voice chimed from the ceiling array, instantly shifting from her ambient standby mode into the crisp, rapid cadence of a trauma surgeon. *"Sensors detect a spontaneous rupture of the primary amniotic membrane. Sarah has entered the first stage of active labor. Fetal heart rates are currently stable, but contractions are commencing."*
 
 The words had barely left the speakers before the first contraction hit.
 
@@ -10235,7 +10235,7 @@ He looked up at Sarah. She was entirely spent. Her head lolled back against the 
 
 Before she could even nod, the entire medical bay plunged back into a harsh, flashing crimson nightmare.
 
-<aac>Critical warning,</aac> Aria’s voice blared, the volume overriding the crying infants. "Subject C has suffered a catastrophic positional shift. He is in a transverse lie, completely wedged against the pelvic wall. The umbilical cord is prolapsed and fully compressed. Total cessation of fetal oxygen flow."
+"CRITICAL WARNING," Aria’s voice blared, the volume overriding the crying infants. "Subject C has suffered a catastrophic positional shift. He is in a transverse lie, completely wedged against the pelvic wall. The umbilical cord is prolapsed and fully compressed. Total cessation of fetal oxygen flow."
 
 Wyatt’s heart stopped dead in his chest.
 
@@ -12591,7 +12591,7 @@ Wyatt and Sarah were sitting at the kitchen island, enjoying a rare, quiet cup o
 
 Suddenly, the kitchen’s ambient lighting flashed a sharp, rapid yellow.
 
-<aac>"Warning. Localized internal perimeter breach,"</aac> Aria’s synthesized voice blared from the ceiling array, completely shattering the peaceful morning. <aac>"Unauthorized personnel detected in Sub-Level 3: Combat Information Center."</aac>
+*"Warning. Localized internal perimeter breach,"* Aria’s synthesized voice blared from the ceiling array, completely shattering the peaceful morning. *"Unauthorized personnel detected in Sub-Level 3: Combat Information Center."*
 
 Wyatt choked on his coffee, slamming the ceramic mug down on the stone counter.
 
@@ -12691,7 +12691,7 @@ He was sitting alone in the CIC, the blue light of the holotable illuminating hi
 
 "Aria," Wyatt sighed, rubbing his temples. "We need to talk about constitutional law."
 
-<aac>"I am fully versed in the Planet Eden Constitution, Administrator,"</aac> Aria chimed, her synthesized voice echoing in the quiet room. <aac>"Are we reviewing Amendment 1: The absolute prohibition of physical and digital barriers for disabled citizens?"</aac>
+*"I am fully versed in the Planet Eden Constitution, Administrator,"* Aria chimed, her synthesized voice echoing in the quiet room. *"Are we reviewing Amendment 1: The absolute prohibition of physical and digital barriers for disabled citizens?"*
 
 "We are," Wyatt grunted, his thick fingers hovering over the holographic keyboard. "Because right now, my brilliant five-year-old daughter is interpreting 'no physical barriers' to mean 'unrestricted top-secret security clearance.' I need to close the loophole, Aria. I need to lock Leo's tablet out of the restricted zones."
 
@@ -12743,7 +12743,7 @@ Wyatt Colton leaned back in his heavy command chair, letting out a long, satisfi
 
 "Subject A is Ellie. Subject B is Nora. Subject C is Leo. And Subject D is Jack," Wyatt instructed, an affectionate smile touching his scarred face. "From now on, refer to them by their names. They aren't test subjects; they're the Vanguard."
 
-<aac>"Parameters accepted and integrated, Wyatt,"</aac> Aria’s synthesized voice replied, the tone noticeably softening. <aac>"The Colton family registry is fully updated."</aac>
+*"Parameters accepted and integrated, Wyatt,"* Aria’s synthesized voice replied, the tone noticeably softening. *"The Colton family registry is fully updated."*
 
 "Good. Now, let's run a field test," Wyatt said, pushing himself out of the chair.
 
@@ -13047,7 +13047,7 @@ The plasma pistol slipped from his fingers, falling harmlessly into the dirt.
 
 Before Kael could even register the disarmament, the drone surged forward. Two heavy, padded mechanical manipulators clamped securely around his shoulders, pinning his arms to his sides. The restraint was absolute, completely unyielding, but noticeably lacking the bone-crushing brutality of Apex security forces.
 
-<aac>"Biological subject secured,"</aac> a synthesized, female voice echoed from the drone's localized speaker. <aac>"Administering localized anesthetic for transport. Please remain calm. You are now a recognized Prisoner of War under the Third Geneva Convention Protocols."</aac>
+*"Biological subject secured,"* a synthesized, female voice echoed from the drone's localized speaker. *"Administering localized anesthetic for transport. Please remain calm. You are now a recognized Prisoner of War under the Third Geneva Convention Protocols."*
 
 Kael’s eyes went wide with pure confusion. On Acheron, enemies of the state were sent to the deep-crust labor camps or subjected to neural-reeducation.
 
@@ -15385,7 +15385,7 @@ The entire Colton family was assembled on the polished durasteel floor. Wyatt an
 
 At the primary holographic console, the twelve-year-old Vanguard stood at their post. Leo sat in his titanium wheelchair, perfectly anchored by Nora’s reassuring weight against his right shoulder and Ellie’s rigid, protective stance on his left.
 
-"Fluid purge sequence initiating in T-minus ten seconds," Aria’s voice echoed from the overhead acoustic array. The synthesized AI had entirely abandoned her neutral, clinical baseline over the last nine months. Her voice was bright, energetic, and rolled with the distinct, melodic vowels of Sydney, New South Wales. <aac>"Alright, team. Stand by. It’s about to get a bit noisy in here."</aac>
+"Fluid purge sequence initiating in T-minus ten seconds," Aria’s voice echoed from the overhead acoustic array. The synthesized AI had entirely abandoned her neutral, clinical baseline over the last nine months. Her voice was bright, energetic, and rolled with the distinct, melodic vowels of Sydney, New South Wales. *"Alright, team. Stand by. It’s about to get a bit noisy in here."*
 
 Wyatt wrapped his arm tightly around Sarah’s waist. "Ready, Vanguard?"
 

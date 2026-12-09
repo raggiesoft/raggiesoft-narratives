@@ -859,7 +859,7 @@ Coming through the threshold was Brittany. She was leaning heavily into the rubb
 
 They looked exhausted. They looked battered by the emotional toll of the last forty-eight hours. But the second Megan’s eyes scanned the lobby and locked onto Nate, the exhaustion vanished.
 
-<aac>Nate!</aac> Megan's voice cracked, echoing across the polished terminal floor.
+"NATE!" Megan's voice cracked, echoing across the polished terminal floor.
 
 Nate didn't even realize he had pushed himself forward until his wheelchair was rolling rapidly across the lobby. Brittany shoved Megan’s chair forward with a sudden burst of adrenaline, meeting him halfway.
 
@@ -1421,7 +1421,7 @@ The transition out of the Kempsville building was a breath of fresh air, both li
 
 Looming ahead was the Pungo building. This was their real destination.
 
-<aac>Hst 111,</aac> Sarah said, pushing Nate through the entrance and down the bustling hallway. "History of Ancient Rome. Ninety minutes of actual, narrative substance."
+"HST 111," Sarah said, pushing Nate through the entrance and down the bustling hallway. "History of Ancient Rome. Ninety minutes of actual, narrative substance."
 
 "Emperors, assassinations, and aqueducts," Nate agreed, a genuine spark of excitement in his voice. "I can actually map that out in my head. No fractions required."
 

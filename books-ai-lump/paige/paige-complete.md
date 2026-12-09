@@ -348,7 +348,7 @@ The afternoon, which had loomed ahead of them like an endurance test, suddenly f
 
 Mr. Panoff’s voice cracked like a whip across the room.
 
-<aac>Hut!</aac>
+"HUT!"
 
 The response was a single, deafening syllable shouted by fifty voices in perfect unison. It was followed immediately by the sharp *crack* of heels snapping together (or a heavy thud, in the case of the tired freshmen). Freddie braced himself for the noise, but because it was synchronized—because he knew exactly when it was coming—it didn't hurt. It was just another pattern.
 
@@ -1486,7 +1486,7 @@ The mall was a monolith of beige concrete and glass, a temple of commerce rising
 
 "Copy," Freddie said, unbuckling his seatbelt.
 
-Jenna burst out of the car like a majestic, energetic firework. <aac>Mall!</aac>
+Jenna burst out of the car like a majestic, energetic firework. "MALL!"
 
 Sarah stepped out carefully, closing the door and checking the handle to make sure it locked behind them. "Door secured," she confirmed.
 
@@ -1662,7 +1662,7 @@ Freddie looked out at the chaotic room—the teenagers flirting near the pizza p
 
 The arcade at Emerald Creek Mall was named The Starcade. It was located just past the food court restrooms, a dark cave illuminated by the flashing CRTs of attract screens and the neon glow of Lane-Master lanes.
 
-To Freddie, the Starcade was a paradox. It was louder than the food court—a cacophony of 8-bit explosions, synthesized voices shouting <aac>Reload!</aac>, and the clatter of tokens hitting metal trays. Yet, unlike the chaotic noise of the crowds, this noise was <aac>designed</aac>. It was computerized. It followed rules.
+To Freddie, the Starcade was a paradox. It was louder than the food court—a cacophony of 8-bit explosions, synthesized voices shouting "RELOAD!", and the clatter of tokens hitting metal trays. Yet, unlike the chaotic noise of the crowds, this noise was *designed*. It was computerized. It followed rules.
 
 Paige stopped at the change machine. She fed the remaining bills into the slot.
 
@@ -2000,7 +2000,7 @@ She took a breath, her voice cracking. "You don't get to sleep on the couch for 
 
 Robert opened his mouth, but no words came out. He looked at Freddie—really looked at him—and saw the sixteen-year-old boy cowering behind his sister, vibrating with anxiety. He saw the truth of it, the years of missed data points, the entire reality of his children's lives that he had missed while he was at work or staring at the television.
 
-<aac>I...</aac> Robert stammered. "I just thought..."
+"I..." Robert stammered. "I just thought..."
 
 "Go back to sleep, Dad," Paige cut him off.
 
@@ -3120,7 +3120,7 @@ A massive, distorted industrial guitar riff ripped through the stadium speakers,
 
 Pyrotechnics blasted from the top of the scoreboard—jets of flame shooting into the night sky, turning the smoke maroon.
 
-*<aac>Ignition!</aac>* the crowd screamed along with the track.
+*"IGNITION!"* the crowd screamed along with the track.
 
 Down in the tunnel, the smoke poured out. And then, they emerged.
 
@@ -3130,7 +3130,7 @@ They didn't dance out. They sprinted. A wave of maroon jerseys poured onto the f
 
 The noise in the stadium went from deafening to impossible. It wasn't a cheer anymore. It was a roar—a primal, unified sound of intimidation that drowned out thought, drowned out fear, and drowned out the rejection letter waiting in Freddie’s future.
 
-<aac>This is the forger's call!</aac> the speakers blasted. <aac>Ignition!</aac>
+*"THIS IS THE FORGER'S CALL!"* the speakers blasted. *"IGNITION!"*
 
 Freddie was screaming. He didn't even realize it. He was on his feet, his orange hoodie vibrating with the noise, his earplugs barely holding back the tide. He was stomping. He was clapping. He was part of the machine.
 
@@ -3333,7 +3333,7 @@ BLAST.
 
 Three hundred brass instruments hit a single chord. It was massive. It was a wall of sound that washed over the stadium, rich and harmonious and perfectly tuned.
 
-The show wasn't a pop medley. It was titled *<aac>Orbit.</aac>*
+The show wasn't a pop medley. It was titled *"ORBIT."*
 
 They played Holst’s *Jupiter*, but accelerated, turned into a driving, powerful march.
 
@@ -3492,7 +3492,7 @@ Three CPI linebackers met him at the 2-yard line.
 
 It was the sound of a wall stopping a car. The quarterback went backward. The ball didn't cross the plane.
 
-<aac>Turnover on downs!</aac> the PA announcer boomed.
+"TURNOVER ON DOWNS!" the PA announcer boomed.
 
 The stadium shook so hard Freddie thought the bleachers might actually shearing off their bolts.
 
@@ -4613,7 +4613,7 @@ Freddie stared at the chocolate milk. *Data.* *Normalize.* *Access to Transit.* 
 
 He felt a grinding sensation in his throat. The vocal cords were rusty, unused for twenty-four hours. He pushed air through them. It hurt, but he needed to confirm the variable.
 
-<aac>L...</aac> Freddie croaked. The sound was a cracked whisper. He swallowed and tried again. "Log... ic."
+"L..." Freddie croaked. The sound was a cracked whisper. He swallowed and tried again. "Log... ic."
 
 Paige smiled, reaching out to squeeze his forearm. "There he is."
 
@@ -4785,7 +4785,7 @@ Jessica and Paige sat on the sofa behind him, kicking off their shoes. "How is t
 
 "The diagrams are... two-dimensional," Freddie noted, tracing a line drawing of the female reproductive system with his finger. He frowned. The diagram was a cross-section. It was color-coded (pink for muscle, blue for veins, yellow for nerves), but it looked like a map of a subway system, not a biological entity.
 
-He looked up at the TV, which was off. He looked at the VCR. When he learned to wire the entertainment center, he didn't just look at the diagram in the manual. He looked at the ports on the back of the device. He traced the cables. He verified the input/output physically. <aac>Theory is useless without verification.</aac>
+He looked up at the TV, which was off. He looked at the VCR. When he learned to wire the entertainment center, he didn't just look at the diagram in the manual. He looked at the ports on the back of the device. He traced the cables. He verified the input/output physically. *Theory is useless without verification.*
 
 He turned around to face his sisters. He held the book up, pointing to the diagram. "This schematic," Freddie stated, tapping the page. "It represents the internal and external architecture. But it is an abstraction. It is a drawing."
 
@@ -7959,7 +7959,7 @@ Freddie set up his workstation with the precision of a field medic. He opened hi
 
 Instead, he reached into his bag and pulled out his Digi-Track—a heavy, stationary mouse with a large red ball on top. He didn't have to move his arm to use it; he just had to roll the ball with his palm or fingers. It was stable. It was precise.
 
-He plugged the USB cable into the side port. <aac>Ding-dong.</aac> The computer recognized the device.
+He plugged the USB cable into the side port. *Ding-dong.* The computer recognized the device.
 
 "Input device active," Freddie confirmed, rolling the red ball. The cursor moved smoothly to the browser icon.
 
@@ -8011,7 +8011,7 @@ Freddie let out a long exhale. He leaned back in his chair, taking his hand off 
 
 Jessica clicked submit on her own screen a second later. Paige followed.
 
-"We are clear," Jessica smiled, closing her MagnaByte with a satisfying <aac>snap</aac>. "No homework for five days. The weekend is ours."
+"We are clear," Jessica smiled, closing her MagnaByte with a satisfying *snap*. "No homework for five days. The weekend is ours."
 
 "Zero anxiety," Freddie noted. "The queue is empty."
 
@@ -9558,7 +9558,7 @@ Freddie frowned. He adjusted his glasses.
 
 "You have the data cells," Freddie explained, pointing to the screen. "But you have no container. Data cannot float in the void. It requires a row \<tr\>. And the row requires a table \<table\>."
 
-He typed quickly, showing her what it <aac>should</aac> look like.
+He typed quickly, showing her what it *should* look like.
 
 \<table border="1" cellpadding="5"\>
 
@@ -10379,9 +10379,9 @@ User: SYSADMIN Password: \_\_\_\_\_\_\_\_
 
 "Password," Jessica snapped.
 
-<aac>Ncc-1701-d,</aac> Paige recited, her voice cracking. "Enterprise D. It’s always the Enterprise."
+"NCC-1701-D," Paige recited, her voice cracking. "Enterprise D. It’s always the Enterprise."
 
-Jessica typed it in. <aac>Enter.</aac>
+Jessica typed it in. *Enter.*
 
 The desktop loaded. Starfield background.
 
@@ -11183,7 +11183,7 @@ Freddie didn't look up. He kept his head lowered, the hood of his orange sweatsh
 
 *I am a prisoner,* he thought, the logic cold and absolute. *I cannot walk.*
 
-<aac>Freddie!</aac>
+"FREDDIE!"
 
 The scream didn't come from inside his head. It cut through the diesel hum of the terminal from ten feet away.
 
@@ -11798,7 +11798,7 @@ Freddie let out a long, shuddering breath. He smelled of verbena soap and clean 
 
 "Input," Freddie murmured, staring up at the dark ceiling. "Need... audio input. Verify world status."
 
-<aac>Tv?</aac> Paige asked, her hand resting on his chest.
+"TV?" Paige asked, her hand resting on his chest.
 
 "No," Freddie said. "Too bright. Just... signals. Radio."
 
@@ -12911,7 +12911,7 @@ Freddie didn't see a vehicle. He saw a cage. He saw the miles of vibration. He s
 
 Then, the air in his lungs compressed. A low, guttural rumble started deep in his chest, vibrating against Paige’s side. It rose in pitch and intensity until it tore out of his throat—a scream of absolute, primal terror.
 
-<aac>No! No! No!</aac>
+"NO! NO! NO!"
 
 He violently recoiled, trying to twist away from the window, his body spasming so hard he nearly pulled his sisters down.
 
@@ -12937,7 +12937,7 @@ Paige didn't hesitate. She climbed onto the bed.
 
 "On your back, Freddie!" Paige ordered, grabbing his shoulders and forcing him flat.
 
-He fought her. <aac>Let go! Trap! Trap!</aac>
+He fought her. "LET GO! TRAP! TRAP!"
 
 "It's me!" Paige screamed over his noise. "It's Paige!"
 
@@ -12955,7 +12955,7 @@ Jessica climbed onto the bed beside them. She didn't pin him; there wasn't room.
 
 Freddie bucked beneath Paige. He was strong—hysterical strength fueled by adrenaline. He arched his back, sobbing, a high, keen sound of misery.
 
-<aac>Get it off! Get it off!</aac>
+"GET IT OFF! GET IT OFF!"
 
 "I'm not getting off," Paige whispered fiercely into his ear. She pressed down harder, using gravity to compress his ribcage. "I am the ground wire, Freddie. Send the voltage to me."
 
@@ -13189,7 +13189,7 @@ But his throat just clicked. The words were stuck behind the firewall of the mel
 
 Paige felt the tension in his arm. She looked at him. She saw him staring at the blank TV screen with a longing that broke her heart.
 
-<aac>Tv?</aac> Paige guessed softly.
+"TV?" Paige guessed softly.
 
 Freddie nodded.
 
@@ -15062,7 +15062,7 @@ She put the pile of "safe food" on the counter. The total was nearly thirty-five
 
 They were rolling past a duty-free shop when the vibration hit.
 
-Through his foam earplugs, Freddie felt a rhythmic thumping. It wasn't the chaotic noise of the terminal; it was a beat. A specific, high-energy, synthesized bassline. <aac>Thump-thump-thump-thump.</aac>
+Through his foam earplugs, Freddie felt a rhythmic thumping. It wasn't the chaotic noise of the terminal; it was a beat. A specific, high-energy, synthesized bassline. *Thump-thump-thump-thump.*
 
 He recognized the frequency.
 
@@ -15134,7 +15134,7 @@ Jessica pushed the chair forward. Freddie sat a little taller, the bassline stil
 
 #### The Hub Dilemma
 
-The waiting area for Flight 492 was a sea of humanity. The "open seating" policy meant that while the siblings had pre-board status, everyone else was jockeying for position in the dreaded <aac>A,</aac> <aac>B,</aac> and "C" boarding groups.
+The waiting area for Flight 492 was a sea of humanity. The "open seating" policy meant that while the siblings had pre-board status, everyone else was jockeying for position in the dreaded "A," "B," and "C" boarding groups.
 
 Freddie was parked near the podium, his wheelchair brakes locked. He was clutching the plastic bag from *Emerald City News*, his knuckles white around the neck of a plastic cola bottle.
 
@@ -15577,7 +15577,7 @@ The connector tunnel between Concourse B and Concourse C was unlike anything els
 
 As they rolled out of the elevator, the lights flared—electric blue, turning to violet, turning to hot pink.
 
-And there was music. It wasn't a song; it was a synthesized, ambient hum that seemed to vibrate the very air. <aac>Woom-woom-woom-woom.</aac>
+And there was music. It wasn't a song; it was a synthesized, ambient hum that seemed to vibrate the very air. *Woom-woom-woom-woom.*
 
 "Sensory warning," Jessica said, her voice echoing off the glass walls. "It's intense."
 
@@ -19442,7 +19442,7 @@ Jenna’s eyes went wide. "Zero oversight?"
 
 Jenna didn't wait. She bolted down the stairs, her footsteps thundering on the wood.
 
-<aac>Dibs on the big wall!</aac> Jenna’s voice echoed up from the cavern. "I’m putting the easel there! And the servers! Sarah, look at the space! It’s huge!"
+"DIBS ON THE BIG WALL!" Jenna’s voice echoed up from the cavern. "I’m putting the easel there! And the servers! Sarah, look at the space! It’s huge!"
 
 Sarah walked to the top of the stairs. She looked down. She saw the concrete floor—perfectly sweepable. She saw the high, small windows that offered light but prevented anyone from looking in.
 
@@ -20108,7 +20108,7 @@ The diagram showed the lift in the "Up" position. The car was in the living room
 
 "No shaft required," Jessica read. "No pit. It bolts to the floor and the ceiling joists. It travels through the aperture."
 
-"Through-Floor Lift," Freddie tested the name. <aac>Tfl.</aac>
+"Through-Floor Lift," Freddie tested the name. "TFL."
 
 He looked at the image of the tracks—two skeletal steel rails that looked like the launch towers for a rocket. It was industrial. It was raw. It didn't try to hide what it was.
 
@@ -20134,7 +20134,7 @@ As Jenna ran out of the room, Freddie sat back in The Rover. He looked at the di
 
 It looked like something that belonged on the *Sanctuary*.
 
-<aac>Tfl,</aac> Freddie repeated, testing the acronym. "It sounds... operational."
+"TFL," Freddie repeated, testing the acronym. "It sounds... operational."
 
 "It sounds like freedom," Paige whispered, resting her head on his shoulder.
 
@@ -21798,7 +21798,7 @@ She didn't know the specific statutes of the Virginia Code, but she knew the fee
 
 "Come on," Travis insisted, his grip tightening on her handle. "Don't be a stuck-up—"
 
-<aac>She said no!</aac>
+"SHE SAID NO!"
 
 The voice boomed across the lounge.
 
