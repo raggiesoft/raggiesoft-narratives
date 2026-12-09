@@ -60,7 +60,7 @@ Mr. Caldwell looked up, surprised. "Latin? It's a dead language. Nobody speaks i
 
 Julian’s eyes brightened. He pulled his AAC device onto his lap, his fingers flying across the keys. A language that didn't require talking? A language built entirely on rigid, mathematical grammatical rules? It wasn't a social exercise; it was a puzzle.
 
-<aac>LATIN. IT IS A PUZZLE. I WANT THE PUZZLE.</aac> the robotic voice announced.
+<aac>Latin. It is a puzzle. I want the puzzle.</aac> the robotic voice announced.
 
 Richard smiled proudly, looking at his daughters and the boy they protected. "It satisfies the language requirement for the diploma, doesn't it?"
 
@@ -1606,7 +1606,7 @@ She pulled out Julian's AAC device—a bulky, durable keyboard tablet with a dig
 
 Julian’s hands were shaking, but his fingers immediately found the familiar plastic keys. The relief of having his voice returned to him after a day of being entirely silenced was palpable. He didn't type in English. He stayed entirely within his safe harbor to tell them what happened.
 
-<aac><lang="cy" trans="I was so scared. It was cold. He would not stop the car.">OEDDWN I MOR OFNUS. OEDD HI'N OER. DOEDD E DDIM AM STOPIO'R CAR.</lang></aac>
+<aac><lang="cy" trans="I was so scared. It was cold. He would not stop the car.">Oeddwn i mor ofnus. Oedd hi'n oer. Doedd e ddim am stopio'r car.</lang></aac>
 
 The digitized voice filled the room. The hospital staff looked completely bewildered by the foreign language, but to his family, it was the most beautiful sound in the world.
 
@@ -1614,13 +1614,13 @@ The digitized voice filled the room. The hospital staff looked completely bewild
 
 Julian typed again.
 
-<aac><lang="cy" trans="The gas station. I yelled at the clerk. He saw me.">YR ORSAF NWY. GWAEDDAIS AR Y CLERC. FE WELODD FI.</lang></aac>
+<aac><lang="cy" trans="The gas station. I yelled at the clerk. He saw me.">Yr orsaf nwy. Gwaeddais ar y clerc. Fe welodd fi.</lang></aac>
 
 Gabriel’s eyes widened. He looked at Detective Miller’s notes, piecing it together. "<lang="cy" trans="You pulled the alarm, Julian,">Ti wnaeth dynnu'r larwm, Julian,</lang>" Gabriel said softly, stepping fully into the room. "The clerk called 9-1-1 because of you. You saved yourself."
 
 Julian offered a tiny, exhausted fraction of a smile. Then, his fingers moved back to the keyboard.
 
-<aac><lang="cy" trans="The radio. I heard you. I heard my song.">Y RADIO. CLYWES I CHI. CLYWES I FY NGÂN.</lang></aac>
+<aac><lang="cy" trans="The radio. I heard you. I heard my song.">Y radio. Clywes i chi. Clywes i fy ngân.</lang></aac>
 
 Gabriel reached into the pocket of his denim jacket and pulled out the clear plastic cassette tape. "<lang="cy" trans="We hijacked the broadcast towers, brother.">Fe wnaethon ni herwgipio'r tyrau darlledu, brawd.</lang>" "Mr. Harrison pushed it across the whole state. We told you we were coming."
 
@@ -1632,7 +1632,7 @@ Gabriel looked around the sterile trauma room. "Julian, I... I don't have a play
 
 Julian’s posture instantly stiffened. A sharp, distressed whine built in the back of his throat. His hands balled into fists, hovering over the keyboard. The disruption of his expected routine was violently upsetting.
 
-<aac><lang="cy" trans="Play the song!">CHWARAE Y GÂN!</lang></aac>
+<aac><lang="cy" trans="Play the song!">Chwarae y gân!</lang></aac>
 
 The device barked the robotic command. Brenda, the social worker, didn't understand the Welsh, but she perfectly understood the escalating panic in the boy's rigid posture.
 
@@ -1654,11 +1654,11 @@ As the tape clicked to a stop, fading back into the quiet music box melody, Gabr
 
 Julian’s fingers flew across the keyboard.
 
-<aac><lang="cy" trans="It is loud. I love it.">MAE'N UCHEL. DW I'N EI GARU O.</lang></aac>
+<aac><lang="cy" trans="It is loud. I love it.">Mae'n uchel. Dw i'n ei garu o.</lang></aac>
 
 He paused, tapping his chin thoughtfully, before adding:
 
-<aac><lang="cy" trans="Needs more bass. Fix the mix when we get back.">ANGEN MWY O FAS. TRWSIWCH Y CYMYSGEDD PAN FYDDWN NI'N ÔL.</lang></aac>
+<aac><lang="cy" trans="Needs more bass. Fix the mix when we get back.">Angen mwy o fas. Trwsiwch y cymysgedd pan fyddwn ni'n ôl.</lang></aac>
 
 Gabriel let out a wet, startled laugh. "You got it, boss. We'll polish it up."
 
@@ -1668,7 +1668,7 @@ Julian hit the CLEAR button on the device. He typed a single, definitive word an
 
 He looked up at his mother.
 
-<aac><lang="cy" trans="Take me home now.">EWCH Â FI ADREF NAWR.</lang></aac>
+<aac><lang="cy" trans="Take me home now.">Ewch â fi adref nawr.</lang></aac>
 
 Eira stepped forward, clutching the heavy manila folder to her chest. The Welsh sanctuary had done its job; now it was time for her to handle the English-speaking bureaucracy. She looked at Brenda and the attending physician who had just stepped into the room.
 
@@ -1720,7 +1720,7 @@ Julian’s hands were shaking from exhaustion, but his fingers were moving acros
 
 He hit the speaker button.
 
-<aac>I WANT MOMMY'S BIRTH NAME TOO.</aac>
+<aac>I want Mommy's birth name too.</aac>
 
 The robotic voice filled the room, carrying the absolute, uncompromising will of a fourteen-year-old boy who had just survived a nightmare.
 
@@ -1740,7 +1740,7 @@ Eira smiled, a fierce, protective warmth radiating from her. "No judge in Virgin
 
 Julian’s tense shoulders dropped. The panic evaporated. He looked down at his keyboard, a small, exhausted, but incredibly genuine smile touching his lips. He tapped two keys.
 
-<aac>ROWLANDS. YES.</aac>
+<aac>Rowlands. Yes.</aac>
 
 "Alright, Rowlands family," Gabriel said, the heavy, crushing weight of the last day finally lifting from his chest. He clapped his hands together once, the sound echoing sharply in the trauma room. "Let's get out of this hospital. I'm going to get the car."
 
@@ -1940,7 +1940,7 @@ His fingers hovered over the plastic keyboard. He didn't switch the software to 
 
 Julian typed four words and hit the speaker button.
 
-<aac>ENGLISH IS OKAY NOW.</aac>
+<aac>English is okay now.</aac>
 
 The digitized, robotic voice carried clearly into the freezing driveway.
 
@@ -1948,7 +1948,7 @@ Gabriel let out a sharp, genuine laugh, the last lingering ounce of his fear eva
 
 Julian typed one more phrase, his fingers moving with absolute, definitive certainty.
 
-<aac>I AM HOME.</aac>
+<aac>I am home.</aac>
 
 "Yes, you are," Eira said, unbuckling her seatbelt and turning around to look at her son. Her eyes were bright with unshed tears, but her voice was steady and victorious. "Let's go inside."
 
@@ -2062,7 +2062,7 @@ Gabriel stared at his former teacher, his jaw dropping slightly. The heavy, call
 
 From the living room, a sharp, digitized, synthetic voice suddenly barked through the hallway.
 
-<aac>TOLD YOU IT WAS GOOD.</aac> Gabriel let out a loud, breathless laugh, the sheer, staggering reality of the moment finally crashing over him. He looked at Sarah, who was beaming behind her cello, and Marcus, who was spinning a drumstick in pure shock. Then, Gabriel looked down at Gwendolyn and Maria.
+<aac>Told you it was good.</aac> Gabriel let out a loud, breathless laugh, the sheer, staggering reality of the moment finally crashing over him. He looked at Sarah, who was beaming behind her cello, and Marcus, who was spinning a drumstick in pure shock. Then, Gabriel looked down at Gwendolyn and Maria.
 
 They had fought a monster in the dark, and they had won. And now, the rest of the world was listening.
 
@@ -2162,7 +2162,7 @@ Julian’s shoulders slumped. For a boy whose world had just been violently upen
 
 But then, he slowly typed on his board.
 
-<aac>I UNDERSTAND. IT IS OKAY.</aac>
+<aac>I understand. It is okay.</aac>
 
 Eira covered her face with her hands, the sheer, sweet compliance of her traumatized son finally breaking her composure.
 
@@ -2230,7 +2230,7 @@ Eira looked around the table, her eyes locking onto Richard and Maria, and then 
 
 Julian, who had been quietly eating his soup, paused. He reached over with his left hand and tapped a few keys on his AAC device.
 
-<aac>NO REPORTERS. I JUST WANT TO SLEEP.</aac>
+<aac>No reporters. I just want to sleep.</aac>
 
 "You heard the boss," Gabriel said, a fierce, protective grin breaking through his exhaustion. He reached across the table and lightly tapped his knuckles against Julian's arm. "No reporters. Just the six of us."
 
@@ -2468,7 +2468,7 @@ Julian looked at the towering stack of pancakes, then up at his brother, his mot
 
 He pulled his AAC device onto his lap, his fingers flying across the keys.
 
-<aac>THIS IS BETTER. THANK YOU.</aac>
+<aac>This is better. Thank you.</aac>
 
 The robotic voice echoed through the kitchen, lacking any human inflection, but carrying the absolute, undeniable relief of a boy who finally felt safe enough to just breathe. They didn't need a bustling restaurant to find a Sunday reset. They just needed the perimeter to hold.
 
@@ -2508,7 +2508,7 @@ Maria noticed his gaze. She squeezed his hand, leaning closer.
 
 Julian looked away from the window and offered her a small, exhausted smile. He typed a quick response on his AAC device, keeping the volume turned down so the robotic voice wouldn't startle the front of the van.
 
-<aac>JUST US TODAY.</aac>
+<aac>Just us today.</aac>
 
 "Just us," Maria agreed, resting her head lightly against his shoulder.
 
@@ -2530,7 +2530,7 @@ Eira unbuckled her seatbelt in the middle row. She was dressed in a sharp, conse
 
 Julian took a deep breath. The fear of the imposing brick building receded, blocked entirely by the physical barrier of the van and the absolute certainty of his family. He tapped his keyboard.
 
-<aac>GO DO IT.</aac>
+<aac>Go do it.</aac>
 
 Eira smiled, a profound sense of pride swelling in her chest. She and Gwendolyn stepped out of the sliding side door, the freezing wind instantly catching their coats.
 
@@ -2610,7 +2610,7 @@ He pulled his AAC device onto his lap. His hands were shaking slightly, but his 
 
 Julian hit the speaker button.
 
-<aac>I WANT MOMMY'S BIRTH NAME.</aac>
+<aac>I want Mommy's birth name.</aac>
 
 The digitized, robotic voice echoed off the marble walls and the high wooden ceilings. It lacked a Welsh lilt or an American drawl, but it carried a weight of pure, unadulterated conviction that no human accent could ever match.
 
@@ -2652,7 +2652,7 @@ As they drove, a heavy Peninsula Regional Transport bus passed them in the oppos
 
 Julian’s eyes locked onto the bus. He watched it until it disappeared in the side mirror. He pulled his AAC device onto his lap, his fingers hovering over the keys. The sheer, crushing weight of the last four days was suddenly overshadowed by a desperate, aching need for his old routine. He just wanted his life back.
 
-<aac>I WANT TO RIDE THE BUS.</aac>
+<aac>I want to ride the bus.</aac>
 
 The digitized voice filled the quiet van.
 
@@ -2664,7 +2664,7 @@ Julian’s shoulders slumped. His hands balled into loose fists on his lap. He k
 
 He typed again, the robotic voice carrying his frustration.
 
-<aac>I DO NOT WANT TO GO BACK TO THE HOUSE YET.</aac>
+<aac>I do not want to go back to the house yet.</aac>
 
 Maria shifted closer, wrapping both of her arms securely around his left arm. "We don't have to go home yet," she promised softly, looking up at the rearview mirror. "Right, Gabriel?"
 
@@ -2762,7 +2762,7 @@ Elias stood up, buttoning his suit jacket. He looked at the teenage band, his ga
 
 Gabriel felt a massive, triumphant grin pull at the corners of his mouth. He looked over at Julian, who was typing rapidly on his AAC device.
 
-<aac>TOLD YOU.</aac> the robotic voice chimed perfectly into the quiet room.
+<aac>Told you.</aac> the robotic voice chimed perfectly into the quiet room.
 
 Elias laughed, a sharp, genuine sound. "He's right. It's incredible."
 
@@ -2878,7 +2878,7 @@ Gabriel let out a heavy, frustrated breath. He looked over at the couch.
 
 Julian was typing quietly on his AAC device, completely unbothered by the corporate standoff. He hit the speaker button.
 
-<aac>DO THE ENGLISH ONE FOR HIM.</aac>
+<aac>Do the English one for him.</aac>
 
 Julian looked up at Gabriel, his eyes conveying a silent, unshakeable certainty. Gabriel understood the unspoken second half of that sentence perfectly. Do the English one for Vanguard. We will do the rest for us.
 
@@ -3174,7 +3174,7 @@ He pulled his AAC device onto his lap. The device still had its primary English 
 
 Julian typed quickly, toggling the synthesizer to French and hitting the speaker button.
 
-<aac><lang="fr-CA" trans="THANK YOU. THIS IS PERFECT. I LOVE YOU ALL.">MERCI. C'EST PARFAIT. JE VOUS AIME TOUS.</lang></aac>
+<aac><lang="fr-CA" trans="Thank you. This is perfect. I love you all.">Merci. C'est parfait. Je vous aime tous.</lang></aac>
 
 "<lang="cy" trans="We love you too, love,">Rydyn ni'n dy garu di hefyd, cariad,</lang>" Eira whispered, her eyes shining with unshed tears as she looked at her youngest son.
 
@@ -3228,7 +3228,7 @@ The soft crackling of the fireplace vanished. The low, ambient hum of the basebo
 
 Julian slumped backward into the sofa cushions, an expression of pure, unadulterated relief washing over his face. He kept the headphones securely over his ears, pulling his AAC device onto his lap. He bypassed the English synthesizer again, selecting his mother's language.
 
-<aac><lang="cy" trans="BEAUTIFUL SILENCE. THANK YOU, GABRIEL. THANK YOU, GWEN.">TAWELWCH HYFRYD. MERCI, GABRIEL. MERCI, GWEN.</lang></aac>
+<aac><lang="cy" trans="Beautiful silence. Thank you, Gabriel. Thank you, Gwen.">Tawelwch hyfryd. Merci, Gabriel. Merci, Gwen.</lang></aac>
 
 "<lang="fr-CA" trans="You're welcome, little brother,">De rien, petit frère,</lang>" Gwendolyn smiled, her eyes shining with fierce, protective pride.
 
@@ -3246,7 +3246,7 @@ Maria ran her fingers over the smooth wood, a massive lump forming in her throat
 
 Julian typed quickly on his AAC, leaving the volume high enough so she could hear the French synthesizer clearly through the thick foam of his new headphones.
 
-<aac><lang="fr-CA" trans="FOR OUR NEXT SONG. YOU ARE MY NORTHERN STAR.">POUR NOTRE PROCHAINE CHANSON. TU ES MON ÉTOILE DU NORD.</lang></aac>
+<aac><lang="fr-CA" trans="For our next song. You are my northern star.">Pour notre prochaine chanson. Tu es mon étoile du Nord.</lang></aac>
 
 Maria let out a wet, breathless laugh, tears finally spilling over her eyelashes. She didn't say anything. She just leaned heavily against his shoulder, wrapping her arms securely around his torso, anchoring him tightly against the sofa.
 
@@ -3282,7 +3282,7 @@ But as Julian looked around the room—at Gwendolyn's tactical stance, at Maria 
 
 Julian reached down to his AAC device. He didn't use English to reply, but he gave his consent in the language of his sanctuary.
 
-<aac><lang="cy" trans="PLAY IT. TAKE THE LANGUAGE BACK.">CHWARAE O. CYMERWCH YR IAITH YN ÔL.</lang></aac>
+<aac><lang="cy" trans="Play it. Take the language back.">Chwarae o. Cymerwch yr iaith yn ôl.</lang></aac>
 
 Gabriel let out a heavy, emotional exhale, a fierce smile breaking across his face. He stood up, grabbed his guitar pick, and stepped to the microphone.
 
@@ -3308,11 +3308,11 @@ When the final glockenspiel note faded into the quiet hum of the room, Gabriel l
 
 Julian’s hands were already flying across his AAC keyboard. He had the biggest, brightest smile on his face that his family had seen in years. He hit the speaker button, the French synthesizer echoing through the room.
 
-<aac><lang="fr-CA" trans="IT IS INCREDIBLE. I LOVE IT.">C'EST INCROYABLE. JE L'ADORE.</lang></aac>
+<aac><lang="fr-CA" trans="It is incredible. I love it.">C'est incroyable. Je l'adore.</lang></aac>
 
 Before Gabriel could even fully smile, Julian’s fingers kept typing, seamlessly switching his device's output to Welsh to deliver his highly specific, autistic critique.
 
-<aac><lang="cy" trans="IT IS MESSY. THE BASS IS TOO WEAK AND THE TRANSITION TO ENGLISH NEEDS MORE PRACTICE. KEEP WORKING ON IT.">MAE'N FLERWCH. MAE'R BASS YN RHY WAN A MAE ANGEN MWY O YMARFER AR Y TROSGLWYDDIAD I'R SAESNEG. PARHAWCH I WEITHIO ARNO.</lang></aac>
+<aac><lang="cy" trans="It is messy. The bass is too weak and the transition to English needs more practice. Keep working on it.">Mae'n flerwch. Mae'r bass yn rhy wan a mae angen mwy o ymarfer ar y trosglwyddiad i'r Saesneg. Parhawch i weithio arno.</lang></aac>
 
 The entire room erupted into laughter. The sheer, blunt honesty of the critique was exactly the kind of grounded routine they had all been missing.
 
@@ -3356,7 +3356,7 @@ Julian detonated.
 
 He didn't shrink back. A massive, uncontrollable surge of protective rage and pure panic flooded his system. He slammed both of his hands down onto his desk with a loud, echoing CRACK that made half the classroom jump. He pulled his AAC device forward, his fingers hammering the keys with violent force. He didn't use the English synthesizer.
 
-<aac><lang="cy" trans="NEVER CALL ME THAT NAME!">PEIDIWCH BYTH Â GALW FI YR ENW HWNW!</lang></aac>
+<aac><lang="cy" trans="Never call me that name!">Peidiwch byth â galw fi yr enw hwnw!</lang></aac>
 
 The digitized Welsh roared through the quiet classroom at maximum volume, the metallic, jagged syllables slicing through the air like a siren.
 
@@ -3400,7 +3400,7 @@ The rigid tension locked in Julian's shoulders completely shattered. The classro
 
 Julian dropped his hands from his armrests. He let out a long, ragged exhale, slumping back into his chair. He reached for his AAC device, keeping it firmly locked on the Welsh synthesizer.
 
-<aac><lang="cy" trans="THANK YOU VERY MUCH.">DIOLCH YN FAWR.</lang></aac>
+<aac><lang="cy" trans="Thank you very much.">Diolch yn fawr.</lang></aac>
 
 "<lang="cy" trans="You're welcome,">Croeso,</lang>" Mr. Evans smiled gently. He stood back up, adjusting his tweed jacket, and looked at Clara and Maria. "Take your seats, girls. You did well."
 
@@ -3408,7 +3408,7 @@ As the substitute walked calmly back to the front of the room to resume the less
 
 He tapped a quick, quiet message on his device and showed the screen to Clara and Maria.
 
-<aac>I WISH HE WAS OUR REGULAR TEACHER.</aac>
+<aac>I wish he was our regular teacher.</aac>
 
 Clara and Maria leaned in, identical, relieved smiles spreading across their faces.
 
@@ -3440,7 +3440,7 @@ He looked at Maria and Clara, who flanked him on either side. The identical twin
 
 Julian pulled his AAC device forward, keeping the synthesizer locked to his safe harbor.
 
-<aac><lang="cy" trans="YES. TEACH THEM.">OES. DYSGWCH NHW.</lang></aac>
+<aac><lang="cy" trans="Yes. Teach them.">Oes. Dysgwch nhw.</lang></aac>
 
 The digitized Welsh echoed through the room. A few students in the front row leaned forward, completely fascinated by the metallic, rolling consonants.
 
@@ -3512,7 +3512,7 @@ Of all the substitute teachers in the entire James City County public school dis
 
 Julian pulled his hands off his armrests and quickly typed on his AAC device. He didn't use the English output, and he didn't need to. He was speaking directly to a man who understood his perimeter perfectly.
 
-<aac><lang="cy" trans="I WAS BORN THERE TOO. WE MOVED TO AMERICA WHEN I WAS SIX. YOU ARE THE BEST TEACHER EVER.">CEFAIS FY NGENI YNO HEFYD. SYMUDON NI I AMERICA PAN OEDDWN I'N CHWECH. CHI YW YR ATHRO GORAU ERIOED.</lang></aac>
+<aac><lang="cy" trans="I was born there too. We moved to America when I was six. You are the best teacher ever.">Cefais fy ngeni yno hefyd. Symudon ni i America pan oeddwn i'n chwech. Chi yw yr athro gorau erioed.</lang></aac>
 
 Jordan Evans read the translation from the cadence of the robotic voice.
 
@@ -3688,7 +3688,7 @@ Eira unzipped her leather crossbody bag. She reached inside and pulled out a thi
 
 Julian, watching closely from his wheelchair, frowned. A sudden, sharp spike of anxiety hit his chest. He pulled one side of his headphones back just enough to hear, his fingers quickly finding the keys of his AAC device.
 
-<aac>WHY THE AMERICAN ONES?</aac> the robotic voice asked, the volume kept low but the urgency undeniable. <aac>WE ARE GOING HOME. WE ARE WELSH.</aac>
+<aac>Why the American ones?</aac> the robotic voice asked, the volume kept low but the urgency undeniable. <aac>We are going home. We are Welsh.</aac>
 
 To Julian's incredibly literal, traumatized mind, using the American passports felt like a betrayal. It felt like holding onto the identity of Thomas Cross, instead of claiming the heritage that had literally saved his life.
 
@@ -3778,7 +3778,7 @@ He wasn't trapped in the back of a freezing car. He wasn't hiding in his bedroom
 
 He pulled his AAC device onto his lap, his fingers flying across the keys with a bright, eager energy. He selected the Welsh synthesizer, the language of the home he hadn't seen in nine years.
 
-<aac><lang="cy" trans="ARE WE FLYING NOW?">RYDYN NI'N HEDFAN NAWR?</lang></aac>
+<aac><lang="cy" trans="Are we flying now?">Rydyn ni'n hedfan nawr?</lang></aac>
 
 Gabriel chuckled, a massive, genuine smile breaking across his face as he parked the chair near the boarding door.
 
@@ -3916,7 +3916,7 @@ They had survived the hub.
 
 Julian pulled his AAC device onto his lap. His hands were shaking slightly from the adrenaline of the transit, but he navigated effortlessly to the Welsh synthesizer.
 
-<aac><lang="cy" trans="JFK IS TOO LOUD.">MAE JFK YN DWEUD Y RHYW BETH.</lang></aac>
+<aac><lang="cy" trans="JFK is too loud.">Mae JFK yn dweud y rhyw beth.</lang></aac>
 
 Gabriel let out a booming, exhausted laugh, collapsing into one of the vinyl airport chairs. "<lang="cy" trans="You are exactly right, brother.">Rydych chi'n llygad eich lle, brawd,</lang>" "It's a madhouse."
 
@@ -3940,7 +3940,7 @@ But in the center of their formation, Julian’s manual wheelchair jerked to a s
 
 Julian’s hands began patting his chest, then his lap, his eyes going wide with a sudden, frantic spike of panic. He looked toward Eira’s leather crossbody bag, his breathing turning shallow and rapid. He pulled his AAC device squarely onto his lap, his fingers hitting the keys with urgent, heavy strikes.
 
-<aac>PASSPORT.</aac> the robotic voice barked, the volume cutting through the ambient hum of the terminal. <aac>I DO NOT HAVE MY PASSPORT.</aac>
+<aac>PASSPORT.</aac> the robotic voice barked, the volume cutting through the ambient hum of the terminal. <aac>I do not have my passport.</aac>
 
 He remembered the ticketing desk in Richmond. He remembered his mother sliding the stack of dark-blue booklets across the counter to the agent. To his literal, anxious mind, the gate door was another insurmountable border. If he didn't have his passport in his hand right now, they were going to leave him behind.
 
@@ -4182,7 +4182,7 @@ Gabriel let out a massive, booming whoop that echoed over the baggage carousels,
 
 In the center of the celebration, Julian looked down at his lap. He pulled his AAC device close, deleting the English text and switching the synthesizer back to its permanent, rightful setting.
 
-<aac><lang="cy" trans="IT IS TIME FOR THE TRAIN.">MAE'N AMSER YR CAR TREN.</lang></aac>
+<aac><lang="cy" trans="It is time for the train.">Mae'n amser yr car tren.</lang></aac>
 
 ***
 
@@ -4236,7 +4236,7 @@ He hadn't been on a train since he was six years old, back before Tom Cross had 
 
 Julian pulled his AAC device squarely onto his lap. His hands were completely steady. He navigated past the Welsh and French dictionaries, deliberately selecting the British English synthesizer. He wanted to engage with the world outside the Ewell house on his own terms, using the vocabulary of his homeland.
 
-<aac>BRILLIANT RIDE.</aac> The digitized voice spoke, the crisp, synthesized British accent perfectly matching the environment outside the window. <aac>JUST LIKE I REMEMBER. MUCH BETTER THAN THE LORRY AT THE AIRPORT.</aac>
+<aac>Brilliant ride.</aac> The digitized voice spoke, the crisp, synthesized British accent perfectly matching the environment outside the window. <aac>Just like I remember. Much better than the lorry at the airport.</aac>
 
 Gabriel let out a booming laugh from the adjacent seat, recognizing Julian's playful jab at the rattling shuttle bus they had endured in New York.
 
@@ -4302,7 +4302,7 @@ Eira, Gabriel, and Gwendolyn just smiled, an exhausted, profound peace settling 
 
 Julian pulled his AAC device squarely onto his lap. His hands were perfectly steady. He bypassed the British English dictionary entirely, locking the synthesizer into the language of his safe harbor.
 
-<aac><lang="cy" trans="WE ARE HOME.">RYDYN NI GARTREF.</lang></aac>
+<aac><lang="cy" trans="We are home.">Rydyn ni gartref.</lang></aac>
 
 The carriage doors hissed open. The cold, biting, salt-heavy air of the island rushed into the heated train car. It didn't smell like jet fuel or the exhaust of the American interstate. It smelled like ancient stone and the ocean.
 
@@ -4366,7 +4366,7 @@ Yr Ogof Goch. (The Red Cave.)
 
 Julian pulled his AAC device onto his lap, his fingers flying across the keys. The robotic, British-accented voice echoed cleanly through the pristine acoustic space of the living room.
 
-<aac>NO BUMPS. NO STAIRS. IT IS THE BEST CAVE EVER.</aac>
+<aac>No bumps. No stairs. It is the best cave ever.</aac>
 
 Gabriel let out a massive, booming laugh, clapping Richard on the shoulder. Eira smiled, tears finally spilling over her eyelashes as she looked at her son, sitting relaxed and perfectly safe in the center of the room.
 

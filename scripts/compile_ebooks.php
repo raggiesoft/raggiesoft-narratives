@@ -332,6 +332,16 @@ foreach ($dirs as $novelDir) {
     /* Fallback for `<lang>` tags without a `trans="..."` attribute -> italicize the phrase. */
     $content = preg_replace('/<lang[^>]*>(.*?)<\/lang>/is', '*$1*', $content);
 
+    /* `<shout>` & `<caps>`: screen-reader-friendly capitals (the words are stored in normal
+     * sentence case; the web uses CSS `text-transform: uppercase` to draw them as CAPITALS).
+     * EPUB/PDF/DOCX readers don't share our web CSS, so we use Pandoc's built-in small-caps
+     * span (`[words]{.smallcaps}`), which every Pandoc output format understands natively.
+     * Small caps still look like capitals, while e-reader read-aloud voices hear normal words.
+     *   - `<shout>No! Stop!</shout>` -> `**[No! Stop!]{.smallcaps}**` (bold small caps = yelling)
+     *   - `<caps>Push to open</caps>` -> `[Push to open]{.smallcaps}` (signs, screens, alerts) */
+    $content = preg_replace('/<shout>(.*?)<\/shout>/is', '**[$1]{.smallcaps}**', $content);
+    $content = preg_replace('/<caps>(.*?)<\/caps>/is', '[$1]{.smallcaps}', $content);
+
     /* ------------------------------------------------------------------------
      * SUBSTEP 3C: WRITE TEMPORARY PANDOC STAGING FILES (ILLUSTRATED + TEXT-ONLY)
      * ------------------------------------------------------------------------ */
