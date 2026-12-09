@@ -2328,9 +2328,11 @@ From the top of the wooden ramp, Sarah spoke gently. "Court, sweetheart, nobody 
 
 Courtney rested her left hand lightly against the chrome microphone stand beside the nylon pop filter.
 
-"...I really feel like I should be the one to sing it," she added softly. "If somebody else sings about chasing an illusion and getting blocked at the door, it's just yelling at a stranger. If *I* sing it, then I'm owning every line of it out loud with you."
+"...I really feel like I should be the one to sing it," she added, a sudden flinty heat rising into her voice. "If somebody else sings about chasing an illusion and getting blocked at the door, it's just yelling at a stranger. If *I* sing it, then I'm owning every line of it out loud with you. And—Shiloh, Jess, please don't make it some soft, sad acoustic apology ballad. I hate who I acted like that Friday, and I hate the fake high-school surface that made me act like a coward. I want the music to sound *hard*, *heavy*, and *angry*."
 
-For three quiet seconds nobody in the garage spoke. Behind the drums, Rachel rested her sticks across her snare with unmistakable respect; over by the keyboards, Jessica offered Courtney a warm, crooked grin.
+Shiloh's eyebrows shot up on her wooden stool, a slow, wicked grin spreading across her face as she reached down and twisted the overdrive gain knob on her guitar amplifier three notches past noon. Behind the drums, Rachel traded an electric look with Jessica.
+
+"Hard, heavy, and angry," Rachel repeated, twirling a hickory stick between her fingers. "Oh, Court, you just spoke our native language."
 
 Kneeling beside Matt's oak desk so her messy notebook sheet angled naturally into his line of sight, Courtney showed him the scattered blue-ink clusters—*bright morning screen / heavy cables underground?*, *ink is dry on the chat logs*, *only wanted the illusion*, and *perimeter locked—shoulder to shoulder* circled twice near the bottom margin.
 
@@ -2378,7 +2380,9 @@ Over the next seventy minutes before Linda called across the side yard to warn t
 
 At five-twenty, with everybody's fingers sore and soup waiting upstairs, Matt clicked *RECORD* one last time just so they wouldn't forget the skeleton they had found before morning.
 
-Four measures of dark D-minor analog synth swelled against the blankets. Rachel cracked a steady, unhurried tom fill into 128 beats per minute; Shiloh and Jessica locked into sixteen bars of driving palm-muted pulse; and behind the pop filter, Courtney sang four rough first-draft lines—*You liked the surface when the hall was bright...*—before running out of written words, humming a rising wordless melody contour where a chorus might live someday, and breaking off with a breathless laugh into the mic: *"Okay, that's as far as page one goes!"*
+Four measures of dark D-minor analog synth swelled against the blankets. Rachel cracked a steady, unhurried tom fill into 128 beats per minute; Shiloh dug hard into sixteen bars of heavy, high-gain palm-muted crunch locked onto Jessica's thick bassline; and behind the pop filter, Courtney didn't sing pretty or polite—she bit into four rough first-draft lines—*You liked the surface when the hall was bright...*—with a fierce, raw, furiously gritty rock snarl nobody in the room had ever heard come out of her throat before running out of written words, growling a rising wordless melody contour where a chorus might live someday, and breaking off with a breathless laugh into the mic: *"Okay, that's as far as page one goes!"*
+
+Across the garage, Jessica's jaw literally dropped over her top synthesizer before she grinned from ear to ear. Five-foot-three straight-A Courtney Evans had an honest-to-God angry rock voice with real teeth in it.
 
 Matt tapped the spacebar and clicked *SAVE WAV*, dropping a single fifty-four-second file—*illusion_seed_dec20_scratch01.wav*—into *01_SCRATCH_SEEDS*.
 
@@ -2412,7 +2416,7 @@ Over by the drum throne, Emily sat cross-legged on the Oriental rug with her yel
 
 Standing beside the center condenser microphone with a steaming ceramic mug of warm water and honey cradling her palms, Courtney smiled tiredly over the top of her spiral notebook—now flipped to page five after four dense sheets of scratched-out blue ink, syllable counts, and breathe-mark slashes Emily had penciled into her margins.
 
-For eight days Courtney had worked harder on those two pages than on any blue-book history paper she had ever turned in at *The* University of the Piedmont. On December twenty-second, her first full-length lyric draft had read like a breathless diary confession—fourteen syllables crammed into eight-beat measures that left her gasping for oxygen halfway up the pre-chorus. Over Christmas weekend, Emily had stood shoulder-to-shoulder with her in front of the closed overhead garage door for two hours with zero instruments turned on, pressing one flat palm just below Courtney's lower ribs until Courtney learned how to drop her breath into her diaphragm instead of squeezing high in her throat, and showing her how to step half an inch back off the nylon pop filter whenever a sustained vowel climbed above the staff.
+For eight days Courtney had worked harder on those two pages than on any blue-book history paper she had ever turned in at *The* University of the Piedmont. On December twenty-second, her first full-length lyric draft had read like a breathless diary confession—fourteen syllables crammed into eight-beat measures that left her gasping for oxygen halfway up the pre-chorus. Over Christmas weekend, Emily had stood shoulder-to-shoulder with her in front of the closed overhead garage door for two hours with zero instruments turned on—never trying to smooth out or tame the fierce, angry snarl Courtney naturally brought to the song, instead pressing one flat palm just below Courtney's lower ribs so Courtney could drive all that hard, furious rock venom straight from her diaphragm without shredding her vocal cords, and showing her how to step half an inch back off the nylon pop filter whenever an angry belt climbed into the red.
 
 ![Inside the moving-blanket-lined Kids House garage at the base of the wooden wheelchair ramp, Courtney Evans grips the condenser microphone stand with both hands while practicing her diaphragm-backed chorus across Matt Miller's Vanguard LogicPad mixing desk as Sarah watches warmly from the top of the ramp]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/syntax-error-02a-courtney-vocal-booth-chorus.jpg#fullwidth)
 
@@ -2520,7 +2524,7 @@ Matt rested his right index finger on the crimson pointing stick, armed *illusio
 
 Four bars of dark, thermally locked D-minor analog synth rolled out across the moving blankets like distant Tidewater thunder before Rachel's tom fill cracked open the 128 BPM pocket and Shiloh's palm-muted crimson guitar locked dead onto Jessica's driving four-string bassline.
 
-Thirty-five seconds in, the upper synth melody pulled back—and Courtney leaned smoothly forward on her ribs and bit straight into Verse One with effortless, locked-in authority: *You liked the surface when the screen was bright / The easy demo in the morning light—you walked the halls but you never looked down, at all the heavy cables running underground!*
+Thirty-five seconds in, the upper synth melody pulled back—and Courtney leaned smoothly forward on her ribs and bit straight into Verse One with fierce, unapologetically angry rock venom that matched every ounce of Shiloh's heavy distortion: *You liked the surface when the screen was bright / The easy demo in the morning light—you walked the halls but you never looked down, at all the heavy cables running underground!*
 
 Climbing the pre-chorus without an ounce of throat tension, she threw the chorus wide open as Emily and Rachel locked harmonies behind her—*You only wanted the illusion! The easy version of the code!*—and when Rachel choked both cymbals dead at 1:36, not a sleeve cuff or cable hummed anywhere in the room, leaving Courtney's exposed whisper hanging crystal-clear in the air before Verse Two slammed back in like steel.
 
