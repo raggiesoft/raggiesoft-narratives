@@ -149,7 +149,7 @@ Across Mr. Harrison's classroom, three classmates packing their backpacks shot k
 
 "Locked in the safe until May fifteenth," Courtney laughed brightly, squeezing his fingers once before jogging toward her mother's car. "Message me on Omni-Q as soon as you get settled so we can figure out Sunday's pickup time for *The Paradigm*, okay?"
 
-Matt watched her wave from the sidewalk, a warm, effortless grin lingering on his face all the way up the hydraulic van ramp. Every single vote had been cast, counted, and sealed away in an envelope while their world was spotless.
+Matt watched her wave from the sidewalk, a warm, effortless grin lingering on his face all the way up the hydraulic van ramp. Every single vote had been cast, counted, and locked away inside the main-office safe.
 
 ***
 
@@ -169,7 +169,7 @@ Back in the safety of his bedroom, Matt parked his manual wheelchair at his desk
     </div>
 </div>
 
-Matt stared at the screen, his fingers hovering over the red pointing stick—"the crimson node"—in the center of his keyboard. The "School Matt" illusion was about to fracture. He took a slow breath, knowing he had to type the truth.
+Matt stared at the screen, his fingers hovering over the red pointing stick—"the crimson node"—in the center of his keyboard. He took a slow breath and typed the truth.
 
 <div class="card bg-body-tertiary text-body font-monospace p-3 my-4 border border-secondary shadow-sm">
     <div>
@@ -948,13 +948,13 @@ She closed her eyes, resting her chin on top of Ryan's floppy blonde hair. Her s
 
 ## Chapter 6: The Senior Prom – May 1999
 
-### Part 1: The Request & The Assault
+### Part 1: The Request & The Sealed Envelope
 
 **Date:** 1999-05-14 at 15:30 America/New_York
 
 ![Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before leaving for Senior Prom, eighteen-year-old Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin prom gown as six-foot-four sister Sarah Miller smiles behind his chair and Valerie Evans snaps a 35mm film photo from the archway.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg)
 
-![Inside the chandelier-lit Crystal Affairs Banquet Hall ballroom at 10:30 PM on May 15, 1999—seconds before the interruption and before any crown is reached—smiling Matt Miller propels his manual wheelchair across the polished hardwood into a warm golden spotlight toward Courtney Evans standing frozen under a second spotlight while applauding Northwood High seniors and Sarah Miller watch from the perimeter.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-spotlight-before-halt.jpg)
+![Inside the chandelier-lit Crystal Affairs Banquet Hall ballroom at 10:30 PM on May 15, 1999, smiling Matt Miller propels his manual wheelchair across the polished hardwood into a warm golden spotlight toward Courtney Evans standing under a second spotlight while applauding Northwood High seniors and Sarah Miller watch from the perimeter.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-spotlight-before-halt.jpg)
 
 ![Seconds later under the glaring Crystal Affairs spotlight, stern dark-suited District Risk Manager Richard Sterling steps behind Matt Miller's manual wheelchair and grips both rear push handles to haul the chair to a sudden stop while barking an order over his shoulder—jolting Matt's radiant smile into wide-eyed, bewildered hurt and confusion as Courtney presses both hands over her mouth in horror across the hardwood and six-foot-four Sarah Miller strides sharply forward from the back edge.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-wheelchair-halt-shock.jpg)
 
@@ -1276,7 +1276,7 @@ That third quiet explanation shattered both girls' composure. Behind Danielle's 
 
 "It breaks my heart watching them do this to him, Sarah," Danielle murmured, low enough that only Sarah heard. "He hasn't had a mean thought toward anyone in four years, and that man with the clipboard is stealing their entire Senior Prom." Steadying her breath so Matt would only feel warmth from her, Danielle forced a tender, unwavering smile and got Matt's quick nod to type back beneath his line: *Don't change a single thing, Matt. You and Courtney are putting every other couple in the Class of '99 to shame tonight. Maya and I are keeping Table Four company till ten-thirty—no dancing required!*
 
-Pulling two chairs into a tight half-circle beside Matt's wheel, Maya and Danielle stayed right at his elbow typing gentle homeroom notes onto his WritePad document and signing the back of his embossed paper coaster—while all around the dimmed perimeter of the ballroom, table after table of seniors who had heard why Matt refused to touch the floor kept looking from Table Four to Table Eleven to Richard Sterling by the speakers, a quiet, protective ache already coiled tight beneath the entire room as the final song of the set wound down.
+Pulling two chairs into a tight half-circle beside Matt's wheel, Maya and Danielle stayed right at his elbow typing gentle homeroom notes onto his WritePad document and signing the back of his embossed paper coaster—while all around the dimmed perimeter of the ballroom, table after table of seniors who had heard why Matt refused to touch the floor glanced quietly from Table Four to Table Eleven to Richard Sterling by the speakers as the final song of the set faded out.
 
 ***
 
@@ -1286,7 +1286,7 @@ Near the DJ booth, Principal Bernard Morgan stood watching the crowd. Standing n
 
 At 10:30 PM, the thumping bass abruptly vanished from the floorboards. Up behind the turntables, the DJ tapped his microphone and held up a sealed manila envelope under the booth lamp as the crowd of three hundred seniors fell into an excited hush.
 
-At Northwood High, nobody ran or campaigned for Prom King or Prom Queen, and there were no pre-selected nominees—every canary-yellow slip dropped into the Commons box back on Friday, April thirtieth had simply been two blank write-in lines for any eligible senior boy and any eligible senior girl. Because Mrs. Callahan had locked the tally straight inside the main-office safe that afternoon, not a single student or chaperone at Table Four had any idea whose names were about to come out of that envelope.
+At Northwood High, nobody ran or campaigned for Prom King or Prom Queen, and there were no pre-selected nominees—every canary-yellow slip dropped into the Commons box back on Friday, April thirtieth had simply been two blank write-in lines for any eligible senior boy and any eligible senior girl, locked inside the main-office safe by Mrs. Callahan that afternoon.
 
 Beside Matt's right wheel, Maya tapped the edge of the tablecloth lightly and pointed toward the DJ holding the envelope. Matt perked up in his trayless wheelchair, his hands resting lightly above his bare handrims as he watched the booth.
 
@@ -1298,13 +1298,13 @@ Even through his foam earplugs, Matt didn't need to catch a single syllable from
 
 Matt's eyes went wide in stunned disbelief. He whipped his head sideways toward Sarah to make sure he wasn't imagining it.
 
-Sarah's whole face was lit up in sheer, blindsided pride. Only one name had been read off that card; there was zero No Contact Order issue with her brother rolling twenty-five feet out to the DJ booth to accept a crown, and she didn't have the faintest reason to suspect trouble or expect that she was going to have to leave Table Four to help him. Rather than closing his Vanguard LogicPad or packing it away into the padded bag beneath her chair, Sarah leaned straight over the glowing Quantum WritePad 97 screen on the white tablecloth and typed rapidly in bright seventy-two-point letters right in front of his eyes:
+Sarah's whole face lit up with pride. Leaning straight over the open Vanguard LogicPad on the white tablecloth, she typed rapidly onto the glowing Quantum WritePad 97 screen in bright seventy-two-point letters right in front of his eyes:
 
 *You won Prom King, Matty!! I'll stay right here and watch your laptop. Now, go claim your crown!!*
 
 Matt read the glowing line and let out a loud, unmistakable squeal of pure, unadulterated delight. With no lap tray and no heavy computer weighing down his chair, radiating joy and split by an enormous, unguarded grin, he leaned forward, gripped both aluminum handrims, and propelled himself out onto the polished hardwood for the very first time all night—rolling straight into the warm gold cone of the spotlight toward the DJ booth to claim his crown.
 
-He was already twenty feet out across the waxed oak—his foam earplugs muffling the roaring applause into a warm blur of vibration, his eyes shining and fixed entirely ahead, having no idea what was coming next—when the DJ lifted the card back to the microphone for the second write-in tally.
+He was already twenty feet out across the waxed oak—his foam earplugs muffling the roaring applause into a warm wash of vibration, his eyes shining and fixed on the DJ booth ahead—when the DJ lifted the card back to the microphone for the second write-in line.
 
 "And joining him... your 1999 Prom Queen is... Courtney Evans!"
 
@@ -1312,11 +1312,11 @@ A second golden spotlight swung across the ballroom onto Table Eleven as the sen
 
 Out on the parquet, Matt couldn't hear the tension tightening along the wall behind him through his earplugs; all he saw was Courtney standing under a matching golden spotlight across the floor while three hundred classmates clapped and cheered for both of them. In Matt's mind, every awful, confusing rule of the past month had just vanished—the adults were finally giving him his best friend back—and his grin only grew brighter as he kept rolling joyfully toward the center of the floor.
 
-Back by the perimeter, Sarah's smile vanished in half a heartbeat. Looking from her brother out in the spotlight to Courtney frozen fifty feet away, she instantly realized they were about to have a major problem.
+Back by the perimeter, Sarah's smile vanished in half a heartbeat. Looking from her brother out in the spotlight to Courtney frozen fifty feet away, she instantly realized they had a major problem.
 
 Fifteen feet down the edge of the floor near the DJ booth, Principal Bernard's posture rigidified. He took a heavy breath and stepped toward the parquet. "I have to stop him," Bernard murmured, terrified of the district's liability.
 
-Leaving Matt's Vanguard LogicPad sitting open on Table Four so she could intercept the principal before he set foot under the lights, Sarah moved fast, stepping cleanly between Bernard and the dance floor with a firm hand on his forearm.
+Stepping away from Table Four to intercept the principal before he set foot under the lights, Sarah moved fast, planting herself cleanly between Bernard and the dance floor with a firm hand on his forearm.
 
 "Bernard, look at her," Sarah whispered intensely. "She isn't moving. He has his earplugs in—if you walk out there under those lights and tell him no, he isn't going to hear you coming or understand why. The lights, the crowd, the sudden rejection—he will have a massive meltdown right on that floor. As his LPN and his legal guardian, I am giving you a direct medical order to stand down."
 
