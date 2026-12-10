@@ -1192,13 +1192,15 @@ Sliding the Vanguard LogicPad gently back in front of himself on the tablecloth,
 
 <aac>"You are good friends. Still do not understand why I cannot dance with Courtney. Courtney is my date. Only want to dance with her."</aac>
 
-Beside him, Sarah leaned forward with a soft, appreciative smile toward both girls, resting a steady hand lightly on Matt's shoulder so he knew he hadn't offended anyone.
+Beside him, Sarah leaned forward toward both girls, resting a steady hand lightly on Matt's shoulder so he knew he hadn't offended anyone.
 
-"Thank you both—seriously, that means the world," Sarah explained gently over the music. "In Matty's head, Prom dancing and Courtney aren't two separate things. He still can't make sense of why a district rule says everybody else in this building is allowed on that dance floor with him except his own date—and if Courtney isn't allowed out there, he isn't going out there without her."
+"Thank you both—seriously, that means the world," Sarah explained gently over the music. "In Matty's head, Prom dancing and Courtney aren't two separate things. He's been sitting in this pinching collar for hours following every rule they threw at him, and he genuinely can't make sense of why a district rule says everybody else in this building is allowed on that dance floor with him except his own date—so if Courtney isn't allowed out there, he refuses to roll onto that wood without her."
 
-Not a trace of awkwardness or bruised pride crossed either girl's face. Instead, Elena's expression melted into quiet admiration, and Lauren broke into a genuine, fond grin—waiting for Matt's nod before typing one warm reply below his sentence: *Honestly, Miller? Can't argue with loyalty like that. Forget the dance floor—mind if we pull up two chairs and rest our heels with you guys till this set ends?*
+Hearing it laid out so plainly broke both girls' hearts on the spot.
 
-Matt grinned and gave an immediate thumbs-up as Elena slid two padded banquet chairs right up beside his right wheel, reaching for a cheddar cracker from the table plate so Matt got every bit of his friends' warmth without giving up a single inch of his devotion to the girl across the room.
+Every bit of breezy dance-floor energy went clean out of Elena's shoulders. Her throat worked visibly as her eyes stung hot, glancing once across the fifty-foot expanse of oak at Courtney sitting motionless beside her untouched water glass and then back down at Matt sitting so earnestly, dutifully behind his glowing laptop with foam earplugs in his ears—a friend without a mean bone in his body who still couldn't fathom why grown-ups were treating his loyalty like a rule violation. Beside her, Lauren had to blink hard twice and swallow against the tightness in her chest before reaching for the keyboard, keeping her smile steady strictly for Matt's sake so he wouldn't think he had made her sad as she typed beneath his sentence: *You're the best guy in this room, Miller. Forget the dance floor—mind if we pull up two chairs and keep you company here till this set ends?*
+
+Matt brightened and gave an immediate thumbs-up as Lauren and Elena slid two padded banquet chairs right up beside his right wheel. Yet ten minutes later, when Elena stepped back over to the Student Council punch table for fresh napkins and Marcus Reid saw her quietly blotting the corner of her eye, word of what Sarah had just had to explain at Table Four began rippling in hushed, aching undertones from table to table across the ballroom.
 
 ***
 
@@ -1246,6 +1248,12 @@ Matt looked at his sister in the mirror, drew in a slow, dutiful breath against 
 
 The brass deadbolt of the family restroom clicked open, and a wall of muffled banquet-hall chatter and floorboard bass met them as Sarah steered Matt back into his perimeter spot at Table Four, setting his Vanguard LogicPad right back open on the white tablecloth in front of him and tucking the empty padded carry bag beside her chair leg. Across the fifty-foot gap, Courtney caught Matt's eye for one brief second from Table Eleven, her shoulders visibly relaxing with relief just seeing that he hadn't gone home early, before dropping her gaze dutifully back to her water glass.
 
+Barely five minutes after they settled back in, an upbeat late-nineties pop-rock favorite packed the parquet, and Natalie Ross—a cheerful senior from Matt's second-period AP English class wearing a sage-green satin dress—detoured away from her choir friends at Table Eight to check on him. Waiting politely for Matt's nod of permission toward the Vanguard LogicPad, she typed a warm invitation asking if he wanted to take one quick spin near the edge of the floor with her group so he got at least one upbeat Prom song under the lights.
+
+When Matt shook his head earnestly and typed back—<aac>"Thank you, Natalie. Still do not understand why Courtney cannot come over here. Waiting for my date"</aac>—Sarah gently stepped in once again to explain why Matt wouldn't cross onto the wood without her. Watching Natalie's bright smile falter into a sheen of unshed tears was almost harder on Sarah the second time around.
+
+"God, Sarah, that breaks my heart," Natalie whispered thickly over the chorus, resting two trembling fingers briefly on Sarah's wrist so she wouldn't cry right in front of Matt. "Neither one of them did a single thing to deserve being treated like this." Giving Matt a brave, affectionate smile and typing a quick promise to save him a cupcake from the dessert tray, Natalie walked back to Table Eight—where four more senior girls immediately leaned in together when they saw her glassy eyes, shooting dark, simmering glances toward Richard Sterling standing stiffly beside the DJ booth.
+
 As the clock crept past ten, the DJ dimmed the spinning color wheels down to slow, drifting amber mirror-ball pinspots and cued up one of the sweeping signature slow ballads of the night. All around the room, chairs scraped softly back from white tablecloths as nearly two hundred seniors drifted out onto the hardwood together.
 
 Across the floor, Courtney remained seated completely alone at Table Eleven.
@@ -1260,13 +1268,15 @@ Matt read her kind words on the screen, looked out at the warm amber pinspots dr
 
 <aac>"Thank you, Danielle. Why can everyone else dance with me except Courtney? She stayed sitting for me. I stay here too."</aac>
 
-Sarah smiled softly, resting a warm hand against Matt's upper back as she looked down at Danielle and Maya.
+Sarah let out a quiet breath, resting a warm hand against Matt's upper back as she looked down at Danielle and Maya and had to explain it all over again.
 
-"He really appreciates you asking, Danielle," Sarah said gently over the slow music. "Once Matty's heart is set on his date, there's no separating the dance from the person for him. He still doesn't understand why the school won't let him near Courtney when neither of them is hurting anybody—and knowing she won't take one step onto that floor without him, wild horses couldn't pull him across that wood without her."
+"He really appreciates you asking, Danielle," Sarah said softly over the slow piano chords. "Once Matty's heart is set on his date, there's no separating the dance from the person for him. He truly cannot comprehend why the district won't let him near Courtney when neither of them is hurting anybody—and knowing she won't take one step onto that floor without him, wild horses couldn't pull him across that wood without her."
 
-Danielle's eyes went slightly misty under the chandelier glow, and she broke into a soft, wholeheartedly understanding smile, getting Matt's quick nod to type back beneath his line: *Don't change a single thing, Matt. You and Courtney are putting every other couple in the Class of '99 to shame tonight. Maya and I are keeping Table Four company till ten-thirty—no dancing required!*
+That third quiet explanation shattered both girls' composure. Behind Danielle's shoulder, Maya had to turn her face half an inch toward the punch cups and swipe a hot tear quickly off her cheek with the back of her knuckle before Matt spotted it. Under the chandelier glow, Danielle's eyes filled instantly, her voice turning thick with heartache and quiet indignation.
 
-Pulling two chairs into a tight half-circle beside Matt's wheel, Maya and Danielle took turns typing quick homeroom jokes onto his WritePad document and signing the back of his embossed paper coaster, keeping him smiling quietly right up until the final song of the set wound down.
+"It breaks my heart watching them do this to him, Sarah," Danielle murmured, low enough that only Sarah heard. "He hasn't had a mean thought toward anyone in four years, and that man with the clipboard is stealing their entire Senior Prom." Steadying her breath so Matt would only feel warmth from her, Danielle forced a tender, unwavering smile and got Matt's quick nod to type back beneath his line: *Don't change a single thing, Matt. You and Courtney are putting every other couple in the Class of '99 to shame tonight. Maya and I are keeping Table Four company till ten-thirty—no dancing required!*
+
+Pulling two chairs into a tight half-circle beside Matt's wheel, Maya and Danielle stayed right at his elbow typing gentle homeroom notes onto his WritePad document and signing the back of his embossed paper coaster—while all around the dimmed perimeter of the ballroom, table after table of seniors who had heard why Matt refused to touch the floor kept looking from Table Four to Table Eleven to Richard Sterling by the speakers, a quiet, protective ache already coiled tight beneath the entire room as the final song of the set wound down.
 
 ***
 
@@ -1370,9 +1380,9 @@ Courtney didn't hesitate for even half a breath. Every fear of expulsion or losi
 
 At the sound and sight of her right in front of him—and the promise that he wasn't in trouble—the frantic thrashing began to falter. Matt pitched forward as far as his belt allowed, his fingers locking desperately around Courtney's hands as the piercing screams broke into heavy, hiccuping, body-wracking sobs. Every shoulder in the front row seemed to ache with him as he clung to her in his crooked bow tie, grounding himself in the one safe anchor left in a room that had turned terrifying without warning.
 
-The three hundred seniors watching didn't need an administrative incident report to understand what had just unfolded in front of their eyes. Matt was universally loved by his peers. Every single one of them had just watched a district suit ambush him in the middle of his finest moment and break his heart in public—only for the supposedly "dangerous" restricted student to drop to her knees in her prom dress and pull him back from the edge.
+The three hundred seniors watching didn't need an administrative incident report to understand what had just unfolded in front of their eyes. All evening long, girl after girl—Elena, Lauren, Natalie, Danielle, Maya—had walked away from Table Four with tears in her eyes after hearing Sarah gently explain why Matt wouldn't set one tire onto the dance floor without Courtney, and that quiet heartbreak had spent three hours spreading table by table across the entire senior class. Every single one of them had watched Matt sit patiently in a pinching collar all night obeying a rule he couldn't even comprehend—only for a Central Office suit to ambush him from behind the very first minute his wheels finally touched the hardwood, breaking his heart in public while the supposedly "dangerous" restricted student dropped to her knees in her prom dress to pull him back from the edge.
 
-Across the ballroom, collective heartbreak flipped in an instant into cold, boiling rage toward Richard Sterling.
+Across the ballroom, three hours of accumulated heartbreak detonated in a single instant into cold, boiling rage toward Richard Sterling.
 
 Ten feet behind Sarah's back, Sterling still didn't have the sense to shut his mouth and retreat. Straightening his dark suit cuffs with a sharp tug and clutching his clipboard against his chest like a badge, he turned toward the frozen DJ booth and barked, "Somebody get that girl away from him right now—both of these students are under an active district restriction!"
 
@@ -1392,7 +1402,9 @@ Sharp, furious heckles cut straight through the wall of boos from every directio
 
 "He didn't do anything to you!" someone shouted from Table Six.
 
-"You grabbed a kid's wheelchair from behind, you coward!" another senior roared from the punch line.
+"He sat at that table for three straight hours obeying your rule, and you grabbed him from behind!" Elena Vasquez cried out fiercely through hot tears near the punch table.
+
+"You yanked a kid's wheelchair from behind, you coward!" another senior roared.
 
 "Get him out of here! Get out of our Prom!"
 
@@ -1846,7 +1858,7 @@ There wasn't one tuxedo, one suit jacket, one necktie, one bow tie, one pair of 
 
 ![Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller—wearing a heather-gray cotton t-shirt, dark athletic pants, and sneakers—pauses his manual wheelchair in wide-eyed astonishment with six-foot-four sister Sarah Miller beaming behind him as Courtney Evans and the entire senior honoree section greet him in everyday jeans, cotton t-shirts, and sneakers while Principal Bernard Morgan holds up a firm palm to shut down two fuming Central Office administrators in pinstripe suits.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg#fullwidth)
 
-Two seats down from Courtney, Senior Class President Marcus Reid—wearing a soft maroon cotton t-shirt, jeans, and scuffed running shoes—caught Matt's wide-eyed stare. Marcus didn't make a loud spectacle that would overwhelm him; he simply smiled and tapped two fingers quietly against the front of his own cotton t-shirt: *Same uniform tonight, brother.* All across the front four rows, classmates turned and offered Matt warm, easy smiles and small waves, treating eighty-two t-shirts at a formal district ceremony as the most natural thing in the world.
+Two seats down from Courtney, Senior Class President Marcus Reid—wearing a soft maroon cotton t-shirt, jeans, and scuffed running shoes—caught Matt's wide-eyed stare. Marcus didn't make a loud spectacle that would overwhelm him; he simply smiled and tapped two fingers quietly against the front of his own cotton t-shirt: *Same uniform tonight, brother.* Directly behind Marcus in the second row sat Elena Vasquez, Lauren Mitchell, Maya Patel, and Danielle Cooper—all four of them dressed in soft washed cotton crew-necks, everyday jeans, and worn canvas sneakers instead of the formal evening gowns hanging back in their bedroom closets. The exact classmates whose hearts had broken one by one at Table Four watching him sit stranded in formalwear waiting for Courtney beamed at him with quiet, fierce affection, joined by warm smiles and small waves across all four rows that treated eighty-two t-shirts at a formal district ceremony as the most natural thing in the world.
 
 Behind Matt's chair, Sarah's breath caught hard in her throat, her eyes stinging instantly hot.
 

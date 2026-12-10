@@ -64,7 +64,11 @@ This canonical roster locks in the exact **male and female classmates** who shar
   - **12th Grade (`1998–99`):** *Morning Homeroom* & *2nd-Period AP English Literature* (**Mrs. Whitaker** — exiting right into the band-room hallway where `c004/p001.md` opens at `10:15 AM`).
 - **Dynamic & Expansion Seeds:** Gentle, musical, perceptive listener. Because Danielle drops her clarinet case in **Mr. Steven Panoff** and **Mr. Terray**'s band room right next door every morning at `7:10 AM`, she and Matt spend four years of homeroom trading dry 72-point critiques of 1990s FM radio arrangements and synth hooks—planting subtle early seeds for Matt's musical ear long before *Crimson Node* is born in December 1999.
 
-### 5. Hannah Lin (`First-Chair Orchestra Violinist & 1st-Period Computer Systems Lab Neighbor`)
+### 5. Natalie Ross (`Senior Concert Choir Soprano & 2nd-Period AP English Classmate`)
+- **Prom, Woodhaven Park & Honors Continuity:** Wears a **sage-green satin dress** at Table Eight during Senior Prom (`e001/c006/p001.md`, `## 9:45 PM — Two Sides of the Floor`). Detours over to Table Four at `9:50 PM` to offer Matt an upbeat turn near the edge of the parquet with her choir friends via Quantum WritePad 97; hearing Sarah gently explain why Matt refuses to roll onto the wood without Courtney breaks Natalie's heart (*"God, Sarah, that breaks my heart. Neither one of them did a single thing to deserve being treated like this"*), spreading that quiet heartbreak across Table Eight right before `10:30 PM` and helping drive both the **Woodhaven Park** cookout and **Senior Honors Night**'s everyday-clothes solidarity.
+- **4-Year Shared Classes With Matt:** *11th-Grade Honors English 11* & *12th-Grade 2nd-Period AP English Literature* (**Mrs. Whitaker** — alongside Matt, Danielle Cooper, Maya Patel, and Lauren Mitchell).
+
+### 6. Hannah Lin (`First-Chair Orchestra Violinist & 1st-Period Computer Systems Lab Neighbor`)
 - **Honors Night & Post-Prom Continuity:** One of the `26` quiet academic/orchestra seniors who **missed Senior Prom** on May 15 because she was in Norfolk at a regional youth symphony rehearsal (`the-wire-eighty-two-t-shirts.md` §§3–4). Immediately backs **Marcus Reid**, **Elena Vasquez**, and **Kevin Cho** on Thursday morning, June 3—showing up to Senior Honors Night in a washed cotton crew-neck tee, denim, and sneakers, and attending the student-run **Woodhaven Park** cookout.
 - **4-Year Shared Classes With Matt:**
   - **10th Grade (`1996–97`):** *Computer Science I (Pascal / QBasic)* (**Mr. Dorsey**).
@@ -72,7 +76,7 @@ This canonical roster locks in the exact **male and female classmates** who shar
   - **12th Grade (`1998–99`):** *1st-Period Advanced Computer Systems & Logic Lab* (**Mr. Dorsey** — seated at the workstation immediately left of Matt's docked Vanguard LogicPad).
 - **Dynamic & Expansion Seeds:** Quiet, dryly funny code perfectionist who loves that Matt communicates in silent text and inline `//` code comments at `7:30 AM` without loud morning small talk.
 
-### 6. Courtney Marie Evans & Former Hallway Clique (`Megan Sawyer` & `Tiffany Greer`)
+### 7. Courtney Marie Evans & Former Hallway Clique (`Megan Sawyer` & `Tiffany Greer`)
 - **Courtney Evans:** Shares *7th-Period AP History* (**Mr. Harrison**, seated two desks right of Matt's front-window table, `e001/c002/p001.md`) across senior year—watching Matt's razor-sharp Cold War analyses for weeks before walking up to his locker on Friday, April 9, 1999 (`e001/c001/p001.md`) to join him every day at *6th-Period Commons Lunch*. *(Has 3rd-period gym volleyball while Matt is in 3rd-period Government.)*
 - **Megan Sawyer & Tiffany Greer:** Two girls from Courtney's former cheer/hallway lunch table (`e001/c006/p001.md` line 204 — surnames locked in so `Megan Sawyer` never collides with Class of 2003's `Megan Carter` in `/books/alex-chloe`). Not villains by May 15—humbled when Courtney refuses their `8:40 PM` girls-circle dance invite out of devotion to Matt, and horrified witnesses on Matt's side during Sterling's `10:30 PM` ambush.
 
@@ -134,7 +138,7 @@ This schedule reconciles **100% of existing Book 1 timestamps and room reference
 | :--- | :--- | :--- | :--- |
 | **`7:05 – 7:20 AM` Homeroom** | **Morning Arrival & Homeroom (`Room 108`, 1st-Floor Band Annex)** | **Mr. David Terray** *(+ Arthur Vance)* | **Danielle Cooper** *(band locker next door)*, **Derek Monroe**, **Elena Vasquez** *(Blue Mile lockers)* |
 | **1st Period (`7:25 – 8:45 AM`)** | **Advanced Computer Systems & Logic Lab** *(1st-Floor PC Lab)* | **Mr. Dorsey** | **Hannah Lin**, **Kevin Cho** |
-| **2nd Period (`8:50 – 10:15 AM`)** | **AP English Literature** *(1st-Floor Wing by Band Hallway — `c004` `10:15 AM` bell)* | **Mrs. Whitaker** | **Danielle Cooper**, **Maya Patel**, **Lauren Mitchell** |
+| **2nd Period (`8:50 – 10:15 AM`)** | **AP English Literature** *(1st-Floor Wing by Band Hallway — `c004` `10:15 AM` bell)* | **Mrs. Whitaker** | **Danielle Cooper**, **Maya Patel**, **Lauren Mitchell**, **Natalie Ross** |
 | **3rd Period (`10:20 – 11:10 AM`)** | **AP U.S. Government & Cold War Seminar** *(`c004` line 92 `"Third period. History"`)* | **Mr. Harrison** | **Marcus Reid**, **Elena Vasquez**, **Tyler Grant**, **Brad Holloway** *(Courtney is in 3rd-Period PE/Volleyball, `c002` line 40)* |
 | **4th Period (`11:15 AM – 12:00 PM`)** | **Guided Study Hall** *(1st-Floor Commons/Library Annex — `c006` line 186)* | **Proctored / Arthur Vance** | **Derek Monroe** (`#74`) & **Tyler Grant** (`#68`) |
 | **5th Period (`12:05 – 12:40 PM`)** | **Applied Physics & Quantitative Seminar** *(1st-Floor Lab)* | **Dr. Alvarez** *(+ Kevin Cho TA)* | **Derek Monroe**, **David Park**, **Kevin Cho** |
