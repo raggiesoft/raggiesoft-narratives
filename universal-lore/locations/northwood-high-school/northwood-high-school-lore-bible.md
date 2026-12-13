@@ -13,7 +13,7 @@
     1. **On His Good Side:** Unlike formal, stand-offish bureaucrats, Bernard actively encourages students to simply call him **`Bernard`**. To students acting in good faith—especially Northwood's remarkable community of disabled students and their fiercely protective siblings—he radiates a warm, steady, **lovable father-figure** presence. Having thirty-plus years vested in the Virginia Retirement System (`VRS`), he cannot be intimidated by Central Office Risk Management or Magnet Politics on George Mason Drive (`tearing up Nurse Vance's referral against Patrick Bennett in Sept 1999`, `backing Matt Miller & Sarah Miller via direct fax to the Superintendent in May 1999`, and `shutting down Central Office's Sept 2000 audit of Tobias & Samantha Mercer to earn a permanent place on Toby's safe male authority figure list`).
     2. **On His Bad Side:** Bernard is **never** a red-faced, shouting, table-pounding tyrant administrator. When a student crosses a serious moral or behavioral line (`Courtney Evans` soliciting Matt Miller by the stage closet in May 1999, or `Josh Riley` facing a Mrs. DeMarco Level 4 referral), Bernard transforms into a **quietly disappointed dad figure**—speaking in a calm, measured, heartbroken register that makes teenagers wish the floor would swallow them whole far worse than yelling ever could.
 
-- **Shared Universe Northwood High School Student & Faculty Roster (`Across All 12 Northwood Novels`):**
+- **Shared Universe Northwood High School Student & Faculty Roster (`Across All 13 Northwood Novels`):**
   - **Faculty & Staff Constants (`1992–2003+`):** Principal **Bernard Morgan** (`1992–June 2003`), Cafeteria Supervisor **Mrs. DeMarco** (*Polyglot Guardian of the Commons*), Librarian **Mrs. Periwinkle**, Director of Bands **Mr. Steven Panoff** & Assistant Director **Mr. David Terray**, SRO **Officer Whitehead**, History teacher **Mr. Harrison**, Nurse **Callahan** / Nurse **Vance**, Bus `417` driver **Mr. Henderson** & bus aide **Miss Gloria**.
   - **Chronological Student Cohorts Across Novels:**
     1. **`Class of 1996` (`1992–1996`, Inaugural Four-Year Class):** **Cassandra Vance** (`/books/quantum-directive-3-casey` — rising senior in July 1995).
@@ -28,8 +28,9 @@
        - **Patrick ("Pat") & Nichole ("Nikki") Bennett** (`/books/nichole`)
        - **Freddie & Paige Avery** (`/books/paige`)
        - **Michael Ragsdale** & **Ashley Raybourn** (`/books/rachel`)
+       - **Benedict ("Ben") Brown**, **Lucille ("Lucy") Lawson**, **Margaret ("Maggie") Lawson**, **Grace Lawson**, & **Josée Thibault** (`/books/pieralta`)
     7. **`Class of 2004` (`2000–2004`):** **Tobias "Toby" Mercer** (`/books/samantha` — Freshman through Junior years under Principal Bernard Morgan before Bernard's June 2003 retirement).
-    8. **`Class of 2005` (`2001–2005`):** **Rachel Ragsdale** (`/books/rachel` — Freshman & Sophomore years under Principal Bernard Morgan; on the Virginia mainline arc, graduates Class of 2005).
+    8. **`Class of 2005` (`2001–2005`):** **Rachel Ragsdale** (`/books/rachel` — Freshman & Sophomore years under Principal Bernard Morgan; on the Virginia mainline arc, graduates Class of 2005) & **Maude Thibault** (`/books/pieralta` — Freshman & Sophomore years under Principal Bernard Morgan before relocating to `Liceu Internacionàld de Puont-Aurel` in Autumn 2003).
 
 **I. The Protagonists: The Bennett Twins (Class of '03)**
 
