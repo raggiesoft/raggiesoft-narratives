@@ -3,6 +3,7 @@ type: character-profile
 tags:
   - character
   - ccc-campus
+  - up-campus
   - honorary-flock
   - the-safe-variable
   - husky-diplomat
@@ -10,41 +11,32 @@ tags:
   - clearance-protocol
 character_names: ["Elise Pelletier", "Elodie Pelletier"]
 aliases: ["The Safe Variable (Elise)", "The Husky Diplomat (Elodie)"]
-creation_date: "1980" (Approximate)
+creation_date: "1980"
 status: active
 ---
 
-*   **Identities:** Elise Pelletier (Right Side) & Elodie Pelletier (Left Side)
-*   **Physiology:** Dicephalic parapagus twins (Two distinct minds sharing a single physical chassis)
-*   **Gender:** Female 
-*   **Heritage:** French-Canadian
-*   **Affiliation:** Charlottesville Community College (CCC) & *The* University of the Piedmont (UP)
+*   **Identities:** Elise Pelletier (Older twin by four minutes, right-handed) & Elodie Pelletier (Younger twin, left-handed)
+*   **Physiology:** Standard identical twins (mirror-image handedness)
+*   **Gender:** Female
+*   **Heritage:** French-Canadian (`fr-CA`, Montreal roots)
+*   **Affiliation:** *The* University of the Piedmont (`UP`)
 *   **Role:** Trusted Inner-Circle Best Friends to Matt & Courtney (2nd & 3rd Non-Family Clearances After Courtney Evans) / Honorary Flock & *Crimson Node* Collaborators
 
-While they occupy a single physical form with a standard female footprint, Elise and Elodie operate as two completely independent legal and psychological entities with a complex, highly specialized internal architecture.
-*   **Skeletal Structure & The Inner Pair:** They have two completely separate spinal columns running parallel all the way down, anchoring into a massive, fused pelvic ring with four distinct hip sockets. The two inner sockets house "The Inner Pair" (the tripodes)—vestigial inner legs that terminate just below the knee. When seated, these inner legs rest comfortably on the cushion between their functional outer legs without dragging on the floor.
-*   **The Cardiopulmonary Engine:** They possess two distinct hearts and three lungs (the middle two lungs fused into a single massive central lobe to save space). Two breasts are positioned symmetrically on the far outer sides of their torso.
-*   **Elodie's Tilt:** Elodie has the primary spinal curvature, meaning her neck and head rest at a permanent, outward tilt. This asymmetrical posture is her painless, physiological zero-state. 
-*   **The Gastrointestinal Sync:** They have two esophagi and two stomachs. The small intestines start separate but merge into a single shared intestinal checkpoint, before splitting back out into two colons and two anuses. Because of this biological chokepoint, they follow a strict "Dietary Law"—they must eat the same meals (or extremely similar variants) at the same time. If they didn't, their stomachs would empty at different speeds and pH levels, causing massive enzymatic confusion and severe cramping.
-*   **Reproductive & Hormonal Management:** They possess two reproductive organs, each with a functional fallopian tube on the far outer side (the inner tubes are vestigial). Because their bloodstreams are connected, they rely on birth control for "Forced Cycle Syncing." This artificially locks their endocrine systems together, preventing a chaotic, never-ending rollercoaster of unsynced hormonal fluctuations.
-*   **Coordinated Autonomy:** They possess two separate driver's licenses and seamlessly negotiate their shared outer limbs to drive standard, unmodified vehicles in the family fleet.
-*   **The Aesthetic & The Denim Dilemma:** Their wardrobe requires significant custom tailoring. Shirts must be altered to cleanly scoop out and widen the collar for two necklines. More critically, buying standard pants off the rack is physically impossible. Every pair of jeans must be deconstructed by a specialized tailor to rip the inner seams and sew in an expanded central gusset to safely house the vestigial inner pair without chafing. They heavily lean into a cozy, late-2000s campus aesthetic, utilizing soft earth tones, oversized knit cardigans, and canvas sneakers.
+Growing up in a tight-knit French-Canadian household before enrolling at *The* University of the Piedmont in Charlottesville, identical twin sisters Elise and Elodie Pelletier bring effortless warmth, bilingual humor, and rock-solid consistency into Matt Miller's adult world.
+*   **Subtle Twin Distinctions:** Though identical in face, warm brown eyes, and dark wavy brown hair, everyone in the Kids House learns to tell them apart at a glance: right-handed Elise usually pulls the top half of her dark wavy hair neatly back and gravitates toward terracotta and rust knit cardigans, while left-handed Elodie wears her wavy hair loose past her shoulders in forest-green or oatmeal sweaters and canvas sneakers.
+*   **Coordinated Campus Rhythm:** Sharing an apartment and car commute in Charlottesville before marathon study and recording weekends at the Kids House, both sisters lean into a cozy, unpretentious early-2000s campus aesthetic completely immune to UP's pretentious Greek-life and `"Rahoo"` social politics.
 
-For Matt's highly logical, systems-oriented brain, the twins serve as a flawlessly executed patch to overwrite corrupted memory sectors left behind by past silent departures.
-*   **The Transparency Protocol:** To accommodate Matt's need for predictable inputs, Elise and Elodie utilize a strict "Verbal Consensus Protocol." Before taking physical action regarding Matt, they explicitly voice their agreement to one another, providing an auditory cue that a transition is happening. 
-*   **Boundary Respect:** They implicitly understand the clinical hierarchy of the Kids House. When a clinical ADL transfer is required, they reach a rapid verbal consensus and step back in physical unison.
-*   **Grounding Energy:** Elise operates with a profoundly reassuring, safe baseline. Her warm eyes and gentle smile create a visual anchor devoid of performative ego or fragility.
+For Matt's highly logical, systems-oriented brain, the Pelletier twins serve as a flawlessly executed patch that overwrites the corrupted memory sectors left behind by past silent departures.
+*   **The Verbal Consensus Protocol:** Having grown up finishing each other's chores and lab steps, Elise and Elodie naturally practice an out-loud "Verbal Consensus Protocol" whenever they work around Matt's wheelchair—explicitly voicing physical transitions to one another (*"Shifting the lamp mount right, El"* / *"Cleared on left, go ahead"*) before moving equipment or stepping into his peripheral arc. To Matt's processor, these predictable auditory transition cues guarantee zero unannounced state changes.
+*   **Boundary Respect:** They implicitly respect the clinical hierarchy of the Kids House. Whenever Sarah, Shiloh, or Courtney initiates a clinical adjustment or transfer, Elise and Elodie confirm aloud and step smoothly back in unison with zero neurotypical awkwardness or pity.
+*   **Grounding Energy:** Elise operates with a profoundly reassuring, steady baseline—her calm voice and warm smile creating a safe visual anchor devoid of performative ego or fragility.
 
-The twins are permanently embedded in the "One of the Girls" protocol, seamlessly integrating into communal chaos.
-*   **The Gymnastics Mat:** They are completely comfortable abandoning traditional furniture to jointly claim a spot on the heavy-duty foam gymnastic mat in the living room.
-*   **Pack Acceptance:** The dogs view both twins as authorized flock members. Kodiak uses their shared lower body as a secondary weighted blanket, draping his massive 75-pound frame across their legs. 
-*   **Echo's Protocol:** Echo, the highly vocal siren, initially mirrored Elodie's tilted head in canine confusion. Now, she accepts it. Elodie routinely engages in mock-serious debates with the dog, using calm French-Canadian logic to counter Echo's deafening yodels.
+The twins are permanently embedded in the `"One of the Girls"` protocol, integrating seamlessly into the communal sanctuary.
+*   **The Gymnastic Mat:** Both sisters happily kick off their canvas sneakers at the foyer and abandon traditional chairs to claim spots side-by-side on the wall-to-wall dark-navy gymnastic mat in the living room.
+*   **Pack Acceptance:** The Huskies view both twins as authorized flock members. Seventy-five-pound Kodiak routinely drapes himself across both sisters' outstretched legs on the quilt like a shared weighted blanket.
+*   **Echo's Protocol:** Vocal Echo adores Elodie, who routinely engages the dramatic Siberian Husky in mock-serious debates using calm Montreal French-Canadian logic to counter Echo's operatic dinner-hour yodels.
 
-Alongside Courtney Evans (Matt's partner and the first non-family member to earn Kids House clearance), Elise and Elodie earned permanent honorary-sister status inside the Albemarle sanctuary as the **second and third** non-family members ever granted unrestricted solo trust with Matt.
-*   **Unshakeable Platonic Loyalty:** Completely respecting Matt and Courtney's bond as well as Sarah and Shiloh's guardianship hierarchy, Elise and Elodie bring zero social drama—only steady, rock-solid companionship in UP labs, on the living-room gymnastic mat, and inside the Garage Studio (where they lay down guest duet vocals and dual-synthesizer parts on Track 14, *"The Clearance Protocol"*).
-*   **Tactile Grounding Fluency:** Sitting at eye level beside Matt's manual wheelchair whenever the campus or outside world grows loud, the twins use his native double-tap confirmation protocol and calm, synchronized verbal cues to keep his sensory baseline steady.
-
-The family's acceptance of the twins extends to the highest levels of medical and personal trust.
-*   **Dual MAR Profiles:** Whenever Elise and Elodie stay over at the Kids House during marathon study or recording weekends, Sarah honors their individual legal and psychological identities by maintaining two entirely separate emergency medical and Medication Administration Record (MAR) profiles on the Archway 2000 Essential desktop.
-*   **Baseline Regulation:** Their synchronized medication schedule is logged across those separate profiles so Sarah and Shiloh can support them seamlessly if ever needed.
-*   **The Ultimate Trust:** The family's trust in Elise and Elodie is absolute. Together with Courtney (`Clearance #1`), Elise (`Clearance #2`) and Elodie (`Clearance #3`) are the *only* non-family women to bypass Sarah's zero-tolerance firewall and hold unrestricted inner-circle solo clearance in Matt's ecosystem.
+Alongside Courtney Evans (`Clearance #1`, Matt's lifelong partner), Elise (`Clearance #2`) and Elodie (`Clearance #3`) earned permanent honorary-sister status inside the Albemarle sanctuary as the **only second and third non-family members in history** granted unrestricted solo trust with Matt.
+*   **Unshakeable Platonic Loyalty:** Completely honoring Matt and Courtney's partnership as well as Sarah and Shiloh's guardianship hierarchy, Elise and Elodie bring zero social drama—only steady, rock-solid companionship in UP Astronomy labs, on the living-room gymnastic mat, and inside the Garage Studio (where they stand shoulder-to-shoulder laying down soaring guest duet vocals and 16-bit/analog synthesizer parts on Track 14, *"The Clearance Protocol"*).
+*   **Tactile Grounding Fluency:** Sitting at eye level beside Matt's manual wheelchair whenever the outside campus grows loud, both sisters use his native double-tap wrist confirmation protocol and calm verbal cues to keep his sensory baseline steady.
+*   **Individual Clinical Depot Records:** Whenever Elise and Elodie stay over at the Kids House for marathon study or recording weekends, Charge Nurse Sarah maintains two individual emergency-contact and health baseline profiles for them on Bedroom 2's Archway 2000 Essential desktop—treating both honorary sisters to the exact same gold-standard family care as the blood cousins.
