@@ -3772,7 +3772,121 @@ Monday morning would bring six-thirty alarms, cold January bus stops along Route
 
 ## Chapter 6: The Synchronized Transfer – Spring 2000
 
-### The CCC Quad, Five Garage Candidates & Terminal State
+### Part 1: The Printer Jam, Concrete Parameters & Best-Friend Hugs
+
+**Date:** 2000-02-09 at 11:42 America/New_York
+
+![On a bright March afternoon in 2000 beneath the red-brick-and-concrete covered breezeway of Charlottesville Community College with the Blue Ridge foothills behind them, nineteen-year-old Heather Bouchard in wire-rimmed glasses, straight reddish-auburn hair, and a faded denim jacket over a pastel-yellow shirt leans down warmly wrapping eighteen-year-old Matt Miller in a grounded, unhurried best-friend hug around his shoulders while Matt beams from his manual wheelchair and twin sister Hailey Bouchard and cousin Shiloh Brooks smile beside the bench.]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e003-c006-p001-ccc-breezeway-heather-best-friend-hug-2000.jpg)
+
+#### Wednesday, February 9, 2000 (11:42 AM) — Feed Roller Three
+
+Red fault LEDs blinked steadily across the control bezel of the heavy beige network laser printer at the back of Charlottesville Community College's Open Computer Lab while hot ozone and scorched toner drifted across the linoleum.
+
+"Do not eat page nineteen, please, God, do not eat page nineteen," an eighteen-year-old girl in wire-rimmed rectangular glasses and a navy windbreaker groaned under her breath, tugging cautiously at the corner of an eleven-by-seventeen PageMaster typography proof wedged crookedly inside the upper output tray while three returning adult accounting students sighed in line behind her.
+
+Five feet to the left at the accessible end workstation, eighteen-year-old Matt Miller paused with his fingers resting on the matte-black palm rest of his Vanguard LogicPad.
+
+Three pages of his own Quantum Basic data-structures listing were trapped right behind her layout inside the duplexer assembly. Listening for four seconds to the uneven rubber squeak of the internal stepper motor trying to cycle, Matt didn't need to open the plastic side cover to know which shaft was slipping. He brought his open Quantum WritePad 97 window to the front, typed two bold seventy-two-point lines, and rolled two smooth pushes closer to the printer table while Shiloh stepped naturally behind his left push-handle.
+
+Standing beside the girl in the navy windbreaker was her identical twin sister—same straight shoulder-length strawberry-auburn hair, same rectangular wire-rimmed glasses, same green-hazel eyes and soft bridge-of-the-nose freckles, dressed in a pastel-yellow cotton tee under a faded blue denim jacket with a thick gray-and-burgundy *Nuclear Medicine: Technology and Applications* textbook tucked against her hip.
+
+"Hold up, Hail, stop pulling before you rip the registration marks," the sister in the yellow tee said, spotting Matt's wheelchair rolling smoothly up to the side panel. Instead of stepping awkwardly back into that tense, overly polite three-foot radius strangers usually cleared around a manual wheelchair, she crouched effortlessly down onto one sneakered knee right beside Matt's front caster—bringing her wire-rimmed glasses dead level with his screen without touching his frame or talking over his head to Shiloh.
+
+She read Matt's bold seventy-two-point diagnostic out loud in a calm, completely normal eighteen-year-old voice.
+
+"Stop pulling top tray. Open left door B. Roller three has baked toner glaze—wipe the gray rubber ring once with an alcohol swab from the cleaning kit."
+
+She blinked behind her lenses, looked straight into Matt's dark eyes with zero baby-talk inflection, and grinned. "Wait—seriously? Just Roller Three?"
+
+Matt gave a single, dryly confident nod and tapped one finger toward the plastic Alcohol Prep box mounted with hook-and-loop strips beside the paper cabinets.
+
+Thirty seconds later, after popping Door B open and swiping one gray streak of fused toner off the third feed ring exactly where Matt had called it, she clicked the latch shut. The heavy laser printer hummed, cycled cleanly, and spat out Hailey's crisp eleven-by-seventeen typography proof completely unscathed—followed immediately by all three sheets of Matt's tab-aligned source code.
+
+"Oh, you absolute lifesaver!" Hailey breathed, cradling her intact proof to her chest while the accounting students behind them cheered under their breath.
+
+Still crouched near eye level beside Matt's right wheel, the twin with the *Nuclear Medicine* textbook pushed a loose strand of reddish-auburn hair back off her brow—revealing a tiny, solitary freckle tucked right at her upper forehead hairline that her twin sister didn't have—and held out a friendly open wave inside his visual field without invading his lap tray.
+
+"I'm Heather Bouchard, and the dramatic printer wrestler is my twin sister Hailey," Heather said warmly. "You're Matt, right? And Shiloh from nine-o'clock anatomy?"
+
+"Guilty on both counts," Shiloh smiled from behind Matt's handles.
+
+ Matt nudged his red pointing stick, cleared the printer line off Quantum WritePad, and typed five glowing seventy-two-point words angled toward Heather's glasses.
+
+<aac>"Glad page nineteen survived. Hungry?"</aac>
+
+Heather barked a bright, genuine laugh that crinkled the corners of her green-hazel eyes. "Starving. Our corner table by the south cafeteria windows gets all the noon sun and zero microwave smoke—come eat with us if you guys don't already have a spot."
+
+Up in the sunlit brutalist-concrete commuter cafeteria ten minutes later, Matt discovered what it felt like to sit across a laminate college lunch table from someone outside his own house and drop every ounce of defensive armor off his shoulders.
+
+At eighteen, even on good campus days, navigating neurotypical strangers took constant background CPU cycles—bracing for people to speak twenty decibels too loud, ask Shiloh what *he* wanted on his sandwich, or flinch whenever his dyspraxic left wrist jerked bumping a napkin holder. Heather Bouchard didn't do any of it. Halfway through lunch, when Shiloh clicked both of Matt's wheel brakes beside the table to execute a quick ten-second standing pivot reset on his gel cushion, Heather didn't freeze, stare at the ceiling, or offer awkward sympathy; she simply slid both plastic drink cups six inches left so Shiloh's elbow had clean swing room and kept right on explaining how her morning radiation-physics lab partner had accidentally measured background counts off a potassium banana.
+
+When Matt typed back a deadpan seventy-two-point reply—<aac>"Radioactive fruit salad. Call federal containment."</aac>—Heather laughed so hard she nearly dropped her turkey sub, looking straight at *him* every single second she spoke.
+
+***
+
+#### Monday, March 6, 2000 (1:18 PM) — The Breezeway Horn & The Concrete Parameters
+
+Four weeks into eating lunch together every Monday, Wednesday, and Friday, an unannounced facilities fire-alarm test detonated directly above the concrete breezeway linking the Science Annex to the student lounge.
+
+*BZZZZT! BZZZZT! BZZZZT!*
+
+At a hundred and two piercing decibels mixed with flashing white wall strobes and sixty startled commuters pouring out double glass doors at once, the acoustic spike hit Matt's unshielded ears like shrapnel. Shiloh was half a step behind his backrest zipping their shared graphing calculator into his rear pouch; before she could even reach his foam earplug case, Matt's jaw locked tight, a high distressed hum caught in his throat, and both dyspraxic forearms jerked rigid two inches above his lap tray as his sensory bus surged dangerously toward an Err 6 spike.
+
+Heather was walking right beside his right wheel carrying her gray-and-burgundy textbook.
+
+She didn't flinch away from his spastic tremor, and she didn't yell over the horn. Dropping her textbook flat onto the concrete bench in half a second while Shiloh stepped quickly around to slip foam plugs toward Matt's ears, Heather stepped smoothly into Matt's direct forward sightline so nothing approached him from a blind angle, caught his wide eyes cleanly behind her wire-rimmed glasses, and held both open palms out steady six inches in front of his shoulders—asking silent, unmistakable permission the exact way she had watched Shiloh model in the cafeteria.
+
+Matt saw her steady green-hazel eyes, smelled clean rain-washed denim, peppermint gum, and library paper cutting right through the metallic panic of the breezeway, and lifted both trembling hands two inches forward off his armrests.
+
+Heather stepped inside his wheel arc without an ounce of hesitation.
+
+First came the exact tactile preamble Matt's nervous system would memorize down to the Newton: Heather setting both warm, steady palms squarely onto the outer crests of his cotton shoulders for one calm beat so his proprioceptive map knew precisely where her weight was arriving. Then, as the alarm horn finally cut off into ringing concrete echo, she wrapped both arms firmly around his upper back, tucked her chin lightly past his right shoulder, and held on with solid, unhurried deep-pressure grounding through five slow, even breaths.
+
+One breath. Two breaths. Three. Four. Five.
+
+Beneath the firm, unambiguous weight of her arms and Shiloh's grounding hand resting over his left forearm, the iron lock across Matt's ribcage melted clean away before the overflow could detonate. His shoulders dropped two full inches back against his padded rest, and a low, steady, relieved hum vibrated quietly in his chest.
+
+When Heather eased back to eye level and picked up her *Nuclear Medicine* textbook off the bench with a warm, unbothered smile—"Stupid test horns rattle my teeth out of my skull too, Matty; you good?"—there was zero embarrassment anywhere on the sidewalk.
+
+Over the six weeks that followed, those grounding best-friend hugs became Matt's favorite weekday ritual on the hill—precisely because Heather built their friendship inside crystal-clear, unchanging concrete rules that never confused a single wire in Matt's literal brain.
+
+There was zero romantic ambiguity anywhere between them; everyone at the corner cafeteria table knew Matt's heart belonged completely to Courtney waiting across town at *The* University of the Piedmont, and Heather loved hearing Matt brag on seventy-two-point WritePad about Courtney tearing the roof off their garage microphone on Saturdays. Just as cleanly, Heather maintained her own quiet, friendly geographic boundary. When Shiloh casually invited Heather and Hailey out to the Albemarle Kids House one sunny Friday in mid-March to meet the Huskies and hear a rough garage playback, Heather smiled warmly, thanked them both, and declined gently—explaining she kept her weekends strictly walled off at home to recharge from weekday labs.
+
+To Matt's systems-oriented mind, those explicit Boolean boundaries made Heather feel ten times safer, not distant. Home belonged to Courtney, Sarah, Shiloh, his cousins, and the Huskies. Campus belonged to the CCC Quad: eight-fifty-three morning hugs at Bay A when Route 7 met Route 9, noon turkey subs by the south windows, and three-forty-five afternoon goodbye hugs at Bay E before Route 9 rolled south and Route 7 rolled north. No hidden subtext. No masking required. Just his very first independent college best friend on earth, whose two warm palms landing squarely on the crests of his shoulders always meant the outside world was completely safe.
+
+***
+
+#### Thursday, March 30, 2000 (12:22 PM) — Gamma Cameras on a Paper Napkin
+
+Sunlight poured bright and warm across the corner cafeteria table on the last Thursday of March as Heather uncapped a fine-point black felt pen and flattened a white paper dispenser napkin beside Matt's swung-in Vanguard LogicPad.
+
+"Okay, computer guy, tell me this doesn't work almost identically to one of Jessica's optical sensors," Heather grinned, sketching two tall, smooth rectangular plates facing each other across a stick-figure torso in a chair while Hailey traded grape sodas with Shiloh across the table.
+
+Matt leaned two inches forward with immediate engineering curiosity, tracking every neat black line taking shape under Heather's fingers.
+
+"Once I finish my prerequisites and get into clinicals," Heather explained, tapping the two rectangular plates with her pen tip, "this is what I actually want to run—a dual-head Nuclear Medicine gamma camera. Regular X-rays shoot radiation *through* somebody from a machine. Nuclear medicine works backward. If somebody's stomach isn't emptying food right, you mix a tiny, harmless trace of Technetium-ninety-nine-m right into scrambled eggs so it binds to the protein, they eat breakfast, and the patient becomes the gentle signal emitter."
+
+She drew parallel lead grid lines across the face of both detector plates—labeled *LEHR Collimator* in neat block letters—and a little stick-figure crosshair dead center over the stomach.
+
+"Because the sodium-iodide crystal inside each head counts individual gamma photons over sixty-second windows at Hour Zero, Hour One, Hour Two, and Hour Four," Heather continued happily, pushing her wire-rimmed glasses half an inch up her nose, "my whole job as the technologist is getting the patient aligned dead-center in the crosshairs between the anterior and posterior plates and helping them stay super calm and still so motion blur doesn't ruin the region-of-interest math."
+
+Matt studied the napkin schematic for six thoughtful seconds—admiring the clean parallel geometry of lead collimator septa filtering stray scatter angles exactly like an algorithmic noise gate—before resting his right wrist on his palm rest and typing three warm seventy-two-point lines across Quantum WritePad angled straight toward Heather's eyes.
+
+<aac>"Photon signal filter. Clean math. You will be really good at that job, Heather. You have steady hands."</aac>
+
+Color rose softly across the freckles on Heather's cheeks, and her whole face lit up behind her rectangular frames. Folding the napkin schematic carefully into the front pocket of her *Nuclear Medicine* binder like a good-luck bookmark, she bumped her knuckle affectionately against the steel edge of Matt's swing-arm tray.
+
+"From the strictest code critic at CCC, I'm framing that endorsement," Heather laughed.
+
+Three hours later down under the brick canopy of the Downtown Transit Station at Bay E, when the blue-and-white coach of southbound CTS Route 9 hissed to the curb in golden late-March sunshine, Matt leaned slightly forward against his chest strap and lifted both arms two inches off his armrests.
+
+Stepping smoothly into his forward sightline with that familiar scent of peppermint and sun-warmed denim, Heather set both warm palms squarely onto the outer crests of Matt's cotton shoulders—their reliable half-second preamble—before wrapping both arms firmly around his upper back in a warm, unhurried best-friend hug while Hailey squeezed in right behind her.
+
+"See you guys Monday at eight-fifty-three!" Heather called back brightly from the top rubber step as the bifold doors folded shut.
+
+Rolling thirty feet across the bricks toward Bay B beside Shiloh with springtime warmth still humming steadily through his shoulders, eighteen-year-old Matt Miller watched Route 9 turn smoothly onto the avenue, completely certain that every rule of their weekday circuit was carved in solid stone.
+
+### Part 2: The CCC Quad, Five Garage Candidates & Terminal State
 
 **Date:** 2000-04-22 at 08:52 America/New_York
 
@@ -3796,9 +3910,9 @@ Stepping down off Route 9's curbside steps in matching faded denim jackets—one
 
 Before opening his laptop, Matt leaned slightly forward from his chest strap and lifted both arms two inches off his armrests.
 
-Neither twin hesitated, stiffened, or offered one of those brittle, patronizing shoulder pats neurotypical strangers handed out to wheelchair users. Stepping smoothly inside his wheel arc, Heather leaned down first to wrap Matt in a warm, unhurried, grounding morning hug, followed two seconds later by Hailey squeezing his shoulders just as naturally before exchanging quick one-armed hugs with Shiloh.
+Neither twin hesitated, stiffened, or offered one of those brittle, patronizing shoulder pats neurotypical strangers handed out to wheelchair users. Stepping smoothly inside his wheel arc with two warm palms landing squarely on the outer crests of his shoulders first, Heather leaned down to wrap Matt in their unhurried, grounding morning best-friend hug, followed two seconds later by Hailey squeezing his shoulders just as naturally before exchanging quick one-armed hugs with Shiloh.
 
-Back in late January during the second week of spring classes, when an overbooked computer-lab printer had jammed twenty pages of Hailey's typography proof right behind Matt's Quantum Basic source printout and Matt had typed a six-word diagnostic explaining which feed roller needed cleaning, neither twin had spoken over his head to Shiloh. When lunchtime arrived in the utilitarian brutalist-concrete CCC cafeteria—a blessedly unpretentious commuter room filled with nursing trainees, night-shift mechanics, and older returning locals without a single popped-collar fraternity blazer in sight—Heather and Hailey had asked plainly if two chairs were open at Matt and Shiloh's corner table. The first afternoon Shiloh had locked Matt's brakes beside the booth to execute a quick standing pivot adjustment on his seating cushion, neither twin had gawked, whispered, or made things weird; Heather had simply slid the napkin dispenser six inches back so Shiloh's elbow had clean swing clearance and kept right on talking about her chemistry lab partner melting a rubber stopper.
+Ten weeks after a jammed feed roller in the Open Computer Lab had brought all four of them around the sunny south cafeteria corner table, the weekday circuit ran like clockwork.
 
 To Matt's logical, pattern-driven mind, the daily three-bus intersection at the Downtown Transit Station—Route 7 meeting Route 9 at eight-fifty-three to board the nine-ten Route 1 up the hill together, then riding the three-thirty Route 1 back down the hill so Matt could wait at Bay E and give both twins their hardcoded goodbye hug onto Route 9 before catching Route 7 home—wasn't merely a bus schedule. It was living mathematical proof that the world outside his blood family didn't always carry hidden sharp edges.
 
@@ -4449,7 +4563,7 @@ Had a single person inside the Albemarle compound known that name sat on UP Medi
 
 At eight-oh-eight, the heavy lead-lined vestibule door clicked open.
 
-A twenty-seven-year-old woman in crisp ceil-blue hospital scrubs and a clip-on dosimeter badge stepped briskly into the suite carrying a stainless-steel tray and a laminated chart—glancing down at the intake sheet expecting a sixty-eight-year-old motor-deficit referral named M. Miller.
+A young woman with straight reddish-auburn hair pulled neatly half-back and rectangular wire-rimmed glasses stepped briskly into the suite wearing crisp ceil-blue hospital scrubs and a yellow clip-on collar dosimeter badge, carrying a covered stainless-steel meal tray and a laminated intake chart—glancing down at the referral slip expecting a sixty-eight-year-old motor-deficit patient named M. Miller.
 
 "Good morning, Mr. Miller, my name is Heather and I'll be running your—"
 
@@ -4487,21 +4601,89 @@ Shiloh lifted her chin over Matt's trembling shoulder and fixed Heather Bouchard
 
 ***
 
-#### Wednesday, October 14, 2009 (9:15 AM) — Four Ghost Hugs & The Waiting-Room Grace
+#### Wednesday, October 14, 2009 (8:25 AM) — Four Hours Between the Plates
 
-When the acute crying storm finally ebbed into shallow, exhausted tremors twenty minutes later and Matt managed to swallow the small radiolabeled egg-toast diagnostic portion with Shiloh holding the water straw steady at his lips, the quietest ordeal of Matt's adult life began.
+When the acute crying storm finally ebbed into shallow, exhausted tremors seventeen minutes later, the clinical reality of why they could not walk out that door sat steaming faintly under a stainless dome on the prep cart.
 
-Gastric emptying scans require precise anterior-and-posterior collimator captures at Hour Zero, Hour One, Hour Two, and Hour Four. Because Matt's cerebral palsy and severe dyspraxia prevented him from rolling straight up between the twin gamma-detector plates and squaring his thoracic spine independently without rotational tilt, radiation-safety protocol required the licensed technologist—not the visiting nurse—to align the patient physically inside the laser crosshairs.
+Solid-phase gastric emptying scintigraphy runs on strict, unforgiving nuclear-medicine physics. Behind the lead prep shield stood four ounces of low-fat liquid egg whites scrambled directly with zero-point-five millicuries of Technetium-ninety-nine-m sulfur colloid—chemically bound inside the coagulated egg protein so the isotope could not separate into the water phase—paired with two slices of white toast, a measured spoonful of strawberry jam, and four ounces of tap water. Everything on the paper tray had to be swallowed within ten minutes, and kept down without vomiting for two hundred and forty minutes straight, or the entire mathematical decay curve collapsed back to Day Zero.
 
-Four separate times across two hundred and forty minutes, Heather had to step out from behind the leaded control glass, walk across the silent tile, and lay both hands gently onto Matt's shoulders to square his torso two inches from her own chest.
+Heather didn't dare step closer than arm's length while placing the paper tray onto the rolling overbed table; her fingers shook so visibly as she peeled back the dose-calibrator verification label that she tucked both hands immediately behind her clipboard afterward and stepped back to the counter sink. Shiloh pulled up a stainless stool beside Matt's left wheel, breaking the warm radiolabeled egg and toast into small, manageable bites and holding the water cup straw steady against Matt's chapped lips while he fought down waves of raw gastroparesis nausea and swallowed every last crumb on pure stubborn grit.
 
-To Matt—whose primary language since infancy had been safe, unambiguous touch—the exact weight and angle of Heather's palms settling onto his cotton shoulders triggered an almost unbearable neurological cruel trick. Every tactile memory circuit from Spring 2000 fired at once, telling his tired muscles that this was the safe morning greeting outside Bay A, begging his arms to lift off his armrests and lean forward into a real hug.
+At eight-thirty-eight sharp, the baseline stopwatch started—and the quietest, most excruciating four-hour test of Matt's twenty-eight years began.
 
-Four times, Matt clamped both trembling hands white-knuckled onto his wheel rims, shut his eyes tight against stinging silent tears, and fought every reflex in his body to stay granite-still under the alignment lasers—until the exact millisecond his shoulders squared, Heather's hands vanished as if his shirt were hot iron, retreating silently behind the leaded glass while Shiloh immediately stepped back inside range to anchor his left hand.
+Because transferring a severely dyspraxic adult with cerebral palsy onto and off a narrow cantilevered imaging table four separate times risked both a fall and abdominal spasm artifacts, the suite's dual-head gamma camera had been rotated into upright vertical configuration—two massive, humming light-gray rectangular detector gantries fitted with parallel-hole low-energy high-resolution lead collimators facing each other like twin monoliths across an open wheelchair bay.
 
-Four clinical ghost hugs across four endless hours.
+Shiloh rolled Matt's manual wheelchair smoothly between the twin gray detector heads and clicked both wheel locks dead tight.
 
-At twelve-twenty-two PM, when the final sixty-second four-hour decay frame finished writing to the workstation and Shiloh pushed Matt's wheelchair out through the heavy double doors into the sunlit outpatient lobby, Matt's internal battery sat at absolute zero—his jaw locked against tremors, dark shadows hollowed beneath his reddened eyes, his head slumped sidewise against his headrest pad.
+Immediately, a thin ruby-red positioning laser projected a vertical and horizontal crosshair across the front of Matt's slate-gray cotton crew-neck shirt. Because cerebral palsy pulled Matt's right shoulder slightly forward whenever exhaustion spiked his baseline tone, his sternum and upper abdominal epigastrium sat rotated six degrees off the detector center—enough oblique parallax to skew the geometric-mean photon calculation between the anterior and posterior crystals.
+
+Under state radiation-protection regulations, an accompanying nurse without a suite dosimeter badge couldn't lean inside the active collimator field during final gantry closure. Only the licensed Nuclear Medicine Technologist could align the patient.
+
+From behind the leaded control window, Heather stepped back out onto the cool linoleum.
+
+"Advancing the posterior and anterior detectors for your one-minute Time-Zero baseline count, Mr. Miller," Heather said, her voice locked inside a brittle, textbook-flat hospital cadence that barely sounded human. "I need to square your shoulders to the laser center."
+
+She stepped beside his right wheel, leaned slightly inward to read the ruby crosshair over his xiphoid landmark—and placed both warm palms squarely onto the outer crests of Matt's cotton shoulders.
+
+Matt's breath stopped dead in his lungs.
+
+Nine and a half years vanished like smoke.
+
+His logical twenty-eight-year-old brain knew he was sitting inside a lead-lined hospital room at *The* University of the Piedmont, happily committed to Courtney Evans Miller waiting twenty miles north up Route 29. His tactile nervous system didn't care about calendars. The exact thumb-span, palm warmth, and downward grounding angle of Heather Bouchard's hands landing on the outer crests of his shoulders was the *identical* half-second physical preamble to every single best-friend hug she had ever wrapped around him on the Charlottesville Community College hill.
+
+In a single involuntary flash, Matt wasn't staring at gray lead collimator plates anymore—he was nineteen years old under the rain-washed concrete breezeway outside the CCC Science Annex after the piercing fire-alarm horn, smelling damp denim and peppermint while Heather stepped fearlessly inside his wheel arc, set both warm palms onto the crests of his shoulders, and wrapped both arms tight around his upper back for five slow breaths until the shaking stopped.
+
+Underneath his sleeves, both of Matt's dyspraxic biceps twitched half an inch upward off his armrests—his starved muscle memory literally beginning to lift his arms to hug his best friend back.
+
+Then his eyes focused two inches away on the crisp ceil-blue hospital scrub V-neck and the yellow clip-on radiation dosimeter badge hanging below her chin.
+
+A silent, crushing jolt of phantom grief slammed straight through his ribs. Clamping both hands down onto his cold aluminum wheel handrims until his knuckles went chalk-white, Matt locked every muscle in his spine into rigid stone so he wouldn't lean half a millimeter toward her.
+
+The exact split second the ruby crosshair bisected his sternum, Heather pulled both hands straight off his shoulders as if the cotton had burned her skin, pressed the Motorized Gantry Close pedal until the heavy gray anterior collimator plate glided two inches from his chest, and retreated rapidly behind the leaded glass to click *ACQUIRE*.
+
+Sixty endless ticks of the wall clock crawled past while the sodium-iodide crystals counted gamma photons lifting off his stomach and Shiloh stood two paces outside the beam corridor locking her steady dark eyes onto Matt's so he didn't break.
+
+At eight-forty-one, the plates retracted three inches, and Shiloh rolled him out into the dim, quiet Nuclear Medicine sub-waiting alcove down the inner hall—where Matt slumped back against his headrest soaked in cold sweat, trembling silently while Shiloh rubbed slow, continuous deep-pressure circles over his left forearm for fifty-five minutes straight just to keep his churning stomach from rejecting the meal.
+
+At nine-thirty-eight came Hour One—the sixty-minute gastric lag-phase check.
+
+Back between the twin gray detector plates rolled the wheelchair. Sixty minutes of fighting nausea and emotional shock had bowed Matt's upper thoracic spine slightly forward in his chest strap, dropping his stomach fundus an inch below the upper field margin. Once again the vestibule door swung open; once again Heather stepped quietly into his right wheel arc to bring the anterior plate within two inches of his ribs, setting one steadying palm behind his upper shoulder blade and the other lightly against his collarbone crest to guide him upright.
+
+Ten inches from Matt's face, a faint trace of peppermint toothpaste crossed the sterile air—and right above the bridge of her rectangular wire-rimmed glasses, beneath a pinned-back strand of reddish-auburn hair, sat that tiny, solitary upper-forehead hairline freckle Hailey had never shared.
+
+Instantly Matt's mind slammed back onto the sun-warmed brick pavers of Bay A at eight-fifty-three on an April morning in 2000—Route 9's hydraulic doors folding open, Heather stepping down onto the platform in her pastel-yellow tee and faded denim jacket laughing over an anatomy flashcard, leaning straight down into his raised arms for their effortless morning hug before riding Route 1 up the south hill together.
+
+Matt squeezed both eyelids shut so tight his lashes trembled, gripping the cold aluminum handrims like iron anchor chains while his chest ached with a raw, wordless question no compiler on earth could debug: *You were my best friend. I liked hugging you more than anybody outside my house. Why are your hands right back on my shoulders like nothing changed when you won't even look me in the eyes?*
+
+Heather's fingertips vanished the instant his spine squared. Another sixty seconds of motionless photon counting ticked past behind leaded glass.
+
+By ten-thirty-eight—Hour Two, the critical midpoint scan measuring the fifty-percent solid-emptying half-time—neck fatigue and dyspraxic exhaustion made Matt's torso drift two centimeters left just as the gantry slid inward, threatening motion blur across the gastric antrum region of interest.
+
+Stepping out from behind the operator console a third time, Heather had to drop smoothly onto one sneakered knee right beside Matt's right front caster so she could align the lateral laser line at seated torso height without blocking the collimator face—resting both palms gently along his outer upper arms to center his ribs.
+
+![Inside the sterile UP Medical Nuclear Medicine suite in October 2009, twenty-eight-year-old Matt Miller sits granite-still in his manual wheelchair between the twin gray rectangular detector plates of a dual-head gamma camera, clamping both hands tightly onto his aluminum wheel rims to fight his muscle memory as Nuclear Medicine Technologist Heather Bouchard in wire-rimmed glasses and ceil-blue scrubs places both hands gently onto his shoulders to square his posture to the red alignment laser while RN Shiloh Brooks watches protectively nearby]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e004-c006-p001-up-medical-gamma-camera-ghost-hug-2009.jpg#fullwidth)
+
+Seeing Heather crouched on one knee at exact eye level beside his front caster tore the breath clean out of Matt's chest.
+
+It was the *exact* crouch from February ninth, 2000 beside the jammed Open Lab laser printer—and looking five feet left past the gray detector housing toward the angled computer workstation where glowing green pixel polygons mapped his stomach counts, Matt suddenly remembered a white paper cafeteria napkin in late March sun. Nineteen-year-old Heather uncapping a black felt pen beside her turkey sub, sketching two tall rectangular gamma-camera plates and parallel lead collimator lines around a stick figure in a chair: *My whole job as the technologist is getting the patient aligned dead-center in the crosshairs and helping them stay super calm and still.*
+
+And nineteen-year-old Matt typing back at seventy-two points with a proud grin: *You will be really good at that job, Heather. You have steady hands.*
+
+One hot, silent tear slipped straight out from under Matt's closed eyelid and tracked down his temple into his collarless cotton crew neck.
+
+If Matt's eyes had been open ten seconds later, he would have seen that behind the leaded glass window, Heather Bouchard's hands weren't steady at all—she had to brace her left wrist hard against the edge of the gray laminate console desk just to trace the digital Region of Interest polygon around his two-hour anterior and posterior stomach counts without clicking off-line.
+
+Two longest hours of dim hallway quiet later, at twelve-thirty-eight PM, Shiloh wheeled an utterly spent Matt back between the gray plates for Hour Four—the decisive two-hundred-and-forty-minute retention frame where more than ten percent residual meal stasis meant severe gastroparesis, and zero progressive clearance meant a surgical feeding-tube consult before November.
+
+Matt had zero reserve battery left. His arms ached from three hours of fighting extensor spasms; his head felt made of lead.
+
+Heather stepped out from behind the glass one final time, moved quietly beside his wheel, and laid both palms onto the outer crests of his shoulders to square his exhausted frame into the ruby crosshairs.
+
+One last time, Matt's tactile memory flashed straight back to the beginning of the hug that had never finished—three-forty-eight PM on May twelfth, 2000 at Bay E, lifting both arms out over warm concrete with a trusting nineteen-year-old smile while his best friend walked straight past his hands onto Route 9 and let the bifold glass doors slam shut.
+
+Four times in four hours his body had begged him to lean forward into the memory of a best friend who wasn't there anymore. Four times twenty-eight-year-old Matt Miller held his wheel rims like welded steel, swallowed the ache whole to save his own body from a surgeon's tube, and didn't move one millimeter until the sixty-second photon counter hit green zero, the heavy collimator heads slid wide for the final time, and Shiloh stepped straight inside the bay to wrap both warm, real, permanent hands around his icy fingers.
+
+At twelve-forty-four PM, when the heavy lead-lined double doors finally swung outward into the sunlit main outpatient lobby, Matt's internal battery sat at absolute zero—his jaw locked against tremors, dark shadows hollowed beneath his reddened eyes, his head slumped sidewise against his headrest pad.
 
 Dr. Sarah Miller didn't even wait for them to clear the corridor carpet. Rising all six feet four inches out of her waiting chair in a single fluid motion, Sarah took one look at her little brother's shattered eyes and knew instantly that their perimeter had taken a direct hit.
 

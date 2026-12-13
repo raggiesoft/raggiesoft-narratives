@@ -122,9 +122,9 @@ Beside his elbow, Lucy finished the last warm crumb of their shared maple biscui
 
 **Date:** 1997-09-04 at 11:10 America/New_York
 
-#### 11:10 AM — Room 204
+![Inside Room 204 at Morrison Middle School in September 1997, French teacher Madame Garnier writes 'Ce matin' and 'Un pull' in white chalk on the green chalkboard while twelve-year-old Ben and Lucy sit wheel-to-wheel in their manual wheelchairs alongside bewildered cousins Maggie and Grace and neighbor Josée Thibault at a wide side-aisle table.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e001-c002-p001-morrison-middle-french-one.jpg)
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e001-c002-p001-morrison-middle-french-one.jpg (YAML frontmatter image) — September 1997 Room 204 at Morrison Middle School, Madame Garnier in navy silk scarf writing 'Ce matin' and 'Un pull' in white chalk on a green chalkboard while 12-year-old Ben and Lucy (wheel-to-wheel in manual wheelchairs) plus Maggie, Grace, and Josée look bewildered at their side-aisle laminate table, Ben's matte-black Pinnacle laptop lid blank and angled away from camera; refs ref-group-01-the-quad.jpg, char-13-josee-thibault.jpg, char-19-madame-garnier-1997.jpg.]
+#### 11:10 AM — Room 204
 
 Room 204 at Morrison Middle School smelled of chalk dust, fresh floor wax, and humid September heat slipping past the courtyard aluminum blinds. Because Morrison offered only a single section of introductory French for seventh graders, fourth period put all five next-door neighbors together along the wide outer aisle where two manual wheelchairs could park level beside the group tables—Ben and Lucy wheel-to-wheel at the end, Maggie and Grace flanking them on molded blue plastic chairs, and Josée Thibault resting her chin on her palm directly across the beige laminate.
 
@@ -206,9 +206,9 @@ Lucy let out a breath she looked like she had been holding since Labor Day. <lan
 
 **Date:** 1997-10-16 at 18:45 America/New_York
 
-#### 6:45 PM — Room 204 After Dark
+![During October 1997 evening parent-teacher conferences in Room 204 at Morrison Middle School, Grand-maman Colette Thibault in her charcoal wool blazer and silver maple-leaf brooch sits graciously across a laminate classroom table beside five manila folders and notarized proxy sheets, speaking warmly with a relieved young Madame Garnier.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e001-c002-p002-colette-educator-conference.jpg)
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e001-c002-p002-colette-educator-conference.jpg (YAML frontmatter image) — October 1997 evening parent-teacher conference in Room 204, Grand-maman Colette Thibault in charcoal wool blazer and silver maple-leaf brooch seated graciously across a student table with notarized proxy sheets and five manila folders open toward blushing young Madame Garnier; refs char-09-grand-maman-colette.jpg, char-19-madame-garnier-1997.jpg.]
+#### 6:45 PM — Room 204 After Dark
 
 The hallway outside Room 204 hummed softly under fluorescent evening tubes as parents in windbreakers and office suits traded fifteen-minute conference slots along the painted cinderblock corridor. Inside the open doorway, twenty-six-year-old Madame Garnier neatened five manila folders on a student table near her podium and looked up with a welcoming smile when Colette Thibault stepped quietly across the threshold in her tailored charcoal wool blazer, low leather heels, and silver maple-leaf brooch.
 
@@ -288,9 +288,9 @@ Colette tapped the chalk dust from her fingers and smiled down at the boy in the
 
 **Date:** 2003-03-16 at 18:50 America/New_York
 
-#### 6:50 PM — The Shred Sunday Basket
+![In a warm lamp-lit Virginia Beach hallway in March 2003, seventeen-year-old Ben Brown in his matte-charcoal manual wheelchair points toward a cream international courier sleeve bearing a crimson seal and blue ribbon as Grace lifts it out of a wire-mesh shredder basket beside an oak telephone stand and Lucy sits wheel-to-wheel in her burgundy wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c001-p001-shred-sunday-apostille.jpg)
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c001-p001-shred-sunday-apostille.jpg (YAML frontmatter image) — March 2003 Kempsville hallway/den, 17-year-old Ben in his matte-charcoal ApexLite wheelchair (blank matte-black laptop lid angled away from camera) pointing down at the crimson-and-gold Hague Apostille seal and EUR 96.40 Continental Express sleeve sticking out of the wire shredder basket while Grace lifts it out and Lucy pulls up wheel-to-wheel in her burgundy rigid chair; refs ref-group-01-the-quad.jpg.]
+#### 6:50 PM — The Shred Sunday Basket
 
 The wire mesh basket beside Uncle Paul's hallway telephone stand only ever held three things: credit-card balance transfers, expired ValueMart vendor circulars, and whatever junk mail Uncle Marty had tossed aside after a twelve-hour retail close.
 
@@ -382,6 +382,8 @@ Ben reached up, tapped Control-N on his *Pinnacle Vanguard Pro* to open a clean 
 
 **Date:** 2003-03-16 at 20:10 America/New_York
 
+![Around the worn pine table in the Thibaults' butter-yellow Virginia Beach kitchen in March 2003, Major Luc Thibault in reading glasses sketches the Alpine pass on a paper napkin beside Great-Grandpa Thomas's open 1912 brass pocket compass and the crimson-sealed Valdauran dossier while Grand-maman Colette examines Page Four and Ben, Lucy, Maggie, and Grace lean in together.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c002-p001-thibault-kitchen-verification.jpg)
+
 #### 8:10 PM — Two Columns on WritePad
 
 By eight-ten, Ben's evening nutrition line was flushed, capped, and tucked cleanly away beneath his hoodie, and the oak coffee table looked like an archival crime lab.
@@ -447,8 +449,6 @@ They matched down to the fourteen stone corbels overhanging the left tower.
 ***
 
 #### 9:05 PM — Major Luc's Map of the Pass
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c002-p001-thibault-kitchen-verification.jpg (YAML frontmatter image) — March 2003 evening around the Thibaults' warm yellow pine kitchen table, Major Luc Thibault sketching the mountain pass on a napkin beside the open 1912 engraved brass pocket compass and crimson-sealed dossier while Grand-maman Colette holds Page Four up to the light and Ben (blank laptop lid facing away from camera) and Lucy sit wheel-to-wheel at the corner; refs ref-group-01-the-quad.jpg, char-08-major-luc-thibault.jpg, char-09-grand-maman-colette.jpg.]
 
 Two raps on the Thibaults' storm-door glass brought nineteen-year-old Karine to the back entry in her Tidewater Community College kinesiology hoodie, and thirty seconds later all four cousins were parked in their lifelong corner of Colette's bright yellow kitchen while Valérie, Josée, and sixteen-year-old Maude crowded around the pine table.
 
@@ -582,6 +582,8 @@ Grace's quiet knock sounded once against the half-open bedroom doorframe as she 
 
 **Date:** 2003-04-03 at 16:30 America/New_York
 
+![Gathered around the Lawson kitchen island in April 2003, attorney Uncle Vic taps a yellow-highlighted clause in the Pieralta Operational Trust Charter resting flat beside the single unaccompanied airline voucher and Major Luc Thibault's green military leave authorization while Uncles Marty and Paul, Major Luc, Ben, Lucy, Maggie, and Grace celebrate together.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c004-p001-fourteen-tickets-kitchen-island.jpg)
+
 #### 4:30 PM — Jointly and Severally
 
 "Four hours and twelve minutes, baby cousin," Lucy announced from behind her party hat as Uncle Paul wheeled two separate sheet cakes—one rich chocolate fudge for the table, one small decorative candle stand parked right beside Ben's clinical flask—into the dining room. "For four whole hours and twelve minutes this morning, I was a voting, contract-signing legal adult while you were still a minor."
@@ -632,8 +634,6 @@ Across the room, Chantal pressed both palms over her mouth, her eyes turning bri
 
 #### April 11, 2003, 5:45 PM — Fourteen Seats Across the Water
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c004-p001-fourteen-tickets-kitchen-island.jpg (YAML frontmatter image) — April 2003 Lawson kitchen island, Uncle Vic holding up the single unaccompanied AeroSky voucher with a sharp courtroom grin beside the highlighted Trust Charter while Major Luc waves his green CAF leave chit and Ben, Lucy, Maggie, and Grace celebrate around the island; refs ref-group-01-the-quad.jpg, ref-group-02-lawson-uncles.jpg, char-08-major-luc-thibault.jpg.]
-
 Friday evening supper was barely on the stove when a courier envelope arrived from Valdaura's consular processing agent in New York. Inside sat a stiff, two-paragraph letter signed by Senior Heritage Inspector Marc-Antoine Bélanger, acknowledging receipt of Advocada Vilar's notice that the presumptive heir had turned eighteen and intended to inspect the monument prior to June second.
 
 Pinned behind the letter sat a single printed *AeroSky Airlines* paper voucher.
@@ -680,9 +680,11 @@ Uncle Marty looked around the packed kitchen—fourteen people across two famili
 
 **Date:** 2003-04-15 at 11:35 America/New_York
 
-#### 11:35 AM — The Sweet Angel Proviso
+![Beneath the exposed royal-blue steel roof trusses and 'LIONS SPIRIT' banners of the Northwood High School Commons in April 2003, Cafeteria Supervisor Mrs. DeMarco in her white apron and hairnet smiles warmly while offering clean napkins to Ben and Lucy parked wheel-to-wheel at the end of a senior table as Grace checks Ben's stainless-steel thermos beside Maggie and Josée.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c005-p001a-demarco-northwood-commons.jpg)
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c005-p001a-demarco-northwood-commons.jpg (YAML frontmatter image Slide 1) — April 2003 Northwood High Commons under blue roof trusses, Cafeteria Supervisor Mrs. DeMarco in burgundy blouse, white apron, and hairnet smiling warmly at Ben and Lucy (wheel-to-wheel at the end of a senior table with Grace checking Ben's stainless Neurovalin flask and Maggie and Josée beside them, blank laptop lid angled away from camera); refs ref-group-01-the-quad.jpg, northwood_ref_mrs_demarco.jpg.]
+![Beneath the purple-and-gold 'NORTHWOOD HIGH SCHOOL LIBRARY' and 'SILENCE IS OBSERVED - SHHH!' banners, Head Librarian Mrs. Periwinkle in her lavender cardigan points silently to a lower shelf beside miserable senior Josh Riley kneeling next to encyclopedia carts while Ben, Lucy, Maggie, Grace, and Josée roll quietly past toward the historical atlas lectern.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c005-p001b-periwinkle-josh-riley-library.jpg)
+
+#### 11:35 AM — The Sweet Angel Proviso
 
 Rolling thirty yards across the Northwood High School Commons during B-Lunch felt like piloting two manual wheelchairs over a brick washboard inside a jet hangar.
 
@@ -726,8 +728,6 @@ Mrs. DeMarco let out a rich, delighted laugh, tapped two fingers affectionately 
 
 #### 12:15 PM — Mrs. Periwinkle's Third Decimal Place
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c005-p001b-periwinkle-josh-riley-library.jpg (YAML frontmatter image Slide 2 or inline #fullwidth) — April 2003 Northwood High Library beneath 'SILENCE IS OBSERVED - SHHH!' banner, Librarian Mrs. Periwinkle in lavender cardigan supervising miserable senior Josh Riley kneeling beside three encyclopedia carts as Ben and Lucy roll quietly past toward the historical atlas lectern with Maggie, Grace, and Josée; refs ref-group-01-the-quad.jpg, northwood_ref_mrs_periwinkle.jpg.]
-
 Fifteen minutes before the end of lunch block, the five seniors left the rattling grout lines of the Commons behind, passing through the heavy electromagnet-held fire doors toward Stairway A to look up a large-scale relief map of the Bavarian–Bohemian border upstairs in the Northwood Library.
 
 The second Ben's tires and Lucy's narrow high-pressure rims rolled off the Commons tile onto the thin industrial blue carpet of the *Blue Mile*, the physics of the building changed. Carpet drag tugged immediately at Lucy's push-rims like invisible Velcro while open blue corridor lockers narrowed the passing lane down the middle, turning Ben and Lucy into twin pace cars down the center stripe until they reached the Stairway A alcove.
@@ -764,9 +764,9 @@ Ben's right index finger lifted off his keyboard and hovered a quarter inch over
 
 **Date:** 2003-04-16 at 14:30 America/New_York
 
-#### 2:30 PM — The Greatest Field Trip in Tidewater History
+![Inside the vertical walnut-paneled corner office at Northwood High School in April 2003, founding Principal Bernard Morgan chuckles warmly behind his walnut desk beside the crimson-sealed Hague Apostille summons while Uncles Marty, Vic, and Paul sit alongside Major Luc Thibault in rifle-green Canadian Armed Forces service dress and band directors Mr. Panoff and Mr. Terray smile by the window.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c005-p002-bernard-morgan-walnut-desk.jpg)
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e002-c005-p002-bernard-morgan-walnut-desk.jpg (YAML frontmatter image) — April 2003 vertical walnut-paneled Main Office at Northwood High School, founding Principal Bernard Morgan chuckling warmly behind his walnut desk over the crimson-sealed Hague Apostille summons alongside Mr. Panoff and Mr. Terray while Uncles Marty, Vic, and Paul sit beside Major Luc Thibault in rifle-green CAF service dress; refs northwood_ref_bernard_morgan.jpg, ref-group-02-lawson-uncles.jpg, char-08-major-luc-thibault.jpg.]
+#### 2:30 PM — The Greatest Field Trip in Tidewater History
 
 Victor Lawson had argued fiduciary petitions in front of stone-faced circuit court judges from Norfolk to Richmond for eighteen years, yet walking past the counter of the Northwood High School Main Office alongside his two brothers still made him straighten his silk tie like a ninth grader missing a hall pass.
 
@@ -834,6 +834,8 @@ Major Luc stood straight up as the four men rose, tucking his green forage cap u
 
 ![Inside the sunlit glass-and-iron train hall of Puont-Aurel Central station in May 2003, sleek modern European electric passenger trains sit level with wide granite platforms free of fare turnstiles beneath quadrilingual station signage and Valdaura's blue-gold-crimson republican flags.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c001-p001-puont-aurel-central.jpg)
 
+![Outside the thirteenth-century twin-drum limestone barbican of Puorta Principàld at Castèld de Pieralta, an azure-and-gold low-floor TPV Route C1 shuttle bus kneels flush with the right-hand stone curb displaying 'C1 | CASTÈLD DE PIERALTA' as Ben and Lucy roll onto the broad forecourt plaza flanked by Maggie and Grace.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c001-p001b-route-c1-puorta-principald-arrival.jpg)
+
 #### 08:15 — Frankfurt Flughafen Fernbahnhof
 
 The wide glass *Vanguard Elevator* cab descended straight out of Frankfurt Airport's arrivals concourse into a soaring cathedral of curved steel ribs and morning daylight, and the smell of jet fuel vanished behind automatic sliding doors.
@@ -869,8 +871,6 @@ Ten minutes further east at a whisper-quiet hundred and forty kilometers per hou
 ***
 
 #### 11:40 — Koko-Kapsel and Route C1
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c001-p001b-route-c1-puorta-principald-arrival.jpg (Hero Carousel Slide 2 or inline #fullwidth) — Outside Castèld de Pieralta's towering 13th-century twin-drum Puorta Principàld barbican, an azure low-floor TPV Route C1 bus kneels flush with the stone curb displaying amber LED 'C1 | CASTÈLD DE PIERALTA | PUORTA PRINCIPÀLD' on the right-hand RHT curb as Ben and Lucy roll off wheel-to-wheel flanked by Maggie and Grace; refs ref-group-01-the-quad.jpg, loc-24-castle-stepped-baileys-and-tor-granda.jpg.]
 
 Stepping off Car Two onto the broad granite concourse of *Puont-Aurel Central* felt to Uncle Marty like walking into a Swiss watch that somebody had forgotten to put cash registers inside.
 
@@ -922,6 +922,8 @@ As *Route C1* rolled onto the cobbled forecourt plaza before the twin thirteenth
 
 **Date:** 2003-05-03 at 13:10 Europe/Berlin
 
+![In the sunlit stone Middle Bailey of Castèld de Pieralta before the arched oak buttery door of the thirteenth-century wine-hoist tower, Ben and Lucy sit wheel-to-wheel in their manual wheelchairs as Ben points upward, stunning Advocada Elena Vilar, Castellan Laurenz Sèra, and Màster Caspar Ròca.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c002-p001-ben-wine-hoist-buttery-reveal.jpg)
+
 ![Inside the stepped medieval courtyards of Castèld de Pieralta in May 2003, intact thirteenth-century limestone curtain towers crowned with slated timber hoardings rise toward the square Romanesque keep of Tor Granda under clear Alpine skies.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c002-p001a-castle-stepped-baileys.jpg)
 
 ![Tucked on an orchard terrace outside the fourteenth-century rear postern stone wall sits a dilapidated unpainted 1954 gray cinderblock one-bedroom caretaker shed with a rusted tar-patched roof, mildewed weeping walls, and a steep concrete front step.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c002-p001b-1954-cinderblock-residence.jpg)
@@ -929,8 +931,6 @@ As *Route C1* rolled onto the cobbled forecourt plaza before the twin thirteenth
 ![Inside the late Count Aldric's nineteenth-century residential wing, narrow wooden doorways with raised eight-centimeter oak thresholds, antique porcelain Kachelöfen tile stoves, and steep stairs prevent wheelchair passage above the ground floor.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c002-p001c-old-aldric-inaccessible-wing.jpg)
 
 #### 13:10 — Twelve Seventy-Four in Real Stone
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c002-p001-ben-wine-hoist-buttery-reveal.jpg (Hero Carousel Slide 1 or inline #fullwidth) — In La Cort Mezana before the arched oak buttery door of the 13th-century wine-hoist tower, Ben in his matte-charcoal ApexLite wheelchair (blank matte-black back of Pinnacle Vanguard Pro laptop angled toward him) and Lucy wheel-to-wheel in her burgundy rigid chair stun Castellan Laurenz Sèra and Màster Caspar Ròca as Uncle Marty holds his yellow legal pad; refs char-01-ben-brown.jpg, char-02-lucy-lawson.jpg, ref-group-04-valdaura-allies.jpg.]
 
 Waiting ten paces inside the arched L-bend of *Puorta Principàld*—right beneath the square ceiling murder-holes Ben had paused *Siegecraft II* to count when he was nine years old—stood three people who looked nothing like slippery capital bureaucrats.
 
@@ -1018,13 +1018,13 @@ With Lucy's warm hand laced securely through his left fingers and the thick thir
 
 **Date:** 2003-05-05 at 09:15 Europe/Berlin
 
+![In the stone Middle Bailey of Castèld de Pieralta before the arched oak wine-hoist door, Heritage Inspectors Marc-Antoine Bélanger and Geneviève Lavoie freeze pale-faced in stunned shock with Lavoie's silver pen dropped on the flagstones as Grace tilts Ben's matte-black laptop toward them while Ben and Lucy sit wheel-to-wheel beside Maggie and Uncle Marty.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c003-p001-sherbrooke-fr-ca-courtyard-ambush.jpg)
+
 ![In the thirteenth-century stone courtyard of Castèld de Pieralta on a crisp May 2003 morning, impeccably tailored heritage inspectors Marc-Antoine Bélanger and Geneviève Lavoie hold clipboards and wear practiced bureaucratic smiles before the arched oak door of the medieval wine-hoist tower.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c003-p001a-inspectors-belanger-and-lavoie.jpg)
 
 ![Inside the quiet vaulted stone cloister of El Memoriàld de las Lanternas Scuras, forty-six darkened unlit nineteenth-century bronze relief lanterns hang at seventy-five-centimeter seated wheelchair eye level beside a single low golden eternal flame as Ben and Lucy sit wheel-to-wheel in silent reverence with their family, Castellan Laurenz Sèra, and Màster Caspar Ròca.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c003-p001b-stop-one-memoriald-reverence.jpg)
 
 #### 09:15 — The Wine-Hoist Courtyard
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c003-p001-sherbrooke-fr-ca-courtyard-ambush.jpg (upgrade Hero Carousel Slide 1) — In La Cort Mezana before the arched wine-hoist door, Inspector Bélanger's outstretched hand freezes midair before Uncle Marty (holding yellow legal pad) and Lavoie's silver pen drops onto Roman flagstones as Maggie speaks, Lucy rolls wheel-to-wheel beside Ben, and Grace tilts Ben's matte-black laptop screen toward the inspectors' eyes (blank matte-black lid facing camera); refs ref-group-01-the-quad.jpg, char-05-uncle-marty-lawson.jpg, char-18-inspectors-belanger-and-lavoie.jpg.]
 
 The eastern side of *La Cort Mezana* smelled of damp Jurassic limestone and fresh lime mortar, the May morning chill held crisp at eleven degrees Celsius beneath the shadow of the thirteenth-century inner curtain wall. Senior Heritage Inspector Marc-Antoine Bélanger stood squarely before the arched oak doorway of the medieval wine-hoist tower, hands clasped neatly over a burgundy calfskin portfolio, beaming at Uncle Marty with the warm, practiced deference of a five-star concierge greeting lost tourists.
 
@@ -1178,11 +1178,11 @@ Màster Caspar Ròca stared down at the glowing screen for three quiet heartbeat
 
 **Date:** 2003-05-06 at 14:00 Europe/Berlin
 
+![Inside the hushed stone cloister of El Memoriàld de las Lanternas Scuras before the recessed wall of darkened bronze lanterns and the low golden eternal flame, Canada's Ambassador kneels respectfully onto one knee to lay a white edelweiss and red carnation wreath while Major Luc Thibault salutes in rifle-green Canadian Armed Forces dress and Ben, Lucy, Maggie, and Grace observe in silence.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c003-p002-canadian-ambassador-wreath-laying.jpg)
+
 ![Inside the hushed thirteenth-century vaulted stone cloister of El Memoriàld de las Lanternas Scuras at Castèld de Pieralta, forty-six shuttered darkened-bronze relief lanterns sit set into polished Alpine slate at seventy-five-centimeter seated wheelchair eye level beside a single low golden eternal flame.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c003-p002-memoriald-lanternas-scuras.jpg)
 
 #### 14:00 — The Ambassador at Stop One
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c003-p002-canadian-ambassador-wreath-laying.jpg (upgrade YAML frontmatter image) — Inside the stone cloister of El Memoriàld de las Lanternas Scuras before the 46 darkened bronze lanterns and eternal flame, Canada's Ambassador kneels respectfully to 75-centimeter eye level laying a white-and-crimson floral wreath beside Major Luc Thibault in crisp rifle-green CAF service dress, Grand-maman Colette, and Ben and Lucy parked wheel-to-wheel; refs ref-group-01-the-quad.jpg, char-08-major-luc-thibault.jpg, loc-27-memoriald-de-las-lanternas-scuras.jpg.]
 
 Elena Vilar had not exaggerated by five minutes about the six o'clock evening news.
 
@@ -1246,11 +1246,13 @@ Maude grabbed Josée's arm with both hands, bouncing twice on the toes of her sn
 
 **Date:** 2003-05-09 at 10:30 Europe/Berlin
 
+![Inside the sunlit eleventh-century Romanesque Charter Hall of Tor Granda, Uncle Marty signs the unrolled calfskin Sovereign Roll of Succession with a silver fountain pen beside Ben—with Great-Grandpa Thomas's open 1912 brass pocket compass on his tray—and Lucy, witnessed by Maggie, Grace, Uncle Vic, Uncle Paul, and Advocada Elena Vilar.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c004-p001a-charter-hall-roll-signing.jpg)
+
+![Deep on the dead-flat third-century Roman ashlar cellar floor beneath Castèld de Pieralta, two rolled-back stone blocks reveal forty-two untouched beeswax-sealed 1938 Alpine oak chests illuminated by amber work lanterns, with Chest One open showing La Coròna Comtàld and the 1274 Golden Bull as Ben, Lucy, Maggie, Grace, Màster Caspar Ròca, Castellan Laurenz Sèra, and Advocada Elena Vilar gaze inside.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c004-p001b-1938-roman-treasury-vault-unsealing.jpg)
+
 ![Inside the soaring two-story oak-paneled Renaissance Archive Library and Charter wing of Castèld de Pieralta, warm mountain daylight illuminates floor-to-ceiling vellum manuscript shelves, heraldic vault ribs, and flat stone and parquet floors.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c004-p001-renaissance-archive-library.jpg)
 
 #### 10:30 — The Sovereign Roll of Twelve Seventy-Four
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c004-p001a-charter-hall-roll-signing.jpg (Hero Carousel Slide 1) — Inside the vaulted 1274 limestone Charter Hall of Tor Granda, Ben in his matte-charcoal ApexLite wheelchair (blank matte-black laptop lid angled toward him) sits beside Uncle Marty signing the massive illuminated vellum Sovereign Roll of Succession with a silver pen while Lucy, Maggie, Grace, Uncle Vic, Uncle Paul, and Advocada Elena Vilar witness; refs ref-group-01-the-quad.jpg, ref-group-02-lawson-uncles.jpg, char-15-elena-vilar.jpg.]
 
 Sunlight slanted down through deep, splayed eleventh-century Romanesque lancet windows into the Ground-Floor Feudal Charter Hall of *Tor Granda*, catching motes of limestone dust above an oak trestle table older than the discovery of America.
 
@@ -1289,8 +1291,6 @@ Elena Vilar, Laurenz Sèra, and Màster Caspar Ròca, however, hadn't moved towa
 ***
 
 #### 11:45 — October Nineteen Thirty-Eight
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c004-p001b-1938-roman-treasury-vault-unsealing.jpg (Hero Carousel Slide 2 or inline #fullwidth) — Deep on Castèld de Pieralta's dead-flat 3rd-century Roman ashlar cellar floor, warm amber work lanterns illuminate two rolled-back 360-kilogram stone blocks revealing 42 untouched beeswax-sealed zinc-lined Alpine oak chests from 1938, with Chest 1 open showing the 1274 Golden Bull and gold-and-pearl Coròna Comtàld as Ben and Lucy roll wheel-to-wheel across the flat stone threshold with Caspar Ròca, Laurenz Sèra, and their family; refs ref-group-01-the-quad.jpg, ref-group-04-valdaura-allies.jpg.]
 
 Reached down a wide, gently sloped fourteenth-century drayage ramp originally cut for rolling two-hundred-liter oak wine casks straight beneath the keep without a single stair step, the third-century Roman foundation level of *Castèld de Pieralta* felt cool, dry, and timeless as bedrock.
 
@@ -1332,9 +1332,11 @@ Lucy looked from the worthless brick of dictator scrip to the *₠50* sanctuary 
 
 **Date:** 2003-06-14 at 10:00 America/New_York
 
-#### 10:00 AM — Royal Purple and Gold
+![Beneath the royal-purple and gold 'NORTHWOOD HIGH SCHOOL — CLASS OF 2003' banner at the Virginia Beach Pavilion on June 14, 2003, retiring founding Principal Bernard Morgan kneels warmly onto one knee to clasp Ben's forearm beside birthday-twin Lucy in their manual wheelchairs, purple robes, and gold honor cords while Maggie, Grace, and Josée applaud beside them.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c005-p001a-northwood-graduation-bernard-stage.jpg)
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c005-p001a-northwood-graduation-bernard-stage.jpg (YAML frontmatter image) — June 14, 2003 Northwood High Commencement stage at the Virginia Beach Pavilion draped in purple and gold banners, retiring founding Principal Bernard Morgan in academic regalia leaning warmly down to shake Ben's hand in his matte-charcoal wheelchair in royal-purple cap and gown with gold honor cords while birthday-twin Lucy in her matching purple gown and burgundy wheelchair beams beside him along with Maggie, Grace, and Josée; refs ref-group-01-the-quad.jpg, char-13-josee-thibault.jpg, northwood_ref_bernard_morgan.jpg.]
+![At a sunny June 14, 2003 Kempsville backyard graduation cookout beneath 'CLASS OF 2003' banners, Major Luc Thibault reads his pale-green Ottawa Outcan Valdaura posting teletype with Chantal hugging his arm while Grand-maman Colette, Valérie, Karine, Josée, Maude, Ben, Lucy, Maggie, and Grace celebrate around the picnic table.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c005-p001b-kempsville-backyard-outcan-orders.jpg)
+
+#### 10:00 AM — Royal Purple and Gold
 
 The brass section of Mr. Steven Panoff's Northwood High Symphonic Band sent *Pomp and Circumstance* rolling high into the white steel trusses of the Virginia Beach Pavilion hall, vibrating cleanly up through the portable aluminum ADA stage ramp at the left edge of the commencement platform.
 
@@ -1363,8 +1365,6 @@ Behind them, *"Margaret Claire Lawson"*, *"Grace Marie Lawson"*, and *"Josée Ma
 ***
 
 #### 3:15 PM — Outcan Valdaura
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e003-c005-p001b-kempsville-backyard-outcan-orders.jpg (inline #fullwidth) — Sunny June 14, 2003 afternoon across the shared Kempsville backyard patio draped in purple-and-gold 'Class of 2003' banners, Major Luc Thibault holding open his official Ottawa DND 'POSTING MESSAGE — OUTCAN VALDAURA' teletype sheet with Chantal hugging his arm while Ben and Lucy in unzipped purple graduation gowns over casual clothes celebrate beside Maggie, Grace, Josée, Maude, Grand-maman Colette, and Uncles Marty, Vic, and Paul; refs ref-group-01-the-quad.jpg, ref-group-03-thibault-family.jpg.]
 
 By three-fifteen that afternoon, folding picnic tables bridged the thirty-foot concrete apron linking the Lawson and Thibault back porches, purple-and-gold *CONGRATULATIONS CLASS OF 2003* banners fluttered between the two garages, and Uncle Marty was flipping burgers on the charcoal grill twenty feet downwind so not a whiff of smoke drifted toward Ben's shaded umbrella table.
 
@@ -1502,9 +1502,9 @@ On Ben's angled screen, *WritePad* flashed back before the glass elevator doors 
 
 **Date:** 2003-10-07 at 07:20 Europe/Berlin
 
-#### 07:20 — The Early-Bird Tourist at the Postern Gate
+![On a crisp 07:20 October 2003 morning outside the rebuilt Alpine-limestone residence at Castèld Postèrna, an azure-and-gold low-floor TPV Route C1 shuttle bus kneels at the right-hand stone curb displaying 'C1 | CASTÈLD POSTÈRNA' as a bewildered tourist in a bucket hat and yellow gaiters steps off among flour-carrying bakers, Màster Caspar Ròca pointing politely with a trowel, and Ben, Lucy, Maggie, and Grace waiting for morning university classes.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e004-c002-p001-posterna-morning-commute-tourist-gag.jpg)
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e004-c002-p001-posterna-morning-commute-tourist-gag.jpg (YAML frontmatter image) — Crisp October 2003 07:20 morning outside the rear orchard limestone postern entrance (Castèld Postèrna), an azure low-floor TPV Route C1 bus stopped at the right-hand RHT curb displaying amber LED 'C1 | CASTÈLD POSTÈRNA | SERVICI LOCÀLD' as a baffled guidebook-toting tourist in a bucket hat steps off among sleepy bakers carrying flour sacks, Màster Caspar Ròca with trowels, and Ben, Lucy, Maggie, Grace, Josée, Valérie, Karine, and Maude in everyday jeans, hoodies, and backpacks waiting for school; refs ref-group-01-the-quad.jpg, loc-22b-2003-rebuilt-limestone-residence.jpg, char-17-caspar-roca.jpg.]
+#### 07:20 — The Early-Bird Tourist at the Postern Gate
 
 Crisp seven-degree October mist clung to the apple boughs behind the rear postern courtyard at seven-twenty on Tuesday morning as an azure low-floor *TPV* coach hissed around the mossy service bend, displaying its pre-opening local commuter header in glowing amber:
 
@@ -1584,11 +1584,11 @@ Ben's shoulders relaxed completely inside his familiar five-woman perimeter as G
 
 **Date:** 2003-10-27 at 09:30 Europe/Berlin
 
+![High atop the sunlit crenellated limestone parapet of Castèld de Pieralta's thirteenth-century Eastern Watchtower on a private October Maintenance Monday, Ben and Lucy sit wheel-to-wheel gazing seventy meters down across unbroken Alpine pine forest toward distant Checkpoint Delta while athletic sisters Valérie and Karine stand proudly behind them with Maggie, Grace, and Major Luc Thibault.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e004-c003-p001-eastern-watchtower-parapet-view.jpg)
+
 ![High atop a sheer seventy-meter pine-forested limestone spur in Republica de Valdaura, the intact concentric medieval baileys, slated curtain towers, and square Romanesque keep of Castèld de Pieralta overlook untouched evergreen slopes with the preserved canopies of Checkpoint Delta visible one point five kilometers east down the distant valley.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e004-c003-p001-pieralta-ridge-aerial.jpg)
 
 #### 09:30 — Synchronized Up the Eastern Watchtower
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e004-c003-p001-eastern-watchtower-parapet-view.jpg (Hero Carousel Slide 2 or inline #fullwidth) — High atop the sunlit crenellated limestone parapet of Castèld de Pieralta's 13th-century Eastern Watchtower on a private Maintenance Monday, Ben and Lucy sit wheel-to-wheel in their reassembled manual wheelchairs looking 70 meters down and 1.5 kilometers east across unbroken Alpine pine forest toward the distant canopies of Checkpoint Delta as athletic sisters Valérie and Karine stand proudly behind them with Maggie, Grace, and Major Luc Thibault pointing out his 1987 Cold War liaison post; refs ref-group-01-the-quad.jpg, char-08-major-luc-thibault.jpg, casteld_de_pieralta_aerial_master_v2_1797116716480.jpg.]
 
 Fourth Monday of October meant the massive oak leaves of *Puorta Principàld* stayed bolted shut from dawn to midnight, every salaried Valdauran tour guide, ticket clerk, and pastry baker enjoyed their guaranteed weekly day off, and all seven point two hectares of *Castèld de Pieralta* belonged solely to the family.
 
@@ -1672,11 +1672,11 @@ Parked wheel-to-wheel at Station One with a soft fleece blanket draped across bo
 
 **Date:** 2003-11-29 at 10:00 Europe/Berlin
 
+![Inside the step-free third-century Roman barrel-vaulted cellar of La Galaria del Tesòr, warm fiber-optic spotlights illuminate seventy-five-centimeter canted vitrines displaying La Coròna Comtàld, Roman gold coins, and illuminated manuscripts at seated eye level for a delighted eight-year-old boy in a blue pediatric wheelchair as Ben, Lucy, Maggie, and Grace smile across the wide flat stone lane.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-galaria-del-tesor-75cm-vitrines.jpg)
+
 ![On the sunlit stone ramparts of Castèld de Pieralta overlooking the Alpine gorge and a distant banking NATO cargo aircraft, Ben and Lucy sit wheel-to-wheel in their manual wheelchairs flanked by cousins Maggie and Grace beneath soaring concentric thirteenth-century towers.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg)
 
 #### 10:00 — Europe's Biggest Museum Headline
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-galaria-del-tesor-75cm-vitrines.jpg (upgrade YAML frontmatter image or Hero Carousel Slide 2) — Inside the step-free third-century Roman barrel-vaulted stone cellar of La Galaria del Tesòr, warm fiber-optic museum lighting illuminates seventy-five-centimeter canted ballistic-glass vitrines displaying the 14th-century gold-and-pearl Coròna Comtàld, 1274 Golden Bull, illuminated manuscripts, and 1889 Escùd Valdauràn Specimen 0001 along wide two-meter wheelchair lanes as Ben and Lucy watch an eight-year-old boy in a pediatric wheelchair view the treasures straight at eye level; refs ref-group-01-the-quad.jpg, loc-20-tunnel-and-wine-hoist-lift.jpg.]
 
 When three Munich art-history professors and a curator from Vienna first telephoned Laurenz Sèra in October asking whether VIP museum press could purchase "express treasury-only tickets" to view the newly unsealed nineteen thirty-eight Valbrun hoard without walking the full castle route, Uncle Marty hadn't even needed to ask Elena Vilar before giving Ben's answer.
 
@@ -1740,9 +1740,9 @@ Ben watched the eight-year-old boy from Regensburg roll happily out of the Stabl
 
 **Date:** 2003-12-08 at 16:15 Europe/Berlin
 
-#### 16:15 — Torchlight on Quiet Snow
+![At December 2003 twilight inside snow-dusted La Cort Bassa beneath Castèld de Pieralta's limestone towers and slated hoardings, steady amber lanterns and smokeless braziers light widely spaced timber Christkindlmarkt stalls along a snow-cleared lane during the quiet Second-Monday Sensory-Friendly Preview as Ben and Lucy roll side by side holding warm spiced cider mugs flanked by Maggie and Grace.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e004-c004-p002-sensory-christkindlmarkt-courtyard.jpg)
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e004-c004-p002-sensory-christkindlmarkt-courtyard.jpg (YAML frontmatter image) — Early December 2003 twilight across snow-dusted La Cort Bassa beneath Castèld de Pieralta's medieval limestone towers, warm steady amber lanterns and iron braziers illuminate spaced timber Christkindlmarkt stalls along wide snow-cleared two-meter cobble lanes during the quiet Second-Monday Sensory-Friendly Preview (El Diluns Sensa Barreras) as Ben in his winter coat and matte-charcoal wheelchair and Lucy wheel-to-wheel in her burgundy chair share warm non-alcoholic spiced cider mugs checked by Maggie and Grace alongside a few peaceful families and wheelchair users; refs ref-group-01-the-quad.jpg, loc-24-castle-stepped-baileys-and-tor-granda.jpg.]
+#### 16:15 — Torchlight on Quiet Snow
 
 On Friday, Saturday, and Sunday evenings in December—while *Tor Granda* and the unheated Renaissance State Rooms stayed sealed behind wool conservation curtains—*La Cort Bassa* and *La Cort Mezana* roaringly welcomed half of eastern Bavaria, Puont-Aurel, and *Valdaura Joint NATO Air Base*.
 
@@ -1814,9 +1814,9 @@ Rolling side by side with Lucy back across the zero-threshold orchard doors into
 
 **Date:** 2004-01-22 at 10:45 Europe/Berlin
 
-#### 10:45 — Zero Cameras at the Postern Gate
+![Inside the warm, lantern-lit Romanesque limestone Charter Hall of Castèld de Pieralta during quiet January 2004 winter lockup, eighteen-year-old Ben and Lucy present a ribbon-tied parchment 'Honorary Guardian of Pieralta' scroll at seated wheelchair eye level to beaming nine-year-old Lukas in his wool knit cap and pediatric wheelchair beside his parents, Grand-maman Colette, Maggie, and Grace.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c001-p001-golden-star-wish-charter-hall.jpg)
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c001-p001-golden-star-wish-charter-hall.jpg (YAML frontmatter image) — Inside the warm, lantern-lit 1274 limestone Charter Hall of Castèld de Pieralta during quiet January winter lockup with zero press cameras, 18-year-old Ben in his matte-charcoal ApexLite wheelchair (blank matte-black laptop lid angled toward him) and Lucy wheel-to-wheel in her burgundy chair present a crimson-wax-sealed parchment 'Honorary Guardian of Pieralta' scroll at seated eye level to a smiling nine-year-old boy in a woolen knit cap and pediatric wheelchair beside his parents, Maggie, Grace, and Grand-maman Colette; refs ref-group-01-the-quad.jpg, char-09-grand-maman-colette.jpg.]
+#### 10:45 — Zero Cameras at the Postern Gate
 
 From December twenty-fourth through March thirty-first, *Castèld de Pieralta* stayed locked tight to the public behind two-meter snowbanks and heavy winter conservation shutters.
 
@@ -1894,11 +1894,11 @@ Ben rested both wrists smoothly on his *Pinnacle Vanguard Pro* palm rest and typ
 
 **Date:** 2004-04-03 at 09:10 Europe/Berlin
 
+![Inside the wide-windowed accessibility bay of a blue-and-ivory BohemiaRail EuroRapid coach gliding nonstop at 120 km/h into Czechia in April 2004, Major Luc Thibault in a civilian herringbone jacket gazes quietly out the panoramic window at the reforested green border hillside and permanently swung-open rusted Cold War gate posts alongside nineteen-year-old Ben, Lucy, Maggie, and Grace.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c002-p001b-bohemiarail-major-luc-window.jpg)
+
 ![Historical late-1980s Cold War view of Checkpoint Delta (Puorta d'Orient facing Brod nad Lesy) in the Alpine river pass one point five kilometers east of Castèld de Pieralta's distant cliff silhouette, showing long queues of TIR freight trucks, watchtowers, and the fenced razor-wire rail-inspection cage that once locked international trains for ninety minutes.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c002-p001-checkpoint-delta-1988-cold-war.jpg)
 
 #### 09:10 — Platform One Preclearance
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c002-p001b-bohemiarail-major-luc-window.jpg (Hero Carousel Slide 2 or inline #fullwidth) — Inside the modern wide-windowed accessibility bay of a blue-and-white BohemiaRail EuroRapid passenger coach gliding at 120 km/h through the permanently swung-open Cold War rail gates of Svatý Brod in April 2004, Major Luc Thibault in civilian tweed jacket leans quietly beside nineteen-year-old Ben and Lucy's wheelchairs looking out at the sunlit reforested border ridge where razor wire once stood, with Maggie and Grace across the table; refs ref-group-01-the-quad.jpg, char-08-major-luc-thibault.jpg.]
 
 "Nineteen years and three hours old, baby cousin," Lucy announced brightly on Saturday morning, April third, tapping her burgundy push-rim against Ben's footplate inside the glass modular pavilion enclosing Platform One at *Puont-Aurel Central*. "Last April we celebrated with sheet cake in Kempsville. This April we're crossing the old Iron Curtain before lunch."
 
@@ -1974,9 +1974,9 @@ Side by side at the garden oak table with the Plzeň city archivist laying out t
 
 **Date:** 2004-04-19 at 13:30 Europe/Berlin
 
-#### 13:30 — Return of Pendragon Interactive
+![Inside the sunlit two-story oak-paneled Renaissance Archive Library of Castèld de Pieralta in April 2004, nineteen-year-old Ben—with his 1993 Siegecraft II CD-ROM jewel case resting beside his laptop—and Lucy grin from their wheelchairs as Maggie and Grace hand Ben's fourteen-point historical bug list to delighted Pendragon Interactive developers Paul Takahashi, Marcus Vance, and Anne Lindqvist beside laughing Màster Caspar Ròca.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c003-p001-siegecraft-ii-pendragon-crew-visit.jpg)
 
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c003-p001-siegecraft-ii-pendragon-crew-visit.jpg (YAML frontmatter image) — Inside the sunlit two-story 15,000-volume Renaissance Archive Library of Castèld de Pieralta right outside the glazed freestanding aerospace-aluminum wine-hoist lift door, 19-year-old Ben in his matte-charcoal wheelchair (holding a worn 1993 Siegecraft II CD-ROM jewel case beside his blank-backed matte-black laptop) and Lucy wheel-to-wheel in her burgundy chair hand a printed fourteen-point historical bug list to three delighted forty-something Californian game developers while Màster Caspar Ròca grins beside them; refs ref-group-01-the-quad.jpg, loc-25-renaissance-archive-library.jpg, char-17-caspar-roca.jpg.]
+#### 13:30 — Return of Pendragon Interactive
 
 When three jet-lagged forty-something Californians in faded denim jackets and lanyard passes stepped off the *13:20* fare-free *Route C1* shuttle outside *Puorta Principàld* on a closed third Monday in April, Màster Caspar Ròca took one look at the gray-bearded cameraman carrying a vintage Betacam lens bag and burst out laughing across twenty meters of cobbles.
 
@@ -2042,6 +2042,8 @@ Across *Quantum WritePad*, Ben typed one happy parting promise for the three gam
 
 ![At the authentically preserved Checkpoint Delta (Puorta d'Orient) Cold War Border Memorial Museum one point five kilometers east of Castèld de Pieralta in May 2004, preserved 1980s inspection canopies, the white 1968 boundary stripe, NATO liaison booth, and radiation portals stand beside a step-free glass archival pavilion beneath reforested European Green Belt hills.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c004-p001-checkpoint-delta-2003-museum.jpg)
 
+![Beneath Canopy Two of the preserved Checkpoint Delta Cold War Border Memorial Museum with Castèld de Pieralta visible high on its distant forested cliff ridge, nineteen-year-old Ben and Lucy examine the hinged-open 1983 hollowed Bohemian spruce log holding preserved pediatric leg braces behind a seventy-five-centimeter display console alongside Major Luc Thibault, Maggie, and Grace.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c004-p001b-checkpoint-delta-hollow-spruce-log.jpg)
+
 #### 13:15 — Three Pillars on the Left and Right Pages
 
 Inside Seminar Hall Four at *Universitàld Nacionàld de Valdaura*, nobody ever studied a dictatorship from a sanitized summary paragraph.
@@ -2067,8 +2069,6 @@ Grand-maman Colette, auditing from a visitor chair beside Uncle Marty at Profess
 ***
 
 #### 15:10 — Canopy Two and the False-Border Strip
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c004-p001b-checkpoint-delta-hollow-spruce-log.jpg (Hero Carousel Slide 2 or inline #fullwidth) — Under Canopy Two of the preserved Checkpoint Delta Cold War Border Memorial Museum with Castèld de Pieralta visible high on its forested cliff 1.5 km west, Ben and Lucy sit wheel-to-wheel examining the preserved 1983 hollowed Bohemian spruce timber-truck log at a 75-centimeter archival console alongside Major Luc Thibault, Uncle Marty, Maggie, and Grace; refs ref-group-01-the-quad.jpg, char-08-major-luc-thibault.jpg, checkpoint_delta_2003_preserved_museum_v3_1797117057824.jpg.]
 
 Stepping off *TPV Regio R1* at *Gara de Puorta d'Orient* one point five kilometers east of *Castèld de Pieralta*'s sunlit limestone crag felt like walking onto a movie set where somebody had hit pause on November ninth, nineteen eighty-nine.
 
@@ -2116,6 +2116,8 @@ Ben looked from the tiny leg braces under Canopy Two to the four-hundred-meter F
 
 **Date:** 2004-05-15 at 08:30 Europe/Warsaw
 
+![At golden May 2004 sunset on the step-free limestone Eastern Palace Terrace of Castèld de Pieralta overlooking the emerald Alpine river gorge beneath Valdaura's blue-gold-crimson republican tricolor, Pieralta's azure castle banner, and the bronze Sanctuary Bell in its stone belfry, nineteen-year-old Ben and birthday-twin Lucy sit wheel-to-wheel holding hands surrounded by all twelve other members of their united Lawson and Thibault family.]({{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c004-p002-eastern-terrace-sanctuary-bell-sunset.jpg)
+
 #### 08:30 — Stage Three
 
 Pale May mist hung low over flat green Polish birch meadows five hundred and twenty kilometers east of Valdaura as the overnight *UNV* academic charter sleeper train braked silently at Oświęcim, and the state-funded dual-lift motorcoach carried Seminar Four the final three kilometers in complete silence.
@@ -2143,8 +2145,6 @@ Uncle Marty knelt right down on one knee on the paving stones beside Ben's footr
 ***
 
 #### May 16, 2004, 17:30 — Puorta Sempre Avièrta
-
-[Note to the AI: Pending 16x9 Image — Target {{CDN}}/raggiesoft-books/images/scenes/pieralta/e005-c004-p002-eastern-terrace-sanctuary-bell-sunset.jpg (YAML frontmatter image) — Golden May 2004 sunset on the step-free stone Eastern Terrace of Castèld de Pieralta overlooking the peaceful emerald Alpine gorge and open borderless valley toward Bohemia under flying Valdauran republican and azure split-tower sanctuary banners, nineteen-year-old Ben and birthday-twin Lucy sit wheel-to-wheel holding hands surrounded by all twelve members of their united Lawson and Thibault family as Màster Caspar Ròca and Laurenz Sèra smile beside the chapel belfry arch; refs ref-group-01-the-quad.jpg, ref-group-02-lawson-uncles.jpg, ref-group-03-thibault-family.jpg.]
 
 Golden Sunday evening sunlight poured warm and slanting across the step-free limestone flagstones of *Castèld de Pieralta*'s Eastern Palace Terrace—seventeen degrees Celsius, smelling of blooming Alpine apple orchards, pine resin, and cinnamon *Krapfen* cooling down in the Bakehouse ovens.
 
