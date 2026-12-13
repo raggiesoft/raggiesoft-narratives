@@ -7,15 +7,15 @@ date: "1999-06-02"
 time: "20:45 EDT"
 location: "Evans Residence, Kempsville & Princess Anne Neighbourhood Landlines, & Northwood High School Room 214 / Locker Bays (Virginia Beach, Virginia)"
 sender: "RaggieSoft Backstage Companion Dossier"
-recipient: "Readers of Crimson Node (Book 1, Chapter 9: Senior Honors Night)"
-relatedBookUrl: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts"
-relatedBookLabel: "Book 1, Chapter 9: The Fitting & Eighty-Two T-Shirts"
+recipient: "Readers of Crimson Node (Book 2, Chapter 10: Senior Honors Night)"
+relatedBookUrl: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-10-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts"
+relatedBookLabel: "Book 2, Chapter 10: The Fitting & Eighty-Two T-Shirts"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg"
 imageAlt: "Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller—wearing a heather-gray cotton t-shirt, dark athletic pants, and sneakers—pauses his manual wheelchair in wide-eyed astonishment with six-foot-four sister Sarah Miller beaming behind him as Courtney Evans and the entire senior honoree section greet him in everyday jeans, cotton t-shirts, and sneakers while Principal Bernard Morgan holds up a firm palm to shut down two fuming Central Office administrators in pinstripe suits."
 summary: "How word spread silently across all eighty-two Senior Honors Night medalists between 8:45 PM on Wednesday, June 2 and 6:00 PM on Thursday, June 3, 1999—including the plain-English morning briefing that convinced the twenty-six quiet academic, band, and working-shift seniors who hadn't attended Senior Prom why ditching suits and evening dresses was the only way to shield Matt Miller from Central Office."
 ---
 
-> **Archival Note:** In [***Book 1, Chapter 9: The Fitting & Eighty-Two T-Shirts***](https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts), the mainline narrative stays strictly with **Matt** and **Sarah Miller** from Matt's Wednesday-afternoon tuxedo panic attack straight to `6:25 PM` on Thursday evening—so readers walk through the auditorium double doors expecting formalwear right alongside Matt. This Backstage dossier reconstructs the twenty-two off-screen hours across Virginia Beach that turned one medical waiver into eighty-two cotton t-shirts.
+> **Archival Note:** In [***Book 2, Chapter 10: The Fitting & Eighty-Two T-Shirts***](https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-10-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts), the mainline narrative stays strictly with **Matt** and **Sarah Miller** from Matt's Wednesday-afternoon tuxedo panic attack straight to `6:25 PM` on Thursday evening—so readers walk through the auditorium double doors expecting formalwear right alongside Matt. This Backstage dossier reconstructs the twenty-two off-screen hours across Virginia Beach that turned one medical waiver into eighty-two cotton t-shirts.
 
 ---
 

@@ -19,7 +19,7 @@ Following the sudden, unexplained departure of Heather at the Downtown Transit S
 
 The systemic shock completely severed Matt's baseline motor functions. He lost all capacity for independent movement.
 *   **Mobility Loss:** He was entirely unable to grip the push-rims of his manual wheelchair. If he was placed in the chair, his arms simply hung limp at his sides. 
-*   **Total ADL Support:** His care requirements expanded far beyond his standard baseline (such as his MACE routine or basic transfer assistance). He could not hold a cup, utilize his AAC device, or manage basic hygiene.
+*   **Total ADL Support:** His care requirements expanded far beyond his standard baseline (such as his MACE routine or basic transfer assistance). He could not hold a cup, type into Quantum WritePad on his Vanguard LogicPad, or manage basic hygiene.
 *   **Hand-Feeding:** His dyspraxia made chewing and swallowing require conscious effort that he no longer possessed. During periods of numbness, his sister and cousins had to sit on the floor with him, gently hand-feeding him soft foods (like applesauce or broth) and syringing water into his mouth to keep him hydrated.
 
 The absolute severity of the crash required the total mobilization of the Kids House. All seven women dropped their personal schedules, functioning as a single, decentralized life-support network.

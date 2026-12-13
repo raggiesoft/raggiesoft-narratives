@@ -40,11 +40,11 @@ For the cousins, this was the equivalent of being slipped off their leashes. The
 
 When Trent pulled his car into the driveway, he was immediately on edge. He was profoundly confused as to why Chloe and her adult cousins referred to their home as the "Kids House," completely lacking the spatial and familial context that Casper and Katrina lived in the "Adults House" right next door.
 
-The living room was in its standard operational configuration: no furniture, just a massive puppy pile of sleeping bags, heavily breathing Huskies, and a mountain of Chinese takeout. The first VHS tape of *Titanic* was playing on the heavy CRT television.
+The living room was in its standard operational configuration: no furniture, just a massive puppy pile of sleeping bags, heavily breathing Huskies, and a mountain of Chinese takeout. The first VHS tape of *The Final Note* was playing on the heavy CRT television.
 
 Trent, desperately trying to assert dominance, decided the best way to bond with Matt was to act like a complete slob. Assuming that Matt, being disabled, would be a messy eater, Trent aggressively crushed his takeout, talking with his mouth full and wiping grease on his jeans in a failed attempt at macho camaraderie. Matt completely ignored him, continuing to eat his own order of Honey Chicken, white rice, and broccoli with mathematical, spotless precision.
 
-About halfway through the evening, the movie reached its most infamous climax on Tape 1. The room went quiet as Leonardo DiCaprio readied his charcoal and Kate Winslet dropped her robe. 
+About halfway through the evening, the movie reached its most famous stateroom climax on Tape 1. The room went quiet as sketch artist Julian Avery readied his charcoal and Clara Pemberton dropped her silk dressing robe. 
 
 Trent shifted uncomfortably on the couch. Being an insecure, hyper-sexualized 1990s frat bro sitting in a room full of his girlfriend's female relatives, he was already sweating. He immediately looked down at the floor, expecting eighteen-year-old Matt to be staring wide-eyed at the screen like a typical, hormone-driven teenager. 
 
@@ -52,13 +52,13 @@ Instead, Matt was completely unbothered.
 
 Because Matt lived in a house with zero privacy, where his sister and cousins regularly changed clothes, showered, and helped him bathe in an entirely communal setting, he was completely desensitized to female nudity. His autistic brain didn't register the scene as sexual; it registered it as functional. To Matt's internal processor, a nude female usually just meant it was time for his bath. Since the water wasn't running, the visual input was deemed irrelevant, and he simply kept eating his rice.
 
-At the *exact second* Jack’s charcoal hit the paper on the TV, a sticky piece of Honey Chicken slipped from Matt’s chopsticks and landed squarely on his shirt. 
+At the *exact second* Julian's charcoal hit the paper on the TV, a sticky piece of Honey Chicken slipped from Matt’s fork and landed squarely on his shirt. 
 
 Because Matt was lying flat on the floor and was entirely non-ambulatory, removing a form-fitting, sticky t-shirt required a standard, two-person clinical leverage system. 
 
 Without breaking eye contact with the television, Chloe crawled over, straddled Matt’s legs, and sat her weight firmly on his waist to act as a physical anchor. Simultaneously, Emily slid in behind Matt, hooking her arms under his armpits to hoist his head and torso off the carpet. With Matt’s lower half secured by Chloe’s body weight and his upper half elevated by Emily, Chloe reached her hands down to the very bottom hem of Matt’s shirt—right at his waistband—ready to pull it up while Shiloh grabbed a clean one.
 
-Trent’s neurotypical brain completely short-circuited. The juxtaposition of the intense romantic intimacy on the screen and the clinical physical pragmatism on the floor was too much. He conflated the two. He didn't see a highly efficient, platonic ADL transfer; he saw his girlfriend straddling another man’s hips and grabbing his waistband while Kate Winslet posed naked in the background.
+Trent’s neurotypical brain completely short-circuited. The juxtaposition of the intense romantic intimacy on the screen and the clinical physical pragmatism on the floor was too much. He conflated the two. He didn't see a highly efficient, platonic see-saw fulcrum transfer; he saw his girlfriend straddling another man’s crotch and grabbing his waistband while Clara Pemberton posed undressed in the background.
 
 Trent jumped up, completely invading the clinical workspace. 
 *"Whoa, boundaries, babe!"* he snapped, grabbing Chloe's shoulder. *"He’s a grown guy. I don't really like another dude touching you like that. You're practically grabbing his junk."*
