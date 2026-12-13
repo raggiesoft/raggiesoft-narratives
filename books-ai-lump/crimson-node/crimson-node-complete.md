@@ -22,7 +22,7 @@ In the top-left square, a cartoon stick figure held an orange cup above the prin
 
 Three hours earlier, before David and Linda had finished loading the station wagon back in Virginia Beach for the three-hour birthday drive up Interstate 64—the trip everyone in the house simply called going to Charlottesville—Matt had watched Uncle Casper open the steel breaker panel in the garage. Matt had wanted to ask why two copper ground bus bars ran parallel down opposite walls of the box instead of sharing a single neutral lug. He had spent forty minutes of the drive west holding the entire wiring diagram cleanly in his head, tracing each branch circuit down to its amperage rating.
 
-There was no square on the beige plastic box for *parallel ground bus bars*. There was no square for *why does Aunt Katrina's station wagon idle rough when the air-conditioning compressor kicks on*, or *Shiloh cheated at Mario Kart by unplugging my controller with her toe*, or *stop talking to me three octaves higher than you talk to my sister*.
+There was no square on the beige plastic box for *parallel ground bus bars*. There was no square for *why does Aunt Katrina's station wagon idle rough when the air-conditioning compressor kicks on*, or *Shiloh cheated on the bridge level of Super Star Brothers by unplugging my controller with her toe*, or *stop talking to me three octaves higher than you talk to my sister*.
 
 "The regional speech specialist said we're supposed to model the core icons all weekend before his evaluation next month," Linda said gently from the kitchen doorway, holding a dish towel with hopeful, tired eyes—the eyes of a mother who had spent eight years fighting insurance clerks for anything that promised her little boy a bridge out of silence. "Go ahead and show Aunt Katrina how it works, Matty. Tell everybody if you want juice with your birthday cake."
 
@@ -104,7 +104,99 @@ Lying awake for twenty quiet minutes listening to the box fan hum and watching t
 
 She was going to learn every muscle, every medication, every airway check, and every piece of medical law the grown-ups knew. She was going to become a nurse, and one day a doctor, and as long as both of them were breathing on this earth, Matt Miller was never going to wake up scared in the dark alone.
 
-## Chapter 2: The First-Floor Anchor – 1995 to 1997
+## Chapter 2: Super Nova Sixteen & The Matt Test – November 1994
+
+### Mode-Seven Vectors, Two-Player Co-Op & The Living-Room Firewall
+
+**Date:** 1994-11-26 at 15:15 America/New_York
+
+[Note to the AI: IMAGE_QUEUE #01 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c002-p001-super-nova-16-crt-coop-1994.jpg | placement: YAML hero image + image_alt | refs: matt-miller.jpg, shiloh-brooks.jpg, jessica-brooks.jpg | scene: Warm November 1994 Albemarle County family living room afternoon; thirteen-year-old Matt Miller in his manual wheelchair and thirteen-year-old birthday-twin cousin Shiloh Brooks sitting cross-legged in ankle-foot orthotics on a braided rug hold wired gray sixteen-bit gamepads connected to a gray-and-purple Super Nova 16 console plugged directly into a heavy wood-grain twenty-seven-inch scanline CRT television displaying a vibrant 16-bit jungle platformer level, while fourteen-year-old Jessica Brooks sits nearby inspecting a game cartridge circuit manual.]
+
+#### Saturday, November 26, 1994 (3:15 PM) — Zero Milliseconds of Lag
+
+The heavy gray plastic game cartridge seated itself inside the top slot of the Super Nova 16 with a deep, authoritative mechanical thunk, and thirteen-year-old Matt Miller pushed the rigid purple power switch straight forward with the heel of his thumb until it snapped cleanly into lock.
+
+Across the braided living-room rug of Aunt Katrina and Uncle Casper's Albemarle County house, the twenty-seven-inch cathode-ray-tube television answered instantly. First came the faint, crystalline fifteen-kilohertz flyback whine that Matt could hear three seconds before anyone else in the hallway, followed by the soft crackle of static electricity lifting the fine hairs along his knuckles, and then a razor-sharp grid of glowing horizontal scanlines organizing sixteen-bit color across curved glass.
+
+Cold late-November rain drummed steadily against the bay window outside, turning the leftover Thanksgiving afternoon into an unbroken indoor sanctuary.
+
+"Controller Two plugged in and untangled from my brace strap—no accidental sabotage claims this year, Miller," thirteen-year-old Shiloh grinned, dropping gracefully onto a corduroy floor cushion directly beside Matt's left wheel and resting her shoulder warmly against his armrest as she wrapped both hands around the rounded gray gamepad.
+
+Matt let out a bright, rhythmic chuckle against his padded chest strap and curled his fingers over Controller One.
+
+Over in the corner armchair, fourteen-year-old Jessica looked up from the dog-eared electronics schematic she was annotating with a red mechanical pencil. "Wait till you see how they faked depth on that race cartridge, Boss-man. Zero real three-dimensional polygons anywhere in the silicon. The graphics chip just grabs one flat two-dimensional background bitmap and rotates and scales every scanline by fixed trigonometric lookup tables sixty times a second."
+
+To anyone else at middle school, Jessica's explanation might have sounded like gibberish. To Matt's brain, it was pure oxygen.
+
+Unpredictable visual environments—shaky handheld home videos, strobe lights, mall escalators—made Matt's sensory processor spike toward redline because his eyes couldn't anchor the horizon. A sixteen-bit console wired straight into an analog CRT glass tube, however, operated as a closed, incorruptible mathematical loop. There was zero input latency between thumb switch and phosphor beam. Every wall on a raycast maze met at strict ninety-degree grid intersections. And on the Mode-Seven ghost-track time trial flashing onto the screen right now, Matt didn't see a chaotic racetrack; he saw a solved geometric plane rotating on an exact fixed pivot.
+
+Three amber countdown tones chimed from the television speakers, followed by one high emerald beep.
+
+Matt didn't mash buttons or jerk his shoulders wildly the way kids at school did in mall arcades. Planting both wrists firmly against his padded lap tray to stabilize his dyspraxic tremors, he drove purely by frame count. Frame forty-two: feather the right shoulder trigger four pixels before the wooden plank seam. Frame eighty-eight: release the drift parallel to the corner block so his rear tire clipped the exact innermost scanline without dropping off the abyss. Lap one, lap two, lap three—every turn landed on the exact same pixel within two hundredths of a second, crossing the checkered line without touching a single barrier block.
+
+Shiloh stared at the ghost-replay timer flashing in the upper-right corner, then looked up at her birthday twin with theatrical exasperation. "One minute twelve flat. Again. You're not racing, Matty, you're running a tax audit on poor pixelated reptiles. Put *Gorilla Kingdom* in before you calculate the moon out of orbit."
+
+Matt beamed, powered the purple switch cleanly down, waited for Shiloh to swap the brand-new November jungle cartridge into the top slot, and clicked the console back to life.
+
+The moment the jungle title screen rolled over the CRT scanlines, Shiloh selected Two-Player Team Mode without even asking. Neither of them ever touched Two-Player Contest when they played platformers together. In Team Mode, two characters shared one unified journey across the screen: Matt led the timing jumps through the barrel cannons and mine-cart tracks until fifty minutes of sustained fine-motor tension made his right thumb begin to stiffen—and the exact second Shiloh heard Matt's breathing shift half a beat shallower, she didn't make a fuss or ask if he was tired.
+
+"Tagging in on the barrel bridge," Shiloh murmured calmly.
+
+Matt tapped the select button once; Shiloh's character seamlessly vaulted to the front of the screen on the very next frame; and Matt unclenched his fingers across his lap to rest while still calling out hidden bonus-wall coordinates with sharp upward hums every time Shiloh neared a cracked cliffside pixel. No scorekeeping. No ego. Just Player One and Player Two completing one circuit between four hands.
+
+***
+
+#### Saturday, November 26, 1994 (8:10 PM) — The Ninety-Second Firewall
+
+By eight o'clock that evening, the Super Nova 16 had cooled down beside the VHS deck and the living room had morphed into full holiday cousin camp.
+
+Two layered patchwork quilts and every pillow off the upstairs guest beds covered the braided rug from the television cabinet to the brick hearth. Right in the dead center of the warmth—lifted smoothly out of his parked manual wheelchair onto a nest of corduroy bolsters after supper—lay thirteen-year-old Matt in soft gray flannel pajama pants and thick wool socks. Fifteen-year-old Sarah sat stretched out along his left flank reading an illustrated human anatomy atlas from the public library, her already five-foot-eleven frame serving as an immovable human guardrail, while sixteen-year-old Chloe leaned against the sofa base filing a new reed case for her concert flute and eighteen-year-old Emily sat cross-legged behind Matt's pillow methodically brushing his hair in slow, rhythmic strokes that kept his nervous system humming in deep parasympathetic calm as a colorful eighties animated VHS tape played softly on the CRT screen.
+
+Out on the covered side porch beyond the kitchen window, six-foot-eleven David Miller, Uncle Casper, and Master Chief Uncle Peter sat in canvas deck chairs nursing mugs of hot apple cider and listening to the rain on the tin roof—three career girl-dads completely content to leave the main room to the younger generation.
+
+Then headlights swept across the wet gravel driveway, and two sharp knocks rattled the front storm door.
+
+"That's Greg from my community-center swim shift," nineteen-year-old Rachel said, hopping up in her oversized sweatshirt to unlatch the front lock. "He said he was dropping off two rentals and cherry colas on his way back from Route 29."
+
+A tall nineteen-year-old guy in a damp varsity letterman jacket stepped into the warm foyer shaking rain off his hair, holding a white plastic grocery bag with two VHS boxes and a six-pack of Crimson Cola cans. For the first ten seconds he smiled easily enough toward Chloe, Emily, and Sarah—right up until his eyes dropped to the center of the quilt pile.
+
+He stopped short on the foyer slate, frowning down at thirteen-year-old Matt resting contentedly against Sarah's shoulder while Emily combed a wooden brush gently through Matt's hair and Shiloh tucked the quilt corner snug around his ankles.
+
+[Note to the AI: IMAGE_QUEUE #02 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c002-p001-charlottesville-cousin-slumber-firewall-1994.jpg | placement: inline #fullwidth right below this paragraph | refs: matt-miller.jpg, rachel-miller.jpg, sarah-miller.jpg, emily-miller.jpg, shiloh-brooks.jpg, chloe-brooks.jpg | scene: Inside the warm lamp-lit November 1994 Brooks living room in Albemarle County, thirteen-year-old Matt Miller rests peacefully in flannel pajama pants at the center of a cozy patchwork-quilt cousin pile flanked protectively by fifteen-year-old Sarah Miller, thirteen-year-old Shiloh Brooks, eighteen-year-old Emily Miller holding a hairbrush, sixteen-year-old Chloe Brooks, and fourteen-year-old Jessica Brooks, while nineteen-year-old Rachel Miller stands firmly at the front foyer slate pointing an uninvited letterman-jacketed teenage boy holding a plastic soda bag straight back out the open front door.]
+
+"Whoa—what's going on in here, full slumber party?" Greg laughed awkwardly, shifting the soda bag to one hip and gesturing with his chin toward Matt without addressing Matt directly. "Doesn't it get kinda weird having a thirteen-year-old dude curled up right in the middle of girls' night instead of hanging out with your dads on the porch?"
+
+Every single motion in the living room stopped on the exact same heartbeat.
+
+Emily's hairbrush paused two inches above Matt's crown—then resumed its slow, unhurried, soothing stroke so Matt's sensory rhythm didn't break for even half a second. Beside Matt's left ribs, fifteen-year-old Sarah closed her hardcover anatomy atlas without taking her dark eyes off the foyer. On the rug, Shiloh didn't budge her hand off Matt's ankle, and Chloe didn't even bother lowering her eyebrows.
+
+Nobody shushed Matt. Nobody pulled a blanket awkwardly between cousins. Nobody ever apologized for where Matt sat in his own family.
+
+Rachel didn't raise her voice, because raising her voice would have spiked the decibels inside Matt's quiet living room. Instead, nineteen-year-old Rachel stepped smoothly across the foyer slate before Greg's wet sneakers had even crossed onto the hardwood, took the two rental tapes out of his left hand, set them back inside his plastic grocery bag right on top of his unopened six-pack of Crimson Cola, and folded the plastic handles neatly back into his palm.
+
+"Greg," Rachel said in a pleasant, rock-steady conversational tone, swinging the front door right back open onto the rainy porch. "That's my cousin Matt. This is his living room, we're watching our movie right where we are, and you don't actually need to take your jacket off. Drive safe going back down 29."
+
+Greg blinked twice, flushing crimson to the tips of his ears. "Wait—Rach, come on, I didn't mean anything bad, I was just—"
+
+"I heard exactly what you meant, and it saved both of us six months," Rachel replied evenly, guiding him half a step backward across the threshold without a speck of theatrical drama. "Goodnight, Greg."
+
+*Click.*
+
+The deadbolt turned cleanly into the brass strike plate. Eighty-four seconds from knock to lock.
+
+Out past the kitchen glass on the covered side porch, Uncle Casper glanced over the rim of his cider mug as red taillights backed hurriedly down the wet gravel drive toward the county road. Looking across at six-foot-eleven David, Casper tilted his mug half an inch in quiet recognition.
+
+"Didn't even finish pouring my second cup," Casper murmured admiringly.
+
+"Best early-warning radar in the Commonwealth," David smiled warmly, taking a slow sip of hot cider in the rain. "How a boy treats the quietest person on that rug tells you everything you'd ever need to know five years down the road."
+
+Back inside the warm living room, Rachel padded back onto the braided rug in her thick wool socks, dropped straight down onto the quilt beside Shiloh, and tapped play on the VCR remote.
+
+"Sorry for the commercial break, Matty," Rachel grinned, reaching over to squeeze Matt's socked foot gently. "System cleared. Back to the movie."
+
+Nestled dead center between Sarah, Emily, Shiloh, Rachel, Chloe, and Jessica with the rhythmic brush strokes easing right back across his hair and the CRT scanlines glowing steady across the darkened room, thirteen-year-old Matt let out a soft, contented hum and closed his eyes halfway. Nobody had made him feel different. Nobody had asked him to move an inch. Inside the flock, the firewall ran automatically.
+
+## Chapter 3: The First-Floor Anchor – 1995 to 1997
 
 ### Room 108, The Wide Table & Parallel Vectors
 
@@ -212,7 +304,111 @@ On Friday afternoon, Derek Monroe slapped a green-ink *94%* quiz down on the cor
 
 From that Friday in March 1997 onward, nobody in Northwood High's crowded passing corridors ever bumped Matt Miller's rear wheels or cut across his Stairway A lane—because six-foot-three number seventy-four, usually flanked by his six-foot-two right-guard buddy Tyler Grant from Matt's freshman Earth Science lab, walked ten feet ahead down the first-floor tile clearing traffic like a pair of human snowplows.
 
-## Chapter 3: Let Him Cook & The Flock – 1998 to March 1999
+## Chapter 4: Voltage City & The Cow-Spotted Box – August 1998
+
+### Corporate Surplus, The Virginia Store Anthem & Deleting the Paperclip
+
+**Date:** 1998-08-08 at 10:20 America/New_York
+
+[Note to the AI: IMAGE_QUEUE #03 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c004-p001-voltage-city-quantum-os98-box-1998.jpg | placement: YAML hero image + image_alt | refs: matt-miller.jpg, david-miller.jpg | scene: Inside a cavernous 1998 Virginia Beach big-box electronics superstore (Voltage City, featuring crimson store signage, a giant wall of heavy CRT televisions in the background, and a distant associate in a crimson blazer), seventeen-year-old Matt Miller beams with pure wonder from his manual wheelchair down the alphabetical PC software aisle holding a thick shrink-wrapped cardboard retail box labeled QUANTUM OS 98 UPGRADE across his lap while his towering six-foot-eleven father David Miller stands warmly beside his wheelchair.]
+
+#### Saturday, August 8, 1998 (10:20 AM) — Magnesium Alloy & The Red Plug Cathedral
+
+Three turns of David Miller's socket wrench locked the quarter-inch steel clamping collar Uncle Casper had precision-milled up in Albemarle County flush onto the right tubular upright of Matt's manual wheelchair, and the freshly welded swing-arm glided ninety degrees across seventeen-year-old Matt's lap without a millimeter of vertical sag.
+
+Out in the open Virginia Beach garage, morning sunlight glinted off fresh metal filings around David's vise while a pedestal fan blew warm August Tidewater air past the workbench.
+
+"Go ahead and test the detent latch with your forearm, buddy," six-foot-eleven David said, wiping machine oil off his knuckles with a red shop rag and stepping back half a pace so his son could inspect the tolerances himself.
+
+Matt hooked his right wrist against the smooth rounded edge of the steel tray and nudged outward. With effortless leverage, the heavy-duty pivot swung smoothly clear of his knees and clicked flat against the outer frame rail for transfers; one gentle pull inward brought it gliding back over his thighs until a spring-loaded brass pin dropped home with a solid *snick*.
+
+Bolted squarely onto that steel tray sat the enterprise prize David had purchased off his corporate IT department's three-year hardware surplus pallet the afternoon before.
+
+Across freshman, sophomore, and junior years at Northwood High, Matt's plastic-cased school portable had served bravely enough, yet three years of daily bus hydraulic lifts, hallway doorframes, and seventy-two-point typing had cracked both plastic hinge covers down to electrical tape. David—who spent forty hours a week carrying a corporate laptop through Tidewater industrial plants—had refused to send his son into senior year relying on brittle consumer plastic for his literal voice.
+
+The machine resting in front of Matt now was a decommissioned corporate Vanguard LogicPad: built inside an indestructible matte-black rubberized magnesium-alloy roll cage, crowned with a razor-crisp active-matrix flat liquid-crystal display, heavy tactile KeyMech-grade scissor switches, and—nestled dead center between the G, H, and B keycaps—a bright crimson rubber pointing stick that let Matt steer an entire graphical desktop through micro-millimeter index-finger pressure without ever chasing a runaway desk mouse.
+
+Only one problem remained when David booted the freshly wiped corporate hard drive to check the BIOS.
+
+ Corporate IT fleets in 1998 distrusted brand-new consumer multimedia updates, so the surplussed machine still booted straight into plain gray Quantum OS 95—missing native Universal Serial Bus drivers and the updated thirty-two-bit file tables Matt had been reading about all summer.
+
+David hadn't downloaded a pirated patch or ordered a mail-order disc behind Matt's back. Closing the matte-black lid gently, David smiled down at his seventeen-year-old son and rattled his car keys.
+
+"Let's go get the real box, Matty. Your rig, your upgrade."
+
+Twenty-five minutes later up Virginia Beach Boulevard, the automatic glass entrance doors slid apart beneath a towering, thirty-foot crimson façade shaped like a giant glowing two-prong electrical power plug plugged straight into the brick building.
+
+*"Welcome to Voltage City,"* an upbeat greeter in a crisp crimson blazer smiled beside the entrance stanchions, *"where Service Runs Ahead of Its Time!"*
+
+For most teenagers with severe sensory processing sensitivity, a cavernous Saturday-morning electronics superstore would have been an instant recipe for overload. With his six-foot-eleven father walking half a pace behind his left shoulder and a crystal-clear mission locked into his mental itinerary, however, Voltage City in August 1998 wasn't chaos to Matt Miller. It was a cathedral of pure, tangible, localized electricity.
+
+Rolling past the towering thirty-screen CRT television wall near the home-theater bay—where thirty heavy curved glass tubes all played the exact same disaster-movie helicopter flyover simultaneously—Matt didn't even watch the helicopter. His eyes tracked the mesmerizing, rhythmic sixteen-millisecond signal cascade rippling left-to-right from the splitter amplifier on Row One down to the thirty-second tube on Row Four. Every commissioned associate on the carpet wore the exact same high-contrast crimson blazer, making staff variables effortlessly identifiable thirty yards away.
+
+And floating down from the recessed ceiling speakers overhead came the unabridged Virginia flagship store broadcast track.
+
+Out-of-state television viewers only ever heard the chopped thirty-second commercial edit between evening news segments. Here along the Interstate 64 corridor down from the company's Richmond headquarters, the store intercom played the entire sixty-second original synthesizer anthem—opening on a bright, soaring four-bar brass-pad fanfare in E-flat major, locking into a crisp gated-snare sixteen-beat pulse at 116 beats per minute, climbing an optimistic modulation step at bar twenty-four, and resolving cleanly onto a sparkling digital bell triad at sixty seconds flat.
+
+Matt's hands went still on his wheel handrims for ten seconds as his internal processor recorded every note, interval, snare decay, and bass counterpoint straight into permanent lossless memory. A low, resonant, pitch-perfect hum started deep in his chest, matching the store's E-flat synth brass down to the hertz—sending a warm, vibratory wave of pure proprioceptive joy straight through his sternum.
+
+Down Aisle Seven—the quiet, climate-controlled PC Software gallery lined floor-to-ceiling with oversized, rigid, gloss-printed cardboard retail boxes arranged in strict alphabetical order—David reached the Operating Systems bay and pulled down a heavy, shrink-wrapped teal-and-sky-blue box stamped with a prismatic holographic authenticity seal: *Quantum OS 98 Upgrade — For Users of Quantum OS 95*.
+
+David placed the box squarely onto Matt's knees across the folded-back swing-arm.
+
+Matt cradled both palms over the cellophane, savoring the substantial two-pound heft of the bound paper Getting Started manual shifting solidly inside the corrugated cardboard. Up at Register Three, when an eager young associate in a crimson blazer launched rapid-fire into a pitch for a thirty-nine-dollar gold-plated printer cable and a three-year accidental-surge service contract, David stepped smoothly forward, rested one large calm hand on the counter edge, and declined both in a warm, unshakeable baritone—shielding Matt completely from the social friction while letting Matt push the shrink-wrapped box across the laser scanner himself.
+
+Rolling back out beneath the giant red electrical plug into the bright Tidewater sunshine with the heavy cardboard box resting securely in his lap, seventeen-year-old Matt hummed all sixty seconds of the Richmond synthesizer anthem from bar one to the final digital bell chime without missing a beat.
+
+***
+
+#### Saturday, August 8, 1998 (2:45 PM) — The Cow-Spotted Box & Executing PINNY.ACT
+
+Back inside the air-conditioned Kempsville dining room that afternoon, three very different philosophies of late-nineties personal computing collided around one oak table.
+
+Over by the living-room sideboard stood an enormous corrugated shipping carton covered from top to bottom in bold, geometric black-and-white Dalmatian cow spots—carried home forty-eight hours earlier from Virginia Beach's brand-new Archway Country build-to-order computer showroom off Lynnhaven Parkway. Nineteen-year-old Sarah, newly accepted into her practical nursing clinical rotations and refusing to trust four years of pharmacology tables and care schedules to off-the-shelf mall junk, had marched into the calm faux-wood Archway Country showroom with Matt rolling right beside her, ignored every flashy game bundle, and methodically specced out a rock-solid 400-megahertz Archway 2000 Essential mid-tower with zero pre-installed trialware and an enterprise laser-printer parallel bus. Right now that cream-colored tower purred underneath the sideboard corner so quietly you had to check the green power LED just to verify the cooling fan was spinning.
+
+On the kitchen counter speakerphone six feet away, by contrast, sounded what could only be described as a turbofan aircraft attempting takeoff in heavy hail.
+
+*"Hold on, I can barely hear you over my CD-ROM spindle!"* sixteen-year-old Shiloh called cheerfully through the speakerphone from her desk up in Charlottesville, where an off-the-shelf Omni-Comp desktop tower bought off a warehouse pallet was thrashing its proprietary hard drive through seventeen pre-loaded coupon toolbars and spinning wallpapers at once. *"Hang on—it just threw an Illegal Operation box in Kernel32 again. Let me hit Reset with my pencil!"*
+
+At the dining table, Matt listened to Shiloh's distant Omni-Comp wheeze into its third reboot of the afternoon, glanced fondly over at the serene geometric cow spots on Sarah's Archway 2000 carton, and turned his whole focus back to his own matte-black Vanguard LogicPad resting open on its new steel swing-arm.
+
+[Note to the AI: IMAGE_QUEUE #04 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c004-p001-cow-spotted-archway-box-and-os98-upgrade-1998.jpg | placement: inline #fullwidth right below this paragraph | refs: matt-miller.jpg, sarah-miller.jpg, david-miller.jpg | scene: Inside the sunlit August 1998 Miller family dining room in Virginia Beach, seventeen-year-old Matt Miller sits in his manual wheelchair watching the blue-gradient Quantum OS 98 setup progress bar tick across the flat LCD screen of his matte-black Vanguard LogicPad mounted on a newly fabricated steel wheelchair swing-arm, with the open QUANTUM OS 98 retail box and bound manual on the oak table beside six-foot-eleven David Miller, while nineteen-year-old Sarah Miller stands proudly beside a massive black-and-white cow-spotted Archway 2000 shipping carton and whisper-quiet cream desktop tower.]
+
+David slit the shrink-wrap cleanly with his pocketknife, slid the thick bound manual out beside Matt's left elbow so Matt could smell the fresh offset ink, popped the holographic installation CD-ROM into the LogicPad's side optical tray, and pushed the drawer shut until it clicked.
+
+Then David stepped half a pace back and folded his arms with a quiet nod.
+
+Matt rested his right wrist on the rubberized magnesium palm rest, nudged the bright red pointing stick straight to the Run dialog, typed *D:\setup.exe*, and pressed Enter with a crisp, decisive clack.
+
+For forty-two uninterrupted minutes, nobody in the house rushed him. Matt typed all twenty-five alphanumeric characters of the holographic Certificate of Authenticity key with zero typos on the first pass, watched the blue-gradient setup screen copy compressed cabinet archives one by one into his system directory with soothing percentage precision, and felt the subtle mechanical purr of the optical drive spin down right on schedule as the LogicPad rebooted cleanly into the crisp clouds-and-teal desktop of Quantum OS 98.
+
+Once David loaded Matt's Quantum Suite 97 disc so his primary communication software sat pinned to the top startup shortcut, Matt opened Quantum WritePad 97, scaled the blank document view to bold seventy-two-point sans-serif letters, and typed the opening word of a thank-you note to his dad:
+
+*Dear Dad—*
+
+The instant Matt hit the spacebar after *Dad*, a tiny yellow note pad materialized uninvited in the bottom-right corner of his flat LCD screen, accompanied by a metallic cartoon *boing* and a pair of giant googly eyes glued onto a twisted wire paperclip that leaned forward and tapped twice against the inside of his liquid-crystal display.
+
+*It looks like you're writing a letter! Would you like help?*
+
+Matt froze dead in his wheelchair.
+
+On the speakerphone in the kitchen, Shiloh stopped mid-sentence. By the sideboard, Sarah looked up immediately, reading the sudden rigid lock across her brother's shoulders as the animated wire paperclip morphed unprompted into a tiny spinning bicycle and scratched its wire forehead on a random background heuristic timer.
+
+To a neurotypical office worker, the default Quantum Suite Assistant was an annoying novelty. To Matt's brain—where his flat seventy-two-point WritePad screen was literally his throat, his vocal cords, and his sole controlled bridge to the outside world—an unpredictable heuristic cartoon popping up unannounced over his sentences was the digital equivalent of a stranger grabbing his chin mid-syllable.
+
+"Want me to turn Hide Assistant on in the menu, Matty?" David asked gently, reaching half an inch toward the desk before pausing out of respect for Matt's rig.
+
+Matt shook his head once—sharp, calm, and completely lethal.
+
+Hiding a background process meant the executable remained resident on disk, capable of waking back up the next time a default template reset. Without touching the paperclip's cheerful yellow dialog bubble, Matt pressed the Quantum Menu key, launched Quantum Explorer, navigated straight down the directory tree through *Program Files*, *Quantum Suite*, *Office*, and *Actors*, highlighted a two-hundred-kilobyte actor file named *PINNY.ACT*, held down Shift to bypass the Recycle Bin altogether, and hammered Delete + Enter.
+
+In the background WritePad window, the tapping wire paperclip vanished mid-blink into permanent digital oblivion.
+
+Sarah let out a loud, delighted bark of laughter by her cow-spotted carton while David grinned behind his hand. Returning cleanly to his pristine, clutter-free seventy-two-point white page, seventeen-year-old Matt rested his index finger lightly on the crimson pointing stick in the center of his keyboard, finished his sentence without a single cartoon interruption on earth, and swiveled the rugged magnesium screen up toward his father's proud eyes.
+
+<aac>"Dear Dad. System clean. Best voice I ever had."</aac>
+
+## Chapter 5: Let Him Cook & The Flock – March 1999
 
 ### Fourth-Period Physics, Passing-Bell Chess & The Guardian ad Litem
 
@@ -3082,7 +3278,141 @@ Picking up the VCR remote only long enough to wait for Matt's verdict first, Cou
 
 Jessica howled with delight, Rachel saluted him with an eggroll, and Courtney pressed *PLAY* on the remote before curling right back into her warm spot against Matt's side as the orchestral strings resumed and Matt speared his next spotless forkful of white rice without a care in the world.
 
-## Chapter 3: The Red Pointing Stick – December 18–20, 1999
+## Chapter 3: Two Directories on Drive A – November 1999
+
+### Shared Floppies, Eleven-by-Seventeen Ledgers & Defeating the Three-File Wizard
+
+**Date:** 1999-11-10 at 10:15 America/New_York
+
+[Note to the AI: IMAGE_QUEUE #05 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e003-c003-p001-ccc-floppy-drive-a-epiphany-1999.jpg | placement: YAML hero image + image_alt | refs: matt-miller.jpg, shiloh-brooks.jpg | scene: Inside a utilitarian fluorescent-lit November 1999 computer science lab at Charlottesville Community College lined with beige CRT desktop towers, an older male IT instructor at his front podium looks up with quiet realization from a single blue 3.5-inch floppy disk opened on his CRT monitor showing two folders labeled A:\MATT and A:\SHILOH toward eighteen-year-old Shiloh Brooks leaning her balance steadily onto the rear push-handles of eighteen-year-old Matt Miller's manual wheelchair while oversized 11x17 math ledger sheets rest neatly across Matt's lap.]
+
+#### Wednesday, November 10, 1999 (10:15 AM) — The Miller-Brooks Disk
+
+The mechanical read head inside the beige podium tower gave two crisp, rhythmic chatters—*clunk-whir, clunk-whir*—as Professor Arthur Callahan double-clicked the three-and-a-half-inch floppy drive icon on his grading monitor and frowned slightly behind his bifocals.
+
+Up and down the four fluorescent-lit rows of Lab 208 at Charlottesville Community College, twenty-two adult commuters—off-shift auto mechanics, hospital billing clerks, and returning evening technicians—were packing up canvas briefcases at the end of *IT 115: Structured Programming in Quantum Basic 6.0*. One by one, students had walked past the front oak lectern and dropped individual black or cobalt-blue high-density diskettes into Professor Callahan's wire submission basket, each disk containing a zipped project folder stapled to a laser-printed source listing.
+
+Eighteen-year-old Shiloh Brooks, however, had handed him only one cobalt-blue diskette for two enrolled roster seats.
+
+Across its ruled paper sticker, written in careful block ballpoint ink to steady her mild cerebral-palsy grip tension, sat a single shared header: *MILLER, M. & BROOKS, S. — PROJECT 04 (ARRAY SORTING)*.
+
+"Miss Brooks," Professor Callahan began evenly, holding up the single plastic square before twenty years of community-college academic-integrity policy took over his voice. "Syllabus Section Three requires individual magnetic media per registered student. Even when lab partners study together, I can't grade a joint submission—"
+
+Then he glanced back down at his seventeen-inch CRT monitor, where Drive A had just finished opening.
+
+There was no shared project folder on the root directory. Sitting side by side against the stark white Explorer window—separated as cleanly as two concrete bunker walls—were two distinct uppercase directories: *A:\MATT* and *A:\SHILOH*.
+
+Curious despite himself, Callahan clicked open *A:\MATT* first and loaded *FrmSort.frm* into his editor.
+
+His eyebrows climbed half an inch up his forehead.
+
+The code inside *A:\MATT* didn't look like sophomore homework; it looked like an architectural blueprint drafted with a steel T-square. Every variable declaration sat grouped by byte allocation at the top of the module. Every subroutine began with a rigid four-line header block documenting inputs, outputs, and boundary conditions in the exact terse grammar of the multi-disc Quantum Developer Network reference library. And down the right-hand side of the screen, every single executable line carried an inline green *REM* comment aligned by exact Tab stops into an unbroken vertical column—zero chatty adjectives, zero wasted syllables, pure machine-grade documentation because to Matt Miller's mind, uncommented logic was structurally broken before it ever compiled.
+
+Callahan backed up one level, opened *A:\SHILOH*, and clicked her *FrmSort.frm*.
+
+Same sorting specification. Completely different human mind.
+
+Where Matt's code was compressed, vertical, and relentless, Shiloh had left generous blank lines and dashed apostrophe dividers between every logical block so her eyes didn't blur under fluorescent glare. Her green *REM* comments read like a warm, crystal-clear field journal explaining the human *why* behind every choice: *' Swapped Do-While for a bounded For-Next counter here because an empty string kept overflowing index zero during testing.*
+
+Slowly, Professor Callahan looked up over the top of his monitor toward the wide accessible workstation five feet from the door.
+
+Shiloh hadn't walked up to the podium alone and left her cousin behind; she never did. Because her spastic diplegia turned open linoleum stretches into an exhausting balance hazard without a weighted anchor, Shiloh stood right behind Matt's manual wheelchair with both palms resting naturally over his rubberized push-handles, letting the solid steel mass of his chair steady her gait. Across Matt's knees—turning his lap into a rolling drafting table for their eleven-o'clock College Algebra class down the brutalist concrete corridor—rested four oversized eleven-by-seventeen-inch ledger sheets provided under their shared dysgraphia accommodation, each broad white side holding a single sweeping quadratic proof written in bold, two-inch gross-motor marker strokes neither cousin could ever have cramped onto tiny college-ruled lines.
+
+At the sound of his name, Matt swiveled his matte-black Vanguard LogicPad thirty degrees on its steel swing-arm and looked steadily up at the lectern, waiting calmly beside Player Two.
+
+In half a breath, every bureaucratic objection inside Arthur Callahan's head evaporated. Asking these two kids to juggle two separate diskettes, two separate print queues at the humming network laser printer, and two separate trips across a slick classroom floor wasn't academic rigor; it was pointless friction thrown at two distinct, brilliant brains who moved through the building as one interdependent crew.
+
+"Cleanest inline documentation I've seen in nine semesters, both of you," Professor Callahan said quietly, sliding their single cobalt-blue diskette and both stapled laser printouts straight into the *Accepted* slot of his wooden tray. "Keep the dual root folders labeled just like that and one disk works fine for the rest of the term. Have a good math class, Mr. Miller, Miss Brooks."
+
+Matt's eyes crinkled with quiet satisfaction. Lifting his right hand, he gave his professor a crisp two-finger wave before Shiloh eased forward against his push-handles and walked them smoothly out into the hallway together.
+
+***
+
+#### Wednesday, November 10, 1999 (2:15 PM) — Runtime Error Fifty-Three
+
+Four hours later, an unscheduled industrial concrete floor buffer turned the ground-floor south corridor outside the CCC computer wing into a ninety-four-decibel echo chamber.
+
+Two facilities workers in gray coveralls had stretched yellow caution tape across the main interior ramp leading toward the Route 1 commuter bus shelter just as Matt rolled clear of the quiet afternoon open-lab room—while Shiloh was thirty yards back around the glass-walled corner of the Copy & Print Annex signing their campus print-quota slip at the counter.
+
+Five months earlier at Northwood High, Arthur Vance would have been five paces behind Matt's left shoulder. Here on a community-college commuter hill without a spoken voice to call back through heavy plate glass over the metallic roar of a stripping machine, an unvetted teenager in a manual wheelchair could have been stranded in seconds.
+
+Matt didn't panic, and his breathing didn't even break rhythm.
+
+Backing cleanly ten feet away from the whining floor buffer's acoustic radius, Matt steered into the recessed brick alcove beside the silent faculty mailboxes, set his left wheel brake, and unclipped the charcoal clamshell case of his Omni-Comm 950 two-way pager from his canvas pouch.
+
+Flipping open the miniature hinge revealed the exact physical QWERTY thumb-keyboard layout his fingers already knew by heart—zero awful multi-tap telephone keypads, zero voice microphone he couldn't use, running for three straight weeks on a single alkaline AA cell. Because neither cousin wasted battery cycles typing long prose sentences when an unambiguous runtime cipher existed, Matt pressed two digits and hit the pound-sign execution key:
+
+*53#*
+
+In Quantum Basic 6.0, Runtime Error 53 meant *File Not Found*—the core resource wasn't at the expected path coordinate, and an external obstacle had forced him off the route grid.
+
+Matt rested the warm plastic pager open on his palm and counted slow fours under his breath so the distant floor-buffer drone couldn't push Error 53 toward Error 6—*Overflow*.
+
+One. Two. Three...
+
+At second eleven, the pager gave two crisp, silent tactile pulses against his palm. Across the monochrome green liquid-crystal strip crawled a single numeral from Shiloh's belt unit:
+
+*0*
+
+*Err.Clear.* Exception caught. Handler executing.
+
+Eight seconds later the heavy glass door of the Print Annex swung open, and Shiloh came walking briskly around the brick corner with both stapled English essays tucked safely inside a weatherproof plastic sleeve. Taking one look at the roaring yellow floor buffer blocking the south ramp and her cousin parked calmly inside the quiet mailbox alcove holding his open pager, Shiloh smiled with zero drama, slid the folder under Matt's lap strap, and gripped both push-handles.
+
+"Caught your 53 before the clerk even tore off the receipt," Shiloh said evenly, pivoting them smoothly toward the quieter east elevator lobby that exited level onto the upper sidewalk thirty feet behind the Route 1 shelter. As soon as the hydraulic lift of the two-thirty CTS bus settled Matt's chair into the forward ADA tie-down bay, Shiloh unclipped her own Omni-Comm 950 and transmitted *10#*—*Execution Complete, returning to base on normal schedule*—across town to Sarah's hip pager inside the silent pre-med stacks at *The* University of the Piedmont, letting Charge Nurse Sarah glance down mid-chapter, verify zero active errors on the hill, and keep right on studying without missing a paragraph.
+
+***
+
+#### Friday, November 12, 1999 (8:20 PM) — Remastered Strings & Defeating the Three-File Wizard
+
+Back inside the lamp-lit warmth of the Kids House two evenings later, Friday night smelled like cinnamon toast and warm cathode tubes while cold November wind rattled dry oak leaves across the backyard deck.
+
+No instruments stood unpacked down in the garage yet—Rachel's drum shells were still zipped behind the lawnmower, and nobody in the house had even thought of writing songs. Out on the dark-navy living-room gymnastic mat, eighteen-year-old Courtney lay propped on her stomach in an oversized *University of the Piedmont* sweatshirt three feet from Matt's parked wheelchair, highlighting European treaty dates across index cards while Kodiak snored peacefully across her ankles.
+
+At the edge of the mat, Matt popped open the side optical tray of his Vanguard LogicPad and carefully snapped his sacred silver *Ten Years Through the Prism* greatest-hits compact disc—the anthology by eighties synth-rock duo Fractured Prisms that Sarah had bought him over the summer—onto the center spindle.
+
+Matt had zero concept that ripping compact discs into compressed digital audio files on a hard drive was even technologically possible in late 1999; to him, music lived strictly as physical sixteen-bit laser pits played through Quantum OS 98's utilitarian gray *cdplayer.exe* utility. Earlier that week, when he had first loaded the anthology disc expecting Track Eight to be a brand-new piece of auditory data because the back jewel insert printed the title string *Sarah (Remastered)*—thirteen extra characters that made *"Sarah" = "Sarah (Remastered)"* evaluate strictly to *False* against Track Two of their 1985 *Kaleidoscope Sun* album—Matt had frozen for ten full seconds when the exact same shimmering synthesizer intro poured into his headphones. Only after sitting completely still through all four minutes and twenty-two seconds had he debugged the English word *Remastered*: identical underlying source code, simply recompiled through cleaner studio drivers.
+
+Tonight, with Track Eight shimmering softly into one earcup so he could still hear Courtney turn flashcards beside him, Matt wasn't fighting audio strings.
+
+He was waging holy war against the Quantum Package & Deployment Wizard.
+
+Every classmate up at Charlottesville Community College turned in raw source folders and stopped caring the second Professor Callahan entered a grade. Matt couldn't do that. Over six weeks of daytime gaps when his offline Vanguard LogicPad sat completely disconnected from any campus Ethernet jack—since wiring a personal PCMCIA network card into college wall ports meant drowning in MAC-address bureaucracy—Matt had poured hundreds of quiet hours into his stripped-down *sarah.ini* Multiple Document Interface text editor using only his offline Quantum Developer Network CD-ROMs, jotting down plain-text search queries in a scratch window until he could plug the RJ-11 telephone cord into the Kids House wall jack after supper and listen to his internal 56k modem screech through its comforting handshake onto InfoLink America.
+
+His compiled *MDINote.exe* binary weighed a razor-lean hundred and twenty-four kilobytes. It was fast, bug-free, and pure.
+
+Yet whenever Matt ran Quantum Basic 6.0's official Package & Deployment Wizard so he could actually install his editor onto Courtney's laptop or Bedroom 2's Archway 2000 clinical desktop—because raw Quantum OS 98 First Edition didn't ship with the massive 1.38-megabyte Quantum Basic virtual-machine runtime library pre-installed—the official wizard spat out an offensive, cluttered three-file mess: a bootstrap *SETUP.EXE*, a plain-text *SETUP.LST*, and a compressed *SETUP.CAB*.
+
+Matt stared at those three loose icons in *C:\Package* with genuine personal disgust.
+
+Every real piece of commercial software he had ever downloaded over InfoLink America—every program displaying that sleek cobalt-blue *Setup is Preparing the SetupRight Wizard* progress bar—arrived as one single, self-contained executable file. Handing an end user three loose files in a folder and expecting them to guess which icon to double-click felt unfinished, chaotic, and amateurish—and because his entire neurological architecture was locked happily into visual form design and Quantum Basic syntax, switching over to raw C++ or Pascal compilers without his beloved drag-and-drop forms was out of the question.
+
+Down the central hallway, footsteps padded out of Bedroom 2's Husky-free Clinical Depot.
+
+Six-foot-four Sarah emerged wearing thick gray sweatpants and reading glasses perched on top of her dark ponytail, holding a warm laser-printed sheet fresh off the Archway 2000's heavy-duty printer alongside a three-and-a-half-inch floppy diskette.
+
+[Note to the AI: IMAGE_QUEUE #06 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e003-c003-p001-novazip-single-exe-victory-1999.jpg | placement: inline #fullwidth right below this paragraph | refs: matt-miller.jpg, sarah-miller.jpg, courtney-evans.jpg, kodiak.jpg | scene: On a cozy November 1999 Friday evening inside the warm lamp-lit Kids House living room in Albemarle County, twenty-year-old Sarah Miller in casual sweatpants hands a laser-printed NovaZip registration sheet and floppy disk to a beaming eighteen-year-old Matt Miller at his wheelchair-mounted Vanguard LogicPad as Matt compiles his three loose deployment files into a single gleaming SETUP.EXE icon on screen, while eighteen-year-old Courtney Evans looks up warmly from her UP history flashcards on the dark-navy gymnastic mat with Siberian Husky Kodiak snoozing across her ankles.]
+
+"Jessica told me at supper you've been glaring daggers at *SETUP.CAB* for three nights running," Sarah smiled, crouching effortlessly beside Matt's left wheel so she didn't block his lamp. "Looked up that shareware archiving utility you bookmarked on InfoLink Tuesday night—NovaZip Self-Extractor 2.2 from Nova Mak Computing. Paid the twenty-nine-dollar registration license on the clinical card and downloaded the full Software Installations build onto a floppy for you."
+
+Matt's dark eyes went wide behind his screen.
+
+Courtney rolled onto her elbows on the navy foam, smiling up at Matt's face as he eagerly ejected the music CD, slid Sarah's floppy disk into his side drive, and entered the twenty-character NovaZip license code off the warm laser printout.
+
+Ticking the radio button marked *Self-Extracting ZIP for Software Installations*, Matt pointed the archive builder at all three ugly wizard outputs—*SETUP.EXE*, *SETUP.CAB* carrying his 1.38-megabyte virtual-machine runtime payload, and *SETUP.LST*—configured the silent extraction command to unpack straight into the hidden operating-system temporary folder and auto-fire *SETUP.EXE* without bothering the user, selected a crisp little computer-and-box installation icon, and clicked *Build*.
+
+Four seconds later, inside a clean new folder labeled *C:\Release*, sat one single, gleaming, self-contained file:
+
+*MDINotepadSetup.exe*
+
+Zero loose cabinet archives. Zero missing-runtime crash dialogs. One click from start to finish.
+
+Copying *MDINotepadSetup.exe* back onto the floppy disk, Matt handed it excitedly down to Courtney on the gymnastic mat. When Courtney slid the disk into her own scholarship notebook computer, double-clicked the single icon, watched the clean extraction bar glide seamlessly into the installation prompt, and popped open Matt's seventy-two-point MDI editor complete with its freshly generated *sarah.ini* configuration file in less than nine seconds flat, Matt threw his head back against his headrest and let out a triumphant, ringing hum—followed softly under his breath by four contented bars of the sixty-second Voltage City synthesizer anthem.
+
+"Look at that—single-file commercial release, Mr. Software Engineer," Courtney beamed, reaching up from the mat to wait for Matt's happy two-finger *tap, tap* against her wrist before squeezing his hand warmly.
+
+Matt looked proudly at his gleaming single executable icon on Courtney's screen, then around the quiet, lamp-lit house where Rachel and Emily's muffled gaming explosions echoed faintly behind Bedroom 1's closed door and snow-cold wind brushed the blinds. His silent code finally ran clean on any machine in the building, and with Courtney's warm hand resting over his wrist and Kodiak snoring softly across their ankles, Friday night needed nothing else at all.
+
+## Chapter 4: The Red Pointing Stick – December 18–20, 1999
 
 ### What We Want to Do With Our Lives & Fifty-Four Seconds of Scratch Tape
 
@@ -3258,7 +3588,7 @@ When he hit replay and those fifty-four rough, unpolished seconds boomed back ou
 
 Two days earlier on the gymnastic mat, none of them had set out to form a band—they had only asked what kind of life they wanted to build together where Matt's quiet mind got to steer from the center of the room. They didn't have a single finished song yet, and they had weeks of crossed-out notebook pages, sore calluses, and blown takes ahead of them before anything in that garage would be ready to burn onto a disc. Standing at the foot of the wooden ramp with fifty-four seconds of honest scratch tape glowing on Matt's screen, none of them wanted to rush a single step of it.
 
-## Chapter 4: Scratch Pads & Candidate Takes – Winter Break 1999–2000
+## Chapter 5: Scratch Pads & Candidate Takes – Winter Break 1999–2000
 
 ### Crossed-Out Bridges, Metronomes & Candidate Take Four
 
@@ -3440,7 +3770,7 @@ Across the room on the bookshelf stereo, the green digital track display read *T
 
 Monday morning would bring six-thirty alarms, cold January bus stops along Route 29, freshman lecture halls at *The* University of the Piedmont, and a brand-new spring term of computer classes waiting for Matt and Shiloh up at Charlottesville Community College. Nobody on that gymnastic mat had the faintest thought of record contracts, concert stages, or anyone outside their split-rail fence ever hearing what lived inside *04_CANDIDATE_TAKES*. They had one hard-won candidate take on a silver disc, three half-scribbled seeds waiting on legal pads downstairs, and every weekend ahead of them to keep building at their own pace.
 
-## Chapter 5: The Synchronized Transfer – Spring 2000
+## Chapter 6: The Synchronized Transfer – Spring 2000
 
 ### The CCC Quad, Five Garage Candidates & Terminal State
 
@@ -3460,7 +3790,7 @@ Thirty seconds after Route 7 pulled out of Bay B, the blue-and-white coach of CT
 
 Matt's whole posture brightened instantly against his padded backrest.
 
-Stepping down off Route 9's curbside steps in matching faded denim jackets—one carrying a thick spiral binder of anatomy and radiation-physics prerequisites toward Nuclear Medicine, the other slinging a canvas portfolio tube of Quark and desktop-publishing layouts over her shoulder—were Charlottesville identical twins Heather and Hailey Bouchard.
+Stepping down off Route 9's curbside steps in matching faded denim jackets—one carrying a thick spiral binder of anatomy and radiation-physics prerequisites toward Nuclear Medicine, the other slinging a canvas portfolio tube of PageMaster and desktop-publishing layouts over her shoulder—were Charlottesville identical twins Heather and Hailey Bouchard.
 
 "Eight-fifty-three on the nose!" Hailey called out across the brick pavers, grinning as both sisters walked straight over to Bay A where the Route 1 staging sign stood. "Did you guys bribe the Route 29 traffic lights again, or is Matt running the city signal grid from his keyboard?"
 
@@ -3508,7 +3838,7 @@ Ten days after that, right on the weekend of May second when Matt and Shiloh tur
 
 Spring finals week at Charlottesville Community College started seven mornings later. As Matt slid that six-track silver CD-R into his padded nylon laptop pouch beside his extra foam earplugs, his internal ledger registered spring semester two thousand as a one-hundred-percent operational triumph.
 
-## Chapter 6: Err 6: Overflow – May 2000
+## Chapter 7: Err 6: Overflow – May 2000
 
 ### Route 9, Seventy-Two Hours on the Mat & The Girl Who Stayed
 
@@ -3612,7 +3942,7 @@ Matt paused for four slow breaths. Then, turning his head back toward Courtney o
 
 <aac>"Thank you for staying."</aac>
 
-## Chapter 7: Six Tracks in Blacksburg – August 2000
+## Chapter 8: Six Tracks in Blacksburg – August 2000
 
 ### Commonwealth Green, Two Wheelchairs & Engine Room Records
 
@@ -3789,6 +4119,10 @@ Yet when Holly O'Connell telephoned warmly from Progress Street in Blacksburg on
 ### Astronomy Lab, Dual Profiles & The Clearance Protocol
 
 **Date:** 2002-03-23 at 15:10 America/New_York
+
+[Note to the AI: IMAGE_QUEUE #07 — file: /Users/michael/Developer/ai-staging/raw-images/characters/elise-elodie-pelletier.jpg (+ mirror to raggiesoft-lore/shiloh/images/characters/ccc/pelletier/elise-elodie-pelletier.jpg and -thumb.jpg) | placement: Character reference portrait & Ocean View Archives character cards | refs: existing character art style | scene: Warm early-2000s portrait of twenty-one-year-old French-Canadian (Montreal) standard identical twin sisters Elise Pelletier (right-handed, top half of dark wavy brown hair pinned neatly back, cozy terracotta knit cardigan, jeans, canvas sneakers) and Elodie Pelletier (left-handed mirror-image twin, dark wavy brown hair loose past shoulders, forest-green knit sweater, jeans, canvas sneakers) sitting side by side as two completely separate identical twin women with warm, grounded smiles.]
+
+[Note to the AI: IMAGE_QUEUE #08 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e004-c002-p001-pelletier-twins-clearance-protocol-garage.jpg | placement: YAML hero image + image_alt for e004/c002/p001.md AND Story Cinema lead plate for Track 14 (1-14-the-clearance-protocol) in tracks.json | refs: elise-elodie-pelletier.jpg, matt-miller.jpg, shiloh-brooks.jpg, jessica-brooks.jpg, rachel-miller.jpg, courtney-evans.jpg | scene: Saturday afternoon, March 23, 2002 inside the moving-blanket-lined Kids House garage studio; standard identical twin sisters Elise Pelletier (terracotta cardigan, half-pinned dark wavy hair) and Elodie Pelletier (forest-green sweater, loose dark wavy hair) stand shoulder to shoulder as two completely separate identical twin women on the Oriental rug singing an exuberant two-part stadium-rock harmony into twin studio condenser microphones, while grinning twenty-year-old Matt Miller conducts from his wheelchair-mounted Vanguard LogicPad mixing desk beside Shiloh Brooks on crimson electric guitar, Jessica Brooks at her 1984 analog synth stack, Rachel Miller on dark-red drums, and Courtney Evans and Emily Miller on backing chorus mics.]
 
 #### Thursday, September 20, 2001 (2:05 PM) — The Verbal Consensus
 
@@ -4090,4 +4424,218 @@ Out on the wall-to-wall dark-navy gymnastic mat in the dim amber glow of a singl
 On Matt's left side, Shiloh and Sarah murmured a soft goodnight from their bolsters after checking his pillow angle one last time. Across his shins lay seventy-five warm pounds of sleeping Kodiak. And curled right beside Matt's right shoulder under the same quilt—her brushed-titanium ring catching the warm amber light two inches from his own as her fingers laced loosely, permanently through his—lay Courtney Evans Miller, exactly where she belonged.
 
 System regulated. Perimeter secure. Safe Mode locked in for good.
+
+## Chapter 6: The Ghost Hugs – October 2009 to April 2010
+
+### Lead Doors, Four Hours of Stillness & Richmond Honey Chicken
+
+**Date:** 2009-10-14 at 08:05 America/New_York
+
+[Note to the AI: IMAGE_QUEUE #09 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e004-c006-p001-autumn-2009-mat-full-flock-recovery.jpg | placement: YAML hero image + image_alt | refs: matt-miller.jpg, courtney-evans.jpg, sarah-miller.jpg, shiloh-brooks.jpg, elise-elodie-pelletier.jpg, kodiak.jpg, echo.jpg, maverick.jpg | scene: On an October afternoon in 2009 inside the quiet, amber-lamp-lit Kids House living room in Northern Albemarle County, twenty-eight-year-old Matt Miller rests safely out of his wheelchair on the wall-to-wall dark-navy gymnastic mat surrounded in a deeply comforting, non-clinical full-flock embrace: Courtney Evans Miller holds both of his hands beside his right shoulder, Sarah Miller and Shiloh Brooks anchor his left side, identical twin best friends Elise and Elodie Pelletier sit side by side on the quilt beside Chloe and Jessica, seventy-five-pound silver-and-white Siberian Husky Kodiak drapes warmly across Matt's legs, Maverick rests behind Courtney, and vocal Husky Echo curls completely silent against Matt's side.]
+
+#### Wednesday, October 14, 2009 (8:05 AM) — The Lead-Lined Door
+
+The heavy steel-core door of Outpatient Nuclear Medicine Suite B swung shut with a muted pneumatic seal, shutting out the distant elevator chimes of *The* University of the Piedmont Medical Center and leaving twenty-eight-year-old Matt Miller alone in the cool, antiseptic room beside his birthday twin.
+
+"Technologist'll be right in with your diagnostic breakfast tray, Mr. Miller," the young radiology assistant smiled politely before slipping out through the staff vestibule.
+
+Beside Matt's manual wheelchair, twenty-eight-year-old Registered Nurse Shiloh Brooks rested one steady hand over Matt's left shoulder, giving his cotton sleeve a reassuring squeeze. Out beyond the reception glass in the main outpatient waiting room, thirty-year-old Dr. Sarah Miller—now an internal-medicine resident who knew half the floor attendings by first name—held down the exterior perimeter with Matt's canvas medical binder across her knees. Because hospital imaging bays barely left turning radius for one manual wheelchair between twin gamma-camera gantries, the sisters had executed their standard One-Person Protocol without a second thought, riding southbound CTS Route 7 straight down to the hospital portico at seven-thirty so nobody had to wrestle the accessible van into the cramped Jefferson Park parking deck.
+
+Matt swallowed hard against a dry, sour wave of morning nausea and kept his breathing slow—in for four, out for four.
+
+For seven weeks his rigorously predictable meals had stopped clearing his stomach on schedule, leaving him exhausted, dropping weight he couldn't afford to lose, and staring down a gastroenterologist's warning that if motility medication couldn't prove measurable clearance on today's four-hour radiolabeled Gastric Emptying Study, surgical placement of a feeding tube came next. Matt didn't want a tube breaking the clean skin integrity he and his sisters had protected for twenty-eight years. Four hours of holding rigid posture between two radiation detectors was an equation he had mentally braced himself to solve.
+
+What neither Matt, Shiloh, Sarah, Chloe, nor Courtney had ever imagined—because hospital departmental hiring rosters are confidential personnel records—was who had moved quietly back up Interstate 64 from Tidewater four months after graduating from the Nuclear Medicine Technology program at Community College of Hampton Roads in May 2009.
+
+Had a single person inside the Albemarle compound known that name sat on UP Medical's payroll, Sarah would have blacklisted the zip code before breakfast and driven Matt seventy miles east to Richmond without blinking.
+
+At eight-oh-eight, the heavy lead-lined vestibule door clicked open.
+
+A twenty-seven-year-old woman in crisp ceil-blue hospital scrubs and a clip-on dosimeter badge stepped briskly into the suite carrying a stainless-steel tray and a laminated chart—glancing down at the intake sheet expecting a sixty-eight-year-old motor-deficit referral named M. Miller.
+
+"Good morning, Mr. Miller, my name is Heather and I'll be running your—"
+
+Heather Bouchard looked up.
+
+The stainless-steel tray stopped dead in her hands. Every drop of color drained from her face in a single, paralyzing half-second as her eyes locked first onto Shiloh Brooks standing behind the rubberized push-handles, and then straight down into twenty-eight-year-old Matt Miller's face.
+
+Inside Matt's visual processor, nine and a half years of sealed memory did not unlock gradually. The dam blew apart on millisecond one.
+
+To Matt's logical architecture, the violent crash ripping through his chest right now defied every law of mathematics he knew. His adult life at twenty-eight was whole, luminous, and overflowing with love. Courtney Evans Miller wore his titanium ring every morning and slept beside him every night on the gymnastic mat. Elise and Elodie Pelletier came over twice a week for astronomy documentaries and garage mixes. His cousins, his parents, and his dogs formed an unbreakable sanctuary. In clean Quantum Basic logic, an optimized system with zero missing dependencies should never throw a fatal exception.
+
+Except human heartbreak doesn't run on clean compiler garbage collection. Because May twelfth, 2000 at Bay E had ended with an abrupt turn onto a departing bus and zero spoken error code, that raw nineteen-year-old wound had remained suspended in unclosed memory for over three thousand days.
+
+Matt didn't freeze silently. A shattered, guttural cry tore straight out of his throat—his dyspraxic arms jerking inward across his chest strap as raw, uncontrollable sobs shook his entire twenty-eight-year-old frame and he buried his face blindly against Shiloh's abdomen.
+
+By the lead doorway, Heather went rigid, her knuckles white around the edge of the steel tray, her professional mask vaporized as the boy who had once trusted her as his first independent friend on earth screamed in visceral grief at the mere sight of her face.
+
+"I—I can page the chief tech—" Heather whispered hoarsely, taking half a stumbling step backward toward the vestibule.
+
+"Don't you move," Shiloh said.
+
+Shiloh had already dropped straight onto both knees on the linoleum floor, wrapping both muscular arms fiercely around Matt's heaving shoulders, pressing her forehead against his temple and pouring every pound of grounded deep-pressure leverage she possessed into tethering him inside his body. Every protective cell in Shiloh's spine screamed at her to hit the emergency alert on her Omni-Comm Obsidian keyboard, throw the double doors open, and let six-foot-four Sarah tear this suite off its foundation.
+
+Yet even through Matt's ragged, trembling sobs against her collarbone, Shiloh felt what Matt's hands were *not* doing.
+
+He wasn't pushing toward the door. He wasn't tapping evacuation signals against her back. Underneath the blinding phantom agony of an unresolved nine-year loop, Matt's razor-sharp survival logic knew his stomach was failing, knew he had fasted twelve painful hours for an isotope dose already mixed under his name, and knew walking out that door meant a surgical scalpel.
+
+Shiloh pressed two firm fingers gently against the back of Matt's wrist—*stay and finish?*
+
+Sobbing silently into her scrub top, Matt tapped two trembling, unmistakable fingers back against Shiloh's forearm. *Tap, tap.*
+
+Shiloh lifted her chin over Matt's trembling shoulder and fixed Heather Bouchard with a gaze of pure, arctic surgical steel.
+
+"Set the radiolabeled meal on the table, Technologist Bouchard," Shiloh commanded in a low, deadly calm clinical register. "Do not make small talk. Do not apologize. Do your job cleanly, and we are finishing every frame of this four-hour study."
+
+***
+
+#### Wednesday, October 14, 2009 (9:15 AM) — Four Ghost Hugs & The Waiting-Room Grace
+
+When the acute crying storm finally ebbed into shallow, exhausted tremors twenty minutes later and Matt managed to swallow the small radiolabeled egg-toast diagnostic portion with Shiloh holding the water straw steady at his lips, the quietest ordeal of Matt's adult life began.
+
+Gastric emptying scans require precise anterior-and-posterior collimator captures at Hour Zero, Hour One, Hour Two, and Hour Four. Because Matt's cerebral palsy and severe dyspraxia prevented him from rolling straight up between the twin gamma-detector plates and squaring his thoracic spine independently without rotational tilt, radiation-safety protocol required the licensed technologist—not the visiting nurse—to align the patient physically inside the laser crosshairs.
+
+Four separate times across two hundred and forty minutes, Heather had to step out from behind the leaded control glass, walk across the silent tile, and lay both hands gently onto Matt's shoulders to square his torso two inches from her own chest.
+
+To Matt—whose primary language since infancy had been safe, unambiguous touch—the exact weight and angle of Heather's palms settling onto his cotton shoulders triggered an almost unbearable neurological cruel trick. Every tactile memory circuit from Spring 2000 fired at once, telling his tired muscles that this was the safe morning greeting outside Bay A, begging his arms to lift off his armrests and lean forward into a real hug.
+
+Four times, Matt clamped both trembling hands white-knuckled onto his wheel rims, shut his eyes tight against stinging silent tears, and fought every reflex in his body to stay granite-still under the alignment lasers—until the exact millisecond his shoulders squared, Heather's hands vanished as if his shirt were hot iron, retreating silently behind the leaded glass while Shiloh immediately stepped back inside range to anchor his left hand.
+
+Four clinical ghost hugs across four endless hours.
+
+At twelve-twenty-two PM, when the final sixty-second four-hour decay frame finished writing to the workstation and Shiloh pushed Matt's wheelchair out through the heavy double doors into the sunlit outpatient lobby, Matt's internal battery sat at absolute zero—his jaw locked against tremors, dark shadows hollowed beneath his reddened eyes, his head slumped sidewise against his headrest pad.
+
+Dr. Sarah Miller didn't even wait for them to clear the corridor carpet. Rising all six feet four inches out of her waiting chair in a single fluid motion, Sarah took one look at her little brother's shattered eyes and knew instantly that their perimeter had taken a direct hit.
+
+"Heather Bouchard," Shiloh murmured in two quiet words beside Sarah's ear. "Hired here after CCHR."
+
+There was zero shouting. Zero blame. Sarah didn't waste one microsecond being angry at Shiloh or at herself for a blind spot locked behind hospital HR firewalls. Dropping straight onto one knee on the lobby tile in front of Matt's footrests, Sarah folded both warm, broad hands gently around her brother's cold fingers.
+
+"Look at me, Matty," Sarah said softly, total, unshakeable calm in every syllable. "You stayed in that room for four hours and saved your own stomach. That took more guts than anyone in this building will ever know. You never have to cross that threshold again as long as you live. I've got you."
+
+Before walking out to the bus shelter—where Sarah stood like a six-foot-four stone breakwater across the forward transit bay of northbound Route 7, blocking every jostling commuter bag and curious glance while Shiloh kept continuous two-handed deep pressure grounded over Matt's collarbones for all twenty-two minutes up Route 29—Sarah paused sixty seconds at the Outpatient Care Coordinator's glass window.
+
+Back inside empty Suite B, Heather Bouchard had collapsed onto her rolling console stool the instant the lead door latched shut, both hands shaking uncontrollably in her lap before she forced herself upright and walked out to the central supervisor's desk to flag her own scan before anyone else could accuse her of hiding a problem.
+
+"I need to note potential early-frame motion risk on the eight-o'clock M. Miller gastric study," Heather told the Chief Technologist, her voice tight and shaking slightly at the edges. "The patient suffered an acute sensory meltdown when I entered. We knew each other years ago outside the hospital, and my presence acted as a severe personal trigger. His private-duty nurse stabilized him and explicitly instructed me to proceed."
+
+The Chief Technologist blinked, glancing down at the fresh electronic intake transfer slip that had just printed off the front-desk queue thirty seconds earlier.
+
+"Wait—Matthew Miller?" the supervisor asked, picking up the warm sheet and reading slowly down the coordinator's timestamped note before looking back up at Heather with quiet surprise. "His sister, Dr. Sarah Miller over in Internal Medicine, just pulled his outpatient GI file and executed a permanent specialty transfer down to Central Virginia University Medical Center in Richmond. And Heather... she specifically asked the coordinator to put a signed statement into your departmental file before they walked out."
+
+Heather's breath stopped in her throat.
+
+"Dr. Miller documented for the record that Technologist Bouchard conducted the entire four-hour study with exemplary clinical professionalism and committed zero errors," the supervisor read aloud softly. "She stated the transfer to Richmond is strictly to protect her brother's autonomic baseline from pre-existing history, and explicitly requested zero disciplinary review against your license."
+
+Standing beside the lead glass, Heather pressed one trembling palm over her mouth as hot, silent tears spilled straight over her lower lashes. Nine years after she had walked onto a bus without looking back, the towering big sister who had every human right to scorch the earth beneath her feet had paused in the middle of an emergency extraction just to shield Heather's hard-earned career. She would keep her license, and she would carry the quiet weight of that family's grace for the rest of her life.
+
+***
+
+#### Thursday, April 15, 2010 (5:50 PM) — The Ceasefire & Richmond Honey Chicken
+
+Twenty miles up Route 29 that October afternoon, the second the Kids House front door clicked shut behind Sarah and Shiloh, nobody had even rolled Matt near a computer screen.
+
+Lowering him straight onto the center of the wall-to-wall dark-navy living-room gymnastic mat, the household had closed ranks without asking a single intrusive question. Twenty-eight-year-old Courtney Evans Miller—leaving her downtown disability-transit policy office mid-afternoon the moment Sarah's text hit her Obsidian screen—dropped straight onto the quilt beside Matt's right shoulder, cradling both of his hands against her warm cotton sweater and kissing his knuckles without demanding a single typed word. Chloe, Jessica, Rachel, and Emily formed an outer ring of quiet warmth alongside twenty-nine-year-old Elise and Elodie Pelletier, who kicked off their canvas sneakers in the foyer, murmured a hushed two-word consensus check—*"Right flank"* / *"Right behind you"*—and settled onto the foam at Courtney's feet.
+
+Even the animals obeyed an unspoken house-wide lockdown.
+
+Silver-muzzled twelve-year-old Kodiak padded straight onto the quilt first and draped all seventy-five warm pounds squarely across Matt's shins like an immovable living anchor. Maverick wedged himself firmly behind Courtney and the Pelletier twins' knees. Most astounding of all, vocal Echo—who hadn't missed a five-o'clock hallway yodel since move-in week in July 1999—trotted quietly past Bedroom 2 without a single whine and curled her plush back silently against Matt's left ribs, while three doors down behind Bedroom 5's hygrometer seal, grumpy Admiral emitted zero territorial *To-kay!* barks all evening long.
+
+Wrapped for six unbroken hours inside real, unhurried, non-clinical arms that never vanished when an alignment laser clicked off, Matt's overloaded processor slowly cooled back down to green.
+
+And six months and one day later, on a bright, breezy Thursday afternoon in mid-April 2010, the accessible family van rolled triumphantly back up the northern Albemarle driveway from seventy miles down Interstate 64 in Richmond.
+
+[Note to the AI: IMAGE_QUEUE #10 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e004-c006-p001-richmond-2010-honey-chicken-victory.jpg | placement: inline #fullwidth right below this paragraph | refs: matt-miller.jpg, courtney-evans.jpg, sarah-miller.jpg, shiloh-brooks.jpg, chloe-brooks.jpg, emily-miller.jpg | scene: On a sunny April 2010 early evening around the warm oak dining table of the Albemarle County Kids House, twenty-eight-year-old Matt Miller beams with radiant relief from his manual wheelchair behind a steaming white takeout platter of golden-glazed Honey Chicken and fluffy white rice, lifting his right hand to double-tap Courtney Evans Miller's wrist while Dr. Sarah Miller holds up the clean Richmond MCV gastroenterology clearance folder and Shiloh, Chloe, Emily, Rachel, and Jessica cheer warmly around the table.]
+
+Down in the clean, zero-history nuclear-medicine wing of Central Virginia University's downtown MCV medical campus—with Courtney reading astronomy essays aloud beside his chair between frames and zero ghosts standing behind the leaded glass—Matt's six-month repeat scan had clocked textbook, regulated parasympathetic stomach clearance from Hour One straight through Hour Four. Six months of targeted prokinetic motility therapy and Sarah's temporary dietary reset had woken his stomach completely back up. Five minutes before they merged onto westbound I-64 out of Richmond, the attending gastroenterologist had drawn a heavy black line straight through *surgical J-tube consult* and cleared Matt to return to normal solid meals.
+
+Right in the center of the Kids House oak dining table sat a familiar white cardboard takeout carton surrounded by eight porcelain plates.
+
+Emily lifted the lid with theatrical naval ceremony, releasing a fragrant cloud of sweet, savory steam over crisp golden-glazed Honey Chicken and fluffy steamed white rice—the exact mathematically proportioned comfort meal Matt hadn't been able to digest since August, and the legendary household dish that had tested the compound's boundaries ten autumns earlier.
+
+"Official Richmond GI clearance logged in the Bedroom 2 binder," Dr. Sarah Miller grinned, setting the clean discharge summary beside the napkins while Shiloh portioned an exact ratio of glazed chicken and rice onto Matt's high-rimmed plate. "Welcome back online, little brother."
+
+Beside Matt's right elbow, Courtney smiled with shining eyes as Matt speared his first warm, effortless bite, chewed with deep, unmistakable bliss, swallowed without a trace of nausea—and turned his head toward his wife, his sister, and his cousins, opening the lid of his aging Vanguard LogicPad on its steel swing-arm to type five glowing seventy-two-point words across the screen.
+
+<aac>"Zero tubes. Honey Chicken wins."</aac>
+
+Down the hallway behind Bedroom 5's closed door, as if receiving an official all-clear packet across the drywall, Admiral finally let loose one booming, indignant *"GECK-oh!"*—instantly inspiring Echo to leap up by the back patio door with an operatic, roof-shaking celebratory *rooo-woo-woooo!* that set all eight roommates laughing around the oak table together. The crisis was over. Every subsystem under the roof was loud, hungry, and completely home.
+
+## Chapter 7: Man of Honor & The Crimson Node Profile – 2011
+
+### The Bridal Suite Anchor, The Swivel mPad & The One-Minute Synth Loop
+
+**Date:** 2011-06-18 at 13:20 America/New_York
+
+[Note to the AI: IMAGE_QUEUE #11 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e004-c007-p001-man-of-honor-bridal-side-2011.jpg | placement: YAML hero image + image_alt | refs: matt-miller.jpg, chloe-brooks.jpg, shiloh-brooks.jpg, courtney-evans.jpg, sarah-miller.jpg, rachel-miller.jpg, emily-miller.jpg, jessica-brooks.jpg | scene: On a golden June afternoon in 2011 beneath a flower-draped cedar garden arbor behind the Adults House in Northern Albemarle County, thirty-year-old Matt Miller serves proudly as seated Man of Honor on the bridal side of the altar—dressed in handsome, completely collarless soft charcoal-navy Peruvian cotton bridal-party separates with zero tuxedo, zero jacket lapels, and zero tie—holding thirty-three-year-old bride Dr. Chloe Brooks's white-rose-and-hydrangea bouquet flat and safe across his lap while Shiloh Brooks leans steadily on his wheelchair push-handles adjusting Chloe's veil, bridesmaids Courtney Evans Miller, Dr. Sarah Miller, Rachel, Emily, Jessica, and Elise and Elodie Pelletier beam beside them, and gentle groom Dr. Daniel Mercer smiles warmly across the arbor.]
+
+#### Saturday, June 18, 2011 (1:20 PM) — Man of Honor
+
+Hairpins clicked like tiny structural rivets inside a porcelain saucer on Aunt Katrina's upstairs dressing table while warm June sunlight spilled through the lace curtains of the Adults House master suite onto seven women in sage-green linen dresses—and thirty-year-old Matt Miller parked dead center in the middle of the room.
+
+Out on the shaded flagstone patio downstairs, thirty-five-year-old groom Dr. Daniel Mercer—a soft-spoken *University of the Piedmont* civil-engineering historian with kind eyes and zero lacrosse-field ego—was quietly reviewing string-quartet cues with six-foot-eleven David, Uncle Casper, and Master Chief Uncle Peter. Nobody on either side of the split-rail fence had ever once suggested parking Matt downstairs with the groomsmen. Since the afternoon Rachel had painted his left thumbnail electric blue in 1991, Matt had belonged unconditionally to the core sisterhood; when thirty-three-year-old Associate Professor Chloe Brooks got engaged in autumn, she hadn't hesitated half a second before naming Matt her Man of Honor.
+
+Daniel Mercer had earned his permanent place on that flagstone patio twenty-two months earlier on a rainy Friday evening inside the Kids House—the exact moment he walked through the foyer holding two boxes of ginger tea while Chloe and Emily were mid-maneuver on their two-person see-saw fulcrum lift off the gymnastic mat. Where an insecure twenty-two-year-old boy back in October 1999 had shrieked about boundaries and been ejected into county orbit in under two minutes, Daniel hadn't flinched, stared, or interrupted their clinical count by a single syllable. Waiting politely by the coat rack until Matt's chest strap clicked home and Matt double-tapped Emily's wrist, Daniel had simply pushed a stray floor bolster six inches clear of Matt's front caster, introduced himself at eye level without raising his voice, and asked whether eight roommates needed two family tubs of Honey Chicken or three while he drove back down Route 29 for supper.
+
+Upstairs in the sunlit bridal suite right now, privacy wasn't even a variable on the radar. While Rachel, Emily, Jessica, Sarah, Shiloh, Courtney, and honorary bridesmaids Elise and Elodie Pelletier zipped linen seams and buckled flat garden sandals around him, Matt sat completely serene and absorbed, watching the visiting hairstylist pin Chloe's dark chignon into an intricate cantilevered spiral of pearl-tipped pins. To Matt's geometric processor, bridal prep wasn't frantic social chaos—it was a soothing, step-by-step structural assembly line executing in strict sequential order.
+
+Better still, not a millimeter of scratchy wool, stiff starch, pinched dress collar, silk bow tie, or tuxedo lapel touched Matt's skin.
+
+Twelve years and sixteen days after nineteen-year-old Sarah had tossed a rented garment bag aside in Kempsville and vowed that her brother would never put on a tuxedo again for the rest of his life—not for a wedding, an awards banquet, or dinner at the White House—every single woman in the bridal party protected that promise like sacred law. Aunt Susan and Courtney had worked with a local Charlottesville seamstress to tailor Matt a custom Man of Honor ensemble crafted entirely from pre-washed, breathable charcoal-navy Peruvian pima cotton: a handsome, completely collarless crew-neck tunic pullover paired with seated-cut cotton trousers with zero rear seams to bunch against his cushion, finished with a small white gardenia pinned via smooth magnetic backing so zero sharp pins sat near his chest.
+
+Ten minutes before two o'clock, when the faint tuning A of a cello drifted up through the open garden window and even unbothered, ultra-strategic Chloe let out one rare, quiet breath of pre-ceremony vulnerability in front of the mirror, she didn't reach for champagne. Walking straight over to the center of the rug, Chloe sank gracefully onto the upholstered ottoman beside Matt's right wheel and rested her cheek lightly against her cousin's soft cotton shoulder.
+
+Matt didn't offer nervous platitudes. Lifting his left forearm two inches, he rested his warm palm steady and unhurried over Chloe's hand—acting as the exact same unshakeable sensory anchor for the bride that his flock had spent thirty years being for him.
+
+"Thanks, Matty," Chloe murmured, smiling as her shoulders dropped an inch into total calm. "Ready to go run the altar?"
+
+Matt gave two warm taps against her wrist and a bright, steady upward hum.
+
+Down beneath the flower-draped cedar arbor spanning the sunlit backyard lawn ten minutes later, the Man of Honor circuit operated with seamless two-person engineering. When Chloe reached the head of the runner beside Uncle Casper, she didn't hand her delicate white-rose-and-hydrangea bridal bouquet to someone who might have to fight spastic finger tension to keep from crushing the stems; she laid the ribbon-wrapped stems flat onto the wide, rock-solid platform of Matt's lap, where Matt guarded every petal simply by sitting proud and still. Beside his rear push-handles stood thirty-year-old Shiloh in sage linen—leaning lightly on Matt's frame for her own diplegic balance while serving seamlessly as his fine-motor proxy, reaching forward twice on Matt's subtle chin nod to smooth Chloe's lace hem and hand Daniel's gold wedding band cleanly out of the heavy solid-walnut ring box trapped securely beneath Matt's right palm.
+
+When the officiant laid the Commonwealth of Virginia marriage certificate across the garden signing table afterward, nobody forced Matt's dysgraphia to wrestle a slippery ballpoint pen. Shiloh guided Matt's right hand onto the heavy brass-and-maple self-inking block-letter stamp Uncle Casper had custom-engraved for his legal witness duties; pressing straight down with confident gross-motor strength, Matt stamped *MATTHEW DAVID MILLER — WITNESS* onto the linen parchment with razor-crisp architectural precision.
+
+Twenty minutes later under the shaded canvas garden tent—with acoustic conversation humming comfortably below seventy decibels and zero harsh spotlights anywhere on the grass—Dr. Sarah Miller tapped a spoon gently once against a water goblet until thirty-eight family members fell into warm, pin-drop quiet around Matt's wheelchair.
+
+Matt angled his screen toward Chloe and Daniel at the head table and triggered his toast hotkey.
+
+<aac>"System diagnostic complete. Variable Daniel Mercer has been tested under live household conditions for twenty-two months. He passes the Honey Chicken benchmark. He creates zero runtime errors in Chloe's operating environment. Upgrade approved by the flock. Welcome home, Daniel."</aac>
+
+Daniel Mercer laughed through sudden, genuine tears over his folded hands while Chloe beamed across the flowers at her cousin and every parent, sister, cousin, and twin under the tent raised sparkling cider in a roaring, affectionate cheer.
+
+***
+
+#### Sunday, October 9, 2011 (4:35 PM) — Retiring the Red Nub & Naming the Voice
+
+Four months later, when crisp mid-October afternoon gold slanted through the garage studio's high side window onto dark-blue quilted moving blankets that had hung faithfully against cinderblock for nearly twelve years, an era officially changed hands on the oak mixing table.
+
+Mounted onto a newly stained walnut display shelf directly above the eight-channel mixer—right beside a framed silver-and-crimson pressing of their September 2002 Engine Room Records debut album and a glossy four-by-six snapshot from *The Chancellery* showing Rachel and Tyler Wright grinning behind twin drum kits—sat Matt's 1998 corporate-surplus Vanguard LogicPad.
+
+After thirteen relentless years of service across Northwood High's first floor, Charlottesville Community College's concrete labs, *The* University of the Piedmont's brick colonnades, fifteen album master folders, and seven years of marriage-in-all-but-statute beside Courtney, the faithful nineties workhorse's fluorescent LCD backlight inverter had finally dimmed to amber twilight the week before. Jessica had cloned every single byte of its hard drive—every Quantum Basic project, every *sarah.ini* build, every raw garage stem inside *04_CANDIDATE_TAKES*—onto redundant solid-state backups in the COMMS closet before cleaning every keycap with isopropyl alcohol and setting the matte-black veteran in its permanent place of honor.
+
+Clamped onto the right tubular upright of thirty-year-old Matt's manual wheelchair in place of the heavy nine-pound 1998 steel swing-arm sat Uncle Casper's newest piece of Sunday machine-shop artistry: a featherlight, two-finger-smooth black-anodized aluminum swivel mount holding a sleek glass-and-aluminum MagnaByte mPad.
+
+Two years earlier, when MagnaByte's mPhone 3G had debuted built-in universal accessibility hooks and encrypted mOS instant messaging, thirty-one-year-old Senior Systems Architect Jessica Brooks and Dr. Sarah Miller had migrated the entire two-house Albemarle compound off their clicky Omni-Comm Obsidian keyboard messengers in a single weekend—wrapping all fourteen parents, cousins, and honorary Pelletier sisters inside one real-time, zero-friction family messaging bubble. Today, with custom tactile key-guard spacing overlaid cleanly onto the mPad's high-contrast retina glass so Matt's fingers kept every millimeter of physical home-row reference without hauling twelve pounds of nineties magnesium and steel through doorways, Jessica tapped open the tablet's primary communication and voice-profile setup screen.
+
+[Note to the AI: IMAGE_QUEUE #12 — file: {{CDN}}/raggiesoft-books/images/scenes/crimson-node/e004-c007-p001-magnabyte-mpad-crimson-node-profile-2011.jpg | placement: inline #fullwidth right below this paragraph | refs: matt-miller.jpg, courtney-evans.jpg, sarah-miller.jpg, shiloh-brooks.jpg, jessica-brooks.jpg | scene: On a warm October afternoon in 2011 inside the moving-blanket-lined Kids House garage studio—with the retired matte-black 1998 Vanguard LogicPad resting proudly on an oak wall shelf beside a framed Crimson Node vinyl/CD record plaque—thirty-year-old Matt Miller smiles from his manual wheelchair as he types CRIMSON NODE as the permanent profile name onto a sleek aluminum MagnaByte mPad mounted on a featherlight black-anodized swivel wheelchair arm, surrounded warmly by thirty-year-old Courtney Evans Miller wearing her titanium commitment ring, Dr. Sarah Miller, Shiloh Brooks, and Jessica Brooks.]
+
+"Large seventy-two-point instant visual display mode is locked as your default primary screen, Boss-man—still zero forced speech output unless you explicitly hit the top-right broadcast tile," Jessica explained proudly, leaning against her vintage analog synthesizer tier while thirty-year-old Courtney Evans Miller, thirty-two-year-old Sarah, and thirty-year-old Shiloh gathered around Matt's chair at the base of the wooden kitchen ramp. "Last field on the setup wizard is your permanent profile ID across the whole house mOS network. What are we naming the new rig?"
+
+Matt looked up for three quiet seconds at the walnut shelf above the mixer—where the tiny crimson rubber pointing stick nestled dead center between the G, H, and B keys of his retired 1998 keyboard caught a warm slant of autumn sun.
+
+Looking back down at the bright, featherlight glass resting over his lap, Matt steadied his right index finger against the smooth tactile key-guard rail and typed eleven clean capital letters into the permanent profile header:
+
+*CRIMSON NODE*
+
+He tapped *Save Profile*. Instantly, inside every mPhone pocket across both five-bedroom houses—from David and Linda's back porch next door to Rachel and Emily's kitchen coffee pot upstairs to Elise and Elodie's apartment across Charlottesville—the green status beacon at the top of the family thread chimed online: *Crimson Node — Connected*.
+
+Courtney smiled down at him, waiting for his familiar two-finger *tap, tap* against her wrist before lacing her titanium-ringed left hand warmly through his. "New hardware, exact same heart."
+
+Matt squeezed her fingers back, swiveled the featherlight aluminum arm smoothly to the side with two ounces of wrist pressure, and guided his chair effortlessly up the wide wooden ramp into the warm kitchen scent of roasting Sunday apples and cinnamon.
+
+Half an hour later, as twilight settled cool and violet over the Blue Ridge foothills and the porch lamps flickered on between the Kids House and the Adults House, the living-room sanctuary settled into its favorite shape on earth. Lowered comfortably onto the thick dark-navy gymnastic mat beneath their patchwork quilt, thirty-year-old Matt rested between his lifelong anchors—Sarah and Shiloh comparing next week's clinical shifts softly on his left, fourteen-year-old silver-muzzled Kodiak sleeping warm and steady across his ankles with Echo and Maverick curled peacefully by the bolster edge, and Courtney Evans Miller tucked right against his right shoulder reading over his elbow.
+
+Resting his head back into the soft cotton pillow with zero cynicism, zero hurry, and every ounce of seventeen-year-old wonder still shining completely intact behind his dark eyes, Matt let a low, resonant, pitch-perfect vibration start deep in his chest.
+
+Bar one in E-flat major. Sixteen-beat gated snare pulse at 116 beats per minute. Rising modulation at bar twenty-four. All sixty unabridged seconds of a 1998 Virginia electronics-store synthesizer anthem—hummed from lossless memory to the final sparkling bell triad, inside a home where nobody had ever been left behind, and every circuit ran clean.
 
