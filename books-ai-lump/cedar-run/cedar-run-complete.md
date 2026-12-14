@@ -104,7 +104,7 @@ It was, without a single close second, the happiest night of my life.
 
 **Date:** 2000-06-21 at 08:45 America/Los_Angeles
 
-![Folded denim jeans, faded olive flannel, cream henley, navy-striped shirt, and leather work boots stacked neatly dry on a sun-warmed gray granite boulder beside a misty emerald mountain creek pool in Colville National Forest, while Luke, Tessa, and Sadie Bridger laugh collarbone-deep in the brisk snowmelt water.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jun_2000_cedar_run_morning_creek_pool_folded_clothes_boulder.jpg)
+![Casually tossed denim jeans, faded olive flannel, cream henley, navy-striped shirt, and kicked-off leather work boots heaped dry on a sun-warmed gray granite boulder beside a misty emerald mountain creek pool in Colville National Forest, while Luke, Tessa, and Sadie Bridger laugh collarbone-deep in the brisk snowmelt water.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jun_2000_cedar_run_morning_creek_pool_folded_clothes_boulder.jpg)
 
 #### 8:45 AM — Waking in the Quiet
 
@@ -128,7 +128,7 @@ We crawled out into air that smelled of sun-warmed resin, damp moss, and crushed
 
 After yesterday's five-mile haul uphill in June heat and sleeping in our clothes, all three of us were sticky with pine pitch, trail dust, and sweat—and in twenty minutes of throwing things into backpacks yesterday afternoon, nobody had thought to pack a swimsuit. Even if we had, soaking our only pairs of denim jeans or cotton shirts in cold mountain water without a clothesline day ahead would leave us shivering by dusk.
 
-None of us hesitated or made a production out of it. Having shared the same womb, the same nursery, and every cramped space of our lives, there had never been an ounce of awkwardness or self-consciousness between the three of us. Out on the wide, sun-baked slab of speckled gray granite overlooking the deep pool, we tugged off our boots and stacked our dry clothes in one neat, folded pile well clear of any splash—my jeans and faded olive flannel layered flat with Tessa's cream henley and Sadie's striped tee on top so the morning sun would warm the cotton while we washed.
+None of us hesitated or made a production out of it. Having shared the same womb, the same nursery, and every cramped space of our lives, there had never been an ounce of awkwardness or self-consciousness between the three of us. Out on the wide, sun-baked slab of speckled gray granite overlooking the deep pool, we kicked off our unlaced boots and tossed our dry clothes in a loose, rumpled heap well clear of any splash—my jeans and faded olive flannel bunched warm on the rock with Tessa's cream henley and Sadie's striped tee tossed right on top so the morning sun would toast the cotton while we washed.
 
 "On three," Tessa dared from the smooth granite lip, toes curling over the edge above four feet of clear, dark-green water. "No chickening out halfway down the shin."
 
@@ -701,6 +701,8 @@ Out here in our own hand-built sanctuary, three eighteen-year-olds who had share
 
 Tessa grabbed our dry cotton bandanas from Sadie's waterproof map pouch, tossed one to me, and knelt right behind Sadie on the unzipped sleeping-bag mattress to rub Sadie's drenched chestnut hair dry before handing the cloth back so Sadie could towel off Tessa's shoulders and spine. Skin glowing pink and warm in the firelight, the three of us crawled together beneath our wide, shared sleeping-bag comforter—me propped comfortably in the middle, Tessa curled bare and warm along my right side with her legs tucked across mine for heat, Sadie nestled close under my left arm—completely dry, completely warm, and completely at ease.
 
+![Inside their warm firelit shelter while silver rain pours outside, damp jeans, olive flannel, cream henley, and striped tee steam dry on hand-whittled wooden wall pegs beside the stone hearth as Tessa, Luke, and Sadie sit tucked up to their collarbones inside their thick shared quilted comforter singing with Grandpa Owen's acoustic guitar.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_storm_hearth_drying_pegs_quilt_harmony.jpg#fullwidth)
+
 *[If continuing from Story Path: Creek Bend Cedar Frame:]*
 
 Two feet above our heads, hand-split western red cedar roof shakes thrummed like the soundboard of a giant acoustic instrument under the pounding rain, filling our raised timber cabin with the rich, spicy perfume of dry cedar heartwood while our U-shaped river-stone hearth bounced radiant heat straight back under the eaves.
@@ -875,13 +877,15 @@ By half past two, late-July heat settled heavy and golden across Northeast Washi
 
 Sawdust stuck to our damp necks and forearms from morning carpentry, and all three of us headed down the rock deer-steps to the newly scoured granite amphitheater pool at the exact same moment without needing to vote on it.
 
-Out on the wide, sun-bleached white granite shelf curving four feet above the deep emerald basin, we unlaced our leather boots, stepped effortlessly out of our jeans and cotton shirts, gave our shirts a brisk rinse in a kettle of pool water tipped back into the ferns so yesterday's salt sweat wouldn't stiffen the seams, and laid our clothes neatly across the hot pale stone. Five weeks into living twenty-four hours a day together as adults without another soul for miles, shedding our one set of work clothes at midday felt as natural and unremarkable as taking off a hat indoors.
+Out on the wide, sun-bleached white granite shelf curving four feet above the deep emerald basin, we kicked off our unlaced leather boots where they landed and tossed our dusty jeans and shirts in rumpled heaps across the hot pale stone so the afternoon sun could bake them warm. Five weeks into living twenty-four hours a day together as adults without another soul for miles, shedding our one set of work clothes at midday felt as natural and unremarkable as taking off a hat indoors.
 
 Tessa didn't even test the temperature with a toe. Hair flying loose behind her shoulders after she untied her leather cord, she took three bare running steps across the smooth granite slab, tucked both knees to her chest in a cannonball, and hit the six-foot emerald center in a towering crown of silver spray that showered Sadie and me on the rim.
 
 "Six feet deep and ten degrees warmer than June!" Tessa shouted, surfacing with a wide grin and treading water effortlessly in the crystal light where every pebble on the white granite floor glowed bright green underneath her.
 
 Sadie and I dove cleanly in side by side, slicing down through cool green silk before bobbing up into the warm top layer right beside Tessa. Without old alders shading the southern rock lip anymore, afternoon sunshine poured straight into the sheltered granite bowl, warming the upper two feet of slow-moving snowmelt just enough that you could float indefinitely without a shiver.
+
+![Casually tossed heaps of rumpled denim jeans, bunched shirts, and crookedly kicked-off leather work boots resting on a sun-baked pale granite ledge in the foreground while Tessa, Luke, and Sadie laugh collarbone-deep in the dark emerald waterfall plunge pool.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_scoured_granite_amphitheater_pool_tossed_clothes.jpg#fullwidth)
 
 For forty blissful minutes we swam, floated, and scrubbed five days of pitch and wood-ash off our skin with smooth river silt. Sadie floated lazily on her back with her eyes closed against the dazzle, resting both bare ankles lightly across my forearm so the slow current wouldn't drift her toward the shallow riffle while Tessa dove down to retrieve three glistening white quartz pebbles from the newly scoured bottom. Afterward, we hauled ourselves up onto the wide, sun-warmed granite bench and lay stretched out bare together in the hot pine stillness—skin drying smooth and warm inside two minutes, Tessa resting her chin on folded arms beside my hip while Sadie sat cross-legged at my shoulder running her fingers slowly through her damp chestnut hair to untangle the ends.
 
@@ -1134,17 +1138,17 @@ Slowly stirring the mild amber lye water into warmed oil steeped thick with crus
 
 #### 3:00 PM — Wild-Mint Suds at the Granite Bowl
 
-We carried that very first creamy-tan bar of wild-mint camp soap—along with our enamel wash kettle so not one drop of soapy rinse water ever entered the live trout creek—down the rock steps to the sunny upper terrace above the scoured granite amphitheater pool.
+We carried that very first creamy-tan bar of wild-mint camp soap—along with our enamel wash kettle—down the rock steps to the sunny granite side-basin pool dammed off the main trout channel where the overflow filtered slowly back through fifty yards of deep sand and fern roots.
 
-Under blazing late-August sunshine, we unlaced our boots on the wide hot granite shelf, peeled out of every stitch of our dusty shirts, vests, cardigans, and jeans, and scrubbed our clothes first in two kettles of sun-warmed water lathered rich with Sadie's new mint-and-pine soap—pouring the gray wash water thirty yards back into deep dry soil well away from the stream—before rinsing every garment crystal clean and spreading our whole wardrobe flat across hot boulders where dry mountain air turned wet cotton crisp in half an hour.
+Under blazing late-August sunshine, we kicked off our boots on the wide hot granite shelf, peeled out of every stitch of our dusty shirts, vests, cardigans, and jeans, scrubbed our clothes clean in two kettles of warm sudsy water before rinsing and tossing them in loose, sun-drenched heaps across the hot boulders where dry mountain air baked wet cotton crisp in half an hour, and slipped bare together into the deep emerald side-basin.
 
-Then came our turn.
+Chest- and collarbone-deep in the cool green water, Tessa rubbed the smooth new bar between her wet palms until real, creamy white wild-mint lather foamed up over her wrists—and let out a sound of pure, unadulterated bliss.
 
-Standing bare together on the warm mossy gravel apron thirty paces back from the creek rim with a third kettle of warm water, Tessa rubbed the smooth new bar between her wet palms until real, creamy white wild-mint lather foamed up over her wrists—and let out a sound of pure, unadulterated bliss.
+"Sadie Bridger, you are an actual wizard!" Tessa laughed, working a towering snowy crown of thick mint-scented foam straight atop her wet chestnut hair before reaching sideways to pile a giant peak of white suds into my sun-bleached hair.
 
-"Sadie Bridger, you are an actual wizard!" Tessa laughed, working thick mint-scented foam straight through her long chestnut hair before turning immediately to scrub a giant crown of white suds into my sun-bleached hair and down across my shoulders.
+I laughed, scooping a handful of fragrant suds to crown Sadie's hair right back until all three of us were bobbing collarbone-deep in the dark emerald mirror laughing hard enough to echo off the granite walls, trading off scrubbing eight weeks of pine pitch and woodsmoke clean before ducking under to rinse and swimming out across the cold crystal basin together.
 
-I laughed, scooping warm lather off my collarbones to wash Sadie's back while Sadie tilted her head back with eyes shut, grinning ear to ear as Tessa lathered her twin's hair to the tips. After eight weeks of scrubbing pitch and woodsmoke off with plain cold water and river sand, real mild soap smelling of crushed wild peppermint and warm pine forest felt outrageous. Once we rinsed every last trace of suds clean over the dry fern bank with fresh kettlefuls of water, all three of us ran bare down the clean granite lip and dove straight into the six-foot emerald plunge pool together for one long, cold, exhilarating swim.
+![Rumpled sun-drying jeans and shirts tossed loosely across a warm granite boulder beside a handmade bar of wild-mint camp soap in a tin dish and an enamel kettle, while Tessa, Luke, and Sadie laugh collarbone-deep in the dark reflective emerald wash pool with snowy crowns of white shampoo suds piled atop their wet hair.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_wild_mint_shampoo_suds_emerald_pool_tossed_clothes.jpg#fullwidth)
 
 Climbing back out onto the wide sun-baked white granite ledge, we stretched out bare side by side on the hot stone—skin tingling clean and cool with wild mint in the eighty-five-degree sunshine, Tessa resting her damp head against my right shoulder while Sadie combed both sisters' gleaming chestnut hair smooth with a carved wooden four-tooth comb I had whittled out of hard serviceberry wood.
 
