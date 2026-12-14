@@ -730,7 +730,19 @@ Tessa smiled against my shoulder and hummed an earthy alto third on the second m
 
 *Every drop upon the roof-shakes is a wall against the past—just the white noise of the rainwater and peace that's built to last.*
 
-We sang that chorus four times over, refining the three-part vocal blend until our three chests vibrated together under the warm quilt like one voice. Yet around midnight, long after our hung jeans and flannels had baked dry beside the banked embers and all three of us lay drifting toward sleep in the dark, I felt something new through the mattress beneath my shoulder blades.
+We sang that chorus four times over, refining the three-part vocal blend until our three chests vibrated together under the warm quilt like one voice.
+
+Right as the last D chord hummed down to silence, a tiny, dry *scritch-rustle* sounded high above our drying pole where the rising hearth heat pooled beneath the roof timbers.
+
+All three of us tipped our heads back at once. Up on the warm, bone-dry corner ledge beside the stone flue sat a small, rain-bedraggled forest creature about the size of a plump chipmunk—except she had soft cinnamon-gray chinchilla fur, two comically oversized velvety round ears, bright black marble eyes, spotless snow-white front paws gripping the rough cedar edge, and a damp, squirrel-fluffy tail curled neatly around her haunches. Driven out of some flooded talus crevice by the deluge, a wild bushy-tailed woodrat had climbed up under our dry eaves and parked herself right above the warmest stones in the valley.
+
+Nobody flinched, and she didn't bolt an inch. As if three quiet humans bundled under a sleeping bag with an acoustic guitar were simply benign furniture inside a shelter she had just claimed for herself, she tilted her whiskered muzzle toward Sadie's fret hand, scrubbed one damp round ear dry between both white paws, and tucked her fluffy tail over her nose with an unmistakable air of ownership.
+
+"Well," Sadie whispered, biting back a delighted grin so she wouldn't startle her, "I think our roof just passed official forest inspection."
+
+"Long as she respects the guitar case, there's plenty of dry ceiling to go around," Tessa murmured warmly against my shoulder.
+
+Around midnight, long after our hung jeans and flannels had baked dry beside the banked embers, our little fluffy-tailed rafter guest lay fast asleep above the warm stones, and all three of us lay drifting off in the dark, I felt something new through the mattress beneath my shoulder blades.
 
 It wasn't thunder in the sky anymore. Deep down inside the mountain bedrock—faint, continuous, and heavy as a passing freight train—the granite floor of Cedar Run Valley had begun to tremble.
 
@@ -867,7 +879,7 @@ Half a mile upslope at our enclosed cliff shelter, the clay-chinked granite fron
 Up on our breezy tamarack saddle, tiny green moss shoots were already knitting across the eaves of our cedar-bark roof above the nineteen-thirties stonework, while covered tins bobbed cold and sweet in the forty-two-degree water bubbling endlessly along the north wall.
 
 
-Not once in five weeks had we heard a chainsaw, an engine, or another human voice. Not once had anything larger than a curious mule deer doe or a chattering red squirrel crossed our clearing. The entire world consisted of granite, clean water, sun-warmed timber, and the three of us.
+Not once in five weeks had we heard a chainsaw, an engine, or another human voice. Not once had anything larger than a curious mule deer doe crossed our clearing—though the little wild bushy-tailed woodrat who had climbed into our rafters during the forty-hour July storm had flatly refused to move back out. Completely wild and free to slip out under the eaves into the dark pines whenever she pleased, she had simply decided that our dry roof, our warm stone hearth, and the three quiet, guitar-playing humans living underneath her beam belonged to her. When she sat up bold as brass on her hind legs to sniff Sadie's outstretched knuckles one dusk, Sadie spotted her sleek build and spotless, unstained snow-white belly fur right away—a young solitary female without a trace of musky male scent, fiercely keeping mice clear of her territory while weaving soft shredded cedar bark into a tidy cup nest above the warm corner stones.
 
 ***
 
@@ -897,9 +909,29 @@ Sadie rested one warm palm briefly between my shoulder blades. "Same here. And A
 
 ***
 
-#### 7:15 PM — Three Projects for August
+#### 7:15 PM — Pebble's Fair Trade and Three Projects for August
 
-That evening, over broiled wild greens, roasted roots, and the very last pinch of store-bought salt shaken carefully out of our little tin, Sadie laid her pocket notebook open beside the glowing coals.
+When we climbed back up to camp dressed in our sun-warmed jeans and shirts to start the evening cooking fire, Tessa lined her three gleaming white quartz pebbles along the smooth split-cedar bench beside the hearth while she went to fill the enamel kettle.
+
+Five minutes later, Tessa stopped dead with the full kettle in both hands and burst out laughing.
+
+"Luke! Sadie! Come look at the bench!"
+
+Sadie and I crowded over behind her shoulder. The left quartz pebble and the right quartz pebble still sat where Tessa had placed them—yet the brightest white stone in the middle had vanished. Resting dead-center in its damp spot on the cedar plank sat one glossy brown Douglas-fir cone scale and a neat two-inch sprig of dried wild mint.
+
+Directly overhead on the warm corner crossbeam sat our chinchilla-eared woodrat roommate, holding Tessa's gleaming white quartz pebble snug between both snow-white front paws like a royal jewel while blinking down at her three pet humans with calm, proprietary satisfaction.
+
+![Perched on a rough hand-split cedar rafter beam above a warm stone hearth, Pebble—a cute wild bushy-tailed woodrat with soft cinnamon-gray chinchilla fur, big rounded velvety ears, white paws, and a squirrel-fluffy tail—cradles a smooth white quartz creek pebble while Luke, Tessa, and Sadie Bridger look up smiling beside Tessa's wooden rhythm box and a fir-cone scale left in trade on the bench.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_pebble_woodrat_quartz_trade_rafter_beam.jpg#fullwidth)
+
+"She traded me!" Tessa delighted, dropping onto her cedar percussion box and tapping a playful three-beat riff against the spruce soundboard—*tap-tap-thump*.
+
+Instantly from the overhead beam came an answering, rapid-fire little *thump-thump-thump*—one tiny white hind foot drumming rapidly against the dry seasoned cedar right back in rhythm.
+
+Sadie clapped a hand over her mouth, eyes shining. "Grandpa Owen used to tell stories about mountain packrats up on Sherman Pass leaving pinecone scales for shiny buttons, and drumming their back feet on cabin rafters when they're excited. She's not passing through—she owns the place, and the three of us are her houseguests."
+
+"Okay, Pebble," Tessa grinned, setting a palm-sized flat river stone beside the hearth base as an official trading saucer while Sadie made a mental note to keep our food bags tied extra tight so our new landlord stuck strictly to fair trades and hand-offered treats. "You keep the quartz, I keep the fir scale, and you're officially fourth member of the band."
+
+Later over broiled wild greens, roasted roots, and the very last pinch of store-bought salt shaken carefully out of our little tin—with Pebble hopping fearlessly down to the warm hearth rim to accept a tiny toasted root crumb directly from Sadie's fingertips before carrying it up to her nest—Sadie laid her pocket notebook open beside the glowing coals.
 
 "Look at where our supplies stand going into August," Sadie said, tracing three neat penciled lines in the firelight. "Our cash pouch still has every single dollar untouched, our roof proved itself through forty hours of floodwater, and August is peak abundance across this whole Kettle Range valley—fattest trout in the creek, heaviest berry crops on the bushes, bone-dry curing air, and warm daylight until nearly nine at night."
 
@@ -1190,7 +1222,7 @@ When I ducked outside at ten past seven to strike the ferrocerium rod over our m
 
 Thirty-nine degrees. Not frost yet down here in our sheltered nineteen-hundred-foot valley bench, where lush green ferns and late purple asters still bordered the clear water, yet noticeably crisper than July's warm dawns.
 
-Tessa and Sadie stepped out a moment later wrapped together inside one wool camp blanket over their shirts and jeans, hair tousled from nine hours of deep sleep, crowding right up beside me as clean orange pine flame licked up around our scarred enamel kettle.
+Tessa and Sadie stepped out a moment later wrapped together inside one wool camp blanket over their shirts and jeans, hair tousled from nine hours of deep sleep, crowding right up beside me as clean orange pine flame licked up around our scarred enamel kettle. Right behind them, soft little claws pattered lightly along the porch eaves beam: Pebble hopped down onto her flat stone trading saucer beside the threshold, inspected a shiny flake of river mica she had left there before dawn, and stood up on her hind legs with her spotless white belly flashing in the sunrise until I held down a tiny pinch of dried berry for her to nibble delicately from my thumb and forefinger, her velvety round ears twitching against my skin before she bounded back up to her warm cedar-bark cup to supervise her three humans.
 
 "Seventy-five days," Sadie said quietly, warming both palms toward the rising flame before pointing three miles north and three thousand vertical feet higher up the distant granite spine of the Kettle Crest. "Look way up along the five-thousand-foot timberline."
 
@@ -1240,7 +1272,7 @@ Tessa straddled her pegged cedar rhythm box beside me, tapping a slow, warm hear
 
 *High up on the Kettle Crest the green begins to turn,* Sadie sang softly, trying the opening verse out into the quiet evening pines. *Seventy-five mornings past the place we let bridges burn.*
 
-Tessa smiled, leaning her shoulder against mine as her earthy alto harmony slipped seamlessly underneath Sadie's melody, and my chest resonated low on the third line—three voices woven so tight after a whole summer without a single raised voice around us that you couldn't tell where one breath ended and the next began.
+Tessa smiled, leaning her shoulder against mine as her earthy alto harmony slipped seamlessly underneath Sadie's melody, and my chest resonated low on the third line—three voices woven so tight after a whole summer without a single raised voice around us that you couldn't tell where one breath ended and the next began, punctuated softly at the turn of the chorus by Pebble drumming two contented little hind-foot thumps from the warm timber eaves above our heads.
 
 When the final chord rang out into the cooling dusk and faded into the steady murmur of Cedar Run over clean granite, Sadie rested both forearms across the upper bout of Grandpa Owen's guitar and looked thoughtfully up toward those distant lemon-tinted larches miles north on the high divide.
 
@@ -1254,7 +1286,587 @@ I looked at both of my sisters in the warm hearth glow—healthy, strong, fearle
 
 "Tomorrow morning we walk the valley with autumn eyes," I said. "Summer belonged to us. Let's make sure first snow belongs to us too."
 
+# Episode 2: Before First Snow
+
+## Chapter 1: Pebble's Hazelnut Map and the First White Frost
+
+### Twenty-Seven Degrees on the Trading Saucer
+
+**Date:** 2000-09-19 at 06:45 America/Los_Angeles
+
+![On a crisp frost-rimmed September sunrise at Cedar Run in Colville National Forest, Pebble—their fluffy-tailed wild bushy-tailed woodrat with velvety round chinchilla ears and white paws—sits perched comfortably on Luke Bridger's olive flannel wrist nibbling a hazelnut kernel while Tessa and Sadie smile beside three wild hazelnuts left on Pebble's stone trading saucer.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e002/sep_2000_pebble_hazelnut_trading_saucer_first_frost.jpg)
+
+#### 6:45 AM — Three Hazelnuts and a Frost Rim
+
+White ice needles crunched loud as broken sugar under my leather boot soles the second I stepped off the porch plank into the dawn grass.
+
+Every bracken fern frond, every fallen pine cone, and every mossy granite rim along the clearing wore a glittering silver coat of hoarfrost in the pink pre-sunrise hush. Down at our nineteen-hundred-foot valley floor, summer had officially bowed out overnight: twenty-seven degrees by the thin skim of windowpane ice framing the slack-water puddles beside our wash rock, while our breath rolled out in thick white clouds.
+
+"Look at the trading saucer before you light the tinder!" Tessa called softly behind me, ducking out with Sadie under their shared wool camp blanket with her braid still half-undone from sleep.
+
+I knelt beside the flat river stone Tessa had set at the base of our hearth wall back in July. Yesterday evening we had left one shiny white quartz chip and a pinch of dried berry peel on that stone. This morning the quartz chip was gone—carried upstairs to Pebble's shredded-cedar-bark cup nest—and arranged neatly in the center of the frost-rimmed stone sat three plump, fresh wild brown hazelnuts still wearing remnants of their ruffled green husks, flanked by two bright scarlet wild rosehips glazed shiny with frost.
+
+Right on cue, light little claws pattered down the vertical corner post above my head.
+
+Pebble landed silently on the toe of my left work boot, shook one cold dewdrop off her fluffy squirrel-like tail, and scampered straight up the outside of my olive flannel sleeve until she was perched warm and weightless on my wrist just short of my wool cuff. Sitting back on her haunches with her spotless snow-white belly gleaming in the early light and her oversized velvety chinchilla ears swiveling toward the sisters, she braced both white front paws lightly against my thumb knuckle and blinked up at the three of us as if impatiently asking why her oversized, hairless pet humans hadn't even started their winter nut harvest yet.
+
+Sadie laughed low in her throat, reaching one warm fingertip under Pebble's whiskered chin to stroke the ultra-soft cinnamon-gray fur behind her left ear. Pebble leaned right into the scratch with half-closed dark marble eyes before delicately nibbling a tiny bit of dried serviceberry off my thumb.
+
+"Nobody trapped her, nobody fenced her in, and she has ten thousand acres of Colville National Forest outside," Sadie marveled quietly as I sparked the morning cedar-bark tinder to life with my free hand. "Yet she goes out foraging at four in the morning, hauls three wild hazelnuts back here to our stone, and climbs right up your arm to make sure we're awake."
+
+"Correction," Tessa grinned, tapping one of the smooth brown nuts on the saucer. "She owns this roof, Luke is her personal heated perch, and she just handed us a treasure map. Neither of us has spotted a single hazelnut bush down along the main creek."
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Up here on our thirty-five-foot bedrock shelf above the canyon pools, dense western red cedars and towering ponderosas shaded the north bank too deeply for sun-loving nut shrubs.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Around our south-facing granite cliff apron, five acres of low mountain huckleberry bushes dominated the open rocky soil without a single tall hazel clump in sight.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Across our high tamarack saddle beside the stone walls, mossy firs and open pinegrass swept down the gentle grade without any streamside hazel brush within view of our porch.
+
+
+"Look at the fuzzy green husk still clinging to this middle shell," Sadie pointed out, turning the beaked wild hazelnut over in her palm as orange flames climbed around our water kettle. "Beaked hazelnut grows in sunny, moist side draws where groundwater seeps out below warm rock faces—and rosehips turn sweet instead of chalky right after the very first hard freeze. Pebble didn't carry three whole nuts half a mile. That thicket has to be close."
+
 ***
 
-*[← Return to the Story Crossroads](#crossroads-august-larder-and-craft-2000)*
+#### 10:20 AM — Following the Landlord Up the South Draw
+
+By mid-morning, bright Northeast Washington sunshine had melted every trace of silver frost off the shaded moss and warmed the dry mountain air to an effortless fifty-eight degrees, turning the forest into an ocean of warm pine resin and crisp autumn oxygen.
+
+Pebble was back up in her warm cedar-bark rafter nest sleeping off her pre-dawn shift with her fluffy tail tucked snug across her nose, yet she had left us better trail markers than blaze paint on bark. Thirty yards behind our shelter where a narrow, sun-baked granite crease climbed obliquely toward an old wind-thrown fir opening, Tessa knelt beside a mossy root and held up two freshly chewed green-brown horned husks identical to the ones on the trading saucer.
+
+We followed that sunny seep line three hundred yards up a gentle rocky fold none of us had climbed in July because it looked choked with dry brush from below.
+
+Rounding a warm granite shoulder sheltered completely from the north breeze, all three of us stopped in our tracks and smiled.
+
+Where a tiny underground spring dampened fifty yards of south-facing talus soil in full daylong sun, a dense, arching grove of eight-foot wild beaked hazel shrubs and thorny wild rose canes crowded the entire hollow—hazel leaves already turning warm yellow-bronze while hundreds of papery, tube-beaked husks hung heavy in twos and threes from every slender twig, ringed at the sunny margin by thousands of plump crimson rosehips softened sweet by dawn's twenty-seven-degree freeze.
+
+"Pebble is getting the finest hearth-side service in Ferry County for the rest of her natural life," I laughed, unslinging two woven cedar-bark baskets from my shoulder.
+
+For three golden hours we worked shoulder to shoulder through the sun-warmed hollow, stripping clusters of ripe beaked hazelnuts before the jays and chipmunks could beat us to them and plucking gallon after gallon of scarlet rosehips into our canvas pack liners. Whenever Tessa popped a soft, frost-sweetened rosehip pulp against her tongue—carefully spitting out the scratchy little pale seeds inside—her eyes lit up at the bright, tangy burst of sweet apple-berry flavor.
+
+"Pure winter vitamin C hanging free on every branch," Sadie said happily, thumbs stained bright red as she topped off her third basket. "Boiled down into hot evening tea or simmered thick with crushed berries, we won't catch a single winter cold out here."
+
+Back at camp that evening as twilight dropped fast toward freezing again and golden tamarack flames danced high in our hearth, we husked nearly fourteen pounds of hard-shelled brown hazelnuts onto split-bark drying trays while Sadie softly chorded a gentle waltz progression on Grandpa Owen's 1974 Clearwater guitar. Wide awake for her dusk patrol, Pebble hopped silently down from the rafters onto Sadie's wool-cardigan knee, balanced comfortably against the upper curve of the acoustic guitar body while the spruce top vibrated warm through her white paws, and accepted one freshly cracked sweet hazelnut kernel from Tessa's fingers as her rightful finder's fee.
+
+"Ninety-one days out here," Tessa said softly, watching our little fluffy-tailed landlord crunch her nut kernel contentedly on Sadie's knee before scampering up onto Sadie's shoulder to groom one velvety ear against Sadie's loose chestnut hair. "Zero people yelling, zero clocks ticking, fourteen pounds of sweet nuts drying by the fire, and a four-ounce landlord who brings us groceries."
+
+"Wait until next month," I smiled, tossing two split pine billets onto the coals as cold stars blazed bright overhead. "That frost this morning was just the mountain clearing its throat. Time we start closing these walls in tight before the real cold comes down off the pass."
+
+## Chapter 2: Honey-Gold Needles and Four Tight Walls
+
+### Closing the Shelter Front
+
+**Date:** 2000-10-08 at 09:30 America/Los_Angeles
+
+![Beneath glowing honey-gold western larch trees shedding ankle-deep golden needles across their Colville National Forest clearing in bright October sun, Luke, Tessa, and Sadie Bridger pack dry golden tamarack needles into an insulated double-plank cedar wall beside a pegged wooden latch door while Pebble watches from the porch beam.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e002/oct_2000_golden_tamarack_needles_double_wall_enclosure.jpg)
+
+#### 9:30 AM — The Valley Turns to Honey-Gold
+
+By the second week of October, the pale yellow tint we had spotted miles north up on the five-thousand-foot divide back in early September had poured all the way down into our nineteen-hundred-foot valley and set the whole forest glowing like stained glass.
+
+Every western larch—every tall, straight-trunked tamarack rising eighty feet among the dark emerald Douglas firs and red cedars along Cedar Run—had ignited into luminous, rich honey-gold. Better still for three eighteen-year-olds preparing a winter shelter without a hardware store, every crisp afternoon breeze sent millions of soft, inch-long golden needles drifting down like warm yellow snow until they lay three inches deep and bone-dry across the granite benches.
+
+"Free insulation falling straight out of the sky," I said, scooping up a huge, feather-light double handful of dry golden tamarack needles and green-gold feather moss before packing it snug into the six-inch cavity between our inner and outer split-cedar front wall planks.
+
+Tessa tamped the golden fill firm with a smooth alder stick until zero daylight or wind could sneak through a single seam, then held the next horizontal red-cedar plank level against the corner posts while I drove two tapered hardwood pegs home with Grandpa Owen's mallet.
+
+All summer long, leaving the front of our shelter breezy and half-open to the covered porch had felt glorious in seventy-five-degree mountain air. Once October dawns started dipping routinely to twenty-four degrees, though, open air meant feeding fire all night just to warm the canyon breeze. Over six steady days of crisp fifty-five-degree sunshine, the three of us had engineered a real winter room behind our four-foot covered porch.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Up on our thirty-five-foot bedrock terrace above the emerald pools, we framed a double-walled split-cedar front bulkhead clear across our cabin threshold, packing every wall cavity thick with dry fallen tamarack needles and rebuilding our river-stone hearth just inside the room with a clay-mortared stone chimney hood rising cleanly past the shake eaves.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Across the front of our south-facing bedrock alcove above the rusty-red October berry meadow, we built an inner split-cedar stud wall six inches inside our clay-mortared stone wall—stuffing the gap solid with dry golden tamarack needles while sealing a tall stone-and-clay chimney flue up the natural cliff corner so every ounce of hearth heat stayed trapped against the living rock.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Inside our nineteen-thirties fieldstone walls on the golden tamarack saddle, we framed an insulated double-cedar partition and ceiling baffle packed thick with dry fallen larch needles, mortaring a deep river-stone indoor corner hearth and stone flue beside our forty-two-degree spring channel so rising warmth stayed locked under the bark roof.
+
+
+For the doorway itself, Sadie and I pegged together a heavy, two-layer cross-battened red-cedar plank door hung on thick braided spruce-root barrel hinges, rimmed all the way around its jamb with braided dry moss gaskets so it shut with a solid, airtight *thunk* when Tessa dropped the carved tamarack latch bar into its keeper.
+
+Up on the porch beam right outside the door frame sat Pebble, supervising every mallet blow with twitching chinchilla ears. The moment we left a four-inch high rafter gap open above the warm chimney masonry so she could still come and go under the outer roof eaves without letting floor drafts in, she trotted briskly across the beam carrying her favorite white quartz pebble in her teeth, inspected the new toasty corner ledge eight inches beside the warm stone flue, and spent the entire afternoon ferrying mouthfuls of golden tamarack needles and shredded red-cedar bark indoors to upgrade her winter nest.
+
+*[If continuing from Story Path: Alder Smokehouse And Weir:]*
+
+Out under the dry rear eaves behind our newly sealed walls, woven bark hampers hung heavy with our five dozen August-smoked trout strips, eighteen cylinders of berry leather, husked September hazelnuts, and two cords of split dry deadfall fuel we had stacked over the past two weeks.
+
+*[If continuing from Story Path: Creek Clay Kiln And Root Cellar:]*
+
+Out beside our newly sealed walls, our cool moss-insulated stone cache held all twelve pitch-sealed earthenware August crocks packed with dried camas, wild onions, berries, and shelled September hazelnuts, flanked by two cords of split dry deadfall fuel we had stacked under bark cover over the past two weeks.
+
+*[If continuing from Story Path: Ash Lye Soap And Cordwood Shed:]*
+
+Out beside our newly sealed walls, our four-cord split-tamarack woodshed stood stacked to the bark rafters alongside baskets of shelled September hazelnuts, frost-sweetened rosehips, fragrant tea bundles, and cured bars of wild-mint camp soap.
+
+
+***
+
+#### 7:40 PM — Seventy Degrees Inside, Twenty-Five Outside
+
+That night delivered the ultimate test of our six days of carpentry.
+
+Outside in the starlit clearing, the temperature plunged cleanly to twenty-five degrees by half past seven, glazing the pinegrass stiff with frost beneath a blazing autumn Milky Way. Inside our newly latched double-wall room, two small split logs of dry tamarack burning cleanly inside our stone chimney hearth raised the air to a shirt-sleeve seventy degrees within twenty minutes—so cozy and draft-free that the warm river stones kept radiating gentle heat like a tile stove long after the flames settled to red coals.
+
+Pebble certainly approved. Instead of staying up in the shadows, she hopped right down onto the warm end of our split-cedar hearth bench, stretched all four white paws out luxuriantly toward the glowing embers like a tiny cinnamon-gray cat, and let Tessa stroke one finger down her soft back from velvety ears to fluffy tail without lifting her head.
+
+Yet after supper, when I stepped outside to rinse our stew pot in the dark creek run and came back in flexing numb, red fingers over the hearth stones, Sadie set Grandpa Owen's guitar gently beside her knee and looked down thoughtfully at the frayed cuffs of our jeans and our scuffed leather work boots.
+
+"Okay," Sadie said quietly, warming my chilled knuckles between both of her palms in the firelight. "Four insulated walls and an indoor chimney changed the whole game for sleeping warm. Now we have to look straight at the last puzzle standing between us and November snow."
+
+Tessa glanced down at her own thin cotton henley sleeve and scuffed brown boots, nodding slowly. "Thirty-eight-degree water in the creek today. No more jumping into the plunge pool at two o'clock and baking dry on a hot boulder in three minutes—and we're still wearing the exact single June cotton outfits and summer leather boots we walked over the fence in a hundred and ten days ago."
+
+"With four hundred and twelve dollars still sitting untouched in the pouch," I added quietly, looking from Sadie to Tessa in the warm amber glow, "and zero intention of walking into any store near home where somebody recognizes three identical birthdays."
+
+Sadie opened her pocket notebook to a clean October page while Pebble sat up curiously on Tessa's thigh, resting one tiny white front paw against the binding.
+
+"Look up at the Kettle Crest tomorrow morning," Sadie said. "The first white dusting already touched the five-thousand-foot ridge after Tuesday's clouds. Down here at nineteen hundred feet, we still have roughly three crisp weeks before that snowline walks all the way down to our porch—just enough time for all six of our hands to pour everything into one major winterization craft."
+
+Tessa leaned forward, eyes bright in the hearth glow as the three possibilities took shape between us.
+
+First, now that icy thirty-eight-degree creek plunges were finished until spring, staying clean, thawing chilled bones, and rinsing our single set of clothes without freezing meant engineering real heat beside our water source: we had endless flat granite cobbles, dry split cedar, and gray seep clay to frame a snug, tight-chinked five-by-five hot-stone cedar steam alcove where fire-baked river boulders and ladled pine-needle water could fill an enclosed wooden washhouse with clouds of eighty-five-degree cedar steam even on a freezing afternoon.
+
+Second, we could tackle our thin June clothing, uninsulated leather boots, and floor bedding head-on using old Pacific Northwest forest craft: soaking, pounding, and carding the thick, fibrous inner bark of windfall western red cedar into soft, wool-warm quilted vest liners, thick boot insoles, and ankle-high indoor camp moccasins, waterproofing every leather boot seam with warmed pine pitch and rendered trout oil, and weaving a six-inch mattress tick stuffed deep with fluffy white autumn cattail down and dry golden larch needles.
+
+Third, with frost sweetening every late-season berry cane and autumn brook trout feeding heavily in the deep granite pools before winter freeze-up, we could double down on a deep winter larder and long-night hearth morale—putting up thick simmered rosehip-and-huckleberry winter cakes, late shaggy-mane mushrooms, and smoked autumn trout while carving thin, seasoned red-cedar soundboard wood and two spare steel guitar strings from Sadie's case pocket into a resonant three-string mountain drone dulcimer so our long winter evenings indoors rang twice as rich.
+
+Pebble gave two soft, expectant little hind-foot thumps against Tessa's denim knee in the firelit quiet, her bright dark eyes darting from Tessa to Sadie to me.
+
+"Three clear weeks before the snowline reaches the valley floor," Tessa said softly, resting her warm hand over mine. "Where do we put our six hands tomorrow morning, Luke?"
+
+***
+
+#### Story Crossroads — Three Weeks Before First Snow: How Do Luke, Tessa, and Sadie Winterize Cedar Run? {#crossroads-autumn-winterization-craft-2000}
+
+*One hundred and ten days past the back boundary wire—with their front wall packed six inches thick with dry golden tamarack needles, Pebble nested warm beside their indoor river-stone chimney, and all four hundred and twelve dollars still untouched—the white snowline has touched the high Kettle Crest and Cedar Run's pools have chilled to thirty-eight degrees. Which major late-October winterization craft do all six hands build before snow reaches the valley floor?*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**The Hot-Stone Cedar Steam Alcove**](#crossroads-path-hot-stone-cedar-bathhouse) — Frame and moss-chink a snug five-by-five split-cedar wash-and-steam room beside the water, carrying red-hot granite cobbles from the fire pit into a sunken stone cradle and ladling mint-and-cedar water for billowing eighty-eight-degree mountain steam.
+2. [**Beaten Cedar-Bark Thermal Gear, Pitch-Waxed Boots & Cattail-Down Loft**](#crossroads-path-cedar-bark-winter-gear-and-loft) — Pound and card fibrous inner red-cedar bark into soft wool-warm vest liners, boot insoles, and camp moccasins, waterproof every leather boot seam with warmed pine resin and trout oil, and stuff a six-inch mattress tick with white cattail down.
+3. [**The Frost-Sweetened Winter Larder & Carved Cedar Drone Dulcimer**](#crossroads-path-frost-harvest-and-cedar-dulcimer) — Put up twenty ruby rosehip-and-hazelnut winter cakes and cured October brook trout while shaving seasoned red-cedar heartwood and Grandpa Owen's spare bronze strings into a shimmering three-string mountain drone dulcimer tuned open D-A-D.
+
+***
+
+# Story Path: The Hot-Stone Cedar Steam Alcove {#crossroads-path-hot-stone-cedar-bathhouse}
+
+*Frame and moss-chink a snug five-by-five split-cedar wash-and-steam room beside the water, carrying red-hot granite cobbles from the fire pit into a sunken stone cradle and ladling mint-and-cedar water for billowing eighty-eight-degree mountain steam.*
+
+*[← Return to the Story Crossroads](#crossroads-autumn-winterization-craft-2000)*
+
+# Autumn Craft 1: The Hot-Stone Cedar Steam Alcove
+
+## Chapter 3: River Cobbles and Pine-Needle Steam
+
+### Eighty-Five Degrees Behind Split Cedar
+
+**Date:** 2000-10-18 at 13:15 America/Los_Angeles
+
+![Among golden October western larches in Colville National Forest, Luke lifts glowing fire-heated granite cobbles with green alder tongs toward a snug moss-chinked five-by-five split-cedar steam washhouse while Tessa chinks the roof seam, Sadie carries a kettle of green pine needles, and Pebble supervises from the warm cedar roof peak.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/oct_2000_craft1_hot_stone_cedar_steam_alcove_exterior.jpg)
+
+#### 1:15 PM — Twelve Dense Granite Cobbles
+
+Not every creek rock is safe to bake red-hot in an October fire, and Grandpa Owen had drilled the difference into my head when I was twelve.
+
+Porous layered stones or wet shale trapped hidden pockets of creek moisture that could pop like a rifle shot over coals; what you wanted were dense, solid, dry gray-white Kettle Range granite cobbles gathered ten feet above the waterline where they had baked bone-dry since summer. Working slowly along the upper gravel terrace while golden tamarack needles drifted lazily through the crisp forty-two-degree afternoon sun, Sadie and I selected twelve fist-sized granite spheres without a single crack or quartz seam and set them around an outdoor stone fire pit to season slowly over glowing pine embers.
+
+Ten paces away on a flat, well-drained gravel shelf safely back from the pure run of water, Tessa was pressing the final ribbon of gray clay-and-moss chinking into the corner joints of our newest creation: a snug, five-foot-by-five-foot split-cedar bathhouse with a low four-and-a-half-foot pitched roof packed thick overhead with dry fallen larch needles so not a single wisp of rising warmth could escape.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Tucked into a sheltered granite pocket halfway down the deer steps below our thirty-five-foot cedar cabin shelf, the compact wooden structure sat completely invisible from the upper ridges while catching clean wash water dipped in buckets from the eddy pool.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Positioned twenty yards downslope of our south-facing rock wall beside the rocky birch-and-moss hillside spring, the compact wooden structure sat level on flat granite footings where rinse water soaked straight into deep forest soil well clear of our drinking pool.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Built ten yards down the gravel overflow channel below our nineteen-thirties stone walls, the compact wooden structure caught clean water dipped downstream of our drinking spring while returning every drop safely through sandy fern soil below.
+
+
+Inside, I had pegged a U-shaped split-cedar sitting bench eighteen inches off the gravel floor around a sunken central stone cradle, separated from a tiny dry outer vestibule hook-bench by a heavy wool-blanket inner baffle and a latched cedar plank door.
+
+Up on the sunny ridge cap of our little cedar roof sat Pebble, her fluffy tail curled neatly over her white toes as she inspected every seam Tessa sealed. Twice already while we worked, our chinchilla-eared landlord had slipped down inside the warm unlatched doorway, sniffed the sunken stone cradle, and hidden two wild hazelnuts under the dry entry bench before hopping back up onto the roof peak—clearly deciding that if her three pet humans were building a second heated cabin, she held mineral rights to its rafters too.
+
+"Okay, last gable seam sealed tight," Tessa announced, wiping gray clay off her palms onto damp moss before blowing warm breath across her chilled knuckles. "Those twelve granite stones have been baking steadily for ninety minutes. Ready for the maiden run?"
+
+Sadie held up our scarred enamel kettle brimming with clear water steeped green with crushed western red cedar tips and wild mint leaves. "Water's hot, dry scrub moss is waiting inside, and it's forty-one degrees in the shade. Let's see if six days of splitting planks beats shivering by a creek."
+
+***
+
+#### 3:40 PM — Cedar Vapor and Frozen Ferns
+
+Using a forked cradle of thick green red-alder branches peeled smooth at the tips so they wouldn't char, I lifted six glowing-hot granite cobbles one by one from the outdoor fire pit, carried them three paces through the open wooden doorway, and settled them humming and clicking into the sunken stone basin at the center of our cedar room.
+
+The moment Sadie pulled the heavy pegged door shut behind us and dropped the inner tamarack latch bar—after checking twice that Pebble was safely perched outside on her sunny warm roof eaves above the vent crack—dry radiant heat bloomed immediately off the six baked boulders, raising the tiny cedar space from forty-one degrees to seventy inside sixty seconds.
+
+Inside the tiny dry entry bench beside the door, we kicked off our unlaced leather work boots and tossed our dusty jeans, wool socks, and shirts into a casual, rumpled heap over the wooden pegs, stepping bare together onto the smooth, warm split-cedar floorboards just as effortlessly as we had stepped onto hot July boulders all summer.
+
+Sadie dipped a carved alder ladle into the warm herb kettle and poured the first slow stream of mint-and-cedar water across the six searing granite stones.
+
+A deep, soft *whoosh* hissed up from the rock cradle, and an instant billowing cloud of thick, fragrant white vapor rolled upward across the low cedar rafters—wrapping all three of us in eighty-eight-degree mountain steam that smelled like crushed red-cedar needles, wild mint, and clean warm rain.
+
+![Inside a snug hand-built split-cedar wilderness steam washhouse filled with thick opaque white cedar-scented steam and a chest-high cedar guard rail concealing everything below their collarbones, Tessa, Luke, and Sadie Bridger sit shoulder-to-shoulder smiling with rosy faces while rumpled jeans and shirts lie casually tossed on a dry wooden side peg-bench.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/oct_2000_hot_stone_steam_alcove_tossed_clothes_collarbone.jpg#fullwidth)
+
+"Oh, my goodness," Tessa breathed, leaning her bare back against the smooth, warm cedar wall planks beside my right shoulder and letting her head tip back with her eyes closed as the hot vapor melted a week of autumn chill straight out of our muscles. "Luke. Sadie. Forget surviving October—this feels better than a hot shower."
+
+"Listen to the stones hum," Sadie murmured happily on my left, scooping warm water from our second wooden rinse bucket with a folded cotton bandana to wash woodsmoke and clay dust from Tessa's shoulders before Tessa turned and scrubbed Sadie's back and mine in turn.
+
+For half an hour in that dim, golden-slatted sanctuary while crisp autumn wind rustled dry larch needles outside, we ladled small splashes of cedar water onto the hot granite, washed our hair clean with warm kettle water without a single goosebump, and sat pressed warm together on the wide cedar bench talking in low, unhurried voices until every pore felt brand-new. Even rinsing our spare cotton shirts and socks in the last bucket of hot water before hanging them over our main cabin's indoor hearth pole took five painless minutes instead of freezing red knuckles in a thirty-eight-degree creek.
+
+When we finally rubbed dry with warm cotton cloths, pulled on our dry sun-aired flannels and jeans, and unlatched the steam door into the sharp late-afternoon air, thick fragrant plumes of white vapor billowed out into the golden clearing while our skin glowed so warm from the core out that forty degrees felt like June.
+
+Right above the door lintel, Pebble leaned far down over the warm cedar roof shake where a ribbon of gentle warmth escaped the upper vent slit, twitching her whiskers approvingly in the sweet mint-and-cedar vapor before hopping straight down onto Sadie's shoulder for a ride back to the main hearth.
+
+"Let the creek freeze as cold as it wants next month," Tessa smiled, reaching across to lace her warm fingers through mine as we walked the fifteen paces back to our insulated cabin door. "We just brought summer indoors for the whole winter."
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c004-p001) • [← Return to the Story Crossroads](#crossroads-autumn-winterization-craft-2000)*
+
+# Story Path: Beaten Cedar-Bark Thermal Gear, Pitch-Waxed Boots & Cattail-Down Loft {#crossroads-path-cedar-bark-winter-gear-and-loft}
+
+*Pound and card fibrous inner red-cedar bark into soft wool-warm vest liners, boot insoles, and camp moccasins, waterproof every leather boot seam with warmed pine resin and trout oil, and stuff a six-inch mattress tick with white cattail down.*
+
+*[← Return to the Story Crossroads](#crossroads-autumn-winterization-craft-2000)*
+
+# Autumn Craft 2: Cedar-Bark Thermal Gear and Cattail Loft
+
+## Chapter 3: Soft Cedar Wool, Pitch-Sealed Leather, and Cattail Down
+
+### Wool from a Windfall Trunk
+
+**Date:** 2000-10-18 at 10:10 America/Los_Angeles
+
+![Outside their golden October cabin in Colville National Forest, Tessa and Sadie card soft golden-brown inner red-cedar bark fiber and fluffy white cattail down into thermal liners and moccasins while Luke brushes warm pine-pitch waterproofing onto their leather work boots and Pebble tucks a fluff of cattail down under her chin on the bench.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/oct_2000_craft2_beaten_cedar_bark_wool_pitch_boots_cattail.jpg)
+
+#### 10:10 AM — Pounding Soft Fleece Out of Red Cedar
+
+If you have only ever touched the rough, gray-brown outer bark of a western red cedar, you would never guess that hidden directly underneath it lies something soft enough to weave into a winter blanket.
+
+Back when we were thirteen, Sadie had read an entire county-library history volume on how Pacific Northwest mountain and river peoples stayed warm through snowy winters long before sheep's wool or synthetic fleece existed—and standing beside a newly toppled storm-windfall cedar down in the upper ravine while crisp October sunlight slanted through golden larches, her memory paid off in spades.
+
+We stripped long ribbons of the thick, cinnamon-gold inner bast layer cleanly away from the rough outer plates without touching a single living tree, soaked the strips overnight in a kettle of warm wood-ash water to soften the natural plant gums, and laid them across a smooth granite anvil block beside our sunny porch. As Tessa tapped steadily down the length of each damp strip with the rounded edge of a hardwood paddle I had carved smooth with Grandpa Owen's knife, the stiff bark separated before our eyes into thousands of long, silky, crimping golden-tan fibers as soft and airy as carded lamb's wool.
+
+"Feel how warm that is just sitting across your palm!" Tessa marveled, rubbing a thick, fluffy cloud of carded dry cedar fiber against her cheek. "Zero scratchiness once you beat the outer pith loose, and it traps dead air better than cotton ever could."
+
+Right on the far end of the sunny log bench, Pebble watched that growing pile of ultra-soft cedar fleece and fluffy white autumn cattail down—gathered from six ripe brown cattail heads down at the lower marsh seep—with saucer-wide dark eyes that practically sparkled with larceny.
+
+Wait ten seconds with your back turned, and tiny claws whispered across the plank: Pebble darted in bold as daylight, stuffed an enormous white moustache of cattail fluff and golden cedar wool straight into her mouth until her velvety round ears barely cleared the puffball, paused long enough to drop one small wild hazelnut neatly beside Tessa's paddle so nobody could accuse her of stealing, and bounded triumphantly up the corner post to line her indoor chimney-beam nest like a feather bed.
+
+Sadie laughed so hard she nearly dropped her bone awl. "At least she pays market rates for building supplies!"
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Spread out across the sunlit split-cedar porch of our thirty-five-foot terrace cabin while Cedar Run murmured cool and emerald down in the gorge, our three workstations hummed smoothly together all afternoon.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Spread out across the sun-warmed stone apron outside our insulated cliff shelter overlooking five acres of crimson October huckleberry leaves, our three workstations hummed smoothly together all afternoon.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Spread out across the dry south flagstone porch of our insulated stone springhouse beneath glowing honey-gold tamarack crowns, our three workstations hummed smoothly together all afternoon.
+
+
+Using slender bone needles whittled from sun-bleached deer antler shed we had found in the pinegrass and strong thread twisted from fine inner willow fibers, Sadie and Tessa quilted dense, inch-thick batts of beaten cedar-bark fleece mixed with silky cattail down into three sleeveless thermal vest liners that slipped invisibly underneath my olive flannel, Tessa's canvas utility vest, and Sadie's burgundy cardigan—doubling our core warmth instantly without spending a single cent of our four hundred and twelve dollars.
+
+From the toughest braided cedar-bark strips lined inside with an inch of felted cedar wool and cattail fluff, they wove three pairs of thick thermal boot insoles plus three pairs of ankle-high, soft-soled indoor camp moccasins so our feet stayed toasty inside the cabin while our leather boots rested dry by the hearth.
+
+***
+
+#### 4:25 PM — Pine-Pitch Dubbing and the Cattail-Down Tick
+
+My half of our winter-gear sprint tackled the one piece of June equipment we couldn't afford to let fail when wet snow arrived: our three pairs of scuffed brown leather lace-up boots.
+
+Four months of granite scree, July flood mud, and wet morning fern grass had dried the factory oil right out of the leather uppers; left untreated, melting November snow would soak straight through the welt stitches and freeze our toes inside twenty minutes.
+
+Over a small bed of low hearth coals outdoors, I gently warmed four tablespoons of clear amber ponderosa pine resin in a bent tin cup together with rendered golden trout belly oil saved from our October catch and a pinch of velvet-fine black alder charcoal powder, stirring steadily with a peeled twig until the mixture blended into a fragrant, pliable dark-amber boot dubbing that smelled like warm forest campfires.
+
+Working one boot at a time after brushing every stitch clean, I rubbed the warm resin-oil salve deep into the leather toes, tongue gussets, and sole seams with my thumbs, then held each boot twelve inches back from the hearth glow just long enough for the warm leather pores to drink the waterproofing straight in. When I dribbled a cupful of icy creek water across the toe of Tessa's finished left boot as a test, every drop beaded up into round silver marbles and rolled cleanly off onto the ground without leaving a single damp mark.
+
+"Waterproof boots on the outside, thick cedar-wool insoles on the inside, and quilted core liners under our shirts," Sadie beamed, slipping both stocking feet into her new plush cedar-wool indoor moccasins inside our warm seventy-degree cabin room. "Now help us wrestle the mattress tick onto the platform before dark!"
+
+For our final piece, we had lashed our heavy spare canvas tent fly into a giant six-foot-wide envelope mattress case and stuffed it six solid inches deep with three bushel-baskets of bone-dry golden tamarack needles topped by two fluffy clouds of white cattail down and soft cedar-bark fiber—creating a deep, springy thermal mattress underneath our unzipped sleeping bags that isolated us completely from any winter floor chill.
+
+That evening when outdoor frost dropped into the low twenties under brilliant October stars, the three of us kicked off our moccasins, tossed our outer shirts loosely over the warm hearth pole, and stretched out together atop our brand-new six-inch cattail-and-tamarack loft bed under our shared comforter while Sadie fingerpicked a warm lullaby on Grandpa Owen's guitar. Up on her plush cattail-lined chimney beam directly overhead, Pebble tucked her chin over her white paws and drummed two sleepy, contented little hind-foot thumps against the warm cedar timber—four warm roommates completely ready for whatever winter sent down the pass.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c004-p001) • [← Return to the Story Crossroads](#crossroads-autumn-winterization-craft-2000)*
+
+# Story Path: The Frost-Sweetened Winter Larder & Carved Cedar Drone Dulcimer {#crossroads-path-frost-harvest-and-cedar-dulcimer}
+
+*Put up twenty ruby rosehip-and-hazelnut winter cakes and cured October brook trout while shaving seasoned red-cedar heartwood and Grandpa Owen's spare bronze strings into a shimmering three-string mountain drone dulcimer tuned open D-A-D.*
+
+*[← Return to the Story Crossroads](#crossroads-autumn-winterization-craft-2000)*
+
+# Autumn Craft 3: Frost-Sweetened Larder and Carved Cedar Dulcimer
+
+## Chapter 3: Rosehip Winter Cakes and Three Strings on Split Cedar
+
+### The Soundboard from the Windfall Heart
+
+**Date:** 2000-10-18 at 11:05 America/Los_Angeles
+
+![Inside their warm firelit October cabin in Colville National Forest surrounded by baskets of scarlet rosehips, shelled hazelnuts, and dried autumn trout, Tessa strums a newly hand-carved three-string red-cedar mountain lap dulcimer across her knees alongside Sadie playing Grandpa Owen's acoustic guitar while Luke sings harmony and Pebble perches contentedly on Sadie's burgundy cardigan shoulder.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/oct_2000_craft3_frost_rosehip_larder_carved_cedar_dulcimer.jpg)
+
+#### 11:05 AM — Scarlet Rosehips and Late-Run Trout
+
+October frost worked a quiet miracle across every thorny wild thicket in Cedar Run Valley.
+
+Berries that had tasted puckeringly tart back in late August—scarlet wild rosehips, dusty-blue Oregon grape clusters, and late dark elderberries tucked along sunny rock seeps—softened after four nights of twenty-four-degree frost into natural winter candy packed with sugar and vitamin C. Better still, down in the deep emerald granite pools where cold water ran crystal-clear beneath drifting golden tamarack needles, fat twelve-inch brook and cutthroat trout were feeding aggressively on every late autumn stonefly before winter low-water set in.
+
+For six brisk, sun-washed October days, Tessa, Sadie, and I harvested the valley's final autumn surge with six practiced hands.
+
+Every morning while frost still glittered white on the shaded moss, Tessa checked our upper eddy pools and cured two dozen rich, oil-heavy late-autumn trout strips slowly over low sweet-alder coals while Sadie and I stripped baskets of soft scarlet rosehips, cracked another ten pounds of sweet wild beaked hazelnuts from Pebble's south-slope draw, and sliced firm white shaggy-mane and late golden pine mushrooms onto warm hearth stones until they dried crisp as crackers. Simmering seeded rosehip pulp together with crushed dried berries and finely pounded hazelnut meal in our enamel kettle until it thickened into a glossy ruby paste, Tessa spread twenty thick winter energy cakes onto split-cedar trays to cure chewy and sweet beside our indoor hearth—shelf-stable winter fuel that tasted like spiced orchard pie without an ounce of store flour.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Stacked neatly along the high dry storage rafters inside our double-walled thirty-five-foot terrace cabin, those wrapped bark parcels of ruby rosehip-nut cakes and cured October trout doubled our winter food margin overnight.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Tucked high along the cool, bone-dry granite shelf at the rear of our insulated south-facing cliff room, those wrapped bark parcels of ruby rosehip-nut cakes and cured October trout doubled our winter food margin overnight.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Stored cool and dry inside covered bark hampers above the stone ledges of our insulated nineteen-thirties springhouse, those wrapped parcels of ruby rosehip-nut cakes and cured October trout doubled our winter food margin overnight.
+
+
+Through every batch of nut-cracking, Pebble appointed herself Chief Quality Inspector—hopping right across our outstretched boots to sniff each tray, neatly trading a shiny gray granite mica flake for one broken hazelnut half, and carrying her prize up to her warm chimney-beam nest before sliding right back down for round two.
+
+***
+
+#### 6:50 PM — Three Strings in D-A-D
+
+Once our winter pantry stood overflowing, I finally unveiled the secret evening project Sadie and I had been shaving down by firelight for the past five nights.
+
+Inside the velvet-lined accessory compartment of Grandpa Owen's duct-taped 1974 guitar case—right underneath his brass capo and wooden pitch pipe—Sadie had been guarding one unopened paper envelope of three spare phosphor-bronze steel guitar strings Grandpa had tucked in there back in nineteen ninety-seven: an unwound high first string, a bright third string, and a wound fourth D string.
+
+Using the straightest, tightest-grained quarter-sawn heartwood billet split from an ancient standing-dead western red cedar snag—wood that rang like a glass bell when you tapped it with a knuckle—I had shaved two paper-thin, book-matched eighth-inch plates with Grandpa Owen's razor-honed drawknife, bent heated green-birch side ribs gently around a thirty-inch hourglass form, glued every joint airtight with clear boiled pine pitch and fine wood-ash filler, and carved two small acoustic soundholes shaped like tamarack needles into the warm reddish-gold top.
+
+Three hand-whittled mountain-mahogany tuning pegs turned snug inside a tapered scroll headstock; tiny straightened wire staples salvaged carefully from an old weather-bleached boundary notice sign three miles up the washed-out logging spur formed fourteen precise diatonic frets spaced along the hollow fretboard by Sadie's exact mathematical measurements against Grandpa Owen's guitar scale.
+
+When Tessa ducked inside out of the crisp twenty-eight-degree dusk carrying an armload of dry split tamarack for the night fire, Sadie and I were waiting by the glowing indoor stone hearth—and resting across Tessa's spot on the split-cedar bench lay a gleaming, thirty-inch red-cedar mountain drone dulcimer polished satin-smooth with warm golden pine balm.
+
+Tessa froze with the firewood in her arms, her gray-hazel eyes going wide in the amber firelight.
+
+"Luke... Sadie..." Tessa set the split logs gently beside the hearth stones, wiped both hands clean on her jeans, and lifted the feather-light cedar instrument onto her lap as carefully as if it were made of spun glass. "You built me strings?"
+
+"Tuned open D-A-D," Sadie smiled, lifting Grandpa Owen's 1974 Clearwater dreadnought onto her own knee and plucking an open D chord so Tessa could hear how the two instruments matched pitch. "You don't even need six-finger chords to play it—every single fret up the melody string rings in harmony while the middle and bass strings hold that warm nineteen-seventy-five mountain drone underneath us, and your heel can still tap time on the rhythm box."
+
+Tessa picked up the thin, flexible cedar-heartwood quill I had shaved smooth for her right hand and drew it gently across all three bronze strings at once.
+
+A shimmering, silvery, bell-bright chord bloomed instantly inside our insulated cedar walls—brighter and sweeter than a six-string guitar on top, humming with a continuous pastoral drone that filled every corner of our warm seventy-degree cabin like sunlight on creek water.
+
+Up on her chimney-beam shelf, Pebble popped her velvety round ears straight up over the cedar rim at the brand-new sound. Within ten seconds, our fluffy-tailed roommate hopped silently down the corner post, trotted fearlessly across the bench behind my back, and climbed right up Sadie's burgundy cardigan sleeve to settle like a warm furry epaulet on Sadie's left shoulder—resting her whiskered chin two inches from the guitar's vibrating tuning pegs with her eyes half-shut in pure acoustic bliss.
+
+Sadie fingerpicked a rolling sixteen-bar melody while Tessa slid two fingers smoothly up the fretted cedar melody string into a glowing high harmony drone, her right boot heel tapping a soft heartbeat against the rhythm box underneath her knees. When our three voices joined together over the twin wooden soundboards—Sadie's clear soprano lead, Tessa's warm alto third, and my low baritone anchor humming through our chests while cold October stars wheeled silently over sixty miles of empty pines—our little hand-built shelter didn't feel like a camp in the woods anymore.
+
+It felt like the warmest home on earth.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e002-c004-p001) • [← Return to the Story Crossroads](#crossroads-autumn-winterization-craft-2000)*
+
+***
+
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e002-c004-p001}
+
+***
+
+# Episode 2: Before First Snow
+
+## Chapter 4: Watching the White Line Walk Down the Ridge
+
+### Thirty-Seven Degrees and Dry Inside
+
+**Date:** 2000-10-29 at 15:20 America/Los_Angeles
+
+![Through the open doorway of their warm firelit insulated cabin on a cold rainy late-October afternoon in Colville National Forest, a crisp white snowline is visible halfway down the distant granite ridges while Tessa, Luke, and Sadie sit cozy by their glowing stone hearth with Grandpa Owen's guitar and Pebble curled peacefully on Sadie's lap.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e002/oct_2000_white_snowline_walking_down_ridge_hearth_pebble.jpg)
+
+#### 3:20 PM — Six Hundred Feet Above Our Roof
+
+Every time the drifting silver mist parted across the opposite canyon wall on that cold Sunday afternoon at the end of October, the white line had crept another two hundred feet lower down the mountain.
+
+Down here at nineteen hundred feet, steady thirty-seven-degree autumn rain had been pattering smoothly against our roof since Saturday noon—stripping the last stray golden needles from the bare tamarack branches and turning the forest floor into a dark, fragrant carpet of wet bronze and emerald moss. Yet look half a mile north up the steep granite ribs climbing toward the Kettle Crest, and you could literally watch winter walking down the timberline toward us step by step: yesterday morning the fresh snow dusting had stopped way up at forty-eight hundred feet; by noon today every Douglas fir above thirty-two hundred feet stood frosted solid white; and right now at twenty past three, wet white flakes were clinging to the rocky ledges at twenty-five hundred feet—barely six hundred vertical feet above our chimney flue.
+
+"Six hundred feet," Tessa observed quietly from our dry covered porch, cradling a steaming tin mug of ruby rosehip tea in both hands before stepping back inside and dropping the heavy tamarack latch bar shut behind her. "Give it one clear night after the next Pacific front rolls in, and that line steps right onto our front planks."
+
+Inside our six-inch tamarack-needle-stuffed walls, thirty-seven-degree October rain might as well have been a postcard from another planet.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Up on our thirty-five-foot bedrock terrace, our double-walled split-cedar room held a steady, draft-free seventy-one degrees around our clay-mortared river-stone chimney hearth, while rain drummed that rich, deep wooden lullaby we loved across our overlapping cedar roof shakes overhead.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Inside our double-insulated cliff room overlooking the misty meadow, our tall corner stone flue and the massive dry Kettle Range bedrock behind our backs held a steady, draft-free seventy-one degrees while silver rainwater cascaded twenty feet out beyond our rock lip.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Inside our nineteen-thirties fieldstone walls and needle-packed inner cedar baffle, our corner stone chimney hearth held a steady, draft-free seventy-one degrees while our forty-two-degree indoor spring purled clear and unfrozen beside our dry living space.
+
+
+We had spent an hour out in the cold drizzle right after midday checking every roof drain and pulling an extra three days of dry split tamarack under our porch bench so we wouldn't even need to step off the planks while the rain lasted. Once we latched the door shut, peeling out of damp chilly denim cuffs and rain-speckled overshirts inside a toasty seventy-degree firelit room took zero debate—we tossed our damp outer clothes loosely over the rough cordage-hung cedar drying pole beside the hearth stones where faint ribbons of steam curled lazily toward the flue, kicked our boots crookedly near the warm base stones, and piled together onto our wide sleeping-bag bed in warm dry comfort.
+
+*[If continuing from Story Path: Hot Stone Cedar Bathhouse:]*
+
+Better still, forty minutes inside our eighty-eight-degree hot-stone cedar steam alcove right before latching in for the afternoon had baked every trace of October rain-chill clean out of our bones, leaving our hair clean and our skin still glowing warm hours later.
+
+*[If continuing from Story Path: Cedar Bark Winter Gear And Loft:]*
+
+Better still, lounging across our six-inch cattail-down and golden-larch-needle mattress tick with plush cedar-wool camp moccasins warming our toes and our newly pine-pitch-dubbed leather boots shedding rainwater like glass by the hearth made cold rain feel downright luxurious.
+
+*[If continuing from Story Path: Frost Harvest And Cedar Dulcimer:]*
+
+Better still, chewing sweet ruby rosehip-and-hazelnut winter cakes from our overflowing rafters while Tessa rested her newly carved three-string red-cedar mountain drone dulcimer across her knees beside Sadie's guitar turned a gray rain-in into a private recording session.
+
+
+And our four-ounce landlord had abandoned any pretense of keeping professional distance up in the rafters.
+
+The moment the three of us settled back together under our shared quilted comforter—me propped warm in the center against a stuffed canvas pack, Tessa tucked snug along my right side, Sadie curled close under my left arm with Grandpa Owen's 1974 Clearwater guitar resting across our knees—light little claws pattered down the corner timber and hopped straight onto the quilt over Tessa's shins.
+
+Pebble trotted unhurriedly up the blanket fold carrying one prized October hazelnut from her personal ceiling stash, parked her fluffy squirrel-like tail neatly across my forearm, and cracked the shell open with brisk, businesslike little chisels while leaning her soft cinnamon-gray flank warm against my wrist. When she finished every crumb of the sweet nutmeat, she didn't scamper back up to her beam. Instead, she turned to my relaxed left hand, braced both tiny snow-white front paws carefully on my thumb joint, and licked three gentle, fastidious little strokes across my calloused knuckle with a tongue no wider than a pine needle—grooming her oversized hairless human with utter family affection—before curling into a round, chinchilla-soft ball right in the warm hollow where Sadie's hip met mine.
+
+Tessa let out the softest breath so she wouldn't wake her, eyes shining warm in the amber firelight as she reached over to touch one fingertip lightly to Pebble's fluffy tail tip.
+
+"Remember back in June when we wondered whether this forest would ever actually let us belong here?" Tessa whispered.
+
+Sadie smiled, brushing her thumb silently across the bass strings of Grandpa Owen's guitar just soft enough that Pebble's velvety round ears twitched once in contented sleep without opening her eyes.
+
+"Look around this room," Sadie murmured, glancing from our banked river-stone chimney and full autumn rafters—and her waterproof pouch still holding all four hundred and twelve untouched dollars—down to the wild mountain creature fast asleep against our ribs while thirty-seven-degree rain drummed overhead. "Nobody out here ever asked us to split into three pieces to fit somebody else's rules. The valley took us in whole."
+
+***
+
+#### 7:10 PM — White Line Walking Down the Ridge
+
+After supper, while cold rain tapped a steady, soothing rhythm across our insulated roof in the pitch-black October night and Pebble perched wide-awake on Sadie's left knee drumming an occasional tiny hind-foot beat whenever Tessa tapped time, Sadie worked out a hushed, minor-to-major nineteen-seventy-five progression in A minor resolving warm into C.
+
+*Cold rain tapping on a tamarack wall, six hundred feet below the first snowfall,* Sadie sang softly into the glowing firelit room. *Watched that white line walking down the granite today—and nobody's packing up or walking away.*
+
+Tessa leaned her cheek against my right shoulder and slipped her clear alto harmony underneath the second verse while I hummed the low root note low in my chest—three voices braided warm and unhurried inside four hand-built walls while sixty miles of dark, wet pines stood guard between us and the rest of the world.
+
+"Let it walk all the way down to the porch whenever it's ready," I said quietly when the final chord hummed down into the crackle of tamarack coals. "We're not going anywhere."
+
+## Chapter 5: Eight Inches of Hushed White
+
+### First Snow on Cedar Run
+
+**Date:** 2000-11-12 at 06:50 America/Los_Angeles
+
+![On a hushed blue-and-gold November morning with eight inches of fresh powder snow blanketing the western red cedars and steaming unfrozen Cedar Run in Colville National Forest, Tessa, Luke, and Sadie Bridger sit warm on their dry covered wooden porch with steaming mugs and Grandpa Owen's guitar while Pebble peeks her velvety chinchilla ears and whiskers affectionately out of Luke's warm olive flannel collar.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e002/nov_2000_first_snow_porch_harmony_pebble_flannel_collar.jpg)
+
+#### 6:50 AM — The Morning the Wind Vanished
+
+What woke me ten minutes before seven on the twelfth of November wasn't cold.
+
+Inside our six-inch tamarack-needle walls, the thick bed of glowing coals we had banked deep inside our river-stone hearth at midnight was still radiating steady sixty-five-degree warmth across the room, and with Tessa curled asleep under my right arm and Sadie tucked warm under my left beneath our shared comforter, none of us had shivered once all night.
+
+What pulled my eyes open in the pale dawn dimness was the total, uncanny disappearance of sound.
+
+For a hundred and forty-five straight nights in Colville National Forest, even on the calmest evenings, there had always been a faint background breath of mountain air whispering through ponderosa needles and dry grass outside our walls. This morning that whisper had vanished completely—replaced by a cathedral hush so deep and velvety you could hear a single ember settle on the hearth ash and Pebble's soft little whiskers rustling in her cedar-bark nest above the flue.
+
+Simultaneously, on both sides of my chest, Tessa and Sadie opened their eyes and listened to that exact same silence.
+
+"It happened," Sadie whispered, a slow, wondering smile breaking across her face before either of us had even touched the door latch.
+
+We slipped quietly into our warm jeans, wool socks, flannels, and laced boots, stirred two split pine sticks onto the red hearth coals until orange flame danced up around our water kettle for morning rosehip tea, and walked together to our heavy cross-battened cedar door. Lifting the tamarack latch bar out of its keeper, I pulled the door inward onto our covered four-foot porch.
+
+All three of us stood shoulder to shoulder on the dry planks without saying a word for thirty full seconds.
+
+Eight inches of pure, feather-light Northeast Washington powder snow had settled silently across Cedar Run Valley overnight without a single gust of wind. Every sweeping bough of the towering western red cedars and Douglas firs wore a thick, sculpted white cushion; every dark granite boulder down the slope looked dipped in clean spun sugar; and big, dry six-pointed flakes the size of nickels were still drifting straight down out of a luminous pearl-gray sky in hushed slow motion. Down through the white canyon benches, Cedar Run itself hadn't frozen over—its swift, forty-degree spring-fed current glided crystal-dark and emerald-black between pillows of spotless white snow, sending faint ribbons of pale mist curling upward into the twenty-eight-degree morning air.
+
+Right behind our heels, tiny claws clicked eagerly across the dry threshold plank.
+
+Having slept snugly beside the warm indoor chimney all night, Pebble trotted out onto the dry porch floorboards to see why her three humans were standing still with the door open—and froze dead in her tracks at the sight of her familiar green clearing transformed wall-to-wall into blinding white.
+
+Ears swiveling forward like twin radar dishes, our fearless four-ounce landlord hopped lightly up onto the outer split-log porch rail where a two-inch drift of dry powder had settled beyond the roof eaves. Cautiously, she planted both white front paws, then both hind paws, taking four bold exploratory hops along the snowy rail—stamping one exquisite little necklace of tiny four-toed tracks and a delicate fluffy tail-brush across the untouched snow.
+
+Then the actual temperature of twenty-eight-degree powder registered on four bare pink footpads at once.
+
+Pebble stopped, lifted her left white front paw high against her snowy chest in comical indignation, gave two sharp, outraged little hind-foot *thump-thumps!* on the dry cedar inner edge of the rail as if lodging a formal complaint with management about the weather, and shot straight off the rail onto my hip—scrambling right up the front of my olive flannel shirt and burrowing headfirst inside my open top collar button against the warm hollow of my collarbone, spinning once under the soft cotton until only her two big velvety chinchilla ears, bright dark marble eyes, and twitching whiskers poked out under my chin to watch the snow fall from a ninety-eight-degree balcony.
+
+Tessa laughed so warmly the sound rang like silver bells in the still air, reaching up with one knuckle to stroke the top of Pebble's fuzzy head tucked right under my jaw while Sadie wrapped a thick wool camp blanket across all three of our shoulders on the dry porch bench.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Above us on our thirty-five-foot bedrock terrace, our overlapping hand-split cedar roof shakes held their eight-inch white blanket without flexing a millimeter, keeping every square inch of our four-foot porch bone-dry above the steaming emerald gorge.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Above us across our south-facing meadow—now transformed into five unbroken acres of pristine white quilt—the massive granite cliff lip extended twelve dry feet past our insulated front wall, shielding our stone apron completely from every drifting flake.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Above us on our hushed white tamarack saddle, our triple-layered cedar-bark porch eaves held the eight-inch powder load effortlessly over our nineteen-thirties stonework while unfrozen forty-two-degree spring water steamed softly past the flagstone edge.
+
+
+*[If continuing from Story Path: Alder Smokehouse And Weir:]*
+
+Behind our warm walls sat baskets of mahogany-smoked trout, rolled berry leather, and fourteen pounds of shelled wild hazelnuts.
+
+*[If continuing from Story Path: Creek Clay Kiln And Root Cellar:]*
+
+Behind our warm walls sat twelve pitch-sealed earthenware crocks brimming with roasted camas, wild onions, dried berries, and fourteen pounds of shelled wild hazelnuts.
+
+*[If continuing from Story Path: Ash Lye Soap And Cordwood Shed:]*
+
+Behind our warm walls sat fragrant rafters of wild-mint soap and rosehip tea, fourteen pounds of shelled wild hazelnuts, and four full cords of bone-dry split tamarack stacked high under snow-capped bark eaves.
+
+
+*[If continuing from Story Path: Hot Stone Cedar Bathhouse:]*
+
+Down by the water, our moss-chinked hot-stone cedar steam alcove wore its own neat white cap of powder, ready to wrap us in eighty-eight-degree pine-and-cedar vapor whenever winter chill bit deep.
+
+*[If continuing from Story Path: Cedar Bark Winter Gear And Loft:]*
+
+Underneath our shirts and inside our pitch-waterproofed leather boots, quilted beaten-cedar-wool thermal liners kept all three of us toasty without a single shiver in twenty-eight-degree air.
+
+*[If continuing from Story Path: Frost Harvest And Cedar Dulcimer:]*
+
+Just inside the warm threshold beside twenty bark-wrapped ruby rosehip winter cakes rested Tessa's gleaming three-string red-cedar mountain drone dulcimer, waiting beside Grandpa Owen's guitar.
+
+
+***
+
+#### 8:15 AM — Singing Into Zero Echo
+
+After sipping steaming tin mugs of sweet crimson rosehip tea until warmth radiated all the way to our fingertips, Sadie stepped just inside the warm room, lifted Grandpa Owen's 1974 Clearwater guitar out of its case, and sat right back down beside me under the shared porch blanket while big slow flakes kept drifting straight down past the cedar eaves two feet in front of our boot toes.
+
+When Sadie plucked the very first open G chord out into the snowy clearing, all three of us noticed the change in the exact same heartbeat.
+
+All summer and autumn long, granite outcrops and hard dry timber trunks across the narrow ravine had bounced a faint, lively canyon slap-back behind every guitar chord. This morning, eight inches of fresh powder coating every tree bough and rock shelf for miles had absorbed every stray reflection in the universe—leaving the spruce guitar and our three voices floating pure, close, and impossibly intimate in the still air, like singing inside a quiet wooden studio lined with velvet.
+
+*[On other Story Paths:]*
+
+Tessa rested her left palm lightly across my forearm and tapped a whisper-soft, unhurried heartbeat with her right fingertips against the front of her pegged cedar rhythm box so she wouldn't break the spell of the falling snow.
+
+* * *
+
+*[If continuing from Story Path: Frost Harvest And Cedar Dulcimer:]*
+
+Tessa reached inside for her three-string cedar drone dulcimer, drawing her thin heartwood quill across the bronze strings in a shimmering, bell-clear pastoral drone that glided seamlessly beneath Sadie's fingerpicking while her right heel tapped a whisper-soft pulse on the cedar box.
+
+
+*Eight inches deep on the western red bough, quietest morning the mountain knows how,* Sadie sang softly, crystal white breath curling gently past the soundboard into the falling flakes. *Three pairs of footprints that stop at our door—nobody chasing us out anymore.*
+
+Tessa's warm alto and my low baritone slipped in beside her on the chorus, so gentle that Pebble didn't budge an inch from her warm pocket inside my flannel collar—just rested her soft whiskered chin right over my top button where my chest resonance hummed directly beneath her tiny white paws, blinking lazily out at the drifting white flakes with half-shut dark eyes.
+
+One hundred and forty-five days past the rusted barbed-wire fence behind our parents' house—with all four hundred and twelve dollars still zipped untouched inside Sadie's map pouch, dry firewood stacked high, winter stores tucked safe behind six-inch insulated walls, and no tracks anywhere in that spotless white valley except tiny harmless snowshoe-hare prints under the willows and Pebble's four little paw marks on our porch rail—winter had finally arrived in Northeast Washington.
+
+And sitting shoulder to shoulder on the dry cedar porch we had split and pegged with our own six hands, listening to our voices blend warm and whole into the falling snow, none of us had ever been more certain that we were right where we belonged.
+
+***
+
+*[← Return to the Story Crossroads](#crossroads-autumn-winterization-craft-2000)*
 
