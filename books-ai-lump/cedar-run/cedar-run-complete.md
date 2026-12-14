@@ -52,13 +52,23 @@ Five miles uphill with forty-pound canvas packs and a hardshell guitar case sort
 
 Around six o'clock we scrambled down and up the steep, fern-choked ravine where winter runoff had torn the old logging grade clean out to bare granite bedrock. Above the washout, the abandoned spur narrowed to twin ribbons of pinegrass and wild strawberry runners winding beneath towering western red cedars whose trunks smelled warm and spicy in the slant golden light. There were no mountain peaks shaped like cones anywhere in this corner of northeast Washington—only long, rounded granite shoulders furred green with Douglas fir and airy, bright-needled tamarack larches stretching fold after fold toward the Kettle Crest.
 
-Half an hour before sundown, the sound of water brought us down off the bench into a hidden flat tucked inside an elbow of smooth gray granite boulders.
+Half an hour before sundown, the sound of water brought us down off the bench toward an elbow of smooth gray granite boulders.
 
-A stream fifteen feet wide came tumbling out of a narrow cedar gorge upstream, dropping over a knee-high ledge into a deep, slow-moving pool the color of dark bottle glass before chattering away over clean pale gravel. Twenty paces back from the water, well above the spring drift-line of bleached alder twigs, lay a dry carpet of russet pine needles sheltered between two massive ponderosas.
+A stream fifteen feet wide came tumbling out of a narrow cedar gorge upstream, pinched tight between vertical granite walls before dropping over a knee-high ledge into a deep, slow-moving pool the color of dark bottle glass. Right beside the tail of that pool lay an inviting crescent of white sand and soft green moss under young red alders—table-flat, sheltered from the wind, and barely two feet above the quiet water.
 
-"Right here," Sadie breathed, setting the guitar case gently atop a flat boulder as if laying down a sleeping child. "Feel the air? Cold off the water, warm under the trees—zero mosquitoes."
+Tessa started down the steep gravel chute toward the sandy cove, ready to slip her pack straps off, then slowed when I stopped at the rim above her.
 
-We didn't have to assign jobs; eighteen years of working with six hands meant everybody already knew the rhythm. While Sadie unpacked the scarred enamel kettle and filled it where the stream poured clear and icy over clean granite lip, Tessa snapped the shock-corded fiberglass poles of our old two-person dome tent together and staked all four corners taut into the firm mineral soil beneath the pine duff. I dropped my pack, slipped Grandpa Owen's leather-sheathed hatchet and canvas tool roll out from under the top flap, and gathered dead, wrist-thick lower pine branches that snapped crisp as rifle shots—never damp wood off the ground—stacking them beside a ring of dry creek stones dug down to bare sand twenty feet downwind of the tent door.
+"Look how flat that sandbar is," Tessa said, rolling her aching shoulders under the frame. "Soft ground under our backs and drinking water three steps from the tent door."
+
+I squinted upstream into the shadowy throat of the cedar gorge. For half a mile above the pool, solid granite ledges tilted down into that narrow slot from both sides like a steep stone roof valley, and wedged eight feet up in a streamside boulder cleft hung a tangle of bleached alder branches from some past spring melt. Grandpa Owen had drilled one mountain rule into all three of us every time we fished Kettle Range creeks with him as kids: water pinched between granite walls had nowhere to spread out except straight up, and you never slept down in a creek's trough no matter how gentle it looked in June.
+
+"Too low," I said, pointing at the narrow granite throat upstream and the old drift twigs wedged high in the rock cleft. "If we ever got caught in a hard mountain runoff down in that pocket, those canyon walls would funnel the whole upper basin right over that sandbar. Look up here on the high shelf instead."
+
+Thirty-five feet above the pool, well clear of the gorge lip on solid granite bedrock, lay a wide, level terrace carpeted in dry russet pine needles between two massive ponderosas.
+
+"Good catch," Sadie agreed, climbing up onto the high pine terrace and setting the guitar case gently atop a flat boulder as if laying down a sleeping child. "It's drier up here anyway. Feel the air? Cool breeze rising off the canyon, warm needles underfoot—zero mosquitoes."
+
+We didn't have to assign jobs; eighteen years of working with six hands meant everybody already knew the rhythm. While Sadie unpacked the scarred enamel kettle and scrambled down the steep rock deer-steps to fill it where the stream poured clear and icy over the clean granite lip, Tessa snapped the shock-corded fiberglass poles of our old two-person dome tent together and staked all four corners taut into the firm mineral soil beneath the pine duff. I dropped my pack, slipped Grandpa Owen's leather-sheathed hatchet and canvas tool roll out from under the top flap, and gathered dead, wrist-thick lower pine branches that snapped crisp as rifle shots—never damp wood off the ground—stacking them beside a ring of dry stones dug down to bare sand twenty feet downwind of the tent door.
 
 One strike of the ferrocerium rod against the spine of my pocketknife threw a shower of white-hot sparks into a bird's nest of shredded dry cedar inner bark. A curl of blue smoke rose, caught, and licked up into clean orange flame.
 
@@ -152,7 +162,7 @@ Sadie uncapped her pencil, wrote *Cedar Run* lightly in the margin of the map la
 
 Tessa's jaw set. She looked down at the braided brown leather cord around her wrist, then back up at the two of us. "I would rather sleep under spruce boughs in the rain until Christmas than walk back through that door and let them put three hundred miles between us."
 
-I reached down beside my boot and unrolled Grandpa Owen's heavy waxed-canvas tool wrap across my knees. Inside their oiled pockets gleamed the tools Owen Sawyer had taught me to sharpen on Sunday afternoons when I was fifteen: a two-pound hickory camp hatchet, a curved two-handled drawknife, an L-shaped steel shingle froe for splitting cedar bolts along the grain, a twenty-four-inch Swedish bow-saw blade coiled neatly inside a strip of split garden hose, two wood chisels, a hand auger bit, a Dual-Grit whetstone, a fifty-foot hank of braided nylon cord, and an altoids-sized tin of trout hooks, lead split-shot, and monofilament line.
+I reached down beside my boot and unrolled Grandpa Owen's heavy waxed-canvas tool wrap across my knees. Inside their oiled pockets gleamed the tools Owen Sawyer had taught me to sharpen on Sunday afternoons when I was fifteen: a two-pound hickory camp hatchet, a curved two-handled drawknife, an L-shaped steel shingle froe for splitting cedar bolts along the grain, a twenty-four-inch Swedish bow-saw blade coiled neatly inside a strip of split garden hose, two wood chisels, a hand auger bit, a dual-grit whetstone, a fifty-foot hank of braided nylon cord, and a pocket-sized mint tin of trout hooks, lead split-shot, and monofilament line.
 
 "Look around us," I said quietly, resting my palm over the cool steel of Grandpa Owen's froe. "We aren't going back down that hill, and we don't need a town right now either. Nobody knows we're past the washout. We have clean spring water, deadfall red cedar that splits straight as lumber, wild berries coming ripe, and trout rising in every pool down this creek. If we use our heads and start gathering food and building a real shelter right now while June is warm, we can make a camp out here that holds all three of us."
 
@@ -178,19 +188,27 @@ Two quart bags of rolled oats. A pound and a half of pinto beans. Three cups of 
 
 "Good," Tessa said briskly, tying the oat bags shut again before a camp jay perched in the low fir bough could get bold. "Nothing clarifies a morning schedule like seeing the bottom of the oat bag. Every calorie we bring in from the woods today stretches that salt and rice into July."
 
-We left the dome tent staked tight with our sleeping bags aired dry inside, hoisted our food sack twenty feet out on a high tamarack limb well clear of black bears and pine martens, and took one light daypack, the bow saw I had framed that morning out of seasoned hickory saplings, Grandpa Owen's hatchet, and the tin of trout hooks.
+We left the dome tent staked tight with our sleeping bags aired dry inside, hoisted our food sack fifteen feet out on a shady tamarack limb well clear of camp jays, pine squirrels, and damp ground, and took one light daypack, the bow saw I had framed that morning out of seasoned hickory saplings, Grandpa Owen's hatchet, and the tin of trout hooks.
 
-Our mission for the day was simple: scout the entire Cedar Run basin—bottomland, sunny south slope, and upper springhead—before driving a single permanent stake.
+Our mission for the day was simple: scout the entire Cedar Run basin—creek terrace, sunny south slope, and upper springhead—before driving a single permanent stake.
 
-We didn't have to walk a hundred yards from our Night One fire ring to examine our first contender.
+Before walking upstream, we paused at the granite rim above the emerald swimming pool and looked down one more time at that sheltered crescent of white sand and young alders right beside the water's edge. In bright morning sunshine it looked like a postcard—soft sand you could dig postholes into with bare hands, zero wind, and cold trout water six feet from a front porch.
 
-Just above our gravel bar, where Cedar Run slowed through three linked pools of deep green water, a monarch western red cedar nearly five feet thick at the butt had blown down in some winter gale ten or fifteen years back. Its roots had tipped up clean out of the slope, leaving eighty straight, knot-free feet of rot-proof red heartwood resting dry off the damp soil along a level pine-needle terrace twenty feet above the high-water mark. Down in the emerald pool below the root wad, three spotted cutthroat trout—ten to twelve inches long, bellies flashing pale gold—hung steady in the current sipping caddisflies off the surface film.
+Sadie unfolded her laminated quadrangle map, traced the tight brown contour lines fanning up into the high Kettle Range basin above our nameless side fork, and shook her head firmly.
+
+"Look at the watershed funneling into that one granite throat," Sadie said, tapping the vee of contour lines above the gorge. "Five square miles of steep rock slab drain straight through that pinch point. Down on that low sandbar you're sitting inside a stone chute. If we build anywhere along the creek, we stay thirty-five feet up here on the upper bedrock shelf—never down next to the waterway."
+
+"Agreed," Tessa said without hesitation, turning her back on the low sandy cove. "I don't ever want to wake up wondering how high the creek sounds in the dark. High ground only."
+
+Staying up on our thirty-five-foot bedrock terrace, we didn't have to walk a hundred yards upstream from our Night One fire ring to examine our first real contender.
+
+Directly above three linked pools of deep green water down in the channel, a monarch western red cedar nearly five feet thick at the butt had blown down across our high granite shelf in some winter gale ten or fifteen years back. Its roots had tipped up clean out of the upper slope, leaving eighty straight, knot-free feet of rot-proof red heartwood resting dry off the damp soil along a broad, level pine-needle bench thirty-five feet above the creek bed. Down in the emerald pool far below the granite rim, three spotted cutthroat trout—ten to twelve inches long, bellies flashing pale gold—hung steady in the current sipping caddisflies off the surface film.
 
 I tapped the side of the fallen cedar trunk with the poll of Grandpa Owen's hatchet. Beneath an inch of gray weathered sapwood, the heartwood rang solid as a church bell and smelled sweet and peppery.
 
 "Do you realize how many roof shakes and wall planks are sitting inside this one tree?" I said, running my palm along the laser-straight grain. "We wouldn't have to fell a single green tree. With the froe and a hardwood maul, we could split raised floorboards, frame a whole three-sided lean-to right against the trunk as a windbreak, and check willow fish traps in those three pools morning and night."
 
-"And look along the gravel bar," Tessa added, crouching beside a dense thicket of flexible red-osier dogwood shoots and broad-leafed thimbleberry canes loaded with white blossoms turning to green fruit. "Straight basket shoots for fish traps right at the water's edge, wild mint, stinging nettle tops we can boil like spinach tonight, and cold water twenty steps from the hearth."
+"And look along the side trickle feeding down the rocks," Tessa added, crouching beside a sunny seep lined with flexible red-osier dogwood shoots and broad-leafed thimbleberry canes loaded with white blossoms turning to green fruit. "Straight basket shoots for fish traps right below the rim, wild mint, stinging nettle tops we can boil like spinach tonight, and an easy rock stair down to the pools while our roof stays thirty-five feet clear of the channel."
 
 "Wait till we check the higher ground during rain runoff, though," Sadie pointed out, squinting upslope where bright sunlight blazed across an open bench half a mile north. "Creek bottoms stay ten degrees colder once September frost sinks into the canyon. Let's climb the south face."
 
@@ -240,19 +258,19 @@ Tessa leaned against my right shoulder; Sadie rested her knee against my left, f
 
 #### Story Crossroads — Three Footholds in Cedar Run Valley: Where Do Luke, Tessa, and Sadie Build? {#crossroads-first-shelter-and-forage-2000}
 
-*With four days of pantry oats left in their packs and zero intention of walking back out to a town, the triplets have scouted three completely wild footholds inside the Cedar Run basin—each offering its own shelter engineering and wild food supply. All three routes forward are complete, coequal stories.*
+*Having ruled out the low sandy cove beside the water so they never sleep inside a narrow mountain flood chute, the triplets have scouted three high, wild footholds inside the Cedar Run basin—each offering its own shelter engineering and wild food supply. All three routes forward are complete, coequal stories that reconverge when July's big mountain weather arrives.*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**The Creek-Bend Cedar Bench**](#crossroads-path-creek-bend-cedar-frame) — Stay above the emerald trout pools beside the eighty-foot windfall red cedar—splitting straight cedar planks and roof shakes with Grandpa Owen's froe while weaving willow traps for cutthroat trout.
-2. [**The South-Facing Granite Overhang**](#crossroads-path-granite-overhang-hearth) — Climb half a mile upslope to the bone-dry bedrock cliff alcove overlooking five acres of wild mountain huckleberries and wild onions—walling in the front with flat granite slabs so sun-baked stone radiates warmth all night.
-3. [**The Forgotten Stone Springhouse**](#crossroads-path-old-lookout-ridge) — Follow the cold spring up to the high tamarack saddle where sixty years of moss hide four intact 1930s fieldstone walls and a 42-degree indoor spring trough—raising new fir rafters beside golden chanterelle and berry woods.
+1. [**The Creek-Bend Cedar Bench**](#crossroads-path-creek-bend-cedar-frame) — Build thirty-five feet above the emerald trout pools on the high bedrock terrace beside the eighty-foot windfall red cedar—splitting straight cedar planks and roof shakes with Grandpa Owen's froe while weaving willow traps for cutthroat trout.
+2. [**The South-Facing Granite Overhang**](#crossroads-path-granite-overhang-hearth) — Climb half a mile upslope to the bone-dry bedrock cliff alcove overlooking five acres of wild mountain huckleberries and wild onions—walling in the front with flat granite slabs and gray seep-clay mortar so sun-baked stone radiates warmth all night.
+3. [**The Forgotten Stone Springhouse**](#crossroads-path-old-lookout-ridge) — Follow the cold spring up to the high tamarack saddle where sixty years of moss hide four intact 1930s fieldstone walls and a 42-degree indoor spring trough—raising new fir rafters and triple-layered cedar-bark eaves beside golden chanterelle woods.
 
 ***
 
 # Story Path: The Creek-Bend Cedar Bench {#crossroads-path-creek-bend-cedar-frame}
 
-*Stay above the emerald trout pools beside the eighty-foot windfall red cedar—splitting straight cedar planks and roof shakes with Grandpa Owen's froe while weaving willow traps for cutthroat trout.*
+*Build thirty-five feet above the emerald trout pools on the high bedrock terrace beside the eighty-foot windfall red cedar—splitting straight cedar planks and roof shakes with Grandpa Owen's froe while weaving willow traps for cutthroat trout.*
 
 *[← Return to the Story Crossroads](#crossroads-first-shelter-and-forage-2000)*
 
@@ -272,7 +290,7 @@ The steel blade of Grandpa Owen's shingle froe bit into the end-grain of the thi
 
 "Look at that split!" Sadie called from six paces away, setting down two flat gray granite hearth slabs to run her fingertips along the freshly riven plank. Not a twist, not a knot—thirty inches long, eight inches wide, and flat enough to lay a carpenter's level across.
 
-"Grandpa Owen wasn't exaggerating about old-growth windfall," I grinned, wiping sweat off my forehead with the back of my flannel sleeve. "That one fallen trunk is an entire lumberyard sitting twenty steps above the trout pools. It's been seasoning off the ground for ten summers and there isn't a spot of rot an inch inside the bark."
+"Grandpa Owen wasn't exaggerating about old-growth windfall," I grinned, wiping sweat off my forehead with the back of my flannel sleeve. "That one fallen trunk is an entire lumberyard sitting up here on the high shelf thirty-five feet above the trout pools. It's been seasoning off the ground for ten summers and there isn't a spot of rot an inch inside the bark."
 
 Choosing the creek-bend bench meant our mornings began to the music of rushing water and clean wood splitting in the cool canyon shade. Before we did anything else, we worked together with the bow saw to buck four stout cedar rounds off the narrower crown end of the windfall giant and rolled them into the four corners of a ten-by-eight-foot rectangle right alongside the five-foot main trunk—using the massive fallen tree itself as our solid, draft-proof north back wall.
 
@@ -300,15 +318,95 @@ Tessa skewered the two split cutthroat fillets flat on green peeled alder sticks
 
 After we scrubbed our fingers with clean creek sand and banked fresh wood against the stone reflector wall so warmth radiated straight back onto our raised cedar platform, Sadie leaned back against the giant fallen trunk between Tessa and me and lifted Grandpa Owen's guitar.
 
-With a solid cedar floor beneath us, two dozen freshly split roof shakes stacked ready to overlap across the rafters tomorrow morning, and the three deep pools murmuring twenty feet below our toes, Sadie thumb-picked a bright, rippling chord progression that sounded exactly like sunlight dancing over creek stones—and when Tessa and I joined our voices to hers on the chorus, the giant red cedar behind our backs hummed right along with the strings.
+With a solid cedar floor beneath us, two dozen freshly split roof shakes stacked ready to overlap across the rafters tomorrow morning, and the three deep pools murmuring thirty-five feet below our bedrock terrace, Sadie thumb-picked a bright, rippling chord progression that sounded exactly like sunlight dancing over creek stones—and when Tessa and I joined our voices to hers on the chorus, the giant red cedar behind our backs hummed right along with the strings.
+
+## Chapter 4: Shakes, Thimbleberries, and the Porch Above the Gorge
+
+### The Last Cup of Oats and the Split-Cedar Porch
+
+**Date:** 2000-07-03 at 08:15 America/Los_Angeles
+
+![High on the thirty-five-foot pine terrace above Cedar Run, Luke, Tessa, and Sadie Bridger finish latching overlapping western red cedar roof shakes over the four-foot front guitar porch of their timber cabin built against the fallen giant cedar trunk, with baskets of ripe red thimbleberries and roasted trout resting by the river-stone hearth.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/jul_2000_route1_completed_cedar_shake_porch_thimbleberries.jpg)
+
+#### 8:15 AM — The Empty Plastic Bag
+
+Tessa shook the last quart freezer bag upside down over our simmering enamel kettle, watched six stray flakes of rolled oats drift into the boiling spring water, and held the empty plastic square up to the morning sunlight between two fingers.
+
+"Ladies and gentleman," Tessa announced from her crouch beside the river-stone reflector hearth, "as of breakfast on July third, our parents' kitchen cupboard is officially out of business."
+
+Sadie looked up from the split-cedar porch bench where she was winding fresh spruce-root lashing onto three spare willow weir hoops. Instead of looking worried, she smiled, took the empty zip-top bag from Tessa's hand, rinsed it clean with a splash of cooled water, and tucked it neatly inside her map pouch to reuse for dried berries.
+
+"Four days of dry rations stretched to thirteen," Sadie said, tapping her pocket notebook with the stub of her pencil. "And we didn't touch a single dollar of our four hundred and twelve bucks, and none of us went to bed hungry once."
+
+Up on my knees straddling the front ridgepole of our lean-to cabin, I tapped the final twenty-four-inch western red cedar roof shake into the top overlap course and lashed a seasoned Douglas fir binder pole down tight across the row so no mountain gust could ever lift an edge.
+
+Ten straight days of swinging Grandpa Owen's tamarack maul against the steel shingle froe had blistered my palms, toughened them into smooth amber callus, and transformed our thirty-five-foot bedrock shelf above the creek gorge into an unmistakable home. Behind us, the five-foot-thick windfall giant formed an immovable north wall that smelled of warm cedar oil whenever afternoon sun hit the bark. Extending outward from that massive trunk sat our ten-by-twelve-foot raised timber cabin on stout notched fir stringers, enclosed on both gable ends with vertical split-cedar planks chinked tight from sill to eaves with kneaded gray creek clay and dried feather-moss.
+
+Best of all was the extra four feet of roof projection Tessa had talked me into framing across the open southern front—a covered cedar-plank guitar porch facing our U-shaped river-stone hearth, with a wide split-log bench pegged beneath the deep eaves and a woven curtain of flexible cedar boughs and canvas tent fly rolled overhead ready to drop down if wind ever blew sideways.
+
+I swung down off the eaves onto the porch planks, poured a dipper of cold creek water across a double row of overlap shakes to test the pitch, and watched every bead race down the straight wood grain and drip cleanly into the gravel drainage trench Tessa had dug two feet outside our floorboards. Not one drop darkened the underside of the rafters.
+
+"Bone dry," I called out.
+
+Tessa stood up, clapped both clay-dusted palms against her jeans, and bumped her shoulder firmly into my ribs. "Look at what six hands and one fallen tree just built, brother. No landlord, no slam-shut doors, and thirty-five feet of solid Kettle Range granite between our floorboards and the creek gorge."
+
+We ate that final thin pot of oat gruel thickened generously with a quart of velvety crimson thimbleberries Sadie had picked along the side seep at sunrise—tart-sweet, ruby-bright berries that slipped off their white stems like tiny raspberries the instant your fingers touched them—paired with two pan-sized cutthroat trout smoked lightly on green alder twigs left over from last night's supper.
 
 ***
 
-*End of Story Path: The Creek-Bend Cedar Bench. [← Return to the Story Crossroads](#crossroads-first-shelter-and-forage-2000)*
+#### 2:10 PM — Cattail Flour and Sun on the High Slab
+
+With the roof sealed tight from ridge to porch eaves, the whole afternoon belonged to filling the wooden food shelf I had pegged beneath the shady north overhang of the giant trunk.
+
+While Sadie and Tessa followed the sunny side trickle down toward the upper bend where emerald rushes grew thick in a quiet backwater eddy above the gorge, I took Grandpa Owen's curved two-handled drawknife and hollowed out two shallow serving bowls and three wide spoons from seasoned alder billets, shaving curl after curl of pale wood that smelled sweet and clean in the July heat.
+
+An hour past noon, eighty-four-degree mountain sunshine turned the canyon air shimmering and resin-warm. Down by the backwater bench, my sisters waved me down from the terrace rim with their arms full of green stalks and woven bark baskets.
+
+Tessa had pulled two dozen thick white cattail rhizomes from the clean sand at the marshy tail of the upper eddy, scrubbing the mud off in the riffle until the starchy cores gleamed pale as peeled potatoes, while Sadie's bark tray overflowed with tender emerald miner's lettuce, wild mint, young dandelion greens, and early blue elderberry clusters still ripening on the upper stems.
+
+"Wait until you see what happens when you pound these roots on a flat granite slab after drying them beside the coals," Tessa said, hoisting the bundle of white rhizomes over one shoulder with bog mud streaked up both forearms and a smudge of wet silt across her cheekbone. "Grandpa Owen's wild-plant book said an acre of cattail roots has more starch than an acre of corn. Flatbread on hot hearth stones by tonight."
+
+All three of us were drenched in sweat, cedar shavings, gray chinking clay, and marsh silt—and with only the single outfits we had worn across the boundary fence two weeks ago, grinding river mud and salt sweat into our jeans day after day was the fastest way to wear good cotton thin.
+
+Out here five miles past the Spur 470-B washout, with nobody else inside ten thousand acres of pine and larch and all three of us eighteen years old now, there wasn't a trace of shyness or ceremony between us. Down at the upper emerald pool above the narrow gorge throat, we pulled off our boots, peeled out of our sweat-damp shirts, jeans, and socks right on the broad sun-baked granite ledge, and rinsed Tessa's vest sleeves and my gray tee clean in a bucket of water poured well back onto the mossy bank before spreading every garment flat across hot boulders to bake crisp in the July sun.
+
+Then all three of us slipped bare into the deep, clear snowmelt pool together.
+
+Even in July the Kettle Range water bit brisk and electric for the first five seconds, pulling a chorus of delighted gasps out of us before our sun-heated skin adjusted and the glassy green eddy felt like silk. Tessa floated on her back looking straight up through the overhanging western red cedar boughs, kicking lazy circles while water beaded silver on her shoulders; Sadie swam three slow breaststrokes over to the sunlit shelf where I was scrubbing gray clay off my knuckles with fine river sand and leaned her back comfortably against my shoulder while we watched six spotted trout dart unbothered across the dappled gravel bottom ten feet away.
+
+"Do you realize," Sadie said quietly, tilting her wet face up into a wide shaft of afternoon sunshine, "today is two full weeks since our birthday, and not once has any one of us flinched at footsteps?"
+
+"My stomach used to tighten up every day around five-fifteen when Dad's truck tires hit the cattle guard," Tessa said, rolling upright in the clear water and slicking her long chestnut hair straight back from her forehead. "Out here, five-fifteen just means the shade reaches the third boulder and the trout start rising."
+
+We climbed out onto the broad, sun-hot granite table above the pool and stretched out side by side on the smooth stone with nothing between our skin and the warm rock except the clean pine breeze. Lying there in the quiet canyon warmth—Tessa stretched along my right side with one knee resting lazily against mine, Sadie propped on both elbows on my left counting hawks circling high above the non-volcanic granite ridges—felt completely natural, unhurried, and free, as if the forest had pared away every last artificial rule our parents had tried to lock around us. When our skin was dry and warm to the core and our rinsed clothes smelled like toasted cotton and sunshine on the stone, we dressed again and climbed the rock steps back up to our thirty-five-foot terrace.
+
+***
+
+#### 7:50 PM — Bruise-Purple Over the Western Crest
+
+Supper on our finished porch tasted all the sweeter because every bite on the carved alder platter had come straight out of Cedar Run Valley.
+
+Tessa peeled the fibrous outer skins off the fire-roasted cattail cores, pounded the starchy white meal into damp dough with a smooth river pestle on a flat hearth slab, and toasted three golden ash-cakes that pulled apart chewy and warm like rustic biscuits—perfect alongside flaky broiled cutthroat trout rubbed with crushed wild mint and a pinch of salt.
+
+While we ate shoulder to shoulder on our new pegged porch bench, the light down the valley changed in a way we hadn't seen once in fourteen cloudless days.
+
+Off to the southwest beyond the Kettle River divide, the warm honey glow of sunset vanished behind a towering, flat-bellied wall of slate-blue and bruise-purple cloud climbing steadily across the sky. Down in the gorge thirty-five feet below our terrace, the evening breeze reversed direction—blowing suddenly cool and damp upstream, carrying the unmistakable metallic scent of heavy Pacific moisture rolling inland across eastern Washington.
+
+Sadie rested Grandpa Owen's 1974 Clearwater guitar across her lap, plucked a low D chord that hung rich and resonant under our new split-cedar roof shakes, and watched the first highmare's-tail clouds swallow the evening star.
+
+"Big weather stacking up west of the pass," Sadie murmured, checking how far back under the four-foot eaves her open guitar case sat. "Feel how fast the air pressure just dropped?"
+
+I stood up from the bench, walked the perimeter of our cabin once more to double-check every spruce-root lashing on the roof binder poles, carried six extra armloads of dry split tamarack and pine kindling under the dry overhang beside our raised cedar floorboards, and unrolled the heavy canvas tent fly along the front eaves beam so we could drop and tie it tight if the wind turned hard.
+
+"Let it rain," Tessa smiled, pulling our spare wool blanket across her lap and patting the warm cedar plank between her and Sadie. "We've got four feet of split red cedar over our heads, dry firewood stacked to the rafters, and thirty-five feet of solid granite under our boots. Come play that new chorus before turn-in."
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c005-p001) • [← Return to the Story Crossroads](#crossroads-first-shelter-and-forage-2000)*
 
 # Story Path: The South-Facing Granite Overhang {#crossroads-path-granite-overhang-hearth}
 
-*Climb half a mile upslope to the bone-dry bedrock cliff alcove overlooking five acres of wild mountain huckleberries and wild onions—walling in the front with flat granite slabs so sun-baked stone radiates warmth all night.*
+*Climb half a mile upslope to the bone-dry bedrock cliff alcove overlooking five acres of wild mountain huckleberries and wild onions—walling in the front with flat granite slabs and gray seep-clay mortar so sun-baked stone radiates warmth all night.*
 
 *[← Return to the Story Crossroads](#crossroads-first-shelter-and-forage-2000)*
 
@@ -358,13 +456,79 @@ An hour after sundown, when the open meadow air dropped twenty degrees into cris
 
 Curled up side by side in our shirt-sleeves with Tessa tucked warm against one side of me and Sadie fingerpicking a slow, glowing nineteen-seventy-five meadow ballad on the other, watching tiny orange embers drift up the stone cleft while our rock walls held us warm, we knew we had found a fortress.
 
+## Chapter 4: Clay Mortar, Wild Camas, and the Cliffside Hearth
+
+### Sealing the Bedrock Wall and Drying July Berries
+
+**Date:** 2000-07-03 at 08:30 America/Los_Angeles
+
+![Outside their enclosed south-facing Kettle Range granite rock shelter overlooking five sunny acres of mountain huckleberries, Luke trowels gray clay-and-moss mortar into the dry-stacked stone wall while Tessa tends racks of sun-drying purple huckleberries and wild onions on hot granite slabs and Sadie plays acoustic guitar on the dry stone bench.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/jul_2000_route2_granite_overhang_completed_hearth_drying_berries.jpg)
+
+#### 8:30 AM — The Last Cup of Rice
+
+Sadie tilted our last zip-top pantry bag over the enamel pot until the final trickle of white long-grain rice clicked against the metal bottom, smoothed the empty plastic flat across her knee, and tucked it away inside her map case with a quiet grin.
+
+"That's it," Sadie said, stirring chopped green wild-onion tops and a handful of stewed purple huckleberries into the bubbling pot over our corner stone hearth. "Every ounce of rice, oats, and beans we carried over the barbed wire is officially gone. From lunch onward, Cedar Run feeds us."
+
+Half a mile upslope from the shaded creek canyon, morning sunshine was already pouring bright and warm across our five-acre south-facing meadow, lighting up the pale gray granite cliff overhang we had spent the past ten days turning into a snug mountain stronghold.
+
+Pressing a wet wooden paddle dipped in spring water across the last seam of our chest-high granite front wall, I smoothed a thick ribbon of gray seep-clay kneaded with shredded moss and dry pine needles deep into the joints between the flat stones. Above the stone half-wall, peeled lodgepole poles stood wedged tight into the overhead bedrock lip and chinked solid against drafts, leaving a stout three-foot south doorway framed by two upright cedar posts and fitted with a hinged lattice door Tessa had woven out of split willow and canvas tent-fly fabric.
+
+Just outside that doorway—yet still four full feet beneath the projecting ten-thousand-ton lip of solid granite ceiling—we had leveled a wide flagstone guitar bench where all three of us could sit completely dry in any weather looking out over twenty miles of rolling green Kettle Range timber.
+
+"Test the draft with the door swung shut," Tessa called from inside the curve of the rear bedrock wall, where she was tucking fresh, sweet-smelling western larch boughs and dry bracken fern under our unzipped sleeping-bag mattress.
+
+I swung the woven storm door closed against its wooden latch pin and tossed a handful of damp pine bark onto the coals under the natural V-shaped granite fissure at the eastern corner of our alcove. Instead of puffing a single wisp of smoke into our living space, the sun-warmed cliff face drew the pale gray plume straight up the natural rock chimney slot like a blacksmith's forge.
+
+"Pulls cleaner than the brick fireplace back at the house ever did," I laughed, hooking the door wide open again to let the warm July meadow breeze roll in.
+
 ***
 
-*End of Story Path: The South-Facing Granite Overhang. [← Return to the Story Crossroads](#crossroads-first-shelter-and-forage-2000)*
+#### 1:45 PM — Five Acres of Huckleberry Sun
+
+With no store-bought staples left in our packs—and not one of us having the faintest desire to hike out to a road or spend a dime of our four hundred and twelve dollars—July afternoon meant harvesting the sun-drenched slope right outside our stone threshold.
+
+By early July, the five acres of knee-high mountain huckleberry brush below our cliff had exploded into full summer abundance. Every shaded underside hung heavy with plump, indigo-purple berries dusted with silvery bloom, flanked along the sunniest granite ribs by clusters of sweet dark-red serviceberries and thick patches of wild nodding onions and blue camas whose flower stalks had dried to papery straw so we could tell them cleanly apart from anything inedible.
+
+For three unhurried hours under a brilliant blue Northeast Washington sky, the three of us worked side by side down the sunny contours. Tessa used a fire-hardened birch digging stick to pry up basketfuls of firm camas bulbs and white wild onions while Sadie and I filled our kettle, tin mugs, and two folded bark trays with gallons of warm huckleberries and serviceberries.
+
+Back on the broad, table-flat granite outcrop ten paces west of our doorway—where bare rock baked nearly hot enough to fry an egg by mid-afternoon—Sadie mashed half the berries with bruised wild mint leaves and spread the thick violet purée across clean strips of peeled inner cedar bark to cure in the dry mountain sun into chewy sheets of fruit leather that would keep for months.
+
+By four o'clock our hands were stained mulberry-purple to the wrists, gray chinking clay crusted my elbows and knees, and July heat shimmered off the meadow grass. Sixty steps east along our contour line, where Tessa had dug out and cobble-lined our cold fern-seep spring behind a natural screen of tall Douglas firs and mossy boulders, clear forty-five-degree water brimmed endlessly over a clean granite spillway into a waist-deep stone catch-pool we had dammed with flat slabs for washing.
+
+Out here on our own private mountain shelf—eighteen years old, miles beyond the washed-out Spur 470-B culvert, with only a pair of red-tailed hawks riding thermals across the blue valley—keeping our one set of cotton jeans and shirts clean and tear-free was pure common sense. Without a second thought or a flicker of self-consciousness, the three of us tugged off our boots beside the mossy boulders, stripped out of our sticky shirts and clay-dusted jeans, scrubbed the cuffs and collars clean in the lower runoff channel before draping them over hot sun-baked bushes to dry, and stepped bare into the cool cobble catch-basin together.
+
+"Oh, heaven," Tessa sighed, scooping double handfuls of icy spring water over her sun-flushed shoulders and tilting her head back so I could pour a full tin kettle slowly through her chestnut hair to rinse the meadow dust and pine pollen clean.
+
+Sadie sat on the smooth submerged granite bench seat beside us with cool crystal water swirling over her hips, scrubbing purple berry stain off my forearm with crushed wild horsetail stems before handing the green bundle to Tessa so they could trade off washing each other's backs. Having shared every room and every heartbeat of our lives since before we were born, being unclad together in the quiet mountain air felt no more complicated than breathing. Afterward, we stretched out side by side on the wide, sun-warmed granite apron beside the spring—skin drying warm and golden in three minutes flat, Tessa's head pillowed lazily across my stomach while Sadie braided damp curls behind Tessa's ear and hummed a new three-part bridge melody into the rustling pines—until our rinsed clothes baked crisp and warm in the late afternoon sun.
+
+***
+
+#### 7:35 PM — The Cloud Wall Beyond the Divide
+
+That evening we pit-roasted two dozen sweet camas bulbs and wild onions wrapped in damp skunk-cabbage leaves under a bed of glowing pine coals at the edge of our hearth, peeling back the charred outer husks to reveal dark, caramelized bulbs that tasted halfway between baked sweet potato and brown-sugar fig, topped with fresh serviceberries and hot peppermint tea.
+
+Sitting three abreast on our flagstone bench beneath the massive granite overhang lip after supper, we watched the whole western horizon transform inside forty minutes.
+
+Earlier in the week, sunsets had faded gently from peach to lavender over the distant Kettle River ridges. Tonight, a colossal, anvil-topped wall of charcoal and bruise-purple storm cloud came marching eastward across the divide, swallowing ridge after timbered ridge while the warm meadow air suddenly went dead still and heavy with ozone. Far off to the west, low thunder rumbled long and continuous through the granite underfoot.
+
+Sadie lifted Grandpa Owen's 1974 Clearwater guitar out of its case, ran her thumb thoughtfully across all six strings, and looked out over our five acres of huckleberry bushes flattening under the first sudden, cool downdraft gust.
+
+"Look at the thickness of that front," Sadie said quietly. "That isn't a twenty-minute afternoon shower. We need every sheet of drying berry leather and four days of dry lodgepole firewood stacked inside the stone wall right now."
+
+We moved in fast, practiced unison. In twenty minutes flat, Sadie rolled our sun-cured bark trays of huckleberry leather onto a high dry ledge at the rear of the alcove, Tessa hauled six heavy canvas-sling loads of seasoned lodgepole and tamarack billets inside beside our corner hearth, and I cleared the shallow rainwater diversion groove we had chipped along the outer rock apron so no sheet runoff from the meadow edge could ever creep through our doorway threshold.
+
+When the first fat, warm drop of rain smacked the hot granite ten feet beyond our dry overhang lip with a sound like a dropped quarter, Tessa grinned, leaned back against our solid clay-chinked stone wall between Sadie and me, and listened to the wind rise through a million ponderosas below us.
+
+"Ten thousand tons of solid granite roof overhead and three cords of stored sunshine in the back wall," Tessa said softly. "Let the sky pour all it wants."
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c005-p001) • [← Return to the Story Crossroads](#crossroads-first-shelter-and-forage-2000)*
 
 # Story Path: The Forgotten Stone Springhouse {#crossroads-path-old-lookout-ridge}
 
-*Follow the cold spring up to the high tamarack saddle where sixty years of moss hide four intact 1930s fieldstone walls and a 42-degree indoor spring trough—raising new fir rafters beside golden chanterelle and berry woods.*
+*Follow the cold spring up to the high tamarack saddle where sixty years of moss hide four intact 1930s fieldstone walls and a 42-degree indoor spring trough—raising new fir rafters and triple-layered cedar-bark eaves beside golden chanterelle woods.*
 
 *[← Return to the Story Crossroads](#crossroads-first-shelter-and-forage-2000)*
 
@@ -410,7 +574,683 @@ Nothing in any restaurant on earth could have touched hot golden mushrooms and c
 
 When twilight cooled the high saddle, we carried a flat stone pan of glowing hardwood coals inside to warm the slate flags, pulled a rough-woven cedar-bough curtain across the low doorway, and stretched our sleeping bags side by side under the fresh-peeled tamarack rafters in the dry bay. Listening to the quiet, musical trickle of our indoor stone spring in the dark while Sadie hummed a soft harmony line between Tessa and me, it felt less like camping and more like coming home to a place that had been waiting sixty years for the three of us to put its roof back on.
 
+## Chapter 4: Bark Eaves, Apricot Gold, and the Springhouse Terrace
+
+### Finishing the Saddle Roof and the Cold-Water Pantry
+
+**Date:** 2000-07-03 at 08:00 America/Los_Angeles
+
+![At the restored 1930s fieldstone springhouse on a high sunlit tamarack saddle in Colville National Forest, Luke and Tessa lash the final overlapping western red cedar bark shingles across a four-foot covered south porch while Sadie arranges baskets of apricot-gold chanterelles and wild red raspberries beside the bubbling stone water trough.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/jul_2000_route3_stone_springhouse_completed_bark_porch_chanterelles.jpg)
+
+#### 8:00 AM — The Last Spoonful of Pinto Beans
+
+Tessa scraped the wooden ladle around the bottom curve of our enamel pot, divided the last six simmered pinto beans evenly across our three tin mugs alongside sautéed golden chanterelles and wild wood sorrel, and rinsed the empty bean sack clean in the outlet spill of our stone springhouse.
+
+"End of an era," Tessa grinned, flicking crystal drops off her fingers into the wild raspberry canes outside our stone lintel. "Every last bean and oat flake from down the hill is officially history, and we haven't spent one nickel of our four hundred and twelve dollars."
+
+Sadie looked around the twelve-by-fourteen-foot interior of our nineteen-thirties fieldstone cabin, eyes bright over the rim of her warm peppermint-tea mug. "Twelve days ago we had a two-person nylon dome and four days of pantry food. Look at us now."
+
+Ten days of focused six-handed labor on the high tamarack saddle had turned four mossy ruin walls into a snug, weather-tight mountain cottage. Overhead, twelve peeled tamarack rafters straddled our sixteen-foot Douglas fir ridgepole from gable to gable, covered end to end in three overlapping courses of thick, four-foot western red cedar bark shingles clamped down tight against high-ridge winds by lashed pole binders. Along the northern wall, the crystal forty-two-degree spring bubbled endlessly up through clean white gravel into its hand-chiseled stone trough before slipping smoothly out beneath the east foundation—keeping covered tins of fresh berries, wild greens, and mushrooms icy cold twenty-four hours a day.
+
+Across the dry western nine-tenths of the fitted slate flags, I had built a broad, low timber bedstead out of straight seasoned lodgepole rails set eight inches above the cool stone and cushioned thick with fragrant boughs of western larch and soft dry moss, wide enough for all three of us to sleep tangled warm together beneath our unzipped sleeping-bag quilt. And projecting four feet south past the square stone doorway lintel, we had propped two stout forked cedar posts to carry a covered porch roof over a natural stone terrace looking out across twenty unbroken miles of rolling Kettle Range ridges.
+
+I climbed down from lashing the final porch binder pole, hung our woven canvas-and-bough storm door on stout leather bootlace hinges inside the stone jamb, and tested how tight it sealed against the dressed stone threshold. Not a sliver of wind came through.
+
+"Not one nail, not one board from a lumberyard, and not one live tree cut down," I said, rubbing fragrant red-cedar bark dust off my palms.
+
 ***
 
-*End of Story Path: The Forgotten Stone Springhouse. [← Return to the Story Crossroads](#crossroads-first-shelter-and-forage-2000)*
+#### 1:30 PM — Apricot Gold and Warm Sun on the Saddle Terrace
+
+With our store rations gone for good, July afternoon belonged to expanding our high-saddle larder across the damp north timber and the sunny south meadow draws.
+
+Following last week's cool evening dew beneath the old-growth Douglas firs and western hemlocks along the shady north rim, apricot-gold Pacific chanterelles were pushing up through the emerald feather-moss in glowing clusters as wide as my open hand. Working slowly with Grandpa Owen's pocketknife so we sliced each firm white stem cleanly above the moss without disturbing the underground mycelium for August, Sadie and I filled two folded cedar-bark baskets with nearly six pounds of fragrant golden mushrooms while Tessa worked the sunny clearings below the saddle, gathering quarts of sweet wild red raspberries, early dark-blue serviceberries, and starchy white biscuitroot tubers dug from rocky south-slope pockets.
+
+Back on our sunny south flagstone terrace, Sadie sliced two-thirds of the chanterelles thin and threaded them onto taut spruce-root drying strings hung beneath the warm, breezy front porch eaves where dry mountain air would cure them crisp for soups all autumn, while Tessa pounded roasted biscuitroot tubers into nutty golden flour on a flat threshold stone.
+
+By mid-afternoon, high mountain sun blazed warm and cloudless across our sheltered saddle, and all three of us were coated head to toe in reddish cedar-bark fibers, grey stone grit, raspberry juice, and sweat. With only one outfit apiece to last us out here in the deep forest, soaking our jeans and shirts in sweat every afternoon without rinsing them out would rot the stitching before September.
+
+Up here on a forgotten nineteen-thirties saddle forty years removed from the nearest bootprint—eighteen years old, miles above the washed-out Spur 470-B culvert, completely alone together under the tall golden larches—modesty rituals meant for strangers didn't exist between the three of us. Out on the sun-warmed slate terrace beyond the east wall where the cold spring outlet tumbled into a clean stone-lined wash pool we had terraced into the slope, we kicked off our boots, peeled out of our bark-dusted shirts, cardigans, and jeans, rinsed the cotton clean in the lower splash-run before draping every piece across warm granite boulders in the sun, and washed off together in the bright open air.
+
+Sadie had warmed a full enamel kettle of spring water on the outer hearth coals to cut the forty-two-degree chill; Tessa sat cross-legged on a warm flat slate laughing with her eyes squeezed shut while Sadie poured warm water from a tin mug over Tessa's lathered hair, followed ten seconds later by a bracing splash of icy spring water I scooped straight out of the stone basin that made Tessa shriek with laughter and splash both of us back. We took turns scrubbing red bark dust and purple serviceberry stain off each other's shoulders and forearms with soft bundles of crushed sweet-cicely leaves and fine sand, completely comfortable and unselfconscious in our own skin. Afterward, we stretched out bare side by side on the sun-hot flagstones in the lee of the warm stone south wall—Tessa curled against my right side drying her long chestnut hair across my arm, Sadie resting warm against my left shoulder tapping a gentle three-four waltz rhythm on my collarbone while wind sighed high in the tamarack needles—until our skin was warm straight through and our rinsed clothes smelled crisp and clean in the July sun.
+
+***
+
+#### 7:40 PM — The Darkening Divide
+
+We ate supper on our newly roofed stone porch watching twenty miles of forested ridges below us turn deep copper—crispy biscuitroot cakes toasted on a hot slate griddle, sliced chanterelles simmered in their own rich golden broth with lemony wood sorrel and a pinch of salt, and cold raspberries chilled crisp in the forty-two-degree indoor spring trough.
+
+Halfway through tea, the copper light across the western ridges snuffed out as if someone had pulled a heavy iron shutter across the sun.
+
+Rising above the western Kettle River divide came a massive, churning rampart of slate-black and bruise-violet cloud stretching unbroken from horizon to horizon. Down in the deep draws a thousand feet below our saddle, the pines swayed silver-green as a sudden, cool wall of damp Pacific air surged ahead of the front, dropping the temperature ten degrees inside five minutes while low, distant thunder vibrated against the nineteen-thirties stonework behind our backs.
+
+Sadie rested her palm over the Sitka spruce top of Grandpa Owen's 1974 Clearwater guitar, watching lightning flicker pale and silent inside the distant cloud belly thirty miles west.
+
+"Look how low and heavy that cloud deck is riding," Sadie said quietly. "When a summer front stacks up that dark against the Kettle Range, it dumps everything it's carrying right onto these ridges. Let's get all our dry tamarack firewood and every string of drying mushrooms inside the stone walls before the wind hits."
+
+Working fast in the rising dusk wind, we unhooked Sadie's chanterelle strings and re-hung them safe and dry from the interior tamarack rafters above our hearth pan, stacked five full days of dry split fir and tamarack billets along the dry south interior wall, checked the gravel overflow channel at the east base of the spring trough so extra groundwater could race straight out under the stones without touching our flagstone floor, and carried Grandpa Owen's guitar inside onto our raised larch-bough bed.
+
+Just as I latched the heavy storm door shut against the first roaring gust through the high larches, fat silver drops hammered down across our triple-layered cedar-bark shingles overhead—and inside the four thick fieldstone walls, not a drop of water and not a breath of cold draft touched us.
+
+Tessa smiled in the warm amber glow of our flat stone coal-pan, reaching out to squeeze Sadie's hand and mine together. "Whoever built these four stone walls sixty-seven years ago knew what they were doing. Come on—let's get comfortable and listen to it come down."
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c005-p001) • [← Return to the Story Crossroads](#crossroads-first-shelter-and-forage-2000)*
+
+***
+
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e001-c005-p001}
+
+***
+
+# Episode 1: Past the Back Fence
+
+## Chapter 5: Forty Hours of Floodwater
+
+### Part 1: When the Sky Opened Over the Kettle Range
+
+**Date:** 2000-07-06 at 09:10 America/Los_Angeles
+
+#### 9:10 AM — First Curtain, Second Wall
+
+For the first ten minutes after the clouds broke, it felt like a warm summer gift.
+
+Fat, heavy drops came pattering down through the hundred-foot ponderosa crowns, tapping dark spots across the dry pine duff and sending up an intoxicating rush of damp earth, sweet resin, and crushed wild mint. Back at our parents' house, sudden rain had always meant frantic shouting—somebody yelling about an open truck window, muddy boots on the linoleum, or slamming doors echoing down the hall. Out here in Cedar Run Valley, all three of us stepped right out into the open clearing with our faces tilted straight up to the gray sky and our arms spread wide, laughing as warm July raindrops splashed across our eyelashes and soaked into our hair.
+
+"No gutters to clean, no windows slamming, nobody yelling!" Tessa called out, spinning once in the wet pinegrass with rain streaming off her nose.
+
+Then, inside ninety seconds, the sky turned as dark as eight o'clock on a November evening and the mountain stopped playing gentle.
+
+A low, booming clap of thunder cracked directly across the Kettle River crest—so close the shockwave buzzed inside our breastbones—and the warm sprinkle vanished behind an opaque, roaring white wall of water driving sideways down the ridges.
+
+It wasn't an ordinary afternoon shower. An entire stalled river of warm Pacific moisture had slammed squarely into the granite spine of northeast Washington and begun dumping everything it held at once. Rain hammered the forest canopy hard enough to shred green pine needles loose from the boughs in spinning gusts; every rock groove and deer trace turned into a foaming brown ribbon before we could sprint twenty paces back under cover, and icy wind suddenly drove the rain straight through our cotton shirts and jeans to the skin.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+![While a massive gray summer rainstorm hammers the pines of Colville National Forest in sheets of driving water, Luke, Tessa, and Sadie Bridger sit warm and dry in flannels and wool blankets beneath the four-foot split-cedar porch eaves of their high-terrace timber cabin as Sadie plays acoustic guitar by the glowing river-stone hearth.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_storm_deluge_route1_cedar_cabin.jpg)
+
+![While torrential July rain pours in a silver curtain past the dry rock lip into the mountain meadow below, Luke, Tessa, and Sadie Bridger sit warm and dry in flannels inside their clay-chinked granite cliff shelter beside a glowing corner hearth as Sadie plays Grandpa Owen's 1974 acoustic guitar.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_storm_deluge_route2_granite_overhang.jpg)
+
+![While a blinding summer downpour lashes the high tamarack saddle outside, Luke, Tessa, and Sadie Bridger sit warm and dry in flannels under the cedar-bark porch eaves of their restored 1930s fieldstone springhouse beside a glowing coal pan as Sadie fingerpicks acoustic guitar.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_storm_deluge_route3_stone_springhouse.jpg)
+
+We scrambled up onto the covered split-cedar porch of our high-terrace cabin thirty-five feet above the gorge, unlashed the heavy rolled canvas tent fly and woven cedar-bough wind curtain along the front eaves beam, and tied the bottom corners down fast to the fir floor stringers while sheets of water cascaded off our overlapping red-cedar roof shakes like a waterfall. Grabbing Grandpa Owen's hatchet poll, I spent three drenched minutes out in the blinding downpour widening the gravel drainage trench behind our five-foot windfall giant so hillside sheet-water raced cleanly past both gable ends toward the cliff drop without touching a single floor plank.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+We dashed across the flattening huckleberry grass and ducked beneath the massive granite overhang lip, sweeping our outdoor tools inside before latching our woven willow-and-canvas storm door tight inside the clay-chinked stone wall. Grabbing a flat granite spall, I spent three drenched minutes out in the blinding downpour clearing pine cones from the chipped rock diversion channel at the east edge of our stone apron so cascading cliff-top water shot harmlessly past our threshold down into the meadow draw.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+We raced across the streaming tamarack saddle onto the covered flagstone porch of our stone springhouse, checking that the east gravel outlet beneath the foundation was running free before ducking under the square nineteen-thirties lintel. Grabbing a flat slate shim, I spent three drenched minutes out in the blinding downpour banking an extra turf berm six feet upslope of our north stone wall so surface runoff split cleanly around both gables while our triple-layered cedar-bark roof shingles shed torrents past the eaves.
+
+
+When I ducked back inside and latched the storm barrier shut against the gale, the sudden shift in sound nearly took my breath away.
+
+Outside, four inches of sky-water an hour roared through a million trees like surf breaking against a cliff. Inside our walls, there was only warm amber hearth-light, still air, and the steady, deep, hypnotic *drum-drum-drum* of torrential rain pounding solidly overhead without a single leak hitting the floor.
+
+***
+
+#### 3:45 PM — Wet Cotton, Dry Hearth, and Rain on Split Cedar
+
+Six hours later, the storm hadn't eased by a fraction—if anything, the sky had dropped right down into the treetops and locked its jaws onto the mountains.
+
+All three of us had gotten soaked straight to the bone securing our outside drainage channels that morning, and even beside a glowing fire, sitting around in drenched heavy denim jeans and wet cotton shirts in sixty-degree storm air was a fast way to catch a deep chill—especially when those clothes were the only outfits we owned in the world.
+
+Out here in our own hand-built sanctuary, three eighteen-year-olds who had shared every room of our lives didn't waste five seconds shivering out of bashfulness. While I fed four split billets of bone-dry seasoned tamarack onto the coals until clean orange flames threw waves of dry heat across our shelter, Sadie drove six smooth wooden pegs into the drying rail near the warm stones. Without a trace of awkwardness, all three of us peeled off our sodden boots, wool socks, soaked jeans, and dripping shirts, wrung the rainwater out over the threshold drain, and hung every single garment flat along the hearth pegs where rising warmth sent ribbons of pale steam curling toward the rafters.
+
+Tessa grabbed our dry cotton bandanas from Sadie's waterproof map pouch, tossed one to me, and knelt right behind Sadie on the unzipped sleeping-bag mattress to rub Sadie's drenched chestnut hair dry before handing the cloth back so Sadie could towel off Tessa's shoulders and spine. Skin glowing pink and warm in the firelight, the three of us crawled together beneath our wide, shared sleeping-bag comforter—me propped comfortably in the middle, Tessa curled bare and warm along my right side with her legs tucked across mine for heat, Sadie nestled close under my left arm—completely dry, completely warm, and completely at ease.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Two feet above our heads, hand-split western red cedar roof shakes thrummed like the soundboard of a giant acoustic instrument under the pounding rain, filling our raised timber cabin with the rich, spicy perfume of dry cedar heartwood while our U-shaped river-stone hearth bounced radiant heat straight back under the eaves.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Behind our backs, the massive curved wall of living Kettle Range granite held days of stored summer warmth while smoke from our corner stone hearth pulled smoothly up the natural rock fissure, and twenty feet out beyond our clay-chinked stone wall a solid silver waterfall of rain poured off the cliff lip into the drowned meadow.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Overhead, three thick layers of overlapping western red cedar bark muffled the lashing ridge storm into a warm, velvety roar across our peeled tamarack rafters, while along the north stone wall our forty-two-degree spring purled steadily through its chiseled trough and out the overflow channel without rising half an inch toward our raised larch-bough bed.
+
+
+For a long while nobody felt any need to talk. We just lay tangled together in the warm amber dusk at four in the afternoon, listening to the greatest white noise on earth sealing our valley off from every road, every town, and every raised voice we had left behind.
+
+"I think," Tessa murmured against my collarbone, eyes half-closed as rain drummed steady and unbroken overhead, "this might be my favorite sound in the entire universe."
+
+"Mine too," Sadie said softly. Reaching one bare arm out from under the quilt edge to the dry case beside our headboard, she lifted Grandpa Owen's 1974 Clearwater dreadnought onto the blanket across our laps.
+
+With the storm roaring outside, Sadie didn't strum bright or fast. She tuned the bottom E string down to a low, resonant D and began thumb-picking a rolling, unhurried nineteen-seventy-five fingerstyle pattern that locked right into the rhythm of the rainwater drumming overhead.
+
+*Let the gray cloud settle down the Kettle River draw,* Sadie sang softly, trying out the line just loud enough to float over the rain. *Wash the sawdust off our knuckles, turn the pine duff soft and raw.*
+
+Tessa smiled against my shoulder and hummed an earthy alto third on the second measure, nudging my ribs gently with her knee until I brought in the low baritone root underneath them both:
+
+*Every drop upon the roof-shakes is a wall against the past—just the white noise of the rainwater and peace that's built to last.*
+
+We sang that chorus four times over, refining the three-part vocal blend until our three chests vibrated together under the warm quilt like one voice. Yet around midnight, long after our hung jeans and flannels had baked dry beside the banked embers and all three of us lay drifting toward sleep in the dark, I felt something new through the mattress beneath my shoulder blades.
+
+It wasn't thunder in the sky anymore. Deep down inside the mountain bedrock—faint, continuous, and heavy as a passing freight train—the granite floor of Cedar Run Valley had begun to tremble.
+
+### Part 2: Where the Sandbar Used to Be
+
+**Date:** 2000-07-08 at 07:20 America/Los_Angeles
+
+![Standing safe and fully clothed on the high thirty-five-foot granite bedrock rim in morning mist after a forty-hour summer storm, Luke, Tessa, and Sadie Bridger grip each other's hands in stunned silence looking down at a violent twelve-foot brown flood torrent rolling huge boulders and shattered fir trunks straight over the submerged lower creek cove.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_cedar_run_raging_flood_burying_sandbar.jpg)
+
+#### 7:20 AM — Twelve Feet of Brown Thunder
+
+Forty-one hours after the first drops hit the pines, the hammering overhead finally stopped.
+
+Silence didn't follow it. In place of the rain came a deep, chest-rattling roar rising out of the canyon floor below—so loud we had to raise our voices just to hear each other inside our dry shelter while we pulled on our hearth-warmed jeans, shirts, wool socks, and leather boots.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Stepping out from beneath our split-cedar porch onto our thirty-five-foot bedrock pine terrace, we saw drifting ribbons of silver mist curling up out of the gorge right beyond the giant fallen cedar's root wad, and the solid granite shelf vibrated visibly under our boot soles.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Hiking half a mile down the rain-washed deer switchbacks from our bone-dry granite cliff wall—past flattened huckleberry bushes sparkling with millions of clear droplets—we felt the hillside bedrock vibrating under our boot soles long before we reached the thirty-five-foot pine rim above the lower gorge.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Following the high deer ridge down from our dry nineteen-thirties fieldstone saddle—staying well back from the swollen side draw where spring runoff flashed white over moss—we felt the granite underfoot vibrating like a bridge deck long before we stepped out onto the thirty-five-foot pine terrace above the main gorge.
+
+
+Side by side, keeping two careful paces back from the wet granite cliff edge, Tessa, Sadie, and I looked down into Cedar Run.
+
+All three of us went dead silent at the exact same instant.
+
+The clear, fifteen-foot-wide mountain stream we had splashed and laughed in four days ago was gone. Five square miles of steep Kettle Range granite batholith—unable to soak in forty hours of continuous cloudburst rain—had funneled every gallon of runoff straight into the narrow rock throat upstream. Shooting out of that stone slot came a terrifying, chocolate-brown fury twelve feet deep and forty feet wide, rearing up into six-foot standing white waves that slammed against both canyon walls like artillery.
+
+Whole forty-foot uprooted Douglas firs and shattered alder trunks shot down the chute like matchsticks, spinning end-over-end and splintering in explosions of brown spray against the lower rock bend. Beneath the surface roar came a sound none of us had ever heard in our lives—deep, hollow, underwater *booms* like cannon fire inside a vault as massive granite boulders the size of kitchen stoves rolled and slammed down the streambed under tons of fast-moving water.
+
+My eyes dropped to the lower bend right below the cascade—the exact spot where that postcard-flat crescent of white sand, soft moss, and young red alders had sat two feet above the quiet emerald pool on our first evening in the forest.
+
+There was no sandbar. There were no young alders.
+
+Eight vertical feet of violent, debris-choked floodwater and a grinding, house-high jam of smashed timber completely buried the entire cove from one sheer granite wall to the other. Every twenty seconds another multi-ton drift log hammered straight into the pocket where a tent or low cabin would have stood, disappearing under churning brown foam that clawed halfway up the lower rock face.
+
+Tessa's hand reached sideways and found my right wrist, her fingers locking around my flannel cuff hard enough that I could feel her pulse racing against mine. On my left, Sadie slid her hand into my palm and laced her fingers tight through mine, her face pale in the cool morning mist.
+
+"Look at the cove," Tessa whispered, barely audible over the deafening thunder thirty-five feet below our boots. "Luke. Look where I started walking down with my pack that first night."
+
+My throat went dry as sawdust. I remembered looking down that gravel chute at sundown on June twentieth with forty-pound packs cutting into our shoulders—remembered how soft and sheltered that sandy flat had looked three steps from drinking water, and how Tessa and Sadie and I had stood right on this rim two mornings later talking through whether anyone should ever build down next to the waterway.
+
+Nobody had known a forty-hour July cloudburst was coming. We had only trusted Grandpa Owen's mountain-gorge rule and the tight brown contour lines on Sadie's map.
+
+If we had built down on that sandy cove beside the pool, the wall of floodwater shooting out of that narrow granite throat in the pitch-black middle of last night wouldn't have given us thirty seconds of warning. With sheer rock behind the cove and twelve feet of boulder-rolling current in front, none of the three of us would have made it ten feet in the dark. All three of us would have died down there together before sunrise.
+
+Sadie let out a long, trembling breath and turned inward against my left shoulder; Tessa stepped straight in from my right and wrapped both arms tight around Sadie's back and mine at once. Right there on the high, safe bedrock pine shelf above the roaring canyon, I pulled both of my sisters against my chest and held on with everything I had, breathing in the smell of clean hearth smoke and damp chestnut hair until Tessa's hands stopped shaking.
+
+"Thirty-five feet up," Sadie whispered against my shirt, her voice fierce and steady all over again. "High ground, every single time. Thank God we listened to the rock."
+
+"Never down in the chute," I murmured, resting my chin lightly atop their heads while the brown torrent boomed harmlessly far below our solid granite ledge. "Not now, not ever. We picked right, guys. Every shingle and every stone we laid held dry."
+
+***
+
+#### 11:40 PM — River of Stars Above the Pines
+
+All afternoon the mountain drained itself cleanly down that deep granite channel. By sundown, with no fresh rain feeding the upper basin, the chocolate crest had already dropped four feet off the canyon walls, and a brisk northwest breeze swept the last tattered rags of silver cloud clean across the Idaho border.
+
+Around twenty minutes to midnight, when I cracked our door to feed one night log onto the coals, the silver glow spilling across the wet pine needles outside stopped me in my tracks.
+
+"Tessa. Sadie," I whispered back into the warm dimness. "Grab the wool blankets and come look up right now."
+
+![Under a crystal-clear night sky blazing with the Milky Way galaxy between tall pines and cedars, Luke, Tessa, and Sadie sit wrapped in a wool blanket on the warm firelit porch of their shelter.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jun_2000_cedar_run_milky_way_starry_sky.jpg#fullwidth)
+
+Forty hours of Pacific rain had washed every last speck of dust, woodsmoke, and pine pollen out of the northeast Washington atmosphere—and eighty miles from the nearest city streetlamp, the night sky over Colville National Forest didn't even look black.
+
+Arching straight across the zenith between the tall silhouettes of the ponderosas and western larches blazed the Milky Way in sharp, three-dimensional clouds of silver, cream, and pale amber dust, packed with so many tens of thousands of stars that their combined starlight actually cast faint, soft shadows of our shoulders across our dry porch stones.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+We sat three abreast on our split-cedar porch bench high above the calming gorge with both wool blankets wrapped around all six shoulders, watching faint silver starlight glint off the dark wet cedar shakes and the swirling water thirty-five feet below.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+We sat three abreast on our dry flagstone bench just beyond the warm granite cliff lip with both wool blankets wrapped around all six shoulders, looking out across five wet, sparkling acres of meadow under an ocean of stars twenty miles wide.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+We sat three abreast on the dry south stone terrace outside our nineteen-thirties springhouse doorway with both wool blankets wrapped around all six shoulders, looking out from our high tamarack saddle across wave after wave of starlit Kettle Range ridges.
+
+
+Nobody shivered. Pressed hip to hip and shoulder to shoulder inside one shared wrap of wool, our bare feet tucked under the bottom hem on sun-dried wood and warm stone, we tilted our heads back until our necks ached and just drank in the silence of the universe. Down in the valley, Cedar Run had dropped from an angry freight-train roar back toward a deep, steady bass murmur—alive, wild, and completely at peace with us so long as we respected where its waters belonged.
+
+Sadie leaned her head gently against my left shoulder while Tessa rested hers on my right, both twins staring straight up into the glowing rift of the Cygnus star clouds.
+
+"Look how bright it is," Tessa breathed, as if speaking too loud might ripple the sky. "Back down at the house with the yard security floodlight glaring all night, I didn't even know there were that many stars up there."
+
+Sadie's fingers tapped a slow, cascading six-eight pattern lightly against my wrist under the wool blanket—a sweeping, quiet nocturne melody already forming behind her gray-hazel eyes.
+
+"Eighty miles from any streetlamp, after rain has washed the air," Sadie murmured softly, testing the words against the cool midnight stillness, "there's an ocean made of starlight hanging silver up the stair."
+
+I tightened both arms around my sisters under the blanket, looking up at that unbroken river of light stretching across a million quiet acres that belonged entirely to the three of us. We had survived the biggest storm any of us had ever witnessed without losing a dry stick of firewood, and summer in Cedar Run Valley was only getting started.
+
+## Chapter 6: Scoured Pools and High-Summer Plenty
+
+### Thirty-Five Days Without a Road
+
+**Date:** 2000-07-24 at 10:15 America/Los_Angeles
+
+![In warm late-July mountain sunlight outside their wilderness camp in Colville National Forest, Luke carves wooden pegs onto a thin split-cedar percussion rhythm box for Tessa while Sadie writes lyrics in her pocket notebook with Grandpa Owen's 1974 acoustic guitar across her knees.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_cedar_run_high_summer_percussion_box_songbook.jpg)
+
+#### 10:15 AM — The Cedar Rhythm Box
+
+The curved blade of Grandpa Owen's drawknife peeled a paper-thin ribbon of pale seasoned spruce off the front soundboard plank, and when Tessa rapped her knuckles near the top corner—then struck the dead center with the heel of her palm—the hollow wooden crate answered with a crisp high rim-snap followed by a warm, round bass thump.
+
+"Stop shaving right there!" Tessa cried, catching my wrist with both hands before I could take one more pass. "Don't touch another hair's breadth of wood. Listen to that low end!"
+
+Sitting cross-legged on the warm blanket three feet away with her waterproof pocket notebook open beside Grandpa Owen's 1974 Clearwater guitar, Sadie looked up and plucked a steady, syncopated nineteen-seventy-five folk groove in G major. Tessa straddled the knee-high cedar box I had fitted together with tapered tamarack dowels and boiled pine-pitch glue, tapping a light, rolling heartbeat with her fingertips along the upper edge and dropping her right palm onto the sweet spot on beat three.
+
+Wood and steel strings locked together across the sunlit clearing as if the forest itself had just grown a rhythm section.
+
+"Okay, that changes everything," Sadie beamed, leaning forward to tap the spruce front plate with one fingernail. "We sounded like a campfire trio yesterday. Now we sound like a record."
+
+Thirty-five days had passed since we ducked under the rusted barbed wire behind our parents' woodshed, and the strangest part was how completely the old house had faded to the edges of our minds. Nobody counted days on a wall calendar anymore. We told time by the length of the ponderosa shadows, by which sunny pockets of wild berries ripened next up the slope, and by how our own hands and shoulders had hardened and browned in five unbroken weeks of mountain air.
+
+Down in the gorge, the great flood of early July had vanished as thoroughly as a dream—except it had left Cedar Run Valley even richer than we found it. Where the lower cove had once held shallow sand and alders, twelve feet of scouring current had carved out a gleaming, six-foot-deep amphitheater of polished pale granite filled with slow, crystal-emerald water that caught full noon sunshine. Higher up along the calm upper eddy bend, the receding water had left behind clean, sun-bleached windfall poles stacked high and dry along fresh gravel bars, plus a wide, glistening bank of pure blue-gray glacial clay washed clean of roots and pebbles.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Up on our thirty-five-foot bedrock terrace, our split-cedar cabin smelled warm and sweet in the dry July breeze, with wooden hooks pegged along the giant fallen trunk holding woven bark baskets, coiled spruce-root cordage, and Tessa's spare willow weir hoops.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Half a mile upslope at our enclosed cliff shelter, the clay-chinked granite front wall had cured hard as kiln brick in three weeks of dry sunshine, keeping the deep rock interior cool at noon and radiating gentle stored warmth long past midnight.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Up on our breezy tamarack saddle, tiny green moss shoots were already knitting across the eaves of our cedar-bark roof above the nineteen-thirties stonework, while covered tins bobbed cold and sweet in the forty-two-degree water bubbling endlessly along the north wall.
+
+
+Not once in five weeks had we heard a chainsaw, an engine, or another human voice. Not once had anything larger than a curious mule deer doe or a chattering red squirrel crossed our clearing. The entire world consisted of granite, clean water, sun-warmed timber, and the three of us.
+
+***
+
+#### 2:30 PM — The Newly Scoured Plunge Pool
+
+By half past two, late-July heat settled heavy and golden across Northeast Washington—eighty-seven degrees in the shade, the dry air thick with the vanilla-butterscotch scent of sun-baked ponderosa bark and buzzing softly with grasshoppers in the pinegrass.
+
+Sawdust stuck to our damp necks and forearms from morning carpentry, and all three of us headed down the rock deer-steps to the newly scoured granite amphitheater pool at the exact same moment without needing to vote on it.
+
+Out on the wide, sun-bleached white granite shelf curving four feet above the deep emerald basin, we unlaced our leather boots, stepped effortlessly out of our jeans and cotton shirts, gave our shirts a brisk rinse in a kettle of pool water tipped back into the ferns so yesterday's salt sweat wouldn't stiffen the seams, and laid our clothes neatly across the hot pale stone. Five weeks into living twenty-four hours a day together as adults without another soul for miles, shedding our one set of work clothes at midday felt as natural and unremarkable as taking off a hat indoors.
+
+Tessa didn't even test the temperature with a toe. Hair flying loose behind her shoulders after she untied her leather cord, she took three bare running steps across the smooth granite slab, tucked both knees to her chest in a cannonball, and hit the six-foot emerald center in a towering crown of silver spray that showered Sadie and me on the rim.
+
+"Six feet deep and ten degrees warmer than June!" Tessa shouted, surfacing with a wide grin and treading water effortlessly in the crystal light where every pebble on the white granite floor glowed bright green underneath her.
+
+Sadie and I dove cleanly in side by side, slicing down through cool green silk before bobbing up into the warm top layer right beside Tessa. Without old alders shading the southern rock lip anymore, afternoon sunshine poured straight into the sheltered granite bowl, warming the upper two feet of slow-moving snowmelt just enough that you could float indefinitely without a shiver.
+
+For forty blissful minutes we swam, floated, and scrubbed five days of pitch and wood-ash off our skin with smooth river silt. Sadie floated lazily on her back with her eyes closed against the dazzle, resting both bare ankles lightly across my forearm so the slow current wouldn't drift her toward the shallow riffle while Tessa dove down to retrieve three glistening white quartz pebbles from the newly scoured bottom. Afterward, we hauled ourselves up onto the wide, sun-warmed granite bench and lay stretched out bare together in the hot pine stillness—skin drying smooth and warm inside two minutes, Tessa resting her chin on folded arms beside my hip while Sadie sat cross-legged at my shoulder running her fingers slowly through her damp chestnut hair to untangle the ends.
+
+"Thirty-five days," Tessa said quietly, watching a blue dragonfly hover motionless over the emerald glass below us. "Remember how Mom swore we'd get sick of looking at each other inside seventy-two hours if nobody forced us into separate rooms?"
+
+I let out a quiet laugh, eyes closed against the warm orange glow of the sun through my eyelids. "I don't think either of them ever understood us for five minutes. Being around the two of you is the only time my head feels quiet."
+
+Sadie rested one warm palm briefly between my shoulder blades. "Same here. And August starts next week—which means if we use the warmest month of the year right, we won't have to walk back down toward any road in September either."
+
+***
+
+#### 7:15 PM — Three Projects for August
+
+That evening, over broiled wild greens, roasted roots, and the very last pinch of store-bought salt shaken carefully out of our little tin, Sadie laid her pocket notebook open beside the glowing coals.
+
+"Look at where our supplies stand going into August," Sadie said, tracing three neat penciled lines in the firelight. "Our cash pouch still has every single dollar untouched, our roof proved itself through forty hours of floodwater, and August is peak abundance across this whole Kettle Range valley—fattest trout in the creek, heaviest berry crops on the bushes, bone-dry curing air, and warm daylight until nearly nine at night."
+
+Tessa leaned her elbows on her knees, eyes lighting up with her builder's grin. "Which means August shouldn't just be living meal to meal. August is when we build real homestead infrastructure and put away stores that last."
+
+I looked around our firelit camp, turning over the three biggest breakthroughs waiting right inside our wild basin if all six of our hands committed to one major craft for the next four weeks.
+
+First, we had endless green red-alder switches, sweet serviceberry wood, and peak August runs of cutthroat trout and ripening berries; framing a proper cedar-bark cold-smokehouse teepee alongside elevated split-willow sun-drying racks would let us cure dozens of golden smoked trout strips and rolled cylinders of berry leather that kept without a grain of store salt.
+
+Second, that forty-hour July flood had uncovered a thick, pure seam of blue-gray glacial pottery clay down along the upper eddy bank; tempering and pit-firing real earthenware storage crocks with lids while sinking a cool, slate-and-moss underground cache pit would give us mouse-proof, waterproof vessels for storing roasted bulbs, dried greens, and rendered fat.
+
+Third, after five weeks of rinsing our single outfits in plain creek water and burning hardwood coals every night, we had everything needed to leach white alder wood-ash through a hollow cedar hopper to craft mild pine-resin and wild-mint camp soap, hang rafters full of dried forest medicinal teas, and frame a dedicated four-cord split-tamarack woodshed so dry fuel never ran short when autumn rains returned.
+
+Sadie closed her notebook over her pencil and looked from Tessa to me across the warm amber embers.
+
+"We have four golden weeks of high summer ahead of us, and zero reason to ever leave these trees," Sadie said softly. "What do the three of us build in August, Luke?"
+
+***
+
+#### Story Crossroads — Peak August in the Deep Timber: Which Homestead Craft Do Luke, Tessa, and Sadie Build? {#crossroads-august-larder-and-craft-2000}
+
+*Thirty-five days past the back boundary wire—with their roof proven against forty hours of floodwater, their last pinch of store-bought salt spent, and all four hundred and twelve dollars still untouched—August brings peak abundance across Cedar Run Valley. Which major homestead craft and preservation project do all three triplets pour their six hands into before September cools the high ridges?*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**The Sweet-Alder Smokehouse & Split-Willow Drying Racks**](#crossroads-path-alder-smokehouse-and-weir) — Dig a stone-roofed trench feeding a six-foot cedar-bark cold-smokehouse teepee alongside raised split-willow sun tables—curing golden smoked cutthroat trout and rolled bark cylinders of purple huckleberry leather without a grain of store salt.
+2. [**The Flood-Bank Clay Kiln & Slate Storage Cache**](#crossroads-path-creek-clay-kiln-and-root-cellar) — Mine the pure blue-gray glacial clay scoured clean by the July flood, temper and pit-fire airtight earthenware storage crocks with pine-pitch slate lids, and sink a cool moss-lined stone cache for roasted camas bulbs and dried wild onions.
+3. [**Wood-Ash Mint Soap, Forest Apothecary & The Four-Cord Shed**](#crossroads-path-ash-lye-soap-and-cordwood-shed) — Leach white alder hearth-ash through a tilted cedar hopper to render creamy wild-mint and pine-resin camp soap, hang fragrant rafters of rosehip and peppermint tea, and frame a bone-dry four-cord split-tamarack woodshed under bark eaves.
+
+***
+
+# Story Path: The Sweet-Alder Smokehouse & Split-Willow Drying Racks {#crossroads-path-alder-smokehouse-and-weir}
+
+*Dig a stone-roofed trench feeding a six-foot cedar-bark cold-smokehouse teepee alongside raised split-willow sun tables—curing golden smoked cutthroat trout and rolled bark cylinders of purple huckleberry leather without a grain of store salt.*
+
+*[← Return to the Story Crossroads](#crossroads-august-larder-and-craft-2000)*
+
+# August Craft 1: The Sweet-Alder Smokehouse
+
+## Chapter 7: Green Alder Smoke and Berry Leather
+
+### Cold Smoke and Woven Willow Racks
+
+**Date:** 2000-08-14 at 08:40 America/Los_Angeles
+
+![In a golden August pine clearing in Colville National Forest, Luke, Tessa, and Sadie Bridger tend a six-foot cedar-bark smokehouse teepee drifting thin blue alder smoke beside raised split-willow sun racks covered in deep-purple berry fruit leather.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft1_alder_smokehouse_drying_racks.jpg)
+
+#### 8:40 AM — Blue Smoke Without Flame
+
+Thin, sweet-smelling ribbons of pale blue smoke curled gently through the top vent of our six-foot smokehouse teepee, smelling like toasted hazelnuts and warm river alder without throwing enough heat to blister your palm two feet above the coals.
+
+Tessa knelt beside the sunken stone firepit ten feet downslope from the tripod base, laying three thumb-thick green red-alder and serviceberry sticks crosswise over a bed of glowing morning embers before sliding a flat granite damper slab three-quarters of the way across the pit mouth.
+
+"Watch the draft through the covered trench," Tessa said, brushing gray ash off her knuckles.
+
+Because cooking hot smoke turns trout flaky and fragile inside an hour—meaning it spoils in three days—Sadie and I had remembered how Grandpa Owen cold-smoked autumn kokanee behind his woodshed. Instead of lighting a fire directly underneath the fish, we had dug a ten-foot sloping trench up the slight rise, roofed the trench tightly with flat stones and packed turf so the smoke lost its heat along the earth, and erected a tight three-pole teepee wrapped in overlapping sheets of fallen western red cedar bark right over the upper chimney outlet.
+
+When I lifted the weighted bark flap at chest height and peered into the fragrant dimness inside, eighteen butterflied cutthroat trout fillets hung neatly across three tiers of peeled willow cross-rods—surfaces dry, firm, and already turning a rich, translucent copper-gold after twenty-four hours of cool alder smoke.
+
+"Not a drop of grease dripping, and cool as autumn shade inside," I grinned, dropping the bark flap snug back into place. "By tomorrow noon those fillets will be dry enough to keep until Thanksgiving without one pinch of salt."
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Down below our thirty-five-foot pine terrace, our newly woven late-summer willow basket traps were pulling three and four fat August cutthroats morning and evening from the deep, flood-scoured emerald pools, turning twenty yards behind our split-cedar cabin into an open-air curing yard.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Out along the sunny edge of our five-acre south-facing meadow thirty yards east of our enclosed bedrock shelter, our smokehouse caught the steady upslope afternoon breeze while Tessa hiked up two fresh kettles of firm August cutthroats from the scoured lower canyon pools every morning.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Just below the breezy south rim of our high tamarack saddle, twenty paces downwind from our restored fieldstone cabin, our smokehouse drafted cleanly upslope while fresh morning trout waited chilled firm in cold mountain water until the racks were ready.
+
+
+Beside the smokehouse in full blazing August sunshine stood Sadie's twin masterpiece: three waist-high tables woven out of straight peeled willow shoots set atop forked fir legs, covered end to end in smooth strips of inner cedar bark glistening with mashed mountain huckleberries, late wild raspberries, and crushed sweet serviceberries. Under ninety-degree midday sun and twenty-percent mountain humidity, each purple sheet cured inside two afternoons into pliable, jewel-dark berry leather that Sadie rolled up like scrolls and sealed inside clean birch-and-cedar bark cylinders tied with spruce root.
+
+***
+
+#### 3:15 PM — Sweet Alder Scent and the Afternoon Pool
+
+Tending a cold-smoke pit from dawn through mid-afternoon had one unavoidable side effect: by three o'clock, all three of us smelled like walking campfires from head to toe, with dried berry syrup sticky up to Sadie's elbows and fine charcoal dust streaked across Tessa's forehead.
+
+Once Tessa banked the sunken firebox with fresh damp alder chips and slid the granite damper stone tight so the teepee could purr safely untended for two hours, we headed straight down to the sun-drenched white granite bowl of the scoured plunge pool.
+
+August had warmed the high granite ledges until the pale rock radiated heat like a kiln hearth. Kicking off our boots on the upper shelf, we peeled out of our smoke-scented shirts and jeans, gave the smoky cotton a thorough airing across sunny pine branches where the afternoon canyon breeze blew clean, and slipped bare together into the clear green water.
+
+"Every time I jump in here," Tessa sighed happily, dunking headfirst under the waterfall lip and surfacing to shake bright drops out of her chestnut hair, "it feels like taking off twenty pounds of dust."
+
+Sadie swam leisurely across the glassy pool and hoisted herself halfway onto the smooth submerged boulder bench beside me, letting cool green water lap across her waist while she scrubbed dried berry glaze off her palms and wrists with fine quartz sand. I reached over to rinse a streak of white alder ash off Tessa's shoulder blade before stretching out alongside both of them on the wide, sun-baked granite slab above the water.
+
+Lying bare side by side in that quiet August bowl of sun-hot rock and whispering pines—Tessa's fingers laced lazily with mine on my right, Sadie resting her cheek on folded arms on my left watching white cumulus clouds drift across deep blue sky—there wasn't a clock, a worry, or a harsh word within fifty miles. We tasted a sample strip of yesterday's finished berry leather Sadie had brought down wrapped in a green thimbleberry leaf, passing the sweet, tart-purple chew from hand to hand while we dried in the warm mountain breeze.
+
+"Taste how concentrated that is," Sadie marveled, licking a smudge of violet sweetness off her thumb. "Twelve cylinders of berry leather and four dozen cured trout strips already stacked dry on the upper shelf—and we still have two weeks of August berry season left."
+
+***
+
+#### 8:20 PM — Harmony on the Cedar Box
+
+Back at camp after the canyon shadows stretched purple and cool across the valley floor, we unwrapped two fully cured, twenty-eight-hour smoked trout fillets for supper alongside fire-roasted wild onions and steaming rosehip tea.
+
+The cured fish pulled apart in firm, mahogany-gold flakes—sweet with river alder, smoky, savory, and satisfying clear down to our bones even without store salt.
+
+When the evening star winked white above the western ridge, Tessa dragged her hand-pegged cedar percussion box out onto the porch beside Sadie, and I carved a small smooth wood-and-leather strap capo to clamp across the second fret of Grandpa Owen's 1974 Clearwater guitar so the open chords rang bright as a twelve-string in the twilight air.
+
+For two straight hours until full dark, the three of us worked out a warm, driving mid-tempo acoustic arrangement celebrating August's harvest—Sadie's bright fingerpicked guitar weaving through Tessa's crisp wooden box-drum pulse while my low baritone harmony anchored Sadie's clear soprano lead and Tessa's alto third. Out beyond the warm circle of our embers, one thin thread of fragrant alder smoke still rose straight and peaceful into the starry pines, curing next month's suppers while we slept.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c008-p001) • [← Return to the Story Crossroads](#crossroads-august-larder-and-craft-2000)*
+
+# Story Path: The Flood-Bank Clay Kiln & Slate Storage Cache {#crossroads-path-creek-clay-kiln-and-root-cellar}
+
+*Mine the pure blue-gray glacial clay scoured clean by the July flood, temper and pit-fire airtight earthenware storage crocks with pine-pitch slate lids, and sink a cool moss-lined stone cache for roasted camas bulbs and dried wild onions.*
+
+*[← Return to the Story Crossroads](#crossroads-august-larder-and-craft-2000)*
+
+# August Craft 2: The Flood-Bank Clay Kiln
+
+## Chapter 7: Glacial Clay and Slate Root Crocks
+
+### Firing the Flood-Bank Crocks
+
+**Date:** 2000-08-14 at 09:00 America/Los_Angeles
+
+![Beside a glowing stone-lined earthenware pottery firing pit in Colville National Forest, Luke lifts a warm terra-cotta-and-gray fired storage crock with forked green sticks while Tessa fits flat slate lids over a mossy stone storage cache and Sadie stacks dried roots and berries into finished jars.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft2_creek_clay_pottery_kiln_slate_cache.jpg)
+
+#### 9:00 AM — The Sound of Fired Earth
+
+Using two green forked alder sticks like long wooden tongs, I lifted the first gallon-sized storage jar carefully out of the bed of feathery white ash inside our stone-lined pottery kiln, set it down on a warm granite slab, and tapped its curved side gently with a dry pine stick.
+
+Instead of a dull mud thud, the vessel answered with a clear, high *ping* like a terra-cotta flowerpot fresh from a country hardware shelf.
+
+"Not a single crack!" Sadie cheered, dropping to both knees beside the slab to admire the warm mottled buff-and-charcoal swirl where swirling pine flames had kissed the burnished clay overnight. "Luke, Tessa—look at the rim! The slate lid sits dead flush all the way around!"
+
+Tessa pumped one fist into the bright August air, a grin splitting her freckled face from ear to ear. "Six airtight jars in one firing! Chipmunks and damp air just officially lost the war."
+
+Turning raw flood-scoured glacial mud into real ceramic pantry jars had taken two weeks of patient trial and smart mountain chemistry. Down at the upper eddy bend where July's raging torrent had stripped away ten years of turf, we had dug eighty pounds of silky blue-gray clay so pure it ribboned between our fingers like soft butter. Remembering an old crafts chapter in our county library book from seventh grade, Sadie had warned us that pure river clay shrinks and shatters in fire unless you give it a mineral skeleton—so we pounded crumbly weathered white granite into fine sand, kneaded one part sharp sand into four parts wet clay with our bare heels on a clean rock slab, and coiled jar after jar up from thick flat bases, burnishing every seam smooth with wet quartz river pebbles before drying them bone-hard in the hot August shade for six days.
+
+Yesterday afternoon we had warmed all six dry clay crocks slowly around the outer rim of a deep stone-lined firing pit, stacked dry split ponderosa and tamarack teepee-fashion completely around and over them, and burned the kiln hot through sunset until the clay glowed dull cherry-red inside the coals before banking the pit deep under ashes to cool slowly until morning.
+
+Now six solid, waterproof earthenware jars—plus six flat, hand-chipped gray slate lids ready to seal down with sticky warm pine resin when full—stood cooling in a proud row beside our camp.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Ten paces behind the cool north shadow of our high-terrace split-cedar cabin, Tessa and I had dug a three-foot-deep cache pit into the dry sandy bank under a massive granite root-boulder, lining floor and walls with flat overlapping stone slabs and dry sphagnum moss where daytime August heat never reached.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Deep in the permanently shaded rear curve of our enclosed bedrock shelter where direct sun never touched the floor, Tessa and I had dry-fitted a sunken double-walled stone storage chest insulated with thick dry moss that stayed cellar-cool even on ninety-degree August afternoons.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Along the cool shaded northern interior corner of our restored nineteen-thirties cabin right beside the cold bubbling water channel, Tessa and I had fitted a flagged slate-and-moss pantry bench where forty-two-degree stone kept every crock cool around the clock.
+
+
+***
+
+#### 2:45 PM — Blue Clay and the Granite Plunge Pool
+
+Digging another forty-pound batch of raw glacial clay from the upper creek bank after lunch—and kneading granite sand into it with bare hands and bare feet on the sunny mixing boulder—left all three of us looking like gray marble statues from calves to elbows, dusted with dry ash from the morning kiln pit.
+
+With the August sun blazing hot overhead in a cloudless cobalt sky and six new coiled bowls drying safely under shady cedar boughs for next week's firing, we left our clay tools soaking in a water tin and walked straight down to the scoured granite amphitheater pool.
+
+On the broad, hot white-granite ledge overlooking the six-foot emerald basin, we pulled off our boots, slipped out of our clay-splattered jeans and cotton shirts, rinsed the gray mud cleanly out of the denim hems in a bucket poured back over the fern roots, and spread our clothes flat across the hot rock to dry crisp in the sun. Out here five weeks past our last glimpse of any road, three eighteen-year-olds who had grown up as one inseparable unit had zero use for awkwardness; being bare together in the open warmth of our own valley felt completely peaceful and free.
+
+We slid into the deep green water together with three relieved sighs, scrubbing dried blue-gray pottery slip off each other's calves, elbows, and backs until the slow crystal current carried the faint milky clouds away downstream. Tessa floated chest-deep beside me laughing as Sadie painted two quick gray clay stripes across Tessa's cheekbones before Tessa splashed a double wave over both our heads and dunked us all clean again.
+
+Climbing out onto the wide sun-toasted granite shelf, we stretched out bare side by side on the smooth warm rock while mountain sunshine baked the chill off our skin in moments. Tessa lay flat on her back on my right with one forearm tossed across her eyes and her ankle resting warm over mine; Sadie lay propped on her stomach on my left sketching miniature jar-lid shapes with a wet fingertip on the hot granite before the sun evaporated each line in ten seconds flat.
+
+"Think about what those six crocks mean," Sadie said softly, resting her chin on folded wrists while the creek murmured smoothly over clean gravel below us. "Roasted camas bulbs, sun-dried wild onions, dried berries, and crisp mushroom slices sealed under pine-pitch lids where zero dampness and zero mice can ever reach them. We just built an actual pantry out of dirt and fire."
+
+"And bowls deep enough that nobody has to eat stew in shifts out of one tin mug," Tessa murmured contentedly without moving an inch from her patch of hot rock.
+
+***
+
+#### 8:10 PM — Sealing the First Jar
+
+By twilight our first batch of six fired earthenware crocks had cooled completely, and we christened Jar Number One right on the porch in the warm amber glow of the hearth.
+
+Into its clean, ringing ceramic belly Sadie packed four quarts of crisp sun-dried wild onion rings, dried biscuitroot cakes, and sweet roasted camas slices cured bone-dry over three days of August sun. Around the flat rim of the jar I brushed a bead of warm, fragrant amber pine pitch mixed with a pinch of powdered charcoal so it wouldn't dry brittle, and Tessa pressed the custom-chipped slate lid firmly home until it sealed airtight like an old-fashioned canning jar.
+
+Setting that heavy, filled crock safely into our cool moss-lined stone cache felt like turning a key in a bank vault we had built entirely with our own hands.
+
+Afterward, sitting shoulder to shoulder on the warm porch while Tessa tapped a gentle heartbeat on her cedar rhythm box and Sadie fingerpicked Grandpa Owen's 1974 Clearwater guitar under the rising August stars, our three voices blended easily across the dark pines—fed, clean, unhurried, and richer by six solid jars of mountain earth.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c008-p001) • [← Return to the Story Crossroads](#crossroads-august-larder-and-craft-2000)*
+
+# Story Path: Wood-Ash Mint Soap, Forest Apothecary & The Four-Cord Shed {#crossroads-path-ash-lye-soap-and-cordwood-shed}
+
+*Leach white alder hearth-ash through a tilted cedar hopper to render creamy wild-mint and pine-resin camp soap, hang fragrant rafters of rosehip and peppermint tea, and frame a bone-dry four-cord split-tamarack woodshed under bark eaves.*
+
+*[← Return to the Story Crossroads](#crossroads-august-larder-and-craft-2000)*
+
+# August Craft 3: Wood-Ash Soap and the Four-Cord Shed
+
+## Chapter 7: Wild-Mint Soap and Split Tamarack
+
+### The Cedar Hopper and Four Cords Under Eaves
+
+**Date:** 2000-08-14 at 08:30 America/Los_Angeles
+
+![Beside a newly framed four-cord split-tamarack woodshed stacked neat to the bark eaves in Colville National Forest, Sadie and Tessa Bridger tend a carved cedar-plank wood-ash leaching hopper and fragrant hanging bundles of wild mint, rosehip, and yarrow while Luke splits seasoned firewood rounds.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft3_mint_soap_herbs_four_cord_woodshed.jpg)
+
+#### 8:30 AM — Amber Drops From the Lye Hopper
+
+A single clear, golden-amber bead trembled on the carved wooden spout at the bottom of our tilted cedar hopper and plinked softly into the enamel pot waiting underneath.
+
+Sadie dipped a clean peeled pine twig an inch into the collected liquid, touched it carefully to the back of a dry leaf, and smiled as a tiny raw potato cube Tessa dropped into the pot bobbed straight up to the surface and floated high.
+
+"Strong enough to float a spud," Sadie announced, checking her penciled notes from the pioneer homestead notebook Grandpa Owen used to keep by his workbench. "Real hardwood lye water, leached straight out of six weeks of white alder hearth ash and dry pine grass."
+
+Tessa sniffed the crushed bundle of wild creek-mint, sweet pine resin, and rendered trout-belly oil warming gently in our shallow stone-heated pan three paces away, her gray-hazel eyes sparkling. "Do you have any idea how amazing actual suds are going to feel on our hair and jeans this afternoon?"
+
+Keeping three people clean, healthy, and warm indefinitely in deep timber came down to two quiet luxuries city people never thought twice about: real soap and bone-dry fuel. All through the first two weeks of August, while Sadie carefully saved every cup of snow-white hardwood alder ash from our evening cooking fires and rigged a V-shaped split-cedar leaching trough lined with clean river gravel and dry bunchgrass filter straw, Tessa and I had poured our backs into framing a dedicated four-cord woodshed ten yards downwind of our sleeping quarters.
+
+Using exclusively seasoned dead-standing western larch and wind-snapped Douglas fir—leaving zero fresh green stumps anywhere in the drainage—we had bucked twenty-inch rounds with the bow saw, split them clean down the heartwood with Grandpa Owen's froe and hatchet, and stacked four dense, shoulder-high rows cross-cribbed at the ends beneath a steep shed roof of overlapping cedar bark where air blew freely through every tier while rain couldn't touch a single stick.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Built right along the dry granite back-shelf behind our thirty-five-foot terrace cabin, that four-cord woodshed stood twenty steps from our U-shaped river-stone hearth while fragrant bundles of wild peppermint, white yarrow blossoms, crimson rosehips, and willow bark cured dry under our four-foot split-cedar porch eaves.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Tucked snug against the dry eastern cliff shoulder twenty paces past our clay-chinked granite wall, that four-cord woodshed caught full southern sun all afternoon while fragrant bundles of wild peppermint, white yarrow blossoms, crimson rosehips, and willow bark cured dry along the sheltered back rock ceiling.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Set squarely along the breezy south terrace outside our restored nineteen-thirties fieldstone doorway, that four-cord woodshed broke the ridge wind cleanly while fragrant bundles of wild peppermint, white yarrow blossoms, crimson rosehips, and willow bark hung curing in neat rows from our interior tamarack rafters.
+
+
+Slowly stirring the mild amber lye water into warmed oil steeped thick with crushed wild mint and golden pine pitch over low coals for three patient hours, Sadie watched the mixture thicken to the texture of warm honey before pouring it into shallow bark-lined wooden molds dusted with dry mint leaf. By early afternoon, the first cooled sample bar sliced firm and smooth under her pocketknife blade.
+
+***
+
+#### 3:00 PM — Wild-Mint Suds at the Granite Bowl
+
+We carried that very first creamy-tan bar of wild-mint camp soap—along with our enamel wash kettle so not one drop of soapy rinse water ever entered the live trout creek—down the rock steps to the sunny upper terrace above the scoured granite amphitheater pool.
+
+Under blazing late-August sunshine, we unlaced our boots on the wide hot granite shelf, peeled out of every stitch of our dusty shirts, vests, cardigans, and jeans, and scrubbed our clothes first in two kettles of sun-warmed water lathered rich with Sadie's new mint-and-pine soap—pouring the gray wash water thirty yards back into deep dry soil well away from the stream—before rinsing every garment crystal clean and spreading our whole wardrobe flat across hot boulders where dry mountain air turned wet cotton crisp in half an hour.
+
+Then came our turn.
+
+Standing bare together on the warm mossy gravel apron thirty paces back from the creek rim with a third kettle of warm water, Tessa rubbed the smooth new bar between her wet palms until real, creamy white wild-mint lather foamed up over her wrists—and let out a sound of pure, unadulterated bliss.
+
+"Sadie Bridger, you are an actual wizard!" Tessa laughed, working thick mint-scented foam straight through her long chestnut hair before turning immediately to scrub a giant crown of white suds into my sun-bleached hair and down across my shoulders.
+
+I laughed, scooping warm lather off my collarbones to wash Sadie's back while Sadie tilted her head back with eyes shut, grinning ear to ear as Tessa lathered her twin's hair to the tips. After eight weeks of scrubbing pitch and woodsmoke off with plain cold water and river sand, real mild soap smelling of crushed wild peppermint and warm pine forest felt outrageous. Once we rinsed every last trace of suds clean over the dry fern bank with fresh kettlefuls of water, all three of us ran bare down the clean granite lip and dove straight into the six-foot emerald plunge pool together for one long, cold, exhilarating swim.
+
+Climbing back out onto the wide sun-baked white granite ledge, we stretched out bare side by side on the hot stone—skin tingling clean and cool with wild mint in the eighty-five-degree sunshine, Tessa resting her damp head against my right shoulder while Sadie combed both sisters' gleaming chestnut hair smooth with a carved wooden four-tooth comb I had whittled out of hard serviceberry wood.
+
+"Feel how soft my shirt is!" Tessa marveled twenty minutes later when we pulled our sun-dried cotton shirts and jeans back on, burying her nose once in her clean cream henley sleeve. "It smells like an entire mountain meadow."
+
+***
+
+#### 8:30 PM — Four Cords and Three Voices
+
+When blue dusk settled gently down the Kettle River ridges, I walked once down the front of our four-cord woodshed and ran my palm along the tight, geometric wall of split tamarack ends—hundreds and hundreds of dry, resin-rich billets cured silver-gold and stacked solid under overlapping bark eaves.
+
+Back on the porch, Sadie brewed three steaming mugs from our overhead apothecary rafters—dried crimson rosehips steeped with wild peppermint and a curl of sweet inner birch bark—while Tessa pulled her pegged cedar rhythm box up beside Sadie's knee.
+
+Clean to the skin, wrapped in fresh mint-washed cotton, with four full cords of dry fuel banked safe behind us and not a debt or shouting voice anywhere in our world, we sang three-part harmonies into the warm August twilight until the first bats dipped silently over the dark trees and the stars came out one by one.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e001-c008-p001) • [← Return to the Story Crossroads](#crossroads-august-larder-and-craft-2000)*
+
+***
+
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e001-c008-p001}
+
+***
+
+# Episode 1: Past the Back Fence
+
+## Chapter 8: First Gold on the High Larches
+
+### Seventy-Five Days Past the Wire
+
+**Date:** 2000-09-03 at 07:10 America/Los_Angeles
+
+![On a crisp early-September morning in Colville National Forest with the very first faint gold tinting distant high-ridge western larches miles up the Kettle Crest while their sheltered lower valley stays lush green, Luke, Tessa, and Sadie Bridger sit together in flannels by their morning hearth with Grandpa Owen's 1974 acoustic guitar and Sadie's lyric notebook.]({{CDN}}/raggiesoft-books/images/scenes/cedar-run/e001/sep_2000_cedar_run_end_of_summer_golden_crest_harmony.jpg)
+
+#### 7:10 AM — Breath Visible at Sunrise
+
+When I ducked outside at ten past seven to strike the ferrocerium rod over our morning cedar-bark tinder nest, my first long exhale hung visible in the air for two full seconds—a thin, clean plume of white mist drifting into golden September sunbeams.
+
+Thirty-nine degrees. Not frost yet down here in our sheltered nineteen-hundred-foot valley bench, where lush green ferns and late purple asters still bordered the clear water, yet noticeably crisper than July's warm dawns.
+
+Tessa and Sadie stepped out a moment later wrapped together inside one wool camp blanket over their shirts and jeans, hair tousled from nine hours of deep sleep, crowding right up beside me as clean orange pine flame licked up around our scarred enamel kettle.
+
+"Seventy-five days," Sadie said quietly, warming both palms toward the rising flame before pointing three miles north and three thousand vertical feet higher up the distant granite spine of the Kettle Crest. "Look way up along the five-thousand-foot timberline."
+
+Tessa and I squinted upward into the crystal morning light. Down here around Cedar Run, every western larch—what Grandpa Owen and every Northeast Washington logger always called tamarack, the one mountain conifer that turns color and drops its soft needles every autumn—was still bright, feathery summer green. Yet way up on that distant wind-scoured granite divide five thousand feet above sea level, the faintest brushstroke of pale lemon-gold had touched the highest larch crowns overnight.
+
+"Summer's turning the corner up on the pass," Tessa said—not anxious, just observant and steady, leaning her temple comfortably against my right arm.
+
+Looking around our camp in the slanting early-September light, it struck me how completely the three kids who had scrambled over a barbed-wire fence with four days of pantry oats on June twentieth had grown into this valley.
+
+*[If continuing from Story Path: Creek Bend Cedar Frame:]*
+
+Behind us on our high thirty-five-foot bedrock shelf above the emerald pools, our split-cedar cabin sat weathered to a warm cinnamon-gold against the massive windfall giant, its double-overlapped roof shakes and clay-chinked walls battle-tested by forty hours of July deluge and seventy-five quiet nights.
+
+*[If continuing from Story Path: Granite Overhang Hearth:]*
+
+Behind us overlooking our five-acre south-facing meadow, our clay-chinked granite overhang stronghold drank in the low, slanting September morning sun even deeper under its rock lip than it had at the June solstice—warming the solid bedrock back wall like a natural solar hearth.
+
+*[If continuing from Story Path: Old Lookout Ridge:]*
+
+Behind us on our wind-sheltered saddle, our nineteen-thirties stone springhouse stood solid and timeless beneath its thick cedar-bark roof and four-foot south porch, while the forty-two-degree indoor spring bubbled just as clear and constant through its stone trough as the morning we found it.
+
+
+*[If continuing from Story Path: Alder Smokehouse And Weir:]*
+
+Better still, August's long curing days beside our smokehouse teepee had stocked our dry upper storage shelf with over five dozen mahogany-gold smoked trout strips and eighteen tight bark-wrapped cylinders of sweet huckleberry, raspberry, and serviceberry leather.
+
+*[If continuing from Story Path: Creek Clay Kiln And Root Cellar:]*
+
+Better still, two full August firings in our pottery kiln had lined our cool stone-and-moss pantry cache with twelve pitch-sealed earthenware crocks packed full of roasted camas slices, dried wild onion rings, dried berries, and nutty biscuitroot meal.
+
+*[If continuing from Story Path: Ash Lye Soap And Cordwood Shed:]*
+
+Better still, August's steady labor at our lye hopper and chopping block had filled our rafters with cured bars of wild-mint camp soap and bundles of rosehip and peppermint tea, backed by a massive four-cord woodshed stacked to the bark eaves with bone-dry split tamarack.
+
+
+And zipped untouched inside Sadie's waterproof map pouch still sat our birth certificates, our Social Security cards, and all four hundred and twelve dollars of our birthday cash.
+
+***
+
+#### 6:45 PM — Gold on the Tamarack
+
+Afternoon still climbed to a gorgeous, dry seventy-four degrees—warm enough for one crisp, exhilarating midday plunge together in the deep granite amphitheater pool and half an hour stretched out bare in the bright two-o'clock sun on the sheltered hot rock slab before the canyon shadows lengthened earlier than they had in July.
+
+At quarter to seven, as rich amber September light turned the ponderosa trunks the color of burnished copper, we ate hot roasted roots, late-summer trout, and sweet dried berries around the hearth while Sadie opened her pocket notebook to a fresh blank page and lifted Grandpa Owen's 1974 Clearwater guitar onto her knee.
+
+Tessa straddled her pegged cedar rhythm box beside me, tapping a slow, warm heartbeat with her fingertips while Sadie fingerpicked a wistful, glowing nineteen-seventy-five progression in C major—high strings ringing clear as cold creek water over a warm, walking bass thumb-line.
+
+*High up on the Kettle Crest the green begins to turn,* Sadie sang softly, trying the opening verse out into the quiet evening pines. *Seventy-five mornings past the place we let bridges burn.*
+
+Tessa smiled, leaning her shoulder against mine as her earthy alto harmony slipped seamlessly underneath Sadie's melody, and my chest resonated low on the third line—three voices woven so tight after a whole summer without a single raised voice around us that you couldn't tell where one breath ended and the next began.
+
+When the final chord rang out into the cooling dusk and faded into the steady murmur of Cedar Run over clean granite, Sadie rested both forearms across the upper bout of Grandpa Owen's guitar and looked thoughtfully up toward those distant lemon-tinted larches miles north on the high divide.
+
+"Okay, builders," Sadie said quietly, her strategist's eyes warm and clear in the firelight. "We proved we could feed ourselves all summer without a town, and we proved our roof could laugh off the biggest rainstorm any of us has ever seen. Inside six or eight weeks, the real frosts are going to walk down off that pass—and right behind the frost comes first snow."
+
+Tessa didn't flinch for half a second. She tossed two dry tamarack sticks onto the coals, sending a swirl of bright orange sparks dancing upward toward the first evening stars, and wrapped one arm around my waist while reaching across to catch Sadie's knee.
+
+"Nobody here is walking back down that hill to split into three zip codes just because the thermometer drops," Tessa said plainly. "Down here in a sheltered nineteen-hundred-foot valley, Northeast Washington snow doesn't hit like the high pass anyway—so long as we understand how this valley freezes and get ready ahead of the first white morning."
+
+I looked at both of my sisters in the warm hearth glow—healthy, strong, fearless, and completely whole together—and nodded once.
+
+"Tomorrow morning we walk the valley with autumn eyes," I said. "Summer belonged to us. Let's make sure first snow belongs to us too."
+
+***
+
+*[← Return to the Story Crossroads](#crossroads-august-larder-and-craft-2000)*
 
