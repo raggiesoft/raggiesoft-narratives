@@ -10,7 +10,7 @@ title: "Escape Velocity: Ad Astra"
 
 **Date:** 1996-07-16 at 21:30 America/New_York
 
-![Photorealistic widescreen view inside Subterranean Launch Silo Alpha 200 feet beneath Industrial Park Road in Blacksburg. The star-cruiser U.S.S. Aethelgard rests on hydraulic launch cradles over a misting flame trench as camouflaged quarry blast doors part overhead toward the starry Virginia night sky. In the foreground, mid-20s Ryan O'Connell propels his manual wheelchair toward the open aft boarding ramp with his hands on the wheel push-rims while his sister Cassidy O'Connell—who has cerebral palsy—holds onto the ergonomic rear push-handles of Ryan's wheelchair like a walker to steady her gait, followed by Holly O'Connell with her MagnaPad and twin cousins Tyler and Evan Wright in maroon CPI shirts.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c001-p001-subterranean-silo-alpha.jpg)
+![Photorealistic widescreen view inside Subterranean Launch Silo Alpha 200 feet beneath Industrial Park Road in Blacksburg. The star-cruiser U.S.S. Ad Astra rests on hydraulic launch cradles over a misting flame trench as camouflaged quarry blast doors part overhead toward the starry Virginia night sky. In the foreground, mid-20s Ryan O'Connell propels his manual wheelchair toward the open aft boarding ramp with his hands on the wheel push-rims while his sister Cassidy O'Connell—who has cerebral palsy—holds onto the ergonomic rear push-handles of Ryan's wheelchair like a walker to steady her gait, followed by Holly O'Connell with her MagnaPad and twin cousins Tyler and Evan Wright in maroon CPI shirts.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c001-p001-subterranean-silo-alpha.jpg)
 
 The fluorescent ballast above the mixing desk in Studio A hummed at sixty cycles per second—a cold, relentless B-natural flat that had been drilling into the back of Cassidy O'Connell's skull for four years.
 
@@ -61,21 +61,21 @@ For thirty seconds, rough-hewn walls of gray Ironstone and dolomite slipped past
 > **FACILITY TELEMETRY // SUBTERRANEAN LAUNCH SILO ALPHA**<br>
 > **Surface Coordinates:** Industrial Park Road, Blacksburg, VA (Depth: -62.0 Meters MSL Buffer)<br>
 > **Geological Structure:** Reinforced Appalachian Karst Dolomite Cavern & Quarry-Bluff Exhaust Shaft<br>
-> **Berthed Vessel:** Deep-Space Acoustic Cruiser *U.S.S. Aethelgard* (Registry: ERR-NCC-1996)<br>
+> **Berthed Vessel:** Deep-Space Acoustic Cruiser *U.S.S. Ad Astra* (Registry: ERR-1996)<br>
 > **Propulsion Architecture:** Dual Sub-Light Acoustic-Fusion Thrusters + Harmonic Continuum FTL Drive<br>
 > **Internal Deck Gravity:** 1.00G (9.81 m/s² Artificial Gravity Deck Plates — Active)
 
 The cavern was enormous—easily the size of The Crucible stadium bowl on campus, carved out of living mountain stone beneath a vaulted ceiling where camouflaged hydraulic blast doors blended seamlessly into the abandoned limestone quarry bluff above. Arcs of warm amber work-lights illuminated suspended catwalks, liquid-deuterium fuel lines, and acoustic baffling towers that lined the subterranean walls.
 
-And resting in the center of the cavern floor on four massive hydraulic launch cradles was the *U.S.S. Aethelgard*.
+And resting in the center of the cavern floor on four massive hydraulic launch cradles was the *U.S.S. Ad Astra*.
 
-She was a sleek, swept-wing deep-space survey cruiser forged in matte charcoal titanium and brushed silver alloy, with twin acoustic-fusion nacelles faired smoothly into her rear hull and a glowing cyan Continuum collector ring nested beneath her forward nosecone. Along her dorsal spine, painted in crisp, unpretentious lettering beside the Engine Room Records gear emblem, was her registry: *U.S.S. AETHELGARD • ERR-NCC-1996*.
+She was a sleek, swept-wing deep-space survey cruiser forged in matte charcoal titanium and brushed silver alloy, with twin acoustic-fusion nacelles faired smoothly into her rear hull and a glowing cyan Continuum collector ring nested beneath her forward nosecone. Along her dorsal spine, painted in crisp, unpretentious lettering beside the Engine Room Records gear emblem, was her registry: *U.S.S. AD ASTRA • ERR-1996*.
 
 "Every single time the elevator clears the rock shelf," Tyler whistled softly, setting his end of the road case down as the lift locked flush with the polished ferro-concrete hangar deck, "I still half-expect to wake up in the basement at Aunt Martha's house on Progress Street, with the dehumidifier humming and a pot of chicken noodle soup on the stove upstairs."
 
 "Don't wake up now, Ty," Evan grinned, slapping his twin brother on the shoulder as the elevator gate slid open. "You're flying port helm in twenty minutes."
 
-At the stern of the *Aethelgard*, the wide aft cargo hatch stood open, its zero-lip titanium ramp resting flat against the hangar floor—the exact same threshold that would, seventy-two hours from tonight, open onto the purple shoreline of another star system.
+At the stern of the *Ad Astra*, the wide aft cargo hatch stood open, its zero-lip titanium ramp resting flat against the hangar floor—the exact same threshold that would, seventy-two hours from tonight, open onto the purple shoreline of another star system.
 
 ***
 
@@ -89,7 +89,7 @@ Ryan's upper body was a powerhouse—six years of propelling a manual wheelchair
 
 He was the Engine; she was the Anchor. Even crossing a hangar floor, they moved as a single unit.
 
-Together, the five of them crossed the subterranean launch bay—Ryan's hands driving the push-rims at a comfortable, unhurried pace matched to Cassidy's stride as she steadied her limp on his push-handles, Holly walking a half-step to their right checking pre-flight pressure curves on her MagnaPad, and Tyler and Evan following right behind with their flight bags and aluminum road cases. Up the wide, zero-lip aft cargo ramp of the *U.S.S. Aethelgard* they went, the gentle incline grooved with high-traction non-slip ribs so Cassidy's red canvas sneakers never slipped a millimeter while Ryan rolled them both smoothly inside.
+Together, the five of them crossed the subterranean launch bay—Ryan's hands driving the push-rims at a comfortable, unhurried pace matched to Cassidy's stride as she steadied her limp on his push-handles, Holly walking a half-step to their right checking pre-flight pressure curves on her MagnaPad, and Tyler and Evan following right behind with their flight bags and aluminum road cases. Up the wide, zero-lip aft cargo ramp of the *U.S.S. Ad Astra* they went, the gentle incline grooved with high-traction non-slip ribs so Cassidy's red canvas sneakers never slipped a millimeter while Ryan rolled them both smoothly inside.
 
 From the aft cargo bay, a wide, obstacle-free companionway with flush diamond-plate titanium decking led straight forward to the main bridge and cockpit—designed from the very first blueprint with zero stairs, zero raised bulkhead coamings, and thirty-eight-inch clear pocket doors that parted automatically as Ryan's front casters approached.
 
@@ -127,11 +127,11 @@ For the first time since 1992, the air inside the cabin didn't smell like courth
 
 **Date:** 1996-07-16 at 23:45 America/New_York
 
-![Photorealistic widescreen view inside the forward cockpit of the U.S.S. Aethelgard during orbital ascent. Identical twin cousins Tyler and Evan Wright sit in the Port (Pilot) and Starboard (Copilot) leather flight seats wearing 5-point harnesses with their hands on dual flight sticks. Centered between them on the diamond-plate deck, mid-20s Ryan O'Connell sits in his manual wheelchair anchored by four heavy-duty floor ratchet tie-down straps and a 6-point aerospace chest harness over his maroon CPI shirt. Beside him, Cassidy O'Connell holds the overhead grab rail while steadying her left hand on Ryan's wheelchair push-handle, and Holly O'Connell monitors telemetry on her MagnaPad as Earth's blue horizon curves below the crimson-and-violet starfield.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c002-p001-aethelgard-cockpit.jpg)
+![Photorealistic widescreen view inside the forward cockpit of the U.S.S. Ad Astra during orbital ascent. Identical twin cousins Tyler and Evan Wright sit in the Port (Pilot) and Starboard (Copilot) leather flight seats wearing 5-point harnesses with their hands on dual flight sticks. Centered between them on the diamond-plate deck, mid-20s Ryan O'Connell sits in his manual wheelchair anchored by four heavy-duty floor ratchet tie-down straps and a 6-point aerospace chest harness over his maroon CPI shirt. Beside him, Cassidy O'Connell holds the overhead grab rail while steadying her left hand on Ryan's wheelchair push-handle, and Holly O'Connell monitors telemetry on her MagnaPad as Earth's blue horizon curves below the crimson-and-violet starfield.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c002-p001-aethelgard-cockpit.jpg)
 
-On the center pedestal of the *U.S.S. Aethelgard*'s cockpit, the dark ambient idle of the pre-flight board was suddenly cut by a rapid, sixteenth-note pulse—a driving, crystal-locked 120.0 BPM sequencer clock that lit the cyan and amber telemetry rings from port to starboard.
+On the center pedestal of the *U.S.S. Ad Astra*'s cockpit, the dark ambient idle of the pre-flight board was suddenly cut by a rapid, sixteenth-note pulse—a driving, crystal-locked 120.0 BPM sequencer clock that lit the cyan and amber telemetry rings from port to starboard.
 
-> **LAUNCH TELEMETRY // U.S.S. AETHELGARD (REGISTRY: ERR-NCC-1996)**<br>
+> **LAUNCH TELEMETRY // U.S.S. AD ASTRA (REGISTRY: ERR-1996)**<br>
 > **Departure Vector:** Subterranean Launch Silo Alpha (Industrial Park Road, Blacksburg, VA)<br>
 > **Flight Deck Crew:** Tyler Wright (Port Seat — Pilot, Watch 1) • Evan Wright (Starboard Seat — Copilot, Watch 1) • Ryan O'Connell (Center Command Lock — 4-Point Deck Tie-Downs & 6-Point Harness) • Cassidy O'Connell (Acoustic Comms) • Holly O'Connell (Flight Systems & Telemetry)<br>
 > **Primary Propulsion:** Twin Acoustic-Fusion Boosters (Crimson-Phase Plasma Injection)<br>
@@ -139,7 +139,7 @@ On the center pedestal of the *U.S.S. Aethelgard*'s cockpit, the dark ambient id
 
 From the center command lock between the twin high-back leather pilot seats, Ryan O'Connell felt the vibration before it ever reached the speakers.
 
-Through the four heavy-duty ratchet tie-down straps anchoring the front and rear frame of his manual wheelchair to the diamond-plate titanium deck, and through the snug Kevlar weave of his six-point aerospace flight harness buckled at the center of his chest over his maroon CPI ringer tee, the ship felt like an extension of his own spine. For nearly six years since the black ice of Interstate 81 at Mile Marker 98 near Newbern, the world had tried to tell him that mobility was something measured by what his legs couldn't do. Sitting here at the heart of the *Aethelgard*'s bridge—his hands resting securely on his push-rims and auxiliary armrest toggles while Cassidy stood to his left with her right hand gripping the overhead steel grab rail and her left hand resting firmly on his wheelchair's rubberized rear push-handle to brace her cerebral palsy stance—Ryan wasn't a passenger being carried anywhere. He and his sister were wired directly into forty thousand pounds of thrust.
+Through the four heavy-duty ratchet tie-down straps anchoring the front and rear frame of his manual wheelchair to the diamond-plate titanium deck, and through the snug Kevlar weave of his six-point aerospace flight harness buckled at the center of his chest over his maroon CPI ringer tee, the ship felt like an extension of his own spine. For nearly six years since the black ice of Interstate 81 at Mile Marker 98 near Newbern, the world had tried to tell him that mobility was something measured by what his legs couldn't do. Sitting here at the heart of the *Ad Astra*'s bridge—his hands resting securely on his push-rims and auxiliary armrest toggles while Cassidy stood to his left with her right hand gripping the overhead steel grab rail and her left hand resting firmly on his wheelchair's rubberized rear push-handle to brace her cerebral palsy stance—Ryan wasn't a passenger being carried anywhere. He and his sister were wired directly into forty thousand pounds of thrust.
 
 "Silo acoustic dampeners flooding now," Holly called from the starboard systems console, her fingers flying across the glowing cyan touch-matrix as cooling water and nitrogen foam cascaded into the subterranean flame trench beneath the ship's tail. "Blue Ridge Transit just logged their final midnight route check across the street. Industrial Park Road is completely clear of surface traffic."
 
@@ -149,7 +149,7 @@ In the port helm seat to Ryan's left, Tyler Wright flipped the twin brass safety
 
 "Upper silo blast doors unlatching," Evan confirmed, pointing up through the octagonal forward viewport.
 
-Two hundred feet above the *Aethelgard*'s nosecone, the vaulted ceiling of the limestone cavern split down the center. Massive, counterweighted steel quarry doors—camouflaged on the surface with three feet of native Appalachian shale, moss, and scrub pine—parted silently on greased hydraulic tracks.
+Two hundred feet above the *Ad Astra*'s nosecone, the vaulted ceiling of the limestone cavern split down the center. Massive, counterweighted steel quarry doors—camouflaged on the surface with three feet of native Appalachian shale, moss, and scrub pine—parted silently on greased hydraulic tracks.
 
 Through the widening rectangle of the shaft, the humid July night sky of Virginia appeared: a wash of high mountain stars glimmering above the dark silhouette of Price Mountain and the distant amber glow of the Commonwealth Polytechnic Institute campus.
 
@@ -157,7 +157,7 @@ Cassidy leaned forward against her five-point shoulder straps in the port-center
 
 *"I see a signal in the endless black. A single light, no turning back."*
 
-"T-minus ten," Holly read off the master chronometer as the four hydraulic launch cradles retracted into the cavern walls and the *Aethelgard* hovered on her vertical lift thrusters. "Nine. Eight. Internal pressure locked. Six. Five. Acoustic-fusion chambers at full resonance. Three. Two. One. *Ignition.*"
+"T-minus ten," Holly read off the master chronometer as the four hydraulic launch cradles retracted into the cavern walls and the *Ad Astra* hovered on her vertical lift thrusters. "Nine. Eight. Internal pressure locked. Six. Five. Acoustic-fusion chambers at full resonance. Three. Two. One. *Ignition.*"
 
 ***
 
@@ -169,7 +169,7 @@ Deep within the rear nacelles, the acoustic-fusion injectors ignited in a blindi
 
 *The "Engine" roars, a crimson light—a pillar of fire in the night!*
 
-The *U.S.S. Aethelgard* leaped upward through the vertical shaft like an arrow released from a bowstring.
+The *U.S.S. Ad Astra* leaped upward through the vertical shaft like an arrow released from a bowstring.
 
 Instantly, the axial G-load surged against the cabin. Even with the artificial gravity deck plates and inertial dampers absorbing eighty percent of the sheer crushing force, a heavy, exhilarating 2.4-G pressure pressed Ryan squarely back into the contoured lumbar cushion of his wheelchair. His six-point harness held his shoulders and pelvis rock-steady against the backrest, zero lateral slip, zero strain on his core, leaving his hands completely free on the center armrest controls as the limestone walls of the shaft blurred into vertical ribbons of silver and shadow.
 
@@ -229,13 +229,13 @@ Ryan looked out through the forward viewport at the tiny blue marble receding be
 
 **Date:** 1996-07-17 at 00:15 America/New_York
 
-![Photorealistic widescreen view inside the panoramic observation lounge of the U.S.S. Aethelgard during faster-than-light transit with artificial gravity set to 0.00G. On the diamond-plate deck in the lower foreground, Ryan's empty manual wheelchair (with its rear push-handles) remains anchored to the floor by four heavy-duty ratchet tie-down straps while its unbuckled 6-point harness straps float upward. Floating weightlessly in mid-air above the empty wheelchair in front of three panoramic nebula windows, mid-20s Ryan O'Connell shares a joyful zero-gravity group hug with his sisters Cassidy and Holly and his twin cousins Tyler and Evan in their maroon CPI shirts as guitar picks and sheet music drift around them.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c003-p001-zero-g-family-hug.jpg)
+![Photorealistic widescreen view inside the panoramic observation lounge of the U.S.S. Ad Astra during faster-than-light transit with artificial gravity set to 0.00G. On the diamond-plate deck in the lower foreground, Ryan's empty manual wheelchair (with its rear push-handles) remains anchored to the floor by four heavy-duty ratchet tie-down straps while its unbuckled 6-point harness straps float upward. Floating weightlessly in mid-air above the empty wheelchair in front of three panoramic nebula windows, mid-20s Ryan O'Connell shares a joyful zero-gravity group hug with his sisters Cassidy and Holly and his twin cousins Tyler and Evan in their maroon CPI shirts as guitar picks and sheet music drift around them.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c003-p001-zero-g-family-hug.jpg)
 
-Twelve thousand kilometers above the night side of Earth, the forward collector ring of the *U.S.S. Aethelgard* began to glow with a soft, crystalline cyan light.
+Twelve thousand kilometers above the night side of Earth, the forward collector ring of the *U.S.S. Ad Astra* began to glow with a soft, crystalline cyan light.
 
 Inside the cockpit, the sharp, driving telemetry of the launch sequence had given way to the vast, sweeping harmonic pads of Movement III. On the center console between Tyler's Port Pilot seat and Evan's Starboard Copilot seat, the Harmonic Continuum Drive displayed a rising lattice of overtone ratios—locking the ship's field coils onto the twelve-hundred-light-year navigational corridor toward Kepler-442c.
 
-> **FTL PROPULSION LOG // U.S.S. AETHELGARD (REGISTRY: ERR-NCC-1996)**<br>
+> **FTL PROPULSION LOG // U.S.S. AD ASTRA (REGISTRY: ERR-1996)**<br>
 > **Drive Architecture:** Harmonic Continuum Field Coils (Non-Relativistic Spatial Metric Folding)<br>
 > **Cruising Velocity:** Continuum Factor 8.4 (1,200 Light-Years / 72.0 Hours Shipboard Proper Time)<br>
 > **Helm Watch Rotation:** Watch 1 (Hours 00–08): Tyler Wright (Pilot) / Evan Wright (Copilot)<br>
@@ -253,7 +253,7 @@ Ryan looked out through the octagonal forward viewport. He thought of all the we
 
 Tyler slid the Continuum throttles forward.
 
-There was no violent jerk, no ear-splitting roar, and no crushing acceleration. Instead, a deep, resonant chord—tuned to a warm, enveloping F-sharp major ninth—hummed softly through the titanium hull ribs. Outside the octagonal viewport, the pinpoint stars of the Milky Way elongated into luminous needles of gold, sapphire, and violet, and then the *U.S.S. Aethelgard* slipped smoothly through the threshold of the Continuum at Factor 8.4.
+There was no violent jerk, no ear-splitting roar, and no crushing acceleration. Instead, a deep, resonant chord—tuned to a warm, enveloping F-sharp major ninth—hummed softly through the titanium hull ribs. Outside the octagonal viewport, the pinpoint stars of the Milky Way elongated into luminous needles of gold, sapphire, and violet, and then the *U.S.S. Ad Astra* slipped smoothly through the threshold of the Continuum at Factor 8.4.
 
 Rather than slamming through normal space like a battering ram, the Continuum coils wrapped the cruiser inside a stationary bubble of serene, uncurved space while folding the interstellar medium ahead and behind them in rhythmic harmonic intervals. Outside the reinforced quartz glass, great river-like currents of interstellar gas and ionized starlight flowed past the hull—majestic streams of deep crimson, electric blue, and royal amethyst drifting by like a cathedral of living stained glass while the ship glided forward in absolute peace.
 
@@ -261,7 +261,7 @@ Rather than slamming through normal space like a battering ram, the Continuum co
 
 "Cruising velocity stable at Continuum Factor eight-point-four," Holly reported from the starboard console, clipping her MagnaPad into its flush bulkhead cradle. "Estimated transit to the Vespera system is seventy-two hours shipboard time. Autonavigation is locked in for the next eight hours, and the inertial envelope is smooth as glass."
 
-Letting out a long breath, the five of them moved aft into the *Aethelgard*'s wide Panoramic Observation & Studio Lounge—Ryan propelling his manual wheelchair along the diamond-plate corridor while Cassidy walked right behind his left shoulder, resting both hands lightly on Ryan's rubberized rear push-handles like a walker to steady her cerebral palsy limp after the high-G climb out of Earth's gravity well.
+Letting out a long breath, the five of them moved aft into the *Ad Astra*'s wide Panoramic Observation & Studio Lounge—Ryan propelling his manual wheelchair along the diamond-plate corridor while Cassidy walked right behind his left shoulder, resting both hands lightly on Ryan's rubberized rear push-handles like a walker to steady her cerebral palsy limp after the high-G climb out of Earth's gravity well.
 
 Inside the observation lounge, where three floor-to-ceiling silica-quartz viewports looked out directly into the swirling pink, gold, and cyan ribbons of the Continuum stream, Evan and Tyler knelt beside Ryan's wheels and hooked the lounge's four-point floor ratchet tie-down straps onto his front and rear frame anchors so the chair itself wouldn't drift when they cut the deck plates.
 
@@ -309,13 +309,13 @@ Laughing through happy tears, Cassidy pushed off gently with the toe of her snea
 
 **Date:** 1996-07-18 at 14:00 America/New_York
 
-![Photorealistic widescreen view inside the onboard recording studio lounge of the U.S.S. Aethelgard during faster-than-light transit. Through the large panoramic windows on the left, a glowing crimson, gold, and violet nebula streams past in deep space. On the diamond-plate studio deck, mid-20s Ryan O'Connell sits in his manual wheelchair (secured by four floor ratchet tie-down straps and a 6-point harness, with rear push-handles) playing his cherry-sunburst solid-body electric guitar. Beside his wheelchair stands Cassidy O'Connell in her maroon CPI shirt and jeans, singing into a vintage condenser microphone while resting one hand lightly on Ryan's wheelchair push-handle for balance, as twins Evan and Tyler Wright play electric bass and drums and Holly O'Connell watches by the console.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c003-p002-onboard-studio-jam.jpg)
+![Photorealistic widescreen view inside the onboard recording studio lounge of the U.S.S. Ad Astra during faster-than-light transit. Through the large panoramic windows on the left, a glowing crimson, gold, and violet nebula streams past in deep space. On the diamond-plate studio deck, mid-20s Ryan O'Connell sits in his manual wheelchair (secured by four floor ratchet tie-down straps and a 6-point harness, with rear push-handles) playing his cherry-sunburst solid-body electric guitar. Beside his wheelchair stands Cassidy O'Connell in her maroon CPI shirt and jeans, singing into a vintage condenser microphone while resting one hand lightly on Ryan's wheelchair push-handle for balance, as twins Evan and Tyler Wright play electric bass and drums and Holly O'Connell watches by the console.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c003-p002-onboard-studio-jam.jpg)
 
-By the afternoon of their second shipboard day inside the Harmonic Continuum, life aboard the *U.S.S. Aethelgard* had settled into the warm, effortless rhythm of a Progress Street house party moving at a hundred and forty thousand times the speed of light.
+By the afternoon of their second shipboard day inside the Harmonic Continuum, life aboard the *U.S.S. Ad Astra* had settled into the warm, effortless rhythm of a Progress Street house party moving at a hundred and forty thousand times the speed of light.
 
 Up in the forward cockpit, Tyler and Evan Wright had established a strict, eight-hour watch rotation at the helm—not only so one twin was always fresh at the controls while the other slept or played music aft, but because neither brother was ever willing to let the other claim permanent seniority as Pilot-in-Command.
 
-> **HELM WATCH LOG // U.S.S. AETHELGARD — 72-HOUR CONTINUUM TRANSIT**<br>
+> **HELM WATCH LOG // U.S.S. AD ASTRA — 72-HOUR CONTINUUM TRANSIT**<br>
 > **Watch 1 (`Day 1 • 00:00–08:00`):** Pilot (Port Seat): Tyler Wright • Copilot (Starboard Seat): Evan Wright<br>
 > **Watch 2 (`Day 1 • 08:00–16:00`):** Pilot (Port Seat): Evan Wright • Copilot (Starboard Seat): Holly O'Connell<br>
 > **Watch 3 (`Day 2 • 08:00–16:00`):** Pilot (Port Seat): Evan Wright • Copilot (Starboard Seat): Tyler Wright<br>
@@ -377,7 +377,7 @@ Up at the port helm, Tyler gripped the deceleration throttles alongside Evan as 
 
 "Dropping out of the Continuum in three... two... one... *Mark.*"
 
-With a resonant, fading shimmer of cyan light, the *U.S.S. Aethelgard* dropped out of faster-than-light travel—and right in front of the octagonal viewport, filling half the heavens in a breathtaking cathedral of golden silicate clouds, icy rings, and twin silver shepherd moons, hung Vespera and the purple-ocean shore of Caelum-IV.
+With a resonant, fading shimmer of cyan light, the *U.S.S. Ad Astra* dropped out of faster-than-light travel—and right in front of the octagonal viewport, filling half the heavens in a breathtaking cathedral of golden silicate clouds, icy rings, and twin silver shepherd moons, hung Vespera and the purple-ocean shore of Caelum-IV.
 
 On the master bulkhead chronometer, Earth's calendar of July 1996 winked out for the last time, replaced by glowing cyan digits:
 
@@ -391,13 +391,13 @@ On the master bulkhead chronometer, Earth's calendar of July 1996 winked out for
 
 **Stardate:** 49601.0 • **Harmonic Cycle:** Vespera Zenith • Lumen–Umbra First Conjunction (120.0 BPM Lock) • **Chronometer:** HC 00:00 (Touchdown, Hailing Silence & Breathability Scan)
 
-![Widescreen view from inside the open cargo hatch of the star-cruiser U.S.S. Aethelgard looking out onto the purple-sand beach and violet ocean of Caelum-IV. On the left, pilot twin Tyler/Evan Wright stands beside lead guitarist Ryan O'Connell in his custom manual wheelchair at the top of the landing ramp. Beside Ryan, lead vocalist Cassidy O'Connell holds a handheld frequency scanner and points out toward the bay in curiosity. On the right, manager Holly O'Connell stands by the starboard telemetry console with a datapad, keeping clear line-of-sight with her siblings. Outside, lavender bio-silica fronds and giant bioluminescent mushroom canopies frame a sky dominated by the ringed gas giant Vespera, its shepherd moons Lumen and Umbra, and the golden twilight of the orange dwarf star Solis-V.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c001-p001-caelum-iv-landing.jpg)
+![Widescreen view from inside the open cargo hatch of the star-cruiser U.S.S. Ad Astra looking out onto the purple-sand beach and violet ocean of Caelum-IV. On the left, pilot twin Tyler/Evan Wright stands beside lead guitarist Ryan O'Connell in his custom manual wheelchair at the top of the landing ramp. Beside Ryan, lead vocalist Cassidy O'Connell holds a handheld frequency scanner and points out toward the bay in curiosity. On the right, manager Holly O'Connell stands by the starboard telemetry console with a datapad, keeping clear line-of-sight with her siblings. Outside, lavender bio-silica fronds and giant bioluminescent mushroom canopies frame a sky dominated by the ringed gas giant Vespera, its shepherd moons Lumen and Umbra, and the golden twilight of the orange dwarf star Solis-V.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c001-p001-caelum-iv-landing.jpg)
 
-Before anyone on board the *U.S.S. Aethelgard* touched the release lever for the aft cargo hatch, there were two questions the sensors had to answer: *Is anyone else down here?* and *Can we breathe the air without dying?*
+Before anyone on board the *U.S.S. Ad Astra* touched the release lever for the aft cargo hatch, there were two questions the sensors had to answer: *Is anyone else down here?* and *Can we breathe the air without dying?*
 
 Up on the flight deck, sixty seconds after the cruiser's landing struts settled onto the dark purple shoreline of Caelum-IV with a gentle hydraulic sigh, Holly O'Connell keyed the planetary and subspace hailing transceiver across every civilian, scientific, and deep-space survey band in the directory.
 
-"All stations on Caelum-IV or in Vesperan orbit," Holly spoke clearly into the overhead boom mic, her eyes tracking the wide-band radio waterfall on the starboard telemetry display. "This is the independent acoustic survey vessel *U.S.S. Aethelgard*, registry ERR-NCC-1996, set down on the southern crescent bay at thirty-four degrees north latitude. We are a peaceful family scientific and musical expedition of five crew. If any outpost, orbital relay, or survey team reads this transmission, please respond on standard hailing frequencies."
+"All stations on Caelum-IV or in Vesperan orbit," Holly spoke clearly into the overhead boom mic, her eyes tracking the wide-band radio waterfall on the starboard telemetry display. "This is the independent acoustic survey vessel *U.S.S. Ad Astra*, registry ERR-1996, set down on the southern crescent bay at thirty-four degrees north latitude. We are a peaceful family scientific and musical expedition of five crew. If any outpost, orbital relay, or survey team reads this transmission, please respond on standard hailing frequencies."
 
 She released the transmit key.
 
@@ -411,7 +411,7 @@ On Earth—and even in high lunar orbit—opening a wide-band radio receiver mea
 
 "The automated Kepler survey telescope flagged the system's spectral lines from Earth orbit," Holly said quietly, staring at the completely blank hailing log with a mixture of awe and quiet realization, "but no ship has ever dropped out of warp here. Guys... I don't think there's an outpost on the other side of the continent. I think we're the first human beings who have ever been on this world."
 
-Nobody cheered like conquerors planting a flag, because conquest had never been the point of building the *Aethelgard* beneath the Fortress in Blacksburg. They hadn't crossed twelve hundred light-years to claim territory or strip-mine a moon. They had come out of pure curiosity—and to find a quiet place where the five of them could live, breathe, and make music together with the *U.S.S. Aethelgard* as their permanent home.
+Nobody cheered like conquerors planting a flag, because conquest had never been the point of building the *Ad Astra* beneath the Fortress in Blacksburg. They hadn't crossed twelve hundred light-years to claim territory or strip-mine a moon. They had come out of pure curiosity—and to find a quiet place where the five of them could live, breathe, and make music together with the *U.S.S. Ad Astra* as their permanent home.
 
 "Okay," Ryan O'Connell said from his manual wheelchair in the center deck station, his hands resting calmly on his anodized push-rims. "If we're the first humans in the room, rule number one applies before we touch that cargo hatch: *we don't guess what's outside the hull*. Hols, Cass—is the air out there breathable, or are we putting on EVA helmets?"
 
@@ -460,7 +460,7 @@ After a quick, matter-of-fact stop in the adjacent accessible head module to res
 
 "Thanks, Cass," Ryan said softly, resting a hand briefly on the top of her head before planting one palm on the bench and the other on the rigid titanium frame of his wheelchair to swing himself cleanly back into his contoured seat cushion. He pulled on his matching charcoal-and-slate survey jacket over a breathable dark crew shirt, while Cassidy slipped out of her CPI tee right beside his wheel and zipped up her fitted slate-blue expedition jacket.
 
-"All five transponders online and synced to the ship's main computer," Holly announced, checking her ruggedized MagnaPad as Tyler handed Cassidy her handheld acoustic spectrometer. "Remember: we treat the *Aethelgard* as our house, we stay on open comms, and we scan everything before we touch it. Ready to open the front door?"
+"All five transponders online and synced to the ship's main computer," Holly announced, checking her ruggedized MagnaPad as Tyler handed Cassidy her handheld acoustic spectrometer. "Remember: we treat the *Ad Astra* as our house, we stay on open comms, and we scan everything before we touch it. Ready to open the front door?"
 
 Ryan wrapped his hands around his push-rims as Cassidy rested her left hand on his rear push-handle. "Open her up, Hols."
 
@@ -468,31 +468,31 @@ Ryan wrapped his hands around his push-rims as Cassidy rested her left hand on h
 
 #### Aft Cargo Hatch Open
 
-The first thing Cassidy O'Connell noticed when the aft cargo hatch of the *U.S.S. Aethelgard* unsealed was not the color of the sky, nor the impossible geometry of the ringed gas giant hanging stationary above the bay. It was the absence of sixty-cycle hum.
+The first thing Cassidy O'Connell noticed when the aft cargo hatch of the *U.S.S. Ad Astra* unsealed was not the color of the sky, nor the impossible geometry of the ringed gas giant hanging stationary above the bay. It was the absence of sixty-cycle hum.
 
 For as long as she and her older brother Ryan had been alive, the world they left behind had vibrated with a jagged, inescapable electrical static. Even in the quietest corners of their childhood in Blacksburg—before the fluorescent interrogation rooms of Los Angeles, before the lawyers and the lockdown contracts that tried to turn their music into collateral—Earth had always carried a baseline buzz. Transformers hummed on utility poles. Ballasts flickered in ceiling troughs. Diesel engines idled outside loading docks while someone with a clipboard demanded another signature, another concession, another piece of their spines.
 
 Here, twelve hundred light-years beyond the reach of any subpoena, the air did not buzz. It *sang*.
 
-> **SHIPBOARD CHRONOMETER LOG // U.S.S. AETHELGARD (REGISTRY: ERR-NCC-1996)**<br>
+> **SHIPBOARD CHRONOMETER LOG // U.S.S. AD ASTRA (REGISTRY: ERR-1996)**<br>
 > **Officer of the Watch:** Holly O'Connell, Mission Operations & Telemetry<br>
 > **Navigation Helm:** Tyler Wright (Port Helm) & Evan Wright (Starboard Astrogation)<br>
 > **Assigned Epoch:** Stardate 49601.0 (Movement IV • Epoch 96 • Orbital Millicycle 001.0)<br>
 > **Primary Body:** Vespera (*Kepler-442c*) — Golden-Banded Silicate & Ammonia Super-Jovian<br>
-> **Landing World:** Caelum-IV (Logged by Crew as *"Aethelgard's Shore"* / *"Sanctuary"*)<br>
+> **Landing World:** Caelum-IV (Logged by Crew as *"Ad Astra's Shore"* / *"Sanctuary"*)<br>
 > **Orbital Configuration:** 1:1 Synchronous Tidal Lock outside Vespera's Outer Radiation Belt (1 Full Orbit = 48.0 Earth Hours)<br>
 > **Surface Gravity:** 0.88G (8.63 m/s² — 88.0% of Earth Standard Gravity)<br>
 > **Local Time Standard:** Earth 24-hour rotation suspended. One full Caelum-IV orbital day equals 48.0 hours (24.0 hours of Solis-V daylight + 24.0 hours of Golden-Violet Ring-Night), measured in Stardate millicycles (.000–.999) and Harmonic Cycles (HC) locked to the biosphere's 120.0 BPM (2.000 Hz) pulse.
 
-As the massive hydraulic actuators along the *Aethelgard*'s stern bulkhead exhaled a slow plume of condensed nitrogen, the steel ramp descended in a smooth, zero-lip arc. Inside the open cargo bay, the four of them stood framed in silhouette against the flood of warm golden-violet twilight pouring in from the shoreline.
+As the massive hydraulic actuators along the *Ad Astra*'s stern bulkhead exhaled a slow plume of condensed nitrogen, the steel ramp descended in a smooth, zero-lip arc. Inside the open cargo bay, the four of them stood framed in silhouette against the flood of warm golden-violet twilight pouring in from the shoreline.
 
 On the far left by the port jump-seat bulkhead, Evan Wright stood at ease in his slate-and-charcoal survey jacket just behind Ryan's left shoulder, while his twin brother Tyler monitored the final ramp-lock telemetry from the forward bridge comms before joining them on the deck. Evan didn't hover—nobody in this family hovered over Ryan—but his boot was braced two inches from the cargo-bay tie-down track, ready in case the unfamiliar 0.88G surface gravity of a new moon tried to pull a surprise on the ramp incline.
 
 Beside Evan, centered at the threshold where the brushed titanium deck plates met the top of the ramp, Ryan O'Connell sat in his custom ultra-lightweight manual wheelchair. Right after touchdown, he had popped the center rotary quick-release puck of his six-point flight harness and stowed the padded Kevlar straps neatly into the recessed holsters behind his backrest, leaving his shoulders and torso completely unencumbered for the surface. His hands rested lightly on the anodized push-rims, his thumbs feeling the subtle vibration traveling up through the frame from the hull struts. He wore no hospital wristband and none of the defensive tension that had locked his shoulders during the final years of *The Cage*. He was simply looking out at the horizon, his dark eyes wide and unguarded as the breeze off the bay lifted the collar of his jacket.
 
-To Ryan's right, Cassidy took a half-step forward toward the lip of the ramp. In her left hand, she held a compact, handheld acoustic spectrometer—calibrated not for weapons or mineral stripping, because the *Aethelgard* carried neither, but for harmonic overtones and atmospheric pressure waves. With her right hand, she pointed out past the starboard landing struts toward the curving violet bay.
+To Ryan's right, Cassidy took a half-step forward toward the lip of the ramp. In her left hand, she held a compact, handheld acoustic spectrometer—calibrated not for weapons or mineral stripping, because the *Ad Astra* carried neither, but for harmonic overtones and atmospheric pressure waves. With her right hand, she pointed out past the starboard landing struts toward the curving violet bay.
 
-"Ryan," Cassidy whispered, though she didn't need to raise her voice over any engine roar. The *Aethelgard*'s sub-light acoustic drives were idling in a warm, sustained F-sharp minor chord that seemed to melt directly into the outside air. "Look at the phase meter. I'm not reading wind shear. The entire bay is phase-locked to our idle."
+"Ryan," Cassidy whispered, though she didn't need to raise her voice over any engine roar. The *Ad Astra*'s sub-light acoustic drives were idling in a warm, sustained F-sharp minor chord that seemed to melt directly into the outside air. "Look at the phase meter. I'm not reading wind shear. The entire bay is phase-locked to our idle."
 
 On the far right of the cargo hatch, leaning her hip against the amber-lit starboard telemetry console with a ruggedized MagnaPad cradled in her left arm, their youngest sister Holly O'Connell looked up from her environmental readouts. Even in a deep-space survey jumpsuit with a glowing cyan status badge on her shoulder, Holly carried the unmistakable posture of the little sister who had drafted their $1.00 partnership cross-license at Aunt Martha's kitchen table at seventeen, seized Exhibit A from Julian Vance in a freezing Los Angeles warehouse at twenty-three, and navigated a starship out of Earth's solar system at twenty-seven. She stood angled inward so she could see Evan, Ryan, and Cassidy in a single sweep of her eyes without turning her head.
 
@@ -510,7 +510,7 @@ Ryan glanced over his right shoulder toward Holly's console, a faint, crooked gr
 
 They all looked.
 
-Dominating the upper left quadrant of the sky—so immense that it felt less like a distant astronomical object and more like a cathedral dome arched over the bay—hung Vespera, cataloged in the *Aethelgard*'s long-range survey charts as *Kepler-442c*. It was a super-Jovian gas giant three times the mass of Saturn, banded in swirling currents of golden silicate clouds and deep amber ammonia storms. Wrapping around its equator was a breathtaking, razor-thin ring system of crystalline water ice and cosmic dust that caught the light of the system's K-type orange dwarf star, Solis-V, and scattered it across the heavens in a permanent, warm golden-violet twilight.
+Dominating the upper left quadrant of the sky—so immense that it felt less like a distant astronomical object and more like a cathedral dome arched over the bay—hung Vespera, cataloged in the *Ad Astra*'s long-range survey charts as *Kepler-442c*. It was a super-Jovian gas giant three times the mass of Saturn, banded in swirling currents of golden silicate clouds and deep amber ammonia storms. Wrapping around its equator was a breathtaking, razor-thin ring system of crystalline water ice and cosmic dust that caught the light of the system's K-type orange dwarf star, Solis-V, and scattered it across the heavens in a permanent, warm golden-violet twilight.
 
 "We aren't on an independent planet," Holly explained, stepping half a pace closer to the ramp as she traced the orbital ring on her pad. "Caelum-IV—or *Sanctuary*, since Cassidy already wrote that across the top of the flight log in permanent marker—is Vespera's outermost rocky moon. We're orbiting just outside Vespera's radiation belt in a stable one-to-one synchronous tidal lock."
 
@@ -530,7 +530,7 @@ Cassidy lowered her pointing hand just enough to check the decimal readout scrol
 
 #### The Purple Earth Hypothesis Made Real
 
-At the foot of the *Aethelgard*'s titanium landing ramp, gentle waves lapped against a wide crescent beach—and every drop of that ocean was a luminous, jewel-toned violet.
+At the foot of the *Ad Astra*'s titanium landing ramp, gentle waves lapped against a wide crescent beach—and every drop of that ocean was a luminous, jewel-toned violet.
 
 It wasn't the murky, artificial purple of stage gels or theater smoke. As the long wavelengths of orange and gold light from Solis-V refracted through Vespera's icy rings and struck the bay, the water drank in the green-and-yellow spectrum and reflected back a breathtaking gradient of royal amethyst, deep indigo, and warm magenta along the foam line.
 
@@ -564,7 +564,7 @@ Here, on a moon twelve hundred light-years from Progress Street, the planet itse
 
 Up on the flight deck, Tyler Wright's voice came back over the cargo bay speakers, warm and grinning. *"Locked, chocked, and humming in F-sharp minor, Ry. Take her down the ramp."*
 
-Cassidy stepped back up two paces to Ryan's left side and rested her right hand lightly on the black-rubberized push-handle rising from Ryan's wheelchair backrest, using her brother's sturdy frame like a rolling walker to steady her cerebral palsy limp down the incline. Ryan released his wheel locks with two crisp clicks, wrapped his palms around his push-rims, and rolled them both smoothly out of the *U.S.S. Aethelgard* into the golden-violet light of Sanctuary.
+Cassidy stepped back up two paces to Ryan's left side and rested her right hand lightly on the black-rubberized push-handle rising from Ryan's wheelchair backrest, using her brother's sturdy frame like a rolling walker to steady her cerebral palsy limp down the incline. Ryan released his wheel locks with two crisp clicks, wrapped his palms around his push-rims, and rolled them both smoothly out of the *U.S.S. Ad Astra* into the golden-violet light of Sanctuary.
 
 ## Chapter 2: The Acoustic Forest & Basaltic Shore (Stardate 49601.4)
 
@@ -574,7 +574,7 @@ Cassidy stepped back up two paces to Ryan's left side and rested her right hand 
 
 ![Photorealistic widescreen view on the dark purple-black basaltic beach of Caelum-IV beside the violet ocean under the ringed gas giant Vespera. Mid-20s Ryan O'Connell propels his manual wheelchair across the firm purple sand with his hands on the push-rims while his sister Cassidy O'Connell walks right beside him, resting one hand on Ryan's wheelchair push-handle like a walker to steady her cerebral palsy gait and holding a frequency scanner in her other hand. Beneath Ryan's tires and Cassidy's red sneakers, subterranean mycelial veins glow in crimson and cyan, flanked by 40-foot lavender bio-silica resonance fronds on the left and glowing violet Myco-Towers on the right.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e002-c002-p001-acoustic-forest-shore.jpg)
 
-The moment Ryan's front pneumatic casters rolled off the beveled titanium lip of the *U.S.S. Aethelgard*'s ramp and touched the surface of Caelum-IV, his hands—and Cassidy's hand resting lightly on his left rear push-handle—told them both everything they needed to know.
+The moment Ryan's front pneumatic casters rolled off the beveled titanium lip of the *U.S.S. Ad Astra*'s ramp and touched the surface of Caelum-IV, his hands—and Cassidy's hand resting lightly on his left rear push-handle—told them both everything they needed to know.
 
 Through the anodized aluminum push-rims of his chair, the ground felt like a freshly swept hardwood stage floor laid over solid granite—and in Caelum-IV's natural 0.88G (8.63 m/s²) gravity, twelve percent of Earth's familiar downward drag had simply vanished. There was no lateral fishtailing, no sudden resistance trying to pitch his chest forward, and no grinding crunch of loose silica fighting his bearings. Instead, the dark purple basaltic crust yielded by less than a sixteenth of an inch under his rear tires—just enough to leave two clean, parallel tracks in the damp mineral sand—and then returned his kinetic energy with a buoyant, effortless glide.
 
@@ -584,7 +584,7 @@ Ryan gave the push-rims two long, smooth strokes pitched to match Cassidy's stri
 
 Behind them, footsteps rang on the metal ramp as Tyler Wright trotted down from the forward flight deck to join Evan and Holly on the shoreline. In the moon's point-eight-eight Earth gravity, every stride had a subtle, unhurried spring to it—close enough to Earth that their balance was second nature, yet light enough that Tyler and Evan practically glided across the purple sand as their boots touched down. For a full ten beats of the planet's quiet pulse, nobody spoke. Tyler and Evan fanned out to Ryan's left toward the rocky outcroppings while Holly stepped up beside Cassidy on the right, letting Ryan and Cassidy share the center of the bay together.
 
-> **PLANETARY SURVEY LOG // U.S.S. AETHELGARD — BOTANICAL & GEOTECHNICAL TELEMETRY**<br>
+> **PLANETARY SURVEY LOG // U.S.S. AD ASTRA — BOTANICAL & GEOTECHNICAL TELEMETRY**<br>
 > **Stardate:** 49601.4 (Movement IV • Epoch 96 • Orbital Millicycle 001.4)<br>
 > **Harmonic Clock:** HC 00:52 (Shepherd Moon Lumen entering outer A-Ring shadow transit)<br>
 > **Shoreline Substrate:** High-density ferro-basalt sand bound by halobacterial saline biofilm (4.8 kg/cm² shear strength).<br>
@@ -609,7 +609,7 @@ They *harmonized*.
 
 Cassidy walked over to stand beside his left wheel, holding her handheld acoustic spectrometer out toward the grove of towering, fern-like structures rising from the purple sand. Each frond stood nearly forty feet tall, curving skyward in graceful, translucent arcs of pale lavender and amethyst. Unlike terrestrial trees built from fibrous cellulose and bark, their stalks and feathery pinnae were spun from flexible bio-silica—living, hollow crystal lattices grown from the mineral-rich volcanic soil.
 
-"Look at the FFT waterfall on the scanner, Ry," Cassidy said, angling the glowing cyan display down to wheelchair eye-level so Ryan could read the frequency peaks directly. "The primary stalks are tuned to 92.50 Hz—a dead-center F-sharp two, matching the *Aethelgard*'s sub-light idle. The secondary fronds above them are resonating at 138.75 Hz and 185.00 Hz."
+"Look at the FFT waterfall on the scanner, Ry," Cassidy said, angling the glowing cyan display down to wheelchair eye-level so Ryan could read the frequency peaks directly. "The primary stalks are tuned to 92.50 Hz—a dead-center F-sharp two, matching the *Ad Astra*'s sub-light idle. The secondary fronds above them are resonating at 138.75 Hz and 185.00 Hz."
 
 Tyler whistled softly under his breath, squinting up at the shimmering violet stalks. "A root, a pure mathematical fifth, and an octave. No equal-temperament beating. It's a biological analog polysynth pad."
 
@@ -664,11 +664,11 @@ Instantly, the soil beneath Ryan's casters and Cassidy's sneakers bloomed with a
 
 For the first four years after Holly O'Connell founded Engine Room Records in a converted brick warehouse off Progress Street NE, her recurring nightmare had always been the same: a room with no doors, a ceiling full of buzzing fluorescent tubes, and a table of men in charcoal suits sliding a pen across mahogany toward her little brother and sister.
 
-She had built the *Aethelgard*—first on paper, then in legal trusts, and finally in the cosmic architecture of their music—for one reason above all others: so that Ryan, Cassidy, Tyler, and Evan would never again have to ask anyone's permission to exist.
+She had built the *Ad Astra*—first on paper, then in legal trusts, and finally in the cosmic architecture of their music—for one reason above all others: so that Ryan, Cassidy, Tyler, and Evan would never again have to ask anyone's permission to exist.
 
 Now, standing at the edge of a purple ocean under the golden rings of Vespera while the shipboard chronometer ticked past Stardate 49601.8, Holly realized that she had spent so many years preparing to defend her family from a hostile world that she hadn't fully prepared for what happens when you land on a gentle one.
 
-> **XENOBIOLOGY & SENTIENCE SURVEY // U.S.S. AETHELGARD — COMMAND LOG**<br>
+> **XENOBIOLOGY & SENTIENCE SURVEY // U.S.S. AD ASTRA — COMMAND LOG**<br>
 > **Stardate:** 49601.8 (Movement IV • Epoch 96 • Orbital Millicycle 001.8)<br>
 > **Harmonic Clock:** HC 01:46 — Dual Shepherd Moon Alignment (Lumen & Umbra in 2:1 Orbital Resonance)<br>
 > **Apex Predators Detected:** None (0 Territorial or Aggressive Signatures)<br>
@@ -689,7 +689,7 @@ A second later, three more Chorus-Rays breached in formation fifty yards further
 
 "Nobody lives here in cities of steel or stone," Cassidy whispered, lowering her handheld scanner to her side as she stared out at the glowing rings of water where the gliders had re-entered the sea. "There are no fortresses, no fences, and no empires. Holly... look at the coherence graph on your pad."
 
-Holly looked down at her MagnaPad. Every sensor channel on the *U.S.S. Aethelgard*—seismic, electromagnetic, hydrophone, and atmospheric acoustic—had converged into a single, unmistakable pattern:
+Holly looked down at her MagnaPad. Every sensor channel on the *U.S.S. Ad Astra*—seismic, electromagnetic, hydrophone, and atmospheric acoustic—had converged into a single, unmistakable pattern:
 
 ```
 PLANETARY BIOSPHERE COHERENCE // CAELUM-IV ("THE WEAVE")
@@ -707,7 +707,7 @@ Interpretation:                NON-VERBAL SYMPATHETIC GREETING ("AWAITING RESPON
 
 #### Hailing Frequencies in the Universal Language
 
-Tyler and Evan Wright looked at each other across the nose of Ryan's wheelchair. Without a single word passing between the twins—using that effortless, lifelong shorthand that had anchored every rhythm section they had ever played—they both grinned and turned back toward the *Aethelgard*'s ramp.
+Tyler and Evan Wright looked at each other across the nose of Ryan's wheelchair. Without a single word passing between the twins—using that effortless, lifelong shorthand that had anchored every rhythm section they had ever played—they both grinned and turned back toward the *Ad Astra*'s ramp.
 
 "Evan," Ryan called out, already spinning his chair around on the firm basaltic crust and sending himself flying back up the gentle incline of the titanium ramp with four crisp, powerful strokes of his arms. "Unlatch Locker Three on the port bulkhead and hand me the cherry-sunburst solid-body. Tyler, route the cargo bay PA array to the external hull transducers—flat EQ, zero compression, eighty-five decibels max so we don't startle the bay."
 
@@ -719,7 +719,7 @@ Inside the warm, amber-lit threshold of the cargo bay, Ryan clicked his wheel lo
 
 "Ready on the external transducers, Hols?" Ryan asked, resting his left hand lightly at the second fret while his right thumb hovered over the strings.
 
-Holly tapped a single glowing amber key on her starboard console, switching the *Aethelgard*'s external communications array from standard radio telemetry to full-spectrum acoustic broadcast.
+Holly tapped a single glowing amber key on her starboard console, switching the *Ad Astra*'s external communications array from standard radio telemetry to full-spectrum acoustic broadcast.
 
 "Hailing frequencies open, Ry," Holly said softly. "120 BPM. Show them who we are."
 
@@ -736,7 +736,7 @@ Cassidy raised the microphone to her lips, her eyes looking past the ramp, past 
 They weren't running from *The Cage* anymore. They were home.
 
 > **CAPTAIN'S PERSONAL DEDICATION // ARCHIVE ADDENDUM (`STARDATE 49601.8`)**<br>
-> *Recorded in the permanent navigation archive of the U.S.S. Aethelgard in memory of the Captain of the NCC-1701-D—who taught a generation watching weeknight television with their families that the cosmos is not a dark wilderness to be feared or conquered, but a sanctuary of reason, empathy, and wonder waiting to be heard. Second star to the right, and straight on 'til morning. Engage.*
+> *Recorded in the permanent navigation archive of the U.S.S. Ad Astra in memory of the Captain of the NCC-1701-D—who taught a generation watching weeknight television with their families that the cosmos is not a dark wilderness to be feared or conquered, but a sanctuary of reason, empathy, and wonder waiting to be heard. Second star to the right, and straight on 'til morning. Engage.*
 
 ## Chapter 4: The 48-Hour Orbit (Stardate 49601.5)
 
@@ -746,7 +746,7 @@ They weren't running from *The Cage* anymore. They were home.
 
 ![Photorealistic widescreen view on the purple-sand beach of Caelum-IV during the Umbral Hush eclipse at the center of the 24-hour Ring-Night. Overhead, the orange sun is hidden directly behind the dark disk of the gas giant Vespera, rimming the giant planet in a blazing 360-degree halo of backlit golden-and-violet rings. Along the shoreline, the 40-foot lavender bio-silica fronds, giant Myco-Tower mushroom canopies, crimson-and-cyan mycelial root veins, and two breaching Vesperan Chorus-Rays glow in full bioluminescence around mid-20s Ryan O'Connell in his manual wheelchair, Cassidy O'Connell resting her hand on his wheelchair push-handle like a walker, Holly O'Connell, and twins Tyler and Evan Wright.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e002-c004-p001-umbral-hush-ring-night.jpg)
 
-Sixteen hours after the *U.S.S. Aethelgard* touched down on the purple basaltic sand of Sanctuary Bay, Evan Wright fell asleep in the middle of a bass chord.
+Sixteen hours after the *U.S.S. Ad Astra* touched down on the purple basaltic sand of Sanctuary Bay, Evan Wright fell asleep in the middle of a bass chord.
 
 He didn't mean to. The five of them were sitting around the open aft cargo ramp enjoying mugs of Holly's whole-milk hot chocolate after spending a glorious first day mapping the western bio-silica grove, testing soil samples, and trading acoustic phrases with the Chorus-Rays in the bay. One second Evan was leaning back against the port hydraulic strut plucking a slow, melodic F-sharp minor groove on his four-string bass; the next second, his chin dropped onto the slate collar of his survey jacket, his fingers went still on the strings, and a soft snore drifted out into the twilight air.
 
@@ -784,11 +784,11 @@ Holly smiled, a glint of pure excitement in her eyes as she tapped the second ha
 
 #### The Family Stateroom: Two King Beds & Waking Up at Sunset
 
-Twenty minutes later, after locking the aft cargo ramp and running through Ryan's evening Protocol T-10 check, the five of them gathered in the heart of their home away from home: the *U.S.S. Aethelgard*'s Family Stateroom.
+Twenty minutes later, after locking the aft cargo ramp and running through Ryan's evening Protocol T-10 check, the five of them gathered in the heart of their home away from home: the *U.S.S. Ad Astra*'s Family Stateroom.
 
 When Ryan and Holly had drawn up the interior deck plans for the cruiser beneath The Fortress in Blacksburg, they had rejected the standard spacecraft layout of five cramped, isolated solo cabins. Since the days of sharing one bathroom on Draper Road, camping together on the dining-room floor of the inaccessible Beverly Hills mansion in 1992, and sharing two beds in roadside motels across America, the five of them slept best when they were in the same room.
 
-Instead of separate bunks, the *Aethelgard*'s main living quarters had been built as a single spacious, warm wood-and-brushed-titanium stateroom furnished with two custom King-sized beds anchored side-by-side beneath the polarized starboard viewport.
+Instead of separate bunks, the *Ad Astra*'s main living quarters had been built as a single spacious, warm wood-and-brushed-titanium stateroom furnished with two custom King-sized beds anchored side-by-side beneath the polarized starboard viewport.
 
 On the right-hand King bed, Tyler and Evan Wright kicked off their slippers, pulled the quilt up over their shoulders, and were asleep within ninety seconds.
 
@@ -859,7 +859,7 @@ Ryan reached back with his left hand from the push-rim and covered Cassidy's fin
 
 "That was Earth's dark, Cass," Ryan said softly, looking up with his sisters and his cousins at the blazing golden ring-corona encircling Vespera in the center of the night sky. "Out here, even when the sun hides behind a giant, the whole world turns on the lights so you can see where you're going."
 
-When the ninety-minute Umbral Hush ended and Full Vespera emerged once more in golden splendor for the final hours of Ring-Night (Hours 37.5–40.0), the five of them rolled and walked back up the titanium ramp of the *U.S.S. Aethelgard*—Ryan propelling his wheels while Cassidy steadied her happy, tired stride on his push-handles—ready for their second eight-hour sleep of the orbit (Hours 40–48), knowing that when they opened their eyes again at Stardate 49602.0, the sun would be rising over Sanctuary Bay to begin Orbit Two.
+When the ninety-minute Umbral Hush ended and Full Vespera emerged once more in golden splendor for the final hours of Ring-Night (Hours 37.5–40.0), the five of them rolled and walked back up the titanium ramp of the *U.S.S. Ad Astra*—Ryan propelling his wheels while Cassidy steadied her happy, tired stride on his push-handles—ready for their second eight-hour sleep of the orbit (Hours 40–48), knowing that when they opened their eyes again at Stardate 49602.0, the sun would be rising over Sanctuary Bay to begin Orbit Two.
 
 ## Chapter 5: 0.88G Calibration, Water Scans & The Purple Sea (Stardate 49602.1)
 
@@ -867,11 +867,11 @@ When the ninety-minute Umbral Hush ended and Full Vespera emerged once more in g
 
 **Stardate:** 49602.1 • **Harmonic Cycle:** Second Vesperan Orbit • Rising Solis Sun-Cycle (120.0 BPM Lock) • **Chronometer:** HC 02:10 (0.88G Wheelie Calibration)
 
-![Photorealistic widescreen view on the purple-sand beach of Caelum-IV beside the open landing ramp of the U.S.S. Aethelgard. Mid-20s Ryan O'Connell in his manual wheelchair with rear push-handles, Cassidy O'Connell resting her left hand on his push-handle for balance while holding a tethered hydro-chemical sensor probe in the glowing violet surf, Holly O'Connell reading the emerald SAFE assay on her MagnaPad, and twins Tyler and Evan Wright scanning a coastal shrub of glowing golden-violet Lantern-Berries.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e002-c005-p001-purple-ocean-swim-and-scan.jpg)
+![Photorealistic widescreen view on the purple-sand beach of Caelum-IV beside the open landing ramp of the U.S.S. Ad Astra. Mid-20s Ryan O'Connell in his manual wheelchair with rear push-handles, Cassidy O'Connell resting her left hand on his push-handle for balance while holding a tethered hydro-chemical sensor probe in the glowing violet surf, Holly O'Connell reading the emerald SAFE assay on her MagnaPad, and twins Tyler and Evan Wright scanning a coastal shrub of glowing golden-violet Lantern-Berries.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e002-c005-p001-purple-ocean-swim-and-scan.jpg)
 
 On the morning of their second forty-eight-hour orbit around Vespera—Stardate 49602.1, as the orange dwarf star Solis-V climbed back into the eastern sky above Sanctuary Bay—Ryan O'Connell nearly popped a wheelie into orbit.
 
-He hadn't meant to show off. He was rolling down the *U.S.S. Aethelgard*'s titanium ramp in a breathable charcoal crew tee and slate cargo shorts, approaching a three-inch ridge of compacted basalt where the tide line met the upper terrace. Back in Blacksburg, after six years of living in a manual wheelchair with a complete T10 spinal cord injury, Ryan's shoulders, lats, and triceps knew the exact newton-meters of torque required to lift his front casters three inches off a curb in Earth's 1.00G (9.81 m/s²) gravity.
+He hadn't meant to show off. He was rolling down the *U.S.S. Ad Astra*'s titanium ramp in a breathable charcoal crew tee and slate cargo shorts, approaching a three-inch ridge of compacted basalt where the tide line met the upper terrace. Back in Blacksburg, after six years of living in a manual wheelchair with a complete T10 spinal cord injury, Ryan's shoulders, lats, and triceps knew the exact newton-meters of torque required to lift his front casters three inches off a curb in Earth's 1.00G (9.81 m/s²) gravity.
 
 Without thinking, his hands snapped forward on the anodized push-rims with his habitual Blacksburg curb-pop force.
 
@@ -913,7 +913,7 @@ Thirty feet up the beach, where the basaltic sand met the dark mycelial soil of 
 
 Holding Ryan's left push-handle with her left hand for balance, Cassidy knelt slightly at the edge of the firm purple sand and lowered the stainless-steel sensor tip of the tethered probe into the violet surf.
 
-Right away, the *U.S.S. Aethelgard*'s main telemetry processor began crunching the chemical, biological, and acoustic sonar returns from the bay. Ryan leaned slightly to his right in his chair so he, Cassidy, and Holly could watch the readout scrolling across the MagnaPad screen together:
+Right away, the *U.S.S. Ad Astra*'s main telemetry processor began crunching the chemical, biological, and acoustic sonar returns from the bay. Ryan leaned slightly to his right in his chair so he, Cassidy, and Holly could watch the readout scrolling across the MagnaPad screen together:
 
 ```
 HYDRO-CHEMICAL & BIOLOGICAL ASSAY // SANCTUARY BAY SURF ZONE
@@ -958,7 +958,7 @@ Nobody walked back inside the ship or looked for a private changing room to put 
 
 Among the five of them—Ryan, Cassidy, Holly, Tyler, and Evan—there was zero need for privacy when getting changed or going swimming, and there hadn't been since Ryan was discharged from Star City General Hospital's inpatient spinal cord rehab unit in early 1991. When you grow up sharing one bathroom among ten people on Draper Road, live together under Aunt Martha's roof on Progress Street NE, and master every page of the *Protocol T-10* binder together after Mile Marker 98, the human body stops being something awkward to hide behind closed doors. Every single one of the four—Cassidy, Holly, Tyler, and Evan—knew how to help Ryan with his T10 paraplegia Activities of Daily Living (ADLs), from lower-body dressing and transfers to his four-hour clean intermittent catheterization and toileting routines, without a second of hesitation or fuss.
 
-Right there on the warm, sunlit titanium deck of the *Aethelgard*'s open cargo ramp, while Holly tossed five clean towels and a stack of dry nylon swim trunks and two-piece athletic swimsuits out of the deck locker, Tyler and Evan kicked off their sneakers and changed into their swim trunks in thirty seconds flat. Beside them, Holly slipped out of her survey tunic and trousers into her navy two-piece swimsuit, tying her auburn hair back into a high ponytail.
+Right there on the warm, sunlit titanium deck of the *Ad Astra*'s open cargo ramp, while Holly tossed five clean towels and a stack of dry nylon swim trunks and two-piece athletic swimsuits out of the deck locker, Tyler and Evan kicked off their sneakers and changed into their swim trunks in thirty seconds flat. Beside them, Holly slipped out of her survey tunic and trousers into her navy two-piece swimsuit, tying her auburn hair back into a high ponytail.
 
 At the lower edge of the ramp—where the beveled titanium plate sat two inches above the warm purple sand—Ryan and Cassidy went through their familiar, effortless routine. After Cassidy double-checked Ryan's pre-swim bladder prep in the aft head module just inside the hatch so he could swim as long as he wanted without a care, Ryan transferred smoothly onto the padded lower ramp bench. While Cassidy changed into her violet athletic swimsuit right beside him, she knelt on the warm metal to help Ryan slide his cargo shorts off his paralyzed legs and pull on his charcoal swim trunks—making sure the waistband drawstring was tied flat and secure so the surf wouldn't tug at it.
 
@@ -972,7 +972,7 @@ Because the benign halobacterial brine had a specific gravity of 1.031 and Caelu
 
 Fifty yards out in the bay, a pair of Vesperan Chorus-Rays glided lazily beneath the surface, sending a warm, purring F-sharp major triad rippling through the water against their ribs.
 
-Floating on his back between Cassidy and Holly while Tyler and Evan saw who could tread water the highest in point-eight-eight gravity, Ryan looked up past the open cargo ramp of the *U.S.S. Aethelgard*—their home, their studio, and their sanctuary—toward the golden rings of Vespera arching across the sky of a world where the five of them finally belonged.
+Floating on his back between Cassidy and Holly while Tyler and Evan saw who could tread water the highest in point-eight-eight gravity, Ryan looked up past the open cargo ramp of the *U.S.S. Ad Astra*—their home, their studio, and their sanctuary—toward the golden rings of Vespera arching across the sky of a world where the five of them finally belonged.
 
 ## Chapter 6: The Singing Lava-Tubes & The 95.5°F Obsidian Cove (Stardate 49602.3)
 
@@ -1010,7 +1010,7 @@ Half a mile up the basalt causeway, the open sky of Vespera's rings met the shee
 
 "Hold up at the threshold," Holly said immediately, raising her right hand as the five of them stopped twenty feet outside the arch. "Rule number one: we don't roll into an enclosed subterranean cavity until the sensors clear the air and the roof. On Earth, volcanic lava tubes can trap heavier-than-air carbon dioxide pockets or hydrogen sulfide gas."
 
-While Ryan set his wheel locks and Cassidy kept her hand resting comfortably on his left push-handle, Evan stepped up to the mouth of the archway and aimed the *Aethelgard*'s long-range laser spectrometer and ultrasonic structural probe down the length of the tunnel.
+While Ryan set his wheel locks and Cassidy kept her hand resting comfortably on his left push-handle, Evan stepped up to the mouth of the archway and aimed the *Ad Astra*'s long-range laser spectrometer and ultrasonic structural probe down the length of the tunnel.
 
 Ten seconds later, the telemetry link on Holly's pad chimed emerald green:
 
@@ -1097,7 +1097,7 @@ Backed up against a natural underwater shelf where a gentle, warm mineral curren
 
 **Stardate:** 49602.6 • **Harmonic Cycle:** Second Vesperan Orbit • Early Ring-Night Shower (120.0 BPM Lock) • **Chronometer:** HC 18:20 (First Raindrop on the West Headland)
 
-![Photorealistic widescreen interior view inside the warm wood-and-titanium Family Stateroom aboard the U.S.S. Aethelgard at night while warm violet rain falls against the panoramic viewport overlooking the ringed gas giant Vespera. Inside the shared room are two side-by-side King-sized beds: on the left King bed, youthful 1996-era Ryan O'Connell in navy pajamas sits propped against the pillows in the middle holding a mug of hot chocolate, flanked closely by his sisters Cassidy (on his left) and Holly (on his right) in cozy pajamas acting as his human bed rails, with Ryan's manual wheelchair and its rear push-handles parked right beside the bed; on the right King bed, identical twins Tyler and Evan Wright relax in pajamas with mugs of hot cocoa.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e002-c007-p001-warm-rain-and-family-stateroom.jpg)
+![Photorealistic widescreen interior view inside the warm wood-and-titanium Family Stateroom aboard the U.S.S. Ad Astra at night while warm violet rain falls against the panoramic viewport overlooking the ringed gas giant Vespera. Inside the shared room are two side-by-side King-sized beds: on the left King bed, youthful 1996-era Ryan O'Connell in navy pajamas sits propped against the pillows in the middle holding a mug of hot chocolate, flanked closely by his sisters Cassidy (on his left) and Holly (on his right) in cozy pajamas acting as his human bed rails, with Ryan's manual wheelchair and its rear push-handles parked right beside the bed; on the right King bed, identical twins Tyler and Evan Wright relax in pajamas with mugs of hot cocoa.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e002-c007-p001-warm-rain-and-family-stateroom.jpg)
 
 For nearly six years since December 10, 1990, the sound of sudden rain hitting the leaves overhead had meant one thing to the O'Connell and Wright family: *get Ryan under a roof immediately*.
 
@@ -1109,7 +1109,7 @@ So at Stardate 49602.6—when the five of them were a quarter-mile down the west
 
 "Three minutes if we take the straight shoreline track," Holly said, already stepping closer to Ryan's right wheel while Cassidy tightened her left hand on Ryan's rubberized rear push-handle.
 
-Ryan had his hands poised on his push-rims to spin the chair around toward the *U.S.S. Aethelgard*—and then he stopped.
+Ryan had his hands poised on his push-rims to spin the chair around toward the *U.S.S. Ad Astra*—and then he stopped.
 
 A second heavy raindrop, and then a dozen more, had just splashed directly across the bare skin of his forearms and the back of his neck.
 
@@ -1171,7 +1171,7 @@ Hanging beneath the dry canopy of the lower Myco-Towers were clusters of ribbed,
 
 "Into the sample bag first," Holly said, holding open a sterile collection pouch. "Nobody tastes a microgram until the ship's mass spectrometer clears the chemistry."
 
-Ten minutes later, inside the warm, dry galley of the *U.S.S. Aethelgard*—after drying off with fresh towels in the crew locker bay and slipping into their soft, dry cotton-and-flannel evening pajamas—the five of them gathered around the laboratory analyzer counter while Holly and Cassidy ran a full molecular chromatography and chirality scan on the roasted interior nibs of the Velvet-Pods and the creamy Myco-Root Nectar.
+Ten minutes later, inside the warm, dry galley of the *U.S.S. Ad Astra*—after drying off with fresh towels in the crew locker bay and slipping into their soft, dry cotton-and-flannel evening pajamas—the five of them gathered around the laboratory analyzer counter while Holly and Cassidy ran a full molecular chromatography and chirality scan on the roasted interior nibs of the Velvet-Pods and the creamy Myco-Root Nectar.
 
 On the bulkhead screen, the chemical breakdown lit up in bright emerald green:
 
@@ -1192,11 +1192,11 @@ Fifteen minutes later, a rich, velvety pot of Sanctuary Hot Chocolate—whisked 
 
 #### The Family Stateroom: Two King Beds & Human Bed Rails
 
-Carrying their steaming mugs down the wide, zero-threshold companionway, the five of them retired for the night into the heart of their home aboard the *U.S.S. Aethelgard*: The Family Stateroom.
+Carrying their steaming mugs down the wide, zero-threshold companionway, the five of them retired for the night into the heart of their home aboard the *U.S.S. Ad Astra*: The Family Stateroom.
 
 To an outsider, it might have seemed unusual that a star-cruiser large enough to cross twelve hundred light-years had been built with only one bedroom for all five crew members. To Ryan, Cassidy, Holly, Tyler, and Evan, sleeping in separate rooms would have felt like being stranded in deep space alone.
 
-Ever since childhood on Draper Road, through their college years under Aunt Martha's roof on Progress Street NE, and across a hundred tour-stop motels, the five of them had always slept in one shared room. The *Aethelgard*'s Family Stateroom was the ultimate expression of that lifelong closeness: a spacious, acoustically hushed cabin paneled in warm Appalachian cherry wood and brushed titanium, looking out through a wide starboard viewport at the golden rings of Vespera while the last drops of warm eighty-two-degree rain sparkled against the glass.
+Ever since childhood on Draper Road, through their college years under Aunt Martha's roof on Progress Street NE, and across a hundred tour-stop motels, the five of them had always slept in one shared room. The *Ad Astra*'s Family Stateroom was the ultimate expression of that lifelong closeness: a spacious, acoustically hushed cabin paneled in warm Appalachian cherry wood and brushed titanium, looking out through a wide starboard viewport at the golden rings of Vespera while the last drops of warm eighty-two-degree rain sparkled against the glass.
 
 Side by side across the cabin floor sat two custom King-sized beds built on low, transfer-height platforms.
 
@@ -1228,11 +1228,11 @@ Every logistics plan Holly O'Connell had written since January 1991—whether fo
 
 Because Ryan's tenth thoracic spinal cord injury meant his brain could no longer feel when his bladder was reaching capacity, four hours was the ironclad outer boundary between clean intermittent catheterization (IC) checks, punctuated every fifteen minutes by Cassidy's silent tap on his shoulder reminding him to press down on his push-rims and lift his hips clear of the seat cushion for thirty seconds.
 
-So on the morning of their third forty-eight-hour orbit around Vespera (Stardate 49603.1), when the *U.S.S. Aethelgard*'s orbital tide computer chimed with an astronomical alignment alert, Holly couldn't help smiling at how neatly the cosmos had synchronized itself to her brother's binder.
+So on the morning of their third forty-eight-hour orbit around Vespera (Stardate 49603.1), when the *U.S.S. Ad Astra*'s orbital tide computer chimed with an astronomical alignment alert, Holly couldn't help smiling at how neatly the cosmos had synchronized itself to her brother's binder.
 
 Out beyond the open cargo hatch, in the golden-violet sky beneath the colossal arch of Vespera's icy rings, the two pearl-bright shepherd moons—Lumen and Umbra—were gliding into an exact vertical line directly above the center of Sanctuary Bay.
 
-> **GRAVITATIONAL & TIDAL TELEMETRY // U.S.S. AETHELGARD — COMMAND LOG**<br>
+> **GRAVITATIONAL & TIDAL TELEMETRY // U.S.S. AD ASTRA — COMMAND LOG**<br>
 > **Stardate:** 49603.1 (Orbit 3 • Lumen–Umbra 2:1 Orbital Resonance Syzygy)<br>
 > **Tidal Phenomenon:** Syzygy Low Tide — Combined gravitational vector pulls Sanctuary Bay's halobacterial ocean seaward by 820 meters (0.51 miles).<br>
 > **Safe Excursion Window:** 180.0 Minutes (3.0 Hours — Strict Hard-Stop at T+150 Minutes)<br>
@@ -1290,7 +1290,7 @@ At T+140 minutes, ten minutes ahead of Holly's hard turn-around mark, the two sh
 
 "Time to head up the ramp, team," Holly called out, stowing the digital recorder packs into the cargo pouch as Tyler and Evan folded the microphone tripod.
 
-With Cassidy's right hand resting lightly on Ryan's rear push-handle and Ryan's palms driving the anodized push-rims across the mirror-smooth amethyst crystal, the five of them rolled and walked unhurriedly back up onto the dark basaltic beach—reaching the open cargo ramp of the *U.S.S. Aethelgard* with thirty-five minutes to spare on both the returning violet tide and Protocol T-10.
+With Cassidy's right hand resting lightly on Ryan's rear push-handle and Ryan's palms driving the anodized push-rims across the mirror-smooth amethyst crystal, the five of them rolled and walked unhurriedly back up onto the dark basaltic beach—reaching the open cargo ramp of the *U.S.S. Ad Astra* with thirty-five minutes to spare on both the returning violet tide and Protocol T-10.
 
 ## Chapter 9: The Mother-Grove Amphitheater, The Unburied Leitmotif & The Starfield Calibration Sessions (Stardate 49603.5)
 
@@ -1320,7 +1320,7 @@ On the night side of their third forty-eight-hour orbit on Caelum-IV (Stardate 4
 
 For three orbits, Holly had been mapping the subterranean crimson-and-cyan mycelial root matrix across the peninsula on her MagnaPad.
 
-"Look at the vector map," Holly said as the five of them stood by the eastern trailhead with the *U.S.S. Aethelgard*'s motorized, low-profile acoustic gear cart hitched behind Tyler and Evan's survey packs. "Every single mycelial pathway from the crescent beach, the Cathedral Lava-Tube, and the Obsidian Cove converges half a kilometer further up the basalt causeway inside a circular depression in the highland ridge."
+"Look at the vector map," Holly said as the five of them stood by the eastern trailhead with the *U.S.S. Ad Astra*'s motorized, low-profile acoustic gear cart hitched behind Tyler and Evan's survey packs. "Every single mycelial pathway from the crescent beach, the Cathedral Lava-Tube, and the Obsidian Cove converges half a kilometer further up the basalt causeway inside a circular depression in the highland ridge."
 
 "A central hub," Ryan said, gripping his anodized push-rims as Cassidy rested her right hand lightly on his left rear push-handle to steady her cerebral palsy gait for the gentle climb. "Let's go meet the main board."
 
@@ -1478,9 +1478,9 @@ Holly pressed *SAVE MASTER ARCHIVE: STARFIELD-CALIBRATION-TIDAL-LOCK* on the con
 
 ### Job Shadowing the Mission Commander — A Day in the Life of Holly on Caelum-IV
 
-**Stardate:** 49604.2 • **Harmonic Cycle:** Fourth Vesperan Orbit • Sunlit Day Shift (120.0 BPM Lock) • **Chronometer:** HC 00:45 (Morning Triage Aboard the U.S.S. Aethelgard)
+**Stardate:** 49604.2 • **Harmonic Cycle:** Fourth Vesperan Orbit • Sunlit Day Shift (120.0 BPM Lock) • **Chronometer:** HC 00:45 (Morning Triage Aboard the U.S.S. Ad Astra)
 
-![Photorealistic widescreen view inside the Mission Operations & Telemetry Alcove aboard the U.S.S. Aethelgard on Caelum-IV during sunlit daytime. Youthful 1996-era Holly O'Connell (in her slate-blue and charcoal deep-space survey tunic, wearing glasses and a ponytail, holding her ruggedized MagnaPad with its blank aluminum back facing the camera) explains the orbital radar and biospheric assay consoles while Ryan O'Connell (in his manual wheelchair with rear push-handles), Cassidy O'Connell (resting her hand on Ryan's push-handle), and twin cousins Evan and Tyler Wright crowd around her with coffee mugs and field notebooks to job-shadow her for the day.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e002-c010-p001-holly-mission-ops-job-shadow.jpg)
+![Photorealistic widescreen view inside the Mission Operations & Telemetry Alcove aboard the U.S.S. Ad Astra on Caelum-IV during sunlit daytime. Youthful 1996-era Holly O'Connell (in her slate-blue and charcoal deep-space survey tunic, wearing glasses and a ponytail, holding her ruggedized MagnaPad with its blank aluminum back facing the camera) explains the orbital radar and biospheric assay consoles while Ryan O'Connell (in his manual wheelchair with rear push-handles), Cassidy O'Connell (resting her hand on Ryan's push-handle), and twin cousins Evan and Tyler Wright crowd around her with coffee mugs and field notebooks to job-shadow her for the day.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e002-c010-p001-holly-mission-ops-job-shadow.jpg)
 
 At HC 00:45 on the morning of their fourth forty-eight-hour orbit on Caelum-IV—after a deep recovery sleep following their all-night [*Starfield Calibration*](https://music.raggiesoft.com/the-stardust-engine/2011-starfield-calibration) recording session in the Mother-Grove—Ryan O'Connell woke up in the center of King Bed 1 inside the Family Stateroom and immediately noticed something missing.
 
@@ -1508,9 +1508,9 @@ Holly looked up from her MagnaPad, her cheeks flushing slightly behind her glass
 
 Pulling three swivel stools up beside Ryan's wheelchair around the Mission Operations station, Cassidy, Evan, and Tyler leaned in with their coffee mugs as Holly walked them through the morning checklist she ran every single orbit before anyone was allowed to unseal the aft cargo hatch.
 
-"All right," Holly said, tapping the primary status board. "If you four want to see what keeps the *U.S.S. Aethelgard* running as our home away from home, every morning starts with Four-Pillar Shipboard Triage."
+"All right," Holly said, tapping the primary status board. "If you four want to see what keeps the *U.S.S. Ad Astra* running as our home away from home, every morning starts with Four-Pillar Shipboard Triage."
 
-> **U.S.S. AETHELGARD (`ERR-NCC-1996`) // DAILY MISSION OPS & BAND MANAGER LOG**<br>
+> **U.S.S. AD ASTRA (`ERR-1996`) // DAILY MISSION OPS & BAND MANAGER LOG**<br>
 > **Duty Officer:** Holly O'Connell, J.D. (Chief of Mission Operations / General Counsel & Manager)<br>
 > **1. Master Vault & Archival Redundancy (`Engine Room Protocol`):** Verify bit-for-bit checksums on all 32-channel 96kHz / 24-bit digital stems from STARFIELD-CALIBRATION-TIDAL-LOCK (Tracks 1-01 through 1-14) across three optically isolated crystal arrays (Bridge Core, Studio Vault, and Portable Black-Box Beacon).<br>
 > **2. Life Support, Power Bus & `0.88G` Deck Harmonizers:** Verify solar-inductive charge from Solis-V (100.0%), atmospheric scrubber equilibrium, and 72.0°F thermal stability in the Family Stateroom and Locker Bay.<br>
@@ -1521,13 +1521,13 @@ Ryan pointed to Item 4 on the console screen, where the automated hailing counte
 
 "Show us the orbital synthetic-aperture radar composite you've been compiling since touchdown, Holls," Ryan said quietly.
 
-Holly tapped the center monitor, bringing up a high-resolution, three-dimensional globe of Caelum-IV compiled by the *Aethelgard*'s passive orbital sensors prior to atmospheric entry and cross-referenced against seven days of full-spectrum radio listening.
+Holly tapped the center monitor, bringing up a high-resolution, three-dimensional globe of Caelum-IV compiled by the *Ad Astra*'s passive orbital sensors prior to atmospheric entry and cross-referenced against seven days of full-spectrum radio listening.
 
 Across every amethyst ocean basin, every black-basalt archipelago, and every lavender bio-silica continent on the planet, the artificial thermal, metallurgical, and electromagnetic emission counter read a flat 0.000.
 
 "When we dropped out of the Continuum on Stardate 49601.0," Holly explained softly, looking around at her brother, sister, and cousins, "I kept the automated hailing beacon running on every standard human frequency because standard aerospace protocol assumes a habitable world might already have an automated survey buoy or a deep-space listening post. It took four full 48-hour orbits for the passive global spectrum sweep to finish eliminating every blind spot on the far hemisphere."
 
-She zoomed out on the holographic globe until the five green crew biometric dots inside the *U.S.S. Aethelgard* on the Sanctuary Peninsula were the only human markers on the entire world.
+She zoomed out on the holographic globe until the five green crew biometric dots inside the *U.S.S. Ad Astra* on the Sanctuary Peninsula were the only human markers on the entire world.
 
 "There are no survey buoys, no mining outposts, and no colonial transmitters anywhere on Caelum-IV," Holly said softly. "That's why the hailing frequencies only ever echoed back the planet's 120.0 BPM mycelial pulse. Guys... we are the very first human beings ever to set foot on this world."
 
@@ -1569,7 +1569,7 @@ It tasted like warm honeycomb, ripe pear, and cinnamon.
 
 #### Phase 3 (HC 08:00 – HC 13:00): Quartermaster, Hydroponics & The Silent Wrist-Link Timer
 
-Returning to the *U.S.S. Aethelgard* for the midday shift, the four of them shadowed Holly down into the lower Quartermaster, Medical & Hydroponics Bay—the quiet engine room of their daily domestic life that Holly maintained while the rest of them were writing songs or swimming in the cove.
+Returning to the *U.S.S. Ad Astra* for the midday shift, the four of them shadowed Holly down into the lower Quartermaster, Medical & Hydroponics Bay—the quiet engine room of their daily domestic life that Holly maintained while the rest of them were writing songs or swimming in the cove.
 
 Ryan rolled down the wide, zero-threshold corridor beside her as Holly methodically inventoried their climate-controlled Protocol T-10 Medical Locker—checking the sterile intermittent catheterization kits, skin-integrity barriers, and electrolyte packets—before inspecting the shipboard Closed-Loop Hydroponic Garden, where fresh terrestrial basil, cherry tomatoes, strawberries, and mint grew under full-spectrum LEDs alongside jars of dried Vesperan Velvet-Pod cocoa powder and Myco-Root Nectar. From there, she balanced the ship's forty-eight-hour circadian lighting schedule, programming the interior cabin LEDs to shift gradually from 5600K daylight during the twenty-four-hour Solis-V day to warm 2700K amber during Golden-Violet Ring-Night so Ryan and Cassidy's autistic nervous systems never experienced abrupt sensory shock.
 
