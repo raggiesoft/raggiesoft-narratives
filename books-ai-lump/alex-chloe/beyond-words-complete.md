@@ -4477,7 +4477,7 @@ Across the coffee table, Chloé's jaw set with sudden, protective resolve as her
 1. [**Stubbornly Inseparable: Chloé Refuses to Leave & Enrolls Beside Alex at CCHR**](#crossroads-path-chloe-stays-at-cchr-together) — Refuse any campus separation flat-out—enrolling side by side at CCHR Virginia Beach ten minutes from Lisa Court, claiming the chair right beside Alex on Day One so Vera never gets a foothold, and waiting until both of them are ready for a four-year university together.
 2. [**Both Enroll Directly at VDU: Lisa Court Commuters & Alex's OEA Car Exemption**](#crossroads-path-both-enroll-at-vdu-together) — Apply together as freshmen to Virginia Dominion University under the local Tidewater commuter exemption—with Megan canceling her dorm contract to move into Lisa Court's spare bedroom, OEA issuing Alex a disability freshman car exemption, and Megan and Chloé taking turns driving.
 3. [**Tidewater Split-Campus Trio: Chloé at VDU (Megan Driving) & Alex at CCHR**](#crossroads-path-virginia-dominion-trio) — Keep Chloé on Lisa Court under VDU's local commuter exemption while Alex starts at CCHR—with Megan canceling on-campus housing before the deadline to move into the Lisa Court spare bedroom and drive freshman Chloé to VDU.
-4. [**Accept the Two-Year Plan: Chloé to NPU in Seattle, Alex at CCHR**](#crossroads-path-two-coast-plan-mainline) — Promise daily video calls and every holiday break home while Chloé establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.
+4. [**Accept the Two-Year Plan: Chloé to NPU in Seattle, Alex at CCHR**](#crossroads-path-two-coast-plan-mainline) — Promise daily Omni-Q chats, webcam snapshots, and every holiday break home while Chloé establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.
 
 ***
 
@@ -4583,15 +4583,11 @@ Chloé clinked her glass softly against his and smiled, ready for freshman autum
 
 ## That Seat Is Taken, Kempsville Lunches & Our Courthouse Pact
 
-### That Seat Is Taken, Sarah's Study Table & Our Practical Covenant
+### Part 1: That Seat Is Taken, Sarah's Study Table & Le Réveillon
 
 **Date:** 2003-08-25 at 09:50 America/New_York
 
 ![Inside a sunlit CCHR Virginia Beach classroom on the first morning of Fall 2003, eighteen-year-old Alex Miller sits in his spoked manual wheelchair with his Quantum Communicator XT angled toward his eyes while Chloé Mason sits proudly right beside him holding his hand over their matching schedules as an older classmate pauses in the aisle realizing the seat is taken.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg)
-
-![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
-
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
 
 #### That Seat Is Taken
 
@@ -4639,7 +4635,7 @@ Flushing crimson under the combined gaze of all four of them plus passing studen
 
 ***
 
-#### Kempsville Lunches, Le Réveillon & Our Practical Covenant
+#### Kempsville Lunches & Le Réveillon on Lisa Court
 
 From that sunny Friday onward, Fall 2003 at CCHR Virginia Beach unfolded like a masterclass in what college could be when Alex's circle stood whole.
 
@@ -4657,7 +4653,17 @@ On Friday evenings, Megan drove down from Norfolk with hot pizza or hosted the t
 
 When Christmas Eve arrived on December 24, 2003, the Mason house on Lisa Court glowed from curb to rafters with Québécois holiday magic as Mémère Madeleine, Uncle David, Aunt Geneviève, Mathieu, and Isabelle flew south from Québec. Over steaming wedges of Mémère's spiced *tourtière*, Emily's green bean casserole, and décimated plates of sugar pie, the living room roared with bilingual friendly fire as the Montréal Voyageurs battled Alex and Megan's beloved Brawlers on television—culminating at midnight with silver-framed candid photos of Alex and Chloé laughing side by side at CCHR.
 
-Ten days later, on a clear, frosty Sunday afternoon in the first week of January 2004, James, Emily, Thomas, and Sophie gathered the three young adults around the Millers' dining table with a folder of adult health-coverage and hospital proxy documents.
+### Part 2: Our Practical Covenant & Courthouse Sunshine
+
+**Date:** 2004-01-05 at 09:30 America/New_York
+
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
+
+#### January 5, 2004 — Our Practical Covenant
+
+Ten days after *Le Réveillon*, on a clear, frosty Sunday afternoon in the first week of January 2004, James, Emily, Thomas, and Sophie gathered the three young adults around the Millers' dining table with a folder of adult health-coverage and hospital proxy documents.
 
 "You two just finished your first college semester with straight A's side by side," James said warmly, looking from his son to Chloé. "Right now my plan covers Alex while he's a full-time student, and of course all four of us live right here on Lisa Court. Still, as adults—both here in Virginia and whenever the three of you eventually spread your wings—hospital emergency rooms and corporate insurance carriers only recognize legal spouses automatically. We wanted to ask how you two would feel about signing a practical civil marriage license while the whole family is together."
 
@@ -4831,7 +4837,7 @@ Standing on the open forward passenger deck with zero ticking countdown clock be
 
 <aac>Impressive aerodynamics, questionable food-safety protocol,</aac> Alex deadpanned on his Quantum Note, sending both young women into fresh peals of laughter beside the rail while tourists nearby grinned along with their unmistakable joy.
 
-Chloé leaned warmly against the side of Alex's spoked manual wheelchair, tucking a stray lock of hair behind her ear as seagulls wheeled effortlessly alongside the upper deck. "<lang="fr-CA" trans="Just think—next month we're crossing Hampton Boulevard together instead of counting time zones on a webcam,">Pense donc—le mois prochain on traverse Hampton Boulevard ensemble au lieu de compter les fuseaux horaires sur une caméra,</lang>" she murmured happily to Alex before grinning at Megan. "And fair warning, cousin: Tuesday-Thursday mornings at eight, I claim driver's shift."
+Chloé leaned warmly against the side of Alex's spoked manual wheelchair, tucking a stray lock of hair behind her ear as seagulls wheeled effortlessly alongside the upper deck. "<lang="fr-CA" trans="Just think—next month we're crossing Hampton Boulevard together instead of trading still webcam pictures across three time zones,">Pense donc—le mois prochain on traverse Hampton Boulevard ensemble au lieu de s'échanger des photos webcam à travers trois fuseaux horaires,</lang>" she murmured happily to Alex before grinning at Megan. "And fair warning, cousin: Tuesday-Thursday mornings at eight, I claim driver's shift."
 
 Alex tapped the keys of his portable Quantum Note resting securely in his lap, a wide, sun-warmed grin crinkling his eyes behind his glasses.
 
@@ -4843,15 +4849,11 @@ Raising three paper cocoa cups toward the approaching Seattle piers as the deep 
 
 ## The OEA Hangtag, Taking Turns at the Wheel & Our Courthouse Pact
 
-### Morning Commutes From Lisa Court, Shutting Down Vera & Our Practical Covenant
+### Part 1: Morning Commutes From Lisa Court, Shutting Down Vera & Le Réveillon
 
 **Date:** 2003-09-08 at 08:00 America/New_York
 
 ![On a sunlit late-August morning on the Lisa Court driveway in Virginia Beach, eighteen-year-old Alex Miller in his spoked manual wheelchair holds his blue-and-silver Office of Educational Accessibility parking permit hangtag beside Chloé Mason and cousin Megan Carter before their morning commute to Virginia Dominion University.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg)
-
-![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
-
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
 
 #### The OEA Hangtag & Taking Turns on Interstate 264
 
@@ -4903,13 +4905,23 @@ Out on the sunlit patio outside Monarch Commons afterward, Megan clinked her ice
 
 ***
 
-#### Le Réveillon, Courthouse Rings & Paper Armor
+#### Le Réveillon on Lisa Court
 
 Winter Break on Lisa Court felt twice as festive with Megan already living down the hallway and zero airport luggage tags anywhere in sight.
 
 On Christmas Eve, December 24, 2003, with Mémère Madeleine, Uncle David, Aunt Geneviève, Mathieu, and Isabelle visiting from Stanstead, both neighboring houses echoed with clinking glasses, hot *tourtières*, and fierce Voyageurs-versus-Brawlers hockey banter—Alex and Megan defending Boston's honor in matching black-and-gold knit caps while Chloé cheered every Montréal rush in rapid-fire Québécois French.
 
-In the calm, sunlit quiet of New Year's weekend, James, Emily, Thomas, and Sophie sat down with all three VDU Admirals around the dining table to discuss adult medical advocacy and future spousal health-insurance protection. Unburdened by a single ounce of fear or sorrow, Alex and Chloé smiled at each other across their matching navy VDU binders and said yes on the spot. On Monday morning, January 5, 2004, inside the Virginia Beach Circuit Courthouse with Best Woman Megan holding two slender gold bands and Mémère Madeleine beaming proudly in the front row, Chloé Mason joyfully became Chloé Miller—returning to VDU's Spring Semester with matching gold rings glinting beside their Dominion Pass lanyards.
+### Part 2: Courthouse Rings & Paper Armor
+
+**Date:** 2004-01-05 at 09:30 America/New_York
+
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
+
+#### January 5, 2004 — Courthouse Rings & Paper Armor
+
+In the calm, sunlit quiet of New Year's weekend after *Le Réveillon*, James, Emily, Thomas, and Sophie sat down with all three VDU Admirals around the dining table to discuss adult medical advocacy and future spousal health-insurance protection. Unburdened by a single ounce of fear or sorrow, Alex and Chloé smiled at each other across their matching navy VDU binders and said yes on the spot. On Monday morning, January 5, 2004, inside the Virginia Beach Circuit Courthouse with Best Woman Megan holding two slender gold bands and Mémère Madeleine beaming proudly in the front row, Chloé Mason joyfully became Chloé Miller—returning to VDU's Spring Semester with matching gold rings glinting beside their Dominion Pass lanyards.
 
 And when a desperate, pregnant Vera Kowalski and her mother Robyn mailed a brazen paternity-extortion letter from Portsmouth to Lisa Court that April—gambling blindly that a suburban family would pay hush money despite Vera never once having gotten Alex outside Monarch Commons—James Miller's downtown Norfolk family-law attorney obliterated the lie in forty-eight hours flat.
 
@@ -5015,7 +5027,7 @@ Linking hands over their taped boxes, the trio turned out the lights for the las
 
 #### Twenty Minutes Down the Interstate
 
-The synthesized echo of Alex's plea still hung in the warm lamplight of the Millers' living room, heavier than the ticking of the mantle clock. Across the coffee table, Emily Miller's fingers tightened sympathetically around her teacup, and Thomas Mason opened his mouth to offer another gentle reassurance about holiday flights and daily webcams.
+The synthesized echo of Alex's plea still hung in the warm lamplight of the Millers' living room, heavier than the ticking of the mantle clock. Across the coffee table, Emily Miller's fingers tightened sympathetically around her teacup, and Thomas Mason opened his mouth to offer another gentle reassurance about holiday flights, speakerphone calls, and daily Omni-Q webcam snapshots.
 
 Chloé didn't let him get the words out.
 
@@ -5103,15 +5115,11 @@ As the ferry glided smoothly between the timber pilings and the hydraulic passen
 
 ## Three Strong on Two Campuses
 
-### Monarch Commons, Shutting Down Vera & A Practical Covenant
+### Part 1: Monarch Commons, Shutting Down Vera & Le Réveillon
 
 **Date:** 2003-09-12 at 12:15 America/New_York
 
 ![At a sunlit brick courtyard table outside Monarch Commons at Virginia Dominion University in Fall 2003 beneath golden oak trees, eighteen-year-old Alex Miller in his manual wheelchair laughs over open laptops and French notebooks alongside eighteen-year-old Chloé Mason and twenty-one-year-old cousin Megan Carter.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg)
-
-![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
-
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
 
 #### Outside the CCHR Library & Monarch Commons
 
@@ -5157,7 +5165,7 @@ Megan stretched her legs out in the warm autumn sun, watching Alex cue up a prac
 
 ***
 
-#### Le Réveillon & A Practical Covenant
+#### Le Réveillon on Lisa Court
 
 By nine o'clock on Christmas Eve, the Mason house on Lisa Court smelled gloriously of clove, cinnamon, and Mémère Madeleine's flaky golden *tourtières* cooling beside Emily Miller's green bean casserole.
 
@@ -5165,7 +5173,17 @@ In the living room, Uncle David Leclerc threw both hands into the air at the tel
 
 On the sofa, Alex and Megan—wearing matching black-and-gold Brawlers knit beanies—solemnly tapped knuckles over a plate of sugar cookies while Chloé groaned and tossed a crumpled red ribbon harmlessly onto Alex's lap.
 
-Ten days later, on a crisp, bright Sunday afternoon in the first week of January 2004, the festive roar gave way to a quieter, deeply loving conversation around the Millers' dining room table. With Mémère Madeleine and the Leclercs extending their holiday visit through New Year's week, James Miller set a slim manila folder of health-insurance and hospital-proxy forms beside his coffee mug.
+### Part 2: A Practical Covenant & Crushed on Paper
+
+**Date:** 2004-01-05 at 09:30 America/New_York
+
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
+
+#### January 5, 2004 — A Practical Covenant
+
+Ten days after *Le Réveillon*, on a crisp, bright Sunday afternoon in the first week of January 2004, the festive roar gave way to a quieter, deeply loving conversation around the Millers' dining room table. With Mémère Madeleine and the Leclercs extending their holiday visit through New Year's week, James Miller set a slim manila folder of health-insurance and hospital-proxy forms beside his coffee mug.
 
 "You two turned eighteen last year," James began gently, looking across the table at Alex and Chloé sitting side by side, with Megan perched beside them. "Right now, Alex stays covered as a dependent under my policy while he's a full-time student. But Emily, Thomas, Sophie, and I have been talking about the long game—especially once you three finish your degrees and head out to Washington State. Under hospital privacy laws and corporate benefits rules, 'best friend since elementary school' doesn't carry a single legal right in an emergency room."
 
@@ -5185,7 +5203,7 @@ On Monday morning, January 5, 2004, inside a sunlit chamber at the Virginia Beac
 
 ***
 
-#### Crushed on Paper
+#### April 2004 — Crushed on Paper
 
 The final, pathetic postscript from Vera Kowalski arrived in the Millers' mailbox on a breezy Tuesday afternoon in April 2004 inside a stiff cream envelope bearing a Portsmouth return address.
 
@@ -5283,7 +5301,7 @@ Chloé slipped the signed Cedar Park lease into its return courier sleeve, seale
 
 # Story Path: Accept the Two-Year Plan: Chloé to NPU in Seattle, Alex at CCHR {#crossroads-path-two-coast-plan-mainline}
 
-*Promise daily video calls and every holiday break home while Chloé establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.*
+*Promise daily Omni-Q chats, webcam snapshots, and every holiday break home while Chloé establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.*
 
 *[← Return to the Story Crossroads](#crossroads-senior-college-fork-2002)*
 
@@ -5297,7 +5315,7 @@ Chloé slipped the signed Cedar Park lease into its return courier sleeve, seale
 
 #### A Quiet Hurt
 
-Ever since that October Sunday evening in the Millers' living room—when Chloé had swallowed hard, left her backup brochures zipped inside her bag, and promised Alex daily video calls and every holiday flight home across two long years between Seattle and Virginia Beach—the winter semester of their senior year had settled into a familiar, if still slightly uncomfortable, rhythm. The ninety minutes of 4th period on Purple Days, when Alex was in AP Computer Science and Chloé was in AP French, remained a weekly challenge for them both, a small taste of the much larger separation to come. But over the months, Alex had found a quiet, steady anchor in that class: his friend, Hannah Peterson.
+Ever since that October Sunday evening in the Millers' living room—when Chloé had swallowed hard, left her backup brochures zipped inside her bag, and promised Alex daily Omni-Q chats, speakerphone calls, webcam snapshots, and every holiday flight home across two long years between Seattle and Virginia Beach—the winter semester of their senior year had settled into a familiar, if still slightly uncomfortable, rhythm. The ninety minutes of 4th period on Purple Days, when Alex was in AP Computer Science and Chloé was in AP French, remained a weekly challenge for them both, a small taste of the much larger separation to come. But over the months, Alex had found a quiet, steady anchor in that class: his friend, Hannah Peterson.
 
 Their friendship was a simple, uncomplicated thing. They were both serious students who loved the logic of coding. They would often work together on complex problems, their communication a mix of Alex's precise, typed-out code on his AAC and Hannah's thoughtful, verbal suggestions. Chloé, who had come to trust Hannah completely, was grateful that Alex had found a kind, respectful friend to help him navigate the one class they didn't share.
 
@@ -6057,9 +6075,9 @@ Dinner was a pleasant affair. Robyn was an easy conversationalist, asking Alex a
 
 When Alex got inside, he told his parents he had met Vera's mother. "Meeting her mother already?" Emily said, a hint of maternal curiosity in her voice. "Things seem to be moving along."
 
-Later, in his room, Alex initiated a video call to Chloé. Her face filled the screen, bright and beloved, and his heart ached with a familiar pang. He told her about the class, about Vera, and about meeting her mother.
+Later, in his room, Alex dialed Chloé's Lynnwood landline on his desk speakerphone while logging onto Omni-Q. Seconds later, a freshly snapped 640x480 still photo from Chloé's clip-on USB webcam popped open on his monitor—her bright, beloved smile framed beneath her dorm desk lamp—while her warm voice came through the speaker, making his heart ache with a familiar pang. He told her about the class, about Vera, and about meeting her mother.
 
-"She sounds... really nice, Alex," Chloé said, and he could see the genuine happiness for him in her eyes. "I'm so glad you're meeting people. It makes me feel better knowing you're not alone."
+"She sounds... really nice, Alex," Chloé said over the line, her warmth unmistakable in every word. "I'm so glad you're meeting people. It makes me feel better knowing you're not alone."
 
 Her sincere support made the knot of guilt in his stomach tighten. <aac>It’s good,</aac> he typed, <aac>but it's not the same as having you here. I miss you a lot, Chloé.</aac>
 
@@ -6168,7 +6186,7 @@ Sarah set her pen down cleanly atop her notebook and met his eyes with calm, und
 
 Once Alex typed the first line, twelve days of bottled dread poured out across his keys. He told her about the hollow silence on Lisa Court the morning after Chloé flew to Seattle, and how flattering it had felt when twenty-three-year-old Vera singled him out after Dr. Albright's Student Development seminar—before pushing physical intimacy and pan-fried flounder with her mother Robyn in Portsmouth faster than he could catch his breath.
 
-<aac>Every day since then, the rules keep shrinking my world,</aac> Alex typed rapidly. <aac>She says my homework takes attention away from her. Her jaw gets tight whenever I mention Megan, and she acts wounded over my nightly video calls with Chloé. Last Tuesday in the cafeteria, she pulled a carton of milk off my tray and told the cashier I am lactose intolerant. I have drunk cold milk my whole life, Sarah.</aac>
+<aac>Every day since then, the rules keep shrinking my world,</aac> Alex typed rapidly. <aac>She says my homework takes attention away from her. Her jaw gets tight whenever I mention Megan, and she acts wounded over my nightly speakerphone calls and Omni-Q chats with Chloé. Last Tuesday in the cafeteria, she pulled a carton of milk off my tray and told the cashier I am lactose intolerant. I have drunk cold milk my whole life, Sarah.</aac>
 
 Sarah rested both forearms on the oak table, her gaze steady and protective. "Because it isn't about milk, Alex. It's a test to see if you'll let her rewrite facts about your own body just to keep the peace. Anybody who resents your schoolwork, Megan, and Chloé isn't trying to love you—she's trying to isolate you."
 
@@ -6236,15 +6254,13 @@ Across the sunlit table, Sarah smiled and uncapped her highlighter, anchoring a 
 
 ## Campus Days With Sarah & Christmas Eve on Lisa Court
 
-### Autumn Anchor at CCHR, VDU Weekends & Chloé's Joyful Secret
+### Part 1: Calm at the Podium, Monarch Commons & Thanksgiving Across Three Time Zones
 
 **Date:** 2003-10-17 at 11:30 America/New_York
 
-![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears beside the family and Sarah Jenkins on the oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+![Beneath golden October foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg)
 
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
-
-#### Calm at the Podium & Friday Night at Monarch Commons
+#### October 17, 2003 — Calm at the Podium & Friday Night at Monarch Commons
 
 <aac>And when cognitive load rises under time pressure, working-memory recall drops by nearly thirty-eight percent across both test groups,</aac> Alex's Quantum Communicator XT projected clearly across Room 204 of the Kempsville Building while forty Introductory Psychology classmates scribbled notes and Professor Reynolds nodded appreciatively from the back row.
 
@@ -6252,7 +6268,7 @@ Beside the accessible lectern, twenty-one-year-old Sarah Jenkins tapped the spac
 
 Not once during the entire fifteen-minute presentation had eighteen-year-old Alex glanced toward the narrow rectangular glass window set into the hallway door.
 
-Five weeks earlier, before their quiet talk in the library study carrel, the mere thought of standing at the front of a lecture hall beside another young woman would have sent icy adrenaline surging through his chest in case Vera Kowalski walked past the corridor glass. Today, his shoulders rested loose and square against the backrest of his spoked manual wheelchair. By the third Friday of September—after Dr. Albright quietly reassigned seminar discussion tables and Vera realized that Alex arrived at the library with Sarah every morning, ate lunch with Sarah and two calculus labmates in the Kempsville café at noon, and left campus without ever glancing toward Lot B—Vera had silently dropped the Friday Student Development section altogether. Without isolation to feed on, she had simply vanished from his week.
+Five weeks earlier, before their quiet talk in the library study carrel, the mere thought of presenting at the front of a lecture hall beside another young woman would have sent icy adrenaline surging through his chest in case Vera Kowalski walked past the corridor glass. Today, his shoulders rested loose and square against the backrest of his spoked manual wheelchair. By the third Friday of September—after Dr. Albright quietly reassigned seminar discussion tables and Vera realized that Alex arrived at the library with Sarah every morning, ate lunch with Sarah and two calculus labmates in the Kempsville café at noon, and left campus without ever glancing toward Lot B—Vera had silently dropped the Friday Student Development section altogether. Without isolation to feed on, she had simply vanished from his week.
 
 Warm applause filled the lecture room as their bibliography slide appeared.
 
@@ -6274,43 +6290,91 @@ Spotting them from the outdoor patio tables beside a steaming pizza box, VDU sen
 
 <aac>Get faster at history categories, Meg,</aac> Alex typed smugly, helping himself to a hot corner slice of pizza while both twenty-one-year-olds groaned and clinked paper cola cups with him in the golden dusk.
 
-What made Sarah's anchor so effortless was how wholeheartedly she honored the center of Alex's world rather than competing with it. At nine o'clock that same night back on Lisa Court—right before Megan and Sarah headed into the Millers' kitchen for Emily's warm peach cobbler—both young women leaned playfully over the back of Alex's chair as his nine-fifteen video call connected to Lynnwood, Washington.
+What made Sarah's anchor so effortless was how wholeheartedly she honored the center of Alex's world rather than competing with it. At nine o'clock that same night back on Lisa Court—right before Megan and Sarah headed into the Millers' kitchen for Emily's warm peach cobbler—both young women leaned playfully beside Alex's desk while he clicked the shutter button on the small round USB webcam perched atop his CRT monitor, snapping a grinning still photo of the three of them and dropping *three_east_coasters_oct17.jpg* straight into his open Omni-Q chat window right as the cordless landline speakerphone connected to Lynnwood, Washington.
 
-On the glowing desktop monitor, eighteen-year-old Chloé Mason's face lit up like sunrise beneath her cozy desk lamp.
+Ten seconds later across the cable modem, the file-transfer bar hit one hundred percent in Lynnwood, and eighteen-year-old Chloé Mason's delighted laugh rang out warm and clear through the speakerphone.
 
-"<lang="fr-CA" trans="Look at my three favorite East Coasters!">Regardez mes trois gens préférés de la côte Est!</lang>" Chloé cheered, waving both hands at the webcam before switching smoothly to English with a huge grin for Sarah. "Sarah! Alex told me you two crushed the memory-recall presentation today! Honestly, thank you for keeping him caffeinated and out of trouble while I'm stuck conjugating Middle French verbs in the rain."
+"<lang="fr-CA" trans="Look at my three favorite East Coasters!">Regardez mes trois gens préférés de la côte Est!</lang>" Chloé cheered over the line before switching smoothly to English as a freshly snapped 640x480 webcam picture of her own—waving a highlighter beside a rainy window and a tall stack of Middle French phonology binders—popped onto Alex's monitor. "Sarah! Alex typed all afternoon on Omni-Q about how badly you two crushed the memory-recall presentation today! Honestly, thank you for keeping him fed and out of trouble while I'm stuck conjugating fourteenth-century verbs in the rain."
 
-"Please, he's the one rescuing my standard-deviation formulas in the library," Sarah smiled warmly into the camera. "And don't let him fool you, Chloé—ten minutes before nine every single night he starts checking his watch like an air-traffic controller waiting for Seattle to call. Megan and I are officially vacating the premises for cobbler so you two have the room."
+"Please, he's the one rescuing my standard-deviation formulas in the library," Sarah smiled warmly toward the speakerphone. "And don't let him fool you, Chloé—ten minutes before nine every single night he starts checking his watch like an air-traffic controller waiting for your Omni-Q chime. Megan and I are officially vacating the premises for cobbler so you two have the line."
 
-"<lang="fr-CA" trans="Goodnight, girls—save Alex a piece!">Bonne nuit, les filles—gardez un morceau pour Alex!</lang>" Chloé laughed fondly as Megan flashed a two-finger salute and pulled the bedroom door gently shut behind them, leaving Alex and Chloé in the warm, unshadowed quiet of their nightly sanctuary across three thousand miles—where Chloé's hazel eyes held a bright, secret sparkle she could barely keep behind her teeth with Christmas only nine weeks away.
+"<lang="fr-CA" trans="Goodnight, girls—save Alex a corner piece!">Bonne nuit, les filles—gardez un morceau du coin pour Alex!</lang>" Chloé laughed fondly as Megan flashed a two-finger salute and pulled the bedroom door gently shut behind them, leaving Alex and Chloé in the unshadowed quiet of their nightly speakerphone and bilingual Omni-Q sanctuary across three thousand miles.
 
 ***
 
-#### Christmas Eve Joy & Courthouse Sunshine
+#### November 27, 2003 — Thanksgiving Speakerphone & The Blue Folder
+
+Six weeks later, golden spiced aroma filled the Miller dining room on Lisa Court as Thanksgiving afternoon gathered James, Emily, Thomas, Sophie, Megan, and Alex around one long linen-draped table. Only one chair—the spot straight beside Alex's right wheel—stood conspicuously empty. Because Northwest Pacific University ran on the academic quarter system with Fall Quarter final exams landing barely ten days after the holiday, flying three thousand miles east for a four-day break had been impossible for Chloé.
+
+At five-thirty Eastern—half past two in the rainy Snohomish afternoon—James set the cordless handset on speakerphone in the center of the table right after Emily emailed Lynnwood a cheerful USB webcam snapshot of the entire group holding up a hand-lettered poster from Alex: *JOYEUSE ACTION DE GRÂCE, CHLOÉ — SAVE ROOM FOR RÉVEILLON!*
+
+"<lang="fr-CA" trans="You guys are trying to make my grocery-store turkey jealous on purpose!">Vous essayez de rendre ma dinde d'épicerie jalouse exprès!</lang>" Chloé teased over the speakerphone, sending back a quick webcam still of herself toasting them with a mug of hot spiced cider at her study desk.
+
+To everyone else around the table, her laugh sounded bright and steady. To Alex—who knew every half-beat breath of Chloé Mason's voice better than his own heartbeat—there was a faint, unmistakable catch hidden underneath her cheerfulness, a quiet homesick hollowness right before she promised to study hard for finals and hung up the line.
+
+<aac>She sounded lonely,</aac> Alex typed quietly to Megan five minutes later while Thomas carved the turkey. <aac>Even with straight A's out there. I hate that she is eating dinner by herself.</aac>
+
+"Only twenty-six days until her Norfolk flight lands, cuz," Megan murmured reassuringly, squeezing his shoulder—though later that night, Alex never heard the hushed, late-hour telephone ring downstairs in the Mason kitchen after he had gone to sleep.
+
+Stranger still, over the first two weeks of December, the wistful weight in Chloé's voice vanished completely, replaced during their nightly Omni-Q chats by an electric, barely contained giddiness she blamed entirely on finishing her phonology term papers. The following Tuesday at noon inside the Kempsville Building café, Sarah casually slid her own Spring 2004 CCHR registration sheet across the booth over chocolate milk and asked to peek at Alex's blue spring advising folder while he double-checked one of her statistics tables; twenty-four hours after that, Megan dropped by Lisa Court with hot soft pretzels and lingered curiously beside the printed Spring 2004 class confirmation pinned to his bedroom corkboard.
+
+Absorbed in studying for his own CCHR computer-science and psychology finals—and already counting down the hours until Chloé's December twenty-third flight home for Winter Break—Alex never connected a single dot.
+
+### Part 2: Chloé's Christmas Eve Surprise & Le Réveillon on Lisa Court
+
+**Date:** 2003-12-24 at 17:15 America/New_York
+
+![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg)
+
+#### December 24, 2003 — The Red-Twine Envelope & Le Réveillon
 
 Pine garlands, baking spices, and bilingual laughter spilled across both neighboring yards on Lisa Court by late afternoon on Christmas Eve, December 24, 2003. Next door in the Mason kitchen, Mémère Madeleine stood guard over four golden-crusted *tourtières* cooling beside Aunt Geneviève's sugar pies while Uncle David Leclerc and cousins Mathieu and Isabelle debated tonight's Montréal Voyageurs versus Boston Brawlers broadcast with James and Thomas.
 
 Inside Alex's quiet bedroom across the lawn, though, Chloé—whose Gateway Airlines flight from Sea-Tac had landed in Norfolk late the night before—sat cross-legged on the edge of his bed holding a crisp white envelope tied in simple red baker's twine.
 
-"Okay, I know Mémère's rule says nobody opens their one Christmas Eve present until after the *tourtière*," Chloé said, her voice trembling slightly with pure, irrepressible excitement as Alex rolled close beside his desk, "but I've been sitting on this envelope since November fourth and if I wait four more hours I'm actually going to combust."
+"Okay, I know Mémère's rule says nobody opens their one Christmas Eve present until after the *tourtière*," Chloé said, her voice trembling slightly with pure, irrepressible excitement as Alex rolled close beside his desk, "but I've been sitting on this secret since Thanksgiving night and if I wait four more hours I'm actually going to combust."
 
-Smiling in curious amusement, Alex took the envelope from her fingers, slipped off the red twine, and unfolded two laser-printed sheets bearing the official seal of the Community College of Hampton Roads.
+Smiling in curious amusement, Alex took the envelope from her fingers, slipped off the red twine, and unfolded three laser-printed sheets.
 
-Page one was an unconditional Spring 2004 admission letter addressed to Chloé Angélique Mason. Page two was her paid, finalized fifteen-credit Virginia Beach Campus class schedule—Calculus I, English Composition II, General Biology with Lab, and Archival Foundations—matching Alex's own spring timetable down to the exact room numbers and thirty-minute lunch breaks.
+Page one was Chloé's official Northwest Pacific University Fall Quarter grade report—four straight A's, 4.00 cumulative GPA, stamped *COMPLETED IN GOOD STANDING*. Page two was an unconditional Spring 2004 admission letter from the Community College of Hampton Roads addressed to Chloé Angélique Mason. And page three was her paid, finalized fifteen-credit Virginia Beach Campus class schedule—Calculus I, English Composition II, General Biology with Thursday Lab, and Archival Foundations—matching Alex's own spring timetable down to every single five-digit section number, classroom building, and thirty-minute lunch break.
 
 Alex's breath caught completely in his throat. Looking up from the crisp black ink to Chloé's shining, expectant face, he brought trembling fingers to his Quantum Communicator XT.
 
-<aac><lang="fr-CA" trans="Chloé... you withdrew from NPU? For good?">Chloé... tu t'es retirée de NPU? Pour de bon?</lang></aac>
+<aac><lang="fr-CA" trans="Chloé... you left NPU? And how did you get my exact section numbers?">Chloé... tu as quitté NPU? Et comment as-tu eu mes numéros de section exacts?</lang></aac>
 
-Chloé slid off the edge of the mattress onto her knees right beside his spoked wheel, resting both warm palms over his hands on the armrest. "<lang="fr-CA" trans="All autumn, every night when we hung up our video call, I realized the exact same thing,">Tout l'automne, chaque soir quand on raccrochait notre appel vidéo, je réalisais exactement la même chose,</lang>" she whispered, happy tears brightening her lashes. "<lang="fr-CA" trans="Seattle is gorgeous, Alex, and someday when we're ready, we'll go back out there together. But my dream school isn't a zip code or a fancy building—it's sitting right beside you.">Seattle est magnifique, Alex, et un jour quand on sera prêts, on y retournera ensemble. Mais mon école de rêve, ce n'est pas un code postal ou un bel édifice—c'est d'être assise juste à côté de toi.</lang>"
+Chloé slid off the edge of the mattress onto her knees right beside his spoked wheel, resting both warm palms over his hands on the armrest as happy tears brightened her lashes.
 
-Switching to English with a radiant, watery laugh, she tapped the schedule sheet on his lap. "Besides, I heard from a very reliable psychology partner that the Kempsville café has pretty great chocolate milk, and I refuse to miss another semester of it. Merry Christmas, partner. I'm home."
+"<lang="fr-CA" trans="Remember Thanksgiving afternoon when we hung up the speakerphone and I told you my grocery-store turkey was fine?">Tu te souviens de l'après-midi de Thanksgiving quand on a raccroché le téléphone et que je t'ai dit que ma dinde d'épicerie était correcte?</lang>" she whispered softly. "<lang="fr-CA" trans="I sat at my desk looking at that webcam picture your mom sent of all of you, and I cried my eyes out, Alex. Even knowing you were happy and thriving with Sarah and Megan—especially knowing you were fine—I realized how miserable I was three thousand miles away without you.">Je me suis assise à mon bureau en regardant cette photo webcam que ta mère avait envoyée de vous tous, et j'ai pleuré toutes les larmes de mon corps, Alex. Même en sachant que tu étais heureux avec Sarah et Megan—surtout en sachant que tu allais bien—j'ai réalisé à quel point j'étais malheureuse à trois mille milles sans toi.</lang>"
 
-Unclouded joy—pure, sunlit, and untouched by a single ounce of fear—rushed through Alex's chest as he pulled Chloé into a tight, fierce embrace right before the two of them rolled next door into the noisy warmth of *Le Réveillon* to break the news to a cheering roomful of Millers, Masons, and Leclercs.
+She let out a watery, joyful laugh, squeezing his fingers tighter as she switched to English. "I called my parents that night ready to pack my bags on Black Friday—and your parents, my parents, Megan, and Sarah all teamed up on me! None of them wanted me to drop out mid-quarter and ruin my grades, so they made me swear to stay at NPU through finals week and lock in that four-point-oh first. Meanwhile, Sarah copied your five-digit CCHR codes out of your blue folder while you were checking her stats homework at the café, Megan verified your corkboard, and your dad emailed the list to Lynnwood so I could register forty minutes after my last exam!"
 
-Ten days later, around the Millers' Sunday dining table in the first week of January 2004, James, Emily, Thomas, and Sophie laid out one thoughtful, forward-looking proposal before the spring semester began: a practical civil marriage of convenience so that as eighteen-year-old adults—now in Virginia and someday out west—Chloé would permanently hold indisputable hospital next-of-kin authority and spousal health-insurance eligibility to protect Alex.
+Alex stared from the 4.00 transcript to the identical section codes on his lap, his mind reeling as Sarah's casual cafe question and Megan's pretzel visit suddenly clicked into one glorious, loving conspiracy.
 
-With zero shadow tainting the word, Alex and Chloé agreed with bright, steady smiles in less than five minutes. On Monday morning, January 5, 2004, inside a sunlit chamber at the Virginia Beach Circuit Courthouse, Chloé wore a simple sky-blue dress, Best Woman Megan Carter proudly handed over two slender gold bands, and right beside the beaming Millers, Masons, and Leclercs on the front oak bench sat Sarah Jenkins in her sage-green coat—applauding wholeheartedly for the two best friends whose harbor had stayed unbroken.
+"Seattle is gorgeous, Alex, and someday when we're both ready, we'll go back out there together with clean transcripts," Chloé smiled, tapping the schedule sheet against his knee. "Right now, my dream school isn't a zip code—it's sitting right beside you in every single class again. Plus, I heard from a very reliable psychology partner that Kempsville has pretty great chocolate milk. Merry Christmas, partner. I'm home for good."
+
+Unclouded joy—pure, sunlit, and untouched by a single ounce of fear—rushed through Alex's chest as he typed <aac>Best conspiracy in history,</aac> and pulled Chloé into a tight, fierce embrace right before the two of them rolled next door into the noisy warmth of *Le Réveillon*—where Mémère Madeleine clapped flour-dusted hands over steaming *tourtières* and Megan grinned shamelessly across the Christmas tree lights at their shared triumph.
+
+### Part 3: A Practical Promise & Courthouse Sunshine
+
+**Date:** 2004-01-05 at 09:30 America/New_York
+
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears beside the family and Sarah Jenkins on the oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
+
+#### January 5, 2004 — A Practical Promise & Courthouse Sunshine
+
+Ten days after *Le Réveillon*, around the Millers' Sunday dining table in the first week of January 2004 while Chloé's grandparents, aunt, uncle, and cousins were still visiting from Stanstead, James, Emily, Thomas, and Sophie laid out one thoughtful, forward-looking proposal before the spring semester began at CCHR.
+
+Opening a neat blue legal folder of dependent-benefit summaries and Virginia hospital proxy rules, James explained calmly how fragile "best friend since childhood" became on paper once college students turned eighteen: as legal adults—both now in Virginia Beach and two years down the road when Alex, Chloé, and newly graduated VDU alumna Megan Carter made their planned move west—hospital intensive-care desks and corporate spousal health-insurance plans recognized only legal next-of-kin and legal spouses automatically across state lines.
+
+"Nobody is rushing you two into pretending your friendship has to change a single inch," Emily added warmly, looking from her son to Chloé. "We simply realized that while both sides of our family are under one roof, signing a practical civil marriage license puts an unbreakable legal shield around what you two have already chosen."
+
+With zero shadow tainting the word, Alex and Chloé exchanged one steady, knowing smile across their matching Spring 2004 CCHR binders and agreed in less than five minutes—provided Megan stood beside Alex's wheel as Best Woman and Sarah Jenkins got a front-row invitation for Monday morning.
+
+At nine-thirty on Monday, January 5, 2004, crisp winter sunshine poured through the tall windows of a wood-paneled civil chamber at the Virginia Beach Circuit Courthouse. Wearing a modest cornflower-blue wool dress, Chloé stood beside Alex's spoked silver manual wheelchair, lacing her fingers warmly through his before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter stepped forward to present two slender gold bands.
+
+On the front oak bench right beside the beaming Millers, Masons, and dabbing Mémère Madeleine sat Sarah Jenkins in her sage-green coat—applauding wholeheartedly as Alex steadied the open leather-bound Civil Marriage Register across his tray, watched Megan sign the witness line, and rolled out into the bright January morning side by side with Chloé Angélique Miller, ready to walk into every class of Spring 2004 together.
 
 # Three at the Study Table & Our Virginia Sanctuary
 
@@ -6527,7 +6591,7 @@ Alex braked smoothly six feet back, keeping open pavement between them. Neither 
 
 <aac>Anything you want to say to me, you can say right here,</aac> Alex's Quantum Communicator XT replied evenly. <aac>Friday night showed me this isn't working, Vera.</aac>
 
-Vera let out a bitter, derisive laugh that drew startled glances from students passing toward nine-fifteen and ten o'clock lectures. "Oh, *this* isn't working? Please, Alex! You sit in your room pining every single night on webcam over some French girl in Washington who ditched you the second she got into a real university, while I'm actually *here* trying to make a man out of you—and you let your cousin treat you like a helpless little kid tethered to that stupid talking box!"
+Vera let out a bitter, derisive laugh that drew startled glances from students passing toward nine-fifteen and ten o'clock lectures. "Oh, *this* isn't working? Please, Alex! You sit in your room pining every single night on Omni-Q trading little webcam pictures with some French girl in Washington who ditched you the second she got into a real university, while I'm actually *here* trying to make a man out of you—and you let your cousin treat you like a helpless little kid tethered to that stupid talking box!"
 
 There it was—raw, venomous, and stripped of every flattering lie she had ever whispered in his ear. Hearing her insult Chloé and mock his voice in the same breath didn't make Alex shrink anymore; it washed away the very last trace of guilt in his heart.
 
@@ -6539,65 +6603,69 @@ His fingers moved across the keys without a single tremor.
 
 By noon, Dr. Albright had permanently reassigned Vera's seminar seating to opposite ends of the lecture room, and a uniformed campus officer had informed Vera at her bumper that loitering near the accessible drop-off zone would result in an immediate trespass citation.
 
-Rolling back into the sunny quiet of the CCHR library beside Sarah and Megan, Alex took a deep, clean breath that reached all the way to the bottom of his lungs. He hadn't lost anything real—and he couldn't wait for tonight's video call with Lynnwood.
+Rolling back into the sunny quiet of the CCHR library beside Sarah and Megan, Alex took a deep, clean breath that reached all the way to the bottom of his lungs. He hadn't lost anything real—and he couldn't wait for tonight's speakerphone call and Omni-Q chat with Lynnwood.
 
 ## The True Christmas Surprise
 
-### Chloé's Christmas Eve Secret & A Practical Promise
+### Part 1: Chloé's Christmas Eve Secret & Le Réveillon on Lisa Court
 
 **Date:** 2003-12-24 at 17:30 America/New_York
 
-![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg)
 
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
+#### December 24, 2003 — The Christmas Eve Surprise
 
-#### The Christmas Eve Surprise
-
-"No peeking until the browser finishes loading!" Chloé laughed, holding one palm playfully in front of the glowing screen of her MagnaByte laptop on Alex's bedroom desk while raindrops tapped lightly against the December windowpane outside.
+"No peeking until the page finishes opening!" Chloé laughed, holding one palm playfully in front of the glowing display of her MagnaByte laptop on Alex's bedroom desk while raindrops tapped lightly against the December windowpane outside.
 
 Across the green winter lawn on Lisa Court, every window of the Mason house blazed golden against the early Christmas Eve dusk. Even from next door, Alex could almost smell Mémère Madeleine's savory spiced pork *tourtières* baking alongside sugar pies while Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle argued cheerfully with Thomas Mason over tonight's Montréal Voyageurs versus Boston Brawlers broadcast.
 
 Inside Alex's quiet bedroom, though, it was just the two of them for ten stolen minutes before the holiday feast began—the first afternoon Chloé had been back on Virginia soil since her Gateway Airlines flight touched down at Norfolk International the night before.
 
-All autumn, after Megan's timely Friday-night fry delivery had booted Vera Kowalski cleanly out of Alex's life, October and November had passed in a warm, steady rhythm: spirited VDU Open House weekends with Megan at Monarch Commons, straight A's alongside Sarah Jenkins in psychology, and long, unhurried late-night video calls across three time zones with Lynnwood. Yet every time Alex had asked Chloé over the past three weeks about her Winter Quarter linguistics seminar list at North Pacific University, she had gotten an unmistakable, secretive little crinkle at the corner of her hazel eyes.
+All autumn, after Megan's timely Friday-night fry delivery had booted Vera Kowalski cleanly out of Alex's life, October and November had passed in a warm, steady rhythm: spirited VDU Open House weekends with Megan at Monarch Commons, straight A's alongside Sarah Jenkins in psychology, and long, unhurried late-night Omni-Q instant-messenger sessions and speakerphone laughs across three time zones with Lynnwood, punctuated by still photos snapped on their clip-on USB webcams. Only once—on Thanksgiving afternoon when the whole Lisa Court table had dialed her Lynnwood landline on speakerphone right before NPU Fall Quarter finals—had Alex caught a quiet, homesick catch beneath her brave laugh, followed in early December by an electric, secretive bounce in her messages whenever he asked about her Winter Quarter linguistics list.
 
 Now Chloé lowered her hand from the laptop screen and stepped half a pace aside, her heart visibly fluttering in her throat.
 
 "Merry Christmas, Alex," she whispered.
 
-Alex leaned forward in his manual wheelchair, expecting an airline voucher for Spring Break or maybe tickets to a summer concert. Instead, his eyes registered the unmistakable maroon-and-navy banner across the top of the browser window: the official student registration portal of the Community College of Hampton Roads, Virginia Beach Campus.
+Alex leaned forward in his spoked manual wheelchair, expecting an airline voucher for Spring Break or maybe tickets to a summer concert. Instead, his eyes registered two open windows side by side: on the left, Chloé's official NPU Fall Quarter transcript showing four straight A's and *COMPLETED IN GOOD STANDING*; on the right, the maroon-and-navy banner of the Community College of Hampton Roads, Virginia Beach Campus.
 
-Beneath the header, stamped *CONFIRMED — SPRING 2004*, sat Chloé Angélique Mason's full fifteen-credit course schedule—English Composition II, Calculus I, General Biology I with Thursday afternoon lab, and Introduction to Archival Science—every single section code and classroom building an exact, deliberate mirror of Alex's own spring schedule.
+Beneath the header, stamped *CONFIRMED — SPRING 2004*, sat Chloé Angélique Mason's full fifteen-credit course schedule—English Composition II, Calculus I, General Biology I with Thursday afternoon lab, and Introduction to Archival Science—every single five-digit section code and classroom building an exact, deliberate mirror of Alex's own spring schedule.
 
 For five full seconds, Alex couldn't even move his fingers to his keypad. He stared at the section numbers, then up at Chloé's flushed, radiant, slightly nervous face.
 
-<aac><lang="fr-CA" trans="Chloé... what is this? Your scholarship at NPU—">Chloé... qu'est-ce que c'est? Ta bourse à NPU—</lang></aac> his Quantum Communicator XT breathed softly in their shared safe language.
+<aac><lang="fr-CA" trans="Chloé... what is this? Your scholarship at NPU—and how did you get my exact class codes?">Chloé... qu'est-ce que c'est? Ta bourse à NPU—et comment as-tu eu mes codes de cours exacts?</lang></aac> his Quantum Communicator XT breathed softly in their shared safe language.
 
-Chloé dropped smoothly to her knees beside his left wheel so their eyes were level, wrapping both warm hands over his knuckles on the armrest. "<lang="fr-CA" trans="I applied in early November, Alex—right after midterm exams, weeks before finals even started,">J'ai fait ma demande au début de novembre, Alex—juste après les examens de mi-session, des semaines avant même le début des finales,</lang>" she said, her voice thick with joyful conviction. "<lang="fr-CA" trans="I loved the trees in Puget Sound, and I loved the library, and someday we're going back there together. But waking up three thousand miles away from you every morning taught me something I didn't need four years to figure out.">J'aimais les arbres à Puget Sound, et j'aimais la bibliothèque, et un jour on va y retourner ensemble. Mais me réveiller à trois mille milles de toi chaque matin m'a appris quelque chose qui ne me prenait pas quatre ans à comprendre.</lang>"
+Chloé dropped smoothly to her knees beside his left wheel so their eyes were level, wrapping both warm hands over his knuckles on the armrest. "<lang="fr-CA" trans="Thanksgiving night in Lynnwood—right after we hung up the speakerphone and I stared at that webcam snapshot your mom sent of all of you—I cried for an hour and realized how miserable I was without you,">Le soir de Thanksgiving à Lynnwood—juste après qu'on a raccroché le téléphone et que j'ai fixé cette photo webcam que ta mère avait envoyée de vous tous—j'ai pleuré pendant une heure et j'ai réalisé à quel point j'étais malheureuse sans toi,</lang>" she said, her voice thick with joyful conviction. "<lang="fr-CA" trans="I called my parents ready to fly home the next morning, and your parents, my parents, Megan, and Sarah all teamed up on me! None of them wanted me to drop out mid-quarter and ruin my grades, so they made me promise to finish my NPU finals with straight A's first—while Sarah and Megan copied your Spring 2004 CCHR codes behind your back and your parents emailed them out west so I could register in every single class you're in!">J'ai appelé mes parents prête à rentrer le lendemain matin, et tes parents, mes parents, Megan et Sarah se sont tous ligués contre moi! Aucun d'eux ne voulait que j'abandonne en plein trimestre et que je ruine mes notes, alors ils m'ont fait promettre de finir mes examens finaux à NPU avec des A d'abord—pendant que Sarah et Megan copiaient tes codes CCHR du printemps 2004 dans ton dos et que tes parents les envoyaient par courriel pour que je m'inscrive dans chacun de tes cours!</lang>"
 
-She squeezed his fingers, a bright, tearful smile breaking across her face as she switched to English. "My dream school isn't a place, Alex. It's you. I packed up my Lynnwood apartment on Tuesday, shipped my four boxes of books home by ground courier, and turned in my keys before I got on the plane. I'm not flying back in January. I'm already home."
+She squeezed his fingers, a bright, tearful smile breaking across her face as she switched to English. "My dream school isn't a place, Alex. It's you. I aced my last phonology blue book on December twelfth, registered at CCHR forty minutes later, shipped my four boxes of books home by ground courier, and turned in my Lynnwood keys before I got on the plane. I'm not flying back in January. I'm already home."
 
 Overwhelmed, unshadowed tears spilled past Alex's lower lashes—tears with zero terror or grief behind them, only the sheer, dizzying wonder of being chosen completely and freely in the light. Releasing one hand only long enough to tap three words—<aac>Best Christmas ever,</aac>—he leaned forward and wrapped both arms tightly around Chloé's shoulders, burying his face against the soft wool of her sweater while she laughed and hugged him back with all her strength.
 
-Twenty minutes later, when the two of them burst through the front door of the Mason house with Megan right behind them, the announcement set off a second celebration louder than New Year's Eve.
+Twenty minutes later, when the two of them burst through the front door of the Mason house with co-conspirator Megan grinning shamelessly right behind them, the announcement set off a second celebration louder than New Year's Eve.
 
 Mémère Madeleine clapped both flour-dusted hands together in delight. "<lang="fr-CA" trans="Good! Sensible girl! Nobody studies properly with half their heart in another time zone!">Bon! Une fille sensée! Personne n'étudie comme du monde avec la moitié de son cœur dans un autre fuseau horaire!</lang>"
 
 Around the crowded *Le Réveillon* dining table—where healthy, glowing Alex happily polished off a generous wedge of steaming *tourtière*, a scoop of Emily's green bean casserole, and a tall, frosty glass of milk—the Montréal Voyageurs and Boston Brawlers traded goals on the living room television while Alex and Megan sporting their black-and-gold Brawlers caps traded merciless, laughing banter with Chloé and Uncle David all the way to midnight gift-opening.
 
-***
+### Part 2: A Practical Promise & Courthouse Sunshine
 
-#### A Practical Promise
+**Date:** 2004-01-05 at 09:30 America/New_York
 
-Snow flurries dusted the bare crape myrtles along Lisa Court on the first Saturday afternoon of January 2004 when James and Emily Miller invited Thomas, Sophie, Chloé, and Megan around the dining table over a fresh pot of French-press coffee.
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
 
-"Now that Chloé is officially staying in Tidewater and you two are tackling CCHR side by side on Monday morning," Thomas Mason said, folding his hands thoughtfully on the tablecloth, "your mothers, James, and I wanted to put a practical adult question on the table while Chloé's grandparents and aunt and uncle are still in town."
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
+
+#### January 5, 2004 — A Practical Promise
+
+Snow flurries dusted the bare crape myrtles along Lisa Court on the first Saturday afternoon of January 2004 when James and Emily Miller invited Thomas, Sophie, Chloé, and newly graduated VDU alumna Megan around the dining table over a fresh pot of French-press coffee.
+
+"Now that Chloé is officially staying in Tidewater and you two are tackling every CCHR class side by side on Monday morning," Thomas Mason said, folding his hands thoughtfully on the tablecloth, "your mothers, James, and I wanted to put a practical adult question on the table while Chloé's grandparents and aunt and uncle are still in town."
 
 James opened a neat blue legal folder containing dependent-coverage summaries from his employer's benefits office alongside Virginia hospital proxy forms. "As long as Alex is enrolled full-time, my health plan covers him until he graduates," James explained calmly. "After that—especially when the three of you eventually make your move out west—employer insurance rules and emergency-room next-of-kin laws get rigid fast. A roommate or childhood best friend can be kept out of an ICU bay and can't put Alex on a spousal health policy. A legal spouse can do both automatically, in every state."
 
 Emily looked tenderly from Alex to Chloé. "There is zero rush and zero pressure, sweethearts. Nobody is asking you two to pretend your relationship is anything different from the wonderful partnership it already is. We simply wanted you to know the option exists."
 
-Across the oak table, Alex and Chloé exchanged a single, long look—eight years of shared homework notebooks, shared movie nights, French idioms whispered on school buses, and the quiet, unbreakable loyalty sitting right there on Chloé's Spring 2004 CCHR schedule. Because neither trauma nor panic clouded the room, the proposal felt as natural and sturdy as putting a roof over a house they had already built.
+Across the oak table, Alex and Chloé exchanged a single, long look—eight years of shared homework notebooks, shared movie nights, French idioms whispered on school buses, and the quiet, unbreakable loyalty sitting right there on Chloé's duplicated Spring 2004 CCHR schedule. Because neither trauma nor panic clouded the room, the proposal felt as natural and sturdy as putting a roof over a house they had already built.
 
 "Honestly?" Chloé said, a warm, steady smile curving her lips as she reached for Alex's hand. "I already plan on being wherever Alex is for the rest of our lives anyway. Making sure no hospital clerk or insurance company can ever get in our way just sounds like good common sense."
 
@@ -6609,7 +6677,7 @@ Alex grinned so wide his eyes crinkled behind his frames. Turning slightly in hi
 
 Megan let out a watery laugh, swiping at the corner of one eye before thumping a fist lightly against her chest. "Honored to serve, Mr. Miller. And I'm picking out the rings tomorrow morning so you two nerds don't accidentally buy matching lug nuts."
 
-Two mornings later, on Monday, January 5, 2004, inside a quiet sunlit chamber at the Virginia Beach Circuit Courthouse surrounded by Millers, Masons, and cheering Québécois Leclercs, Alex and Chloé exchanged simple gold bands and calm, earnest vows—walking out into the crisp January sunshine legally, joyfully united for every mile ahead.
+Two mornings later, on Monday, January 5, 2004, inside a quiet sunlit chamber at the Virginia Beach Circuit Courthouse surrounded by Millers, Masons, Sarah Jenkins, and cheering Québécois Leclercs, Alex and Chloé exchanged simple gold bands and calm, earnest vows—walking out into the crisp January sunshine legally, joyfully united for every mile ahead.
 
 # Building Our Virginia Sanctuary
 
@@ -6997,11 +7065,11 @@ The moment the words were spoken, he saw a flicker of cold, possessive triumph i
 
 ## Lingering Connections, Looming Threats
 
-### The Video Call Interruption & A Secret Rebellion
+### The Interrupted Call & A Secret Rebellion
 
 **Date:** 2003-10-03 at 16:30 America/New_York
 
-#### The Video Call Interruption
+#### The Interrupted Call
 
 The late afternoon sun of Fall 2003 cast long shadows across Lisa Court as Vera’s Holt Automotive sedan pulled up in front of the Miller house. This was it – her first visit to Alex’s home.
 
@@ -7009,21 +7077,21 @@ Emily Miller opened the door with a warm, welcoming smile. "Vera, dear, come in!
 
 "Thank you so much for having me, Mrs. Miller," Vera said, her voice exuding charm as she presented Emily with a small potted chrysanthemum.
 
-Alex watched as Vera followed his mother towards the kitchen, already making herself agreeable. He knew his scheduled video call with Chloé was coming up soon. A few minutes later, as Vera and Emily chatted, Alex navigated his wheelchair to the desk where his computer was set up. He opened the video call application, his fingers moving with familiar speed.
+Alex watched as Vera followed his mother towards the kitchen, already making herself agreeable. He knew his scheduled Friday call and Omni-Q check-in with Chloé was coming up soon. A few minutes later, as Vera and Emily chatted, Alex navigated his wheelchair to the desk where his computer and cordless speakerphone handset sat. Opening his Omni-Q chat window—where Chloé had just dropped a freshly snapped still photo from her clip-on USB webcam showing her grinning beside a stack of linguistics textbooks—he tapped the speakerphone key to connect the line.
 
 The living room was soon filled with the cheerful, familiar sound of Chloé Mason’s voice. Their conversation was light and easy, a cherished ritual that bridged the miles.
 
-"...so then Professor Abernathy actually tried to explain quantum entanglement using sock puppets!" Chloé was saying from her dorm room, laughing. "It was… memorable!"
+"...so then Professor Abernathy actually tried to explain quantum entanglement using sock puppets!" Chloé was saying from her apartment in Lynnwood, laughing over the speakerphone. "It was… memorable!"
 
-Alex grinned, typing quickly on his AAC: <aac>He did not! Sock puppets? That is amazing.</aac>
+Alex grinned, typing quickly on his AAC right beside the handset: <aac>He did not! Sock puppets? That is amazing.</aac>
 
 Vera, who had been ostensibly helping Emily, appeared in the living room doorway. "Alex," her voice cut in sharply. "Are you still on the phone with *her*? We were supposed to watch that movie I brought over."
 
 Alex startled, his smile faltering. <aac>Just finishing up, Vera,</aac> he typed.
 
-Chloé, on screen, picked up on the sudden tension. "Hey Alex, no worries if you need to go! We can talk later, okay?"
+Chloé, hearing the sudden shift over the open line, picked up on the tension immediately. "Hey Alex, no worries if you need to go! We can talk later, okay?"
 
-"No, it's fine," Vera said, her voice dripping with false sweetness as she positioned herself in the webcam's view. "I just think it's a little rude, Alex, to ignore your *actual* girlfriend for some long-distance high school buddy."
+"No, it's fine," Vera said, her voice dripping with false sweetness as she stepped right behind Alex's desk, eyeing the smiling USB webcam snapshot of Chloé open inside his Omni-Q window. "I just think it's a little rude, Alex, to ignore your *actual* girlfriend to trade little computer pictures with some long-distance high school buddy."
 
 Alex felt a flush of embarrassment. Instinctively, hoping to create a small space of comfort, he switched his AAC to its Québécois French voice: <aac><lang="fr-CA" trans="Chloé, my dear friend, Vera is a little… tense today.">Chloé, ma belle amie, Vera est un peu… tendue aujourd'hui.</lang></aac>
 
@@ -7037,11 +7105,11 @@ Sophie followed, wiping her hands on an apron. "<lang="fr-CA" trans="We're makin
 
 Vera stared, completely bewildered. They all spoke French?
 
-Chloé, on screen, let out a gasp of pure, ecstatic delight. "<lang="fr-CA" trans="No way! Mom, did you use the good cheese curds? The ones we brought back from Stanstead?">Pas possible! Maman, vous avez utilisé les bons fromages en grains? Ceux qu'on a rapportés de Stanstead?</lang>"
+Chloé, over the speakerphone, let out a gasp of pure, ecstatic delight. "<lang="fr-CA" trans="No way! Mom, did you use the good cheese curds? The ones we brought back from Stanstead?">Pas possible! Maman, vous avez utilisé les bons fromages en grains? Ceux qu'on a rapportés de Stanstead?</lang>"
 
 "<lang="fr-CA" trans="Of course!">Bien sûr!</lang>" Sophie confirmed proudly.
 
-James Miller then stepped forward, also addressing Chloé in comfortable Québécois French. "Chloé, *ma fille*, it's good to see your face. Alex, son, please, don't let Vera interrupt your call. You continue chatting with Chloé. Take all the time you need. We don't care if it's in Québécois French or American English – though, frankly, Sophie and Thomas have taught us so well, we rather enjoy hearing the French!" He winked.
+James Miller then stepped forward, also addressing Chloé in comfortable Québécois French. "Chloé, *ma fille*, it's good to hear your voice—and keep sending those Lynnwood snapshots. Alex, son, please, don't let Vera interrupt your call. You continue chatting with Chloé. Take all the time you need. We don't care if it's in Québécois French or American English – though, frankly, Sophie and Thomas have taught us so well, we rather enjoy hearing the French!" He winked.
 
 Vera stared at the Millers, then at Alex, her face a mask of pure indignation and suspicion. This "Chloé" wasn't just some distant friend; she was deeply enmeshed with Alex's entire family, to the point of a shared private language and secret, special food. The feeling of being an outsider, of being actively excluded, was palpable.
 
@@ -7051,9 +7119,9 @@ James Miller turned to Vera, his expression now quite stern. "Vera," he said, "A
 
 Emily then addressed Vera, her polite smile not quite reaching her eyes. "Vera, why don't you come with James and me into the other room? You can tell us about that movie you brought. Alex and Chloé will join us when they're done." Her tone was pleasant, but it was a clear, non-negotiable directive.
 
-Vera looked from James's unyielding expression to Emily's calm but firm one. She saw no allies here. They weren't falling for her victim act. With a huff and a venomous glare at Chloé's smiling image on the screen, Vera stalked out of the room, James and Emily following.
+Vera looked from James's unyielding expression to Emily's calm but firm one. She saw no allies here. They weren't falling for her victim act. With a huff and a venomous glare at Chloé's smiling webcam photo open on the monitor, Vera stalked out of the room, James and Emily following.
 
-Alex let out a shaky breath, the tension slowly ebbing. His parents… they had seen. They had stepped in. They had defended him. He turned back to the computer screen, where Chloé was waiting, her expression a mixture of concern, relief, and wry amusement.
+Alex let out a shaky breath, the tension slowly ebbing. His parents… they had seen. They had stepped in. They had defended him. He turned back to the desk speakerphone and open Omni-Q window, where Chloé had just typed three question marks and waited patiently on the line.
 
 <aac><lang="fr-CA" trans="Thanks for waiting!">Merci d'avoir attendu!</lang></aac> he typed, his relief palpable. <aac><lang="fr-CA" trans="My parents are the best! Vera is… very difficult today.">Mes parents sont les meilleurs! Vera est… très difficile aujourd'hui.</lang></aac>
 
@@ -7065,21 +7133,21 @@ Their conversation resumed, Alex feeling a profound sense of gratitude. Vera had
 
 #### A Dinner of Dissent
 
-An hour later, the five of them were gathered around the Millers' dining table. In the center of the table, on a small stand, the MagnaByte laptop was open, Chloé's smiling face a warm, digital presence. She had her own small meal, a simple salad, ready to eat alongside them from her dorm room three thousand miles away.
+An hour later, the five of them were gathered around the Millers' dining table. At the end of the table sat the cordless speakerphone alongside James's MagnaByte laptop, where Chloé had sent over a playful USB webcam still photo of herself holding up a fork beside a small dorm salad three thousand miles away so she could "eat dinner" alongside them.
 
-The main event arrived with a flourish. Sophie and Emily emerged from the kitchen, carrying a massive platter. It was a beautiful, authentic poutine—a mountain of golden-brown french fries, dotted with fresh, squeaky cheese curds, all smothered in a rich, dark gravy.
+The main event arrived with a flourish. Sophie and Emily emerged from the kitchen, carrying a massive platter. It was a beautiful, authentic poutine—a mountain of golden-brown french fries, dotted with fresh, squeaky cheese curds, all smothered in a rich, dark gravy. James immediately clicked the clip-on USB webcam to send a steaming photo of the platter straight to Lynnwood over Omni-Q.
 
 <aac>Poutine!</aac> Alex's Quantum Communicator XT blared, its synthesized voice full of pure, unadulterated joy.
 
 Thomas Mason's face lit up. "<lang="fr-CA" trans="Ah, magnificent!">Ah, magnifique!</lang>" he declared.
 
-Vera, however, just stared at the platter. She remembered Chloé's excited question from the video call: "*Did you use the good cheese curds? The ones we brought back from Stanstead?*" This wasn't just dinner; this was *Chloé food*. It was a taste of Québec, a symbol of the deep, shared history that connected this entire family, a history she was not a part of.
+Vera, however, just stared at the platter. She remembered Chloé's excited question over the speakerphone: "*Did you use the good cheese curds? The ones we brought back from Stanstead?*" This wasn't just dinner; this was *Chloé food*. It was a taste of Québec, a symbol of the deep, shared history that connected this entire family, a history she was not a part of.
 
 Emily, a gracious hostess, served everyone a generous portion. When she got to Vera, she offered the serving spoon with a polite smile. "Vera, dear? You have to try some. It's a family favorite."
 
 Vera's own smile was a mask of polite, theatrical regret. "Oh, it looks... wonderful," she said, her voice dripping with a false sincerity. "But I couldn't possibly. All that grease and gravy... my stomach is a little sensitive. I think I'll just have a small salad, if that's okay."
 
-The refusal, as polite as it was, landed on the table with the force of a thrown gauntlet. Alex, who was already halfway through his first, delicious bite, stopped, a flicker of confusion on his face. The four parents and Chloé, on the screen, all exchanged a single, knowing look. They saw the move for what it was: a quiet, passive-aggressive act of protest.
+The refusal, as polite as it was, landed on the table with the force of a thrown gauntlet. Alex, who was already halfway through his first, delicious bite, stopped, a flicker of confusion on his face. The four parents exchanged a single, knowing look as Chloé went tactfully quiet on the speakerphone. They saw the move for what it was: a quiet, passive-aggressive act of protest.
 
 Vera watched, her own internal monologue a bitter, venomous stream. *Look at him. Shoveling in that disgusting, foreign food. He loves it. He loves her food. He loves her.* She forced herself to maintain her polite facade. The memory of the late-night rescue, of Megan Carter's cold, dismissive fury, was still fresh in her mind. She would not make another tactical error. She would be the perfect, polite guest, even as she seethed on the inside.
 
@@ -7089,11 +7157,11 @@ The family, for their part, continued their meal, their conversation warm and bi
 
 #### The Slow Encroachment
 
-The weeks following the "Video Call Interruption" saw a subtle but decisive shift. Vera, having been so thoroughly shut down by the Millers' united, bilingual front, changed her tactics. She stopped trying to confront Alex's connection to Chloé at his house and instead began to pull him more and more into her own world.
+The weeks following the interrupted Friday call saw a subtle but decisive shift. Vera, having been so thoroughly shut down by the Millers' united, bilingual front, changed her tactics. She stopped trying to confront Alex's connection to Chloé at his house and instead began to pull him more and more into her own world.
 
 "It's just easier at my place in Portsmouth, sweetie," she'd say, her voice full of a sweet reason that was hard to argue with. "My mom's out most of the time, so we have real privacy. We don't have to worry about... interruptions."
 
-Alex, still smarting from the awkwardness of the video call and desperate to avoid any more conflict, found himself agreeing. He began spending more and more time at her apartment. At first, it was just after their shared class. Then, it was entire afternoons. Soon, he was staying for dinner, and then, more and more frequently, he was spending the entire weekend there.
+Alex, still smarting from the awkwardness of that afternoon and desperate to avoid any more conflict, found himself agreeing. He began spending more and more time at her apartment. At first, it was just after their shared class. Then, it was entire afternoons. Soon, he was staying for dinner, and then, more and more frequently, he was spending the entire weekend there.
 
 His academic work at CCHR began to suffer. An assignment he should have spent Saturday working on was forgotten in the haze of a movie marathon with Vera. A study session was cut short because Vera wanted to go out. He was still passing, but the sharp, focused edge of his intellect was being dulled by the constant distraction.
 
@@ -7111,13 +7179,13 @@ The words—"mousy," "waste so much time"—were a direct, venomous assault on t
 
 #### An Unstable Connection
 
-Vera's campaign of isolation was subtle but relentless. The cherished nightly video calls with Chloé, once a sacred, protected ritual, became a new battleground.
+Vera's campaign of isolation was subtle but relentless. The cherished nightly speakerphone calls and Omni-Q chats with Chloé, once a sacred, protected ritual, became a new battleground.
 
-If Alex was at Vera's apartment, she would invent reasons why the call couldn't happen. "Oh, sweetie, the internet is acting up tonight," she'd say with a dismissive wave of her hand. Or, "I was really hoping we could just have a night to ourselves, Alex. No distractions."
+If Alex was at Vera's apartment, she would invent reasons why he couldn't get online or use the landline. "Oh, sweetie, the dial-up modem is acting up tonight," she'd say with a dismissive wave of her hand. Or, "I was really hoping we could just have a night to ourselves, Alex. No distractions."
 
-When he was at his own home, she would often "coincidentally" call his cell phone right in the middle of his video call with Chloé, creating a jarring interruption he couldn't ignore. The calls that did happen were often strained, with Vera hovering just off-camera, her presence a silent, judgmental weight that made it impossible for Alex to speak freely.
+When he was at his own home, she would often "coincidentally" call his cell phone right in the middle of his evening call or Omni-Q chat with Chloé, creating a jarring interruption he couldn't ignore. Even when they did connect, Vera had a habit of hovering near his shoulder whenever he was at his desk, making his typed replies clipped and guarded.
 
-From her dorm room in Lynnwood, Chloé saw it all. She saw the new, constant tension in Alex's shoulders. She saw the way his eyes would dart nervously off-screen. She saw how their easy, flowing conversations had become stilted and guarded. She knew, with a certainty that made her heart ache with a cold, helpless anger, that Vera was deliberately sabotaging their connection. But she refused to give up. She kept calling, kept her tone light and cheerful, kept being the steady, reliable presence she had always been, a quiet, digital promise that she was still there, waiting for him.
+From her apartment in Lynnwood, Chloé picked up every missing beat. She noticed the long, unnatural pauses before his Omni-Q typing indicator finished a sentence. In the occasional still USB webcam snapshot Alex sent back across the chat window, she saw the new, rigid tension in his shoulders and the way his eyes flicked anxiously toward his bedroom doorway instead of looking straight into the lens. She knew, with a certainty that made her heart ache with cold, helpless anger, that Vera was deliberately sabotaging their connection. Yet she refused to give up—keeping her tone light on the phone, sending bright snapshots from rainy Seattle, and remaining the steady, reliable anchor waiting for him.
 
 Alex, for his part, clung to these fractured connections like a lifeline. Each call, however strained, was a reminder of the safety and unconditional love that was waiting for him. He was miserable, he was scared, but he had a plan. He just had to hold on until Christmas break. When Chloé came home, when they were all together, he would find the courage. He would ask his parents, and Chloé, to help him. He would finally, finally, end things with Vera. He just had to survive until then.
 
@@ -7129,31 +7197,31 @@ The constant interruptions and the growing strain of Vera's presence were taking
 
 One afternoon, he worked up the courage for a small act of rebellion. He told Vera he needed to stay home on Lisa Court to work on a major project for his programming class, a plausible excuse that she reluctantly accepted. The moment he was alone in his own living room, the sense of peace was so profound it almost made him dizzy. He looked at the clock. It was time for his call with Chloé.
 
-When her face appeared on the screen, bright and beloved, he felt a wave of relief so intense it was almost painful. For the first time in weeks, there was no Vera hovering, no threat of a sudden interruption.
+When Chloé's Omni-Q chime sounded and her warm voice came over his desk speakerphone—paired with a freshly clicked webcam snapshot of her smiling warmly under her desk lamp—he felt a wave of relief so intense it was almost painful. For the first time in weeks, there was no Vera hovering, no threat of a sudden interruption.
 
-"Hey, Alex!" she said, her smile warm but her eyes full of a quiet concern. "It's so good to see you. Really see you. How are you?"
+"Hey, Alex!" she said over the speaker, her voice warm yet full of quiet concern. "It's so good to actually have you to myself for ten minutes. Send me a picture so I know you're okay—how are you holding up?"
 
-He typed, his fingers flying, the words a torrent of pent-up frustration and fear. <aac>I hate this, Chloé. I hate it. Vera... she's... too much. I don't know what to do.</aac>
+He clicked a quick webcam still of himself alone in the sunlit room, then typed rapidly, the words a torrent of pent-up frustration and fear. <aac>I hate this, Chloé. I hate it. Vera... she's... too much. I don't know what to do.</aac>
 
-Chloé’s expression softened with a deep, aching empathy. She had been waiting for this, hoping he would finally feel safe enough to tell her the truth. "I know, Alex," she said softly. "I can see it. She's trying to cut you off from everyone."
+Chloé’s voice softened with deep, aching empathy. She had been waiting for this, hoping he would finally feel safe enough to tell her the truth. "I know, Alex," she said softly. "I can tell from every message. She's trying to cut you off from everyone."
 
-She took a deep breath, then a new, determined light entered her eyes. "Alex," she began, "I have something to show you. Something I've been working on. I was waiting for the right time, but I think the right time is now."
+She took a deep breath on the other end of the line. "Alex," she began, a fierce, determined steadiness entering her voice, "check your email inbox right now. I just hit send on something I've been working on—I was going to save it for a surprise, but you need to see it today."
 
-She shared her screen. A moment later, a familiar webpage appeared: the official registration portal for the Community College of Hampton Roads. And on the screen was her official class schedule for the Spring 2004 semester.
+Two seconds later, his mail client chimed. Alex clicked open the attached JPEG screenshot—and stared at a familiar maroon-and-navy webpage header: the official registration portal for the Community College of Hampton Roads, showing Chloé Angélique Mason's confirmed class schedule for the Spring 2004 semester.
 
 Alex stared, his heart stopping for a beat. English Composition. Calculus I. General Biology with Lab. All at the Virginia Beach campus.
 
-<aac>Chloé... what is this?</aac> he typed, his fingers trembling.
+<aac>Chloé... what is this?</aac> he typed into the speakerphone, his fingers trembling.
 
-"It's my new plan," she said, her voice full of a quiet, fierce conviction. "My dream school isn't a place, Alex. It's you. I can't do this for two years. I'm coming home." She pointed to the screen. "I've already been accepted. I've already registered. And I picked these classes because I know you'll need to take them too. Here," she said, bringing up a text document, "are the Class ID numbers. If you want... we can have the same schedule. Just like in high school."
+"It's my new plan," she said over the line, her voice full of quiet, fierce conviction. "My dream school isn't a place, Alex. It's you. I can't do this for two years. I'm coming home as soon as Fall Quarter wraps up." A second file transfer pinged straight into his Omni-Q window—a plain text file named *spring_2004_codes.txt*. "I've already been accepted and registered, and I picked those exact sections because I know you'll need them too. Those are the five-digit Class ID numbers in that text file. If you want... we can have the exact same schedule. Just like in high school."
 
-Alex stared at the screen, at the tangible, undeniable proof of her plan, of her unwavering commitment to him. It was a lifeline, a rescue mission, a future he hadn't dared to hope for, delivered through a video screen. The fear that had been paralyzing him, the fear of being alone, was instantly obliterated by the fierce, powerful truth of her love. He wasn't going to be alone. Chloé was coming home.
+Alex stared at the emailed portal screenshot on his monitor, at the tangible, undeniable proof of her unwavering commitment to him. It was a lifeline, a rescue mission, a future he hadn't dared to hope for. The fear that had been paralyzing him, the fear of being alone, was instantly obliterated by the fierce, powerful truth of her love. He wasn't going to be alone. Chloé was coming home.
 
 ***
 
 #### Vera's "Rescue" Mission
 
-The video call with Chloé left Alex with a profound, secret hope. For the first time in months, he had a concrete, tangible end date for his misery: Christmas break. The knowledge that Chloé was coming home for good was a small, bright flame he carefully guarded in the cold landscape of his life with Vera.
+That afternoon's call and emailed screenshot left Alex with a profound, secret hope. For the first time in months, he had a concrete, tangible end date for his misery: Christmas break. The knowledge that Chloé was coming home for good was a small, bright flame he carefully guarded in the cold landscape of his life with Vera.
 
 He became a better actor. He was more placid, more agreeable. He was counting down the days. Vera, completely unaware of the real reason, misinterpreted his newfound calm. She saw it as proof that *her* influence was finally working, that she was successfully "rescuing" him from the poison of his loneliness and the lingering influence of his "mousy" friend.
 
@@ -7165,7 +7233,7 @@ He was miserable, but Vera saw a happier, more compliant boyfriend. She didn't k
 
 #### A Secret Rebellion
 
-A few days after his life-changing video call with Chloé, Vera was in a particularly "helpful" mood. "Alex, sweetie," she said, sitting beside him as he was on the CCHR website, "I was thinking. We should really get our spring schedules aligned. It'll be so much easier if we're on the same campus."
+A few days after his life-changing call with Chloé, Vera was in a particularly "helpful" mood. "Alex, sweetie," she said, sitting beside him as he was on the CCHR website, "I was thinking. We should really get our spring schedules aligned. It'll be so much easier if we're on the same campus."
 
 She leaned over, pointing to the screen. "Look, the Portsmouth campus has a great English 101 section, and a history class we could take together. It's so much closer to my place. Let's sign you up for these."
 
@@ -7195,7 +7263,7 @@ Throughout his morning classes, his mind was a chaotic whirlwind. He kept replay
 
 He was so distracted that he barely registered the lectures. He was completely unsure how he was managing to keep his plan a secret, to maintain a mask of normalcy. His entire being was focused on the final class of the day, the 2:00 PM Student Development course, the one he shared with her. It felt less like a class and more like a final countdown to a confrontation.
 
-As he wheeled himself to the classroom, the anxiety was a physical thing, a cold, coiling serpent in his gut. But then, a different thought, a better one, cut through the fear. He thought of Megan’s unwavering, uncomplicated hugs. He thought of the sound of Chloé’s voice on their video calls, a warm, steady anchor across three thousand miles. He thought of the weekend ahead: a quiet dorm room, bad sci-fi movies, and the simple, profound peace of being with someone who didn’t demand anything from him, who just… loved him.
+As he wheeled himself to the classroom, the anxiety was a physical thing, a cold, coiling serpent in his gut. But then, a different thought, a better one, cut through the fear. He thought of Megan’s unwavering, uncomplicated hugs. He thought of the sound of Chloé’s voice over the speakerphone and her nightly Omni-Q messages, a warm, steady anchor across three thousand miles. He thought of the weekend ahead: a quiet dorm room, bad sci-fi movies, and the simple, profound peace of being with someone who didn’t demand anything from him, who just… loved him.
 
 The thought was a powerful, fortifying force. The fear didn’t vanish, but for the first time, it was balanced by a fierce, protective desire for something better. He had been worn down by weeks of her passive aggression and her subtle attempts to isolate him. He was tired of being managed. He had made a plan with his cousin, and he was going to see it through, no matter what Vera said.
 
@@ -7273,9 +7341,9 @@ When Megan pulled into the Miller driveway, the front doors of both houses opene
 
 The parents all observed the stark, immediate change in Alex. The guarded, weary tension he carried like a shield around Vera was gone, replaced by a genuine, relaxed happiness as he chatted with his cousin.
 
-They all gathered in the Millers' living room. "Before you two get packing," Sophie said, her eyes twinkling, "we thought someone might want a phone call." She gestured to the laptop already set up on the coffee table, a video call window open. Chloé’s smiling face filled the screen, life-sized and beautifully clear.
+They all gathered in the Millers' living room. "Before you two get packing," Sophie said, her eyes twinkling, "we thought someone might want a phone call." She gestured to the cordless speakerphone beside the MagnaByte laptop on the coffee table, where Omni-Q was open to a freshly received USB webcam snapshot of Chloé beaming brightly from her Lynnwood desk.
 
-"Hey, you guys!" Chloé's voice chirped from the speakers, a bright, welcome sound. "Megan, you're a lifesaver. Thank you for springing him."
+"Hey, you guys!" Chloé's voice chirped warm and clear over the speakerphone. "Megan, you're a lifesaver. Thank you for springing him."
 
 The call began as a warm, chaotic, multi-generational affair. The parents caught up with Chloé, asking about her classes and life at NPU. Megan shared a funny story about one of her VDU professors. But everyone in the room instinctively understood that this call was really for two people. Slowly, the parents’ chatter subsided, and they became a quiet, supportive audience, giving Alex the space he needed.
 
@@ -7287,13 +7355,13 @@ The conversation, now just between Alex and Chloé, was mostly in English for Me
 
 <aac>Better now,</aac> he typed. <aac>This weekend is good. Megan is here.</aac>
 
-Chloé’s smile was full of gratitude as she looked at Megan. "I'm so glad. I've been so worried."
+"I'm so glad," Chloé said warmly over the line. "I've been so worried."
 
 Alex, wanting to connect with her on a deeper level, switched to their shared, safe language. His fluency was now remarkable, nearly flawless after years of practice.
 
 <aac><lang="fr-CA" trans="Hi, Chloé,">Salut, Chloé,</lang></aac> his device voiced in its Québécois French synthesizer. <aac><lang="fr-CA" trans="I miss you. How are your classes?">Tu me manques. Comment vont tes cours?</lang></aac>
 
-A look of pure, unadulterated joy washed over Chloé’s face. Hearing his voice in her "heart language," even through a speaker three thousand miles away, was a profound comfort. She replied in kind, their conversation flowing into a rapid, intimate exchange that was just for them. They talked for nearly an hour, an easy, rambling conversation that was a lifeline for them both, a powerful reminder of their unbreakable bond. The other family members just watched, content to witness the quiet, powerful connection that was the center of their universe.
+Pure, unadulterated joy warmed Chloé’s voice on the other end of the line. Hearing his voice in her "heart language," even through a speakerphone three thousand miles away, was a profound comfort. She replied in kind, their conversation flowing into a rapid, intimate exchange that was just for them. They talked for nearly an hour, an easy, rambling conversation that was a lifeline for them both, a powerful reminder of their unbreakable bond. The other family members just watched, content to witness the quiet, powerful connection that was the center of their universe.
 
 When the call was finally over, a sense of deep peace had settled over Alex. He felt recharged, his emotional batteries filled by the simple, powerful act of connecting with his other half.
 
@@ -7431,13 +7499,13 @@ After the wonderfully terrible sci-fi movie ended, and Alex’s genuine laughter
 
 Alex gave her a look of profound, almost painful gratitude and nodded vigorously.
 
-Megan quickly set up her MagnaByte laptop on the coffee table. A moment later, Chloé’s bright, smiling face filled the screen. “Hey, you two!” she said, her voice a wave of pure warmth. “Having fun on your big adventure?”
+Megan quickly set her MagnaByte laptop on the coffee table with her small clip-on USB webcam perched atop the lid, logged into Omni-Q, and dialed Lynnwood on the cordless speakerphone. A moment later, Chloé’s voice rang out like pure sunshine while a fresh still photo of her smiling under her desk lamp popped into the chat window. “Hey, you two!” Chloé cheered over the speaker. “Having fun on your big adventure?”
 
-“We are,” Megan said, settling onto the sofa next to Alex. She wrapped a firm, supportive arm around his shoulders, pulling him into a close hug.
+“We are,” Megan grinned, settling onto the sofa next to Alex. Wrapping a firm, supportive arm around his shoulders in a close hug, Megan reached forward and clicked the shutter button on her USB webcam, sending the warm snapshot of the two of them tucked side by side straight across Omni-Q to Washington.
 
-Alex didn't realize it consciously, but in that moment, he was testing Chloé. Vera's poison had made him terrified of female affection, and he needed to see, with his own eyes, how Chloé would react to him being held so tightly by another woman. He leaned into Megan's embrace, his gaze fixed on the screen, waiting.
+Alex didn't realize it consciously, but as that photo transferred across the screen, he was testing Chloé. Vera's poison had made him terrified of female affection, and he needed to hear and see for himself how Chloé would react to him being held so closely by another woman. He leaned into Megan's embrace, watching the Omni-Q window and holding his breath.
 
-Chloé saw the hug, and a visible wave of relief washed over her features. In her mind, there was zero jealousy, only solidarity. She remembered the day Alex had first introduced them, how he had proudly and lovingly called Megan his "most favorite woman in the whole wide world." She knew this wasn't a rivalry; it was a rescue. Megan hugging Alex wasn't a threat; it was a promise. *So what if he's snuggling with his cousin?* she thought. *He's safe. That's all that matters.*
+Ten seconds later, the file transfer completed in Lynnwood—and Chloé let out an audible, softened breath of pure relief over the speakerphone, snapping and sending back an instant webcam picture of her own smiling face with one hand pressed gratefully over her heart. In her mind, there was zero jealousy, only solidarity. She remembered the day Alex had first introduced them, how he had proudly and lovingly called Megan his "most favorite woman in the whole wide world." She knew this wasn't a rivalry; it was a rescue. Megan hugging Alex wasn't a threat; it was a promise. *So what if he's snuggling with his cousin?* she thought. *He's safe. That's all that matters.*
 
 The call was for Alex. Megan and Chloé both knew it, and Megan gracefully faded into a supportive, background presence. They talked for over an hour, about everything and nothing. They were already counting down the days until Christmas break. Chloé talked about her classes at NPU, her grades were excellent, and she was already a favorite of her Library Sciences professor.
 
@@ -7451,7 +7519,7 @@ As the call was winding down, a wave of profound emotion washed over Chloé. See
 
 The words hung in the air, the first time either of them had ever said them. It wasn't a romantic confession; it was a simple, profound statement of an undeniable truth. He was her best friend, her other half, the most important person in her world.
 
-Alex stared at the screen, at her beautiful, tear-streaked face. Her love was a lifeline, a warm, bright light in the suffocating darkness of his life with Vera. He typed, his own fingers trembling with the weight of the moment.
+Alex stared at the glowing webcam photo of her face on Megan's laptop while her tear-thick voice echoed softly through the speakerphone. Her love was a lifeline, a warm, bright light in the suffocating darkness of his life with Vera. He typed, his own fingers trembling with the weight of the moment.
 
 <aac>I love you too, Chloé.</aac>
 
@@ -7465,7 +7533,7 @@ He wasn't ready to answer it, not yet. But the question had been asked, and now,
 
 #### The Bedtime Routine
 
-After the lifeline of the video call with Chloé, a quiet, more serious mood settled over the small apartment. Megan looked at Alex, her expression one of gentle, loving determination. "Alright, cuz," she said softly. "It's getting late, and we have an early start tomorrow. Time to get you ready for bed."
+After the lifeline of the speakerphone call and Omni-Q exchange with Chloé, a quiet, more serious mood settled over the small apartment. Megan looked at Alex, her expression one of gentle, loving determination. "Alright, cuz," she said softly. "It's getting late, and we have an early start tomorrow. Time to get you ready for bed."
 
 She led him into the bedroom and towards the accessible bathroom. This was a familiar routine, one they had navigated countless times during family vacations and childhood sleepovers. But tonight, it felt different. It felt charged with a new and unspoken significance.
 
@@ -7589,7 +7657,7 @@ Without a second thought, Megan took him into the women's restroom, locking the 
 
 The entire process was a seamless, private act of care and practicality. They emerged back into the bustling Monarch Commons lobby just as the groups were forming for the next part of the day, their brief, necessary detour completely unnoticed by anyone else.
 
-### Part 3: The Residential Tour & The Second Video Call
+### Part 3: The Residential Tour & The Second Call to Lynnwood
 
 **Date:** 2003-10-25 at 13:00 America/New_York
 
@@ -7757,13 +7825,13 @@ They ate their dinner in a comfortable, easy silence, just two cousins enjoying 
 
 ***
 
-#### The Second Video Call
+#### The Second Call to Lynnwood
 
-Back in the quiet comfort of Megan's apartment, with the delicious taste of their dinner from The Tender Shack still lingering, Megan initiated the now-familiar video call. A moment later, Chloé's face once again filled the screen, a beacon of warmth from three thousand miles away.
+Back in the quiet comfort of Megan's apartment, with the delicious taste of their dinner from The Tender Shack still lingering, Megan dialed Lynnwood on the cordless speakerphone while opening Omni-Q on her laptop. Moments later, Chloé's warm voice filled the living room as she sent over a fresh USB webcam snapshot from her rainy study desk three thousand miles away.
 
-"Hey again, you two," Chloé said, her smile immediate and genuine. "How was the rest of the open house? Did you survive the elevator apocalypse?"
+"Hey again, you two," Chloé smiled over the speakerphone. "How was the rest of the open house? Did you survive the elevator apocalypse?"
 
-Megan laughed and settled onto the sofa next to Alex, pulling him into the same close, protective hug as the night before. Chloé saw the gesture on her screen and her own smile softened with gratitude. Seeing Alex so safe, so completely enveloped in the care of his trusted cousin, was the only thing that made the distance between them bearable.
+Megan laughed, settled onto the sofa next to Alex, and pulled him into the same close, protective hug as the night before—snapping one more grinning webcam still of the two of them (*elevator_survivors_vdu.jpg*) to drop into the chat window. Hearing their easy laughter and looking at Alex tucked safely under his trusted cousin's arm in the photo made the distance across the continent bearable for Chloé.
 
 "We survived," Megan confirmed. "But more importantly, your boy here was a superstar."
 
@@ -7779,7 +7847,7 @@ He then told her about the residential tour, his tone shifting. <aac>They showed
 
 The confirmation settled it. An off-campus apartment was their only path forward, a fact they were all now completely at peace with.
 
-They talked for another hour, the conversation drifting easily from topic to topic. Alex felt relaxed and safe, his body leaning into his cousin's supportive embrace, his mind and heart fully engaged with his best friend on the screen. He was surrounded, in person and through the screen, by the two most important women in his life, and in that moment, the suffocating presence of Vera felt like a distant, powerless ghost.
+They talked for another hour, trading voice and typed lines seamlessly as the conversation drifted from topic to topic. Alex felt relaxed and safe, his body leaning into his cousin's supportive embrace, his mind and heart fully connected to his best friend across the line. Surrounded in person and across Omni-Q by the two most important women in his life, the suffocating presence of Vera felt like a distant, powerless ghost.
 
 ### Part 4: Starship Sentinels & The Aftermath
 
@@ -7787,7 +7855,7 @@ They talked for another hour, the conversation drifting easily from topic to top
 
 #### Starship Sentinels
 
-After the long, emotionally vital video call with Chloé, a comfortable, peaceful quiet settled over Megan’s apartment. Alex felt more centered than he had in months, the connection with his best friend a powerful balm.
+After the long, emotionally vital speakerphone call and Omni-Q session with Chloé, a comfortable, peaceful quiet settled over Megan’s apartment. Alex felt more centered than he had in months, the connection with his best friend a powerful balm.
 
 Megan, sensing the need to keep the positive momentum going, grinned at him. "Alright, cuz," she said, gesturing to the small television in her living room. "I think it's time to save the galaxy. You up for a game?"
 
@@ -8123,7 +8191,7 @@ Then the cold geometry of his cage slammed straight down around him. Vera held e
 
 Standing right behind his push-handles, Vera scanned the same row of glowing amber headers—and froze for half a beat when her eyes hit *LYNNWOOD TC*.
 
-For a second the suburb barely registered; then a sharp, unwelcome memory from that interrupted October video call snapped together inside her head. That mousy little red-haired girl Alex's parents treated like family—*Chloé*—who went to college near Seattle and spoke that irritating foreign gibberish with him. *Lynnwood is north of the city,* Vera realized with a jolt of annoyance, *and Aunt Carol said Kent was south.*
+For a second the suburb barely registered; then a sharp, unwelcome memory from that interrupted October speakerphone call snapped together inside her head. That mousy little red-haired girl Alex's parents treated like family—*Chloé*—who went to college near Seattle and spoke that irritating foreign gibberish with him. *Lynnwood is north of the city,* Vera realized with a jolt of annoyance, *and Aunt Carol said Kent was south.*
 
 One quick downward glance at Alex's face—catching the unmistakable, raw longing locked onto that Lynnwood coach and the faint forward shift of his trembling hands toward his wheel rims—turned Vera's annoyance into swift, decisive panic. Letting Alex anywhere near that Chloé girl before presenting him to Aunt Carol was out of the question.
 
@@ -8413,19 +8481,19 @@ Her apartment, though simple, felt like a sanctuary. The moment they were inside
 
 "Alex," Chloé said gently, her voice full of resolve, continuing in the Québécois French that had become their lifeline. "<lang="fr-CA" trans="My dear, before anything else, we have to call your parents. And Megan. Right now. They need to know you're safe.">Mon cher, avant toute chose, il faut appeler tes parents. Et Megan. Maintenant. Ils doivent savoir que tu es en sécurité.</lang>"
 
-Alex nodded, his eyes wide and haunted, immensely grateful. Chloé guided him towards her small desk where her Quantum OS computer sat. "<lang="fr-CA" trans="We'll do a video call,">On va faire un appel vidéo,</lang>" she said. "<lang="fr-CA" trans="They need to see you.">Ils ont besoin de te voir.</lang>"
+Alex nodded, his eyes wide and haunted, immensely grateful. Chloé guided him towards her small desk where her desktop computer and cordless landline handset sat. "<lang="fr-CA" trans="We'll put them on speakerphone and send a webcam picture over Omni-Q,">On va les mettre sur le haut-parleur et envoyer une photo webcam sur Omni-Q,</lang>" she said gently. "<lang="fr-CA" trans="They need to hear us and see with their own eyes that you're safe.">Ils ont besoin de nous entendre et de voir de leurs propres yeux que tu es en sécurité.</lang>"
 
-She quickly logged into her video call application. It was still late morning in Lynnwood, making it mid-afternoon back in Virginia. She initiated a three-way call, connecting to the Millers' home and to Megan's number at VDU.
+It was still late morning in Lynnwood, making it mid-afternoon back in Virginia. Logging into Omni-Q, Chloé initiated a three-way landline speakerphone call connecting to the Millers' home on Lisa Court and Megan's line in Norfolk.
 
-Emily Miller's kind face appeared first. "Chloé, dear! What a pleasant surprise!" A second later, Megan's face popped up in a separate window. "Aunt Em! Chloé!" Megan said cheerfully.
+"Chloé, dear! What a pleasant surprise!" Emily Miller's kind voice answered warmly, joined a second later by Megan's cheerful click on the conference line: "Aunt Em! Chloé!"
 
-Chloé took a deep, steadying breath. This was it. She gently guided Alex, pale and exhausted, fully into the webcam's view beside her. She responded in the warm, familiar Québécois French the Millers knew so well, knowing it was the safest language for Alex right now.
+Chloé took a deep, steadying breath. Clicking the shutter on the small clip-on USB webcam perched atop her CRT monitor, she snapped a quick, honest still photograph of pale, exhausted Alex sitting safely beside her in her apartment and sent *alex_safe_in_lynnwood.jpg* straight across Omni-Q to James's and Megan's computers as she spoke in the warm, familiar Québécois French the Millers knew so well, knowing it was the safest language for Alex right now.
 
-"<lang="fr-CA" trans="Mrs. Miller, Megan, hello,">Madame Miller, Megan, bonjour,</lang>" Chloé began, her voice calm but serious. "<lang="fr-CA" trans="Alex is here with me… in Lynnwood, Washington State.">Alex est ici avec moi… à Lynnwood, en état de Washington.</lang>"
+"<lang="fr-CA" trans="Mrs. Miller, Megan, hello,">Madame Miller, Megan, bonjour,</lang>" Chloé began, her voice calm but serious. "<lang="fr-CA" trans="Check Omni-Q—Alex is right here with me… in Lynnwood, Washington State.">Regardez sur Omni-Q—Alex est juste ici avec moi… à Lynnwood, dans l'État de Washington.</lang>"
 
-The smiles on both screens froze. James Miller appeared beside Emily, his expression instantly grave. "<lang="fr-CA" trans="Lynnwood? Washington?!">Lynnwood? Washington?!</lang>" James repeated in stunned Québécois. "<lang="fr-CA" trans="But… we thought he was in Portsmouth! With Vera!">Mais… on pensait qu'il était à Portsmouth! Avec Vera!</lang>"
+Dead silence dropped over the speakerphone as the image finished loading three thousand miles away. James Miller's voice came onto the Lisa Court extension, instantly grave. "<lang="fr-CA" trans="Lynnwood? Washington?!">Lynnwood? Washington?!</lang>" James repeated in stunned Québécois. "<lang="fr-CA" trans="But… we thought he was in Portsmouth! With Vera!">Mais… on pensait qu'il était à Portsmouth! Avec Vera!</lang>"
 
-Megan’s face was a mask of pure confusion. "Lynnwood? What's going on? I don't understand."
+"Lynnwood?" Megan echoed in pure confusion from Norfolk. "What's going on? Why does he look so pale in that picture? I don't understand."
 
 Chloé saw Megan's bewildered expression and immediately switched gears, her mind working on two linguistic tracks at once. She first continued in French for the Millers and for Alex's comfort.
 
@@ -8433,7 +8501,7 @@ Chloé saw Megan's bewildered expression and immediately switched gears, her min
 
 Then, without missing a beat, she turned her focus slightly and switched to clear, urgent English for Megan. "Megan, Vera lied to everyone. She didn't take him to her mom's in Portsmouth. She put him on a bus and took him all the way to her Aunt Carol's house in Kent, Washington."
 
-The horror dawned on everyone's faces simultaneously.
+Shock sounded sharply across both Virginia lines at once.
 
 "<lang="fr-CA" trans="By bus?!">En autobus?!</lang>" Emily gasped in French. "<lang="fr-CA" trans="But his medications… his care… Oh, Alex!">Mais ses médicaments… ses soins… Oh, Alex!</lang>"
 
@@ -8445,7 +8513,7 @@ The full, horrifying picture was now clear to everyone on the call. Alex, listen
 
 "Thank God you called her, Alex," Megan cut in, her voice shaking with rage. "Thank God. That offer, cuz, the one we talked about? It still stands. The second I graduate, you come to me. We get you out of there for good."
 
-James Miller then spoke, his Québécois firm, his gratitude to Chloé immense, but his anger at Vera palpable. "<lang="fr-CA" trans="Chloé, my dear, thank you from the bottom of our hearts. You saved our son. As for this Vera… she will hear from us.">Chloé, ma chère, merci du fond du cœur. Tu as sauvé notre fils. Quant à cette Vera… elle aura de nos nouvelles.</lang>" He looked at his son through the screen. "<lang="fr-CA" trans="Alex, my son, the most important thing is you are safe with Chloé. We have absolute trust in her. Stay there with her.">Alex, mon fils, le plus important c'est que tu sois en sécurité avec Chloé. Nous avons une confiance absolue en elle. Reste là-bas avec elle.</lang>"
+James Miller then spoke, his Québécois firm, his gratitude to Chloé immense, and his anger at Vera palpable. "<lang="fr-CA" trans="Chloé, my dear, thank you from the bottom of our hearts. You saved our son. As for this Vera… she will hear from us.">Chloé, ma chère, merci du fond du cœur. Tu as sauvé notre fils. Quant à cette Vera… elle aura de nos nouvelles.</lang>" His voice softened across the speakerphone for his son. "<lang="fr-CA" trans="Alex, my son, the most important thing is you are safe with Chloé. We have absolute trust in her. Stay there with her.">Alex, mon fils, le plus important c'est que tu sois en sécurité avec Chloé. Nous avons une confiance absolue en elle. Reste là-bas avec elle.</lang>"
 
 The rest of the conversation continued, a multilingual flow of trust and family, discussing practicalities and reaffirming their love and support. Vera's name was mentioned only with contempt. For Alex, hearing this crucial conversation unfold, with his parents, his cousin, and Chloé all seamlessly communicating their care, was another profound step away from Vera’s isolating manipulation. He was truly back within his circle of trust.
 
@@ -8453,7 +8521,7 @@ The rest of the conversation continued, a multilingual flow of trust and family,
 
 #### An Emergency Deep Cleaning – Restoring Dignity
 
-The video call with James and Emily Miller ended, leaving a fragile sense of peace in Chloé Mason’s small one-bedroom Lynnwood apartment. Alex Miller, now eighteen years old like Chloé, was safe, his parents knew, and plans were in motion to eventually get him home to Virginia. But the immediate reality was stark: Alex was exhausted, traumatized, physically unwell from days of Vera’s profound neglect, and he was desperately in need of basic human care.
+The speakerphone call with James, Emily, and Megan ended, leaving a fragile sense of peace in Chloé Mason’s small one-bedroom Lynnwood apartment. Alex Miller, now eighteen years old like Chloé, was safe, his parents knew, and plans were in motion to eventually get him home to Virginia. But the immediate reality was stark: Alex was exhausted, traumatized, physically unwell from days of Vera’s profound neglect, and he was desperately in need of basic human care.
 
 Chloé looked at her best friend, truly looked at him. The dried tear tracks on his pale cheeks, the way his travel-worn clothes seemed to hang on his eighteen-year-old frame, the subtle but unmistakable sour odor of days without proper hygiene – it all spoke of Vera’s cruelty. Her anger simmered, but she pushed it down, focusing entirely on Alex’s immediate needs.
 
@@ -8473,7 +8541,7 @@ When it was done, getting him out was another careful effort. Chloé wrapped him
 
 Wrapped in Chloé Mason’s softest, oversized NPU t-shirt and her largest, most comfortable pajama pants, Alex Miller sat in his wheelchair in the small, combined living and dining area of Chloé’s one-bedroom off-campus apartment in Lynnwood. The lingering scent of her gentle shampoo from his recent bath was a comforting contrast to the grime he’d endured for days. The raw, angry marks of the Stage I pressure sores on his hips and lower back were a dull, throbbing reminder of Vera’s neglect, but the immediate, gnawing ache of hunger was beginning to assert itself with surprising force.
 
-As Chloé ended the video call with his parents, a gentle but determined look settled on her face. "<lang="fr-CA" trans="Okay, Alex,">Bon, Alex,</lang>" she said, her voice soft but practical as she turned from her computer, continuing in their shared, safe Québécois French. "<lang="fr-CA" trans="You must be starving, my poor thing. What sounds good to you?">Tu dois mourir de faim, mon pauvre. Qu'est-ce qui te ferait plaisir?</lang>"
+Once Chloé settled him cleanly at the table, a gentle, determined look crossed her face. "<lang="fr-CA" trans="Okay, Alex,">Bon, Alex,</lang>" she said, her voice soft but practical as she turned from her computer, continuing in their shared, safe Québécois French. "<lang="fr-CA" trans="You must be starving, my poor thing. What sounds good to you?">Tu dois mourir de faim, mon pauvre. Qu'est-ce qui te ferait plaisir?</lang>"
 
 Alex looked at her, a wave of gratitude so profound it almost brought fresh tears to his eyes. He reached for his AAC device, its screen still a bit dim from the low battery but functional enough for now. His fingers, still a little shaky, carefully typed in Québécois French: <aac><lang="fr-CA" trans="Scrambled eggs? And toast? It's easy to eat.">Des œufs brouillés? Et des toasts? C'est facile à manger.</lang></aac>
 
@@ -8509,7 +8577,7 @@ Several hours later, as the late afternoon sun began to cast long shadows into C
 
 After waking, Chloé knew it was time for the important follow-up conversation with their parents. Now that the immediate crisis had passed and everyone had had a chance to process the initial shock, they needed to make a real plan.
 
-The second video call to James and Emily Miller and Thomas and Sophie Mason on Lisa Court—with Megan joining from her room in Norfolk—was calmer than the first, though still charged with emotion. All four parents and Megan looked tired but resolute, their faces a united front of love and concern. Most of the conversation flowed in their now-shared language of support, Québécois French, with Chloé keeping Megan effortlessly in the loop so Alex remained wrapped in linguistic safety.
+The second three-way speakerphone call to James and Emily Miller and Thomas and Sophie Mason on Lisa Court—with Megan conferenced in from her apartment in Norfolk and Omni-Q open across all three desks—was calmer than the first, though still charged with emotion. Chloé clicked and sent one fresh USB webcam snapshot showing Alex washed, fed, and wrapped warmly in a plaid blanket beside her desk so all four parents and Megan could breathe easier. Most of the conversation flowed in their now-shared language of support, Québécois French, with Chloé keeping Megan effortlessly in the loop so Alex remained wrapped in linguistic safety.
 
 "<lang="fr-CA" trans="How is he, Chloé?">Comment va-t-il, Chloé?</lang>" Emily asked immediately.
 
@@ -8519,23 +8587,23 @@ James Miller’s face was grim. "<lang="fr-CA" trans="We've been talking, kids. 
 
 Alex, listening, felt a wave of profound relief. He didn't want to be in Lynnwood. He wanted to be home.
 
-"<lang="fr-CA" trans="That's... actually what I wanted to talk to you all about,">C'est... en fait ce dont je voulais vous parler,</lang>" Chloé said, taking a deep breath. She looked at Alex, a small, hopeful smile on her face. "<lang="fr-CA" trans="I have something to show you.">J'ai quelque chose à vous montrer.</lang>"
+"<lang="fr-CA" trans="That's... actually what I wanted to talk to you all about,">C'est... en fait ce dont je voulais vous parler,</lang>" Chloé said, taking a deep breath. She looked at Alex beside her desk, a small, hopeful smile on her face, as she pulled up a browser window on her CRT monitor and clicked *Send* on an email with a JPEG screenshot attached to Lisa Court and Norfolk. "<lang="fr-CA" trans="Open the email I just sent you—and look right here, Alex.">Ouvrez le courriel que je viens de vous envoyer—et regarde juste ici, Alex.</lang>"
 
-She shared her screen. A moment later, a familiar webpage appeared: the official registration portal for the Community College of Hampton Roads. And on the screen was her official class schedule for the Spring 2004 semester.
+Pointing to her glowing desktop monitor beside Alex while the attachment opened on the East Coast, Chloé revealed a familiar maroon-and-navy webpage: the official registration portal for the Community College of Hampton Roads, displaying her confirmed class schedule for the Spring 2004 semester.
 
-A stunned silence came from the other end of the call. "<lang="fr-CA" trans="Chloé... what is this?">Chloé... qu'est-ce que c'est?</lang>" Thomas Mason finally asked, his voice full of a dawning understanding.
+A stunned silence came from the other end of the speakerphone. "<lang="fr-CA" trans="Chloé... what is this?">Chloé... qu'est-ce que c'est?</lang>" Thomas Mason finally asked, his voice full of a dawning understanding.
 
-"<lang="fr-CA" trans="It's my new plan,">C'est mon nouveau plan,</lang>" she said, her voice full of a quiet, fierce conviction. "<lang="fr-CA" trans="I made it a few weeks ago, before... before any of this happened. My dream school isn't a place, Alex. It's you. I was already coming home.">Je l'ai fait il y a quelques semaines, avant... avant que tout cela n'arrive. Mon école de rêve n'est pas un lieu, Alex. C'est toi. Je rentrais déjà à la maison.</lang>" She pointed to the screen. "<lang="fr-CA" trans="I've already been accepted. I've already registered. I was going to tell you, Alex, as a surprise for Christmas. The plan was always to come home.">J'ai déjà été acceptée. Je me suis déjà inscrite. J'allais te le dire, Alex, comme surprise pour Noël. Le plan a toujours été de rentrer à la maison.</lang>"
+"<lang="fr-CA" trans="It's my new plan,">C'est mon nouveau plan,</lang>" she said, her voice full of a quiet, fierce conviction. "<lang="fr-CA" trans="I made it a few weeks ago, before... before any of this happened. My dream school isn't a place, Alex. It's you. I was already coming home.">Je l'ai fait il y a quelques semaines, avant... avant que tout cela n'arrive. Mon école de rêve n'est pas un lieu, Alex. C'est toi. Je rentrais déjà à la maison.</lang>" She tapped the CRT glass lightly beside the section codes. "<lang="fr-CA" trans="I've already been accepted. I've already registered. I was going to tell you, Alex, as a surprise for Christmas. The plan was always to come home.">J'ai déjà été acceptée. Je me suis déjà inscrite. J'allais te le dire, Alex, comme surprise pour Noël. Le plan a toujours été de rentrer à la maison.</lang>"
 
-Alex stared at the screen, at the tangible, undeniable proof of her love, of her unwavering commitment to him. The tears that came to his eyes now were not of fear, but of a profound, overwhelming gratitude.
+Alex stared at the monitor, at the tangible, undeniable proof of her love, of her unwavering commitment to him. The tears that came to his eyes now were not of fear, but of a profound, overwhelming gratitude.
 
-On the screen, the four parents and Megan looked at each other, a wave of shared, tearful emotion passing between them. Their fierce, wonderful, practical Chloé had already been ready to give up her dream university for him—yet as Alex glanced from Chloé's neatly stacked NPU linguistics textbooks beside her monitor to Megan's thoughtful face in the corner window, barely two weeks shy of her December VDU graduation, two completely different ways home suddenly hung in the quiet Lynnwood room.
+Across the open speakerphone line, a wave of shared, tearful emotion passed between the four parents and Megan. Their fierce, wonderful, practical Chloé had already been ready to give up her dream university for him—yet as Alex glanced from Chloé's neatly stacked NPU linguistics textbooks beside her monitor to the smiling webcam snapshot of Megan pinned in the corner of her Omni-Q window, barely two weeks shy of her December VDU graduation, two completely different ways home suddenly hung in the quiet Lynnwood room.
 
 ***
 
-#### Story Crossroads — The Thanksgiving Eve Video Call: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court? {#crossroads-thanksgiving-lynnwood-2003}
+#### Story Crossroads — The Thanksgiving Eve Call Home: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court? {#crossroads-thanksgiving-lynnwood-2003}
 
-*Hours after rescuing Alex from Kent, Chloé shares her screen with the Millers, the Masons, and Megan—revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chloé's NPU linguistics textbooks to Megan's window in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.*
+*Hours after rescuing Alex from Kent, Chloé dials Lisa Court and Norfolk on speakerphone and emails over a screenshot of her laptop portal—revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chloé's NPU linguistics textbooks to the newest webcam snapshot from Megan's desk in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
@@ -8790,7 +8858,7 @@ Rolling smoothly through Sea-Tac's sunlit departure concourse in his upgraded Qu
 
 **Date:** 2003-11-27 at 07:30 America/Los_Angeles
 
-The first pale light of Thanksgiving morning 2003 filtered through the blinds of Chloé Mason’s small one-bedroom Lynnwood apartment. Last evening's video call had ended in unanimous, tearful agreement: Chloé would finish out the final weeks of her Fall Quarter at NPU while the parents worked with Alex's CCHR professors remotely, and in December the Millers and Masons would fly out to Seattle to pack up the apartment and bring both eighteen-year-olds home to Lisa Court for duplicated Spring 2004 schedules at CCHR. Now, with the path back to Virginia settled, Alex Miller stirred beside her in the king-sized bed, surfacing slowly from a deep, exhausted sleep.
+The first pale light of Thanksgiving morning 2003 filtered through the blinds of Chloé Mason’s small one-bedroom Lynnwood apartment. Last evening's speakerphone call had ended in unanimous, tearful agreement: Chloé would finish out the final weeks of her Fall Quarter at NPU while the parents worked with Alex's CCHR professors remotely, and in December the Millers and Masons would fly out to Seattle to pack up the apartment and bring both eighteen-year-olds home to Lisa Court for duplicated Spring 2004 schedules at CCHR. Now, with the path back to Virginia settled, Alex Miller stirred beside her in the king-sized bed, surfacing slowly from a deep, exhausted sleep.
 
 Chloé woke a few moments after him, her first thought, as always, Alex’s well-being. She saw him blinking, orienting himself, the haunted look in his eighteen-year-old eyes slightly softened by rest, but still present.
 
@@ -8932,7 +9000,7 @@ Chloé went very still for a moment, absorbing his words, and more profoundly, t
 
 He smiled, a genuine, untainted smile that reached his eyes. <aac>Only with you, Chloé. Always.</aac>
 
-A new ease settled between them. In the days and weeks that followed, this linguistic healing continued, always organically, always led by Alex. During video calls with their parents, he would start to offer more of his contributions in English when discussing plans, his parents responding with quiet joy. While watching an American movie, he might make a joke in English about a character’s silly line, and Chloé would laugh, the sound pure and unforced.
+A new ease settled between them. In the days and weeks that followed, this linguistic healing continued, always organically, always led by Alex. During speakerphone calls and Omni-Q chats with their parents, he would start to offer more of his contributions in English when discussing plans, his parents responding with quiet joy. While watching an American movie, he might make a joke in English about a character’s silly line, and Chloé would laugh, the sound pure and unforced.
 
 Chloé never pushed. If he reverted to Québécois French for a difficult emotion or a moment of fatigue, she flowed with him, their safe language always there as an anchor. But increasingly, Alex found himself reaching for English words, testing them out in the sanctuary of Chloé’s presence, finding they no longer tasted of fear, but of connection, of his wider world, of his future. The intimacy they had reclaimed was not just physical; it was the intimacy of shared languages, shared healing, and the unwavering promise that with Chloé, he would always, always be safe to be his whole self.
 
@@ -9008,11 +9076,11 @@ He leaned his head against her shoulder, a familiar gesture of comfort. The appr
 
 #### The Cavalry Arrives
 
-A cold, persistent rain, so quintessentially Pacific Northwest, fell on the evergreen trees outside Chloé’s Lynnwood apartment. Inside, a quiet, healing routine had taken hold. The weeks since Alex’s rescue had been a slow, steady process of him reclaiming his strength and his agency. The constant, grounding presence of Chloé, their shared safe language, and the daily, loving video calls with their parents had been a powerful medicine.
+A cold, persistent rain, so quintessentially Pacific Northwest, fell on the evergreen trees outside Chloé’s Lynnwood apartment. Inside, a quiet, healing routine had taken hold. The weeks since Alex’s rescue had been a slow, steady process of him reclaiming his strength and his agency. The constant, grounding presence of Chloé, their shared safe language, and the daily, loving speakerphone calls and Omni-Q webcam snapshots with their parents had been a powerful medicine.
 
 Just before Christmas, the cavalry arrived. The four parents—James, Emily, Thomas, and Sophie—landed at Seattle-Tacoma International Airport after a long, tense flight from Norfolk, with a connection through Chicago O'Hare. They had rented a minivan and driven straight to a grocery store before even heading to the apartment. They arrived at Chloé’s small, first-floor unit not with luggage, but with arms laden with bags of groceries—fresh fruit, bread, milk, eggs, and the ingredients for a simple, nourishing soup. Their first, overwhelming instinct was to provide.
 
-Chloé opened the door, and for a moment, no one spoke. The four parents just stared, their eyes finding Alex, who was sitting in his wheelchair in the small living area. The video calls had prepared them, but seeing him in person was a different, more brutal reality. They saw the hollowness in his cheeks, the way his sweater seemed to hang on his too-thin frame, the deep, haunted weariness in his eyes that no webcam could fully capture.
+Chloé opened the door, and for a moment, no one spoke. The four parents just stared, their eyes finding Alex, who was sitting in his wheelchair in the small living area. The cheerful still snapshots Chloé had sent over Omni-Q had prepared them, yet seeing him in person was a different, more brutal reality. They saw the hollowness in his cheeks, the way his sweater seemed to hang on his too-thin frame, the deep, haunted weariness in his eyes that no single frame from a clip-on USB webcam could fully capture.
 
 Emily Miller was the first to move, a small, choked sob escaping her. She crossed the room in three quick steps and knelt before her son, pulling him into a hug that was a torrent of a month's worth of terror and relief. James’s hand came to rest on Alex’s shoulder, a silent, powerful promise of protection, his jaw tight with a cold, contained fury for the woman who had done this. The Masons enveloped both their daughter and their "second son" in warm, all-encompassing hugs.
 
@@ -9527,7 +9595,7 @@ She and Alex had pooled their modest savings to get gifts for everyone. They han
 
 Next came the gifts for the Canadian contingent, all chosen to be easily packable. For Mathieu and Isabelle, t-shirts from a popular Virginia Beach surf shop. For Geneviève and David, a handsome coffee table book. And for Mémère Madeleine, a luxurious, cream-colored pashmina shawl.
 
-Finally, Chloé handed a small, carefully wrapped gift to Megan. Inside was a simple frame, but the photo was different. It was a picture taken during the VDU open house weekend, a selfie Megan had snapped of the three of them—Alex, Chloé on the video call screen, and Megan herself, all grinning. "For the three musketeers," Chloé said softly.
+Finally, Chloé handed a small, carefully wrapped gift to Megan. Inside was a twin-matted silver frame holding two glossy prints from the VDU Open House weekend: on the left, the grinning USB webcam still Megan had clicked on her sofa with her arm wrapped protectively around Alex, and on the right, the smiling webcam snapshot Chloé had sent back across Omni-Q from Lynnwood two minutes later. "For the three musketeers," Chloé said softly.
 
 Megan's eyes welled up as she hugged them both. "I love it. Thank you." She then reached under the tree for a gift of her own, one addressed simply to "Alex."
 
@@ -10631,31 +10699,31 @@ After their afternoon classes, Chloé and Alex were driving home, both quiet and
 
 He nudged Chloé’s arm and pointed. <aac>Chloé. What about there?</aac> his Quantum Note voiced.
 
-On a shared, unspoken whim, she turned into the apartment complex. As they walked toward the leasing office, Chloé pulled out her phone and started a video call. "Megan," she said, "we're checking out a place on a whim. Be our eyes and ears from afar."
+On a shared, unspoken whim, she turned into the apartment complex. As they walked toward the leasing office, Chloé flipped open her cell phone on speakerphone while pulling her compact pocket digital camera from her coat. "Megan," she said, "we're checking out a place across from campus on a whim. Stay on speakerphone and be our ears from afar—I'll snap digital pictures of every room for you."
 
-Megan's cheerful face appeared on the screen, a professional-looking office visible behind her. "On it!" she said. "It's an in-office day for me, so I'm stuck at my desk anyway. Show me everything!"
+"On it!" Megan's cheerful voice answered over the speaker from her work desk. "It's an in-office day for me, so I'm stuck by my cubicle phone anyway. Describe everything!"
 
-They met the landlord, a kind, no-nonsense woman named Mrs. Gable. She had a first-floor, two-bedroom model unit available to show them immediately. Chloé acted as a mobile camera, showing Megan every detail as they toured the apartment. The hallways were wide, the layout was open, and the amenities—a full-sized dishwasher, an in-unit washer and dryer—drew impressed comments from both Chloé and Megan.
+They met the landlord, a kind, no-nonsense woman named Mrs. Gable. She had a first-floor, two-bedroom model unit available to show them immediately. Holding the flip phone on speaker so Megan could ask questions in real time while snapping crisp digital photos of every doorway and corner, Chloé narrated as they toured the apartment. The hallways were wide, the layout was open, and the amenities—a full-sized dishwasher, an in-unit washer and dryer—drew impressed comments from both Chloé and Megan.
 
 Mrs. Gable explained that the unit was already equipped with grab bars and that all the other reasonable modifications they needed could be written into the lease.
 
-From the phone, Megan’s voice was full of excitement. "Guys. This is it. This is the one."
+Over the speakerphone, Megan’s voice rang with excitement. "Guys. This is it. This is the one."
 
 <aac>Chloé. This is the one,</aac> Alex's device voiced, a profound certainty in its tone.
 
 "It really is," she breathed. She turned to Mrs. Gable. "We need to call our parents. Right now. Can they come see it?"
 
-Less than twenty minutes later, the four parents arrived. They walked through the apartment, their caution melting away at the practical layout and the sheer, unadulterated happiness on their children's faces. Within the hour, they were all in the leasing office, with Megan still present via video call on Chloé's laptop, which was set up on the desk.
+Less than twenty minutes later, the four parents arrived. They walked through the apartment, their caution melting away at the practical layout and the sheer, unadulterated happiness on their children's faces. Within the hour, they were all in the leasing office, where Chloé plugged her digital camera's USB cord into her MagnaByte laptop to email the room photos to Megan's office computer while keeping Megan live on speakerphone on Mrs. Gable's desk.
 
 A lease was drawn up for all three tenants: Alex, Chloé, and Megan.
 
 "Now, for the signatures," Mrs. Gable said. "Alex and Chloé are here, but what's the best way to get Megan's signature?"
 
-James Miller, ever the planner, looked at the laptop screen. "Meg, you're at the office, right? Do you have a fax machine there?"
+James Miller, ever the planner, glanced toward the speakerphone. "Meg, you're at the office, right? Do you have a fax machine there?"
 
-"Yep, there's one right down the hall in the mailroom," Megan replied.
+"Yep, there's one right down the hall in the mailroom," Megan replied, "and I just saw Chloé's photos hit my inbox—that spare-room desk space is gorgeous!"
 
-"Perfect," James said to Mrs. Gable. "Could you please fax the signature pages of the lease and the addendum to this number?" He read Megan's office fax number from the screen. "She'll sign them and fax them right back to you."
+"Perfect," James said to Mrs. Gable. "Could you please fax the signature pages of the lease and the addendum to her office number?" He jotted down the fax digits Megan read out over the line. "She'll sign them and fax them right back to you."
 
 "That's an excellent solution," Mrs. Gable agreed, taking the number.
 
@@ -12509,7 +12577,7 @@ The room was buzzing with a new, supercharged energy. Their savings, their plann
 
 #### The Quantum Opportunity
 
-The week after the initial email from the Quantum recruiter was a whirlwind of nervous excitement. Megan’s first video interview was with a friendly, professional recruiter who was clearly impressed with her Magna Cum Laude degree and her articulate, confident demeanor. The call ended with a promising, "We'll be in touch very soon."
+The week after the initial email from the Quantum recruiter was a whirlwind of nervous excitement. Megan’s first telephone screening interview was with a friendly, professional recruiter who was clearly impressed with her Magna Cum Laude degree and her articulate, confident demeanor. The call ended with a promising, "We'll be in touch very soon."
 
 "Very soon" turned out to be the next day. The next phase of the process was what the recruiter called "the gauntlet," a series of three intensive interviews designed to test her skills and personality.
 
@@ -12517,7 +12585,7 @@ The first was a technical interview with her potential new manager, a sharp, no-
 
 Next came the skills challenge. Megan was emailed a poorly written, highly technical engineering document and given a four-hour deadline to edit it for clarity, conciseness, and accuracy. The three of them turned their apartment office into a support hub. Alex and Chloé acted as her silent cheerleaders, keeping her supplied with coffee and snacks as she worked with a focused intensity, her fingers flying across the keyboard. She submitted the edited document with ten minutes to spare.
 
-The final interview was a more casual "cultural fit" video call with the three other technical writers on the team. This wasn't about her skills; it was about her personality. They laughed at her stories about VDU, and she was genuinely fascinated by the projects they were working on. Her easygoing warmth and sharp intellect were a perfect match for the team's collaborative spirit.
+The final interview was a lively "cultural fit" conference call with the three other technical writers on the team. This wasn't about her skills; it was about her personality. They laughed at her stories about VDU, and she was genuinely fascinated by the projects they were working on. Her easygoing warmth and sharp intellect were a perfect match for the team's collaborative spirit.
 
 The entire process took just over a week. Then, a period of tense, agonizing silence descended.
 
@@ -12599,13 +12667,13 @@ By the end of the afternoon, they had a complete, detailed itinerary. The route 
 
 #### The Confirmation
 
-While the road trip itinerary was being finalized, the remote apartment hunt continued, a daily ritual of emails, phone calls, and video tours. After several near misses, Alex, with his meticulous research, found it: a listing for a modern, first-floor, two-bedroom unit in a complex called "Cedar Park," located in Lynnwood. On paper, it was perfect.
+While the road trip itinerary was being finalized, the remote apartment hunt continued, a daily ritual of emails, phone calls, and floorplan PDFs. After several near misses, Alex, with his meticulous research, found it: a listing for a modern, first-floor, two-bedroom unit in a complex called "Cedar Park," located in Lynnwood. On paper, it was perfect.
 
-The real test came a few days later, during a scheduled video call with the property manager, Linda. The three of them—Alex, Chloé, and Megan—were gathered around a laptop in their office, ready for the virtual tour. They had sent Linda a detailed list of their accessibility and logistical needs in advance.
+The real test came a few days later during a scheduled speakerphone call with the property manager, Linda, right after she emailed them a ZIP archive of twenty high-resolution digital-camera photographs she had taken with a steel tape measure stretched across every threshold. The three of them—Alex, Chloé, and Megan—were gathered around a laptop in their office, clicking from photo to photo as Linda walked them through the unit over the speakerphone.
 
-"Okay, Alex, Chloé, Megan," Linda's voice said, clear over the computer speakers as she walked them through the unit. "As you can see, the main hallway is forty-two inches wide. It's a two-bedroom, two-bathroom unit. The master bedroom is large enough for a king bed with ample space for wheelchair access, and the second bedroom is a good size as well."
+"Okay, Alex, Chloé, Megan," Linda's voice said clearly over the line as they opened picture four. "As you can see against the tape measure there, the main hallway is forty-two inches wide. It's a two-bedroom, two-bathroom unit. The master bedroom is large enough for a king bed with ample space for wheelchair access, and the second bedroom is a good size as well."
 
-She took them into the master bathroom. "And as you requested, this unit is already equipped with reinforced, ADA-compliant grab bars. We've also already removed the cabinets under the kitchen sink and a section of the counter for a previous tenant."
+They clicked forward to the master bathroom photos. "And as you requested, this unit is already equipped with reinforced, ADA-compliant grab bars. We've also already removed the cabinets under the kitchen sink and a section of the counter for a previous tenant."
 
 It was everything they needed. But there were two final, crucial tests.
 
@@ -12627,7 +12695,7 @@ The three of them looked at each other, a silent, profound communication passing
 
 "We'll take it," Chloé said, her voice full of a sudden, happy certainty. "We want it. What do we need to do to sign the lease?"
 
-The process of signing the documents electronically and wiring the security deposit was a modern, efficient affair. An hour after the video call ended, they had a signed, legally binding lease for their new home in Washington.
+Faxing back the signed lease pages from Megan's office fax machine and wiring the security deposit from their bank was a brisk, decisive affair. An hour after hanging up the speakerphone, they held a faxed confirmation receipt and a legally binding lease for their new home in Washington.
 
 Alex wheeled his chair back from their desk, a look of profound, quiet triumph on his face. He looked at the map on their wall, no longer a collection of possibilities, but a real place. He looked at the jar of paper slips, their "Survival Fund," no longer a dream, but a necessity. And he looked at Chloé and Megan, his partners, his team, the co-architects of their new life.
 
@@ -12997,19 +13065,21 @@ James Miller and Sophie Mason were sitting at their new kitchen table, sipping g
 
 A wave of profound, tearful gratitude washed over the three of them. After five long days on the road and a full day of exploring, this was the greatest gift they could have ever received.
 
-They all sat down to their first official meal in their new home, a simple but delicious roast chicken that Sophie had prepared. As they were eating, James set up a laptop on the table. A moment later, the smiling faces of Emily and Thomas appeared on the screen via a video call from Virginia.
+They all sat down to their first official meal in their new home, a simple but delicious roast chicken that Sophie had prepared. As they were eating, James dialed Lisa Court on speakerphone and clicked a joyful USB webcam still photo of the unpacked dining room to send over Omni-Q to Emily and Thomas back in Virginia.
 
-"We see you made it!" Emily's voice chirped from the speakers, full of relief and happiness. "And it looks like you've already unpacked everything!"
+"Look at that table—you actually made it!" Emily's voice chirped over the speakerphone, full of relief and happiness as the snapshot opened on the East Coast. "And it looks like you've already unpacked everything!"
 
-The two halves of their family, separated by three thousand miles, spent the next hour sharing a meal together through the magic of a video screen. They recounted the final leg of the journey, the beauty of the mountains, and the chaos of the Seattle traffic.
+The two halves of their family, separated by three thousand miles, spent the next hour sharing dinner over the open speakerphone line and trading photos across Omni-Q—recounting the final leg of the journey, the beauty of the mountains, and the chaos of Seattle traffic.
 
 After the call ended and James and Sophie had left for their hotel, the three of them stood in the middle of their living room. It was no longer an empty apartment. It was a home, filled with their things, imbued with the love of their incredible family.
 
 The great road west had come to an end. Their new life had truly begun.
 
-Part 10: The First Night
+***
 
-After the video call with the "home guard" in Virginia ended and James and Sophie had left for their hotel, a profound, bone-deep exhaustion settled over the three occupants of the new Lynnwood apartment. The adrenaline of the cross-country drive, the excitement of their first day as tourists, and the simple, biological reality of a three-hour time difference all hit them at once.
+#### The First Night
+
+After the speakerphone call with the "home guard" in Virginia ended and James and Sophie had left for their hotel, a profound, bone-deep exhaustion settled over the three occupants of the new Lynnwood apartment. The adrenaline of the cross-country drive, the excitement of their first day as tourists, and the simple, biological reality of a three-hour time difference all hit them at once.
 
 They were tired. Utterly and completely.
 
