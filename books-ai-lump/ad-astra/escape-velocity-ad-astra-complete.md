@@ -2,6 +2,159 @@
 title: "Escape Velocity: Ad Astra"
 ---
 
+# Origins: The Progress Street Barn Prototypes (1987–1988)
+
+## 102.4 Kilometers: The Rigid Barn & The X-1 Stardust
+
+### 102.4 Kilometers: The Rigid Barn & The X-1 Stardust
+
+**Date:** 1987-04-18 at 20:15 America/New_York
+
+#### April 18, 1987 (20:15 EDT) — Chalk Lines on the Barn Floor
+
+White carpenter's chalk still outlined the exact delta wingspan across the swept concrete slab of Aunt Martha Wright's timber barn behind the farmhouse on Progress Street NE.
+
+Twenty-three-year-old Ryan O'Connell knelt on one knee beside the port landing strut in his faded maroon CPI Engineering sweatshirt, pushing his dark rectangular horn-rim glasses up the bridge of his nose while he checked the torque seal on the final Grade-8 titanium shear bolt with a calibrated click-wrench.
+
+Above him, nothing about Aunt Martha's old Appalachian barn had been altered by a single board. Heavy rough-sawn oak beams, cross-braced rafters smelling of dry cedar and forty winters of mountain hay, and a solid fieldstone-and-plank back wall enclosed the entire workshop—no hidden trapdoors, no hydraulic elevators, no concrete silos beneath the pasture sod. Every rib and bulkhead of the *X-1 Stardust* had been hand-formed to clear the twelve-foot-wide opening of the barn's double sliding wooden front doors with exactly three inches to spare on either wingtip.
+
+"Port pressure seal is green at fourteen-point-seven PSI," twenty-year-old Cassidy called down from the open hinged crew hatch built into the left fuselage chine just aft of the cockpit nose, resting one hand on the riveted aluminum doorframe to steady her balance on the rubber-treaded boarding step. Behind her thin wire-frame lenses, her eyes glowed under the warm amber work lamps strung along the barn rafters. "And the eight-voice harmonic oscillator is locked straight into the primary ignition bus."
+
+"How's our Mass-and-Balance ledger looking, Commander?" nineteen-year-old Evan Wright asked, wiping machine oil off his knuckles with a shop rag as his identical twin brother Tyler disconnected the external trickle-charger cable from the tail umbilical.
+
+Standing beside a makeshift telemetry desk built out of two sawhorses and a hollow-core door near the barn's solid rear timber wall, eighteen-year-old Holly O'Connell—her dark espresso-brown hair tied back neatly in a clip, round glasses perched on her nose, and an olive-drab canvas utility vest pockets-deep in checklists and pencils—ran one finger down a green columnar engineering pad.
+
+"Gross takeoff mass is four thousand one hundred and eighty kilograms, center of gravity dead on Station 142," Holly reported crisply. "FAA Roanoke air-route radar shows a twenty-two-minute clear corridor above Montgomery County between regional commercial tracks at twenty-forty hours. If we're kissing a hundred kilometers tonight and gliding back into the pasture before Aunt Martha's porch timer clicks off at ten, we need the doors open now."
+
+Ryan stood up, slipped the click-wrench into the tool drawer of the wooden workbench, and walked up to the heavy iron track rollers at the front of the barn opposite Evan and Tyler. Together they braced their shoulders against the weathered vertical planks and pushed.
+
+Iron rollers rumbled across the overhead steel rail as the double wooden barn doors parted wide onto the cool April twilight of the back pasture behind Progress Street NE, letting in the sweet spring scent of damp clover, spring peepers singing along Stroubles Creek, and a deep indigo Virginia sky already dusted with early stars above Brush Mountain.
+
+With the battery tug hooked to the nose wheel, the five of them guided the *X-1 Stardust* slowly out across the concrete threshold onto the reinforced turf apron behind the barn. She didn't look like a sleek military interceptor or a corporate showpiece; she looked unmistakably like what five relentless Commonwealth Polytechnic Institute kids had riveted together by hand under sixty-watt work bulbs—matte hand-brushed aluminum skin paneled with flush aircraft rivets, stubby delta lifting surfaces, twin compact acoustic-impulse thrusters tucked under a squared tail box, and a real, lever-latched exterior crew door swinging open on the port flank.
+
+Ryan walked back to the boarding step first and held up his left hand so Cassidy could clasp his fingers for a five-second grounding squeeze before stepping carefully over the lower sill into the compact cabin. Holly climbed in second to take the twin aft telemetry jump-seats alongside Cassidy's portable harmonic keyboard console, followed by Evan, Ryan, and finally Tyler, who pulled the heavy portside exterior hatch shut from the inside and rotated the pressure-dog lever ninety degrees until three mechanical locking pins slammed home.
+
+Up front under the framed multi-pane polycarbonate canopy, there was only one row of flight seats—and zero spare millimeters.
+
+Because the *X-1*'s hand-bent barn fuselage tapered sharply immediately behind the nose gear well to house the toroidal harmonic capacitor bank, there had been no physical way to build a second elevated command row behind the pilots. Instead, Evan slid into the cramped left flight bucket, Tyler slid into the cramped right flight bucket, and Ryan squeezed squarely onto the narrow center seat directly *between* the twins—his knees brushing the central acoustic-throttle pedestal and both of his shoulders pressed lightly against his cousins' flight jackets.
+
+"Talk about cozy," Tyler grinned, snapping his five-point canvas harness buckle over his maroon CPI t-shirt while checking the amber CRT altimeter glowing 000.6 KM on the forward instrument coaming. "Good thing nobody ate a second helping of pot roast."
+
+"Keeps the center of mass symmetrical," Ryan smiled, buckling his own five-point harness in the middle seat so his right hand rested on the master harmonic bus breaker and his left rested beside Evan's pitch trim wheel. Over his shoulder in the aft two-seat bay, Holly clicked her clipboard lamp onto red night-vision mode while Cassidy rested both hands over the forty-nine-note polyphonic controller bolted across her lap harness.
+
+"Checklist complete across all buses," Holly called forward over the wired cabin intercom. "Clear for vertical lift."
+
+"Bring up the 120-beat carrier, Cass," Ryan said softly.
+
+Behind him, Cassidy played a pure, warm C-major fifth interval into the cabin oscillator. Beneath the floorboards, the toroidal acoustic-fusion core answered not with a deafening chemical explosion, but with a deep, resonant forty-hertz thrum that vibrated cleanly up through their boots and seat frames like the low E-string of a stadium bass rig.
+
+Evan eased the vertical vernier forward. Outside the canopy glass, the weathered wooden gable of Aunt Martha's rigid barn dropped smoothly away beneath their landing skids, shrinking into a warm square of lantern light beside the farmhouse roof before Evan pitched the nose sixty-five degrees skyward and Ryan pushed the twin main throttles to the firewall stop.
+
+***
+
+#### 20:49 EDT — Across the Kármán Line (102.4 KM)
+
+Gravity pressed all five of them firmly back into the stitched canvas cushions at two-point-four Gs as the New River Valley fell away in a glittering web of amber highway ribbons and silver river bends.
+
+Inside the tight three-across forward cockpit, Ryan kept two fingers wrapped around the harmonic throttle bar between Evan's right elbow and Tyler's left elbow, watching the sky outside the framed canopy shift in ninety breathtaking seconds from twilight indigo to cobalt, from cobalt to deep ultraviolet, and finally—as the thinning air ceased to scatter the last whisper of Appalachian sunset—into crystal, bottomless black.
+
+On the center instrument panel, the monochrome amber CRT altimeter rolled steadily past ninety-eight kilometers. Ninety-nine.
+
+> **X-1 STARDUST // SUB-ORBITAL TEST FLIGHT 01**<br>
+> **Altitude:** 100.0 KM -> 102.4 KM AGL (Kármán Line Exceeded)<br>
+> **Vertical Velocity:** +0.04 KM/S (Apogee Coast)<br>
+> **Cabin Pressure:** 14.7 PSI • Nominal
+
+"Main thrusters to idle cutoff," Ryan called out, pulling the twin levers back into the zero detent.
+
+Instantly, the forty-hertz roar beneath the floorboards vanished into absolute, ringing stillness.
+
+Holly's graphite pencil floated an inch off her clipboard to the end of its nylon tether string. Up front on the three-across bench, Ryan's maroon jacket collar drifted weightlessly against his jaw while Evan and Tyler let go of the sidesticks for three full seconds, staring straight out through the riveted canopy panes with identical expressions of stunned, speechless awe.
+
+One hundred and two kilometers below their nosecone, the nocturnal curve of the eastern United States arced from the Chesapeake Bay down across the Blue Ridge Mountains under a delicate, glowing turquoise ribbon of upper-atmospheric airglow—and above that thin blue horizon line burned more stars than human eyes had ever seen through valley mist, steady and diamond-sharp without a flicker of atmospheric distortion.
+
+"Cass," Ryan whispered into his boom mic, turning his head slightly toward the aft jump-seats. "Look out the upper pane."
+
+Behind his shoulder, Cassidy had unclipped one glove and pressed her bare fingertips lightly against the cool inner layer of the polycarbonate skylight, tears of pure, unshielded joy shining behind her wire-frame glasses as the turquoise curve of the Earth reflected across the lenses.
+
+"There isn't any static up here at all, Ry," Cassidy breathed softly over the intercom. "Just the chord."
+
+Holly logged the apogee timestamp on her tethered pad with steady, meticulous precision before looking up past the three boys' helmets into the starfield—and right there at 102.4 kilometers above Montgomery County, before gravity gently reclaimed the hull for the long, silent glide back down to Aunt Martha's pasture, all five of them knew a sub-orbital hop was never going to be big enough.
+
+## 340 Kilometers: The X-2 Stardust & The Cyan Bow Ring
+
+### 340 Kilometers: The X-2 Stardust & The Cyan Bow Ring
+
+**Date:** 1988-10-22 at 22:30 America/New_York
+
+#### October 22, 1988 (22:30 EDT) — One Quarter-Inch of Barn Door Clearance
+
+"Hold the left dolly caster, Ev—watch the timber post!" Tyler called softly under the warm amber work lantern hanging from the front beam of Aunt Martha's barn.
+
+Standing beside the heavy sliding wooden barn door in her maroon CPI sweatshirt and olive flight pants, twenty-one-year-old Cassidy O'Connell held her breath and watched the charcoal-black thermal chine of the *X-2 Stardust* glide past the rough-hewn oak doorpost with barely a quarter-inch of air to spare on either wingtip.
+
+They had pushed the rigid timber barn on Progress Street NE to the absolute geometric limit of its 1930s framing. Over eighteen months of late nights after classes, Evan, Tyler, and Ryan had retired the cramped single-bench *X-1* airframe to the left hay bay and built a true orbital lifting-body shuttle in the main aisle—two-tone brushed titanium alloy above a matte black silica-tile thermal belly, twin rectangular vectoring orbital engines aft, overhead armored observation skylights along the dorsal spine, and a flush, thermal-sealed oval crew boarding hatch engineered seamlessly into the portside fuselage behind the forward chine. Any wider by half an inch, and they would have needed a quarry warehouse instead of a farmhouse barn.
+
+Out on the frost-crisp October pasture apron behind the house, twenty-four-year-old Ryan reached down from the open portside airlock sill, took Cassidy's right hand firmly in his warm fingers, and steadied her step across the pressure coaming onto the flat nonslip cabin deck.
+
+Stepping inside the *X-2* felt like moving out of a cramped telephone booth into a real spacecraft bridge.
+
+Because widening the orbital pressure hull by thirty-two inches had finally freed them from squeezing three people shoulder-to-shoulder across a tapered nosecone, the *X-2*'s forward compartment was laid out in two clean, logical tiers. Up front under the wraparound orbital windscreen sat Evan and Tyler in dedicated Port Pilot and Starboard Astrogation seats. Four feet directly behind them on a slightly raised central deck plate sat Captain Ryan's command chair—giving him an unobstructed view right between the twins' shoulders across every CRT display on the forward glareshield, while nineteen-year-old Holly sat at the starboard Mission Commander console in her olive utility vest with her dark hair tied neatly back, and Cassidy took the portside Harmonics & Beacon desk beneath the armored dorsal skylights.
+
+Tyler pulled the flush portside airlock door inward, rotated the twin thermal cam-locks until the green pressure annunciators lit overhead, and slid into the right-hand forward seat.
+
+"Airlock pressure test is solid at zero leak-down," Holly announced, adjusting her round glasses as she tapped the monochrome amber checklist monitor with her pencil eraser. "Orbital insertion window opens in ninety seconds. And before anybody touches that new forward ring bus once we hit three hundred and forty kilometers, remember we are only authorized for a ten-second low-power resonance ping."
+
+In the elevated rear-center command seat right beside Cassidy's elbow, Ryan grinned and reached across the narrow aisle to link his pinky and ring finger briefly with Cassidy's hand on her armrest.
+
+Mounted cleanly around the *X-2*'s tapered forward nosecone outside the windscreen sat the piece of hardware Ryan and Cassidy had spent all summer winding by hand out of superconducting copper-niobium ribbon: a concentric toroidal emitter ring tuned directly to the 120.0 BPM master clock of Cassidy's synthesizer rack.
+
+On paper, Evan and Ryan had designed the nose ring to solve low-Earth-orbit debris physics—generating a standing electromagnetic harmonic wave ahead of the bow that swept micrometeoroids, ionized dust, and upper-atmospheric plasma cleanly around the thermal tiles without physical impact: the *Harmonic Bow Deflector*.
+
+Cassidy, however, had added a second winding inside the exact same copper-niobium torus. Because electromagnetic harmonics propagating through vacuum at resonant phase knots didn't stop at Earth's magnetosphere, pulsing her four-bar chorus leitmotif through the bow ring turned the deflector simultaneously into a deep-space directional lighthouse: the *Continuum Resonance Beacon*.
+
+"Engines green on internal bus," Evan called from port helm. "Taking us upstairs."
+
+***
+
+#### 23:14 EDT — Orbital Sunrise & The Echo from Kepler-442 (340.0 KM)
+
+Forty-four minutes later, three hundred and forty kilometers above the night side of the Atlantic Ocean, main orbital insertion burn cut off cleanly at 7.70 kilometers per second.
+
+Cassidy floated half an inch upward against the padded shoulder straps of her five-point harness as warm zero-gravity silence filled the two-row cabin. Above their heads through the armored dorsal skylights, the Milky Way arched like a river of spilled diamond dust from horizon to horizon, while dead ahead across the dark curve of the Earth a razor-thin band of electric cobalt and molten gold announced orbital sunrise rushing toward them at seventeen thousand miles an hour.
+
+"Micrometeoroid radar shows faint upper-thermosphere ice crystals ahead of the track," Tyler reported from starboard astrogation, tapping the forward sensor scope. "Good time to test the nose ring, Ry."
+
+From the rear-center command chair, Ryan flipped the brass guard off the bow emitter bus and nodded across the aisle to his sister. "Energize the Harmonic Bow Deflector, Cass. One-twenty beats per minute."
+
+Cassidy switched on her polyphonic console, selected her gleaming analog brass-and-chime patch, and played the unmistakable rising four-bar call-and-response motif she had composed in Aunt Martha's basement back in December 1985.
+
+*Ba-da-DA-da-DAAA!*
+
+Outside the forward windscreen, the dark titanium nosecone of the *X-2 Stardust* bloomed instantly to life.
+
+Three concentric rings of brilliant, luminous cyan light expanded forward ahead of the bow into the starlit vacuum—rippling outward at exact 120-beat intervals as microscopic ice grains along their orbital vector flashed harmlessly into faint turquoise sparks twenty meters ahead of the glass and curved smoothly away around the wings.
+
+"Bow deflector field is rock-steady at point-nine-eight Tesla!" Evan called out, grinning back over his shoulder from the port pilot seat as cyan ring-light reflected across all five of their glasses and canopy visors. "Zero particle strikes on the forward chine! That nose ring works like magic!"
+
+"Switching secondary winding to Beacon ping," Cassidy murmured, her heart beating fast against her harness straps as she aimed the nosecone's optical star-tracker ten degrees above the rising sun band toward a quiet yellow-orange K-type star cataloged twelve hundred light-years away in Lyra—*Kepler-442*—and keyed the four-note harmonic chord into the Continuum carrier for ten full seconds.
+
+Holly watched her high-gain cryogenic receiver waterfall screen at the starboard console, her pencil poised to write *NO RETURN — VACUUM BACKGROUND NOISE* on line twenty-two of the test log.
+
+At second nine, the flat green baseline on Holly's receiver screen jumped.
+
+Through the cabin monitors—beneath the soft hum of the life-support fans—came a faint, unmistakable four-note crystalline chime, shifted one octave deeper like sunlight ringing through hollow bio-silica glass, pulsing back at an exact, mathematical *120.0 beats per minute*.
+
+Holly froze with her pencil half an inch above her clipboard. Up front, Evan and Tyler both turned completely around in their harnesses.
+
+"Hols..." Ryan said very quietly from the rear-center command seat, leaning forward against his chest straps to stare at the cryogenic waterfall display. "Tell me that wasn't an ionospheric bounce off Bermuda."
+
+"Doppler dispersion says twelve hundred and six light-years, zero terrestrial reflection," Holly whispered, her dark eyes wide behind her round lenses as the orbital sun broke over Earth's rim in a blaze of golden fire through the dorsal skylights. "Something out there around that star resonates at the exact frequency of Cassidy's chord."
+
+Floating lightly inside her harness beneath the glowing skylights while the cyan rings hummed steadily off the bow of their barn-built shuttle, Cassidy rested both palms flat over her keyboard keys and smiled out into the dawn.
+
+They weren't going to fit the next ship inside Aunt Martha's barn—and one day soon, when they had a sanctuary big enough to build a real deep-space cruiser, she already knew which star they were steering for.
+
 # Prologue: Escape Velocity (Movements I–III — Earth to the Stars)
 
 ## Movement I: The Cage (Industrial Park Road & Subterranean Silo Alpha)
@@ -65,7 +218,7 @@ For thirty seconds, rough-hewn walls of gray Ironstone and dolomite slipped past
 > **Propulsion Architecture:** Dual Sub-Light Acoustic-Fusion Thrusters + Harmonic Continuum FTL Drive<br>
 > **Internal Deck Gravity:** 1.00G (9.81 m/s² Artificial Gravity Deck Plates — Active)
 
-The cavern was enormous—easily the size of The Crucible stadium bowl on campus, carved out of living mountain stone beneath a vaulted ceiling where camouflaged hydraulic blast doors blended seamlessly into the abandoned limestone quarry bluff above. Arcs of warm amber work-lights illuminated suspended catwalks, liquid-deuterium fuel lines, and acoustic baffling towers that lined the subterranean walls.
+The cavern was enormous—easily the size of The Crucible stadium bowl on campus, carved out of living mountain stone beneath a vaulted ceiling where camouflaged hydraulic blast doors surfaced with real Montgomery County dolomite rock and scrub pines blended seamlessly into the horseshoe limestone quarry floor behind the wooded bluff above. Arcs of warm amber work-lights illuminated suspended catwalks, liquid-deuterium fuel lines, acoustic baffling towers, and—tucked proudly into an illuminated Heritage Prototype Alcove carved into the western rock wall—the preserved riveted aluminum *X-1 Stardust* and two-tone orbital *X-2 Stardust* that they had relocated under tarp cover from Aunt Martha's rigid timber barn on Progress Street NE the week the freight elevator came online.
 
 And resting in the center of the cavern floor on four massive hydraulic launch cradles was the *U.S.S. Ad Astra*.
 
@@ -75,7 +228,7 @@ She was a sleek, swept-wing deep-space survey cruiser forged in matte charcoal t
 
 "Don't wake up now, Ty," Evan grinned, slapping his twin brother on the shoulder as the elevator gate slid open. "You're flying port helm in twenty minutes."
 
-At the stern of the *Ad Astra*, the wide aft cargo hatch stood open, its zero-lip titanium ramp resting flat against the hangar floor—the exact same threshold that would, seventy-two hours from tonight, open onto the purple shoreline of another star system.
+At the stern of the *Ad Astra*, the wide aft cargo hatch stood open, its zero-lip 1:12 titanium ramp resting flat against the hangar floor under the warm amber bay lights.
 
 ***
 
@@ -1612,4 +1765,183 @@ While Tyler and Evan stretched out on King Bed 2, Ryan transferred into the cent
 "Goodnight, Boss," Ryan whispered, kissing the top of Holly's head as he rested his hand over hers and Cassidy's.
 
 "Goodnight, Ry. Goodnight, Cass," Holly murmured sleepily against his shoulder—and within sixty seconds, the fiercest band manager in two star systems was fast asleep between the people she loved most.
+
+# Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward
+
+## Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit
+
+### Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit
+
+**Harmonic Cycle:** Stardate 51204.2 — Moon 1 Synchronous Orbit (Vespera System) • **Chronometer:** 18:00
+
+#### HC 18:00 — Slipping Into The Penumbra
+
+Golden ring-shine slid off the ten beveled overhead skylights of the *U.S.S. Ad Astra*'s midship observation lounge like tidewater retreating down wet glass.
+
+Floating unstrapped two feet above the warm Burmese teak deck in zero-point-zero-zero gravity, Cassidy O'Connell kept one socked toe hooked lightly beneath a padded brass handrail while her fingers drifted across the weighted keys of her shock-mounted eight-voice synthesizer console.
+
+Below the port viewport lay the purple halobacterial ocean of Caelum-IV—*Moon 1*—locked in its unhurried forty-eight-hour synchronous embrace with the colossal banded gas giant Vespera. Out past the inner ice rings, forty thousand kilometers away on the steeper inner orbital track around rugged *Moon 2*, Ryan and Evan were flying a three-hour harmonic magnetometer pass aboard the cruiser's detachable auxiliary survey pod while Holly and Tyler monitored passive astrometry up on the *Ad Astra*'s forward bridge.
+
+"Entering Vespera's outer eclipse cone in thirty seconds, Cass," Holly's calm voice came over the lounge intercom speaker. "Switching external navigation strobes to dark-sky survey mode."
+
+"Ready in the lounge," Cassidy answered softly, pushing her wire-frame glasses gently back against the bridge of her nose.
+
+Outside all ten dorsal skylights at once, the distant orange-gold star Solis-V slipped squarely behind the immense dark hemisphere of Vespera.
+
+First came the breathtaking thirty-second twilight of ["The Penumbra"](https://music.raggiesoft.com/the-stardust-engine/2003-sanctuary-zero-g?track=1-07-the-penumbra). Instead of snapping immediately to black, Vespera's upper hydrogen-and-methane cloud bands caught the hidden star's light and bent it completely around the planet's colossal circumference—turning the entire gas giant into a glowing, ten-degree ring of burnt amber, deep rose, and electric violet suspended in utter velvet silence.
+
+Every harsh reflection inside the cabin disappeared. No buzzing ballast, no glare, no terrestrial clock ticking on a wall—only the faint cyan pulse of the *Ad Astra*'s forward Harmonic Bow Deflector idling in standby and the warm, weightless chords of Cassidy's analog pads filling the timber-lined lounge at sixty beats per minute.
+
+Drifting weightlessly beneath the rose-violet planetary corona, Cassidy closed her eyes and let her arms float free in the warm air. Up here behind the shadow of the giant, cerebral palsy held zero leverage over her tendons; there was no hard concrete pulling at her right ankle, no crowd noise pressing against her temples, only pure, mathematical peace.
+
+*Float in the dark where the frequencies align. Safe in the shadow at the edge of time.*
+
+***
+
+#### HC 19:08 — The Carrier Wave Across the Dark
+
+Sixty-eight minutes into the eclipse transit, just as the first silver thread of Solis-V began to brighten along Vespera's eastern limb on ["Sanctuary: Zero G"](https://music.raggiesoft.com/the-stardust-engine/2003-sanctuary-zero-g?track=1-10-sanctuary-zero-g), the amber telemetry repeater beside Cassidy's keyboard flashed sharp crimson.
+
+*BEEP — KSHHHK —*
+
+Cassidy's eyes flew open. She caught the brass handrail with her left hand and pulled herself flat to the teak deck as static tore across the shortwave inter-ship channel from the inner *Moon 2* Roche-limit boundary.
+
+*"—ayday, Mayday, Ad Astra, this is Pod Two on guard frequency—"* Evan's voice crackled through heavy ionized interference, tight and winded over the unmistakable wail of a hull-pressure master alarm. *"—sheared an uncharted dark-ice pocket inside the Roche tidal shear line! Attitude thrusters three and four are out, primary aft T-10 power conduit is severed cold, and we have zero main bus propulsion! Ryan's strapped in tight—cabin seal is holding, repeat, cabin seal is holding, but our orbit is decaying toward the debris plane!"*
+
+Then a second voice broke cleanly through the static—Ryan's voice, calm and fierce even over the warbling thruster klaxon, keying his armrest harmonic transmitter directly onto Cassidy's synthesizer carrier frequency so she wouldn't have to hunt through the noise:
+
+*"Cass! Lock your bow beacon onto my harmonic carrier! I'm right here—just sing the chord back to me so Evan has a phase vector!"*
+
+Every ounce of panic in Cassidy's chest crystallized instantly into razor-sharp focus.
+
+Up forward on the bridge, the internal gravity deck plates hummed smoothly back up to zero-point-eight-eight G as Tyler slammed the main acoustic-fusion nacelles to full intercept standby and Holly's boots hit the companionway deck at a run.
+
+"Strap into Port Mission, Cass!" Holly called out, already feeding emergency intercept coordinates into the forward astrogation bus. "Tyler's swinging the bow around Vespera's limb right now—we need your Continuum Resonance Beacon at full power to pierce that ice-ring clutter!"
+
+Cassidy didn't wait for help. Gripping the continuous brass companionway rail to steady her stride as artificial gravity settled over the deck, she moved swiftly forward onto the flat, zero-step bridge, dropped into the port-center mission seat beside Ryan's empty four-point floor tie-down tracks, buckled her five-point harness tight across her maroon CPI shirt, and slammed both hands down onto the master harmonic manual.
+
+Outside the octagonal viewport, the *U.S.S. Ad Astra*'s glowing cyan bow ring flared to blinding stadium brightness—sending a towering symphonic chord surging straight across forty thousand kilometers of dark space like a lifeline thrown into a blizzard, locking onto her brother's beacon and refusing to let go.
+
+## Moon 2, Star City Orbital Ward & Reentry Plasma
+
+### Moon 2, Star City Orbital Ward & Reentry Plasma
+
+**Harmonic Cycle:** Stardate 51204.4 — Roche Limit Debris Ring & Star City Orbital Ward • **Chronometer:** 19:15
+
+#### HC 19:15 — The Roche Limit Intercept & *Star City: Orbital Ward*
+
+Outside the frosted forward viewport of Survey Pod Two, silent shards of black water-ice and shattered basalt tumbled across Vespera's inner Roche-limit boundary like a midnight highway whiteout frozen in vacuum.
+
+Anchored rock-solid in the center of the darkened pod cabin by four heavy-duty floor ratchet tie-downs and his front-buckled multipoint flight harness, Ryan O'Connell kept his left hand steady on the emergency battery bus while red status annunciators pulsed across his horn-rim glasses.
+
+> **SURVEY POD 02 // ROCHE LIMIT FRAGMENTATION REPORT**<br>
+> **Aft Main Power Bus:** Conduit T-10 Severed (0% Aft Drive Authority)<br>
+> **Forward Life Support & Manual Helm:** 100% Intact • Cabin 14.7 PSI<br>
+> **Inbound Vessel:** *U.S.S. Ad Astra* (ERR-1996) — Range 1,400 Meters & Closing
+
+"There's Cass's bow ring!" Evan shouted from the port pilot seat, pointing straight through the tumbling ice crystals ahead of the nose.
+
+Piercing clean through the swirling dark-ice ring like a lighthouse cutting across mountain fog came three concentric ripples of brilliant cyan harmonic light—sweeping the tumbling ice fragments smoothly out of the approach corridor ahead of the *U.S.S. Ad Astra*'s matte-charcoal wings as Tyler matched Pod Two's spin to a tenth of a degree per second and latched the dorsal magnetic grapple collar home with a solid, reassuring *clank*.
+
+Forty minutes later, clear of *Moon 2*'s tidal-shear zone in calm high orbit above Caelum-IV, the *Ad Astra* glided smoothly alongside the gleaming white-and-titanium centrifugal ring of *Star City: Orbital Ward*—the modular deep-space medical and engineering rehabilitation station the crew had assembled in high synchronous orbit so no vessel in the sector would ever face vacuum without a safe harbor.
+
+As the airlock pocket doors parted onto the gently curving zero-point-eight-eight-G corridor of the ring station—where broad floor-to-ceiling observation windows looked out over swirling rose-and-gold nebula dust instead of snowy terrestrial parking lots—Cassidy was the very first person across the threshold.
+
+She didn't say a word at first. Reaching down as Evan released the pod transfer locks, Cassidy wrapped both arms firmly around Ryan's shoulders over his flight jacket and pressed her forehead lightly against his temple until both of their heartbeats dropped back into lockstep.
+
+"Conduit T-10 on the pod took the whole hit so the cabin bulkhead didn't buckle," Ryan told her quietly, resting one warm hand over her forearm before gripping his anodized wheel push-rims while Cassidy took her familiar place holding his contoured rear push-handles to steady her stride down the curved orbital ward corridor. "Hands are right here. Voice is right here."
+
+Inside the sunlit curved diagnostic suite of ["Star City: Orbital Ward"](https://music.raggiesoft.com/the-stardust-engine/2003-mile-marker-98?track=1-05-star-city-orbital-ward), Holly already had the black *PROTOCOL T-10* flight binder open across the diagnostic console beside four insulated zero-spill mugs of hot chocolate and the four-hour shipboard timer clock. There was zero pity in that bright orbital bay—only practiced five-cousin precision: checking the wheelchair frame welds, running a scheduled thirty-second pressure-relief lift at the fifteen-minute mark when Cassidy tapped two gentle fingers against Ryan's left shoulder, and recalibrating the *Ad Astra*'s forward manual throttle bus so Ryan could command every thruster vector directly from his fingertips.
+
+***
+
+#### HC 23:40 — Burning the Ghost Archive (*"Friction: Reentry"* & *"Twin Moons: Touchdown"*)
+
+Four hours later, with Survey Pod Two locked safely inside the aft cargo bay and all four points of Ryan's wheelchair frame ratcheted tight into the bridge L-tracks behind Evan and Tyler, the *U.S.S. Ad Astra* nosed down out of the dark planetary shadow of ["The Penumbra: Transit"](https://music.raggiesoft.com/the-stardust-engine/2003-mile-marker-98?track=1-07-the-penumbra-transit) toward upper atmospheric interface.
+
+As the ship hit the dense outer thermosphere on ["Friction: Reentry"](https://music.raggiesoft.com/the-stardust-engine/2003-mile-marker-98?track=1-09-friction-re-entry), brilliant white-hot and violet ionization plasma sheeted across the octagonal forward canopy—turning the entire nosecone into the living, roaring twin of the colored-pencil shuttle drawing Cassidy had sketched at Aunt Martha's kitchen table back in 1992.
+
+Midway through the plasma blackout band, an automated terrestrial archival transponder buoy—drifting forgotten in high decay orbit from the old corporate satellite grids—pinged a corrupt, garbled identity query across the bridge tactical screen:
+
+> **LEGACY ARCHIVE QUERY // UNVERIFIED REGISTRY CACHE**<br>
+> **Entity:** THE STARDUST ENGINE<br>
+> **Lead Vocalists Listed:** C. O'CONNELL / R. O'CONNELL (ASSUMED SPOUSAL DUO — PROMO FILE 12)
+
+At the port-center console beside Ryan's left wheel, Cassidy stiffened inside her five-point flight harness as the cold green letters flickered across the glass.
+
+Ryan didn't let that corrupted line sit on their bridge screen for two seconds.
+
+Reaching forward to the center command console with his right hand, Ryan slapped the manual purge override, routed full harmonic amplifier gain straight into the glowing cyan bow deflector ring cutting through the white-hot atmospheric plasma outside the windscreen, and roared squarely into the open fleet transponder channel at full chest voice:
+
+*"SHE'S! MY! SISTER!"*
+
+With one decisive flick of Holly's fingernail on the starboard tactical key, the corrupted legacy cache purged out of the transponder buffer in a burst of golden plasma sparks outside the bow glass—incinerated cleanly in the upper atmosphere forever as the ionization sheath peeled away into calm, crystal twilight air.
+
+Ahead of their wings stretched solid ground kissed by warm amber sunset light.
+
+As Tyler greased the main landing gear down onto the runway threshold without so much as a tremor on ["Twin Moons: Touchdown"](https://music.raggiesoft.com/the-stardust-engine/2003-mile-marker-98?track=1-10-twin-moons-touchdown) and Cassidy's soaring harmony locked seamlessly onto Ryan's lead vocal across the quieted cabin, the starry projection dome overhead gently dissolved into warm golden architectural cove lighting—while a calm, welcoming baritone echoed across the rotunda to bring the voyage home:
+
+> *"Welcome back to Earth, and safe travels on your return to terrestrial gravity. As the house lights come up across the dome, please take a moment to check around your seats so you do not leave behind any personal belongings—and thank you for visiting the Engine Room Records Planetarium."*
+
+# Book 3: Flagship U.S.S. Aethelgard — 65,000 Voices Over Caelum-IV
+
+## Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve
+
+### Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve
+
+**Date:** 2016-05-21 at 20:45 America/New_York
+
+#### May 21, 2016 (20:45 EDT) — Four Ships Beneath Industrial Park Road
+
+Two hundred feet beneath the brick-and-steel warehouse of The Fortress on Industrial Park Road, the hollowed karst dolomite cavern had grown into a subterranean starport big enough to swallow an entire college football stadium whole.
+
+Forty-nine-year-old Cassidy O'Connell stood at the top of the permanent Stage-Left 1:12 ADA wheelchair wing ramp leading onto the forward North End-Stage of the flagship *U.S.S. Aethelgard* (*ERR-2016*), resting her left hand lightly on one of the contoured rear push-handles of fifty-two-year-old Ryan's brushed-titanium manual wheelchair while sixty-five thousand maroon-and-orange-clad Forger Nation passengers streamed calmly across zero-step boarding concourses into the lower, club, and upper stadium tiers.
+
+Through the towering floor-to-zenith geodesic steel ribs and crystal dome panels arching directly behind the North End-Stage, Cassidy could see all three of their earlier vessels resting side by side in the illuminated Heritage Prototype Alcove carved into the western dolomite cliff wall: the modest hand-riveted aluminum *X-1 Stardust* from Aunt Martha's rigid Progress Street barn, the two-tone orbital *X-2 Stardust* with its copper-niobium bow ring, and their beloved five-person survey cruiser *U.S.S. Ad Astra* (*ERR-1996*).
+
+Tonight, nobody was getting left behind on Earth.
+
+"Concourse boarding gates one through twenty-four report green and sealed," forty-seven-year-old Commanding Officer Holly O'Connell announced from her permanent Stage-Left Mission Control and monitor desk just inside the inward-angled lighting truss tower, her dark hair silvered slightly at the temples in its neat ponytail and her round glasses reflecting rows of crisp telemetry readouts over her olive Mission Commander vest. "Accessible terraces are 100% locked and clear."
+
+Looking fifty feet across the open downstage floor track toward the house-left 50-yard-line lip of the lower stadium bowl, Cassidy smiled warmly behind her wire-frame glasses.
+
+Right at the very front edge of the lower bowl—on a raised three-foot zero-obstruction concrete podium behind a thirty-four-inch glass-and-steel safety railing, with zero rows of spectator seats in front of them and standard tiered bowl seats rising from Row B behind them—sat Accessible Field-Level Section 104, Row A. Locked into Seat 1 in his own brushed-titanium manual wheelchair sat clean-shaven CPI computer-science sophomore Jordan Fuller in his Foundry Maroon CPI shirt, rectangular glasses, gold-foil commemorative ticket lanyard, and glowing white LED concert wristband, holding his angled MagnaPad tablet turned slightly toward his eyes alongside Aubrie Jean, Madison, Zoë, Lauren, Hannah, Mark, Isabel, and the rest of their sixteen-seat front-row family block.
+
+Seeing a twenty-year-old CPI kid down in the very front row rolling the exact same titanium frame geometry her older brother had pioneered twenty-five years ago made Cassidy's chest swell with quiet joy.
+
+Up on the matte-dark North End-Stage deck, forty-eight-year-old twins Evan and Tyler Wright checked their bass and dual-drum harnesses on the center-back risers while Ryan rolled smoothly onto the recessed downstage-center L-tracks. With practiced ten-second efficiency, two stage flight-techs clicked all four heavy-duty corner floor tie-down straps onto Ryan's titanium frame—two forward, two aft—while Ryan buckled his own front-latching five-point aerospace harness snug across his maroon jacket over his unbolted right guitar-side frame.
+
+Above the vaulted cavern ceiling—tucked out of sight behind the steep wooded rock berm shielding the old horseshoe limestone quarry from Industrial Park Road—four counterweighted hydraulic blast-door slabs surfaced with real Montgomery County dolomite boulders and scrub pines unlocked with a deep subterranean rumble and slid horizontally into recessed pockets inside the mountain cliff base, unveiling a sweeping rectangle of starry Virginia night sky.
+
+"Quarry roof doors are full open," Holly called across the stage comms, flipping the master harmonic bus switch on her Stage-Left console. "Bow deflector and vertical acoustic thrusters are yours, Cass."
+
+Cassidy stepped behind her dual-tier synthesizer rig on Stage-Left, buckled her waist tether, looked across the deck at Ryan's smiling eyes, and struck the opening chord of ["Escape Velocity (Ad Astra)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-01-escape-velocity-ad-astra).
+
+***
+
+#### 20:54 EDT -> Stardate 69388.4 — The Cyan Bow Ring & Caelum-IV's Planetary Nature Preserve
+
+Sixty-five thousand voices gasped as one when the *U.S.S. Aethelgard* lifted vertically out of the limestone quarry shaft without a tremor of chemical smoke—rising silently past the dark oak ridges of Brush Mountain while Blacksburg's campus lights shrank into a glowing golden jewel box below the lower-bowl concourses.
+
+Out beyond the forward prow behind the North End-Stage's soaring geodesic glass ribs, a capital-scale concentric ring of blinding cyan light roared to life around the flagship's armored nosecone—carrying the exact *Harmonic Bow Deflector and Continuum Resonance Beacon* lineage Ryan and Cassidy had wound by hand for the *X-2* in 1988 up to stadium flagship scale.
+
+At six minutes and thirty seconds—right as Tyler thundered through the peak of *Movement II: Ignition* and Ryan hit the screaming twentieth-fret cutoff—the *Aethelgard* leaped cleanly across twelve hundred light-years of the Harmonic Continuum, and internal deck gravity eased smoothly down to a gentle, floating zero-G hush for *Movement III: The Cosmos*.
+
+All around the horseshoe bowl, sixty-five thousand white LED wristbands drifted upward like fireflies inside their seat harnesses while rose, crimson, and ultraviolet nebula streams poured directly across the 360-degree crystal stadium dome overhead. Down at the center-stage tie-down tracks, Ryan held Cassidy's left hand across the three-foot gap beside her keyboard riser to ground them both in the middle of sixty-five thousand cheering witnesses as they sang *"Held by the sun!"* together into the starlight.
+
+Then Vespera's vast golden ring plane filled the entire crystal zenith, and the *U.S.S. Aethelgard* began her majestic atmospheric glide down into *Movement IV: Re-entry (The New World)*.
+
+Nobody inside the stadium had to unbuckle or crowd into outer corridors to see the landing. Because every structural rib above the North End-Stage and around the entire three-tier bowl was glazed in optically pure armored crystal, Jordan Fuller and his family in Front-Row Section 104, Row A—along with every single fan up to the top rim of the upper deck—had an unbroken, panoramic front-row window as the flagship banked gently at zero-point-eight-eight G over Caelum-IV's bioluminescent purple coastline, sunlit basalt sea stacks, and towering crystalline fern forests.
+
+With a soft hydraulic sigh softer than a low-floor campus shuttle kneeling at a curb, the *U.S.S. Aethelgard*'s landing struts settled into the natural basalt cradle overlooking the outer edge of the Mother-Grove canyon.
+
+At Stage-Left Mission Control, Holly waited three seconds for her external atmospheric bioscanner matrix to lock solid green across every column—*OXYGEN 21.4% • NITROGEN 77.8% • ZERO PATHOGENS • AMBIENT TEMP 74.0°F*—before speaking clearly over the warm stadium public-address array:
+
+<pa>Ladies and gentlemen, welcome to Caelum-IV — an unspoiled Planetary Nature Preserve. To protect the delicate bio-silica flora and living tidal pools surrounding our hull, all sixty-five thousand guests will remain aboard our observation decks and stadium bowl while we open our upper crystal biodome petals to the evening air.</pa>
+
+High overhead along the crown of the stadium dome, twelve immense triangular crystal petals unlocked from the geodesic spine and glided silently outward like a glass lotus opening to the Vesperan twilight.
+
+Cool, salt-sweet alien evening air—smelling of warm summer rain, ozone, and cedar-moss—drifted gently down across the North End-Stage and straight across the thirty-four-inch front railing of Section 104, Row A, carrying the natural 120-beat harmonic hum of the hundred-foot glowing Mother-Grove fronds towering right outside the transparent hull walls.
+
+Standing behind her synthesizers with the breeze of her dream world ruffling her chestnut hair and sixty-five thousand hometown neighbors gazing up in wonder at the ringed gas giant hanging above the open crystal roof, forty-nine-year-old Cassidy O'Connell looked over at Ryan in his wheelchair at center stage, wiped one happy tear from beneath her glasses, and got ready to play the rest of the night under alien stars.
 

@@ -336,8 +336,6 @@ When their nose cone flashed across the white chalk finish line at the bottom of
 
 ![Inside the dimly lit accessible middle row of Riverbend Plaza Cinemas in October 1998, thirteen-year-old Alex Miller sits quietly in his spoked manual wheelchair with his beige communicator resting on his lap beside a tense, mortified Jennifer Thompson, while Ashley Parker and two eighth-grade friends whisper dismissively down the row.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_riverbend_cinema_accessible_row_date_disaster.jpg)
 
-![Inside the colorful neon arcade of Chesapeake Bay Mall in autumn 1998 in front of a retro Star Blaster cabinet, sixteen-year-old Megan Carter leans in with warm encouragement beside thirteen-year-old Alex Miller in his spoked manual wheelchair while her best friend Sarah Jenkins holds a yellow cup of brass tokens in one hand and extends her open palm gently to offer Alex a zero-pressure friend hand-hold, as autistic Alex smiles softly while looking comfortably toward her open hand rather than forcing direct eye contact.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_chesapeake_mall_arcade_megan_sarah_rescue.jpg)
-
 #### The Dare and The Setup
 
 The plan was born, as most cruel middle school plans are, from a potent combination of boredom and a desire for social power. It was a Tuesday in early October, and Ashley Parker, the undisputed queen bee of her eighth-grade friend group, was holding court in the cafeteria.
@@ -533,6 +531,8 @@ Alex glanced over at Jennifer, who looked just as trapped and miserable at Ashle
 "Awesome," Megan said warmly, taking the push-handles of his wheelchair to guide him cleanly away from Ashley's clique. "Take it easy, Jennifer," Megan added kindly over her shoulder, making sure Jennifer knew she wasn't the one they were walking out on.
 
 Downstairs inside the colorful neon glow of the arcade, stopping right in front of a retro *Star Blaster* space-shooter cabinet far from Ashley's crowd, Megan leaned in beside Alex's chair with a soft, reassuring smile and gave Sarah an encouraging nod of full permission. Holding the yellow cup of brass arcade tokens in her left hand, Sarah extended her open right palm gently toward Alex's armrest—not grabbing him the way the girls at the theater had, simply offering to let him hold her hand if he wanted to, with Megan's complete blessing and zero pressure at all.
+
+![Inside the colorful neon arcade of Chesapeake Bay Mall in autumn 1998 in front of a retro Star Blaster cabinet, sixteen-year-old Megan Carter leans in with warm encouragement beside thirteen-year-old Alex Miller in his spoked manual wheelchair while her best friend Sarah Jenkins holds a yellow cup of brass tokens in one hand and extends her open palm gently to offer Alex a zero-pressure friend hand-hold, as autistic Alex smiles softly while looking comfortably toward her open hand rather than forcing direct eye contact.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_chesapeake_mall_arcade_megan_sarah_rescue.jpg#fullwidth)
 
 Being autistic, direct eye contact after all that food-court noise was too much to force, so Alex kept his gaze resting comfortably downward toward the open palm and the bright yellow token cup—yet a genuine, unguarded smile broke across his face as he reached out briefly to touch his fingers into Sarah's warm, steady hand before taking the tokens. Surrounded by Megan, Sarah, and their high-school circle cheering as he steered their co-op starfighter through wave after wave of pixelated asteroids, Alex was no longer a pawn in Ashley's cruel social game. As he spotted Jennifer quietly leaving the mall away from Ashley's group a little while later, he knew the uncomfortable dare was behind both of them—and with his older cousin and the friend he trusted like a second sister standing beside him, he was finally learning what real, unforced friendship felt like.
 
@@ -4693,8 +4693,6 @@ When Christmas Eve arrived on December 24, 2003, the Mason house on Lisa Court g
 
 ![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
 
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
-
 #### January 4, 2004 — Our Practical Covenant
 
 Ten days after *Le Réveillon*, on a clear, frosty Sunday afternoon in the first week of January 2004 while Chloé's grandparents, aunt, uncle, and cousins were still visiting from Stanstead, James, Emily, Thomas, and Sophie gathered the three young adults around the Millers' dining table with a slim blue folder of adult health-coverage and hospital proxy documents.
@@ -4722,6 +4720,8 @@ At nine-thirty the next morning, Monday, January 5, 2004, crisp winter sunlight 
 Wearing a crisp light-blue collared shirt with his chunky beige Quantum Communicator XT mounted at a comfortable angle on his wheelchair lap tray, eighteen-year-old Alex locked his spoked wheels beside eighteen-year-old Chloé in her modest cornflower-blue wool dress. When Justice of the Peace Margaret Halstead invited their vows of mutual loyalty, advocacy, and lifelong partnership, Chloé's warm *"I do"* and Alex's clear, ringing <aac>I do,</aac> filled the quiet room without a single tremor of doubt.
 
 Stepping forward in a sharp charcoal jacket, Best Woman Megan Carter presented two slender fourteen-karat gold bands from a navy velvet box while Mémère Madeleine dabbed happy tears on the front bench. After exchanging the simple gold rings at Alex's unhurried pace, Alex rolled smoothly to the accessible oak table beside the lectern, steadying the open leather-bound Civil Marriage Register across his lap tray as Chloé signed the linen page and handed the brass pen to Megan to sign as official witness to a round of warm family applause.
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg#fullwidth)
 
 Over a boisterous bilingual celebratory brunch down Laskin Road forty minutes later—where Sarah toasted the newlyweds with cold chocolate milk before Tuesday psychology labs resumed—Uncle David Leclerc clinked his spoon against his water glass and enveloped Alex's shoulders in a careful, booming bear hug.
 
@@ -4967,8 +4967,6 @@ On Christmas Eve, December 24, 2003, with Mémère Madeleine, Uncle David, Aunt 
 
 ![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
 
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
-
 #### January 5, 2004 — Courthouse Sunshine for Two VDU Admirals
 
 In the calm, sunlit quiet of New Year's weekend after *Le Réveillon*—while Mémère Madeleine, Uncle David, Aunt Geneviève, Mathieu, and Isabelle lingered on Lisa Court before driving north to Stanstead—James, Emily, Thomas, and Sophie sat down around the Millers' dining table with all three Virginia Dominion University housemates.
@@ -4980,6 +4978,8 @@ Unburdened by a single ounce of fear or sorrow, Alex and Chloé exchanged one wa
 At nine-thirty on Monday morning, January 5, 2004, golden winter light poured through the tall Georgian windows of Civil Chamber B at the Virginia Beach Circuit Courthouse. Wearing a crisp light-blue collared shirt with his chunky beige Quantum Communicator XT resting open on his wheelchair lap tray, Alex locked his spoked manual wheels beside Chloé in her modest cornflower-blue wool dress.
 
 Before Justice of the Peace Margaret Halstead—and a packed front oak bench where Mémère Madeleine dabbed happy tears beside James, Emily, Thomas, Sophie, the Leclercs, and beaming Sarah Jenkins in her sage-green coat—Chloé spoke her clear *"I do,"* and Alex's synthesized <aac>I do, wholeheartedly,</aac> echoed warmly across the wood-paneled chamber. Best Woman Megan Carter stepped forward to present two slender gold bands; rings slipped smoothly onto left hands; and moments later at the accessible oak table beside the lectern, Alex steadied the open leather-bound Civil Marriage Register across his tray while Chloé signed her name and passed the fountain pen to Megan to sign the witness line to soft, joyful applause.
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg#fullwidth)
 
 When VDU's Spring Semester opened up Hampton Boulevard the next week, Alex and Chloé Miller rolled across Monarch Commons together with matching gold bands glinting right beside their Dominion Pass lanyards.
 
@@ -5245,8 +5245,6 @@ On the sofa, Alex and Megan—wearing matching black-and-gold Brawlers knit bean
 
 ![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
 
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
-
 #### January 5, 2004 — A Practical Covenant
 
 Ten days after *Le Réveillon*, on a crisp, bright Sunday afternoon in the first week of January 2004, the festive roar gave way to a quieter, deeply loving conversation around the Millers' dining room table. With Mémère Madeleine and the Leclercs extending their holiday visit through New Year's week, James Miller set a slim manila folder of health-insurance and hospital-proxy forms beside his coffee mug.
@@ -5265,7 +5263,9 @@ Alex turned toward his cousin. <aac>Megan. Will you be my Best Woman?</aac>
 
 Megan swallowed sudden, happy emotion and squeezed his shoulder. "Try and stop me, cuz."
 
-On Monday morning, January 5, 2004, inside a sunlit chamber at the Virginia Beach Circuit Courthouse, Chloé wore a simple cornflower-blue dress and Alex wore a crisp collared shirt and dark slacks. With Megan proudly presenting two slender gold bands and Mémère Madeleine dabbing happy tears in the front row beside all four parents, Chloé Angélique Mason joyfully became Chloé Angélique Miller—sealing their childhood sanctuary in ironclad law.
+On Monday morning, January 5, 2004, inside a sunlit chamber at the Virginia Beach Circuit Courthouse, Chloé wore a simple cornflower-blue dress and Alex wore a crisp collared shirt and dark slacks. With Megan proudly presenting two slender gold bands and Mémère Madeleine dabbing happy tears in the front row beside all four parents, Chloé Angélique Mason joyfully became Chloé Angélique Miller—and moments later at the accessible oak table beside the lectern, Alex steadied the open leather-bound Civil Marriage Register across his lap tray as Chloé signed her name and passed the pen to Best Woman Megan Carter to sign the witness line, sealing their childhood sanctuary in ironclad law.
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg#fullwidth)
 
 ***
 
@@ -6458,8 +6458,6 @@ Kneeling right beside his spoked wheel in the glow of the Christmas tree, Chloé
 
 ![At 4:45 PM winter dusk on Christmas Eve 2003 inside the Millers' living room on Lisa Court, eighteen-year-old Alex Miller has spun his spoked manual wheelchair with his beige 1999 Quantum Communicator XT laptop toward the front foyer archway in stunned joy as eighteen-year-old Chloé Mason stands inside the hallway beside his beaming, key-holding father James Miller with her ORF-tagged rolling carry-on and a white envelope tied in red baker's twine while Megan and Sarah cheer from the sofa and smiling family members peek in through the open front door.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_foyer_chloe_james_surprise_arrival.jpg)
 
-![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg)
-
 #### December 24, 2003 — Operation Duplicate Schedule & Le Réveillon
 
 A hushed, expectant grin settled over all eleven onlookers packed between the Millers' living-room sofa and the front foyer as Alex stared down at the white envelope resting on his lap tray, slipped off the red baker's twine with unsteady fingers, and unfolded three crisp laser-printed sheets.
@@ -6488,6 +6486,8 @@ Pure, weightless joy—untouched by a single shadow of fear or obligation—spil
 
 "<lang="fr-CA" trans="Good! Sensible girl! And come next door before my tourtières go cold while you conspirators pat yourselves on the back!">Bon! Une fille sensée! Et venez à côté avant que mes tourtières refroidissent pendant que vous autres conspirateurs vous félicitez!</lang>"
 
+![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg#fullwidth)
+
 Twenty minutes later across the lit winter lawn inside the Mason dining room—with Sarah Jenkins pulled happily into a place of honor right beside Megan and Chloé—plates of golden-crusted *tourtière*, green bean casserole, and sugar pie passed hand to hand around one roaring, bilingual *Le Réveillon* table while the Montréal Voyageurs and Boston Brawlers faced off on the living-room television, and Alex Miller sat whole, healthy, and completely home between the people who loved him best.
 
 ### Part 4: A Practical Promise & Courthouse Sunshine
@@ -6495,8 +6495,6 @@ Twenty minutes later across the lit winter lawn inside the Mason dining room—w
 **Date:** 2004-01-05 at 09:30 America/New_York
 
 ![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears beside the family and Sarah Jenkins on the oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
-
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
 
 #### January 4, 2004 — The Blue Folder Around the Dining Table
 
@@ -6543,6 +6541,8 @@ Looking comfortably toward the silver clasp of Chloé's necklace and the keys of
 Stepping smoothly forward in a tailored charcoal blazer, Best Woman Megan Carter opened a small navy velvet box and presented two slender, matching fourteen-karat gold bands. Chloé slipped Alex's ring gently onto his left ring finger first; then Alex, taking all the unhurried time his fine motor control needed while the entire room waited in loving, respectful silence, guided Chloé's slender gold band cleanly past her knuckle.
 
 Moments later, rolling three paces over to the accessible oak witness table beside the lectern, Alex steadied the heavy leather-bound Civil Marriage Register across his tray while Chloé signed *Chloé Angélique Mason* in crisp cursive and passed the brass fountain pen to Best Woman Megan Carter to sign the official witness line, followed by Uncle David's booming applause and a quiet burst of bilingual cheers.
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg#fullwidth)
 
 Rolling out onto the sunlit brick courtyard of the Municipal Center ten minutes later—with Sarah snapping keepsake photographs on her compact camera while Chloé's new gold band glinted against his armrest—Alex and Chloé Angélique Miller headed straight toward Monday afternoon orientation at CCHR, side by side in every single class on the schedule.
 
@@ -6783,8 +6783,6 @@ Rolling back into the sunny quiet of the CCHR library beside Sarah and Megan, Al
 
 ![Beneath golden autumn foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg)
 
-![Inside the cozy Miller living room on Lisa Court at 2:30 PM on Christmas Eve 2003 beside a glowing brick fireplace and multicolored Christmas tree with the front curtains drawn, eighteen-year-old Alex Miller sits in his spoked manual wheelchair typing with a happy grin on his chunky beige 1999 Quantum Communicator XT laptop across an oak coffee table of mulled cider mugs, soft pretzels, and trivia cards while twenty-one-year-old cousin Megan Carter and friend Sarah Jenkins laugh from the floral sofa.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_christmas_eve_trivia_decoy.jpg)
-
 #### November 27, 2003 — Autumn Rhythm & Thanksgiving Speakerphone
 
 Ever since Megan Carter's Friday-night fry delivery and Monday morning outside the CCHR library had booted Vera Kowalski cleanly out of eighteen-year-old Alex Miller's life, autumn in Tidewater had settled into a steady, unshadowed rhythm. Weekdays belonged to acing Introductory Psychology alongside Sarah Jenkins and troubleshooting classmates' flash drives in the Kempsville Building computer lab; Saturdays belonged to sunlit campus walks with Megan around Monarch Commons at Virginia Dominion University; and every night at nine o'clock Eastern, the cordless landline speakerphone and Omni-Q instant messenger bridged three thousand miles to Lynnwood with bilingual study banter and 640x480 still photos snapped on their clip-on USB webcams.
@@ -6806,6 +6804,8 @@ Parked cozily beside the glowing living-room Christmas tree with his back turned
 <aac>Bring every card in the box, Meg. You and Sarah still need a calculator to catch my score.</aac>
 
 "Listen to the trash talk on this freshman!" Sarah laughed, settling onto the sofa in a cranberry-red cardigan as she poured three steaming mugs of cider.
+
+![Inside the cozy Miller living room on Lisa Court at 2:30 PM on Christmas Eve 2003 beside a glowing brick fireplace and multicolored Christmas tree with the front curtains drawn, eighteen-year-old Alex Miller sits in his spoked manual wheelchair typing with a happy grin on his chunky beige 1999 Quantum Communicator XT laptop across an oak coffee table of mulled cider mugs, soft pretzels, and trivia cards while twenty-one-year-old cousin Megan Carter and friend Sarah Jenkins laugh from the floral sofa.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_christmas_eve_trivia_decoy.jpg#fullwidth)
 
 Next door across the winter lawn, every window of the Mason house glowed golden against the overcast December chill. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had arrived down I-64 from Stanstead the night before, and Emily Miller had been in Sophie's kitchen since noon rolling pastry dough for four spiced pork *tourtières*. Earlier at two-fifteen, James Miller—enjoying a full Christmas Eve holiday off from work—had pulled on his winter parka, jingled his car keys in the foyer, and told Alex he was driving up toward Military Highway to pick up the pre-ordered Chesapeake oysters, bags of ice, and a heavy-duty outdoor extension cord before five o'clock closing traffic backed up every intersection in Virginia Beach.
 
@@ -6849,8 +6849,6 @@ Still kneeling beside his spoked wheel in the warm light of the tree, Chloé rea
 
 ![At 4:45 PM winter dusk on Christmas Eve 2003 inside the Millers' living room on Lisa Court, eighteen-year-old Alex Miller has spun his spoked manual wheelchair with his beige 1999 Quantum Communicator XT laptop toward the front foyer archway in stunned joy as eighteen-year-old Chloé Mason stands inside the hallway beside his beaming, key-holding father James Miller with her ORF-tagged rolling carry-on and a white envelope tied in red baker's twine while Megan and Sarah cheer from the sofa and smiling family members peek in through the open front door.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_foyer_chloe_james_surprise_arrival.jpg)
 
-![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg)
-
 #### December 24, 2003 — Home for Good & Le Réveillon
 
 All eleven co-conspirators crowded between the foyer archway and the living-room sofa fell into expectant hush as Alex slipped the red baker's twine off the envelope on his lap tray and unfolded three crisp printed pages.
@@ -6871,6 +6869,8 @@ Overwhelmed, unshadowed tears spilled past Alex's lower lashes—tears with zero
 
 "<lang="fr-CA" trans="Good! Sensible girl! Nobody studies properly with half their heart in another time zone—now march next door before the crust gets cold!">Bon! Une fille sensée! Personne n'étudie comme du monde avec la moitié de son cœur dans un autre fuseau horaire—maintenant marchez à côté avant que la croûte refroidisse!</lang>"
 
+![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg#fullwidth)
+
 Around the crowded *Le Réveillon* dining table next door—with Sarah Jenkins welcomed happily beside Megan and Chloé as healthy, glowing Alex polished off a generous wedge of steaming *tourtière*, Emily's green bean casserole, and a tall, frosty glass of milk—the Montréal Voyageurs and Boston Brawlers traded goals on the living-room television while Alex and Megan in their black-and-gold Brawlers caps traded merciless, laughing banter with Chloé and Uncle David all the way to midnight gift-opening.
 
 ### Part 3: A Practical Promise & Courthouse Sunshine
@@ -6878,8 +6878,6 @@ Around the crowded *Le Réveillon* dining table next door—with Sarah Jenkins w
 **Date:** 2004-01-05 at 09:30 America/New_York
 
 ![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
-
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
 
 #### January 3, 2004 — A Practical Promise
 
@@ -6918,6 +6916,8 @@ When Justice of the Peace Margaret Halstead asked whether each of them entered t
 On the front oak bench, Mémère Madeleine dabbed happy tears with her lace handkerchief while Sarah gave Megan an emotional, proud thumbs-up. Stepping forward as Best Woman, twenty-one-year-old Megan Carter opened a small velvet ring case holding two slender gold bands—true to her promise, not a lug nut in sight. After Chloé slid Alex's gold band smoothly onto his left hand, the entire chamber waited in unhurried, affectionate quiet while Alex carefully guided Chloé's matching band onto her ring finger.
 
 Rolling over to the accessible oak table beside the lectern, Alex steadied the heavy leather-bound Civil Marriage Register across his tray as his new wife signed her name and passed the pen to Best Woman Megan Carter to witness the page in bold ink.
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg#fullwidth)
 
 An hour later around a long corner table at a sunny pancake house off Princess Anne Road—with Uncle David toasting the newlyweds in booming Québécois French and Sarah clinking cold glasses of chocolate milk across the table with Alex, Chloé, and Megan—Alex looked down at the simple gold band catching the winter light on his hand, completely ready for every mile ahead.
 
@@ -8091,6 +8091,759 @@ The confirmation settled it. An off-campus apartment was their only path forward
 
 They talked for another hour, trading voice and typed lines seamlessly as the conversation drifted from topic to topic. Alex felt relaxed and safe, his body leaning into his cousin's supportive embrace, his mind and heart fully connected to his best friend across the line. Surrounded in person and across Omni-Q by the two most important women in his life, the suffocating presence of Vera felt like a distant, powerless ghost.
 
+***
+
+#### A Question in the Kitchenette
+
+Once they hung up the cordless speakerphone with Lynnwood and Alex rolled happily over to the television stand to power up the cube-shaped Kyoto Entertainment Sphere, Megan stepped into her compact Dominion Village kitchenette to pour two tall glasses of ice water—and paused with one hand resting on the laminate counter.
+
+Watching her eighteen-year-old cousin carefully untangle the two wired game controllers in the warm lamplight, Megan felt her chest tighten with the weight of tomorrow morning's conversation. Getting Alex out of Virginia Beach for forty-eight hours had brought his real laugh back, yet she wasn't naive about how deep Vera Kowalski's hooks had sunk since September, or how fiercely Vera had shrieked *"Don't touch my husband!"* at the CCHR curb yesterday afternoon. Because Dominion Village was an on-campus upperclassman residence hall—strictly single-occupancy, with no way for Alex to move in here before she graduated in December—Monday morning still meant sending him back onto the CCHR campus eight weeks before her off-campus winter escape plan could open.
+
+If she delivered tomorrow morning's intervention all by herself, part of Alex's conflict-averse brain might try to absorb it quietly as just his fiercely protective big cousin worrying over him.
+
+Resting beside the fruit bowl sat her silver flip phone. Thirty minutes down Interstate 264 at her parents' house in Virginia Beach was Megan's lifelong best friend, Sarah Jenkins—who drove herself to and from CCHR every week, saw firsthand what Vera was doing to Alex on campus, and held a bond of unconditional trust with Alex stretching all the way back to five-year-old wooden blocks at Aunt Karen's kitchen table. Under VDU Residence Life's strict one-overnight-guest policy, Sarah couldn't stay the night in the dorm with Alex already registered on Megan's guest pass, though she could still make it up for a couple of hours tonight before the eleven-thirty visitor sign-out and drive back up for breakfast in the morning to give Alex a calm, trusted second opinion.
+
+Looking from her phone back toward Alex waiting patiently on the sofa with two controllers in his lap, Megan weighed whether to keep their healing sanctuary quiet for just the two cousins tonight, or bring Sarah into the dorm before Sunday morning arrived.
+
+***
+
+#### Story Crossroads — A Trusted Second Opinion in the Dorm: Call Sarah Up From Virginia Beach, or Keep Tonight Just the Two Cousins? {#crossroads-vdu-second-opinion-sarah-2003}
+
+*Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now—and VDU allows only one registered overnight guest. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before visitor curfew and return Sunday morning as a trusted CCHR second opinion.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew)**](#crossroads-path-invite-sarah-vdu-second-opinion) — Bring Megan's lifelong best friend up I-264 with cold chocolate milk before VDU's 11:30 PM visitor curfew and back with Sunday bagels—bringing Vera's Friday accusation and an unspoken three-way blessing out into plain English.
+2. [**Keep the Dorm Sanctuary Quiet — Handle Tomorrow's Talk One-on-One**](#crossroads-path-keep-weekend-cousins-only-mainline) — Leave the flip phone on the counter so Alex enjoys an unhurried Saturday evening of Starship Sentinels with his cousin before Megan lays out her post-graduation escape plan over Sunday breakfast.
+
+***
+
+# Story Path: Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew) {#crossroads-path-invite-sarah-vdu-second-opinion}
+
+*Bring Megan's lifelong best friend up I-264 with cold chocolate milk before VDU's 11:30 PM visitor curfew and back with Sunday bagels—bringing Vera's Friday accusation and an unspoken three-way blessing out into plain English.*
+
+*[← Return to the Story Crossroads](#crossroads-vdu-second-opinion-sarah-2003)*
+
+# Separate Coast, Trusted Second Opinion
+
+## The VDU Open House & A Trusted Second Opinion
+
+### Part 4: Visitor Curfew, Sunday Bagels & Plain Spoken Rules
+
+**Date:** 2003-10-25 at 20:25 America/New_York
+
+#### October 25, 2003, 8:25 PM — Three Controllers & The Curfew Pass
+
+"Tell me you aren't buried in stats homework yet," Megan murmured into her silver flip phone, leaning against the narrow balcony sliding glass door of her Dominion Village apartment so her voice wouldn't carry past the kitchenette counter.
+
+Down in Virginia Beach inside her parents' kitchen, Sarah Jenkins set a mug down hard enough to clink over the earpiece. "Just finished the chapter problems five minutes ago, Meg. Why—how's Alex holding up after yesterday?"
+
+"Way better today—he actually laughed out loud last night, crushed the academic fair, and knocked out his whole week of CCHR assignments in the library," Megan said quietly. "Tomorrow morning I'm laying the winter escape plan on the table, though, and after watching that woman scream *'Don't touch my husband!'* at me on the CCHR curb yesterday, I don't think he should only hear it from his overprotective big cousin. You're with him on that campus every week, Sarah, and he's trusted you almost as long as he's trusted me. Any chance you feel like borrowing the highway for two hours? VDU only allows one overnight guest per apartment and Alex is already registered on my pass, so the lobby desk'll boot you at eleven-thirty sharp, plus I'd love you back up here for bagels tomorrow morning."
+
+"Give me thirty-five minutes and unlock a third controller," Sarah answered without a half-second of hesitation. "I'm grabbing my keys and stopping by the corner store for whole chocolate milk on my way to Two-Sixty-Four."
+
+When a crisp three-beat knock sounded on Megan's apartment door at five past nine, Alex looked up in puzzlement from the sofa where he was calibrating the Kyoto Entertainment Sphere menu. Megan swung the door wide—and standing in the hallway in her olive autumn jacket with a cold half-gallon carton of whole chocolate milk tucked under one arm and a temporary yellow Dominion Village visitor badge clipped to her collar was Sarah Jenkins.
+
+"Heard two rookies were about to take on the insect fleet without a wingman," Sarah smiled warmly, toeing off her sneakers on the doormat without crowding his space. "Desk clerk downstairs made me swear in blood I'll sign this yellow pass back out before eleven-thirty curfew since your cousin already claimed the VIP overnight slot, so we've got two hours to save the sector."
+
+Every trace of lingering guardedness vanished from Alex's shoulders at once. Keeping his gaze comfortably on the bright yellow visitor clip and the carton of chocolate milk rather than forcing eye contact, he broke into a wide, unguarded grin and tapped his Quantum Communicator XT on the coffee table.
+
+<aac>You brought whole milk. Wingman status approved. Take Player Three.</aac>
+
+For the next two hours, Megan's small upperclassman living room sounded like Aunt Karen's den back in middle school. With Alex piloting the starship *Vindicator* through dense pixelated asteroid fields while Megan fired plasma torpedoes and Sarah managed shield boosts from the floor cushion beside the coffee table, there was zero performance, zero walking on eggshells, and zero sighing over his typing pauses. When the final alien dreadnought dissolved into triumphant sparks at eleven-ten, all three of them cheered over cold glasses of chocolate milk.
+
+At quarter past eleven, glancing respectfully at her watch so Megan's senior Residence Life record stayed spotless, Sarah rinsed her glass at the sink and slipped her jacket back on.
+
+"Curfew pumpkin hour," Sarah said gently, offering Alex an unhurried fist-bump beside his armrest instead of swooping in uninvited. "Don't start breakfast without me tomorrow, okay? My mom reminded me that bakery off Shore Drive opens at eight, and I'm driving warm cinnamon-raisin bagels back up here by nine-thirty."
+
+<aac>Deal. Drive safe, Sarah,</aac> Alex voiced warmly.
+
+Once Sarah signed out downstairs and drove her sedan south toward her parents' house in Virginia Beach, the evening bath and bedtime routine unfolded with the same quiet, restorative dignity as Friday night. Washed clean in warm water scented with green-apple-and-chamomile shampoo and tucked safely into Megan's full-sized bed beside his lifelong protector, Alex drifted off to sleep in minutes—held inside a circle of trust that had suddenly grown twice as wide.
+
+***
+
+#### October 26, 2003, 9:45 AM — Bagels, The Accusation, & Plain Spoken Rules
+
+Morning sunlight slanted across Megan's small laminate kitchen table onto a paper bakery bag of toasted cinnamon-raisin bagels, whipped cream cheese, and three mugs of hot apple cider. True to her word, Sarah had signed back in at the Dominion Village lobby desk at nine-twenty-five, fresh off the Sunday morning drive up from her parents' house in Virginia Beach.
+
+Once their plates were half finished, Megan set her butter knife down gently and looked across at her cousin, with Sarah sitting quietly to her left in a soft heather-gray sweater.
+
+"Alex," Megan began, her voice calm, steady, and full of love. "Before we head back to Virginia Beach this afternoon, the three of us need to have an honest talk about Vera."
+
+Alex's fingers stilled instantly beside his mug.
+
+"Meg isn't just saying that because she's your cousin, Alex," Sarah added softly, keeping her voice warm and completely free of judgment. "I see what happens to you on Tuesdays and Thursdays at CCHR. Whenever you're coding in the lab or talking psych stats in the hallway, you're sharp, funny, and relaxed. The second Vera walks up or texts your phone, your shoulders lock right up to your ears and you go completely quiet—like you're trying to shrink small enough not to set her off."
+
+Hearing the exact observation echoed calmly by the friend who watched his weekdays on campus—someone with zero family axe to grind—took the last prop out from under Alex's defenses. Looking down at the keys of his Quantum Communicator XT resting beside his plate, his fingers trembled slightly as he typed out the poison he had been carrying in his chest since Friday afternoon.
+
+<aac>When I told her on Friday that Megan was picking me up for the weekend,</aac> his synthesized voice spoke into the quiet kitchen, <aac>Vera got furious. Especially after I told her Megan is my most favorite woman in the whole wide world. She accused me of cheating on her. She said the only reason I wanted to stay at Megan's dorm all weekend was to have sex with my own cousin.</aac>
+
+Across the small table, Megan's breath stopped cold. Color drained from her cheeks as pure, icy disgust flashed across her green eyes, though she kept her voice fiercely level so Alex wouldn't flinch.
+
+"Alex, look at me—or just listen to my voice, cuz," Megan said, reaching halfway across the table so her palm rested open if he wanted it. "That is the sickest, most twisted projection I have ever heard in my entire life. You and I are first cousins. I've been changing your socks and reading you bad sci-fi since you were two years old. Only somebody who views every human being on earth as property to control could look at family and invent something that ugly."
+
+"That isn't love, Alex," Sarah said quietly, real ache in her hazel eyes. "She said that to make you feel ashamed of the people who keep you safe so you'd stop visiting them."
+
+Alex swallowed hard, his eyes stinging behind his glasses as he stared at his screen and typed the raw, lonely truth sitting underneath all seven weeks of September and October.
+
+<aac>I know she isn't good to me. She won't help me when I need care, and she hates everything I like. It is just... Chloé is in Seattle for two whole years. And before Vera sat next to me in August, nobody at school ever looked at me like an eighteen-year-old guy they actually wanted to touch or be close with. I thought if I left her, there wouldn't be anybody else at all.</aac>
+
+For three full seconds, dead silence hung over the kitchen table.
+
+Megan blinked once—and then turned her head sharply toward Sarah, her eyes widening in sudden, dawning disbelief. Sarah stared right back at Megan with the exact same realization breaking across her face.
+
+"Oh, my God," Megan breathed softly. "Cuz... wait a second. You literally didn't know."
+
+Alex frowned slightly behind his frames, tapping a single puzzled question mark onto his screen. <aac>Didn't know what?</aac>
+
+"Hold everything—don't move an inch," Megan said, half-laughing through sudden tears in her eyes as she pushed back her chair, grabbed her MagnaByte laptop and the cordless landline handset off the counter, and set both right in the middle of the kitchen table. "It is six-fifty in the morning in Washington, and I know for a fact our favorite early-bird linguistics nerd is already awake making tea over her flashcards, because you need to hear this in literal plain English straight from all three of us at the exact same time."
+
+Before Alex could guess what was happening, Megan logged into Omni-Q—where Chloé's green flower icon was indeed already lit *Online (Early Study)*—and dialed Lynnwood on speakerphone.
+
+"Morning, Norfolk!" Chloé's voice answered warm and bright on the second ring over the speaker, accompanied ten seconds later by a fresh 640x480 USB webcam snapshot of her wrapped in a fleece blanket holding a steaming tea mug beside rainy window blinds. "Wait—is Sarah back up there with bagels already?"
+
+"Right here, Chloé," Sarah called gently toward the speakerphone, her cheeks warming slightly though her gaze stayed steady, open, and completely unashamed. "And Meg and I just figured out why Alex has been feeling so cornered by Vera. Nobody ever actually spelled out our August conversation for him in plain words."
+
+Over the speakerphone across three thousand miles, Chloé let out a soft, heartfelt gasp of instant understanding. "<lang="fr-CA" trans="Oh, Alex—mon cher, of course! You never assume anything nobody says out loud!">Oh, Alex—mon cher, ben voyons donc! Tu ne présumes jamais rien qu'on ne te dit pas à voix haute!</lang>"
+
+Switching immediately to clear, unhurried English so every person at the table shared every syllable, Chloé spoke straight to Alex. "Alex, listen to me, okay? You and I are best friends and soul partners for life—nothing on this planet ever touches that. And I am stuck out here at NPU three thousand miles away until we transfer you west. Back in August before I flew out—and again in September when Sarah told Megan some older girl at CCHR was crowding you—Megan, Sarah, and I already talked honestly like adults. I adore Sarah. She's been Megan's best friend since kindergarten, she respects your voice and your mind completely, and you have *always* had my absolute, one-hundred-percent permission to have a platonic sexual relationship with Sarah while I'm gone if the two of you want that."
+
+Alex sat completely frozen in his wheelchair, staring from the cordless speakerphone to Sarah sitting three feet across the bagel plates.
+
+"If Megan and I weren't first cousins, cuz, you wouldn't have spent five minutes lonely in the first place—and you know family doesn't cross that line," Megan said with fierce, protective honesty, resting a steady hand over his wrist. "Sarah isn't your cousin. She's twenty-one, she still lives right at home with her parents in Virginia Beach and drives herself to CCHR every week, and she's loved hanging out with you since you were five years old."
+
+Sarah exhaled softly, folding both hands calmly on the tabletop so Alex wouldn't feel crowded by an inch. When she spoke, there was zero performance, zero pity, and zero pressure in her voice—only the same warm, level sincerity she had shown handing him brass arcade tokens at Chesapeake Bay Mall when he was thirteen.
+
+"It's true, Alex," Sarah said quietly. "I'm not looking to compete with Chloé or trap you in drama or tell you what you're allowed to drink or who you're allowed to hug. We're deep friends first, always. I also think you're brilliant, funny, kind, and genuinely attractive—and if you ever want safe, unhurried physical intimacy with someone you trust completely while Chloé's away at NPU, I'm genuinely on board. With Chloé's blessing and Megan's blessing. And if you *don't* want sex right now—if you just want my friendship and rides to CCHR and stats study tables without ever touching—nothing changes between us by half an inch. Either way, you never have to let Vera mistreat you just to feel wanted."
+
+"And here's the practical half of the rescue plan, cuz," Megan added firmly, leaning forward beside Sarah. "You obviously can't move into Dominion Village right now since VDU dorms are single-occupancy only. What we *can* do starts tomorrow morning. Say the word right now, and Sarah and I will both meet you outside the Kempsville Building at CCHR tomorrow morning at eight-forty so you can end things with Vera in broad daylight with zero chance of her cornering you. You stay safe at home on Lisa Court for the next seven weeks with Sarah watching your back at CCHR every class day, and the week I graduate VDU in December, I'm leasing a real off-campus apartment—and you have an open spot to come live with me starting over Christmas break until you head west to NPU."
+
+"All four of your parents already back Megan's winter apartment plan a hundred percent, Alex," Chloé added warmly over the speakerphone from Lynnwood. "Whatever you choose with Sarah—intimate safe harbor, pure non-sexual friendship, whatever feels right to your own heart—please let the girls help you get free of Vera."
+
+In the warm Sunday quiet of Megan's kitchen, every lie Vera Kowalski had built over the past two months—that he was unwanted, that healthy affection was shameful, that leaving her meant being utterly alone—lay shattered in broad daylight across the tabletop. Tears pooled hot and bright behind Alex's lenses as he looked from Sarah's calm, open smile to Megan's fierce green eyes, and down toward the keys of his Quantum Communicator XT to give them his answer.
+
+***
+
+#### Story Crossroads — Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan's Plan & Sarah's Safe-Harbor Offer? {#crossroads-vdu-sunday-lifeline-decision-2003}
+
+*Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan's plan to stand beside him at CCHR tomorrow and welcome him into her off-campus apartment after December graduation, and the standing permission he never knew he had from Chloé, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chloé is at NPU.*
+
+*Select a Story Path below to jump directly to your chosen continuation:*
+
+1. [**Accept Both Lifelines — Leave Vera & Embrace Sarah's Platonic Sexual Safe Harbor**](#crossroads-path-vdu-escape-sarah-safe-harbor) — End things with Vera cleanly Monday morning flanked by Megan and Sarah, and spend quiet autumn afternoons healing his confidence in a gentle, Chloé-blessed platonic sexual relationship with Sarah while awaiting December graduation.
+2. [**Accept Megan's Escape Plan — Leave Vera & Keep Sarah's Bond Purely Non-Sexual**](#crossroads-path-vdu-escape-platonic-anchor) — Let the revelation that Sarah genuinely wants him and Chloé blesses it shatter Vera's hold—ending things Monday morning flanked by Megan and Sarah while taking a peaceful, non-sexual breather to heal through December.
+3. [**Freeze Before Monday's Mountain — Decline to Pull the Trigger & Return Alone**](#crossroads-path-vdu-freeze-return-to-vera) — Thank Megan and Sarah through quiet tears, yet let fear of eight long weeks on campus before Megan's December graduation paralyze his resolve once he returns to an empty night on Lisa Court.
+
+***
+
+# Story Path: Accept Both Lifelines — Leave Vera & Embrace Sarah's Platonic Sexual Safe Harbor {#crossroads-path-vdu-escape-sarah-safe-harbor}
+
+*End things with Vera cleanly Monday morning flanked by Megan and Sarah, and spend quiet autumn afternoons healing his confidence in a gentle, Chloé-blessed platonic sexual relationship with Sarah while awaiting December graduation.*
+
+*[← Return to the Story Crossroads](#crossroads-vdu-sunday-lifeline-decision-2003)*
+
+# Separate Coasts, Safe Harbor
+
+## Clean Daylight & Afternoon Safe Harbor
+
+### Clean Daylight at Kempsville & Afternoon Safe Harbor
+
+**Date:** 2003-10-27 at 08:35 America/New_York
+
+#### October 27, 2003, 8:35 AM — Flanked in the Kempsville Courtyard
+
+Crisp late-October sunshine gilded the red-brick walkway outside the Kempsville Building at CCHR Virginia Beach when Sarah Jenkins pulled her clean silver Holt sedan into the accessible drop-off zone at eight-thirty-five on Monday morning—right behind Megan Carter's dark-blue sedan, already parked at the curb after an early morning drive down Interstate 264 from Norfolk before her afternoon finance seminar.
+
+Yesterday at eleven-twenty around Megan's Dominion Village kitchen table, Alex hadn't hidden behind silence or half-measures. Wiping his eyes with the back of his sleeve while Chloé listened proudly over the speakerphone from Lynnwood, he had typed two clear sentences on his Quantum Communicator XT—first accepting Megan's Monday-morning shield and post-graduation winter apartment plan, and then looking warmly toward Sarah's hands on the tablecloth to tell her plainly that once Vera was out of his life, he would genuinely like to explore that unhurried, platonic safe harbor together at a pace that felt right to them both. When Megan and Sarah drove down to Lisa Court in a two-car convoy Sunday afternoon and briefed James, Emily, Thomas, and Sophie on the Monday-morning breakup plan, the relief across both households had been palpable.
+
+Now, with Megan lifting his ultralight spoked wheelchair frame effortlessly out of Sarah's trunk and Sarah clipping his beige Quantum Communicator XT securely onto his lap tray at the exact upward tilt his eyes preferred, eighteen-year-old Alex rolled smoothly onto the sunlit concrete plaza flanked on his left by Megan and on his right by Sarah.
+
+Vera Kowalski was already waiting beside the brick pillar twenty feet ahead of the automatic glass doors, holding a brown paper lunch bag with a rehearsed, tearful expression of wounded contrition ready on her face.
+
+The instant Vera registered two confident twenty-one-year-old women walking shoulder to shoulder beside Alex's push-rims—neither one touching his rear handles, letting him propel himself under his own full command—the tremulous apology evaporated straight back into a sharp, territorial glare.
+
+"What is *this* supposed to be, Alex?" Vera snapped, stepping three paces out from the brick column while flicking a hostile glance from Megan to Sarah. "You bring a cheering section to nine-o'clock lecture now? Let's go inside so we can talk privately like adults."
+
+Alex clicked both wheel locks cleanly into place ten feet short of the pillar, keeping ten feet of bright morning air and a dozen passing CCHR students in plain sight around them. His fingers didn't shake once as he pressed the pre-typed message waiting on his screen.
+
+<aac>We do not have anything to talk about privately, Vera. What you screamed at my cousin on Friday—and what you accused us of in class—crossed a line I will never excuse. Our relationship is over. Do not call my house, do not come to Lisa Court, and do not try to sit with me or speak for me in class again.</aac>
+
+Color surged hot and blotchy up Vera's neck. "Excuse me?! After everything I've put up with for you all semester, you're dumping me in a sidewalk crowd because your cousin and her little blonde friend told you to?!"
+
+"Nobody told him what to type, Vera," Megan said in a calm, carrying voice that turned three nearby students' heads just enough to remind Vera she had witnesses. "You showed my cousin all by yourself who you are on Friday. And Dr. Albright already received Alex's email requesting a permanent seat reassignment in Student Development before eight o'clock this morning."
+
+"Walk inside and go to your own row," Sarah added evenly, zero heat and zero give in her posture beside Alex's right wheel. "He just gave you a clear boundary. Respect it."
+
+Boxed out in broad daylight with no isolated hallway, no silence to twist, and two unblinking witnesses standing beside a young man whose chin stayed level and steady, Vera's mouth opened once, snapped shut, and twisted into a cold, bitter sneer. Turning sharply on her heel, she shoved the brown paper bag into the nearest courtyard trash receptacle and stalked off toward Lot B without even going inside for lecture.
+
+Alex released a slow, deep breath that seemed to unlock six weeks of iron tension from the base of his skull all the way down his spine. Turning his chair slightly toward his cousin and her best friend, he smiled so wide the morning sun caught his glasses.
+
+<aac>Mountain climbed. Thank you both. Meg, go crush corporate finance—Sarah and I have psych notes to review.</aac>
+
+"That's my superstar," Megan grinned, dropping a quick, proud kiss onto the crown of his hair before heading back toward her car. "Call me after stats lab!"
+
+***
+
+#### November 7, 2003, 1:45 PM — Plain Rules & Safe Harbor on Lisa Court
+
+Eleven days of clean autumn air worked miracles on Alex Miller's grades, appetite, and nervous system. Free to drink cold whole milk with lunch in the Kempsville café, laugh openly over standard-deviation tables with Sarah, and trade bilingual French jokes and USB webcam snapshots with Chloé every night at nine without dread curling in his stomach, the hollow circles beneath his eyes vanished completely. True to her word, Sarah never crowded him by a single syllable—driving him home from CCHR in her silver sedan on Tuesdays and Fridays, shooting co-op high scores in his living room, and letting Alex hold one hundred percent of the steering wheel on whether or when anything physical ever happened between them.
+
+On the sunny first Friday afternoon of November, after wrapping up their eleven-o'clock psychology exam twenty minutes early and picking up warm roast-beef subs on Princess Anne Road, Sarah turned onto the quiet red-brick-ranch cul-de-sac of Lisa Court at quarter to two. Both James and Emily were at their offices until five-thirty; next door, Thomas and Sophie's driveway sat equally quiet under the golden oak leaves.
+
+Inside the Millers' bright kitchen, after finishing their sandwiches and rinsing their plates, Alex rolled to a gentle stop beside the hallway archway leading back toward his adapted bedroom—and looked thoughtfully up at Sarah drying her hands on a gingham dish towel.
+
+The night before on Omni-Q, while Megan had been studying at the VDU library, Alex had asked Chloé one last literal check-in question in Québécois French just to be one thousand percent sure his autistic brain hadn't misread a single nuance of Sunday morning's call. Chloé had immediately snapped and sent over a grinning 640x480 webcam photo of herself holding up two enthusiastic thumbs beside a hand-scrawled index card reading *GO BE HAPPY & SAFE, MON CHER — SARAH IS GOLD!*
+
+Setting his hands calmly over the keys of his Quantum Communicator XT, Alex typed an honest, unhurried question.
+
+<aac>Sarah. My parents are at work until five-thirty, and we have zero homework due until Tuesday. If your offer from Megan's kitchen table is still open... would you want to hang out back in my room with me this afternoon? No rush, and we can stop at any second if either of us wants to.</aac>
+
+Warm, genuine tenderness lit Sarah's hazel eyes—completely free of pressure, triumph, or expectation. Drying her palms neatly and hanging the towel back on its hook, she crouched down slightly near the kitchen doorway so they were closer to eye level without looming over his chair.
+
+"My offer is very much open, Alex—and stopping or slowing down whenever you say is Rule Number One," Sarah said softly, smiling when his shoulders visibly relaxed at hearing the literal rule spoken aloud. "And because we're two responsible college adults who do things the smart way, I brought protection in my purse just in case you ever wanted to ask, so neither of us has a single thing to stress about."
+
+<aac>Logical preparation is extremely attractive,</aac> Alex's communicator delivered with his trademark deadpan dryness—making Sarah laugh out loud, a bright, musical sound that melted the last trace of eighteen-year-old nervousness right out of the hallway.
+
+Back inside Alex's sunlit bedroom, every single detail became an quiet undoing of Portsmouth's selfishness. When Sarah closed the bedroom door—leaving it unlatched rather than throwing any lock, because the whole house was peacefully theirs—her very first question wasn't about herself; it was asking Alex where he wanted extra pillows placed under his knees and hips on his familiar double bed so his Cerebral Palsy spasticity stayed completely comfortable and relaxed during the transfer.
+
+Even more vital to Alex, the moment she helped steady his transfer onto the soft navy comforter, Sarah picked up his beige Quantum Communicator XT off the wheelchair lap tray and set it open right on the spare pillow six inches from his right hand—angled squarely toward his eyes before she even sat down on the edge of the mattress.
+
+"Your voice stays right here beside your fingers the entire time," Sarah murmured gently, reaching over to brush a stray lock of dark hair lightly back from his temple only after he gave an unmistakable, eager nod. "Tell me what feels good, tell me if a muscle cramps, or just tap my shoulder. You're completely in charge here, Alex. Still good?"
+
+Looking comfortably from the warm curve of her smile to his open keypad right beside his thumb—feeling safe, respected, and genuinely desired as an adult man in his own body for the very first time in his life—Alex typed three clear words.
+
+<aac>Yes. Very good.</aac>
+
+Setting his wire-rimmed glasses carefully atop the wooden nightstand where they couldn't get bent, Sarah smiled down at him with quiet, affectionate warmth and reached for the bottom hem of her soft sage-green sweater as Alex lifted his own hand willingly to meet hers.
+
+[Note to the AI: Fade to black here for consensual adult platonic intimacy between eighteen-year-old Alex Miller and twenty-one-year-old Sarah Jenkins; write strictly around the scene with zero sexually explicit prose and zero nudity/sexual artwork.]
+
+***
+
+#### November 7, 2003, 3:10 PM — Unhurried Afternoon Sunlight & Cold Chocolate Milk
+
+Warm three-o'clock November sunshine slanted through the bedroom blinds across two neatly folded sweaters and jeans resting over the desk chair beside the bed.
+
+Propped comfortably against two pillows with the soft navy comforter drawn securely across their bare shoulders, Alex lay listening to the quiet, steady rhythm of his own breathing—astonished at how loose, warm, and unknotted every muscle along his back and legs felt. For the first time in his eighteen years, physical intimacy hadn't left him feeling rushed, critiqued, silenced, or hollowed out. Sarah had followed every single cue with unhurried patience, laughing softly with him when they adjusted a pillow under his right hip, checking in effortlessly with his communicator six inches from his fingers, and treating his body not as an obstacle to work around, but as someone genuinely wonderful to hold.
+
+Beside him under the comforter, Sarah rested her chin lightly on her palm, tracing one gentle, non-demanding finger across his collarbone with a quiet, contented smile.
+
+"Hey," she whispered softly. "How are you feeling?"
+
+Reaching his right hand six inches sideways to the open keyboard of his Quantum Communicator XT—still sitting right where she had placed it on the pillow—Alex typed with steady, unhurried fingers.
+
+<aac>Like somebody turned off an alarm bell that has been ringing inside my chest since September. Thank you, Sarah. That was really wonderful.</aac>
+
+Sarah's smile deepened into pure, uncomplicated warmth as she leaned in to press one soft, affectionate kiss against his cheek. "Thank *you* for trusting me, Alex. Seriously—zero weirdness, zero strings, and zero expectations whenever we walk into psych lecture on Tuesday. Just two very good friends taking good care of each other."
+
+Twenty minutes later—both of them dressed comfortably back in their sweaters and jeans after Sarah helped him transfer smoothly back into his spoked manual chair and handed him his glasses—they rolled back out into the bright 1960s brick-ranch kitchen together. Pouring two tall glasses of cold chocolate milk from the refrigerator door and clinking their rims softly across the laminate counter before pulling out their Tuesday statistics notebooks, Alex caught his own reflection in the sunny kitchen window and barely recognized the calm, confident young man smiling back.
+
+## Autumn Days & Holidays on Lisa Court
+
+### Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon
+
+**Date:** 2003-11-27 at 17:30 America/New_York
+
+![Beneath golden autumn foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg)
+
+#### November 27, 2003 — Autumn Rhythm, Thanksgiving Speakerphone & Finals Week
+
+Across November and early December, eighteen-year-old Alex Miller moved through the Kempsville Building at CCHR with a quiet, unhurried self-assurance that every professor on his schedule noticed. Without Vera Kowalski's manufactured crises draining his battery—she had dropped out of their shared Student Development section altogether four days after the Monday courtyard breakup—his focus in Calculus and Computer Science returned at full strength. Two afternoons a week, when their morning classes wrapped early and both sets of Virginia Beach parents were at work, Sarah drove them back to Lisa Court for unhurried lunches, study sessions, and the gentle, zero-drama physical closeness that had taught his nervous system how safe and natural adult touch was supposed to feel. True to their open-eyed agreement from day one, neither of them ever blurred a single boundary or kept a single secret: every night at nine o'clock Eastern, Alex settled happily at his desk for his bilingual speakerphone and Omni-Q hour with Chloé in Lynnwood, swapping 640x480 USB webcam snapshots while Megan cheered both of his Straight-A midterm sheets from Norfolk.
+
+Only on Thanksgiving afternoon—Thursday, November 27, 2003—did the three-thousand-mile gap across the continent ache sharply enough to show. Because Northwest Pacific University ran on the academic quarter calendar with Fall Quarter final exams landing barely ten days after the holiday, flying cross-country for a four-day break had been impossible for Chloé. When James set the cordless speakerphone in the center of the Miller dining table at five-thirty Eastern right after Emily emailed over a cheerful USB webcam family snapshot, Chloé teased them brightly about making her grocery-store turkey jealous, though Alex caught the faint, homesick catch underneath her laugh right before she hung up to return to her phonology binders.
+
+Three evenings later over Omni-Q, a second disappointment landed—one Alex accepted without a single complaint so Chloé wouldn't carry guilt into finals week. With peak December cross-country airfares out of Sea-Tac climbing past eight hundred dollars and NPU's linguistics department assigning first-year scholarship assistants a two-week winter-break tape-cataloguing rotation ahead of January fifth classes, Chloé broke the news gently over speakerphone that she wouldn't be able to fly east to Norfolk for Christmas either. Thomas and Sophie Mason promised cheerfully over Sunday supper to mail a priority box of Mémère Madeleine's spices out to Washington so Chloé could join *Le Réveillon* over speakerphone and desktop webcam snapshots when the Leclercs drove down from Stanstead.
+
+Mid-December arrived in a triumphant flurry: straight A's across Alex's freshman CCHR transcript, Megan Carter marching across the VDU convocation floor *Magna Cum Laude* in Corporate Finance while Alex and Sarah cheered from the accessible floor aisle, and Megan picking up the keys to her new off-campus Virginia Beach apartment just ahead of the holidays. Over two steaming mugs of whole-milk hot chocolate in the Lisa Court kitchen after their final Tuesday psychology exam, Sarah reached across the counter and gave Alex's hand an affectionate, unhurried squeeze.
+
+"Watching you get your laugh and your confidence back these past seven weeks has been one of my favorite things ever, Alex," Sarah smiled warmly, her hazel eyes clear and completely open. "No matter what winter semester brings—whether you're crashing at Meg's new place two nights a week or counting down the semesters to Puget Sound—you never have to doubt again that you're worthy of being wanted just the way you are."
+
+<aac>You gave me back my footing, Sarah. I am always going to be grateful to you,</aac> Alex typed sincerely.
+
+***
+
+#### December 24, 2003 — Pretzels, Trivia & Last-Minute Errands
+
+"Alright, cuz, official holiday ground rules," Megan announced at two-thirty on Christmas Eve afternoon, kicking the Millers' front door shut behind her heel as she and Sarah Jenkins carried in warm cinnamon-sugar pretzels, spiced hot apple cider, and the big blue trivia box. "Zero moping before *tourtière* time, and zero mercy on Sports and Science categories."
+
+Parked cozily beside the glowing living-room Christmas tree with his back turned toward the drawn front curtains, Alex grinned behind his frames and tapped the keys of his Quantum Communicator XT.
+
+<aac>Bring every card in the box, Meg. You and Sarah still need a calculator to catch my score.</aac>
+
+"Listen to the trash talk on this freshman!" Sarah laughed, settling onto the floral sofa in a cranberry-red cardigan as she poured three steaming mugs of cider.
+
+![Inside the cozy Miller living room on Lisa Court at 2:30 PM on Christmas Eve 2003 beside a glowing brick fireplace and multicolored Christmas tree with the front curtains drawn, eighteen-year-old Alex Miller sits in his spoked manual wheelchair typing with a happy grin on his chunky beige 1999 Quantum Communicator XT laptop across an oak coffee table of mulled cider mugs, soft pretzels, and trivia cards while twenty-one-year-old cousin Megan Carter and friend Sarah Jenkins laugh from the floral sofa.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_christmas_eve_trivia_decoy.jpg#fullwidth)
+
+Next door across the winter lawn, every window of the Mason house glowed golden against the overcast December chill. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had driven down Interstate 64 from Stanstead the evening before, and Emily Miller had been in Sophie's kitchen since noon rolling pastry dough for four spiced pork *tourtières*. Earlier at two-fifteen, James Miller—enjoying a full Christmas Eve holiday off from work—had pulled on his navy winter parka, jingled his car keys in the foyer, and told Alex he was driving up toward Military Highway to pick up the pre-ordered Chesapeake oysters, bags of ice, and a heavy-duty outdoor extension cord before five o'clock holiday traffic backed up every intersection in Virginia Beach.
+
+For the next two hours, Megan and Sarah kept the Millers' living room lively with fierce trivia rounds, terrible *Galaxy Marauders* impressions, and a quick focus check on the desktop USB webcam so they could email Lynnwood a crisp snapshot of the *Réveillon* spread at eight o'clock Eastern. Even when his eyes drifted affectionately toward the hand-painted wooden snowflake Chloé had hung on the tree in eleventh grade, Alex felt deeply grateful for the two women keeping him company by the fire.
+
+At quarter to five, blue winter twilight settled outside. Halfway through Megan reading a tiebreaker question about nineteenth-century Virginia lighthouses, the front porch storm door clicked open, followed by the turn of the brass deadbolt.
+
+Familiar heavy winter boots stepped onto the oak foyer rug—his father returning from his errands—alongside a second, lighter step and the soft brush of wool coats.
+
+Assuming Uncle Thomas or his mom had walked over to grab the oyster cooler, Alex kept his fingers poised over his communicator keys to answer *Cape Henry*.
+
+Then a soft, warm voice spoke in Québécois French right from the living-room archway.
+
+"<lang="fr-CA" trans="Cape Henry, sixteen-ninety-two for the stone survey and seventeen-ninety-two for the first tower—don't even try stumping him on coastal Virginia, Meg.">Cap Henry, seize cent quatre-vingt-douze pour l'arpentage et dix-sept cent quatre-vingt-douze pour la première tour—n'essaie même pas de le coller sur la côte de Virginie, Meg.</lang>"
+
+Alex's hands stopped dead in midair.
+
+The living room went pin-drop silent. Heart hammering straight against his ribs, Alex grabbed both spoked push-rims and spun his manual wheelchair around toward the front hallway.
+
+Standing three steps inside the foyer right beside his grinning, empty-handed father—her cheeks rosy from the December air, coppery curls tucked under the collar of her dark wool coat, and a white Norfolk International Airport claim tag still looped around the handle of her rolling carry-on—was eighteen-year-old Chloé Mason.
+
+And clustered right behind James and Chloé in the open front doorway—every single one of them wearing identical, triumphant ear-to-ear grins because the entire family had been in on it from the start—stood Emily, Thomas, Sophie, teary-eyed Mémère Madeleine, Aunt Geneviève, Uncle David, Mathieu, and Isabelle.
+
+On the couch behind him, Megan tossed the lighthouse card into the air as she and Sarah cheered at the top of their lungs. "Merry Christmas, cuz!"
+
+Alex couldn't type a single letter before warm tears blurred his lenses.
+
+Chloé let go of her carry-on handle, crossed the living room in three swift steps, and dropped straight to her knees before his wheelchair, wrapping both arms tightly around his neck as Alex hugged her back with every ounce of strength in his arms while applause and Québécois laughter filled the doorway.
+
+"<lang="fr-CA" trans="Got you,">Je t'ai bien eu,</lang>" Chloé laughed breathlessly against his shoulder, blinking back happy tears of her own as she finally leaned back just far enough for Alex's trembling fingers to find his keypad.
+
+<aac><lang="fr-CA" trans="Chloé?! Dad went to the airport?! You told me airfare and the NPU winter tape lab kept you in Washington all break!">Chloé?! Papa est allé à l'aéroport?! Tu m'avais dit que le billet d'avion et le labo d'hiver à NPU te gardaient dans l'État de Washington tout le congé!</lang></aac>
+
+Still kneeling beside his spoked wheel in the warm light of the tree, Chloé reached inside her coat pocket, pulled out a crisp white envelope tied in red baker's twine, and laid it gently across his lap tray with her heart shining in her eyes.
+
+"<lang="fr-CA" trans="There wasn't any winter lab rotation, Alex,">Il n'y avait aucune rotation de labo d'hiver, Alex,</lang>" she whispered. "<lang="fr-CA" trans="Open it—because coming home for Christmas is only half the surprise.">Ouvre-la—parce que rentrer pour Noël, c'est juste la moitié de la surprise.</lang>"
+
+### Part 2: The Red-Twine Envelope, Open-Hearted Grace & Le Réveillon
+
+**Date:** 2003-12-24 at 17:00 America/New_York
+
+![At 4:45 PM winter dusk on Christmas Eve 2003 inside the Millers' living room on Lisa Court, eighteen-year-old Alex Miller has spun his spoked manual wheelchair with his beige 1999 Quantum Communicator XT laptop toward the front foyer archway in stunned joy as eighteen-year-old Chloé Mason stands inside the hallway beside his beaming, key-holding father James Miller with her ORF-tagged rolling carry-on and a white envelope tied in red baker's twine while Megan and Sarah cheer from the sofa and smiling family members peek in through the open front door.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_foyer_chloe_james_surprise_arrival.jpg)
+
+#### December 24, 2003 — Operation Duplicate Schedule & Le Réveillon
+
+All eleven co-conspirators crowded between the foyer archway and the Millers' living-room sofa fell into expectant hush as Alex slipped the red baker's twine off the envelope on his lap tray and unfolded three crisp laser-printed sheets.
+
+Page one was Chloé's official Northwest Pacific University Fall Quarter transcript—four straight A's, 4.00 cumulative GPA, stamped *COMPLETED IN GOOD STANDING*. Beneath it lay an unconditional Spring 2004 admission letter from the Community College of Hampton Roads addressed to Chloé Angélique Mason on Lisa Court. And on page three sat her finalized fifteen-credit Virginia Beach Campus schedule—Calculus I, English Composition II, General Biology I with Thursday afternoon lab, and Archival Foundations—matching Alex's own Spring 2004 timetable down to every single five-digit section number, classroom building, and thirty-minute lunch break.
+
+For five full seconds, Alex stared from the five-digit course codes up to Chloé's radiant face, then over to Sarah grinning behind her cider mug and Megan beaming beside the fireplace.
+
+<aac><lang="fr-CA" trans="Chloé... you transferred to CCHR? And how did you get my exact section numbers?!">Chloé... tu as transféré à CCHR? Et comment as-tu eu mes numéros de section exacts?!</lang></aac> his Quantum Communicator XT breathed across the hushed room.
+
+"<lang="fr-CA" trans="Thanksgiving night in Lynnwood—right after we hung up the speakerphone and I stared at that webcam snapshot your mom emailed out west—I cried my eyes out, Alex,">Le soir de Thanksgiving à Lynnwood—juste après qu'on a raccroché le téléphone et que j'ai fixé cette photo webcam que ta mère avait envoyée—j'ai pleuré toutes les larmes de mon corps, Alex,</lang>" Chloé said softly, covering his knuckles warmly on the armrest. "<lang="fr-CA" trans="Knowing you were safe, confident, and cared for here with Sarah and Megan didn't make the distance hurt less—it made me realize I didn't want a university three thousand miles away without my best friend. I called my parents ready to withdraw the next morning.">Savoir que tu étais en sécurité, confiant et entouré d'amour ici avec Sarah et Megan n'a pas rendu la distance moins douloureuse—ça m'a fait réaliser que je ne voulais pas d'une université à trois mille milles sans mon meilleur ami. J'ai appelé mes parents prête à abandonner le lendemain matin.</lang>"
+
+"And six very stubborn relatives and friends refused to let her ruin a four-point-oh transcript twelve days before Fall Quarter finals," Sophie Mason laughed fondly from the archway, slipping her arm through Thomas's.
+
+"Guilty as charged!" Sarah beamed from the sofa, holding up two fingers in cheerful confession. "Remember December second in the Kempsville café when I asked to peek at your blue advising folder while you checked my standard-deviation table? Copied every five-digit section code onto an index card in ninety seconds flat."
+
+"Cross-checked against your corkboard the very next afternoon," Megan grinned shamelessly, "emailed out west by Uncle James and Aunt Em at midnight, shipped four boxes of linguistics textbooks straight to Uncle Thomas's office so nothing landed on the porch, and kept you busy arguing lighthouses while Uncle James drove out to Norfolk International!"
+
+Chloé squeezed Alex's fingers, her hazel eyes shining clear as she switched to English. "I turned in my last phonology blue book on December twelfth, registered in every single class you're taking forty minutes later, and handed back my Lynnwood apartment keys before I boarded the plane this morning, Alex. I'm not flying back in January. I'm home for good."
+
+Tapping four words onto his keypad through unshadowed, happy tears—<aac>Best Christmas on earth,</aac>—Alex leaned forward into Chloé's open arms again while Mémère Madeleine clapped both flour-dusted hands together from the porch doorway and ordered the whole cheering crowd next door before her *tourtières* cooled.
+
+As the parents and cousins streamed out across the winter lawn toward the Mason porch lights, Chloé lingered for ten quiet seconds beside the living-room coat closet as Sarah pulled on her sage-green wool coat—and stepped straight into a warm, tight hug with the twenty-one-year-old friend who had stood watch over her partner's heart all autumn.
+
+"Thank you, Sarah—for everything," Chloé whispered sincerely against Sarah's shoulder, zero awkwardness and zero jealousy anywhere between them, only deep, open-hearted sisterhood. "You gave him back his peace when I was three thousand miles too far away to hold his hand."
+
+"Easiest promise I ever kept," Sarah whispered back with a radiant, unguarded smile, giving Chloé's shoulders a fond squeeze before gesturing toward Alex waiting happily by the front ramp with Megan. "And having the two of you back side by side where you belong is the best Christmas present in Virginia Beach. Now come on—your grandmother looks ready to Draft-Board us if we're late for meat pie."
+
+![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg#fullwidth)
+
+Ten minutes later inside the warm Mason dining room—with treasured confidante Sarah Jenkins seated right beside Megan and Chloé as healthy, confident Alex polished off steaming *tourtière*, green bean casserole, and a tall glass of cold whole milk—the Montréal Voyageurs and Boston Brawlers traded goals on the living-room television while one united family laughed straight past midnight.
+
+### Part 3: A Practical Promise & Courthouse Sunshine
+
+**Date:** 2004-01-05 at 09:30 America/New_York
+
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears beside the family and Sarah Jenkins on the oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+#### January 4, 2004 — The Blue Folder Around the Dining Table
+
+Ten days after *Le Réveillon*, pale winter sunshine slanted across the Millers' Sunday dining table in the first week of January 2004 while Chloé's grandparents, aunt, uncle, and cousins extended their holiday visit from Stanstead for one final weekend before the spring semester opened at CCHR.
+
+Setting down a neat blue legal folder beside his mug, James Miller exchanged a quiet, affectionate nod with Emily, Thomas, and Sophie before looking across the tablecloth at eighteen-year-old Alex and eighteen-year-old Chloé sitting side by side over their matching Spring 2004 CCHR course binders.
+
+"Before Monday classes sweep everybody away," James began calmly, opening the folder to two printed benefit summaries and a Virginia hospital healthcare-proxy statute, "your mothers, Thomas, and I wanted to put one thoughtful adult option on the table while both halves of our family are under one roof."
+
+He tapped the dependent-coverage paragraph gently. "As long as Alex is enrolled full-time in college, my employer health plan covers him—and of course all four of us live ten minutes from campus right now. Still, turning eighteen changed the legal ground underneath you two. Out in the adult world—especially two years from now when you, Chloé, and Megan pack up for Puget Sound—emergency-room admittance desks and corporate health-insurance underwriters don't have a box for 'inseparable best friend since age fourteen.' A roommate or childhood partner can be told to wait in a hospital corridor and can't add Alex to a spousal benefit plan. A legal spouse holds both rights automatically in all fifty states and across the Canadian border."
+
+"Nobody is asking you two to rush your hearts or pretend your partnership has to change by half an inch," Emily added warmly, reaching across the table to rest her palm lightly near Alex's forearm. "We simply realized that signing a quiet civil marriage license puts an unbreakable legal roof over the life you two have already chosen."
+
+Across their matching biology and calculus notebooks, Alex and Chloé shared one long, unshadowed smile. With zero fear or crisis clouding the room, the question didn't feel heavy at all; it felt like bolting steel guardrails onto a bridge they had spent four years building together.
+
+"<lang="fr-CA" trans="Honestly? Making sure no hospital desk or insurance clerk can ever stand between us just sounds like common sense,">Franchement? S'assurer qu'aucun bureau d'hôpital ou commis d'assurance ne puisse jamais se mettre entre nous deux, ça sonne juste comme du gros bon sens,</lang>" Chloé said, her hazel eyes bright with calm conviction as she laced her fingers warmly through Alex's. She tilted her head playfully. "<lang="fr-CA" trans="Unless Monsieur Miller objects to sharing his last name with a Montréal Voyageurs fan?">À moins que Monsieur Miller s'oppose à partager son nom de famille avec une partisane des Voyageurs de Montréal?</lang>"
+
+Keeping his gaze comfortably on Chloé's warm hand and his keyboard, Alex grinned behind his frames and tapped out his answer on his Quantum Communicator XT.
+
+<aac>Zero objection. Two conditions, though. Megan stands up front as my Best Woman, and Sarah Jenkins gets a front-row invitation for tomorrow morning.</aac>
+
+Beside him, newly graduated VDU alumna Megan Carter blinked back sudden mist and bumped her fist proudly against his armrest. "Already polishing my dress shoes, cuz. And knowing Sarah, she's going to beat all of us to the courthouse parking lot."
+
+***
+
+#### January 5, 2004 — Courthouse Sunshine
+
+Megan wasn't exaggerating. At nine-fifteen on Monday morning, January 5, 2004, when the two-family convoy rolled into the Municipal Center lot outside the Virginia Beach Circuit Courthouse under crisp, cloudless winter skies, twenty-one-year-old Sarah Jenkins was already waiting beside the accessible ramp entrance in her sage-green wool coat, holding a small white ribbon-wrapped bouquet of winter freesia she had picked up for Chloé on her way from her parents' house.
+
+"For the bride—and for my two favorite Tuesday-Thursday campus partners," Sarah beamed, hugging Chloé warmly before offering Alex a proud, affectionate knuckle-bump that settled his morning nerves on the spot.
+
+Inside Wood-Paneled Civil Chamber B at nine-thirty, golden January sunshine poured through tall Georgian windows across polished oak benches packed shoulder to shoulder with Millers, Masons, and Québécois Leclercs. Wearing a crisp light-blue button-down shirt with his chunky beige Quantum Communicator XT resting open on his wheelchair lap tray, Alex locked both spoked wheels squarely beside eighteen-year-old Chloé in her modest cornflower-blue wool dress.
+
+Standing before the low accessible oak lectern, Justice of the Peace Margaret Halstead smiled warmly at the young couple—noting the effortless, unhurried ease with which Chloé held Alex's left hand while giving his right hand plenty of room above his keys.
+
+"Marriage, at its truest," Commissioner Halstead said gently into the hushed chamber, "is a solemn covenant of mutual loyalty, protection, and steadfast companionship through every season ahead. Do each of you enter this union freely and of your own wholehearted choice?"
+
+"I do," Chloé answered clearly, her voice steady and radiant as she squeezed Alex's fingers.
+
+Looking comfortably toward the silver clasp of Chloé's necklace and the keys of his communicator while his heart swelled full in his chest, Alex pressed the speak key he had programmed twenty minutes earlier at the kitchen table.
+
+<aac>I do. Wholeheartedly,</aac> his synthesized voice rang out clear and firm across the sunlit chamber, drawing a soft, happy sniffle from Mémère Madeleine on the front oak bench as she dabbed her eyes with a lace handkerchief beside beaming Sarah Jenkins.
+
+Stepping smoothly forward in a tailored charcoal blazer, Best Woman Megan Carter opened a small navy velvet box and presented two slender, matching fourteen-karat gold bands. Chloé slipped Alex's ring gently onto his left ring finger first; then Alex, taking all the unhurried time his fine motor control needed while the entire room waited in loving, respectful silence, guided Chloé's slender gold band cleanly past her knuckle.
+
+Moments later, rolling three paces over to the accessible oak witness table beside the lectern, Alex steadied the heavy leather-bound Civil Marriage Register across his tray while Chloé signed *Chloé Angélique Mason* in crisp cursive and passed the brass fountain pen to Best Woman Megan Carter to sign the official witness line, followed by Uncle David's booming applause and a quiet burst of bilingual cheers.
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg#fullwidth)
+
+Rolling out onto the sunlit brick courtyard of the Municipal Center ten minutes later—with Sarah snapping keepsake photographs on her compact camera while Chloé's new gold band glinted against his armrest—Alex and Chloé Angélique Miller headed straight toward Monday afternoon orientation at CCHR, side by side in every single class on the schedule.
+
+# Buckner Boulevard & Paper Armor
+
+## Three Desks, Paper Armor & The Silver Wayfarer
+
+### Paper Armor, Buckner Boulevard & The Ramp Unfolds
+
+**Date:** 2004-06-12 at 14:00 America/New_York
+
+#### One Shared Refuge, Three Desks & Paper Armor
+
+"Sixteen inches left—hold it—stop right there!" Megan called out, crouching with a yellow steel tape measure in the spare bedroom of their sunlit ground-floor Buckner Boulevard apartment while Chloé and Thomas Mason eased the third matching oak desk flush into their U-shaped workstation layout.
+
+From the doorway, nineteen-year-old Alex Miller surveyed the room and tapped a satisfied note into his Quantum Communicator XT, freshly revived that week with a factory-sealed replacement battery pack his father had tracked down.
+
+<aac>Perfect clearance. Full three-sixty spin in the center. One shared refuge, three desks.</aac>
+
+"And directly across the street from CCHR so nobody fights morning parking ever again," Chloé beamed, dusting off her palms and leaning down to drop a quick, happy kiss onto the top of Alex's head before heading into the kitchen for a pitcher of sweet lemon iced tea—just as Sarah Jenkins arrived through the open front patio slider carrying two hot pepperoni pizza boxes and a cold half-gallon of whole chocolate milk for housewarming lunch.
+
+Spring 2004 had been the most confident academic semester of Alex's life. Sitting side by side with Chloé in Calculus I, English Composition, and General Biology lab on duplicated schedules—with Chloé working circulation in the CCHR library while Alex reigned over the glass-walled computer lab twenty paces away, and Sarah joining their sunny window table twice a week like the fourth member of their crew—he had finished May on the Dean's List without a single shadow over the stacks. Once Megan's short winter lease wrapped up in June beside her new full-time corporate technical-writing job, the three housemates had consolidated under one ground-floor roof right across from campus.
+
+Not even Portsmouth's last, venomous gasp in early April had dented their peace for more than forty-eight hours.
+
+Five months after Alex had ended things cleanly in the sunlit Kempsville courtyard flanked by Megan and Sarah, a desperate, pregnant Vera Kowalski and her mother Robyn had hired a cautious Portsmouth lawyer to mail a brazen paternity-support demand letter to Lisa Court, gambling that an embarrassed suburban family would write a quiet hush-money check rather than fight. Instead, accompanied by James and Chloé, Alex had completed a straightforward clinical urology panel confirming congenital azoospermia—total biological infertility—while James's downtown Norfolk family-law attorney demanded immediate court-supervised prenatal DNA exclusion testing and served a blistering permanent Cease and Desist notice backed by Megan's and Sarah's sworn October eyewitness affidavits. Faced with certified laboratory proof that Alex could not biologically father a child, Vera's attorney had withdrawn within seventy-two hours, sealing Portsmouth out of their lives forever.
+
+"Paper armor," Chloé smiled across the kitchen table, tapping her slender gold courthouse band lightly against her glass of iced tea before nodding toward the thick durable-medical-equipment folder beside Megan's laptop. "Now let's go win your standing chair from Pinnacle Health Assurance."
+
+***
+
+#### The Silver Wayfarer Unfolds
+
+By a crisp Saturday morning in October 2004, while their formal clinical DME appeal for the motorized standing Quantum Glide and Quantum Communicator Pro V worked steadily through Pinnacle's review board, the first major piece of physical independence rolled straight out of a clean conversion bay at Accessible Mobility Solutions in Chesapeake.
+
+"Mrs. Miller, Mr. Miller—meet your new co-pilot," lead technician Mark announced warmly, pressing a single button on the keyfob of a gleaming metallic-silver Holt Wayfarer minivan.
+
+With a smooth hydraulic hum, the passenger-side sliding door glided open, the rear suspension knelt gently, and a wide non-slip aluminum ramp unfolded flush to the concrete bay floor. Without a single person straining a back to lift him across a sill or dismantle his wheels for a trunk, nineteen-year-old Alex gripped his push-rims, rolled effortlessly up the gentle incline under his own power, and clicked cleanly into the automatic four-point floor tie-down dock right beside the driver's chair.
+
+Chloé climbed behind the steering wheel with happy tears shining in her eyes while Megan slid into the rear captain's seat behind them and squeezed Alex's shoulder proudly.
+
+<aac>Next stop, Buckner Boulevard,</aac> Alex voiced with a luminous grin. <aac>And as soon as Pinnacle caves on the standing chair, nowhere on the map is out of reach.</aac>
+
+Chloé turned the key, the smooth V6 purred to life, and their silver Holt Wayfarer glided out into the bright autumn morning—carrying all three of them steadily toward Delivery Day.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e010-c001-p001) • [← Return to the Story Crossroads](#crossroads-vdu-sunday-lifeline-decision-2003)*
+
+# Story Path: Accept Megan's Escape Plan — Leave Vera & Keep Sarah's Bond Purely Non-Sexual {#crossroads-path-vdu-escape-platonic-anchor}
+
+*Let the revelation that Sarah genuinely wants him and Chloé blesses it shatter Vera's hold—ending things Monday morning flanked by Megan and Sarah while taking a peaceful, non-sexual breather to heal through December.*
+
+*[← Return to the Story Crossroads](#crossroads-vdu-sunday-lifeline-decision-2003)*
+
+# Separate Coasts, Unbroken Anchor
+
+## Clean Daylight & An Unhurried Autumn
+
+### Clean Daylight at Kempsville & Room to Breathe
+
+**Date:** 2003-10-27 at 08:35 America/New_York
+
+#### October 27, 2003, 8:35 AM — Flanked in the Kempsville Courtyard
+
+Golden late-October morning sunlight spilled across the brick turnaround outside the Kempsville Building at CCHR Virginia Beach as Sarah Jenkins eased her silver Holt sedan up behind Megan Carter's dark-blue car at eight-thirty-five sharp.
+
+Twenty-one hours earlier around Megan's Dominion Village kitchen table, simply hearing the unspoken rule laid out in literal plain English by Chloé, Megan, and Sarah had snapped the invisible wire holding Alex captive all semester. He didn't even need to jump straight from Portsmouth's pressure into another physical relationship for the spell to shatter completely; just knowing for an undeniable fact that a kind, smart, genuinely wonderful friend like Sarah found him attractive—and that Chloé and Megan had wholeheartedly blessed it from day one—proved beyond a shadow of a doubt that Vera's cruel scarcity lie was fiction. Wiping his eyes behind his frames on Sunday morning, Alex had thanked Sarah with all his heart, told her honestly that right now his body and mind just needed a clean, non-sexual breather to feel like himself again, and watched Sarah's face light up with the warmest, easiest smile in Tidewater as she bumped her fist gently against his armrest: *"Zero weirdness, zero pressure, Alex—friends first, always. And tomorrow morning at eight-forty, we take your campus back."*
+
+Now, rolling smoothly across the sunlit courtyard between his cousin on his left and his CCHR psychology partner on his right—both hands steady on his own spoked push-rims and his beige Quantum Communicator XT angled cleanly toward his eyes—Alex spotted Vera Kowalski waiting beside the brick entrance column with a brown paper lunch bag and a tremulous, rehearsed look of contrition.
+
+That soft expression lasted less than two seconds once Vera saw Megan Carter and Sarah Jenkins flanking his chair without an inch of hesitation.
+
+"What is *this*, Alex?" Vera demanded, stepping out from the brickwork with her jaw tightening. "You need two chaperones to walk into nine-o'clock lecture now? Come inside so we can talk privately."
+
+Ten feet short of the column, in full view of the busy morning walkway, Alex clicked both wheel locks firmly into place and pressed the speak key on his communicator.
+
+<aac>There is nothing left to discuss privately, Vera. Screaming at my cousin on Friday and accusing me of disgusting things because I wanted to visit my family showed me everything I need to know. We are finished. Do not call my house, do not drive to Lisa Court, and do not try to sit with me or speak over my voice in class again.</aac>
+
+Vera's cheeks flushed dark red. "You're seriously throwing away everything we have on a sidewalk because your bossy cousin talked you into it over one weekend?!"
+
+"Nobody wrote a word of that for him, Vera," Megan answered in a cool, level voice that carried cleanly across the patio. "He wrote every syllable himself—and Dr. Albright already confirmed his permanent seat move in Student Development before we parked."
+
+"You heard his boundary," Sarah added calmly beside Alex's right wheel, steady as bedrock. "Let him go to class."
+
+Outnumbered in broad daylight with zero isolation to weaponize and passersby already glancing over from the bike racks, Vera's lips pressed into a thin, white line. Shoving the paper lunch bag sharply into the outdoor trash can, she pivoted on her heel and marched straight back toward Lot B without entering the building.
+
+Beside his chair, Megan let out a proud, fierce breath and squeezed Alex's shoulder once. "Clean sweep, cuz. Go wreck that psych curve—I'll see both of you Friday night for pizza!"
+
+***
+
+#### November 14, 2003 — Standard Deviations, Whole Milk & Breathing Room
+
+Over the next three weeks, having zero romantic or sexual obligations to anyone on earth felt like stepping out of a windowless closet onto an open coastal boardwalk.
+
+Four days after Monday's courtyard confrontation, Vera quietly dropped the Friday Student Development section altogether, erasing the last trace of Portsmouth from Alex's weekly calendar. Free to move entirely at his own unhurried pace while living safely in his adapted bedroom on Lisa Court and counting down toward Megan's December VDU graduation, Alex rediscovered every single rhythm Vera had tried to choke out of him. At noon on Tuesdays and Thursdays in the sunlit Kempsville Building café, he and Sarah drank ice-cold cartons of whole chocolate milk over statistics worksheets, trading dry jokes with two guys from his Computer Science lab without a single glance toward the hallway glass.
+
+True to her Sunday morning promise at Megan's table, Sarah didn't treat him one iota differently for choosing a purely platonic autumn—driving them up Interstate 264 in her silver sedan on Friday evenings for three-player *Starship Sentinels* campaigns at Dominion Village, signing her yellow visitor pass out cheerfully at eleven-fifteen before VDU's overnight curfew, and beaming right alongside Megan in every 640x480 USB webcam snapshot Alex sent across Omni-Q during his nightly nine-o'clock speakerphone calls with Chloé in Lynnwood.
+
+For the first time since August, eighteen-year-old Alex Miller wasn't surviving college; he was thriving in it—whole, unpressured, and completely himself.
+
+## Autumn Days & Holidays on Lisa Court
+
+### Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon
+
+**Date:** 2003-11-27 at 17:30 America/New_York
+
+![Beneath golden autumn foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg)
+
+#### November 27, 2003 — Thanksgiving Speakerphone & Finals Week
+
+Only on Thanksgiving afternoon—Thursday, November 27, 2003—did the three-thousand-mile stretch between Virginia Beach and Puget Sound sting sharply enough to quiet the Miller dining room. Because Northwest Pacific University ran on the academic quarter calendar with Fall Quarter final exams landing barely ten days after the holiday, flying cross-country for a four-day break had been impossible for Chloé. When James set the cordless speakerphone in the middle of the linen tablecloth at five-thirty Eastern right after Emily emailed over a cheerful USB webcam family snapshot, Chloé teased them brightly about making her grocery-deli turkey jealous, yet Alex caught the quiet, homesick catch beneath her laugh right before she wished everyone happy pie and hung up to study.
+
+Three evenings later over Omni-Q, a second calendar disappointment landed—one Alex accepted with steady, uncomplaining grace so Chloé wouldn't carry an ounce of guilt into finals week. With December holiday airfares out of Sea-Tac climbing past eight hundred dollars and NPU's linguistics department assigning first-year scholarship assistants a two-week winter-break audio-archive cataloguing rotation ahead of January fifth classes, Chloé broke the news gently over speakerphone that flying east to Norfolk for Christmas wouldn't work out this winter either. Thomas and Sophie Mason promised cheerfully over Sunday supper to ship a priority box of Mémère Madeleine's spices out to Washington so Chloé could toast *Le Réveillon* over speakerphone and webcam snapshots when the Leclercs drove down from Stanstead.
+
+Throwing himself into December finals, Alex compared Spring 2004 CCHR schedules with Sarah over chocolate milk in the Kempsville café, cheered proudly from the accessible floor aisle of VDU's convocation arena as Megan Carter marched across the stage *Magna Cum Laude* in Corporate Finance, helped celebrate Megan picking up the keys to her new off-campus apartment, and braced himself quietly for his very first Christmas without Chloé next door.
+
+***
+
+#### December 24, 2003 — Pretzels, Trivia & Last-Minute Errands
+
+"Alright, cuz, official holiday ground rules," Megan announced at two-thirty on Christmas Eve afternoon, kicking the Millers' front door shut behind her heel as she and Sarah Jenkins carried in warm cinnamon-sugar pretzels, spiced hot apple cider, and the big blue trivia box. "Zero moping before *tourtière* time, and zero mercy on Sports and Science categories."
+
+Parked cozily beside the glowing living-room Christmas tree with his back turned toward the drawn front curtains, Alex grinned behind his frames and tapped the keys of his Quantum Communicator XT.
+
+<aac>Bring every card in the box, Meg. You and Sarah still need a calculator to catch my score.</aac>
+
+"Listen to the trash talk on this freshman!" Sarah laughed, settling onto the floral sofa in a cranberry-red cardigan as she poured three steaming mugs of cider.
+
+![Inside the cozy Miller living room on Lisa Court at 2:30 PM on Christmas Eve 2003 beside a glowing brick fireplace and multicolored Christmas tree with the front curtains drawn, eighteen-year-old Alex Miller sits in his spoked manual wheelchair typing with a happy grin on his chunky beige 1999 Quantum Communicator XT laptop across an oak coffee table of mulled cider mugs, soft pretzels, and trivia cards while twenty-one-year-old cousin Megan Carter and friend Sarah Jenkins laugh from the floral sofa.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_christmas_eve_trivia_decoy.jpg#fullwidth)
+
+Next door across the winter lawn, every window of the Mason house glowed golden against the overcast December chill. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had arrived down Interstate 64 from Stanstead the evening before, and Emily Miller had been in Sophie's kitchen since noon rolling pastry dough for four spiced pork *tourtières*. Earlier at two-fifteen, James Miller—enjoying a full Christmas Eve holiday off from work—had pulled on his winter parka, jingled his car keys in the foyer, and told Alex he was driving up toward Military Highway to pick up the pre-ordered Chesapeake oysters, bags of ice, and a heavy-duty outdoor extension cord before five o'clock holiday traffic backed up every intersection in Virginia Beach.
+
+For the next two hours, Megan and Sarah kept the Millers' living room lively with fierce trivia rounds, terrible *Galaxy Marauders* impressions, and a quick focus check on the desktop USB webcam so they could email Lynnwood a crisp snapshot of the *Réveillon* spread at eight o'clock Eastern.
+
+At quarter to five, blue winter twilight settled outside. Halfway through Megan reading a tiebreaker question about nineteenth-century Virginia lighthouses, the front porch storm door clicked open, followed by the turn of the brass deadbolt.
+
+Familiar heavy winter boots stepped onto the oak foyer rug—his father returning from his errands—alongside a second, lighter step and the soft brush of wool coats.
+
+Assuming Uncle Thomas or his mom had walked over to grab the oyster cooler, Alex kept his fingers poised over his communicator keys to answer *Cape Henry*.
+
+Then a soft, warm voice spoke in Québécois French right from the living-room archway.
+
+"<lang="fr-CA" trans="Cape Henry, sixteen-ninety-two for the stone survey and seventeen-ninety-two for the first tower—don't even try stumping him on coastal Virginia, Meg.">Cap Henry, seize cent quatre-vingt-douze pour l'arpentage et dix-sept cent quatre-vingt-douze pour la première tour—n'essaie même pas de le coller sur la côte de Virginie, Meg.</lang>"
+
+Alex's hands stopped dead in midair.
+
+The living room went pin-drop silent. Heart hammering straight against his ribs, Alex grabbed both spoked push-rims and spun his manual wheelchair around toward the front hallway.
+
+Standing three steps inside the foyer right beside his grinning, empty-handed father—her cheeks rosy from the December air, coppery curls tucked under the collar of her dark wool coat, and a white Norfolk International Airport claim tag still looped around the handle of her rolling carry-on—was eighteen-year-old Chloé Mason.
+
+And clustered right behind James and Chloé in the open front doorway—every single one of them wearing identical, triumphant ear-to-ear grins because the entire family had been in on it from the start—stood Emily, Thomas, Sophie, teary-eyed Mémère Madeleine, Aunt Geneviève, Uncle David, Mathieu, and Isabelle.
+
+On the couch behind him, Megan tossed the lighthouse card into the air as she and Sarah cheered at the top of their lungs. "Merry Christmas, cuz!"
+
+Alex couldn't type a single letter before warm tears blurred his lenses.
+
+Chloé let go of her carry-on handle, crossed the living room in three swift steps, and dropped straight to her knees before his wheelchair, wrapping both arms tightly around his neck as Alex hugged her back with every ounce of strength in his arms while applause and Québécois laughter filled the doorway.
+
+"<lang="fr-CA" trans="Got you,">Je t'ai bien eu,</lang>" Chloé laughed breathlessly against his shoulder, blinking back happy tears of her own as she finally leaned back just far enough for Alex's trembling fingers to find his keypad.
+
+<aac><lang="fr-CA" trans="Chloé?! Dad went to the airport?! You told me airfare and the NPU winter tape lab kept you in Washington all break!">Chloé?! Papa est allé à l'aéroport?! Tu m'avais dit que le billet d'avion et le labo d'hiver à NPU te gardaient dans l'État de Washington tout le congé!</lang></aac>
+
+Still kneeling beside his spoked wheel in the warm light of the tree, Chloé reached inside her coat pocket, pulled out a crisp white envelope tied in red baker's twine, and laid it gently across his lap tray with her heart shining in her eyes.
+
+"<lang="fr-CA" trans="There wasn't any winter lab rotation, Alex,">Il n'y avait aucune rotation de labo d'hiver, Alex,</lang>" she whispered. "<lang="fr-CA" trans="Open it—because coming home for Christmas is only half the surprise.">Ouvre-la—parce que rentrer pour Noël, c'est juste la moitié de la surprise.</lang>"
+
+### Part 2: The Red-Twine Envelope & Le Réveillon
+
+**Date:** 2003-12-24 at 17:00 America/New_York
+
+![At 4:45 PM winter dusk on Christmas Eve 2003 inside the Millers' living room on Lisa Court, eighteen-year-old Alex Miller has spun his spoked manual wheelchair with his beige 1999 Quantum Communicator XT laptop toward the front foyer archway in stunned joy as eighteen-year-old Chloé Mason stands inside the hallway beside his beaming, key-holding father James Miller with her ORF-tagged rolling carry-on and a white envelope tied in red baker's twine while Megan and Sarah cheer from the sofa and smiling family members peek in through the open front door.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_foyer_chloe_james_surprise_arrival.jpg)
+
+#### December 24, 2003 — Operation Duplicate Schedule & Le Réveillon
+
+All eleven co-conspirators crowded between the foyer archway and the living-room sofa fell into expectant hush as Alex slipped the red baker's twine off the envelope on his lap tray and unfolded three crisp printed pages.
+
+Page one was Chloé's official Northwest Pacific University Fall Quarter transcript—four straight A's, 4.00 cumulative GPA, stamped *COMPLETED IN GOOD STANDING*. Beneath it lay an unconditional Spring 2004 admission letter from the Community College of Hampton Roads addressed to Chloé Angélique Mason on Lisa Court. And on page three sat her finalized fifteen-credit Virginia Beach Campus schedule—Calculus I, English Composition II, General Biology I with Thursday afternoon lab, and Archival Foundations—matching Alex's own Spring 2004 timetable down to every single five-digit section number, classroom building, and thirty-minute lunch break.
+
+For five full seconds, Alex stared from the five-digit course codes up to Chloé's radiant face, then over to Sarah grinning behind her mug of cider and Megan beaming beside the fireplace.
+
+<aac><lang="fr-CA" trans="Chloé... you transferred to CCHR? And how did you get my exact section numbers?!">Chloé... tu as transféré à CCHR? Et comment as-tu eu mes numéros de section exacts?!</lang></aac> his Quantum Communicator XT breathed softly.
+
+"<lang="fr-CA" trans="Thanksgiving night in Lynnwood—right after we hung up the speakerphone and I stared at that webcam snapshot your mom emailed out west—I cried for an hour and realized how miserable I was without you,">Le soir de Thanksgiving à Lynnwood—juste après qu'on a raccroché le téléphone et que j'ai fixé cette photo webcam que ta mère avait envoyée—j'ai pleuré pendant une heure et j'ai réalisé à quel point j'étais malheureuse sans toi,</lang>" Chloé said warmly, covering his knuckles on the armrest. "<lang="fr-CA" trans="Knowing you were safe and thriving here with Megan and Sarah didn't make the distance hurt less—it made me realize my dream wasn't a university three thousand miles away without my best friend. I called my parents ready to drop out the next morning, and your parents, my parents, Megan, and Sarah refused to let me ruin my grades twelve days before finals—while Sarah and Megan copied your Spring 2004 CCHR codes behind your back so I could register in every single class you're in!">Savoir que tu étais en sécurité et heureux ici avec Megan et Sarah n'a pas rendu la distance moins douloureuse—ça m'a fait réaliser que mon rêve n'était pas une université à trois mille milles sans mon meilleur ami. J'ai appelé mes parents prête à abandonner le lendemain matin, et tes parents, mes parents, Megan et Sarah ont refusé de me laisser ruiner mes notes douze jours avant les examens—pendant que Sarah et Megan copiaient tes codes CCHR du printemps 2004 dans ton dos pour que je m'inscrive dans chacun de tes cours!</lang>"
+
+"Shipped all four boxes of her linguistics books straight to Thomas's office so nothing landed on the porch," James chuckled from the coat closet, "and drove out to Norfolk International while Megan and Sarah ran interference with trivia!"
+
+Chloé squeezed Alex's fingers, her eyes shining bright as she switched to English. "I turned in my last phonology blue book on December twelfth, registered in every class on your schedule forty minutes later, and handed back my Lynnwood apartment keys before I boarded the plane this morning, Alex. I'm home for good."
+
+Tapping three words onto his keypad through unshadowed tears of joy—<aac>You got me,</aac>—Alex leaned forward into Chloé's open arms while Mémère Madeleine clapped both flour-dusted hands together in triumph from the porch doorway.
+
+"<lang="fr-CA" trans="Good! Sensible girl! Now march next door before my tourtières go cold while you conspirators congratulate yourselves!">Bon! Une fille sensée! Maintenant marchez à côté avant que mes tourtières refroidissent pendant que vous autres conspirateurs vous félicitez!</lang>"
+
+![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg#fullwidth)
+
+Around the crowded *Le Réveillon* dining table next door—with Sarah Jenkins seated happily beside Megan and Chloé as healthy, beaming Alex polished off steaming *tourtière*, green bean casserole, and a tall, frosty glass of milk—the Montréal Voyageurs and Boston Brawlers faced off on the living-room television while one united cross-border family celebrated straight past midnight.
+
+### Part 3: A Practical Promise & Courthouse Sunshine
+
+**Date:** 2004-01-05 at 09:30 America/New_York
+
+![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears beside the family and Sarah Jenkins on the oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
+
+#### January 4, 2004 — The Blue Folder Around the Dining Table
+
+Ten days after *Le Réveillon*, pale winter sunshine slanted across the Millers' Sunday dining table in the first week of January 2004 while Chloé's grandparents, aunt, uncle, and cousins extended their holiday visit from Stanstead for one final weekend before the spring semester opened at CCHR.
+
+Setting down a neat blue legal folder beside his mug, James Miller exchanged an affectionate nod with Emily, Thomas, and Sophie before looking across the tablecloth at eighteen-year-old Alex and eighteen-year-old Chloé sitting side by side over their matching Spring 2004 CCHR course binders.
+
+"As long as Alex is enrolled full-time, my health plan covers him—and of course all four of us live right here on Lisa Court," James explained calmly, opening the folder to printed benefit summaries and a Virginia healthcare-proxy statute. "Turning eighteen changed how hospitals and insurers read your names on paper, though. Out in the adult world—especially two years from now when you, Chloé, and Megan head west to Puget Sound—emergency rooms and corporate benefit plans only recognize legal spouses automatically across state lines. Signing a quiet civil marriage license puts an unbreakable legal roof over the partnership you two have already built, with zero pressure to rush or change a single thing between you."
+
+Across their matching biology and calculus notebooks, Alex and Chloé exchanged one steady, unshadowed smile.
+
+"<lang="fr-CA" trans="Making sure no hospital clerk or insurance desk can ever stand between us just sounds like common sense,">S'assurer qu'aucun commis d'hôpital ou d'assurance ne puisse jamais se mettre entre nous deux, ça sonne juste comme du gros bon sens,</lang>" Chloé smiled warmly, lacing her fingers through Alex's.
+
+Keeping his gaze comfortably on Chloé's hand and his keyboard, Alex tapped out his answer on his Quantum Communicator XT.
+
+<aac>Agreed. Megan stands up front as my Best Woman, and call Sarah tonight so she gets a front-row seat with the family.</aac>
+
+"Count on it, cuz," newly graduated VDU alumna Megan Carter grinned, bumping his armrest proudly.
+
+***
+
+#### January 5, 2004 — Courthouse Sunshine
+
+At nine-thirty on Monday morning, January 5, 2004, golden winter sunshine streamed through the tall Georgian windows of Civil Chamber B at the Virginia Beach Circuit Courthouse across oak benches packed shoulder to shoulder with Millers, Masons, Leclercs, and beaming Sarah Jenkins in her sage-green wool coat holding a small ribbon-wrapped bouquet of winter freesia for Chloé.
+
+Wearing a crisp light-blue button-down shirt with his chunky beige Quantum Communicator XT angled comfortably on his wheelchair lap tray, Alex locked his spoked wheels beside Chloé in her modest cornflower-blue wool dress. Before Justice of the Peace Margaret Halstead, Chloé spoke her clear *"I do,"* and Alex's synthesized <aac>I do. Wholeheartedly,</aac> rang out steady and proud across the chamber while Mémère Madeleine dabbed happy tears on the front bench.
+
+Stepping forward in a tailored charcoal blazer, Best Woman Megan Carter presented two slender fourteen-karat gold bands from a navy velvet box. After exchanging rings at Alex's unhurried pace, Alex rolled over to the accessible oak table beside the lectern, steadying the heavy leather-bound Civil Marriage Register across his tray while Chloé signed *Chloé Angélique Mason* and passed the pen to Best Woman Megan Carter to sign the witness line to warm family applause.
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg#fullwidth)
+
+Rolling out onto the sunlit brick courtyard ten minutes later with Sarah snapping keepsake photographs and matching gold bands catching the winter light, Alex and Chloé Angélique Miller headed straight into Spring 2004 side by side in every class on the schedule.
+
+# Buckner Boulevard & Paper Armor
+
+## Three Desks, Paper Armor & The Silver Wayfarer
+
+### Paper Armor, Buckner Boulevard & The Ramp Unfolds
+
+**Date:** 2004-06-12 at 14:00 America/New_York
+
+#### One Shared Refuge, Three Desks & Paper Armor
+
+"Sixteen inches left—hold it—stop right there!" Megan called out, crouching with a yellow steel tape measure in the spare bedroom of their sunlit ground-floor Buckner Boulevard apartment while Chloé and Thomas Mason eased the third matching oak desk flush into their U-shaped workstation layout.
+
+From the doorway, nineteen-year-old Alex Miller surveyed the room and tapped a satisfied note into his Quantum Communicator XT, freshly revived that week with a factory-sealed replacement battery pack his father had tracked down.
+
+<aac>Perfect clearance. Full three-sixty spin in the center. One shared refuge, three desks.</aac>
+
+"And directly across the street from CCHR so nobody fights morning parking ever again," Chloé beamed, dropping a quick, happy kiss onto the top of Alex's head right as Sarah Jenkins walked through the front patio slider carrying two steaming pizza boxes and cold whole chocolate milk for housewarming lunch.
+
+Spring 2004 had been pure academic sunshine—duplicated schedules side by side in Calculus I, English Composition, and General Biology lab, Chloé working library circulation twenty paces from Alex's glass-walled computer lab diagnostic desk, and Sarah joining their window lunch table twice a week before Megan consolidated her short winter lease onto Buckner Boulevard beside her new full-time corporate technical-writing career.
+
+Even Portsmouth's final, shameless bluff in early April had collapsed in seventy-two hours flat. Five months after Alex had ended things cleanly outside the Kempsville Building flanked by Megan and Sarah, a desperate, pregnant Vera Kowalski and her mother Robyn had hired a cautious Portsmouth attorney to mail a brazen paternity-support demand letter to Lisa Court. Armed with Alex's clinical urology panel confirming congenital azoospermia—total biological infertility—alongside an immediate demand for court-supervised prenatal DNA exclusion testing and sworn October eyewitness affidavits from Megan and Sarah, James Miller's downtown Norfolk family-law counsel forced Vera's lawyer to withdraw on the spot and served a permanent Cease and Desist notice barring Portsmouth from ever contacting their family again.
+
+"Paper armor," Chloé smiled across the kitchen table, tapping her gold courthouse band lightly against her glass of iced tea before nodding toward the thick durable-medical-equipment binder beside Megan's laptop. "Now let's go win your standing chair from Pinnacle Health Assurance."
+
+***
+
+#### The Silver Wayfarer Unfolds
+
+By a crisp Saturday morning in October 2004, while their formal clinical DME appeal for the motorized standing Quantum Glide and Quantum Communicator Pro V advanced steadily through Pinnacle's review calendar, the first major piece of physical independence rolled straight out of Accessible Mobility Solutions in Chesapeake.
+
+"Mrs. Miller, Mr. Miller—meet your new co-pilot," lead technician Mark announced warmly, pressing a single button on the keyfob of a gleaming metallic-silver Holt Wayfarer minivan.
+
+With a smooth hydraulic hum, the passenger-side sliding door glided open, the rear suspension knelt gently, and a wide non-slip aluminum ramp unfolded flush to the concrete bay floor. Gripping his push-rims, nineteen-year-old Alex rolled effortlessly up the gentle incline under his own power and clicked cleanly into the automatic four-point floor tie-down dock right beside the driver's seat without anyone lifting a pound.
+
+Chloé climbed behind the steering wheel blinking back happy tears while Megan slid into the rear captain's seat and squeezed Alex's shoulder proudly.
+
+<aac>Next stop, Buckner Boulevard,</aac> Alex voiced with a luminous grin. <aac>And as soon as Pinnacle caves on the standing chair, nowhere on the map is out of reach.</aac>
+
+Chloé turned the key, the smooth V6 purred to life, and their silver Holt Wayfarer glided out into the bright autumn morning toward Delivery Day.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e010-c001-p001) • [← Return to the Story Crossroads](#crossroads-vdu-sunday-lifeline-decision-2003)*
+
+# Story Path: Freeze Before Monday's Mountain — Decline to Pull the Trigger & Return Alone {#crossroads-path-vdu-freeze-return-to-vera}
+
+*Thank Megan and Sarah through quiet tears, yet let fear of eight long weeks on campus before Megan's December graduation paralyze his resolve once he returns to an empty night on Lisa Court.*
+
+*[← Return to the Story Crossroads](#crossroads-vdu-sunday-lifeline-decision-2003)*
+
+# Separate Coast, Separate Lives
+
+## Two Open Doors & The Quiet House
+
+### Part 5: Two Open Doors & The Quiet House on Lisa Court
+
+**Date:** 2003-10-26 at 11:20 America/New_York
+
+#### October 26, 2003, 11:20 AM — Too Heavy to Lift
+
+Hot, silent tears spilled past Alex's lower lashes and dropped onto the wrist rest of his Quantum Communicator XT.
+
+Sitting between his favorite cousin and the childhood friend who had just offered him every ounce of safe harbor in the world—with Chloé's warm, fierce blessing echoing softly across three thousand miles through the cordless speakerphone—Alex felt loved more completely than he knew how to hold inside his chest. Every word Megan, Sarah, and Chloé had just laid out in plain English was true. Every piece of the rescue plan made logical sense.
+
+And yet, the moment his mind pictured eight-forty tomorrow morning outside the Kempsville Building—followed by seven long weeks of navigating CCHR corridors while Megan finished her senior finance classes up in Norfolk and Dominion Village stayed off-limits under single-occupancy dorm rules—a wave of bone-deep, crushing exhaustion closed around his ribs like cold water. Weeks of walking on eggshells around Vera's volatility had worn his conflict tolerance down to raw nerve. Facing the explosion it would take to tear himself free tomorrow morning felt like climbing a sheer cliff with trembling arms.
+
+Slowly, painfully, keeping his eyes down toward the bagel plate, Alex lifted one shaking hand to his keypad.
+
+<aac>Thank you. All three of you. Hearing that means more than I know how to say. I just... I cannot do a big confrontation tomorrow morning. I need a little more time to think until December gets closer.</aac>
+
+Across the small kitchen table, Megan and Sarah exchanged one quiet, heartbroken glance—both of them recognizing how exhausted he was, and both of them respecting him far too deeply to corner or pressure him the way Vera did.
+
+"Nobody here is ever going to force your hand, cuz," Megan said softly, reaching over to squeeze his fingers once with steady, unconditional warmth while Chloé murmured a gentle *"We're right here whenever you're ready, mon cher"* over the speakerphone.
+
+"Not by an inch, Alex," Sarah promised quietly, gathering the empty bakery napkins with calm grace before signing her yellow visitor pass out downstairs to drive her silver sedan back to her parents' house in Virginia Beach. "Both doors stay wide open. All you ever have to do is say the word."
+
+***
+
+#### October 26, 2003, 4:30 PM — The Empty Room on Lisa Court
+
+The afternoon drive south down Interstate 264 to Lisa Court passed in thoughtful, gentle quiet. Inside the Millers' living room, where Megan had phoned ahead from Norfolk before packing the trunk, James, Emily, Thomas, and Sophie were all waiting with the same steady, unified love.
+
+"Megan filled us in on your talk this morning, son," James said quietly, resting a warm hand on Alex's shoulder. "We just want you to hear from all four of us that her winter apartment offer—and our backing whenever you're ready to step away from Vera—is one hundred percent real."
+
+Alex gave one small, grateful nod, unable to trust his throat or his hands with a longer reply. At the front door, Megan wrapped him in one last, tight, grounding hug before walking down the wooden porch ramp to her sedan.
+
+"The escape hatch is unlocked, cuz," she whispered into his hair. "Whenever you're ready to jump."
+
+The second Megan's taillights rounded the brick-ranch curve of Lisa Court and disappeared, the warm fortress of the past forty-eight hours seemed to thin into the cool October dusk. Later that night, lying alone in the dark of his quiet bedroom after two nights of safe, unhurried peace in Norfolk, the silence pressed heavy against his chest—carrying with it the cold, creeping dread of Monday morning's nine-o'clock bell.
+
+***
+
+*Story Path Converges — [Continue to the Shared Storyline →](#crossroads-rejoin-e008-c005-p001) • [← Return to the Story Crossroads](#crossroads-vdu-sunday-lifeline-decision-2003)*
+
+***
+
+*End of Story Path: Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew). [← Return to the Story Crossroads](#crossroads-vdu-second-opinion-sarah-2003)*
+
+# Story Path: Keep the Dorm Sanctuary Quiet — Handle Tomorrow's Talk One-on-One {#crossroads-path-keep-weekend-cousins-only-mainline}
+
+*Leave the flip phone on the counter so Alex enjoys an unhurried Saturday evening of Starship Sentinels with his cousin before Megan lays out her post-graduation escape plan over Sunday breakfast.*
+
+*[← Return to the Story Crossroads](#crossroads-vdu-second-opinion-sarah-2003)*
+
+# Separate Coast, Separate Lives
+
+## The VDU Open House
+
 ### Part 4: Starship Sentinels & The Aftermath
 
 **Date:** 2003-10-25 at 21:00 America/New_York
@@ -8218,6 +8971,14 @@ Alex watched her car disappear around the corner of Lisa Court. The moment it wa
 The house felt cavernous. The familiar, loving presence of his parents was a comfort, but it couldn't fill the specific, acute void that Megan's departure had left. He went to his room and sat in the quiet, the echo of her offer hanging in the air.
 
 Later that night, as he lay in his bed, the emptiness was a physical presence. He was alone. For two nights, he had felt the simple, profound, and uncomplicated safety of a shared bed, of a warm, loving presence beside him. But tonight, there was just the cold, empty space. He didn't want to be alone. The loneliness crept back in, a cold, familiar ache, and with it, a deep, weary sense of dread for the Monday morning that was now just a few hours away.
+
+***
+
+#### All Earlier Story Paths Converge Here {#crossroads-rejoin-e008-c005-p001}
+
+***
+
+# Separate Coast, Separate Lives
 
 ## The Longest Road
 
@@ -9935,8 +10696,6 @@ He looked at her, at the absolute sincerity in her eyes. She understood. She alw
 
 ![Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg)
 
-![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg)
-
 #### A Quiet "I Do"
 
 The first week of the new year in Virginia was a period of intense, focused planning. After the trauma of Kent and the quiet healing of the holidays, the path forward for Alex and Chloé was clear. Their new semester, together, as CCHR students was about to begin. But first, there was one final, practical matter to attend to.
@@ -9966,6 +10725,8 @@ Megan stepped forward, her own eyes shining. She opened a small box and presente
 They exchanged the rings. And when the celebrant pronounced them husband and wife, the kiss they shared was not one of fiery passion, but one of deep, abiding affection—a soft, gentle press of lips that sealed a lifetime of trust.
 
 Smiling warmly, the Justice of the Peace guided them over to the low, accessible oak table beside the lectern and opened the heavy leather-bound civil marriage register. With his slender new gold band catching the January window light as he steadied his hand on the margin, Alex signed his name cleanly alongside Chloé's first proud stroke of *Chloé Angélique Miller*, before Chloé passed the pen across to Megan to sign her name firmly on the official witness line.
+
+![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg#fullwidth)
 
 The celebration that followed was a lively, bilingual lunch at a nearby family restaurant. Uncle David gave Alex a bone-crushing hug. "Welcome to the family, officially, my boy," he boomed. Mathieu and Isabelle teased their cousin about being an "old married lady" now.
 
@@ -11854,7 +12615,7 @@ Megan just smiled. As much as she teased them about their questionable taste in 
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 Megan just smiled. As much as she teased them about their questionable taste in bad sci-fi, she wouldn't miss this for the world. It wasn't about the movie. It was about seeing her cousin smile, hearing him laugh, and watching him stand fully in his own independence. She settled onto the sofa on Alex's other side as Chloé returned from the kitchen with a big bowl of popcorn and three tall glasses of ice-cold milk.
 
@@ -12017,6 +12778,14 @@ Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a 
 
 Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a psychology major, she still remembered that tense September afternoon in the library before Megan had driven down to Lisa Court and shut Vera down for good, and to see Alex now—confident, happy, and so obviously cherished—was a profound relief.
 
+*[If continuing from Story Path: Vdu Escape Sarah Safe Harbor:]*
+
+Their easy, back-and-forth rapport was a source of constant joy for Sarah. She still remembered driving up to Megan's Dominion Village dorm with Sunday bagels, standing beside Megan outside the Kempsville Building the next morning, and sharing those quiet, healing autumn afternoons on Lisa Court that had given Alex back his confidence before Chloé came home for Christmas. Seeing the two of them side by side now, standing tall in the trust all four of them had protected together, filled her heart with quiet, unshadowed pride.
+
+*[If continuing from Story Path: Vdu Escape Platonic Anchor:]*
+
+Their easy, back-and-forth rapport was a source of constant joy for Sarah. She still remembered driving up to Megan's Dominion Village dorm with Sunday bagels and standing shoulder to shoulder with Megan outside the Kempsville Building the next morning while Alex reclaimed his voice and his campus. Seeing him now—confident, thriving, and so obviously cherished—was a profound joy.
+
 Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a psychology major, she had seen the shell of a young man Alex had been under Vera's thumb, and to see him now—confident, happy, and so obviously cherished—was a profound relief.
 
 
@@ -12041,7 +12810,7 @@ Chloé, who had seen the whole exchange, didn't have a problem with it at all. S
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 Chloé, who had seen the whole exchange, didn't have a problem with it at all. She was smiling, a warm, genuine expression of happiness on her face. To her, this wasn't an act of betrayal; it was a beautiful sign of how deeply Alex trusted the loyal friends who had stood beside them from the very beginning. The idea of being jealous was absurd. This was family.
 
@@ -12090,7 +12859,7 @@ The moment the organ began to play the opening notes of "Pomp and Circumstance,"
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 The moment the organ began to play the opening notes of "Pomp and Circumstance," the ceremony's emotional weight hit Alex like a physical force. It wasn't just the sound; it was the overwhelming tidal wave of everything it represented: the pride of standing on his own terms, the joy of having his family whole around him, and the victory of this shared achievement with Chloé. It was all too much.
 
@@ -13067,7 +13836,7 @@ The Medication: Every eight hours, like clockwork, Chloé’s phone alarm would 
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 This journey was an operation of meticulous, loving care, planned down to the last mile by a family that left nothing to chance.
 
@@ -13088,7 +13857,7 @@ This trip wasn't just a physical journey from one coast to the other. It was a h
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 This trip wasn't just a physical journey from one coast to the other. It was the fulfillment of a promise they had carried ever since their first summer glimpse of Puget Sound. With every mile they traveled west, he wasn't just relocating—he was a young man, a husband, a cousin, a son, setting out on the greatest adventure of his life, surrounded on all sides by an unbreakable fortress of love. They were going home.
 
@@ -13874,7 +14643,7 @@ He looked at Chloé, at her laughing, triumphant face, and the last of the walls
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 He looked at Chloé, at her laughing, triumphant face, and the last of the cautious walls around his heart, built over years of quiet social anxiety and fear of messing up the most precious bond in his life, simply crumbled. He had always loved Chloé, his best friend, his anchor. But this feeling, this profound sense of absolute safety that allowed him to be vulnerable, to be the "loser," to be teased without fear... it was more than just platonic love.
 
@@ -14165,7 +14934,7 @@ He looked at the simple gold band on his own finger. The last, lingering shadow 
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 He looked at the simple gold band on his own finger, grateful down to his bones for their parents' quiet foresight back in 2004, replaced by a wave of pure, unadulterated gratitude. *This,* he thought, his gaze shifting to Megan, his steadfast guardian, *this is why we did it. This is what it's really for.*
 
@@ -14311,7 +15080,7 @@ The last boundary was gone. The final, lingering shadow of Vera's attempt to poi
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 The last boundary was gone. Every ounce of hesitation that had ever held him back was swept away for good. Their platonic marriage, born of practicality and friendship, had just, in the quiet of a hospital recovery room, and with the full, loving blessing of their third musketeer, blossomed into a love story.
 
@@ -14615,7 +15384,7 @@ But Alex was frozen. He sat before his Quantum Communicator Pro X, the blank scr
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 But Alex was frozen. He sat before his Quantum Communicator Pro X, the blank screen of the word processor a terrifying, white void. It wasn't a lack of love; it was an excess of it. How could he possibly distill a lifetime of friendship, of shared secrets, of unconditional devotion, of this profound, all-encompassing love into a few simple sentences? The pressure was immense.
 
@@ -14996,12 +15765,6 @@ In the quiet of the Leclerc house, the three of them found their familiar rhythm
 
 ![On the sunlit golden-hour flagstone lakeside terrace of Le Manoir Massawippi overlooking vibrant autumn hills across Lake Massawippi, twenty-eight-year-old Best Woman Megan Carter in her emerald-green gown walks steadily down the white-chair aisle gripping the rear push handles of twenty-five-year-old groom Alex Miller's matte-black Quantum Glide power wheelchair—pushing her seated, tuxedo-clad cousin whose hands rest calmly in his lap off the joystick in pure tribute to their lifelong bond—toward the white floral arch where his father James and the secular celebrant wait as Mémère Madeleine dabs happy tears.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_megan_symbolic_aisle_push.jpg)
 
-![On the sunlit flagstone lakeside terrace of Le Manoir Massawippi in October 2010 overlooking autumn foliage across Lake Massawippi, twenty-five-year-old groom Alex Miller rises eye-to-eye with bride Chloé Mason beneath a white floral arch—securely supported by the reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair with his Echo Bridge Axon display mounted at his left—while Best Woman Megan Carter beams behind him in emerald green and astonished wedding guests press hands to their hearts seeing him stand for the first time.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_vows_ceremony.jpg)
-
-![Beneath the white floral arch on the sunlit flagstone terrace of Le Manoir Massawippi overlooking autumn Lake Massawippi, twenty-five-year-old Alex Miller—securely cradled in the eighty-degree reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds bride Chloé Miller in her ivory lace gown by the waist for an unhurried, deeply romantic eye-to-eye wedding kiss while Best Woman Megan Carter and the entire wedding crowd stand and applaud in a tearful ovation.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_romantic_kiss.jpg)
-
-![Inside the warm string-lit stone-and-timber ballroom of Le Manoir Massawippi overlooking twilight Lake Massawippi, Alex Miller in his bespoke charcoal tuxedo is supported securely in the gently reclined standing column of his matte-black power wheelchair—cradled by a padded chest H-harness, wide pelvic belt, rigid steel-mounted anterior knee bolsters, and strapped footplates—dancing eye-to-eye with Chloé in her ivory lace wedding gown while Best Woman Megan applauds in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg)
-
 #### Les Préparatifs
 
 The day of their wedding dawned bright and clear over the Eastern Townships, the surface of Lake Massawippi a glittering sheet of glass. At Le Manoir Massawippi, the atmosphere was a quiet hum of joyful, nervous energy.
@@ -15072,6 +15835,8 @@ Instead, keeping his eyes locked on his bride, Alex rested his right fingers ove
 
 Beneath the soft whisper of lakeside wind, the Quantum Glide's anti-shear electric actuators hummed smoothly to life. Cradled firmly by the wide pelvic positioning belt anchoring his hips, the rigid U-shaped anterior knee bolsters locking his shins, his strapped footplates, and the four-point padded chest harness tailored cleanly across his charcoal tuxedo, the seat pan and backrest unfolded upward in one continuous, fluid motion—lifting Alex steadily out of his seated crouch into his eighty-degree supported standing column until he stood tall, secure, and completely eye-to-eye with Chloé beneath the floral arch.
 
+![On the sunlit flagstone lakeside terrace of Le Manoir Massawippi in October 2010 overlooking autumn foliage across Lake Massawippi, twenty-five-year-old groom Alex Miller rises eye-to-eye with bride Chloé Mason beneath a white floral arch—securely supported by the reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair with his Echo Bridge Axon display mounted at his left—while Best Woman Megan Carter beams behind him in emerald green and astonished wedding guests press hands to their hearts seeing him stand for the first time.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_vows_ceremony.jpg#fullwidth)
+
 An audible, collective gasp swept across the rows of white chairs on both sides of the flagstone aisle.
 
 While their immediate parents and Megan had witnessed Delivery Day five years earlier, for the vast majority of the wedding crowd—Mémère Madeleine in the front row pressing both trembling hands over her heart, Uncle David, Aunt Geneviève, extended Leclerc aunts, uncles, and cousins from across Québec, Tidewater friends like Sarah Jenkins, and New England relatives who had only ever known Alex seated in a wheelchair since early childhood—this was the very first time in their entire lives they had ever seen him standing. Across the terrace, people froze in stunned, breathless wonder as tears broke openly down dozens of smiling faces.
@@ -15087,6 +15852,8 @@ He finished his vows, the final, resonant <aac>I am forever yours</aac> hanging 
 "You may now kiss your bride," the celebrant whispered, wiping her own cheek.
 
 Still supported securely in his standing frame with both hands cradling Chloé's waist, Alex leaned gently forward as Chloé stepped close beside his footplate and kissed him—eye to eye, level and unhurried—while the entire lakeside terrace rose to its feet around them in a roaring, tearful standing ovation.
+
+![Beneath the white floral arch on the sunlit flagstone terrace of Le Manoir Massawippi overlooking autumn Lake Massawippi, twenty-five-year-old Alex Miller—securely cradled in the eighty-degree reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds bride Chloé Miller in her ivory lace gown by the waist for an unhurried, deeply romantic eye-to-eye wedding kiss while Best Woman Megan Carter and the entire wedding crowd stand and applaud in a tearful ovation.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_romantic_kiss.jpg#fullwidth)
 
 As the cheers echoed off the water and Alex eased the toggle back to glide smoothly down to seated cruise height, the sheer voltage of everything that had just happened—Megan's symbolic walk down the aisle, feeling dozens of gasped breaths as he stood at the altar, Chloé's hands in his, and Echo Bridge Axon executing without a single flaw—crashed over his nervous system all at once. It was too much. A sharp tremor started in his fingers, his eyes widening with the familiar, sudden static of sensory and emotional overload.
 
@@ -15148,6 +15915,8 @@ Looking straight into Chloé's shining eyes, Alex opened his arms, and she stepp
 
 It wasn't a traditional dance of intricate footwork; it was a slow, gentle sway, a balanced, unhurried rotation in the center of the string-lit ballroom. Using feather-light touches on the low-speed joystick while the reclined column and straps supported his frame completely, Alex guided them in a graceful circle as Chloé rested her cheek against his shoulder, her fingers brushing the back of his neck.
 
+![Inside the warm string-lit stone-and-timber ballroom of Le Manoir Massawippi overlooking twilight Lake Massawippi, Alex Miller in his bespoke charcoal tuxedo is supported securely in the gently reclined standing column of his matte-black power wheelchair—cradled by a padded chest H-harness, wide pelvic belt, rigid steel-mounted anterior knee bolsters, and strapped footplates—dancing eye-to-eye with Chloé in her ivory lace wedding gown while Best Woman Megan applauds in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg#fullwidth)
+
 They were in their own world, a quiet bubble of pure joy. Unlike the weightless buoyancy of a swimming pool, here on the solid oak floor of the Eastern Townships he could feel the warm reality of her leaning close against his chest while his chair held him tall and steady beside her.
 
 From the tables surrounding the dance floor, their entire, united, cross-border family watched, openly weeping with a happiness so profound it was almost a physical presence in the room. This was the moment they had all been fighting for. This was the victory.
@@ -15190,7 +15959,7 @@ The realization was too much. His entire system, already overloaded with the joy
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 She then turned her gaze to Megan, her expression one of deep, unwavering, and sisterly love. "Megan," she said, her voice now thick with emotion. "From a playground oak tree in Virginia Beach to late-shift sleepovers and across a continent, you have been his protector, his first friend, and his unwavering shield."
 
@@ -15228,8 +15997,6 @@ Chloé and Megan were there, a fortress of unconditional love, one kneeling in f
 **Date:** 2010-10-08 at 19:30 America/Toronto
 
 ![Inside the warm string-lit stone-and-timber reception ballroom of Le Manoir Massawippi behind a newly drawn burgundy velvet curtain, jovial silver-haired Uncle David Leclerc—wearing a crisp white chef's apron tied proudly over his black tuxedo and bow tie—hands the first steaming porcelain plate of authentic Québécois poutine across pans of golden hand-cut fries, white squeaky cheese curds, and a copper pot of rich sauce brune gravy to seated twenty-five-year-old groom Alex Miller in his matte-black Quantum Glide powerchair, who reaches out with pure triumphant joy flanked by laughing bride Chloé in ivory lace and grinning Best Woman Megan in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_celebratory_poutine_victory.jpg)
-
-![Late at night in the center of the candlelit stone-and-timber ballroom of Le Manoir Massawippi, twenty-five-year-old Alex Miller—securely elevated in the eighty-degree reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds both wife Chloé in her ivory lace gown and Best Woman cousin Megan Carter in her emerald-green gown in a peaceful, triumphant three-person embrace while their tearful parents watch from the perimeter tables.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_three_musketeers_final_dance.jpg)
 
 #### L'Unité Inséparable
 
@@ -15337,7 +16104,7 @@ As he took his first rich, steaming forkful, a memory surfaced, clear and sharp:
 
 * * *
 
-*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera:]*
+*[If continuing from Story Path: Chloe Stays At Cchr Together, Both Enroll At Vdu Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 As he took his first rich, steaming forkful, a memory surfaced, clear and sharp: fifteen years old at a picnic table in Stanstead, tasting Québec for the very first time and wondering what kind of adult life a non-speaking kid in a manual chair would ever get to build. This wasn't just comfort food; it was the taste of everything they had protected and built together from day one. He looked at Chloé, who was watching him with happy tears in her eyes. He looked at Megan, who just gave him a huge, proud grin. A look of pure, unadulterated joy spread across his face. He was home.
 
@@ -15359,6 +16126,8 @@ Alex, who had been sitting at their table, glided smoothly to the center of the 
 They met in the middle. He didn't choose between them. He simply opened his arms.
 
 Chloé stepped into his embrace on one side, her head finding its familiar place on his shoulder. Megan stepped into his embrace on the other, her own arm wrapping securely around his back. Alex's arms, in turn, held them both, one around his wife, the other around his cousin.
+
+![Late at night in the center of the candlelit stone-and-timber ballroom of Le Manoir Massawippi, twenty-five-year-old Alex Miller—securely elevated in the eighty-degree reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds both wife Chloé in her ivory lace gown and Best Woman cousin Megan Carter in her emerald-green gown in a peaceful, triumphant three-person embrace while their tearful parents watch from the perimeter tables.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_three_musketeers_final_dance.jpg#fullwidth)
 
 As the band launched into a powerful, moving, and ultimately triumphant rendition of the song, it wasn't a dance in the traditional sense. It was a slow, gentle, three-person sway in the center of the room. A quiet, perfect, and unbreakable circle of love. It was a symbolic act of conquering his last demon. He was surrounded not by the needy, possessive "love" of his past, but by the true, selfless, and powerful love of his present.
 
@@ -15406,7 +16175,7 @@ And then it was Alex's turn to speak—and something happened on the livestream 
 
 Alex's chair, the one he had been sitting in at the floral arch, began to transform. Cradled by black harnesses and molded front knee bolsters tailored cleanly into his tuxedo, the seat and backrest unfolded smoothly upward, lifting him securely until he was standing eye-to-eye with Chloé while the entire lakeside crowd gasped and wept.
 
-*[If continuing from Story Path: Accept Sarah Cchr Anchor:]*
+*[If continuing from Story Path: Accept Sarah Cchr Anchor, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 Vera stared, her mind a blank, white static of pure shock. *Standing?* The eighteen-year-old Alex she had targeted in that community-college classroom, the quiet boy who had ended things in the campus courtyard with Megan Carter's meddling best friend standing beside him, couldn't do that. Her entire bitter narrative of him as a helpless, dependent boy who needed *her* had been built on the foundation of that manual chair. To see him standing, tall and confident, was a direct, physical refutation of everything she had told herself for seven years. Her first thought was a surge of pure, venomous rage: *He was faking it. He was never that bad.*
 
@@ -17387,7 +18156,7 @@ Lily’s breath hitched. Her eyes met Alex's, and he saw not malice, but a refle
 
 Alex listened, his expression unreadable. He glanced at Chloé and Megan, who both offered tiny, almost imperceptible nods of encouragement. He typed, <aac>What. Exactly. Did your Nana. Tell you?</aac>
 
-*[If continuing from Story Path: Accept Sarah Cchr Anchor:]*
+*[If continuing from Story Path: Accept Sarah Cchr Anchor, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
 Lily took a deep breath. "She told me… everything, Alex. About how my mother targeted you in college when you were just eighteen, trying to isolate you from your family and speak over your voice until your friend Sarah stood beside you on campus and you ended things yourself. And she told me that my mother then lied the next spring, claiming I was your child to extort your family, even though you're medically infertile. Nana explained what that meant too, and about the Cease and Desist letter Vera got."
 
