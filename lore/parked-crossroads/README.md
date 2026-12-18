@@ -5,13 +5,21 @@
 
 ---
 
-## 1. Learned Lesson & Mandatory Pre-Crossroads Baseline Rule
+## 1. Playbook: Four Lessons Learned From Bolted-On Crossroads Builds
 
-Bolting multi-split **RaggieSoft Story Crossroads** trees onto deeply interconnected linear Ocean View Archives novels (`books/katie`, `books/luna-leo`, `books/jack-sarah`, `books/rachel`) taught us two permanent lessons:
-1. **Characterization & Plot Integrity on Linear Trunks:** Cascading micro-splits on an existing linear plotline (such as 8 nested Sibling Weekend forks in `books/luna-leo` or moving Wednesday morning's Kent bath conversation to Tuesday night in `books/rachel`) warp character behavior and muddy downstream continuity.
-2. **Mandatory Baseline Story-Arc Ledger & Unstamped Cover Backup Before Building or Bolting On Crossroads:**
-   - **BEFORE** building a Story Crossroads edition—and *especially* before bolting Story Crossroads onto any existing linear novel—you **MUST FIRST** write down the complete **Original Linear Story-Arc Ledger** at `lore/parked-crossroads/<slug>/ORIGINAL-LINEAR-STORY-ARC.md` (recording the pre-Crossroads Git commit hash, episode/chapter/part structure, and true linear plot beats so genuine linear scenes like *Rachel*'s December 2004 flight ultimatum and Christmas 2005 Middletown/Newport visit are never confused with bolted-on Crossroads hooks during a restore!).
-   - Always back up clean unstamped `2:3` and `16:9` OG covers in `~/Developer/ai-staging/cover-backups/<slug>-{2x3,og}-unstamped.jpg` (now also automated inside `./raggiesoft-deployment-tools/stamp-crossroads-cover.py`).
+Unbolting the first-pass Story Crossroads trees from `books/rachel` and `books/luna-leo` (alongside `books/katie` and `books/jack-sarah`) sets up a clean foundation so we can publish self-contained **RaggieSoft Backstage `"What If?"` dossiers** *and* be 100% ready if we ever build a future Crossroads edition without repeating the mistakes of half-baked bolted-on builds:
+
+1. **Lock & Record the Baseline Linear Story Arc FIRST (`ORIGINAL-LINEAR-STORY-ARC.md` + Unstamped Covers):**
+   - **BEFORE** building a Story Crossroads edition—and *especially* before bolting Story Crossroads onto an existing linear novel—write down and commit `lore/parked-crossroads/<slug>/ORIGINAL-LINEAR-STORY-ARC.md` (recording the pre-Crossroads Git commit hash, episode/chapter/part layout, and exact linear plot beats per chapter) and verify unstamped `2:3` and `OG` covers in `~/Developer/ai-staging/cover-backups/<slug>-{2x3,og}-unstamped.jpg` (automated in `./raggiesoft-deployment-tools/stamp-crossroads-cover.py`).
+   - Doing this first ensures authentic linear beats and dormant hooks are never confused with bolted-on Crossroads scaffolding if we ever restore or refactor.
+2. **Plant Organic "Unpulled Ripcords" — NEVER Warp Characterization or Relocate Canonical Trunk Scenes:**
+   - The cleanest hooks for `"What If?"` dossiers (or future Crossroads splits) are **organic unpulled ripcords** that already belong in the linear novel: Jessica leaving the `5'7"` Coded Hoodie tripwire in Dec 2004 that Michael types and clears unused in Dec 2005 (`books/rachel/e014/c003–c004`), or Stella teaching Leo the *0*-operator collect TTY drill on Tuesday morning (`books/luna-leo/e012/c003/p003.md`).
+   - **NEVER** relocate or gut an emotional trunk scene just to manufacture a split (such as moving Wednesday morning's Kent hair-washing bath to Tuesday night before *Stille Nacht*), and **NEVER** stack 6–8 cascading micro-splits inside one weekend (`books/luna-leo` Sibling Weekend) that force protective characters like Stella to repeatedly hush, appease, or scold Luna out of character just to push the mainline forward.
+3. **Match Reconvergence Architecture to Divergence Scale (Zero 10-Episode `@if-path` Patchworks):**
+   - **Diamond Reconvergences (`rejoin_part` + `@if-path`)** work cleanly *only* when branches share the same core life status after rejoining (such as *Cedar Run*'s seasonal shelter/craft diamonds or *Nichole*'s Rhode Island housing/app diamonds).
+   - When an early choice fundamentally alters a decade of life (e.g., *Rachel* never having a 2001 custody split or never losing Ashley, or *Luna & Leo* never going to Kent so there is no forensic interview or `$8,745` lawsuit), forcing it to `rejoin_part` into 10 episodes of trauma-recovery chapters via dozens of `@if-path` band-aids breaks both timelines. Life-altering divergences must either live as **standalone Backstage `"What If?"` dossiers** or run to **dedicated coequal regional life horizons** (like *Nichole* Splits 1–3) without rejoining incompatible downstream chapters.
+4. **Zero Mid-Beat Cliffhanger Cuts & Strict Single-Canonical-Truth Isolation:**
+   - Keep linear chapters whole rather than slicing a single 3-minute beat into artificial `p001` ("thumb hovering between Send and Clear") + `p002` ("pressed Clear") fragments, and across every branch or `"What If?"` dossier treat the active timeline strictly as the **only canonical truth** without winking at or contrasting against other routes.
 
 ---
 

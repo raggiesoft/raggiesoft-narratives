@@ -18535,7 +18535,13 @@ The meltdown that erupted lasted three straight days across Saturday, Sunday, an
 
 Worn down to raw nerves after seventy-two hours of slammed doors and terrified of blowing up my entire living situation five days before December twenty-fifth, I listened to Delores. Stepping out onto the freezing Portsmouth walkway on Monday evening, December twentieth, I swallowed past a lump like gravel in my throat, dialed Jessica's 425 number, and told my older sister quietly that I couldn't take her offer or make the Christmas flight after all.
 
-Jessica went silent on the line for three long beats, hearing every unspoken word behind my exhausted voice without scolding me or forcing an ultimatum of her own. She simply reminded me that she and Rachel loved me and wished me a Merry Christmas before I flipped my silver phone shut in the cold Virginia wind and walked slowly back inside Westbreeze Apartments for a long, quiet winter.
+Jessica went silent on the line for three long beats, hearing every unspoken word behind my exhausted voice. She didn't scold me for listening to Delores, and she didn't force an ultimatum of her own that would drive me deeper underground. Instead, before letting me hang up, my older sister quietly left a safety tripwire in place.
+
+First, with my explicit consent, she walked me through enabling *AtlasQuest Find Me* under my cellular plan's Carrier Services menu so my flip phone could return a location check if I ever asked her to look for me. Second, knowing Delores had started glancing over my shoulder whenever my screen lit up—and knowing she could loop Rachel and Mom in on the exact same family rule—Jessica gave me one ordinary-sounding question that would pass any casual snoop check through my sent messages.
+
+Because Rachel and I both stood five-foot-seven and could wear each other's jackets and hoodies interchangeably whenever one of us got cold, I already knew my little sister's exact clothing size by heart. If I ever texted Jessica asking *what size hoodie Rachel wore*, Jessica would know immediately—without a single dangerous word appearing on my screen—that I needed my big sister to pull rank and come get me.
+
+I memorized the rule, thanked her quietly, flipped my silver phone shut in the cold Virginia wind, and walked slowly back inside Westbreeze Apartments for a long, quiet winter—carrying a Christmas flight that never happened and a sixteen-word tripwire tucked unused in the back of my head.
 
 ## West Main Road
 
@@ -18563,11 +18569,15 @@ Right now, I wasn't sitting on that motel bed worrying about how Delores would m
 
 Down at the far end of the concrete breezeway, the metal chute of the motel ice machine clattered loudly into the plastic bucket, giving me maybe forty-five seconds alone.
 
-Reaching into my jacket pocket, I pulled out my silver flip phone, flipped it open, and stared down at Jessica's 425 number glowing on my contacts screen. My pulse hammered in my ears. Three thousand miles away in Redmond, I knew Jessica's door was still open—yet a cold wave of learned dread clamped around my sternum, whispering that even if I called for help right now, I would still have to stand in this cramped room and survive the explosion between dialing that call and anyone reaching me from three time zones away.
+Reaching into my jacket pocket, I pulled out my silver flip phone and snapped it open. Under my Carrier Services menu, the opt-in *AtlasQuest Find Me* setting Jessica had walked me through enabling the previous December still sat quietly active. Opening a blank text message addressed to Jessica's 425 number, my thumbs moved rapidly over the tactile number pad, tapping out the sixteen-word tripwire Jessica had left for me a year ago:
+
+*Hey Jess, quick question for Mom—what size hoodie is Rachel wearing this winter? Late gift idea.*
+
+Looking down at the small backlit screen, my pulse hammered in my ears. If Delores demanded to see my phone the moment she walked back through the door, that sentence looked like the dullest, most harmless piece of sibling Christmas shopping imaginable. Yet three thousand miles away in Redmond, Jessica knew the one physical fact Delores had never stopped to measure: Rachel and I were both five-foot-seven, built close enough in frame that whenever one of us got chilled, we could pull on each other's hoodies interchangeably without checking a tag. I had zero actual reason on earth to ask what size sweatshirt my little sister wore.
 
 Five paces outside the frosted glass window, Delores's boots crunched across the road salt and the shadow of her coat crossed the exterior security lamp.
 
-Unable to make the break without my older sister already standing beside me, I clicked the flip phone shut and slid it back into my pocket half a second before the motel latch rattled open.
+A cold wave of learned dread clamped around my sternum, whispering that even if Jessica read the code in Redmond, I would still have to stand in this cramped room and survive the explosion between sending that message and help arriving from three time zones away. Unable to make the break without my older sister already standing beside me, my thumb shifted left and pressed *Clear* three times until the tiny screen went blank—leaving Jessica's tripwire unused once more as I clicked the flip phone shut and slid it back into my pocket half a second before the motel latch rattled open.
 
 "It is freezing out there," Delores complained, setting the brimming bucket of ice beside the sink and glancing sharply at me on the edge of the bed. "What are you sitting in the dark looking like that for?"
 
