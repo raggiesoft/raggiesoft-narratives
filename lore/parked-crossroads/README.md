@@ -62,3 +62,4 @@ All authored Crossroads manifests (`crossroads.json`), branch manuscripts (`path
 ## 4. Active Story Crossroads Editions (`books/*/crossroads.json`)
 
 The four active mortal-Earth Story Crossroads novels (`cedar-run`, `waystation`, `alex-chloe`, `nichole`) plus *Orchard Light* (`orchard-light`, Great Beyond border-shelf edition) are documented in **`/Users/michael/Developer/llms/llms-story-crossroads-slugs.txt`**.
+- **Baseline Linear Story-Arc Ledger Recorded for Active Crossroads Novel:** [`alex-chloe/ORIGINAL-LINEAR-STORY-ARC.md`](./alex-chloe/ORIGINAL-LINEAR-STORY-ARC.md) (`0d1f4b0f` / `24699e37^` pre-Crossroads baseline + unstamped covers in `~/Developer/ai-staging/cover-backups/alex-chloe-{2x3,og}-unstamped.jpg`).
