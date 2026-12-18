@@ -310,6 +310,8 @@ By the end of the weekend, it was complete. The two-seater car sat on the garage
 
 ![Inside the dimly lit accessible middle row of Riverbend Plaza Cinemas in October 1998, thirteen-year-old Alex Miller sits quietly in his spoked manual wheelchair with his beige communicator resting on his lap beside a tense, mortified Jennifer Thompson, while Ashley Parker and two eighth-grade friends whisper dismissively down the row.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_riverbend_cinema_accessible_row_date_disaster.jpg)
 
+![Inside the colorful neon arcade of Chesapeake Bay Mall in autumn 1998 in front of a retro Star Blaster cabinet, sixteen-year-old Megan Carter leans in with warm encouragement beside thirteen-year-old Alex Miller in his spoked manual wheelchair while her best friend Sarah Jenkins holds a yellow cup of brass tokens in one hand and extends her open palm gently to offer Alex a zero-pressure friend hand-hold, as autistic Alex smiles softly while looking comfortably toward her open hand rather than forcing direct eye contact.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_chesapeake_mall_arcade_megan_sarah_rescue.jpg)
+
 #### The Dare and The Setup
 
 The plan was born, as most cruel middle school plans are, from a potent combination of boredom and a desire for social power. It was a Tuesday in early October, and Ashley Parker, the undisputed queen bee of her eighth-grade friend group, was holding court in the cafeteria.
@@ -500,13 +502,13 @@ Ashley, for all her bravado, was still just a middle schooler. Being the direct 
 
 Megan's expression softened instantly as she looked down at Alex. "She's not wrong, cuz," she grinned. "Come hang out with us at the arcade. It'll be way more fun than sitting here with... this."
 
-Alex looked at Jennifer, who just gave him a small, sad, and deeply relieved nod. Then he looked from Megan's fierce, protective grin to Sarah's steady, welcoming eyes—the two safest harbors in the entire building—and gave a single, firm nod of his own.
+Alex glanced over at Jennifer, who looked just as trapped and miserable at Ashley's table as he felt, and saw her give him a small, sad, and deeply relieved nod. Neither Megan nor Sarah held an ounce of anger toward Jennifer—both upperclassmen could see plain as day that the quiet eighth-grader had been cornered by Ashley and the other girls—and Megan returned Jennifer's nod with genuine sympathy before reserving her icy silence exclusively for the rest of the table. Looking toward Megan's protective grin and Sarah's steady warmth, Alex gave a single, firm nod of his own.
 
-"Great," Megan said, her voice full of a final, cheerful authority. She stood up and began to guide his wheelchair away from the table while Sarah walked right beside his left wheel, setting the cup of tokens onto his lap tray. "Jennifer, it was nice to see you," Megan added over her shoulder, a clear and final dismissal.
+"Awesome," Megan said warmly, taking the push-handles of his wheelchair to guide him cleanly away from Ashley's clique. "Take it easy, Jennifer," Megan added kindly over her shoulder, making sure Jennifer knew she wasn't the one they were walking out on.
 
-![Inside the colorful neon arcade of Chesapeake Bay Mall in autumn 1998, thirteen-year-old Alex Miller grins in his spoked manual wheelchair in front of a retro Star Blaster space-shooter cabinet as sixteen-year-old cousin Megan Carter leans in beside him and lifelong friend Sarah Jenkins offers him a yellow cup of brass arcade tokens.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1998_chesapeake_mall_arcade_megan_sarah_rescue.jpg)
+Downstairs inside the colorful neon glow of the arcade, stopping right in front of a retro *Star Blaster* space-shooter cabinet far from Ashley's crowd, Megan leaned in beside Alex's chair with a soft, reassuring smile and gave Sarah an encouraging nod of full permission. Holding the yellow cup of brass arcade tokens in her left hand, Sarah extended her open right palm gently toward Alex's armrest—not grabbing him the way the girls at the theater had, simply offering to let him hold her hand if he wanted to, with Megan's complete blessing and zero pressure at all.
 
-Alex didn't look back. Downstairs inside the neon-lit arcade, surrounded by Megan, Sarah, and the rest of their high-school circle cheering as he steered their co-op starfighter through wave after wave of pixelated asteroids, Alex was no longer a pawn in a cruel social game. He was just a kid hanging out with his older cousin and the best friend he trusted like a second sister. As he spotted Jennifer and her group heading toward the exit doors a little while later, he knew with quiet certainty that the whole uncomfortable experiment was over—he had just been reminded what real, effortless friendship felt like, and he would never settle for anything less again.
+Being autistic, direct eye contact after all that food-court noise was too much to force, so Alex kept his gaze resting comfortably downward toward the open palm and the bright yellow token cup—yet a genuine, unguarded smile broke across his face as he reached out briefly to touch his fingers into Sarah's warm, steady hand before taking the tokens. Surrounded by Megan, Sarah, and their high-school circle cheering as he steered their co-op starfighter through wave after wave of pixelated asteroids, Alex was no longer a pawn in Ashley's cruel social game. As he spotted Jennifer quietly leaving the mall away from Ashley's group a little while later, he knew the uncomfortable dare was behind both of them—and with his older cousin and the friend he trusted like a second sister standing beside him, he was finally learning what real, unforced friendship felt like.
 
 ### Part 2: A Better Kind of Friendship & The Aftermath at School
 
@@ -546,11 +548,11 @@ She then looked at him, at the lingering tension in his shoulders, and made a de
 
 Alex leaned into her, a profound sense of relief washing over him. This was the antidote. This was real.
 
-As she pulled back, Sarah Jenkins stepped forward, her own expression kind and gentle. "And that awkward hand-holding thing at the movie?" she said. "That was just… weird. And performative." She looked at him, a genuine, uncomplicated smile on her face. "If you want, I can show you what a real, no-drama, 'just friends hanging out' hand-hold is supposed to feel like. No pressure at all."
+As she pulled back, Sarah Jenkins stepped forward, her own expression kind and gentle. "And just like downstairs by *Star Blaster*," Sarah said softly, extending her open hand again without a trace of performance or pressure while glancing toward Megan's approving nod, "anytime you want a real, no-drama, 'just friends walking through the mall' hand-hold instead of that weird movie-theater stuff, the offer stands. No pressure at all."
 
-The other girls in their group murmured their encouragement. "Yeah, Sarah, that's a great idea." "He should know what it's really like."
+The other girls in their group murmured their warm agreement.
 
-Alex looked up at Sarah's open, familiar face—remembering ten years of easy afternoons around the Carter house where Sarah had never once treated his chair or his silence as strange—and gave a small, completely trusting nod. She gently took his hand in hers. Her touch was warm, firm, and completely uncomplicated. She didn't just place her hand on top of his; she interlaced their fingers, a simple, powerful gesture of connection. "See?" she said softly. "No big deal. Just friends."
+Keeping his gaze comfortably at chin-and-shoulder level rather than forcing hard eye contact, Alex remembered ten years of easy afternoons around the Carter house—and Sarah's steady open palm by the arcade machine an hour ago—and gave a small, completely trusting nod. She gently took his hand in hers, interlacing their fingers in a simple, warm connection. "See?" she said softly. "No big deal. Just friends."
 
 It felt nothing like the cold, awkward, and performative hand-hold he had endured with Jennifer. This was safe. This was real. He gave her hand a small, grateful squeeze.
 
@@ -4432,6 +4434,8 @@ When the bell finally rang, and Chloé appeared in the doorway, she saw Alex and
 
 **Date:** 2002-10-27 at 18:30 America/New_York
 
+![On Sunday evening, October 27, 2002 inside the warm lamp-lit Miller family living room on Lisa Court, all four parents—Thomas and Sophie Mason alongside James and Emily Miller—present glossy NPU and CCHR admissions brochures across the oak coffee table while seventeen-year-old Alex Miller sits quietly in his spoked manual wheelchair with his beige 1999 Quantum Communicator XT laptop on his lap tray and copper-haired Chloé Mason looks toward him with protective concern.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2002_lisa_court_whats_next_four_parents_meeting.jpg)
+
 The fall of their senior year at Northwood High was a pressure cooker of college applications, SAT scores, and the constant, looming question of "what's next?" For Alex and Chloé, the question was even more complex. It wasn't just about which college to choose; it was about how, or if, their inseparable unit could survive its first real encounter with the logistical realities of the adult world.
 
 One Sunday evening in late October, the six of them were gathered in the Millers' living room. The mood was different from their usual easygoing family dinners. It was loving, but serious. All four parents were there, and it was clear this was a planned family meeting.
@@ -6047,6 +6051,8 @@ He hesitated, the guilt about Chloé and the speed of everything vying with his 
 
 **Date:** 2003-08-29 at 17:00 America/New_York
 
+![Inside a sunlit red-brick and oak study corner of the CCHR Virginia Beach library in September 2003, eighteen-year-old Alex Miller sits in his spoked manual wheelchair typing with a relieved smile on his clunky beige 1999 Quantum Communicator XT laptop across the oak table from kind-faced twenty-one-year-old Sarah Jenkins in a sage-green cardigan.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg)
+
 #### How I Met Her Mother
 
 Alex, still caught in the confusing swirl of new physical intimacy and the underlying guilt about Chloé, looked at Vera. Meet her mother? The thought sent a fresh wave of nervousness through him. This was all moving so incredibly fast. But Vera’s expectant smile, her hand still holding his, was persuasive. He was already here. And he did want to make her happy.
@@ -6324,6 +6330,8 @@ Determined not to add an ounce of stress to her finals week, Alex typed back his
 
 **Date:** 2003-12-24 at 14:00 America/New_York
 
+![Inside the cozy Miller living room on Lisa Court at 2:30 PM on Christmas Eve 2003 beside a glowing brick fireplace and multicolored Christmas tree with the front curtains drawn, eighteen-year-old Alex Miller sits in his spoked manual wheelchair typing with a happy grin on his chunky beige 1999 Quantum Communicator XT laptop across an oak coffee table of mulled cider mugs, soft pretzels, and trivia cards while twenty-one-year-old cousin Megan Carter and friend Sarah Jenkins laugh from the floral sofa.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_christmas_eve_trivia_decoy.jpg)
+
 #### December 24, 2003 — Cider, Trivia & Last-Minute Errands
 
 "Alright, no mercy just because it's Christmas Eve, Miller," newly minted VDU graduate Megan Carter declared at two-thirty on Wednesday afternoon, dropping a thick blue box of trivia cards onto the Millers' coffee table while Sarah Jenkins set a tray of warm cinnamon-sugar soft pretzels and three steaming mugs of mulled apple cider beside the lit Fraser fir. "Sarah and I brought reinforcements, and you are officially going down in Sports and Geography."
@@ -6381,6 +6389,8 @@ Kneeling right beside his spoked wheel in the glow of the Christmas tree, Chloé
 ### Part 3: The Red-Twine Envelope & Le Réveillon
 
 **Date:** 2003-12-24 at 17:00 America/New_York
+
+![At 4:45 PM winter dusk on Christmas Eve 2003 inside the Millers' living room on Lisa Court, eighteen-year-old Alex Miller has spun his spoked manual wheelchair with his beige 1999 Quantum Communicator XT laptop toward the front foyer archway in stunned joy as eighteen-year-old Chloé Mason stands inside the hallway beside his beaming, key-holding father James Miller with her ORF-tagged rolling carry-on and a white envelope tied in red baker's twine while Megan and Sarah cheer from the sofa and smiling family members peek in through the open front door.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_foyer_chloe_james_surprise_arrival.jpg)
 
 ![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg)
 
@@ -6673,6 +6683,8 @@ Rolling back into the sunny quiet of the CCHR library beside Sarah and Megan, Al
 
 ![Beneath golden autumn foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg)
 
+![Inside the cozy Miller living room on Lisa Court at 2:30 PM on Christmas Eve 2003 beside a glowing brick fireplace and multicolored Christmas tree with the front curtains drawn, eighteen-year-old Alex Miller sits in his spoked manual wheelchair typing with a happy grin on his chunky beige 1999 Quantum Communicator XT laptop across an oak coffee table of mulled cider mugs, soft pretzels, and trivia cards while twenty-one-year-old cousin Megan Carter and friend Sarah Jenkins laugh from the floral sofa.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_christmas_eve_trivia_decoy.jpg)
+
 #### November 27, 2003 — Autumn Rhythm & Thanksgiving Speakerphone
 
 Ever since Megan Carter's Friday-night fry delivery and Monday morning outside the CCHR library had booted Vera Kowalski cleanly out of eighteen-year-old Alex Miller's life, autumn in Tidewater had settled into a steady, unshadowed rhythm. Weekdays belonged to acing Introductory Psychology alongside Sarah Jenkins and troubleshooting classmates' flash drives in the Kempsville Building computer lab; Saturdays belonged to sunlit campus walks with Megan around Monarch Commons at Virginia Dominion University; and every night at nine o'clock Eastern, the cordless landline speakerphone and Omni-Q instant messenger bridged three thousand miles to Lynnwood with bilingual study banter and 640x480 still photos snapped on their clip-on USB webcams.
@@ -6734,6 +6746,8 @@ Still kneeling beside his spoked wheel in the warm light of the tree, Chloé rea
 ### Part 2: The Red-Twine Envelope & Le Réveillon
 
 **Date:** 2003-12-24 at 17:00 America/New_York
+
+![At 4:45 PM winter dusk on Christmas Eve 2003 inside the Millers' living room on Lisa Court, eighteen-year-old Alex Miller has spun his spoked manual wheelchair with his beige 1999 Quantum Communicator XT laptop toward the front foyer archway in stunned joy as eighteen-year-old Chloé Mason stands inside the hallway beside his beaming, key-holding father James Miller with her ORF-tagged rolling carry-on and a white envelope tied in red baker's twine while Megan and Sarah cheer from the sofa and smiling family members peek in through the open front door.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_foyer_chloe_james_surprise_arrival.jpg)
 
 ![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg)
 
@@ -8585,7 +8599,7 @@ As they finally pulled into the parking lot of Chloé’s small, off-campus one-
 
 **Date:** 2003-11-26 at 10:30 America/Los_Angeles
 
-![In a cozy lamp-lit Lynnwood apartment with raindrops on the window on Thanksgiving Eve 2003, eighteen-year-old Alex Miller sits wrapped in a warm plaid blanket in his wheelchair smiling with relief as eighteen-year-old Chloé Mason points out her Virginia transfer acceptance on her desktop monitor.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lynnwood_thanksgiving_eve_videocall.jpg)
+![In a cozy lamp-lit Lynnwood apartment with rainy evergreens outside the window on Thanksgiving Eve 2003, recovering eighteen-year-old Alex Miller sits draped in a warm plaid blanket in his spoked manual wheelchair typing on his beige 1999 Quantum Communicator XT laptop beside eighteen-year-old Chloé Mason at her wooden desk with an active 2003 landline speakerphone and a round clip-on USB webcam perched atop her laptop.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lynnwood_thanksgiving_eve_speakerphone.jpg)
 
 #### An Urgent Call Home
 
