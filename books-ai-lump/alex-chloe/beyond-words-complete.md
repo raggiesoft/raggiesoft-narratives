@@ -6139,14 +6139,14 @@ In his pocket, his cell phone buzzed once—Vera's check-in text from outside St
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Accept Sarah's Promise — Stay in the Carrel & Spend CCHR Days With Sarah**](#crossroads-path-accept-sarah-cchr-anchor) — Trust the friend who has known 'Team Megan' since age five—confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship until Chloé unveils her joyful Christmas surprise.
+1. [**Accept Sarah's Promise — Stay in the Carrel & Spend CCHR Days With Sarah**](#crossroads-path-accept-sarah-cchr-anchor) — Trust the friend who has known 'Team Megan' since age five—confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship and VDU weekends with Megan.
 2. [**Gather His Books — Hurry Out to Meet Vera & Keep the Peace**](#crossroads-path-walk-back-to-vera-mainline) — Thank Sarah quietly, pack up his backpack so Vera won't grow suspicious, and step back out into the gathering current toward next week's presentation and Friday afternoon's Portsmouth invitation.
 
 ***
 
 # Story Path: Accept Sarah's Promise — Stay in the Carrel & Spend CCHR Days With Sarah {#crossroads-path-accept-sarah-cchr-anchor}
 
-*Trust the friend who has known 'Team Megan' since age five—confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship until Chloé unveils her joyful Christmas surprise.*
+*Trust the friend who has known 'Team Megan' since age five—confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship and VDU weekends with Megan.*
 
 *[← Return to the Story Crossroads](#crossroads-sarah-library-lifeline-2003)*
 
@@ -6252,9 +6252,9 @@ Alex grinned, pulling his spiral notebook onto his lap tray and flexing his fing
 
 Across the sunlit table, Sarah smiled and uncapped her highlighter, anchoring a freshman autumn that finally belonged to Alex again.
 
-## Campus Days With Sarah & Christmas Eve on Lisa Court
+## Autumn Days & Holidays on Lisa Court
 
-### Part 1: Calm at the Podium, Monarch Commons & Thanksgiving Across Three Time Zones
+### Part 1: Monarch Commons, Thanksgiving Speakerphone & Finals Week
 
 **Date:** 2003-10-17 at 11:30 America/New_York
 
@@ -6302,59 +6302,119 @@ Ten seconds later across the cable modem, the file-transfer bar hit one hundred 
 
 ***
 
-#### November 27, 2003 — Thanksgiving Speakerphone & The Blue Folder
+#### November 27, 2003 — Thanksgiving Speakerphone & Finals Week
 
 Six weeks later, golden spiced aroma filled the Miller dining room on Lisa Court as Thanksgiving afternoon gathered James, Emily, Thomas, Sophie, Megan, and Alex around one long linen-draped table. Only one chair—the spot straight beside Alex's right wheel—stood conspicuously empty. Because Northwest Pacific University ran on the academic quarter system with Fall Quarter final exams landing barely ten days after the holiday, flying three thousand miles east for a four-day break had been impossible for Chloé.
 
-At five-thirty Eastern—half past two in the rainy Snohomish afternoon—James set the cordless handset on speakerphone in the center of the table right after Emily emailed Lynnwood a cheerful USB webcam snapshot of the entire group holding up a hand-lettered poster from Alex: *JOYEUSE ACTION DE GRÂCE, CHLOÉ — SAVE ROOM FOR RÉVEILLON!*
+At five-thirty Eastern—half past two in the rainy Snohomish afternoon—James set the cordless handset on speakerphone in the center of the table right after Emily emailed Lynnwood a cheerful USB webcam snapshot of the entire group holding up a hand-lettered poster from Alex: *JOYEUSE ACTION DE GRÂCE, CHLOÉ — WE MISS YOU!*
 
 "<lang="fr-CA" trans="You guys are trying to make my grocery-store turkey jealous on purpose!">Vous essayez de rendre ma dinde d'épicerie jalouse exprès!</lang>" Chloé teased over the speakerphone, sending back a quick webcam still of herself toasting them with a mug of hot spiced cider at her study desk.
 
-To everyone else around the table, her laugh sounded bright and steady. To Alex—who knew every half-beat breath of Chloé Mason's voice better than his own heartbeat—there was a faint, unmistakable catch hidden underneath her cheerfulness, a quiet homesick hollowness right before she promised to study hard for finals and hung up the line.
+Her voice stayed bright for the whole table, though Alex—who knew every half-beat breath of Chloé Mason's cadence—caught the quiet, homesick tug underneath her laugh right before she wished everyone happy pie and hung up to return to her phonology binders.
 
-<aac>She sounded lonely,</aac> Alex typed quietly to Megan five minutes later while Thomas carved the turkey. <aac>Even with straight A's out there. I hate that she is eating dinner by herself.</aac>
+<aac>I hate that she is eating holiday dinner alone out there,</aac> Alex typed quietly to Megan while Thomas carved the turkey.
 
-"Only twenty-six days until her Norfolk flight lands, cuz," Megan murmured reassuringly, squeezing his shoulder—though later that night, Alex never heard the hushed, late-hour telephone ring downstairs in the Mason kitchen after he had gone to sleep.
+"Quarter systems are brutal on travel calendars, cuz," Megan sighed sympathetically, patting his shoulder.
 
-Stranger still, over the first two weeks of December, the wistful weight in Chloé's voice vanished completely, replaced during their nightly Omni-Q chats by an electric, barely contained giddiness she blamed entirely on finishing her phonology term papers. The following Tuesday at noon inside the Kempsville Building café, Sarah casually slid her own Spring 2004 CCHR registration sheet across the booth over chocolate milk and asked to peek at Alex's blue spring advising folder while he double-checked one of her statistics tables; twenty-four hours after that, Megan dropped by Lisa Court with hot soft pretzels and lingered curiously beside the printed Spring 2004 class confirmation pinned to his bedroom corkboard.
+Three evenings later over Omni-Q, a second disappointment landed—one Alex took on the chin without a single complaint so Chloé wouldn't feel guilty. With cross-country holiday airfare out of Sea-Tac spiking past eight hundred dollars and NPU's linguistics department assigning first-year scholarship assistants a two-week winter-break tape-archiving cataloguing rotation before Winter Quarter opened on January fifth, Chloé broke the news gently on speakerphone that flying east to Norfolk for Christmas wouldn't work out this winter either. Even Thomas and Sophie Mason sighed philosophically over Sunday dinner that they would mail a big priority box of Mémère Madeleine's spices and gifts out to Lynnwood so Chloé could join *Le Réveillon* over speakerphone and desktop webcam snapshots when the Leclercs drove down from Stanstead.
 
-Absorbed in studying for his own CCHR computer-science and psychology finals—and already counting down the hours until Chloé's December twenty-third flight home for Winter Break—Alex never connected a single dot.
+Determined not to add an ounce of stress to her finals week, Alex typed back his steadiest encouragement every night, comparing spring schedules with Sarah over cartons of chocolate milk in the Kempsville Building café, cheering from the accessible front aisle of VDU's convocation arena in mid-December as Megan Carter marched across the stage *Magna Cum Laude* in Corporate Finance, and wrapping up his own freshman CCHR exams with straight A's—quietly bracing himself to get through his very first Christmas without Chloé next door.
 
-### Part 2: Chloé's Christmas Eve Surprise & Le Réveillon on Lisa Court
+### Part 2: Christmas Eve Afternoon on Lisa Court
 
-**Date:** 2003-12-24 at 17:15 America/New_York
+**Date:** 2003-12-24 at 14:00 America/New_York
+
+#### December 24, 2003 — Cider, Trivia & Last-Minute Errands
+
+"Alright, no mercy just because it's Christmas Eve, Miller," newly minted VDU graduate Megan Carter declared at two-thirty on Wednesday afternoon, dropping a thick blue box of trivia cards onto the Millers' coffee table while Sarah Jenkins set a tray of warm cinnamon-sugar soft pretzels and three steaming mugs of mulled apple cider beside the lit Fraser fir. "Sarah and I brought reinforcements, and you are officially going down in Sports and Geography."
+
+Sitting in his spoked manual wheelchair with his back turned comfortably toward the front picture window and the warm living-room hearth glowing on his left, eighteen-year-old Alex grinned and tapped the keys of his Quantum Communicator XT.
+
+<aac>Two against one and you are still going to lose by fifty points,</aac> his synthesized voice shot back, earning an immediate outraged groan from his older cousin and a delighted laugh from Sarah as she tucked her feet under her on the sofa in a festive cranberry-red sweater.
+
+Across the winter-green lawn next door, every window of the Mason house already shone warm against the crisp overcast afternoon. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had rolled down I-64 from Stanstead late the evening before, and since noon Emily Miller had been over in Sophie Mason's kitchen helping crimp pie crusts around four savory spiced pork *tourtières*. Around one-thirty, Uncle David had popped across the driveway in his Montréal Voyageurs cardigan just long enough to ruffle Alex's hair and make him promise to set the cordless speakerphone right beside the living-room television at eight o'clock Eastern so Chloé wouldn't miss a single goal from her apartment in Lynnwood.
+
+Ten minutes before Megan and Sarah arrived, James Miller—enjoying a rare full Christmas Eve day off from the office—had zipped up his navy wool parka in the front hallway and jingled his car keys.
+
+"Heading up toward Military Highway before every shop in Tidewater locks its doors at five, bud," James had said easily, squeezing Alex's shoulder on his way past. "Picking up the Chesapeake oyster order, two bags of ice for your Uncle David's sodas, and a heavy-duty green outdoor extension cord for Thomas's porch lights. Hold down the fort with the girls—back in a couple of hours."
+
+<aac>Drive safe, Dad,</aac> Alex had replied without thinking twice as his father's sedan backed smoothly out of the cul-de-sac.
+
+For the next two hours, Megan and Sarah kept the living room so bright with rapid-fire trivia debates, awful sci-fi movie impressions, and warm cider refills that Alex barely had a single quiet minute to feel the empty space beside his right wheel. Every time a question touched French history or Pacific Northwest geography, of course, a small, quiet ache still tugged beneath his ribs—half-expecting Chloé's voice to chime in over his shoulder before remembering she was three thousand miles west on Pacific Time, supposedly finishing her final afternoon cataloguing reel tapes in NPU's basement language lab before dialing in tonight. At four-fifteen, Sarah even helped him angle the small clip-on USB webcam atop the family desk corner so they could snap a clear group photo of the whole *Réveillon* table to send over Omni-Q before dinner.
+
+"Okay, tiebreaker question for total Tidewater supremacy," Megan announced at quarter to five as early December dusk turned the cul-de-sac outside the closed front curtains a deep winter blue. Flipping her phone shut after a quick glance at the clock, she drew a fresh card from the deck while Sarah leaned forward intently with her cider mug. "Name the year the original Norfolk-to-Virginia-Beach rail corridor opened for passenger service—"
+
+Out on the covered front porch, the storm door clicked open against the evening chill, followed half a second later by the turn of the brass deadbolt.
+
+Heavy winter boots stepped onto the oak foyer runner—unmistakably his father's stride returning from his errands—accompanied by the soft rustle of coats and a second, lighter step right beside him.
+
+Assuming his dad had bumped into Emily or Uncle Thomas coming across the lawn to carry in the oyster cooler, Alex kept his eyes on Megan's card and poised both hands above his communicator keys to type *1904*.
+
+Then, from the warm archway connecting the front foyer to the living room, a voice spoke softly into the quiet house.
+
+"<lang="fr-CA" trans="Don't give him rail-history questions, Meg—you know he memorized every timetable in Virginia when we were twelve.">Ne lui pose pas de questions sur l'histoire des trains, Meg—tu sais bien qu'il a mémorisé tous les horaires de Virginie quand on avait douze ans.</lang>"
+
+Alex's fingers froze half an inch above his keyboard.
+
+Every breath in his lungs stopped completely. Slowly, almost afraid his ears had conjured a memory out of thin air, he gripped both spoked push-rims and spun his wheelchair ninety degrees toward the foyer archway.
+
+Standing three paces inside his front hallway right beside his beaming, empty-handed father—cheeks flushed rose-pink from the Virginia winter air, coppery-brown curls tumbling over the collar of her dark wool coat, and a crisp white Norfolk International Airport baggage tag still looped around the handle of the rolling carry-on suitcase beside her boots—was eighteen-year-old Chloé Mason.
+
+And right behind James and Chloé, crowding silently onto the front threshold from across the lawn with identical, shameless ear-to-ear grins—because every single member of both families had known all afternoon—stood Emily, Thomas, Sophie, Mémère Madeleine dabbing her eyes with an apron corner, Aunt Geneviève, Uncle David, Mathieu, and Isabelle.
+
+Behind Alex on the sofa, Megan tossed the trivia card clean into the air as she and Sarah burst out cheering. "Surprise, cuz!"
+
+Alex couldn't type. He couldn't even blink before warm tears blurred his glasses.
+
+Chloé let go of her suitcase handle, crossed the living-room carpet in three quick strides, and dropped straight to her knees in front of his chair, throwing both arms around his shoulders as Alex wrapped his arms tightly around her wool coat and held on like the floor itself had just come back underneath him.
+
+"<lang="fr-CA" trans="Merry Christmas, Alex,">Joyeux Noël, Alex,</lang>" Chloé laughed into his shoulder, her own voice trembling thick with happy tears as the entire doorway erupted into applause and bilingual cheers. "<lang="fr-CA" trans="Did you really think your dad spent two and a half hours buying an extension cord?">Tu pensais vraiment que ton père avait passé deux heures et demie à acheter une rallonge électrique?</lang>"
+
+When Alex finally pulled back just far enough to reach his keypad with shaking fingers, he looked wildly from his grinning father—still holding car keys with zero oysters or hardware bags anywhere in sight—to Sarah and Megan high-fiving over the cider tray, and back down to Chloé's shining eyes.
+
+<aac><lang="fr-CA" trans="Chloé?! How are you here?! You told me airfare and the NPU winter linguistics lab kept you in Lynnwood all break!">Chloé?! Comment t'es ici?! Tu m'avais dit que le billet d'avion et le labo de linguistique d'hiver à NPU te gardaient à Lynnwood pendant tout le congé!</lang></aac>
+
+Kneeling right beside his spoked wheel in the glow of the Christmas tree, Chloé reached inside her unbuttoned coat pocket, drew out a crisp white business envelope tied in simple red baker's twine, and rested it gently across his lap tray with a radiant, tear-bright smile.
+
+"<lang="fr-CA" trans="There never was a winter lab shift, Alex,">Il n'y a jamais eu de quart de labo d'hiver, Alex,</lang>" she whispered softly. "<lang="fr-CA" trans="And flying home for Christmas is only half of what everybody in this room has been hiding from you.">Et prendre l'avion pour Noël, c'est juste la moitié de ce que tout le monde dans cette pièce te cachait.</lang>"
+
+### Part 3: The Red-Twine Envelope & Le Réveillon
+
+**Date:** 2003-12-24 at 17:00 America/New_York
 
 ![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg)
 
-#### December 24, 2003 — The Red-Twine Envelope & Le Réveillon
+#### December 24, 2003 — Operation Duplicate Schedule & Le Réveillon
 
-Pine garlands, baking spices, and bilingual laughter spilled across both neighboring yards on Lisa Court by late afternoon on Christmas Eve, December 24, 2003. Next door in the Mason kitchen, Mémère Madeleine stood guard over four golden-crusted *tourtières* cooling beside Aunt Geneviève's sugar pies while Uncle David Leclerc and cousins Mathieu and Isabelle debated tonight's Montréal Voyageurs versus Boston Brawlers broadcast with James and Thomas.
+A hushed, expectant grin settled over all eleven onlookers packed between the Millers' living-room sofa and the front foyer as Alex stared down at the white envelope resting on his lap tray, slipped off the red baker's twine with unsteady fingers, and unfolded three crisp laser-printed sheets.
 
-Inside Alex's quiet bedroom across the lawn, though, Chloé—whose Gateway Airlines flight from Sea-Tac had landed in Norfolk late the night before—sat cross-legged on the edge of his bed holding a crisp white envelope tied in simple red baker's twine.
+Page one was Chloé's official Northwest Pacific University Fall Quarter grade report—four straight A's, 4.00 cumulative GPA, stamped *COMPLETED IN GOOD STANDING*.
 
-"Okay, I know Mémère's rule says nobody opens their one Christmas Eve present until after the *tourtière*," Chloé said, her voice trembling slightly with pure, irrepressible excitement as Alex rolled close beside his desk, "but I've been sitting on this secret since Thanksgiving night and if I wait four more hours I'm actually going to combust."
+Page two was an unconditional Spring 2004 admission letter from the Community College of Hampton Roads addressed to Chloé Angélique Mason here on Lisa Court.
 
-Smiling in curious amusement, Alex took the envelope from her fingers, slipped off the red twine, and unfolded three laser-printed sheets.
+And page three was her paid, finalized fifteen-credit Virginia Beach Campus class schedule—Calculus I, English Composition II, General Biology I with Thursday afternoon lab, and Archival Foundations—matching Alex's own Spring 2004 timetable down to every single five-digit section number, classroom building, and thirty-minute lunch break.
 
-Page one was Chloé's official Northwest Pacific University Fall Quarter grade report—four straight A's, 4.00 cumulative GPA, stamped *COMPLETED IN GOOD STANDING*. Page two was an unconditional Spring 2004 admission letter from the Community College of Hampton Roads addressed to Chloé Angélique Mason. And page three was her paid, finalized fifteen-credit Virginia Beach Campus class schedule—Calculus I, English Composition II, General Biology with Thursday Lab, and Archival Foundations—matching Alex's own spring timetable down to every single five-digit section number, classroom building, and thirty-minute lunch break.
+For five full seconds, Alex couldn't move a muscle. He looked from the five-digit course codes to Sarah Jenkins grinning behind her mug of cider, to Megan beaming beside the fireplace, to his father chuckling warmly by the coat closet, and back to Chloé kneeling beside his wheel.
 
-Alex's breath caught completely in his throat. Looking up from the crisp black ink to Chloé's shining, expectant face, he brought trembling fingers to his Quantum Communicator XT.
+<aac><lang="fr-CA" trans="Chloé... you transferred to CCHR? And how did you get my exact section numbers?!">Chloé... tu as transféré à CCHR? Et comment as-tu eu mes numéros de section exacts?!</lang></aac> his Quantum Communicator XT breathed across the quiet living room.
 
-<aac><lang="fr-CA" trans="Chloé... you left NPU? And how did you get my exact section numbers?">Chloé... tu as quitté NPU? Et comment as-tu eu mes numéros de section exacts?</lang></aac>
+"<lang="fr-CA" trans="Remember Thanksgiving night after we hung up the speakerphone?">Tu te souviens du soir de Thanksgiving après qu'on a raccroché le téléphone?</lang>" Chloé said softly, covering his hands warmly on the armrest so everyone gathered in the room could hear the truth she had carried for four weeks. "<lang="fr-CA" trans="I sat in my apartment looking at that webcam snapshot your mom sent of all of you, and I cried my eyes out, Alex. Knowing you were safe and thriving here with Sarah and Megan didn't make the distance hurt less—it made me realize I didn't want a university three thousand miles away without my best friend. I called my parents ready to drop out the next morning.">Je me suis assise dans mon appartement en regardant cette photo webcam que ta mère avait envoyée de vous tous, et j'ai pleuré toutes les larmes de mon corps, Alex. Savoir que tu étais en sécurité et heureux ici avec Sarah et Megan n'a pas rendu la distance moins douloureuse—ça m'a fait réaliser que je ne voulais pas d'une université à trois mille milles sans mon meilleur ami. J'ai appelé mes parents prête à abandonner le lendemain matin.</lang>"
 
-Chloé slid off the edge of the mattress onto her knees right beside his spoked wheel, resting both warm palms over his hands on the armrest as happy tears brightened her lashes.
+"And six very bossy relatives and friends refused to let her tank a four-point-oh transcript twelve days before Fall Quarter finals," Sophie Mason added fondly from the archway, slipping an arm around Thomas's waist.
 
-"<lang="fr-CA" trans="Remember Thanksgiving afternoon when we hung up the speakerphone and I told you my grocery-store turkey was fine?">Tu te souviens de l'après-midi de Thanksgiving quand on a raccroché le téléphone et que je t'ai dit que ma dinde d'épicerie était correcte?</lang>" she whispered softly. "<lang="fr-CA" trans="I sat at my desk looking at that webcam picture your mom sent of all of you, and I cried my eyes out, Alex. Even knowing you were happy and thriving with Sarah and Megan—especially knowing you were fine—I realized how miserable I was three thousand miles away without you.">Je me suis assise à mon bureau en regardant cette photo webcam que ta mère avait envoyée de vous tous, et j'ai pleuré toutes les larmes de mon corps, Alex. Même en sachant que tu étais heureux avec Sarah et Megan—surtout en sachant que tu allais bien—j'ai réalisé à quel point j'étais malheureuse à trois mille milles sans toi.</lang>"
+"Guilty as charged!" Sarah laughed from the sofa, holding up two fingers in cheerful confession. "Remember December second in the Kempsville café when I asked to peek at your blue advising folder while you checked my standard-deviation table? Copied every single five-digit section code onto an index card in ninety seconds flat."
 
-She let out a watery, joyful laugh, squeezing his fingers tighter as she switched to English. "I called my parents that night ready to pack my bags on Black Friday—and your parents, my parents, Megan, and Sarah all teamed up on me! None of them wanted me to drop out mid-quarter and ruin my grades, so they made me swear to stay at NPU through finals week and lock in that four-point-oh first. Meanwhile, Sarah copied your five-digit CCHR codes out of your blue folder while you were checking her stats homework at the café, Megan verified your corkboard, and your dad emailed the list to Lynnwood so I could register forty minutes after my last exam!"
+"Cross-checked against your bedroom corkboard over soft pretzels the very next afternoon," Megan grinned shamelessly, tapping her temple, "emailed out west by Uncle James and Aunt Em at midnight, shipped four boxes of linguistics textbooks straight to Uncle Thomas's office so nothing landed on the porch, and kept you busy arguing trivia all afternoon while Uncle James drove out to Norfolk International to pick up your early Christmas present!"
 
-Alex stared from the 4.00 transcript to the identical section codes on his lap, his mind reeling as Sarah's casual cafe question and Megan's pretzel visit suddenly clicked into one glorious, loving conspiracy.
+Chloé squeezed Alex's fingers, her eyes shining bright and clear as she switched to English. "I turned in my last phonology blue book on December twelfth, registered in every single class you're taking forty minutes later, and handed back my Lynnwood apartment keys before I boarded the plane this morning, Alex. I'm not flying back in January. I'm home for good."
 
-"Seattle is gorgeous, Alex, and someday when we're both ready, we'll go back out there together with clean transcripts," Chloé smiled, tapping the schedule sheet against his knee. "Right now, my dream school isn't a zip code—it's sitting right beside you in every single class again. Plus, I heard from a very reliable psychology partner that Kempsville has pretty great chocolate milk. Merry Christmas, partner. I'm home for good."
+Pure, weightless joy—untouched by a single shadow of fear or obligation—spilled straight over Alex's lower lashes. Releasing one hand just long enough to tap four words onto his keypad—<aac>You got me good,</aac>—he leaned forward into Chloé's open arms again while Mémère Madeleine clapped both flour-dusted hands together in triumph from the doorway.
 
-Unclouded joy—pure, sunlit, and untouched by a single ounce of fear—rushed through Alex's chest as he typed <aac>Best conspiracy in history,</aac> and pulled Chloé into a tight, fierce embrace right before the two of them rolled next door into the noisy warmth of *Le Réveillon*—where Mémère Madeleine clapped flour-dusted hands over steaming *tourtières* and Megan grinned shamelessly across the Christmas tree lights at their shared triumph.
+"<lang="fr-CA" trans="Good! Sensible girl! And come next door before my tourtières go cold while you conspirators pat yourselves on the back!">Bon! Une fille sensée! Et venez à côté avant que mes tourtières refroidissent pendant que vous autres conspirateurs vous félicitez!</lang>"
 
-### Part 3: A Practical Promise & Courthouse Sunshine
+Twenty minutes later across the lit winter lawn inside the Mason dining room—with Sarah Jenkins pulled happily into a place of honor right beside Megan and Chloé—plates of golden-crusted *tourtière*, green bean casserole, and sugar pie passed hand to hand around one roaring, bilingual *Le Réveillon* table while the Montréal Voyageurs and Boston Brawlers faced off on the living-room television, and Alex Miller sat whole, healthy, and completely home between the people who loved him best.
+
+### Part 4: A Practical Promise & Courthouse Sunshine
 
 **Date:** 2004-01-05 at 09:30 America/New_York
 
@@ -6492,14 +6552,14 @@ By Friday afternoon, that quiet suffocation reached another crossroads. Outside 
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Sarah Texts Megan — Boardwalk Fries & Two Cars on Lisa Court**](#crossroads-path-megan-intercepts-vera) — Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court—exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and preserving Chloé's joyful Christmas surprise.
+1. [**Sarah Texts Megan — Boardwalk Fries & Two Cars on Lisa Court**](#crossroads-path-megan-intercepts-vera) — Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court—exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and reclaiming a peaceful Tidewater autumn alongside Megan and Sarah.
 2. [**Keep Alex's Confidence — Let Friday Night in Portsmouth Unfold**](#crossroads-path-portsmouth-trap-mainline) — Respect Alex's privacy and close the flip phone—leaving Alex to pack his overnight bag for Portsmouth and confront the gathering storm the hard way.
 
 ***
 
 # Story Path: Sarah Texts Megan — Boardwalk Fries & Two Cars on Lisa Court {#crossroads-path-megan-intercepts-vera}
 
-*Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court—exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and preserving Chloé's joyful Christmas surprise.*
+*Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court—exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and reclaiming a peaceful Tidewater autumn alongside Megan and Sarah.*
 
 *[← Return to the Story Crossroads](#crossroads-portsmouth-overnight-2003)*
 
@@ -6605,49 +6665,101 @@ By noon, Dr. Albright had permanently reassigned Vera's seminar seating to oppos
 
 Rolling back into the sunny quiet of the CCHR library beside Sarah and Megan, Alex took a deep, clean breath that reached all the way to the bottom of his lungs. He hadn't lost anything real—and he couldn't wait for tonight's speakerphone call and Omni-Q chat with Lynnwood.
 
-## The True Christmas Surprise
+## Autumn Peace & Holidays on Lisa Court
 
-### Part 1: Chloé's Christmas Eve Secret & Le Réveillon on Lisa Court
+### Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon
 
-**Date:** 2003-12-24 at 17:30 America/New_York
+**Date:** 2003-11-27 at 17:30 America/New_York
+
+![Beneath golden autumn foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg)
+
+#### November 27, 2003 — Autumn Rhythm & Thanksgiving Speakerphone
+
+Ever since Megan Carter's Friday-night fry delivery and Monday morning outside the CCHR library had booted Vera Kowalski cleanly out of eighteen-year-old Alex Miller's life, autumn in Tidewater had settled into a steady, unshadowed rhythm. Weekdays belonged to acing Introductory Psychology alongside Sarah Jenkins and troubleshooting classmates' flash drives in the Kempsville Building computer lab; Saturdays belonged to sunlit campus walks with Megan around Monarch Commons at Virginia Dominion University; and every night at nine o'clock Eastern, the cordless landline speakerphone and Omni-Q instant messenger bridged three thousand miles to Lynnwood with bilingual study banter and 640x480 still photos snapped on their clip-on USB webcams.
+
+Only on Thanksgiving afternoon—Thursday, November 27, 2003—did the distance sting hard enough to show. Because Northwest Pacific University ran on the academic quarter calendar with Fall Quarter final exams landing barely ten days after the holiday, flying cross-country for a four-day weekend had been out of the question for Chloé. When James set the cordless speakerphone in the middle of the Miller dining table at five-thirty Eastern right after Emily emailed over a cheerful USB webcam group snapshot, Chloé teased them brightly about making her grocery-deli turkey jealous, yet Alex heard the quiet, homesick catch underneath her laugh right before she hung up to study.
+
+Three nights later, an even harder calendar blow followed—one Alex accepted with quiet, uncomplaining grace so Chloé wouldn't carry an ounce of guilt into finals week. With peak December cross-country fares out of Sea-Tac soaring past eight hundred dollars and NPU's linguistics department slotting first-year scholarship assistants onto a winter-break audio-archive cataloguing rotation ahead of January fifth classes, Chloé explained regretfully over speakerphone that she wouldn't be able to fly east to Norfolk for Christmas either. Even Thomas and Sophie Mason promised cheerfully over Sunday dinner to ship a priority carton of Mémère Madeleine's spices out west so Chloé could toast *Le Réveillon* over speakerphone and webcam photos when the Leclercs drove down from Stanstead.
+
+Throwing himself into December exams, Alex compared Spring 2004 CCHR schedules with Sarah over chocolate milk in the Kempsville café, cheered proudly from the accessible floor seating of VDU's convocation arena as Megan marched across the stage *Magna Cum Laude* in Corporate Finance, and braced himself quietly for his first Christmas without Chloé next door.
+
+***
+
+#### December 24, 2003 — Pretzels, Trivia & Last-Minute Errands
+
+"Alright, cuz, official holiday ground rules," Megan announced at two-thirty on Christmas Eve afternoon, kicking the Millers' front door shut behind her heel as she and Sarah Jenkins carried in warm cinnamon-sugar pretzels, spiced hot apple cider, and the big blue trivia box. "Zero moping before *tourtière* time, and zero mercy on Sports and Science categories."
+
+Parked cozily beside the glowing living-room Christmas tree with his back turned toward the front curtains, Alex grinned behind his frames and tapped the keys of his Quantum Communicator XT.
+
+<aac>Bring every card in the box, Meg. You and Sarah still need a calculator to catch my score.</aac>
+
+"Listen to the trash talk on this freshman!" Sarah laughed, settling onto the sofa in a cranberry-red cardigan as she poured three steaming mugs of cider.
+
+Next door across the winter lawn, every window of the Mason house glowed golden against the overcast December chill. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had arrived down I-64 from Stanstead the night before, and Emily Miller had been in Sophie's kitchen since noon rolling pastry dough for four spiced pork *tourtières*. Earlier at two-fifteen, James Miller—enjoying a full Christmas Eve holiday off from work—had pulled on his winter parka, jingled his car keys in the foyer, and told Alex he was driving up toward Military Highway to pick up the pre-ordered Chesapeake oysters, bags of ice, and a heavy-duty outdoor extension cord before five o'clock closing traffic backed up every intersection in Virginia Beach.
+
+For the next two hours, Megan and Sarah kept the Millers' living room lively with fierce trivia rounds, terrible *Galaxy Marauders* impressions, and a quick focus check on the desktop USB webcam so they could email Lynnwood a crisp snapshot of the *Réveillon* spread at eight o'clock Eastern. Even with occasional pangs whenever his eyes drifted to the hand-painted wooden snowflake Chloé had hung on the tree in eleventh grade, Alex felt deeply grateful that Megan and Sarah had spent their whole afternoon making sure the house never felt empty.
+
+At quarter to five, blue winter twilight settled outside. Halfway through Megan reading a tiebreaker question about nineteenth-century Virginia lighthouses, the front porch storm door clicked open, followed by the turn of the brass deadbolt.
+
+Familiar heavy winter boots stepped onto the oak foyer rug—his father returning from his errands—alongside a second, lighter step and the soft brush of wool coats.
+
+Assuming Uncle Thomas or his mom had walked over to grab the oyster cooler, Alex kept his fingers poised over his communicator keys to answer *Cape Henry*.
+
+Then a soft, warm voice spoke in Québécois French right from the living-room archway.
+
+"<lang="fr-CA" trans="Cape Henry, sixteen-ninety-two for the stone survey and seventeen-ninety-two for the first tower—don't even try stumping him on coastal Virginia, Meg.">Cap Henry, seize cent quatre-vingt-douze pour l'arpentage et dix-sept cent quatre-vingt-douze pour la première tour—n'essaie même pas de le coller sur la côte de Virginie, Meg.</lang>"
+
+Alex's hands stopped dead in midair.
+
+The living room went pin-drop silent. Heart hammering straight against his ribs, Alex grabbed both spoked push-rims and spun his manual wheelchair around toward the front hallway.
+
+Standing three steps inside the foyer right beside his grinning, empty-handed father—her cheeks rosy from the December air, coppery curls tucked under the collar of her dark wool coat, and a white Norfolk International Airport claim tag still looped around the handle of her rolling carry-on—was eighteen-year-old Chloé Mason.
+
+And clustered right behind James and Chloé in the open front doorway—every single one of them wearing identical, triumphant ear-to-ear grins because the entire family had been in on it from the start—stood Emily, Thomas, Sophie, teary-eyed Mémère Madeleine, Aunt Geneviève, Uncle David, Mathieu, and Isabelle.
+
+On the couch behind him, Megan tossed the lighthouse card into the air as she and Sarah cheered at the top of their lungs. "Merry Christmas, cuz!"
+
+Alex couldn't type a single letter before warm tears blurred his lenses.
+
+Chloé let go of her carry-on handle, crossed the living room in three swift steps, and dropped straight to her knees before his wheelchair, wrapping both arms tightly around his neck as Alex hugged her back with every ounce of strength in his arms while applause and Québécois laughter filled the doorway.
+
+"<lang="fr-CA" trans="Got you,">Je t'ai bien eu,</lang>" Chloé laughed breathlessly against his shoulder, blinking back happy tears of her own as she finally leaned back just far enough for Alex's trembling fingers to find his keypad.
+
+<aac><lang="fr-CA" trans="Chloé?! Dad went to the airport?! You told me airfare and the NPU winter tape lab kept you in Washington all break!">Chloé?! Papa est allé à l'aéroport?! Tu m'avais dit que le billet d'avion et le labo d'hiver à NPU te gardaient dans l'État de Washington tout le congé!</lang></aac>
+
+Still kneeling beside his spoked wheel in the warm light of the tree, Chloé reached inside her coat pocket, pulled out a crisp white envelope tied in red baker's twine, and laid it gently across his lap tray with her heart shining in her eyes.
+
+"<lang="fr-CA" trans="There wasn't any winter lab rotation, Alex,">Il n'y avait aucune rotation de labo d'hiver, Alex,</lang>" she whispered. "<lang="fr-CA" trans="Open it—because coming home for Christmas is only half the surprise.">Ouvre-la—parce que rentrer pour Noël, c'est juste la moitié de la surprise.</lang>"
+
+### Part 2: The Red-Twine Envelope & Le Réveillon
+
+**Date:** 2003-12-24 at 17:00 America/New_York
 
 ![Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière and holiday cookies, eighteen-year-old Chloé Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg)
 
-#### December 24, 2003 — The Christmas Eve Surprise
+#### December 24, 2003 — Home for Good & Le Réveillon
 
-"No peeking until the page finishes opening!" Chloé laughed, holding one palm playfully in front of the glowing display of her MagnaByte laptop on Alex's bedroom desk while raindrops tapped lightly against the December windowpane outside.
+All eleven co-conspirators crowded between the foyer archway and the living-room sofa fell into expectant hush as Alex slipped the red baker's twine off the envelope on his lap tray and unfolded three crisp printed pages.
 
-Across the green winter lawn on Lisa Court, every window of the Mason house blazed golden against the early Christmas Eve dusk. Even from next door, Alex could almost smell Mémère Madeleine's savory spiced pork *tourtières* baking alongside sugar pies while Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle argued cheerfully with Thomas Mason over tonight's Montréal Voyageurs versus Boston Brawlers broadcast.
+On top sat Chloé's official Northwest Pacific University Fall Quarter transcript—four straight A's, 4.00 cumulative GPA, stamped *COMPLETED IN GOOD STANDING*. Beneath it lay an unconditional Spring 2004 admission letter to the Community College of Hampton Roads, Virginia Beach Campus. And on the third page, stamped *CONFIRMED — SPRING 2004*, sat Chloé Angélique Mason's full fifteen-credit spring timetable—English Composition II, Calculus I, General Biology I with Thursday afternoon lab, and Introduction to Archival Science—matching Alex's own spring schedule down to every single five-digit section code, building, and thirty-minute lunch break.
 
-Inside Alex's quiet bedroom, though, it was just the two of them for ten stolen minutes before the holiday feast began—the first afternoon Chloé had been back on Virginia soil since her Gateway Airlines flight touched down at Norfolk International the night before.
+For five full seconds, Alex stared speechlessly from the five-digit section numbers up to Chloé's radiant face, then across to Megan, Sarah, and his parents grinning shamelessly around the tree.
 
-All autumn, after Megan's timely Friday-night fry delivery had booted Vera Kowalski cleanly out of Alex's life, October and November had passed in a warm, steady rhythm: spirited VDU Open House weekends with Megan at Monarch Commons, straight A's alongside Sarah Jenkins in psychology, and long, unhurried late-night Omni-Q instant-messenger sessions and speakerphone laughs across three time zones with Lynnwood, punctuated by still photos snapped on their clip-on USB webcams. Only once—on Thanksgiving afternoon when the whole Lisa Court table had dialed her Lynnwood landline on speakerphone right before NPU Fall Quarter finals—had Alex caught a quiet, homesick catch beneath her brave laugh, followed in early December by an electric, secretive bounce in her messages whenever he asked about her Winter Quarter linguistics list.
+<aac><lang="fr-CA" trans="Chloé... what is this?! Your scholarship at NPU—and how did you get my exact class codes?">Chloé... qu'est-ce que c'est?! Ta bourse à NPU—et comment as-tu eu mes codes de cours exacts?</lang></aac> his Quantum Communicator XT breathed softly.
 
-Now Chloé lowered her hand from the laptop screen and stepped half a pace aside, her heart visibly fluttering in her throat.
+Wrapping both warm palms over his knuckles on the armrest, Chloé told him everything right there in front of the whole smiling room. "<lang="fr-CA" trans="Thanksgiving night in Lynnwood—right after we hung up the speakerphone and I stared at that webcam snapshot your mom emailed out west—I cried for an hour and realized how miserable I was without you,">Le soir de Thanksgiving à Lynnwood—juste après qu'on a raccroché le téléphone et que j'ai fixé cette photo webcam que ta mère avait envoyée—j'ai pleuré pendant une heure et j'ai réalisé à quel point j'étais malheureuse sans toi,</lang>" she said, her voice thick with joyful conviction. "<lang="fr-CA" trans="I called my parents ready to withdraw the next morning, and your parents, my parents, Megan, and Sarah all teamed up on me! None of them wanted me to drop out twelve days before finals and ruin my grades, so they made me promise to finish Fall Quarter with straight A's first—while Sarah and Megan copied your Spring 2004 CCHR codes behind your back and your parents emailed them out west so I could register in every single class you're in!">J'ai appelé mes parents prête à abandonner le lendemain matin, et tes parents, mes parents, Megan et Sarah se sont tous ligués contre moi! Aucun d'eux ne voulait que j'abandonne douze jours avant les examens et que je ruine mes notes, alors ils m'ont fait promettre de finir le trimestre d'automne avec des A d'abord—pendant que Sarah et Megan copiaient tes codes CCHR du printemps 2004 dans ton dos et que tes parents les envoyaient par courriel pour que je m'inscrive dans chacun de tes cours!</lang>"
 
-"Merry Christmas, Alex," she whispered.
+"Shipped all four boxes of her linguistics books straight to Thomas's office by ground courier so you wouldn't spot a single package on the porch," James chuckled from the foyer, patting his empty coat pockets, "and picked her straight up at Norfolk International while Megan and Sarah ran interference with trivia."
 
-Alex leaned forward in his spoked manual wheelchair, expecting an airline voucher for Spring Break or maybe tickets to a summer concert. Instead, his eyes registered two open windows side by side: on the left, Chloé's official NPU Fall Quarter transcript showing four straight A's and *COMPLETED IN GOOD STANDING*; on the right, the maroon-and-navy banner of the Community College of Hampton Roads, Virginia Beach Campus.
+Chloé squeezed Alex's fingers, a bright, tearful smile breaking across her face as she switched to English. "My dream school isn't a place, Alex. It's you. I turned in my Lynnwood apartment keys before I boarded the plane this morning. I'm not flying back in January. I'm already home."
 
-Beneath the header, stamped *CONFIRMED — SPRING 2004*, sat Chloé Angélique Mason's full fifteen-credit course schedule—English Composition II, Calculus I, General Biology I with Thursday afternoon lab, and Introduction to Archival Science—every single five-digit section code and classroom building an exact, deliberate mirror of Alex's own spring schedule.
+Overwhelmed, unshadowed tears spilled past Alex's lower lashes—tears with zero fear or grief behind them, only the sheer wonder of being chosen completely and freely in the light. Tapping three words onto his keypad—<aac>Best Christmas ever,</aac>—he leaned forward and hugged Chloé tightly while Mémère Madeleine clapped both flour-dusted hands together in delight.
 
-For five full seconds, Alex couldn't even move his fingers to his keypad. He stared at the section numbers, then up at Chloé's flushed, radiant, slightly nervous face.
+"<lang="fr-CA" trans="Good! Sensible girl! Nobody studies properly with half their heart in another time zone—now march next door before the crust gets cold!">Bon! Une fille sensée! Personne n'étudie comme du monde avec la moitié de son cœur dans un autre fuseau horaire—maintenant marchez à côté avant que la croûte refroidisse!</lang>"
 
-<aac><lang="fr-CA" trans="Chloé... what is this? Your scholarship at NPU—and how did you get my exact class codes?">Chloé... qu'est-ce que c'est? Ta bourse à NPU—et comment as-tu eu mes codes de cours exacts?</lang></aac> his Quantum Communicator XT breathed softly in their shared safe language.
+Around the crowded *Le Réveillon* dining table next door—with Sarah Jenkins welcomed happily beside Megan and Chloé as healthy, glowing Alex polished off a generous wedge of steaming *tourtière*, Emily's green bean casserole, and a tall, frosty glass of milk—the Montréal Voyageurs and Boston Brawlers traded goals on the living-room television while Alex and Megan in their black-and-gold Brawlers caps traded merciless, laughing banter with Chloé and Uncle David all the way to midnight gift-opening.
 
-Chloé dropped smoothly to her knees beside his left wheel so their eyes were level, wrapping both warm hands over his knuckles on the armrest. "<lang="fr-CA" trans="Thanksgiving night in Lynnwood—right after we hung up the speakerphone and I stared at that webcam snapshot your mom sent of all of you—I cried for an hour and realized how miserable I was without you,">Le soir de Thanksgiving à Lynnwood—juste après qu'on a raccroché le téléphone et que j'ai fixé cette photo webcam que ta mère avait envoyée de vous tous—j'ai pleuré pendant une heure et j'ai réalisé à quel point j'étais malheureuse sans toi,</lang>" she said, her voice thick with joyful conviction. "<lang="fr-CA" trans="I called my parents ready to fly home the next morning, and your parents, my parents, Megan, and Sarah all teamed up on me! None of them wanted me to drop out mid-quarter and ruin my grades, so they made me promise to finish my NPU finals with straight A's first—while Sarah and Megan copied your Spring 2004 CCHR codes behind your back and your parents emailed them out west so I could register in every single class you're in!">J'ai appelé mes parents prête à rentrer le lendemain matin, et tes parents, mes parents, Megan et Sarah se sont tous ligués contre moi! Aucun d'eux ne voulait que j'abandonne en plein trimestre et que je ruine mes notes, alors ils m'ont fait promettre de finir mes examens finaux à NPU avec des A d'abord—pendant que Sarah et Megan copiaient tes codes CCHR du printemps 2004 dans ton dos et que tes parents les envoyaient par courriel pour que je m'inscrive dans chacun de tes cours!</lang>"
-
-She squeezed his fingers, a bright, tearful smile breaking across her face as she switched to English. "My dream school isn't a place, Alex. It's you. I aced my last phonology blue book on December twelfth, registered at CCHR forty minutes later, shipped my four boxes of books home by ground courier, and turned in my Lynnwood keys before I got on the plane. I'm not flying back in January. I'm already home."
-
-Overwhelmed, unshadowed tears spilled past Alex's lower lashes—tears with zero terror or grief behind them, only the sheer, dizzying wonder of being chosen completely and freely in the light. Releasing one hand only long enough to tap three words—<aac>Best Christmas ever,</aac>—he leaned forward and wrapped both arms tightly around Chloé's shoulders, burying his face against the soft wool of her sweater while she laughed and hugged him back with all her strength.
-
-Twenty minutes later, when the two of them burst through the front door of the Mason house with co-conspirator Megan grinning shamelessly right behind them, the announcement set off a second celebration louder than New Year's Eve.
-
-Mémère Madeleine clapped both flour-dusted hands together in delight. "<lang="fr-CA" trans="Good! Sensible girl! Nobody studies properly with half their heart in another time zone!">Bon! Une fille sensée! Personne n'étudie comme du monde avec la moitié de son cœur dans un autre fuseau horaire!</lang>"
-
-Around the crowded *Le Réveillon* dining table—where healthy, glowing Alex happily polished off a generous wedge of steaming *tourtière*, a scoop of Emily's green bean casserole, and a tall, frosty glass of milk—the Montréal Voyageurs and Boston Brawlers traded goals on the living room television while Alex and Megan sporting their black-and-gold Brawlers caps traded merciless, laughing banter with Chloé and Uncle David all the way to midnight gift-opening.
-
-### Part 2: A Practical Promise & Courthouse Sunshine
+### Part 3: A Practical Promise & Courthouse Sunshine
 
 **Date:** 2004-01-05 at 09:30 America/New_York
 
