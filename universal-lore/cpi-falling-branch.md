@@ -1,19 +1,26 @@
 # RaggieSoft Universe Canon Specification: Christiansburg Transit Center at Falling Branch
 
-## Critical Continuity Rule & Chronological Evolution (`2003–2010 Surface Lot` → `2010–2012 Closure & Temporary Law School P&R` → `August 2012 Redevelopment`)
+## Critical Continuity Rule & Chronological Evolution (`1981 School-Side Lot` → `Early 1980s–2010 Across-the-Street 460 Staging Surface Lot` → `2010–2012 Closure & Temporary Law School P&R` → `August 2012 Redevelopment`)
 
-The **Christiansburg Transit Center** is **not** a different location from the existing **Falling Branch Park & Ride**. It is the redeveloped and greatly expanded version of the same VDOT facility at Falling Branch, located at the **Interstate 81 / US-460 interchange (`Exit 118`)** in Christiansburg, Virginia.
+The **Christiansburg Transit Center** is **not** a different location from the **Falling Branch Park & Ride**. It is the redeveloped and greatly expanded version of the VDOT facility at Falling Branch, located at the **Interstate 81 / US-460 interchange (`Exit 118`)** in Christiansburg, Virginia.
 
-* **Era A — The Original VDOT Surface-Lot Era (`2003–2010`):**
-  * Seen in earlier chronological narratives such as *Paige* (`2003–2005`) and *Before the Distance: The Story of John & Erin* (`November 2004`).
+* **Origin (`1981` School-Side 65-Space Lot → `Early 1980s` Relocation Across the Street onto VDOT's `US-460 Bypass` Staging Land):**
+  * **1981 Opening:** **Falling Branch Elementary School** and VDOT's original **65-space, ~1-acre commuter lot** directly beside the school opened together in **1981**.
+  * **Early-1980s Relocation Across the Street:** The school and VDOT quickly realized a 65-space commuter lot right next to an elementary school would never work—morning commuters were trying to enter the lot at the exact same time teachers and staff were arriving, parents were dropping off their children, and school buses were pulling in. As part of opening what became the **`US-460 Bypass`** in the **early 1980s**, VDOT relocated **`Falling Branch Park & Ride`** across the street onto the ~5.2-acre parcel (its present-day geographic site), repurposing **land VDOT had originally purchased to stage construction materials for the 460 Bypass**. Because VDOT already owned that entire staging tract outright, it later had the footprint needed for the 2010–2012 garage redevelopment.
+* **Era A — The Relocated VDOT Surface-Lot Era (`Early 1980s–2010`, Regional Expansion `2003–2010`):**
+  * Served by local **Blue Ridge Transit** (`Route 1` & `Route 4`, including Holly O'Connell's early-1990s `J.D.` era at `CPI School of Law`) and expanded in **`2003–2010`** with full multi-agency regional coach and stadium shuttle service—seen in *Paige* (`2003–2005`) and *Before the Distance: The Story of John & Erin* (`November 2004`).
   * In this era, the facility is known as **`Falling Branch Park & Ride`** / **`Falling Branch P&R`** / **`Falling Branch`**, outbound **Blue Ridge Transit Route 1** buses display **`1 FALLING BRANCH`**, and westbound **Route 4** buses (traveling from `Woodland Drive` via `Roanoke Street` and `Simmons Road NE` / **`CPI Christiansburg Campus` ["the Law School"]**) display **`4 FALLING BRANCH`**.
   * **Event Shuttle Destination Signs (`2003–2010`):** Inbound event shuttles (`Route 1X`) alternate between **`1X THE CRUCIBLE`** / **`CRUCIBLE SHUTTLE`** (or **`1X THE FURNACE`** / **`FURNACE SHUTTLE`**) ↕ **`GO FORGERS!`**, while post-event return trips to the park-and-ride alternate between **`FALLING BRANCH SHUTTLE`** ↕ **`GO FORGERS!`**.
   * **Physical Layout & Traffic Bottleneck:** It is a simple, single-level VDOT surface lot where **all traffic—private automobiles, Blue Ridge Transit buses, CPI Fleet Services shuttles, Roanoke Valley Transit (*Roanoke Express*) coaches, and Bluewater Transit (*The Maroon Express*) coaches—intermingles** in the same paved lot and must exit via **US-11 (Roanoke Street) / Falling Branch Road** through local surface-street traffic signals to get onto either **Interstate 81** or the **US-460 Bypass**. Its immediate popularity after opening in 2003 creates severe capacity pressure that prompts VDOT to plan a complete multimodal redevelopment.
   * *(Do **not** blindly rename historical 2003–2010 references where the older name and surface-lot layout are chronologically appropriate).*
-* **Construction Interim — Falling Branch Closed; Temporary VDOT Park & Ride at `CPI Christiansburg Campus` ("The Law School", `2010–August 2012`):**
+* **Construction Interim — Falling Branch Closed; Temporary VDOT Park & Ride & Unified All-Bus Transfer Point at `CPI Christiansburg Campus` ("The Law School", `2010–Summer 2012`):**
   * From **2010 through Summer 2012**, VDOT completely closes the Falling Branch site for demolition and construction of the 8-level garage, 8-bay bus terminal, and direct highway flyover ramps.
-  * Because the Park & Ride is too vital to vanish for two academic years, **CPI and VDOT** enter into a temporary agreement dedicating a portion of the large parking area at the **`Commonwealth Polytechnic Institute, Christiansburg Campus`** (**`CPI Christiansburg Campus`**, colloquially known across Christiansburg as **`"the Law School"`**, off **Simmons Road NE**) as a **Temporary VDOT Park & Ride** (while the School of Law, School of Nursing, daytime undergraduate overflow classes, and evening/working-adult classes continue operating normally).
-  * **Temporary `Route 4` Truncation & Signage (`2010–August 2012`):** With Falling Branch closed, **Blue Ridge Transit Route 4** (which normally serves the Christiansburg Campus on `Simmons Road NE` as an intermediate stop) is truncated at the Christiansburg Campus as its temporary western terminus. During this `2010–2012` closure, westbound Route 4 buses **MUST** be signed **`4 CPI CBURG`** (**never** `CPI LAW SCHOOL`, even though riders and locals conversationally say *"When Falling Branch was closed, they terminated the 4 at the Law School"*).
+  * Because the Park & Ride and regional bus interchange are too vital to vanish for two academic years, **CPI and VDOT** enter into a temporary agreement dedicating a portion of the large parking area at the **`Commonwealth Polytechnic Institute, Christiansburg Campus`** (**`CPI Christiansburg Campus`**, colloquially known across Christiansburg as **`"the Law School"`**, off **Simmons Road NE at Electric Way NE**) as **both the Temporary VDOT Park & Ride and the Temporary Multi-Agency Bus Transfer Point** where **all Falling Branch bus routes meet each other** (while the School of Law, School of Nursing, daytime undergraduate overflow classes, and evening/working-adult classes continue operating normally).
+  * **All-Bus Detour, `Route 1` Extension, `Route 4` Truncation, & Signage (`2010–Summer 2012`):**
+    * **`BRT Route 1` ("The Spine" — Extended East to `CPI Christiansburg Campus`):** Instead of ending at Falling Branch, outbound **Route 1** continues east along **US-11 / Roanoke Street** past the closed Falling Branch construction zone, crosses the **I-81 Exit 118** overpass (past the Exit 118C hotels), and turns onto **Simmons Road NE** to terminate at the **CPI Christiansburg Campus temporary transfer point** (displaying **`1 CPI CBURG`** / `via S MAIN ST`), where it directly meets and interlines with **Route 4**.
+    * **`BRT Route 4` (`Woodland Dr` — Truncated West at `CPI Christiansburg Campus`):** Truncated at the **CPI Christiansburg Campus temporary transfer point** as its temporary western terminus. During this `2010–2012` closure, westbound Route 4 buses **MUST** be signed **`4 CPI CBURG`** (**never** `CPI LAW SCHOOL` or `CPI NURSING SCHOOL`, even though riders and locals conversationally say *"When Falling Branch was closed, they extended the 1 and terminated the 4 at the Law School"*).
+    * **`Bluewater Transit` (*The Maroon Express*) & `Roanoke Valley Transit` (*The Roanoke Express*):** Both regional coach lines detour off **I-81 Exit 118B/118C** via **US-11 / Roanoke Street** onto **Simmons Road NE** to meet `BRT Route 1` and `Route 4` at the **CPI Christiansburg Campus temporary transfer point & VDOT Park & Ride**, then return via **Roanoke Street** onto the **US-460 Bypass** toward **New River Valley Mall** and **CPI**.
+    * **`BRT Route 1X` (+ `CPI Fleet Services` *Crucible / Furnace Event Shuttles*):** Stage and load at the **CPI Christiansburg Campus Temporary VDOT Park & Ride / Transfer Point** (`Simmons Rd NE ↔ Roanoke St ↔ US-460 Bypass ↔ Southgate Dr`), with post-event return shuttles alternating **`CPI CBURG SHUTTLE`** ↕ **`GO FORGERS!`** during the `2010` and `2011` seasons.
 * **Era B — The Redeveloped Multimodal Complex Era (`Opened August 2012 / Fall 2012 Semester Onward`):**
   * Following two years of heavy VDOT construction (`2010–2012`), the redeveloped **`Christiansburg Transit Center`** *(formally the **Christiansburg Transit Center at Falling Branch**)* opens in **August 2012** for CPI's Fall 2012 semester—two years before Jordan arrives at CPI in *Aubrie* (`August 2014`), and four years before the on-campus **CPI Transit Center** replaces the **Commonwealth Mall** curbside lineup in **2016**.
   * The temporary VDOT Park & Ride at the **CPI Christiansburg Campus** closes, and **Route 4** resumes running past the Christiansburg Campus (`Simmons Road NE`) back to **Roanoke Street** to terminate at **Christiansburg Transit Center**, displaying **`4 CBURG TRANS CTR`** / **`via ROANOKE ST`**.
@@ -22,16 +29,22 @@ The **Christiansburg Transit Center** is **not** a different location from the e
   * The historic/geographic name **`Falling Branch`** remains commonly understood and continues to appear informally in everyday conversation (*"Where'd you park?" "Falling Branch."*), paired with **`the Law School`** for the **CPI Christiansburg Campus** (*"I'm taking the 4 from Falling Branch to the Law School."*).
 
 ```text
-Falling Branch Park & Ride (2003–2010 Simple VDOT Surface Lot)
+1981: Falling Branch Elementary School & adjacent 65-space VDOT commuter lot open together
+  • Morning conflict between commuters, teachers/staff, parent drop-offs & school buses
+            ↓
+Early 1980s–2010: Falling Branch Park & Ride (Relocated Across the Street onto VDOT's 460 Bypass Staging Land)
+  • Moved across the street during early-1980s US-460 Bypass opening onto VDOT material-staging parcel
   • Cars & buses intermingle; all traffic exits via US-11 to reach I-81 or US-460 Bypass
   • Outbound Route 1 headsign: "1 FALLING BRANCH"
   • Westbound Route 4 headsign (via Simmons Rd / CPI Cburg): "4 FALLING BRANCH"
   • Event Return headsign (1X): "FALLING BRANCH SHUTTLE" ↕ "GO FORGERS!"
             ↓
 Falling Branch Closed for VDOT Redevelopment (2010–Summer 2012)
-  • Temporary VDOT Park & Ride operates on part of CPI Christiansburg Campus ("the Law School") lot on Simmons Rd NE
-  • Route 4 truncated at CPI Christiansburg Campus as temporary western terminus
-  • Westbound Route 4 headsign: "4 CPI CBURG" (NEVER "CPI LAW SCHOOL")
+  • Temporary VDOT Park & Ride + Temporary Multi-Agency Transfer Point operate at CPI Christiansburg Campus ("the Law School") on Simmons Rd NE at Electric Way NE
+  • All Falling Branch services (BRT 1, BRT 4, BRT 1X, RVT Roanoke Express, Bluewater Maroon Express) meet at CPI Christiansburg Campus
+  • Route 1 extended east via Roanoke St & Simmons Rd NE (outbound headsign: "1 CPI CBURG" / "via S MAIN ST")
+  • Route 4 truncated at CPI Christiansburg Campus as temporary western terminus (westbound headsign: "4 CPI CBURG" — NEVER "CPI LAW SCHOOL")
+  • Event Return headsign (1X): "CPI CBURG SHUTTLE" ↕ "GO FORGERS!"
             ↓
 Christiansburg Transit Center at Falling Branch (Opened August / Fall 2012+)
   • 8-Level, ~6,000-Space Garage (Direct I-81 Ramps = ALL VEHICLES)
@@ -314,6 +327,12 @@ Both **Blue Ridge Transit (`1X`)** and **CPI Fleet Services** event buses progra
               ↕
          GO FORGERS!
     ```
+  * **Construction Interim (`2010–Summer 2012` — *Temporary VDOT Park & Ride / Transfer Point at CPI Christiansburg Campus*):**
+    ```text
+    CPI CBURG SHUTTLE
+            ↕
+       GO FORGERS!
+    ```
   * **Era B (`August 2012+` — *Christiansburg Transit Center at Falling Branch* Era):**
     ```text
     CBURG TC SHUTTLE
@@ -441,12 +460,15 @@ Immediately after a sold-out game or arena event, thousands of fans queue at **T
 ### 15.3 Canonical `Route 4` Service History Diagram (`2003–2010` → `2010–2012` → `Fall 2012+`)
 
 ```text
-2003
-Original Falling Branch Park & Ride opens
-BRT begins serving Falling Branch
+1981
+Falling Branch Elementary School & original 65-space school-side VDOT lot open together
+  │ (Gridlock between commuters, teachers/staff, parent drop-offs & school buses)
+  ▼
+EARLY 1980s
+Relocated across the street onto VDOT's US-460 Bypass material-staging parcel
   │
   ▼
-2003–2010 (Original Surface-Lot Era)
+EARLY 1980s–2010 (Relocated VDOT Surface-Lot Era; Regional Multi-Agency Expansion 2003–2010)
 Headsign: 4 FALLING BRANCH
   WOODLAND DRIVE (VDOT 60-Ft Loop)
     │

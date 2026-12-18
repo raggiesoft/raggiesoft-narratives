@@ -5,7 +5,7 @@ category: "The Rachel Narrative — Visual Art & Behind the Scenes"
 property: "books"
 date: "2006-11-17"
 location: "University Place (Early Concept) -> Brighton Ridge Apartments, Renton, Washington"
-relatedBookUrl: "https://books.raggiesoft.com/rachel/the-end-of-hell/building-the-fortress/part-3-the-lost-sentinel-the-perimeter-holds"
+relatedBookUrl: "https://books.raggiesoft.com/rachel/the-end-of-hell/decompression-day/part-3-the-lost-sentinel-the-perimeter-holds"
 relatedBookLabel: "Episode 15, Chapter 8, Part 3: The Lost Sentinel & The Perimeter Holds"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b015/renton_kristin_first_safe_embrace_2006.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b015/renton_kristin_first_safe_embrace_2006.jpg"
@@ -13,7 +13,7 @@ imageAlt: "Inside Jessica's warm Renton living room on a snowy November 2006 eve
 summary: "Side-by-side visual evolution of one of the most important trauma-recovery milestones in The Rachel Narrative—tracing how the original Gemini-on-the-Web summer concept set alone in University Place evolved into the canonical November 17, 2006 Renton living-room embrace witnessed by both Rachel and Jessica."
 ---
 
-In [***Episode 15, Chapter 8, Part 3: "The Lost Sentinel & The Perimeter Holds"***](https://books.raggiesoft.com/rachel/the-end-of-hell/building-the-fortress/part-3-the-lost-sentinel-the-perimeter-holds), twenty-two-year-old **Michael** crosses a quiet, irreversible threshold in his recovery: for the **very first time since breaking away from Delores**, he allows someone outside his sisters **Jessica** and **Rachel** to touch and hold him—surrendering completely into the protective embrace of Rachel's roommate and best friend, **Kristin**.
+In [***Episode 15, Chapter 8, Part 3: "The Lost Sentinel & The Perimeter Holds"***](https://books.raggiesoft.com/rachel/the-end-of-hell/decompression-day/part-3-the-lost-sentinel-the-perimeter-holds), twenty-two-year-old **Michael** crosses a quiet, irreversible threshold in his recovery: for the **very first time since breaking away from Delores**, he allows someone outside his sisters **Jessica** and **Rachel** to touch and hold him—surrendering completely into the protective embrace of Rachel's roommate and best friend, **Kristin**.
 
 This **RaggieSoft Backstage** visual archive preserves the **original early concept artwork** alongside the **final November 2006 scene illustrations**, documenting how the setting, wardrobe, character ages, and emotional geometry evolved as the Pacific Northwest timeline locked into place.
 
@@ -51,7 +51,7 @@ Revisiting the timeline revealed four interlocking character truths that anchore
 
 In the finished Renton frame, every detail from the early draft finds its permanent home inside the novel's continuity:
 
-* **Two Full Days of Hands-Off Respect First:** Across Thursday and Friday—whether Michael rode north with Jessica on the early commuter rail route (`board-train-with-jessica-2006`) or escaped at `4:00 AM` Thursday morning—Kristin never once crowds his personal space, grabs his arm, or forces a greeting hug. That patience is what earns his trust.
+* **Two Full Days of Hands-Off Respect First:** Across Thursday and Friday after Michael's `4:00 AM` Thursday morning escape to Renton, Kristin never once crowds his personal space, grabs his arm, or forces a greeting hug. That patience is what earns his trust.
 * **Natural `5'9"` vs. `5'7"` Height Geometry:** Because Kristin stands a sturdy **five-foot-nine**—two full inches taller than **five-foot-seven** Michael—her seated frame sits naturally higher than his on the sofa cushions. When Michael leans sideways into her open arms, his cheek lands naturally against her upper chest, right over her thin cotton undershirt. Nothing about the contact is staged, awkward, or inappropriate; it is simply where his head lands because she is taller, and Kristin holds him without a trace of hesitation.
 * **Eyes Closed Under Dual-Sister Watch:** Just as in the original University Place sketch, Michael's **eyes are completely closed**—watched over simultaneously by **Rachel** at his elbow and **Jessica** in her manual wheelchair—marking the exact night two years of isolation walls begin to come down for good.
 
