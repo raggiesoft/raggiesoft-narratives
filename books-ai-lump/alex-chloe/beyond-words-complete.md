@@ -292,7 +292,7 @@ Alex didn't need words to answer. He just smiled—a wide, unguarded, wholly res
 
 In the spring of 1996, the annual Community Grand Prix was the biggest event of the season for the kids in Virginia Beach. It was a classic soap box derby-style race down the steep, grassy slope of the city's most famous landmark: The Twin Barrows. For eleven-year-old Alex Miller, it was the ultimate design challenge.
 
-The project began not in the garage, but in the quiet, focused sanctuary of Alex's bedroom. He spent weeks on his Quantum OS computer, working in a simple 2D CAD program called "Quantum Draft." He wasn't designing a small, pine-wood block. He was engineering a full-sized, two-seater gravity racer, complete with a unique, hand-operated steering and braking system he could control from the passenger seat.
+The project began not in the garage, but in the quiet, focused sanctuary of Alex's bedroom. He spent weeks on his Quantum OS computer, working in a simple 2D CAD program called "Quantum Draft." He wasn't designing a small, pine-wood block. He was engineering a full-sized, tandem two-seater gravity racer, complete with a unique, hand-operated steering and braking system he could control from the front pilot cockpit while Megan rode crouched right behind him.
 
 When he was finally satisfied, he printed out a detailed, multi-page blueprint and called his team to the garage.
 
@@ -310,23 +310,51 @@ By the end of the weekend, it was complete. The two-seater car sat on the garage
 
 ***
 
-#### Race Day at The Twin Barrows
+#### Morning Time Trials on the Practice Slope
 
-Bright May sunshine warmed the steep emerald slope of The Twin Barrows the following Saturday morning as banners snapped in the coastal breeze and three dozen homemade soap-box racers lined the chalked staging lanes at the crest of the hill.
+Bright May sunshine warmed the sweeping emerald mound of The Twin Barrows the following Saturday morning as festival banners snapped in the coastal breeze, colorful kites bobbed against the high blue sky, and three dozen homemade soap-box racers lined the shaded tech-inspection path for single-car qualifying runs.
 
-Right beside James's pickup tailgate stood the third indispensable member of Team Miller-Carter: fourteen-year-old Sarah Jenkins, wearing a matching royal-blue pit-crew t-shirt she and Megan had stenciled with fabric paint on Friday night, a wooden clipboard tucked under one arm, a silver sports stopwatch looped around her neck, and a small red cooler packed with ice and half-pint cartons of cold chocolate milk waiting at the bottom tent.
+Right beside James's pickup tailgate stood the third indispensable member of Team Miller-Carter: fourteen-year-old Sarah Jenkins, wearing a matching royal-blue pit-crew t-shirt she and Megan had stenciled with white fabric paint on Friday night, a wooden clipboard tucked under one arm, a silver sports stopwatch looped around her neck, and a small red cooler packed with crushed ice and half-pint cartons of cold chocolate milk resting by the timing chalk.
 
-While James and Emily checked tire pressures, a loud eighth-grade boy from the neighboring lane wandered over to eye the gleaming aluminum hand-lever linkage inside Alex's cockpit. Glancing from eleven-year-old Alex in his spoked manual wheelchair to fourteen-year-old Megan strapping on her helmet, the boy smirked. "Pretty slick hand-brakes. Your dad build those levers so your little cousin could ride along as ballast?"
+While James and Emily checked axle cotter pins for the morning time trial, a tall eighth-grade boy in a red racing jacket wandered over from a sleek, store-kit crimson wedge car painted with a yellow fourteen on its cowl to eye the gleaming aluminum hand-lever linkage inside Alex's front cockpit. Glancing from eleven-year-old Alex in his spoked manual wheelchair to fourteen-year-old Megan strapping on her bike helmet, the boy smirked. "Pretty slick hand-brakes. Your dad build those levers so your little cousin could ride up front as hood ornament ballast?"
 
 Alex's fingers tightened reflexively on his armrest—the familiar sting of being underestimated because he couldn't snap back out loud—while Megan's jaw squared to deliver an earful.
 
-Before Megan even had to raise her voice, Sarah stepped smoothly up to the staging rope with her clipboard, her calm hazel eyes locking the older boy in place without a trace of theatrics. "Actually, Alex drafted every millimeter of the chassis in CAD and engineered the dual-lever steering and braking linkage himself," Sarah stated evenly, loud enough for both neighboring pit crews and the race marshal to hear. "Mr. Miller just ran the band saw to Alex's tolerances, and Megan's lucky the chief engineer hired her as co-pilot. Enjoy watching our tailfin."
+Before Megan even had to raise her voice, Sarah stepped smoothly up to the staging rope with her clipboard, her calm hazel eyes locking the older boy in place without a trace of theatrics. "Actually, Alex drafted every millimeter of the chassis in CAD and engineered the dual-lever steering and braking linkage himself," Sarah stated evenly, loud enough for both neighboring pit crews and the qualifying marshal to hear. "Mr. Miller just ran the band saw to Alex's tolerances, and Megan's lucky the chief engineer hired her for the rear co-pilot seat. Let's see what your stopwatch says at the bottom of the hill."
 
-The boy flushed crimson and retreated to his lane while the race marshal grinned down at Alex's laminated blueprint sheet in open admiration. Looking down at his lap tray to hide the huge, relieved smile tugging at the corners of his mouth, eleven-year-old Alex held up his right fist toward Sarah's hip, and Sarah tapped her knuckles lightly, warmly against his without demanding a word or a glance up.
+The boy flushed crimson and stalked back to his red wedge car while the race marshal grinned down at Alex's laminated blueprint sheet in open admiration. Looking down at his lap tray to hide the huge, relieved smile tugging at the corners of his mouth, eleven-year-old Alex held up his right fist toward Sarah's hip, and Sarah tapped her knuckles lightly, warmly against his without demanding a word or a glance up.
 
-Five minutes later, transferred securely into the right-hand cockpit beside Megan with both palms wrapped confidently around his custom aluminum control levers, Alex waited for the starter's green flag—and launched their blue two-seater down the grassy face of The Twin Barrows. Wind roared past his helmet visor, vibrations hummed cleanly through the linkage he had calculated on his bedroom screen, and every gentle feather of his right-hand brake lever carved the sweeping S-curve true to the inch.
+Five minutes later, transferred securely into the front pilot cockpit with Megan tucked right behind his shoulders in her denim overalls and both of Alex's palms wrapped around his custom aluminum control levers, they launched down the tree-lined qualifying run for their solo time trial. Wind whistled past his helmet visor, vibrations hummed cleanly through the linkage he had calculated on his bedroom screen, and every gentle feather of his levers kept the tires tracking arrow-straight toward the bottom chalk line.
 
-When their nose cone flashed across the white chalk finish line at the bottom of the hill, Sarah was already jumping two feet off the grass clicking her silver stopwatch—clocking the second-fastest elapsed run in the entire Virginia Beach youth division and clinching the blue-ribbon trophy for Original Mechanical Engineering. Sitting in the shade of the tailgate ten minutes later as Sarah popped open three icy cartons of chocolate milk and toasted the chief engineer first, eleven-year-old Alex knew for certain that Megan's best friend wasn't merely nice to him; she believed in his mind and had his back just like family.
+![At the sunlit chalk time-trial line on the tree-lined practice path at The Twin Barrows in May 1996, eleven-year-old chief engineer Alex Miller in a blue bike helmet and wire-rimmed glasses steers the front cockpit of his custom royal-blue tandem wooden-and-aluminum gravity racer with twin hand-operated control levers while fourteen-year-old co-pilot Megan Carter cheers with both arms raised in the rear seat behind him and fourteen-year-old Sarah Jenkins in a homemade royal-blue PIT CREW t-shirt leaps off the grass clicking a silver stopwatch beside an open red cooler of half-pint chocolate milk cartons.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1996_twin_barrows_race_day_sarah_stopwatch_finish.jpg#fullwidth)
+
+When their brushed-aluminum nose cone flashed across the white qualifying chalk, Sarah was already leaping off the grass clicking her silver stopwatch—clocking the third-fastest qualifying split of the morning and punching their ticket straight into the four-car Championship Final Heat on the main derby slope.
+
+***
+
+#### Four Lanes Down The Twin Barrows
+
+By eleven-thirty, it felt like half of Virginia Beach had packed along the wooden snow-fence barriers flanking the wide, four-lane asphalt derby slope carved straight down the main green face of The Twin Barrows. Straw hay bales and bright orange cones divided the four chalked lanes all the way down to a black-and-white checkered Community Grand Prix banner stretched high over the finish tape.
+
+Up on the elevated starting ramp, four nose cones rested dead even against the steel drop-paddles. Over in Lane One sat a low, forest-green aerodynamic dart driven by last year's eighth-grade runner-up. Right beside Alex in Lane Two idled the crimson Number Fourteen wedge car, its driver gripping his rope steering wheel without a single smirk left on his face. In Lane Three sat Alex at the twin aluminum levers of their royal-blue tandem two-seater, with Megan crouched low behind his backplate whispering steady encouragement. Out in Lane Four waited a bright orange-and-white plywood flyer decorated with hand-painted lightning bolts.
+
+"Hands steady, chief—you built the fastest rolling mass on this hill," Megan murmured behind his helmet right as the starter raised the green flag. "Just hold your line."
+
+The horn blared, the steel paddles dropped flat, and all four gravity racers surged over the crest into a wall of roaring crowd noise.
+
+For the first hundred feet, sheer curb weight gave the lighter single-seaters the jump. Lane One's green dart and Lane Two's crimson Number Fourteen both pulled half a car length clear while the orange flyer in Lane Four rattled wheel-to-wheel beside Megan's rear axle. Alex didn't yank his levers or panic. Feeling the exact steepening grade he had modeled on his computer screen, he kept both steering arms dead-center inside a two-millimeter deadband so zero kinetic energy bled off into tire scrub.
+
+Halfway down the steep emerald face of The Twin Barrows, physics cashed every promise Alex's blueprint had written.
+
+With two riders tucked clean behind his rounded aluminum nose cone, gravitational momentum poured through their precision-sanded axles like an express train. Yard by yard, the royal-blue nose cone reeled in the orange flyer on their right, then crept past the rear wheel of the crimson Number Fourteen on their left. Out of the corner of his eye, the eighth-grade boy in Lane Two saw blue plywood and polished aluminum filling his peripheral vision, twitched his rope wheel an inch too sharp, and lost a breath of speed against the wind—right as Alex feathered his left lever a silk-smooth fraction of an inch to hold dead center between the chalk lines.
+
+Fifty feet from the checkered banner, four homemade racers came hurtling toward the finish line in an all-out, wheel-to-wheel pack as hundreds of spectators along the snow fences—with James, Emily, Uncle David, Aunt Karen, and stopwatch-waving Sarah screaming their lungs out at the tape—rose onto their tiptoes.
+
+![Charging wheel-to-wheel down the wide four-lane chalked asphalt derby slope of The Twin Barrows in May 1996 between straw hay bales, orange cones, and snow-fence barriers packed with cheering Virginia Beach families beneath a black-and-white checkered COMMUNITY GRAND PRIX finish banner, four youth soap-box gravity racers blast into a neck-and-neck finish as eleven-year-old Alex Miller in the front cockpit of his royal-blue tandem wood-and-brushed-aluminum racer grips his twin hand-control levers with fourteen-year-old Megan Carter crouched cheering behind him in Lane Three—nosing across the white finish line ahead of a sleek forest-green dart in Lane One, a crimson Number 14 wedge car in Lane Two, and an orange lightning-bolt car in Lane Four while Sarah Jenkins in her blue PIT CREW shirt raises her stopwatch beside clapping father James Miller behind the right-side finish barrier.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/1996_twin_barrows_four_lane_grand_prix_finish.jpg#fullwidth)
+
+With a blur of spinning spokes and roaring applause, all four cars blasted beneath the checkered banner—Alex and Megan's royal-blue tandem two-seater surging across the white chalk first to win their four-lane heat outright ahead of Lane One's green dart and leaving crimson Number Fourteen half a car length back in third, clocking the second-fastest elapsed time across every division on the hill and earning Alex Miller the unanimous blue-ribbon trophy for Original Mechanical Engineering.
+
+Sitting in the shade of James's pickup tailgate twenty minutes later with two heavy ribbons resting across his lap tray as Sarah popped open three icy half-pint cartons of chocolate milk and toasted the chief engineer first, eleven-year-old Alex knew for certain that his designs belonged out in the thick of the race—and that Megan's best friend believed in his mind and had his back just like family.
 
 ## A Date with Jennifer
 
@@ -5439,6 +5467,8 @@ The three of them stood there for a moment, a small, supportive triangle in the 
 
 **Date:** 2003-03-11 at 13:00 America/New_York
 
+![Inside a busy Northwood High School hallway gleaming with rain-tracked puddles during the burst-water-main early dismissal on March 11, 2003, seventeen-year-old Chloé Mason walks upright in a modest green knit sweater beside seventeen-year-old Alex Miller in his spoked manual wheelchair with his beige 1999 Quantum Communicator XT laptop angled toward his eyes right in the frozen split-second before a hurrying student in wet sneakers splashes into the puddle two strides behind her shoulder.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_northwood_wet_hallway_dismissal_threshold.jpg)
+
 #### The Accident
 
 The spring semester of their senior year was a countdown, each day a bittersweet step closer to graduation and their impending, two-year separation. One rainy Tuesday afternoon, during 4th period on a Gold Day, Alex and Chloé were in Creative Writing class. A sudden, urgent announcement crackled over the intercom: a water main had burst near the science wing, and school was being dismissed immediately.
@@ -5466,6 +5496,8 @@ Chloé's heart sank. A wheelchair. For six weeks.
 Alex, who had been quiet, his mind racing, finally spoke, his AAC device calm and determined. <aac>We will manage. As a team.</aac>
 
 He looked at the four parents. <aac>I can't push her chair. But I can carry her backpack on my lap. I can get her lunch tray. I can take notes for her in class. I will be her hands.</aac>
+
+![Inside the warm Mason family living room on Lisa Court on a March 2003 evening, seventeen-year-old Chloé Mason rests on the floral sofa in an oversized sweatshirt and sweatpants with her right lower leg propped on throw pillows inside a blue knee-to-toe fiberglass ankle cast, looking with tearful gratitude at seventeen-year-old Alex Miller rolled proudly beside her in his spoked manual wheelchair with her heavy canvas backpack balanced across his knees beneath his angled beige 1999 Quantum Communicator XT laptop while smiling family members watch from the foyer.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_chloe_ankle_cast_role_reversal.jpg#fullwidth)
 
 A new plan, a family plan, began to form.
 
@@ -6362,6 +6394,16 @@ Spotting them from the outdoor patio tables beside a steaming pizza box, VDU sen
 
 <aac>Get faster at history categories, Meg,</aac> Alex typed smugly, helping himself to a hot corner slice of pizza while both twenty-one-year-olds groaned and clinked paper cola cups with him in the golden dusk.
 
+When Sarah stepped inside the pizzeria counter for two minutes to grab extra napkins and crushed red pepper, Alex's grin softened into a quieter, earnest look. Turning slightly toward his cousin beneath the string-lit live oaks, he tapped out the confession he had carried quietly since ending those twelve suffocating days with Vera back in September.
+
+<aac>Thanks again for having Sarah look out for me at CCHR, Meg. Sometimes I still feel pretty dumb for falling for Vera that fast just because I turned eighteen, Chloé flew west, and somebody finally acted like she wanted physical intimacy with me.</aac>
+
+Megan set her slice down at once and rested a warm, steady palm over his wrist on the patio table.
+
+"Hey—don't you dare call yourself dumb for wanting to feel desired at eighteen, cuz," Megan said quietly, giving him the plain, unvarnished truth without blinking. "You're smart, kind, funny, and genuinely attractive. Honest truth—if you and I weren't first cousins, I would've offered sexual intimacy with you myself the moment you turned eighteen so someone like Vera never could've gotten five feet near you in the first place. The absolute only thing stopping me is that we're family, and family never crosses that line. You never have to apologize for wanting closeness, and you never have to shrink yourself to get it."
+
+Before Alex could do more than blink back a sudden, grateful warmth behind his glasses and tap a quiet knuckle-bump against her wrist, the glass door chimed and Sarah strolled back out across the pavers waving a fistful of napkins and red-pepper packets, seamlessly returning the table to easy Friday-night laughter.
+
 What made Sarah's anchor so effortless was how wholeheartedly she honored the center of Alex's world rather than competing with it. At nine o'clock that same night back on Lisa Court—right before Megan and Sarah headed into the Millers' kitchen for Emily's warm peach cobbler—both young women leaned playfully beside Alex's desk while he clicked the shutter button on the small round USB webcam perched atop his CRT monitor, snapping a grinning still photo of the three of them and dropping *three_east_coasters_oct17.jpg* straight into his open Omni-Q chat window right as the cordless landline speakerphone connected to Lynnwood, Washington.
 
 Ten seconds later across the cable modem, the file-transfer bar hit one hundred percent in Lynnwood, and eighteen-year-old Chloé Mason's delighted laugh rang out warm and clear through the speakerphone.
@@ -6746,6 +6788,16 @@ Jaw clenched hard enough to show white at the hinge, Vera released Alex's chair,
 Ten minutes later, around the Millers' kitchen table over hot, vinegary fries and three tall glasses of cold milk, the dam inside Alex finally broke. One typed sentence at a time, he confessed everything he had been too ashamed to admit—how Vera monitored his calls with Chloé, mocked his homework, sneered at his favorite movies, and had even tried to convince him he was lactose intolerant so he wouldn't drink milk without her permission.
 
 Emily covered her mouth in horror, while Megan reached across the table and covered Alex's hand with hers. "Never apologize for locking your brakes, cuz," Megan said fiercely. "And Monday morning? You're not walking onto that campus alone."
+
+Twenty minutes later, once James and Emily stayed behind at the sink to rinse the plates and call next door to fill in Thomas and Sophie, Megan followed Alex back down the hallway into his bedroom to help toss the half-packed overnight duffel back onto his closet shelf. With the door pushed mostly shut, Alex hesitated over his keypad for three beats before typing the raw confession he hadn't been able to voice in front of his parents.
+
+<aac>I knew something felt wrong all week, Meg,</aac> his Quantum Communicator XT murmured softly. <aac>It is just... Chloé is three thousand miles away for two years, and before Vera sat down next to me in August, nobody at school ever looked at me like an eighteen-year-old guy they actually wanted physical intimacy with. I thought if I told her no, nobody else would ever want me like that.</aac>
+
+Megan stopped beside his desk, set the empty nylon duffel down, and crouched right at eye level beside his armrest without crowding his space.
+
+"Don't you ever let that woman sell you that lie, cuz," Megan said quietly, fierce, unguarded honesty shining in her eyes. "You are smart, funny, gentle, and genuinely attractive. Honest truth—if you and I weren't first cousins, I would've offered sexual intimacy with you myself the very day you turned eighteen so a predator like Vera never could've gotten five feet near you. The absolute only thing stopping me is that we're family, and family never crosses that line. Heck, before Chloé even got on that plane in August, she and Sarah and I already talked honestly like adults—you've got Chloé's complete, zero-jealousy blessing if you ever wanted safe, uncomplicated intimacy with someone who genuinely respects you like Sarah while Chloé's away, or if you just want total peace and quiet until Chloé's home. Either way, you never have to let anybody mistreat you for five seconds just to feel wanted."
+
+Alex let out a long, shaky breath he felt like he had been holding since Labor Day, his shoulders dropping the rest of the way down from his ears as Megan squeezed his forearm and reached for the television remote to turn on the Brawlers broadcast.
 
 ***
 
@@ -8132,6 +8184,8 @@ Looking from her phone back toward Alex waiting patiently on the sofa with two c
 
 **Date:** 2003-10-25 at 20:25 America/New_York
 
+![Inside Megan Carter's cozy Dominion Village college apartment living room at Virginia Dominion University on Saturday evening, October 25, 2003, twenty-one-year-old Sarah Jenkins steps smiling across the threshold wearing a yellow visitor pass clipped to her olive jacket collar and carrying a cold half-gallon carton of whole chocolate milk while Megan in a VDU sweatshirt holds three wired controllers beside an angled CRT television and cube console, and eighteen-year-old Alex Miller grins from his spoked manual wheelchair with his beige rubber-bumpered 1999 Quantum Communicator XT laptop angled toward his eyes.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_dominion_village_curfew_pass_sarah_milk.jpg)
+
 #### October 25, 2003, 8:25 PM — Three Controllers & The Curfew Pass
 
 "Tell me you aren't buried in stats homework yet," Megan murmured into her silver flip phone, leaning against the narrow balcony sliding glass door of her Dominion Village apartment so her voice wouldn't carry past the kitchenette counter.
@@ -8210,7 +8264,7 @@ Switching immediately to clear, unhurried English so every person at the table s
 
 Alex sat completely frozen in his wheelchair, staring from the cordless speakerphone to Sarah sitting three feet across the bagel plates.
 
-"If Megan and I weren't first cousins, cuz, you wouldn't have spent five minutes lonely in the first place—and you know family doesn't cross that line," Megan said with fierce, protective honesty, resting a steady hand over his wrist. "Sarah isn't your cousin. She's twenty-one, she still lives right at home with her parents in Virginia Beach and drives herself to CCHR every week, and she's loved hanging out with you since you were five years old."
+"Honest truth, cuz—if you and I weren't first cousins, I would have offered sexual intimacy with you myself the very day you turned eighteen so you never would have spent five minutes feeling unwanted," Megan said with fierce, protective honesty, resting a steady hand over his wrist. "The absolute only thing stopping me is that we're family, and family never crosses that line. Sarah isn't your cousin. She's twenty-one, she still lives right at home with her parents in Virginia Beach and drives herself to CCHR every week, and she's loved hanging out with you since you were five years old."
 
 Sarah exhaled softly, folding both hands calmly on the tabletop so Alex wouldn't feel crowded by an inch. When she spoke, there was zero performance, zero pity, and zero pressure in her voice—only the same warm, level sincerity she had shown handing him brass arcade tokens at Chesapeake Bay Mall when he was thirteen.
 
@@ -8219,6 +8273,8 @@ Sarah exhaled softly, folding both hands calmly on the tabletop so Alex wouldn't
 "And here's the practical half of the rescue plan, cuz," Megan added firmly, leaning forward beside Sarah. "You obviously can't move into Dominion Village right now since VDU dorms are single-occupancy only. What we *can* do starts tomorrow morning. Say the word right now, and Sarah and I will both meet you outside the Kempsville Building at CCHR tomorrow morning at eight-forty so you can end things with Vera in broad daylight with zero chance of her cornering you. You stay safe at home on Lisa Court for the next seven weeks with Sarah watching your back at CCHR every class day, and the week I graduate VDU in December, I'm leasing a real off-campus apartment—and you have an open spot to come live with me starting over Christmas break until you head west to NPU."
 
 "All four of your parents already back Megan's winter apartment plan a hundred percent, Alex," Chloé added warmly over the speakerphone from Lynnwood. "Whatever you choose with Sarah—intimate safe harbor, pure non-sexual friendship, whatever feels right to your own heart—please let the girls help you get free of Vera."
+
+![Around Megan Carter's sunlit Dominion Village dinette table on Sunday morning, October 26, 2003—set with a paper bakery bag of toasted cinnamon-raisin bagels, whipped cream cheese, three mugs of hot spiced cider, a charcoal landline phone on speakerphone, and Megan's early-2000s laptop angled toward the table—twenty-one-year-old Megan Carter and twenty-one-year-old Sarah Jenkins lean forward in warm, zero-pressure solidarity as Megan rests a steady hand beside eighteen-year-old Alex Miller's beige 1999 Quantum Communicator XT laptop while Alex looks down at his keys with misty-eyed relief.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_sunday_bagels_speakerphone_plain_rules.jpg#fullwidth)
 
 In the warm Sunday quiet of Megan's kitchen, every lie Vera Kowalski had built over the past two months—that he was unwanted, that healthy affection was shameful, that leaving her meant being utterly alone—lay shattered in broad daylight across the tabletop. Tears pooled hot and bright behind Alex's lenses as he looked from Sarah's calm, open smile to Megan's fierce green eyes, and down toward the keys of his Quantum Communicator XT to give them his answer.
 
@@ -8249,6 +8305,8 @@ In the warm Sunday quiet of Megan's kitchen, every lie Vera Kowalski had built o
 ### Clean Daylight at Kempsville & Afternoon Safe Harbor
 
 **Date:** 2003-10-27 at 08:35 America/New_York
+
+![On the sunlit red-brick pedestrian courtyard outside the Kempsville Building at CCHR Virginia Beach on Monday morning, October 27, 2003, eighteen-year-old Alex Miller sits calm and steady in his spoked silver manual wheelchair with his beige 1999 Quantum Communicator XT laptop open on his tray angled toward his eyes, flanked shoulder to shoulder on either side by twenty-one-year-old cousin Megan Carter and twenty-one-year-old Sarah Jenkins across ten feet of open daylight from a stunned, speechless Vera Kowalski holding a brown paper lunch bag.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg)
 
 #### October 27, 2003, 8:35 AM — Flanked in the Kempsville Courtyard
 
@@ -8337,6 +8395,8 @@ Reaching his right hand six inches sideways to the open keyboard of his Quantum 
 Sarah's smile deepened into pure, uncomplicated warmth as she leaned in to press one soft, affectionate kiss against his cheek. "Thank *you* for trusting me, Alex. Seriously—zero weirdness, zero strings, and zero expectations whenever we walk into psych lecture on Tuesday. Just two very good friends taking good care of each other."
 
 Twenty minutes later—both of them dressed comfortably back in their sweaters and jeans after Sarah helped him transfer smoothly back into his spoked manual chair and handed him his glasses—they rolled back out into the bright 1960s brick-ranch kitchen together. Pouring two tall glasses of cold chocolate milk from the refrigerator door and clinking their rims softly across the laminate counter before pulling out their Tuesday statistics notebooks, Alex caught his own reflection in the sunny kitchen window and barely recognized the calm, confident young man smiling back.
+
+![Inside the sunlit 1960s red-brick-ranch kitchen on Lisa Court on a golden November 2003 afternoon, twenty-one-year-old Sarah Jenkins in a soft sage-green knit sweater pours two tall glasses of cold chocolate milk beside open college statistics notebooks on the laminate counter while eighteen-year-old Alex Miller in a navy crewneck sweatshirt sits relaxed and smiling beside her in his spoked silver manual wheelchair with his beige 1999 Quantum Communicator XT laptop angled toward his eyes.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_afternoon_kitchen_chocolate_milk_peace.jpg#fullwidth)
 
 ## Autumn Days & Holidays on Lisa Court
 
@@ -8563,6 +8623,8 @@ Chloé turned the key, the smooth V6 purred to life, and their silver Holt Wayfa
 ### Clean Daylight at Kempsville & Room to Breathe
 
 **Date:** 2003-10-27 at 08:35 America/New_York
+
+![On the sunlit red-brick pedestrian courtyard outside the Kempsville Building at CCHR Virginia Beach on Monday morning, October 27, 2003, eighteen-year-old Alex Miller sits calm and steady in his spoked silver manual wheelchair with his beige 1999 Quantum Communicator XT laptop open on his tray angled toward his eyes, flanked shoulder to shoulder on either side by twenty-one-year-old cousin Megan Carter and twenty-one-year-old Sarah Jenkins across ten feet of open daylight from a stunned, speechless Vera Kowalski holding a brown paper lunch bag.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg)
 
 #### October 27, 2003, 8:35 AM — Flanked in the Kempsville Courtyard
 
@@ -8926,17 +8988,21 @@ Alex tensed, his own fork stilling in his hand.
 
 "I've seen how you are around her," Megan continued, "and I saw you this weekend when you were away from her. You were happy. You laughed. You were *yourself*. With her... cuz, you're a ghost. She's hurting you. This relationship... it's unhealthy. And I can only see more hurt in your future if you stay with her."
 
-Alex looked down, the truth of her words a heavy, undeniable weight. He began to type on his Quantum Note, which was on the table beside him.
+Alex looked down, the truth of her words a heavy, undeniable weight. He began to type on his Quantum Communicator XT, which was resting on the table beside him.
 
 <aac>She... she accused me...</aac> he typed, the words a raw, painful confession. <aac>Of cheating. With you. She said the only reason I wanted to come here this weekend was to have sex with you.</aac>
 
-Megan's face, which had been full of concern, hardened into a look of pure, cold fury. She was disgusted, but she kept her voice calm for him. "Alex, that is the most insane, twisted, and disgusting thing I have ever heard."
+Megan's face, which had been full of concern, hardened into a look of pure, cold fury. She was disgusted, yet she kept her voice calm for him. "Alex, that is the most insane, twisted projection I have ever heard. You and I are first cousins. Only somebody who treats every person in her life like property to control could look at family and invent something that ugly."
 
-<aac>And when I told her you were my most favorite woman in the world,</aac> he continued, <aac>she got so angry. She said I wasn't allowed to feel that way. That she had to be the only one.</aac>
+<aac>And when I told her you were my most favorite woman in the world,</aac> he continued, his fingers trembling slightly over the keys, <aac>she got so angry. She said I wasn't allowed to feel that way. That she had to be the only one. I know she isn't good to me, Meg. It is just... Chloé is three thousand miles away, and before Vera sat next to me in August, nobody at school ever looked at me like an eighteen-year-old guy they actually wanted to touch or be intimate with. I thought if I left her, there wouldn't be anybody else at all.</aac>
 
-Megan shook her head, a look of profound, aching pity in her eyes. She knew, with an absolute certainty that came from a lifetime of loving him, that Chloé would never react that way. Chloé would be thrilled that Alex had someone like Megan in his life. Chloé would never be threatened by their bond; she would celebrate it. The contrast was a chasm, a night-and-day difference between possessive control and real, supportive love.
+Megan exhaled sharply, every trace of anger melting into fierce, aching tenderness as she looked across the small table at him. She knew, with an absolute certainty that came from a lifetime of loving him, that Chloé would never feel threatened by their bond—and she refused to let Vera Kowalski poison how Alex saw himself as a man for one more second.
 
-"Alex, listen to me," Megan said, her voice unwavering. "Your mom and dad see it. Thomas and Sophie see it. Chloé sees it. And I see it. And we are all so, so worried about you."
+"Listen to me right now, cuz, because I'm going to give you the plain, honest-to-God truth," Megan said quietly, leaning forward so he didn't have to guess at a single syllable. "Never let that woman convince you that she's doing you some kind of favor by wanting you. You are brilliant, kind, funny, and genuinely attractive. Honest truth—if you and I weren't first cousins, I would have offered sexual intimacy with you myself the moment you turned eighteen so you never would have spent five minutes doubting you were wanted. The absolute only thing stopping me is that we're family, and family never crosses that line. Heck, before Chloé even flew west in August, she and I talked like adults because she loves you enough to want you safe and happy—she'd give her complete blessing in a heartbeat if you ever wanted safe, zero-drama intimacy with someone trustworthy who actually respects you, like Sarah, while she's at NPU."
+
+Alex blinked up behind his glasses, stunned silent as two months of false scarcity cracked apart inside his chest.
+
+"Your mom and dad see what Vera's doing, Alex," Megan continued, her voice unwavering. "Thomas and Sophie see it. Chloé sees it. And I see it. And we are all so, so worried about you."
 
 She reached across the table and took his hand. "We have a plan," she said, her voice dropping to an intense, loving whisper. "An escape plan for you. I've already talked about it with all of them—my parents, your parents, and the Masons. Everyone is on board."
 
@@ -9058,6 +9124,8 @@ Blinded by the impossible image of Chloé's coppery red hair and familiar laugh 
 
 **Date:** 2003-11-22 at 07:15 America/New_York
 
+![Inside a dimly lit long-distance intercity motorcoach at freezing November 2003 twilight, pale, exhausted eighteen-year-old Alex Miller leans his temple weakly against the frosted passenger window overlooking snow-dusted Wyoming sagebrush plains and purple mountain ridges while twenty-three-year-old Vera Kowalski sits beside him in the aisle seat wearing portable CD-player headphones and staring ahead in stony irritation.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_pathfinder_western_plains_window_twilight.jpg)
+
 #### November 22, 2003 — Missing the Morning Dose & The Appalachian Climb
 
 Diesel exhaust hung thick beneath the concrete canopy of the downtown Norfolk Pathfinder depot at quarter past seven on Saturday morning as the baggage handler slammed the underbelly bay door shut over Alex's folded manual wheelchair. Half-carried, half-shoved by Vera up the four steep, ribbed-aluminum stairwell risers into the narrow coach aisle, Alex wedged himself onto the stiff vinyl bench of Row Six while Vera dropped a plastic convenience-store bag of potato chips, candy bars, and lukewarm sodas between their feet.
@@ -9132,6 +9200,8 @@ Ever since the woman in the wool coat had nearly called paramedics in Salt Lake 
 
 Inside the warm terminal, Vera steered right past the snack counter and right past the open-threshold *MEN* and *WOMEN* multi-stall plaques. Halfway down a quiet, recessed side corridor, her eyes locked onto something none of the older mid-century depots across Virginia, Tennessee, Missouri, or Utah had possessed: a heavy steel door marked *FAMILY RESTROOM — SINGLE OCCUPANCY* fitted with a commercial privacy deadbolt.
 
+![Inside the fluorescent-lit beige-tile side corridor of the 1990s Pasco Intermodal Terminal past the open MEN and WOMEN plaques on Tuesday morning, November 25, 2003, twenty-three-year-old Vera Kowalski in her dark winter coat grips the rear push-handles of pale, exhausted eighteen-year-old Alex Miller's spoked manual wheelchair—his canvas duffel bag slung behind his backrest—steering him across the threshold of a heavy commercial steel door stenciled FAMILY RESTROOM — SINGLE OCCUPANCY moments before closing the door.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_pasco_terminal_family_restroom_threshold.jpg#fullwidth)
+
 Wheeling Alex straight across the threshold, Vera swung the heavy door shut and threw the steel deadbolt home with a sharp, echoing clack that cut off every sound from the main concourse.
 
 The temperature inside the tiled room seemed to drop twenty degrees.
@@ -9184,23 +9254,27 @@ Guided down onto his unfolded manual wheelchair and pushed out through the glass
 
 Scanning the glowing amber destination matrices through rain-speckled glasses, Alex felt his exhausted heart leap straight into his throat.
 
-Thirty feet up the curb sat an idling low-floor express coach, its header blazing cleanly through the mist:
+Thirty feet up the curb sat an idling low-floor express coach, its single-line amber header alternating cleanly every two seconds through the mist:
 
-<led>LYNNWOOD TC</led>
+<led>511 ASH WAY</led>
 
-*Lynnwood.* Chloé's city. Her apartment off 196th Street Southwest, warm chicken broth, clean sheets, Québécois French, safety—sitting thirty feet away behind an open hydraulic ramp. Every surviving fiber in Alex's eighteen-year-old body strained forward against his seat belt, desperate to roll up to that driver and beg for a ride north.
+<led>511 via LYNNWOOD TC</led>
+
+Ash Way meant nothing to him, yet the second that second frame flashed across the glass—*511 via LYNNWOOD TC*—Alex felt every breath catch in his chest. *Lynnwood.* Chloé's city. Her apartment off 196th Street Southwest, warm chicken broth, clean sheets, Québécois French, safety—sitting thirty feet away behind an open hydraulic ramp. Every surviving fiber in Alex's eighteen-year-old body strained forward against his seat belt, desperate to roll up to that driver and beg for a ride north.
 
 Then the cold geometry of his cage slammed straight down around him. Vera held every dollar of bus fare in her purse; he didn't have a single quarter in his jeans. His emergency cell phone was a dead plastic brick in his jacket pocket, and his Quantum Communicator XT sat equally lifeless inside his duffel bag. Even if he rolled to a corner payphone, he had neither coins to dial nor a voice to speak into the handset when Chloé answered.
 
-Standing right behind his push-handles, Vera scanned the same row of glowing amber headers—and froze for half a beat when her eyes hit *LYNNWOOD TC*.
+Standing right behind his push-handles, Vera scanned the same row of glowing amber headers—and froze for half a beat right as the sign flipped back from *511 ASH WAY* to *511 via LYNNWOOD TC*.
 
 For a second the suburb barely registered; then a sharp, unwelcome memory from that interrupted October speakerphone call snapped together inside her head. That mousy little red-haired girl Alex's parents treated like family—*Chloé*—who went to college near Seattle and spoke that irritating foreign gibberish with him. *Lynnwood is north of the city,* Vera realized with a jolt of annoyance, *and Aunt Carol said Kent was south.*
 
-One quick downward glance at Alex's face—catching the unmistakable, raw longing locked onto that Lynnwood coach and the faint forward shift of his trembling hands toward his wheel rims—turned Vera's annoyance into swift, decisive panic. Letting Alex anywhere near that Chloé girl before presenting him to Aunt Carol was out of the question.
+One quick downward glance at Alex's face—catching the unmistakable, raw longing locked onto that Route 511 coach and the faint forward shift of his trembling hands toward his wheel rims—turned Vera's annoyance into swift, decisive panic. Letting Alex anywhere near that Chloé girl before presenting him to Aunt Carol was out of the question.
 
-"Aunt Carol said something about Kent—oh, look, right down there!" Vera exclaimed with brittle, forced brightness, yanking both push-handles sharply to pivot Alex's wheelchair a hundred and eighty degrees away from the Lynnwood express toward a southbound coach idling near the far corner:
+"Aunt Carol said something about Kent—oh, look, right down there!" Vera exclaimed with brittle, forced brightness, yanking both push-handles sharply to pivot Alex's wheelchair a hundred and eighty degrees away from the Route 511 express toward a southbound coach idling near the far corner:
 
 <led route="150">KENT | SOUTHCENTER</led>
+
+![On a rain-slicked downtown Seattle sidewalk at 5:15 PM dusk drizzle on November 25, 2003, an idling royal-blue and emerald-wave articulated TAPS express bus parked lawfully along the curb displays glowing amber 511 via LYNNWOOD TC in its front destination header as pale, exhausted eighteen-year-old Alex Miller looks back over his shoulder in raw longing from his spoked manual wheelchair right as twenty-three-year-old Vera Kowalski grips both push-handles to wheel him away down the wet concrete.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_seattle_curb_lynnwood_tc_sign_turnaway.jpg#fullwidth)
 
 "Come on, sweetie, this one's ours—just one more quick little ride and then our big Thanksgiving surprise!" Vera chirped loudly, pushing his chair rapidly down the wet concrete before he could drag a palm against his tires.
 
@@ -9241,6 +9315,8 @@ Unconvinced by the self-serving edge beneath her niece's bright tone, Carol held
 #### 9:50 PM — Behind the Guest-Room Door
 
 The second Aunt Carol's bedroom door clicked shut down the hall, Vera stepped inside the small guest room, closed the hollow wooden door behind her, and twisted the brass privacy button in the knob with a soft metallic click.
+
+![Inside the dimly lamp-lit floral-wallpaper guest bedroom on Maple Avenue in Kent at 9:50 PM on November 25, 2003, fully clothed twenty-three-year-old Vera Kowalski stands inside the closed wooden bedroom door twisting the brass doorknob privacy lock while staring coldly toward the bed, where pale, shivering, fully clothed eighteen-year-old Alex Miller lies curled protectively atop the patchwork bedspread looking in silent dread toward the single pinhead amber charging LED glowing on his closed beige 1999 Quantum Communicator XT laptop plugged into the dresser four feet beyond his reach.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_kent_guest_room_door_lock_amber_led.jpg#fullwidth)
 
 Turning toward the narrow double bed under the dim bedside lamp, Vera let the polite niece's smile fall clean off her pinched, travel-worn face. In its place burned that familiar, demanding gleam—harder tonight after the interrupted morning stop in Pasco and his longing stare at the Lynnwood bus in Seattle, determined to claim what she considered hers and prove to herself that Alex belonged exclusively to her.
 
@@ -9435,6 +9511,8 @@ The thought of simple, warm food, prepared by Chloé, felt like a distant dream.
 He typed on his AAC: <aac><lang="fr-CA" trans="Yes, Chloé. Your plans are good. I… I am very hungry. And the bath… yes, please. Thank you for coming for me. Thank you for bringing me home.">Oui, Chloé. Tes plans sont bons. J'ai… j'ai très faim. Et le bain… oui, s'il te plaît. Merci d'être venue pour moi. Merci de me ramener à la maison.</lang></aac>
 
 The GPS chimed in again: "<lang="fr-FR" trans="Stay on I-405 North for another twenty kilometers.">Restez sur I-405 Nord pendant encore vingt kilomètres.</lang>"
+
+![Inside Chloé Mason's northbound sedan merging onto Interstate 405 through misty Pacific Northwest evergreens beneath a green overhead freeway sign reading I-405 NORTH — BELLEVUE / LYNNWOOD on Wednesday morning, November 26, 2003, eighteen-year-old Chloé drives steadily with a compact 2003 dashboard GPS unit angled toward her eyes while pale, recovering eighteen-year-old Alex Miller sits wrapped in a warm plaid wool blanket in the passenger seat with tears of relief behind his glasses and his beige 1999 Quantum Communicator XT laptop open on his lap angled toward his eyes.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_i405_north_bellevue_french_gps_rescue.jpg#fullwidth)
 
 Chloé smiled faintly. "<lang="fr-CA" trans="Twenty kilometers, Alex. Soon, you will truly be home. In our little sanctuary in Lynnwood.">Vingt kilomètres, Alex. Bientôt, tu seras vraiment chez toi. Dans notre petit sanctuaire à Lynnwood.</lang>"
 
@@ -14400,6 +14478,8 @@ She gestured to a bag under the table where Uncle David had stashed two brand ne
 
 Alex and Megan exchanged a look of pure, competitive fire. He grinned. <aac>You’re on, Mason,</aac> his device voiced.
 
+![Inside exposed-brick-and-timber La Taverne des Voyageurs in downtown Montréal on February 28, 2010 beneath an angled overhead pub television showing 2 - 2 END OF 3RD, twenty-four-year-old Chloé Miller in a red-and-white Canadian maple-leaf sweater leans across the wooden pub table with a mischievous grin to shake hands on their public overtime bet with twenty-four-year-old Alex Miller seated in his motorized matte-black Quantum Glide powerchair with its swing-away AAC display angled toward his eyes while twenty-seven-year-old cousin Megan Carter rests her hand laughing over theirs.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_montreal_taverne_des_voyageurs_overtime_handshake.jpg#fullwidth)
+
 "Hope you like wearing stars and stripes, Chloé!" Megan added, her own voice full of a confident, teasing challenge, just as the referee glided to center ice to drop the sudden-death overtime puck.
 
 ***
@@ -14862,6 +14942,8 @@ The moment they were clear of the booth and walking into the U.S. departures lou
 
 **Date:** 2010-03-27 at 14:00 America/Los_Angeles
 
+![On the rain-slicked second-story covered concrete walkway outside their Lynnwood apartment in March 2010 framed by misty Pacific Northwest evergreens, twenty-four-year-old Chloé Miller in a teal rain jacket steps confidently toward the wet top step carrying a heavy box of donated textbooks in the split-second before her sneaker reaches the rainwater puddle while twenty-seven-year-old Megan Carter reaches out half a step behind her in caution and Alex Miller watches from the open doorway in his matte-black Quantum Glide powerchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_lynnwood_rainy_walkway_book_box_threshold.jpg)
+
 #### The Accident
 
 The winter of 2010 had been dominated by their trip to Quebec and the now-legendary hockey bet that had resulted in Alex and Megan's "flight of shame." Back in their Lynnwood apartment, life had settled into its familiar, intense rhythm. Alex and Chloé had their full-time jobs, Megan was thriving in her career at Quantum, and all three of them were dedicating their evenings and weekends to the all-consuming after-hours work of planning the Lynnwood Discovery and Care Center.
@@ -15071,6 +15153,8 @@ The nurse, a woman with a kind face and a familiar, lilting accent who had been 
 Alex, Chloé, and Megan had all looked at the nurse, then at each other, and burst into a shared, happy laugh.
 
 He had just grinned, his heart soaring. He had reached out and taken Chloé's hand again. <aac>I love you, Chloé. My wife. My best friend. My girlfriend.</aac>
+
+![Inside a warmly lit Lynnwood hospital recovery room in spring 2010, twenty-four-year-old Chloé Miller rests propped against hospital pillows under a soft blue blanket while twenty-four-year-old Alex Miller sits beside her bed in his motorized matte-black Quantum Glide powerchair with its swing-away AAC screen angled toward his eyes, holding her hand tenderly above the blanket as the slender gold courthouse wedding band on his left ring finger catches the light and twenty-seven-year-old Megan Carter stands beside him with bottled water and a proud, misty smile.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_lynnwood_hospital_next_of_kin_gold_band.jpg#fullwidth)
 
 "I love you too, Alex," she had whispered, her own laughter mixing with happy tears. "My husband. My best friend. My boyfriend."
 
@@ -18640,6 +18724,9 @@ She shared the story of the 2011 championship game in Boston, of Chloé's defeat
 "To Alex and Megan," she concluded, her voice full of a deep, loving affection, "that was, and always will be, a beanie."
 
 From his seat in the front row, Mathieu's voice, though thick with his own tears, called out in a playful, reflexive correction that was pure love. "<lang="fr-CA" trans="Excuse me, my dear, but it's a toque!">Pardon, ma chère, mais c'est une tuque!</lang>"
+
+![Inside the sunlit timber-and-glass multipurpose hall of Le Centre de Découverte et de Soin des Cantons-de-l'Est overlooking snow-covered Lake Memphremagog on February 3, 2057, Lily Thompson smiles tearfully from the oak podium as silver-haired cousin Mathieu Leclerc raises one playful hand in loving correction from the front row beside a navy velvet table bearing three wood-and-brass urns accompanied by Chloé's red-and-blue Montréal Voyageurs toque, two matching red-and-white Canadian maple-leaf knit hats, and Megan's black-and-gold knit beanie.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2057_memphremagog_service_for_three_two_beanies_and_a_toque.jpg#fullwidth)
+
 
 A wave of soft, watery, and deeply understanding laughter rippled through the room.
 

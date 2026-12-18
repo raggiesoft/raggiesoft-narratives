@@ -2947,7 +2947,7 @@ Back at the accessible bay in Lot 12, Heather clicked the four-point floor tie-d
 
 #### Saturday, July 19, 2003, 1:45 PM — Stop Three at Warwick University Beside 112 NNTC & Stop Four on the Uneven Colonial Bricks of Charles & Anne
 
-![Along the wide red-brick campus walkway of Warwick University in Newport News in front of a Neo-Georgian white-columned brick hall as a blue-and-silver CVTA bus exits the landscaped SR-312 and Shoe Lane roundabout on the left with its amber LED sign reading 112 NNTC, eighteen-year-old Katie and Nathaniel Prairie sit side by side in their two compact black SwiftChair power wheelchairs holding inner hands while eighteen-year-old Heather stands warmly beside Nate's chair and sixteen-year-old Wesley holds a warm pretzel bag and shares a happy fist-bump with Nate.]({{CDN}}/raggiesoft-books/images/scenes/katie/b004/oct_2005_warwick_university_shoe_lane_roundabout_112_nntc_wesley_tour.jpg)
+![Along the wide red-brick campus walkway of Warwick University in Newport News in front of a Neo-Georgian white-columned brick hall as a white, blue, and gold-wave CVTA bus exits the landscaped SR-312 and Shoe Lane roundabout on the left with its amber LED sign reading 112 NNTC, eighteen-year-old Katie and Nathaniel Prairie sit side by side in their two compact black SwiftChair power wheelchairs holding inner hands while eighteen-year-old Heather stands warmly beside Nate's chair and sixteen-year-old Wesley holds a warm pretzel bag and shares a happy fist-bump with Nate.]({{CDN}}/raggiesoft-books/images/scenes/katie/b004/oct_2005_warwick_university_shoe_lane_roundabout_112_nntc_wesley_tour.jpg)
 
 "Look at the brickwork on this quad compared to Hampton Boulevard," Katie marveled softly at a quarter to two, easing her SwiftChair hub to hub beside mine along the wide, barrier-free herringbone red-brick walkway curving past Warwick University's stately Neo-Georgian academic hall—its tall white Doric columns and crisp white rooftop cupola gleaming above a landscaped circular roundabout.
 
@@ -2955,7 +2955,7 @@ For nearly an hour, Warwick University's summer transition liaison had walked th
 
 At the low rumble of a diesel engine easing counterclockwise around the central flowerbed island, Wesley's ears perked up instantly.
 
-Exiting the roundabout cleanly down the approach lane to our left—its right-side passenger boarding doors tracking smoothly along the outer concrete curb—rolled a clean blue-and-silver Coastal Virginia Transit Authority low-floor coach, its rectangular amber LED destination header glowing crisp and bright above the windshield: <led>112 NNTC</led>.
+Exiting the roundabout cleanly down the approach lane to our left—its right-side passenger boarding doors tracking smoothly along the outer concrete curb—rolled a clean white, blue, and gold-wave Coastal Virginia Transit Authority low-floor coach, its rectangular amber LED destination header glowing crisp and bright above the windshield: <led>112 NNTC</led>.
 
 Wesley beamed from ear to ear, lifted his chin toward the glowing amber sign, and let out a happy, rising two-note vocal hum so I wouldn't miss it before reaching his right fist straight across to bump my knuckles.
 

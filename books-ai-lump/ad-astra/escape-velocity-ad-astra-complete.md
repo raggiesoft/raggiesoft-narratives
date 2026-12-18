@@ -10,6 +10,8 @@ title: "Escape Velocity: Ad Astra"
 
 **Date:** 1987-04-18 at 20:15 America/New_York
 
+![Inside Aunt Martha Wright's weathered timber barn on Progress Street NE at twilight in April 1987: twins Evan and Tyler Wright stand beside a glowing green-trace CRT oscilloscope cart alongside Ryan and Cassidy O'Connell holding hands and Holly O'Connell checking her clipboard before the hand-riveted brushed-aluminum X-1 Stardust sub-orbital spaceplane on steel landing skids.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e000/c001/x1-rigid-barn-rollout-1987.jpg)
+
 #### April 18, 1987 (20:15 EDT) — Chalk Lines on the Barn Floor
 
 White carpenter's chalk still outlined the exact delta wingspan across the swept concrete slab of Aunt Martha Wright's timber barn behind the farmhouse on Progress Street NE.
@@ -50,6 +52,8 @@ Behind him, Cassidy played a pure, warm C-major fifth interval into the cabin os
 
 Evan eased the vertical vernier forward. Outside the canopy glass, the weathered wooden gable of Aunt Martha's rigid barn dropped smoothly away beneath their landing skids, shrinking into a warm square of lantern light beside the farmhouse roof before Evan pitched the nose sixty-five degrees skyward and Ryan pushed the twin main throttles to the firewall stop.
 
+![Climbing steeply above the mist-shrouded pine ridges of Montgomery County at night in April 1987: the hand-riveted unpainted brushed-aluminum X-1 Stardust spaceplane with warm amber cabin windows, hinged exterior boarding hatch, external copper conduits, and steel landing skids roars toward the Milky Way on twin blue-white and golden-amber plasma plumes.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e000/c001/x1-backyard-barn-liftoff-1987.jpg#fullwidth)
+
 ***
 
 #### 20:49 EDT — Across the Kármán Line (102.4 KM)
@@ -87,6 +91,8 @@ Holly logged the apogee timestamp on her tethered pad with steady, meticulous pr
 
 **Date:** 1988-10-22 at 22:30 America/New_York
 
+![Inside Aunt Martha Wright's rigid timber barn on Progress Street NE in October 1988: Ryan and Cassidy O'Connell inspect a green-trace CRT analyzer cart wired into the glowing electric-cyan Mark I Harmonic Bow Deflector ring of the two-tone swept-wing X-2 Stardust orbital shuttle prototype on wheeled landing gear while Holly logs telemetry and Evan and Tyler watch.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e000/c002/x2-rigid-barn-bow-ring-1988.jpg)
+
 #### October 22, 1988 (22:30 EDT) — One Quarter-Inch of Barn Door Clearance
 
 "Hold the left dolly caster, Ev—watch the timber post!" Tyler called softly under the warm amber work lantern hanging from the front beam of Aunt Martha's barn.
@@ -114,6 +120,8 @@ On paper, Evan and Ryan had designed the nose ring to solve low-Earth-orbit debr
 Cassidy, however, had added a second winding inside the exact same copper-niobium torus. Because electromagnetic harmonics propagating through vacuum at resonant phase knots didn't stop at Earth's magnetosphere, pulsing her four-bar chorus leitmotif through the bow ring turned the deflector simultaneously into a deep-space directional lighthouse: the *Continuum Resonance Beacon*.
 
 "Engines green on internal bus," Evan called from port helm. "Taking us upstairs."
+
+![Out on the wet crushed-gravel farmyard apron outside the open double sliding wooden doors of Aunt Martha's rigid timber barn behind the white Progress Street NE farmhouse under a blazing Milky Way sky in October 1988: the sleek two-tone swept-wing X-2 Stardust spins up its electric-cyan Mark I bow ring and twin blue-amber pilot flames.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e000/c002/x2-barn-apron-milky-way-1988.jpg#fullwidth)
 
 ***
 
@@ -154,6 +162,8 @@ Holly froze with her pencil half an inch above her clipboard. Up front, Evan and
 Floating lightly inside her harness beneath the glowing skylights while the cyan rings hummed steadily off the bow of their barn-built shuttle, Cassidy rested both palms flat over her keyboard keys and smiled out into the dawn.
 
 They weren't going to fit the next ship inside Aunt Martha's barn—and one day soon, when they had a sanctuary big enough to build a real deep-space cruiser, she already knew which star they were steering for.
+
+![Post-flight touchdown on the wet gravel apron outside Aunt Martha's open rigid timber barn behind the white Progress Street NE farmhouse under the Milky Way in October 1988: beside the freshly landed X-2 Stardust with its open port airlock step-ladder and softly idling cyan bow ring, Ryan and Cassidy hold hands watching the repeating Caelum-IV harmonic echo on the angled CRT cart while Holly logs coordinates and Evan and Tyler look up at the stars.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e000/c002/x2-postflight-caelum-echo-1988.jpg#fullwidth)
 
 # Prologue: Escape Velocity (Movements I–III — Earth to the Stars)
 
