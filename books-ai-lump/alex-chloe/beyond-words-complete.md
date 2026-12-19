@@ -2828,7 +2828,7 @@ They finished their packing, their excitement a tangible thing in the quiet room
 
 The first beep of the 4:30 AM alarm was a jarring intrusion into the pre-dawn stillness. In the Miller house, lights flicked on one by one. The air was thick with the sleepy, hushed energy of an early start. After a quick breakfast, the final phase of the operation began: loading the last of the bags and the all-important snack cooler into the back of the Mason minivan.
 
-With a final check and a quiet "Here we go," Thomas Mason pulled the minivan out of the driveway and onto the sleeping streets of Lisa Court. He made the turn onto Blue Knob Road, then followed the familiar route from Woods Corner onto Centerville Turnpike, then to Indian River Road, its streetlights casting lonely pools of light in the darkness. Soon, they were merging onto I-64 West. The adventure had truly begun.
+With a final check and a quiet "Here we go," Thomas Mason pulled the minivan out of the driveway and onto the sleeping streets of Lisa Court. He guided them out of the neighborhood onto Kempsville Road, then turned onto Indian River Road, its streetlights casting lonely pools of light in the pre-dawn darkness. Soon, they were merging onto Interstate 64 toward the bay. The adventure had truly begun.
 
 Following James’s directions, Thomas took Exit 282 for US-13 North, the direct route that led to the engineering marvel the locals called the Chesapeake Bay Bridge-Tunnel.
 
@@ -2838,7 +2838,7 @@ A few moments later, Thomas handed a ten-dollar bill to a toll collector. "Ten b
 
 For the next half-hour, they were in a world of their own, suspended over the vast, dark expanse of the Chesapeake Bay. They drove on a roadway that seemed to float on the water, before plunging into the echoing, brightly-lit tube of an underwater tunnel, then re-emerging into the salty air. In the back, Chloé and Alex stared out the windows, mesmerized.
 
-Once they made landfall on the Eastern Shore, the minivan settled in for the long, steady drive north. They crossed into Maryland and then Delaware, where Thomas guided them onto the newly built sections of State Route 1, a smooth, modern highway that bypassed the slower local roads. They crossed the Delaware Memorial Bridge into New Jersey, the industrial landscape of the Turnpike stretching before them under a now-bright morning sky.
+Once they made landfall on the Eastern Shore, the minivan settled in for the long, steady drive north up U.S. Route 13 into Maryland before curving onto U.S. Route 113 North and Delaware's newly built sections of State Route 1, a smooth, modern highway that bypassed the slower local towns. Sweeping onto Interstate 295 across the Delaware Memorial Bridge into New Jersey, they merged onto the industrial expanse of the New Jersey Turnpike under a now-bright morning sky.
 
 Lunch was a quintessential road trip experience at a bustling service area on the New Jersey Turnpike. The six of them stretched their legs and ate burgers and fries in the noisy food court, a welcome break from the confines of the van.
 
@@ -2850,7 +2850,7 @@ Back on the road, they followed the plan to bypass the infamous New York City tr
 
 On the other side of the Hudson River, they transitioned onto the scenic Hutchinson River Parkway, which seamlessly became Connecticut's State Route 15—the Merritt Parkway. The road was beautiful, winding through woods and featuring unique, art deco-style bridges, but its narrow lanes and lack of shoulders kept Thomas alert at the wheel.
 
-Finally, in Meriden, Connecticut, came the last major turn of the trip. They left the winding parkway and merged onto the wide, straight expanse of I-91 North. A sign confirmed their path: "Springfield, St. Johnsbury, VT."
+Crossing into Connecticut along the tree-lined Merritt Parkway, they followed Route 15 past the leafy hills toward the New Haven connector onto Interstate 95 and merged cleanly onto the wide, straight northbound expanse of Interstate 91. A green overhead sign confirmed their path toward Springfield and St. Johnsbury, Vermont.
 
 "This is it," Thomas announced to the van. "The home stretch. This road takes us all the way to the finish line."
 
@@ -4603,11 +4603,21 @@ Emily Miller pressed a folded tissue to her mouth, tears spilling openly down he
 
 When twenty-year-old Megan Carter picked up in Norfolk and heard Chloé's verdict, the tiny speaker practically rattled against the coffee table with Megan's triumphant whoop.
 
-"Oh, thank God somebody in that living room has <say as="wicked smart">wicked smaht</say> common sense!" Megan cheered. "No offense to the parental brain trust, Uncle James, Aunt Sophie, seriously—no shot splitting up Alex and Chloé right after high school was the move! That would've been like trying to run half a motherboard in Virginia and the other half in Washington! You two are gonna own CCHR, I'm twenty minutes away in Norfolk whenever we want Friday pizza, and nobody cries at an airport gate in August!"
+"Oh, thank God somebody in that living room has <say as="wicked smart">wicked smaht</say> common sense!" Megan cheered. "No offense to the parental brain trust, Uncle James, Aunt Sophie, seriously—no shot splitting up Alex and Chloé right after high school was the move! That would've been like trying to run half a motherboard in Virginia and the other half in Washington! You two are gonna own CCHR, I'm twenty minutes away in Norfolk whenever we want Friday pizza, and nobody cries at an airport gate in August! Hang on—somebody here is grabbing the phone out of my hand."
 
-Looking from his parents' misty, relieved smiles to Chloé's hand laced securely back into his own, Alex tapped two quiet words onto his screen that summed up his entire universe.
+There was a muffled scuffle, a burst of laughter, and then a second, equally delighted voice crackled through the tiny speaker.
 
-<aac>Team intact.</aac>
+"Hi, everybody, it's Sarah!" Sarah Jenkins called out from Megan's junior suite, where the two lifelong best friends had been splitting a pizza over Sunday-night study notes since kindergarten habit demanded it. "Sorry, Mr. and Mrs. Miller, I couldn't hold it in. Chloé, Alex—you realize what this means, right? I'm already at CCHR Virginia Beach. Next August you two walk into a campus where somebody already knows which elevator in the Kempsville Building actually works, which café booth gets afternoon sun, and which professors grade fair. I'll save you both seats on Day One."
+
+Chloé laughed out loud, leaning toward the coffee table. "<lang="fr-CA" trans="Deal, Sarah—front row, right side, so Alex's chair has room.">Marché conclu, Sarah—première rangée, côté droit, pour que la chaise d'Alex ait de la place.</lang>"
+
+"<lang="fr-CA" trans="Already memorized, Mason.">Déjà mémorisé, Mason.</lang>" Sarah fired straight back in the effortless Canadian French she had carried south from Coquitlam as a little girl, before switching to English. "And Megan says if anybody at CCHR so much as looks at Alex funny, she's driving down Interstate 264 on her lunch break."
+
+"Dead-on," Megan confirmed somewhere in the background.
+
+Looking from his parents' misty, relieved smiles to Chloé's hand laced securely back into his own, Alex tapped three quiet words onto his screen that summed up his entire universe.
+
+<aac>Team intact. All four.</aac>
 
 Half an hour later, while the four parents migrated into the Millers' kitchen to brew decaf coffee and slice Emily's pound cake, Alex and Chloé lingered alone for a quiet moment beside the bay window overlooking Lisa Court's streetlight-dappled cul-de-sac. Outside, autumn oak leaves drifted lazily across the twin driveways that had connected their lives since childhood.
 
@@ -4625,23 +4635,25 @@ Alex's shoulders settled completely, the last cold knot in his stomach vanishing
 
 Instead of spending the summer of 2003 counting down dreaded days on a wall calendar like a ticking clock, June, July, and August unfolded as the brightest, freest summer of their eighteen-year-old lives.
 
-On a sun-drenched Saturday morning in June inside Virginia Beach's packed municipal arena, Chloé Mason and Alex Miller crossed the Northwood High School commencement stage back-to-back in alphabetical harmony—Mason followed seconds later by Miller—rolling down the accessible side ramp into a joyful ambush of camera flashes from James, Emily, Thomas, Sophie, and Megan before tossing their navy mortarboards skyward outside in the sunshine.
+On a sun-drenched Saturday morning in June inside Virginia Beach's packed municipal arena, Chloé Mason and Alex Miller crossed the Northwood High School commencement stage back-to-back in alphabetical harmony—Mason followed seconds later by Miller—rolling down the accessible side ramp into a joyful ambush of camera flashes from James, Emily, Thomas, Sophie, Megan, and Sarah—who had brought two bouquets of grocery-store sunflowers and a handmade sign reading CCHR FALL 2003, SEATS SAVED—before tossing their navy mortarboards skyward outside in the sunshine.
 
 Their dual CCHR Virginia Beach Fall 2003 schedules were already printed and pinned to the corkboard above Alex's desk: identical Monday-Wednesday-Friday morning blocks, identical Tuesday-Thursday afternoon labs, and a commuter parking sticker already pressed neatly onto the windshield of Chloé's faithful Horizon Avalon.
 
-With zero cross-country dorm move eating up July, the two families pooled their summer vacation week for a celebratory northern road caravan up Interstate 91 across the Vermont border into Stanstead, Québec—bringing twenty-one-year-old Megan along for her very first taste of Chloé's ancestral homeland.
+With zero cross-country dorm move eating up July, the two families pooled their summer vacation week for a celebratory northern road caravan up Interstate 91 across the Vermont border into Stanstead, Québec—bringing twenty-one-year-old Megan and Sarah along for their very first taste of Chloé's ancestral homeland. At the Derby Line booth, Sarah handed over her Canadian passport right beside Chloé's and answered the officer's questions in such easy Canadian French that Chloé spun around in the passenger seat and high-fived her.
 
-Late one golden July afternoon on the wide wrap-around porch of the Leclerc family house overlooking the sparkling blue waters of Lake Memphremagog, Mémère Madeleine set down a platter of warm maple butter tarts beside three tall glasses of cold milk and lemonade while Uncle David, Aunt Geneviève, Mathieu, and Isabelle argued cheerfully over horseshoes on the lawn below.
+Late one golden July afternoon on the wide wrap-around porch of the Leclerc family house overlooking the sparkling blue waters of Lake Memphremagog, Mémère Madeleine set down a platter of warm maple butter tarts beside four tall glasses of cold milk and lemonade while Uncle David, Aunt Geneviève, Mathieu, and Isabelle argued cheerfully over horseshoes on the lawn below. The old woman had adopted Sarah inside of a single supper, delighted to discover a second granddaughter-in-spirit who answered her in French and called a winter hat a toque without being told.
 
 Mémère Madeleine rested one gnarled, affectionate hand on Chloé's shoulder and the other over Alex's wrist beside his portable Quantum Note. "<lang="fr-CA" trans="When Sophie told me on the telephone in October that you refused to go off alone to the other ocean, my girl,">Quand Sophie m'a dit au téléphone en octobre que tu avais refusé de partir toute seule vers l'autre océan, ma fille,</lang>" her grandmother said warmly, eyes twinkling behind her spectacles, "<lang="fr-CA" trans="I told her right away: that one knows what real wealth is. Diplomas you can earn anywhere. A partner of the heart, you guard with both hands.">je lui ai dit tout de suite: celle-là sait ce que c'est, la vraie richesse. Des diplômes, ça se gagne partout. Un partenaire de cœur, ça se garde à deux mains.</lang>"
 
 Beside the porch railing, Megan stretched her sneakers out in the cool Canadian breeze and raised her glass toward the lake. "Here's to August twenty-fifth at CCHR," Megan grinned. "Zero goodbyes, zero jet lag, easy <say as="parking">pahking</say> right out front, and woe to any professor who tries grading you two on a curve."
 
-Alex looked across the sunlit porch table at Chloé—her hair gilded by the late Québec sun, zero shadow of parting anywhere in her eyes—and typed with a full, peaceful heart.
+"And here's to Tuesday-Thursday Introductory Psychology," Sarah added, clinking her glass against Megan's. "I checked the fall catalog last night. Same section, same room, same corner booth at lunch. You two are stuck with me."
+
+Alex looked across the sunlit porch table at Chloé—her hair gilded by the late Québec sun, zero shadow of parting anywhere in her eyes—then at his cousin and her best friend laughing side by side at the railing, and typed with a full, peaceful heart.
 
 <aac><lang="fr-CA" trans="Wherever we go next, we go together.">Peu importe où nous irons ensuite, nous irons ensemble.</lang></aac>
 
-Chloé clinked her glass softly against his and smiled, ready for freshman autumn ten minutes from home.
+Chloé clinked her glass softly against his, Megan and Sarah reached over to add theirs with a bright four-way chime, and all of them smiled toward a freshman autumn ten minutes from home.
 
 # Side by Side at CCHR
 
@@ -4703,7 +4715,7 @@ Flushing crimson under the combined gaze of all four of them plus passing studen
 
 From that sunny Friday onward, Fall 2003 at CCHR Virginia Beach unfolded like a masterclass in what college could be when Alex's circle stood whole.
 
-Every Tuesday and Thursday at noon, Alex, Chloé, and Sarah Jenkins claimed the wide corner booth inside the Kempsville Building campus café, trading psychology flash cards over turkey wraps and frosty cartons of chocolate milk while stumped freshmen already began tracking Alex down between classes whenever a term-paper disk refused to mount.
+Every weekday at noon, true to her graduation-day sign, Sarah Jenkins met Alex and Chloé at the wide corner booth inside the Kempsville Building campus café that she had been saving for them since August, trading psychology flash cards over turkey wraps and frosty cartons of chocolate milk while stumped freshmen already began tracking Alex down between classes whenever a term-paper disk refused to mount.
 
 "Okay, honest confession," Sarah laughed one brisk October Tuesday, pulling off her Pacific-blue, forest-green, and snow-white Vancouver Cascades knit toque as she set her tray down across from the two of them and peeled the straw wrapper off her iced tea. "First, having another Canadian across the booth who calls a toque a toque instead of a beanie makes my entire semester. Second, when I saw both of your names on the Introductory Psychology roster in August, I texted Megan in class just to celebrate. Half the couples from Northwood High broke up before Labor Day trying to do long-distance dorm drama, and meanwhile you two have color-coded lab binders and matching travel mugs."
 
@@ -4713,9 +4725,9 @@ Every Tuesday and Thursday at noon, Alex, Chloé, and Sarah Jenkins claimed the 
 
 Sarah snorted with laughter at the mention of Northwood High's legendary multilingual cafeteria guardian. "If Mrs. DeMarco ran CCHR registration, nobody would dare show up late to lab for four years straight."
 
-On Friday evenings, Megan drove down from Norfolk with hot pizza or hosted the two of them up at VDU's Monarch Commons courtyard so they could laugh over terrible sci-fi movies and cheer on the Boston Brawlers.
+On Friday evenings, Megan drove down from Norfolk with hot pizza while Sarah brought the movie, or the four of them piled into Chloé's Horizon Avalon and rode up to VDU's Monarch Commons courtyard so they could laugh over terrible sci-fi movies and argue about the Boston Brawlers, the Montréal Voyageurs, and the Vancouver Cascades in a three-way rivalry that never once found a winner.
 
-When Christmas Eve arrived on December 24, 2003, the Mason house on Lisa Court glowed from curb to rafters with Québécois holiday magic as Mémère Madeleine, Uncle David, Aunt Geneviève, Mathieu, and Isabelle flew south from Québec. Over steaming wedges of Mémère's spiced *tourtière*, Emily's green bean casserole, and décimated plates of sugar pie, the living room roared with bilingual friendly fire as the Montréal Voyageurs battled Alex and Megan's beloved Brawlers on television—culminating at midnight with silver-framed candid photos of Alex and Chloé laughing side by side at CCHR.
+When Christmas Eve arrived on December 24, 2003, the Mason house on Lisa Court glowed from curb to rafters with Québécois holiday magic as Mémère Madeleine, Uncle David, Aunt Geneviève, Mathieu, and Isabelle flew south from Québec. Sarah arrived at four with her parents and a tin of homemade shortbread, and by the time Mémère Madeleine had heard her greet the room in Canadian French, an extra chair had already appeared at the end of the long table. Over steaming wedges of Mémère's spiced *tourtière*, Emily's green bean casserole, and decimated plates of sugar pie, the living room roared with bilingual friendly fire as the Montréal Voyageurs battled Alex and Megan's beloved Brawlers on television—Sarah loudly reminding both camps that neither team could touch Vancouver—culminating at midnight with silver-framed candid photos of Alex, Chloé, Megan, and Sarah crammed laughing into the same corner booth at CCHR.
 
 ### Part 2: Our Practical Covenant & Courthouse Sunshine
 
@@ -4739,7 +4751,7 @@ Keeping his gaze comfortably on their joined hands and his keyboard, Alex grinne
 
 <aac>Best Woman duties are officially yours, Meg. And call Sarah tonight so she claims a front-row seat tomorrow morning.</aac>
 
-Newly minted VDU *Magna Cum Laude* graduate Megan Carter beamed through sudden happy mist and bumped his shoulder affectionately. "Count on it, cuz. Dead-on—nobody throws a Monday-morning courthouse <say as="party">pahty</say> like Team Miller-Mason-Carter."
+Newly minted VDU *Magna Cum Laude* graduate Megan Carter beamed through sudden happy mist and bumped his shoulder affectionately. "Already dialing, cuz. Dead-on—nobody throws a Monday-morning courthouse <say as="party">pahty</say> like Team Miller-Mason-Carter-Jenkins."
 
 ***
 
@@ -4769,7 +4781,9 @@ Watching Chloé twist her slender new gold band thoughtfully around her left rin
 
 #### Paper Armor & Three Desks on Buckner Boulevard
 
-"Okay, nobody breathe on it—tell me if Lake Memphremagog is dead level!" Megan Carter called out from two steps up on the kitchen stepstool, holding the framed Québec landscape painting against the freshly painted living-room wall of their ground-floor Buckner Boulevard apartment.
+"Okay, nobody breathe on it—tell me if Lake Memphremagog is dead level!" Megan Carter called out from two steps up on the kitchen stepstool, holding the framed Québec landscape painting against the freshly painted living-room wall of their ground-floor Buckner Boulevard apartment while Sarah Jenkins steadied the stool's back legs with both hands.
+
+"Left corner's low, Meg," Sarah reported. "I'm a psychology major, not a carpenter, but even I can see that."
 
 Docked side by side near the hallway arch, nineteen-year-old Alex Miller tilted his head critically beside Chloé, then tapped two crisp words onto his Quantum Communicator XT.
 
@@ -4777,15 +4791,21 @@ Docked side by side near the hallway arch, nineteen-year-old Alex Miller tilted 
 
 Megan tapped the picture hook home, hopped lightly down onto the rug, and dusted off her palms with a triumphant grin. "Ladies and gentleman, our first independent headquarters is officially open for business."
 
-Looking around the bright, step-free two-bedroom apartment directly across Buckner Boulevard from the CCHR Virginia Beach campus, Chloé slipped an arm happily around Alex's shoulders. Every square foot reflected two full semesters of unhurried, rock-solid momentum. After sweeping the Spring 2004 Dean's List together—with Chloé staffing the CCHR library circulation counter while Alex ran diagnostics twenty paces away inside the glass-walled computer lab and Sarah Jenkins joined them twice a week for sunny café lunches—VDU *Magna Cum Laude* graduate Megan Carter had wrapped up her spring technical-communication certificate and started her new full-time corporate technical-writing position, and five days later all three musketeers had signed their joint Buckner Boulevard lease and arranged three matching oak desks into a U-shaped collaboration hub in the spare room.
+"Before anybody gets sentimental," Chloé announced, reaching into her jacket pocket, "one more piece of housewarming business." She pressed a freshly cut brass key into Sarah's palm. "Your parents' house is still your address, but this is still your door. Nobody knocks here."
+
+Sarah looked down at the key for a long second, then folded her fingers around it and pulled Chloé into a hug so tight it lifted her heels off the rug.
+
+Looking around the bright, step-free two-bedroom apartment directly across Buckner Boulevard from the CCHR Virginia Beach campus, Chloé slipped an arm happily around Alex's shoulders. Every square foot reflected two full semesters of unhurried, rock-solid momentum. After sweeping the Spring 2004 Dean's List together—with Chloé staffing the CCHR library circulation counter while Alex ran diagnostics twenty paces away inside the glass-walled computer lab and Sarah Jenkins holding down their corner booth in the Kempsville café every single noon—VDU *Magna Cum Laude* graduate Megan Carter had wrapped up her spring technical-communication certificate and started her new full-time corporate technical-writing position. Five days later, Alex, Chloé, and Megan signed their joint Buckner Boulevard lease, arranged three matching oak desks into a U-shaped collaboration hub in the spare room, and dragged a fourth secondhand desk into the open end of the U for Sarah, who still slept at her parents' house across town but did her homework almost nowhere else.
 
 What struck both Chloé and Megan most deeply that spring was how effortlessly Alex owned every room he entered when he didn't have to burn half his energy guarding his back. Inside the glass-walled CCHR computer lab on Tuesday and Thursday afternoons, word had spread across three academic departments that the quiet nineteen-year-old in the spoked manual chair could resurrect dead flash drives that made everyone else weep. Only a week before finals, when a frantic graphic-design sophomore brought him a corrupted midterm portfolio ten minutes before submission, Alex had calmly opened a hex utility, rebuilt the broken file header line by line while pop-up browser clutter flashed harmlessly across the corner of the lab monitor without stirring a single bad memory in his chest, and handed back every recovered image with four minutes to spare. Watching through the interior glass from the circulation counter, Chloé had caught his eye and beamed with pure, unshadowed pride.
 
-Even evenings at home carried that same easy, unshakeable joy. On their very first Sunday night on Buckner Boulevard, after unpacking their signature blue, green, and yellow ceramic mugs onto the counter, Chloé carried three tall frosty glasses of cold milk and a giant bowl of buttered popcorn into the living room while Megan groaned theatrical protests over Alex cueing up *Galaxy Marauders 3* with English closed captions enabled on Megan's MagnaByte laptop.
+Even evenings at home carried that same easy, unshakeable joy. On their very first Sunday night on Buckner Boulevard, after unpacking their signature blue, green, and yellow ceramic mugs onto the counter, Alex reached into the last box and lifted out a fourth he had ordered in secret: a rich Pacific-blue-and-forest-green teal mug, the exact colors of Sarah's beloved Vancouver Cascades. He set it in the row beside the others without a word. Sarah saw it, pressed her hand over her mouth, and didn't trust her voice for a full minute.
 
-"Two semesters of honors calculus between you two," Megan teased, settling comfortably against Alex's right shoulder while Chloé curled up against his left, "and we're still christening our new living room with rubber space lizards."
+Chloé carried four tall frosty glasses of cold milk and a giant bowl of buttered popcorn into the living room while Megan groaned theatrical protests over Alex cueing up *Galaxy Marauders 3* with English closed captions enabled on Megan's MagnaByte laptop.
 
-<aac>Tradition is load-bearing, Meg,</aac> Alex typed dryly, earning a dual burst of laughter that made the freshly painted walls feel instantly like home.
+"Two semesters of honors calculus between you two," Megan teased, settling comfortably against Alex's right shoulder while Chloé curled up against his left and Sarah claimed the armchair with her feet tucked under her, "and we're still christening our new living room with rubber space lizards."
+
+<aac>Tradition is load-bearing, Meg,</aac> Alex typed dryly, earning a three-way burst of laughter that made the freshly painted walls feel instantly like home.
 
 Not even Vera Kowalski's bizarre, desperate springtime stunt had managed to rattle their stride for more than twenty minutes.
 
@@ -4803,7 +4823,7 @@ Alex's five-year-old Quantum Communicator XT—grateful though he was for the fr
 
 <aac>Pinnacle doesn't stand a chance,</aac> Alex voiced warmly, raising his blue ceramic mug against Chloé's green mug and Megan's yellow one in unified salute.
 
-For three solid hours around the sunlit dining table, the seven of them worked like a seasoned engineering firm—James translating cryptic durable-medical-equipment billing codes, Emily noting shoulder-strain and spastic hip-contracture prevention benchmarks from Alex's physical therapists, Thomas organizing duplicate exhibit tabs, Sophie refilling everyone's iced tea, Chloé documenting classroom power-outlet bottlenecks sentence by sentence, and Megan shaping every paragraph—from pressure-injury offloading and bone-density preservation via passive harnessed standing to USB 2.0 educational access—into clinical, undeniable regulatory prose. When James sealed the thick certified-mail packet at five o'clock, nobody in the room looked tired; they looked unstoppable.
+For three solid hours around the sunlit dining table, the eight of them worked like a seasoned engineering firm—James translating cryptic durable-medical-equipment billing codes, Emily noting shoulder-strain and spastic hip-contracture prevention benchmarks from Alex's physical therapists, Thomas organizing duplicate exhibit tabs, Sophie refilling everyone's iced tea, Chloé documenting classroom power-outlet bottlenecks sentence by sentence, Sarah drafting a crisp page on the cognitive fatigue a dying communicator battery piles onto a student halfway through a three-hour lab, and Megan shaping every paragraph—from pressure-injury offloading and bone-density preservation via passive harnessed standing to USB 2.0 educational access—into clinical, undeniable regulatory prose. When James sealed the thick certified-mail packet at five o'clock, nobody in the room looked tired; they looked unstoppable.
 
 ***
 
@@ -4811,7 +4831,7 @@ For three solid hours around the sunlit dining table, the seven of them worked l
 
 Autumn painted the Tidewater oaks amber and crimson by the crisp Saturday morning in late October 2004 when Mark, lead conversion specialist at Accessible Mobility Solutions in Chesapeake, rolled open the wide shop bay door to reveal a gleaming metallic-silver Holt Wayfarer minivan parked along the sunlit right-hand shop curb.
 
-Gathered on the concrete apron—James, Emily, Thomas, Sophie, Megan beside her own sedan, and Chloé clutching the trade-in paperwork for her trusty old Horizon Avalon—the entire family watched hush-voiced as Mark pressed the remote button on the heavy keyfob.
+Gathered on the concrete apron—James, Emily, Thomas, Sophie, Megan beside her own sedan, Sarah with a disposable camera already wound and ready, and Chloé clutching the trade-in paperwork for her trusty old Horizon Avalon—the entire family watched hush-voiced as Mark pressed the remote button on the heavy keyfob.
 
 A quiet hydraulic motor purred. Smoothly, automatically, the right-side curbside sliding passenger door glided rearward, the rear suspension knelt gently toward the concrete, and a wide, non-slip aluminum fold-out ramp extended cleanly down to the pavement.
 
@@ -4821,15 +4841,17 @@ Alex felt his throat tighten with sudden, fierce emotion. Every single road trip
 
 Up the curbside ramp he glided—steady, unhurried, and one hundred percent under his own power—turning cleanly inside the spacious interior until the automatic floor tie-downs clicked home beneath his frame with an unmistakable metallic lock.
 
-Sitting upright in his own chair at full window height right beside the driver's seat, Alex looked out across the hood as Chloé climbed behind the steering wheel with happy tears sparkling on her lashes and Megan slid into the middle captain's chair behind them.
+Sitting upright in his own chair at full window height right beside the driver's seat, Alex looked out across the hood as Chloé climbed behind the steering wheel with happy tears sparkling on her lashes, Megan slid into the middle captain's chair behind them, and Sarah buckled into the seat beside Megan, still clicking photographs.
 
 "How's the view from the co-pilot seat, *mon cœur*?" Chloé whispered, resting her fingers briefly over his on the center console before turning the ignition key. "<lang="fr-CA" trans="Two years ago on Lisa Court we promised we'd never let a mile come between us—and now even the highway has to make room for both of us.">Il y a deux ans sur Lisa Court on s'est promis de ne jamais laisser un mille nous séparer—et maintenant même l'autoroute doit nous faire de la place à tous les deux.</lang>"
 
 <aac>Like freedom,</aac> Alex's communicator answered clearly over the smooth hum of the engine. <aac>Keep fighting Pinnacle—next October, I am standing tall too.</aac>
 
-From the middle captain's seat behind them, Megan leaned forward between their headrests with a fierce, affectionate grin, tapping both of their shoulders at once. "First official road-trip rule for this <say as="car">cah</say>: road-trip snacks stay stocked in the center console, Boston Brawlers AM radio gets priority during hockey season, and the day you two finish your transfer credits, this exact van is leading our whole crew all the way across Snoqualmie Pass into Washington."
+From the middle captain's seat behind them, Megan leaned forward between their headrests with a fierce, affectionate grin, tapping both of their shoulders at once while Sarah leaned in from the other side. "First official road-trip rule for this <say as="car">cah</say>: road-trip snacks stay stocked in the center console, Boston Brawlers AM radio gets priority during hockey season, and the day you two finish your transfer credits, this exact van is leading our whole crew all the way across Snoqualmie Pass into Washington."
 
-Pulling smoothly out onto the sunlit Chesapeake highway with their parents following behind, the three of them rode home toward Buckner Boulevard in unbroken partnership—ready for every appeal brief still ahead and the triumphant dawn of Delivery Day.
+"Seconded," Sarah said firmly. "And the Cascades get equal airtime."
+
+Pulling smoothly out onto the sunlit Chesapeake highway with their parents following behind, the four of them rode home toward Buckner Boulevard in unbroken partnership—ready for every appeal brief still ahead and the triumphant dawn of Delivery Day.
 
 ***
 
@@ -4901,6 +4923,14 @@ Emily reached across the coffee table to pat both of their linked hands, her eye
 
 "Buy the twelve-cup commercial brewer, Aunt Em," Megan laughed over the line. "With two computer-science and linguistics freshmen plus a senior finance major under one roof, we're going through a pound of French roast a week!"
 
+"Make it a pound and a half," a second voice chimed in beside Megan's phone, and Chloé's face lit up instantly. "Hi, everybody, it's Sarah! I've been sitting on Megan's couch biting my tongue for ten minutes."
+
+"Sarah's been my Sunday-night study buddy since we were five," Megan explained to the room, "so she was always getting a vote."
+
+"Here's my vote," Sarah said warmly. "I finish my CCHR prerequisites in Virginia Beach this year and next, and then I'm transferring straight into VDU Psychology. So you three Admirals keep the corner table at Monarch Commons warm, and every Friday until I officially get my own Dominion Pass, I'm driving up Interstate 264 to claim the fourth chair."
+
+<aac>Fourth chair is reserved,</aac> Alex answered immediately, and Chloé laughed out loud as all four parents exchanged looks that said they had expected nothing less.
+
 ***
 
 #### Carefree Ferry Across Elliott Bay
@@ -4909,21 +4939,25 @@ Salt spray glittered like spun glass in the July 2003 sunshine as the broad gree
 
 Back home in Virginia Beach, Megan's bookshelves and senior business binders were already unpacked inside the Millers' spare bedroom on Lisa Court, twin freshman VDU Dominion Pass ID cards sat tucked in Alex's and Chloé's wallets, and Alex's official OEA freshman vehicle exemption packet was already approved and filed for late August.
 
-Standing on the open forward passenger deck with zero ticking countdown clock between them, the three of them leaned side by side along the white steel rail—watching the futuristic saucer of the Century Spire gleam above the steep waterfront hills while snow-dusted peaks framed the blue horizon behind them.
+Standing on the open forward passenger deck with zero ticking countdown clock between them, the four of them leaned side by side along the white steel rail—watching the futuristic saucer of the Century Spire gleam above the steep waterfront hills while snow-dusted peaks framed the blue horizon behind them. Sarah had cashed in a summer of babysitting money to come along the moment Megan mentioned the trip, and she had spent most of the flight with her forehead against the window, watching for the Cascades.
 
 "Alright, I'll give you guys credit," twenty-one-year-old Megan declared, sipping hot cocoa from a paper galley cup after their laughing morning expedition through the bustling flower stalls, flying fish counters, and warm cinnamon-apple pastries of Babushka's at Pioneer Public Market. "Even for a kid born on the South Shore in <say as="Kwin-zee">Quincy</say>, that <say as="harbor">hahbah</say> view is dead-on gorgeous. When we come back out here with VDU degrees in our pockets, this town is going to make a wicked good headquarters."
 
+Sarah pointed past the bow, north up the glittering water toward a far blue haze. "Two and a half hours that way and you're in Coquitlam," she said softly. "I haven't smelled air like this since kindergarten. I'm just saying, if this headquarters happens, nobody's leaving me in Virginia."
+
+"Nobody was ever leaving you anywhere, Jenkins," Megan said, hooking an arm around her best friend's shoulders.
+
 "Did you see Alex's face when that fishmonger threw a twelve-pound salmon right over the counter toward us?" Chloé giggled, warming both hands around her steaming cup in the brisk bay breeze. "Even in Québec we keep the fish *inside* the ice case until somebody pays for it!"
 
-<aac>Impressive aerodynamics, questionable food-safety protocol,</aac> Alex deadpanned on his Quantum Note, sending both young women into fresh peals of laughter beside the rail while tourists nearby grinned along with their unmistakable joy.
+<aac>Impressive aerodynamics, questionable food-safety protocol,</aac> Alex deadpanned on his Quantum Note, sending all three young women into fresh peals of laughter beside the rail while tourists nearby grinned along with their unmistakable joy.
 
 Chloé leaned warmly against the side of Alex's spoked manual wheelchair, tucking a stray lock of hair behind her ear as seagulls wheeled effortlessly alongside the upper deck. "<lang="fr-CA" trans="Just think—next month we're crossing Hampton Boulevard together instead of trading still webcam pictures across three time zones,">Pense donc—le mois prochain on traverse Hampton Boulevard ensemble au lieu de s'échanger des photos webcam à travers trois fuseaux horaires,</lang>" she murmured happily to Alex before grinning at Megan. "And fair warning, cousin: Tuesday-Thursday mornings at eight, I claim driver's shift."
 
 Alex tapped the keys of his portable Quantum Note resting securely in his lap, a wide, sun-warmed grin crinkling his eyes behind his glasses.
 
-<aac>Three Admirals on Lisa Court first,</aac> his compact speaker rang out clearly over the hum of the engines. <aac>Cascadia second. Together for both.</aac>
+<aac>Three Admirals and one Admiral-in-waiting on Lisa Court first,</aac> his compact speaker rang out clearly over the hum of the engines. <aac>Cascadia second. All four of us for both.</aac>
 
-Raising three paper cocoa cups toward the approaching Seattle piers as the deep ferry horn echoed across the bay, the trio rolled down the wide gangway side by side—carrying the promise of Puget Sound home in their pockets without a single goodbye in sight.
+Raising four paper cocoa cups toward the approaching Seattle piers as the deep ferry horn echoed across the bay, the four of them rolled and walked down the wide gangway side by side—carrying the promise of Puget Sound home in their pockets without a single goodbye in sight.
 
 # Three Admirals on Hampton Boulevard
 
@@ -4983,13 +5017,19 @@ Out on the sunlit patio outside Monarch Commons afterward, Megan clinked her ice
 
 <aac>Count on it,</aac> Alex typed dryly, earning a bright laugh from both women as golden oak leaves drifted across their notes.
 
+By three-thirty that same Friday, the fourth chair at their table was filled. True to her October promise, Sarah Jenkins had driven up Interstate 264 straight from her last CCHR class in Virginia Beach, and when Megan told her what had happened in the atrium, Sarah set down her iced tea, walked around the table, and hugged Alex hard from behind his chair.
+
+"Four seconds on the wheel locks," Sarah said, settling back into her seat with fierce pride. "Alex, two years ago you would have frozen. That's the whole ballgame right there."
+
+From that week on, Friday afternoons at Monarch Commons belonged to all four of them—Megan's finance case studies, Chloé's phonetics charts, Alex's compiler printouts, and Sarah's psychology flashcards fanned across the same sunlit table until the campus lamps flickered on.
+
 ***
 
 #### Le Réveillon on Lisa Court
 
 Winter Break on Lisa Court felt twice as festive with Megan already living down the hallway and zero airport luggage tags anywhere in sight.
 
-On Christmas Eve, December 24, 2003, with Mémère Madeleine, Uncle David, Aunt Geneviève, Mathieu, and Isabelle visiting from Stanstead—and lifelong friend Sarah Jenkins dropping by early with a tin of homemade shortbread while wearing her Pacific-blue, forest-green, and snow-white Vancouver Cascades knit toque—both neighboring houses echoed with clinking glasses, hot *tourtières*, and fierce cross-border hockey banter. Before heading home to her parents' dinner, Coquitlam-born dual citizen Sarah greeted Mémère Madeleine in effortless Canadian French, backed fellow Canadian Chloé one hundred percent that a winter knit hat is called a toque rather than a beanie, and cheerfully informed both the Boston fans and the Montréal contingent that the Vancouver Cascades were the best hockey team on earth—way better than both Montréal and Boston, *eh*—leaving Alex and Megan defending the Brawlers' honor in matching black-and-gold knit caps while Chloé cheered every Voyageurs rush in rapid-fire Québécois French.
+On Christmas Eve, December 24, 2003, with Mémère Madeleine, Uncle David, Aunt Geneviève, Mathieu, and Isabelle visiting from Stanstead—and Sarah Jenkins arriving at four with her parents, a tin of homemade shortbread, and her Pacific-blue, forest-green, and snow-white Vancouver Cascades knit toque—both neighboring houses echoed with clinking glasses, hot *tourtières*, and fierce cross-border hockey banter. The Jenkinses had happily traded their own quiet holiday supper for a seat at the Masons' long table, and Coquitlam-born dual citizen Sarah greeted Mémère Madeleine in effortless Canadian French, backed fellow Canadian Chloé one hundred percent that a winter knit hat is called a toque rather than a beanie, and cheerfully informed both the Boston fans and the Montréal contingent that the Vancouver Cascades were the best hockey team on earth—way better than both Montréal and Boston, *eh*—leaving Alex and Megan defending the Brawlers' honor in matching black-and-gold knit caps while Chloé cheered every Voyageurs rush in rapid-fire Québécois French and all four of them stayed up past midnight for *Le Réveillon*.
 
 ### Part 2: Courthouse Rings & Paper Armor
 
@@ -5027,7 +5067,7 @@ Sitting around the kitchen island over tall glasses of iced tea, all three Admir
 
 <aac>Or a medical chart,</aac> Alex added coolly without a flicker of fear, keeping his fingers steady on his keys while Chloé rested an amused, protective hand over his shoulder. <aac>Dr. Patel documented congenital azoospermia in my adolescent neurology and urology panel before we even graduated Northwood.</aac>
 
-Confronted forty-eight hours later by James Miller's downtown Norfolk family-law counsel—armed with certified clinical proof of Alex's congenital biological infertility, sworn VDU eyewitness affidavits from Chloé and Megan backed by the September OEA security incident log, an immediate demand for court-supervised prenatal DNA exclusion testing, and a blistering Cease and Desist notice promising criminal fraud prosecution—Vera's attorney withdrew on the spot. Portsmouth went silent forever, leaving the three VDU Admirals completely free to chase honors cords and open summer horizons.
+Confronted forty-eight hours later by James Miller's downtown Norfolk family-law counsel—armed with certified clinical proof of Alex's congenital biological infertility, sworn VDU eyewitness affidavits from Chloé and Megan backed by the September OEA security incident log, an immediate demand for court-supervised prenatal DNA exclusion testing, and a blistering Cease and Desist notice promising criminal fraud prosecution—Vera's attorney withdrew on the spot. Portsmouth went silent forever. That same week, a thick envelope from the VDU registrar confirmed Sarah's fall transfer into the Psychology program, and the four of them celebrated both letters with one cake around the Lisa Court kitchen island—three Admirals and one about to become the fourth, completely free to chase honors cords and open summer horizons.
 
 # Standing Tall at VDU & Bound for Cascadia
 
@@ -5045,7 +5085,7 @@ With a gentle hydraulic kneel, the wide aluminum ramp unfolded onto the pavement
 
 "Delivery van's already <say as="parked">pahked</say> by the courtyard, cuz!" twenty-three-year-old Megan Carter called excitedly, locking her blue Holt sedan one space over with a stack of VDU Commencement programs tucked under her arm while lifelong friend Sarah Jenkins—dropping by from her parents' Virginia Beach house after turning in her final VDU senior psychology capstone—hurried up the walkway beside her carrying a celebratory bakery box.
 
-Since Megan's *Magna Cum Laude* graduation from VDU's Vance College of Business in December 2003 and the trio's Spring 2004 move from their cozy year under the Lisa Court umbrella into their own accessible two-bedroom Tidewater apartment with three oak desks arranged in a U-shape—where Sarah, after transferring smoothly from CCHR into VDU's Psychology program, joined them twice a week for study dinners and wistful talk about returning to the Pacific Northwest after May 2006—none of them had taken their foot off the gas. While Megan launched her full-time career as a sharp-eyed technical writer, Alex and Chloé had combined their Northwood High AP credits with two consecutive VDU summer sessions to complete their full one-hundred-twenty-credit Virginia Dominion Bachelor's degrees on an accelerated three-year honors track—already accepted into North Pacific University's advanced honors and graduate research fellowships in Seattle for Autumn 2006.
+Since Megan's *Magna Cum Laude* graduation from VDU's Vance College of Business in December 2003 and the trio's Spring 2004 move from their cozy year under the Lisa Court umbrella into their own accessible two-bedroom Tidewater apartment with three oak desks arranged in a U-shape and a fourth pulled into the open end for Sarah—who transferred smoothly from CCHR into VDU's Psychology program that fall, rode the silver Wayfarer up Interstate 264 with Alex and Chloé most weekday mornings, kept a spare key on her ring, and talked more wistfully every semester about returning to the Pacific Northwest after May 2006—none of them had taken their foot off the gas. While Megan launched her full-time career as a sharp-eyed technical writer, Alex and Chloé had combined their Northwood High AP credits with two consecutive VDU summer sessions to complete their full one-hundred-twenty-credit Virginia Dominion Bachelor's degrees on an accelerated three-year honors track—already accepted into North Pacific University's advanced honors and graduate research fellowships in Seattle for Autumn 2006.
 
 First, though, came the victory they had spent nearly twelve months prying out of Pinnacle Health Assurance's hands.
 
@@ -5095,7 +5135,7 @@ Alex rested his warm hand steadily over hers on the dock rail, tapping a quiet r
 
 <aac>The hill wasn't steep once we climbed it together,</aac> his voice answered gently across the water. <aac>And now all four of us get to see what awaits on the other side of the Cascades.</aac>
 
-By mid-August 2006, surrounded by taped moving cartons stacked neatly in their living room—with a brand-new Pacific-blue-and-forest-green teal ceramic mug wrapped safely beside Alex's blue, Chloé's green, and Megan's yellow mugs—all four co-tenants signed their names across the overnight courier lease for a spacious, step-free ground-floor corner three-bedroom apartment at Cedar Park in Lynnwood, Washington: primary accessible suite for Alex and Chloé, sunlit bedrooms for Megan and Sarah, and a wide four-desk collaborative den alcove ten minutes from the Lynnwood Transit Center's express TAPS buses into NPU, twenty minutes across Lake Washington from Megan's newly accepted senior technical-writing post at Quantum Corporation in Redmond, and fifteen minutes from Sarah's new community behavioral-health and family-advocacy position in Snohomish County.
+By mid-August 2006, surrounded by taped moving cartons stacked neatly in their living room—with Sarah's well-loved Pacific-blue-and-forest-green teal ceramic mug, which had lived in their cupboard since the week they moved in, finally wrapped safely in the same box as Alex's blue, Chloé's green, and Megan's yellow mugs—all four co-tenants signed their names across the overnight courier lease for a spacious, step-free ground-floor corner three-bedroom apartment at Cedar Park in Lynnwood, Washington: primary accessible suite for Alex and Chloé, sunlit bedrooms for Megan and Sarah, and a wide four-desk collaborative den alcove ten minutes from the Lynnwood Transit Center's express TAPS buses into NPU, twenty minutes across Lake Washington from Megan's newly accepted senior technical-writing post at Quantum Corporation in Redmond, and fifteen minutes from Sarah's new community behavioral-health and family-advocacy position in Snohomish County.
 
 "Three vehicles, four signatures, zero looking back—that route map looks <say as="wicked smart">wicked smaht</say>, cuz," Megan grinned on Sunday night before their dawn launch from Lisa Court, checking the five-day cross-country convoy itinerary for the silver Holt Wayfarer, her blue Holt sedan, and Sarah's silver Holt sedan glowing on Alex's Quantum World-Trekker map software.
 
@@ -5161,6 +5201,16 @@ She pressed the speaker button and set the phone beside Emily's saucer. On the s
 
 Emily pressed two fingers to her lips, her eyes glistening as she looked from the speakerphone to her son's transformed face. A minute ago, Alex had looked as though someone were reading him a prison sentence. Now he was sitting straight up in his manual chair, nodding so hard his glasses slipped slightly down his nose.
 
+"Okay, and now the other half of the plan," Megan went on, "because I'm not the only one on this call. Say hi, Jenkins."
+
+"Hi, everybody!" Sarah Jenkins's bright voice joined in from Megan's study lounge, where the two best friends had been splitting a pizza over Sunday-night notes as they had since kindergarten. "So, Mr. Miller, here's the thing nobody's mentioned yet. I'm already taking classes at CCHR Virginia Beach, and I live with my parents fifteen minutes from Lisa Court. My route to campus goes right past your mailbox. If Megan's driving Chloé north to Norfolk every morning, then I'm driving Alex to CCHR. His chair fits in my trunk, I already know which elevators work, and we'll be in half the same gen-ed classes anyway."
+
+For a heartbeat, nobody in the living room spoke. Then Chloé laughed in pure delight, Sophie clapped her hands together, and Alex's fingers flew across his keys.
+
+<aac>Two cars. Two campuses. Four of us. Zero dorms.</aac>
+
+"That's the math," Megan said with deep <say as="Kwin-zee">Quincy</say> satisfaction.
+
 <aac>Dad. Mom,</aac> Alex typed rapidly. <aac>Seattle isn't running away. Cascade Mountains have been there a million years. They can wait four more until we all have our degrees.</aac>
 
 Sophie looked at Thomas, speaking softly in the rapid, musical Québécois French that always emerged when her heart was full. "<lang="fr-CA" trans="Thomas, look at the two of them. We were trying to solve a math equation by dividing the thing that makes them strong.">Thomas, regarde-les tous les deux. On essayait de régler une équation en divisant exactement ce qui fait leur force.</lang>"
@@ -5175,9 +5225,9 @@ James reached across the coffee table and clapped a warm, steady hand over Alex'
 
 "Name it," Sophie laughed, wiping a tear from her cheek.
 
-"Instead of spending airfare flying back and forth in tears next winter," Chloé said, grinning at Alex and then down at the speakerphone, "the three of us take a real, carefree graduation trip out to Puget Sound in July. Just for fun. To scout the future without anybody having to stay behind at the gate."
+"Instead of spending airfare flying back and forth in tears next winter," Chloé said, grinning at Alex and then down at the speakerphone, "the four of us take a real, carefree graduation trip out to Puget Sound in July. Just for fun. To scout the future without anybody having to stay behind at the gate."
 
-"Shotgun on the ferry deck!" Megan cheered through the tiny speaker, and the entire living room dissolved into relieved, overlapping laughter.
+"Shotgun on the ferry deck!" Megan cheered through the tiny speaker, while Sarah shouted, "I call the window seat—I haven't seen the Pacific Northwest since kindergarten!" and the entire living room dissolved into relieved, overlapping laughter.
 
 ***
 
@@ -5189,25 +5239,27 @@ Behind them, the jagged, snow-streaked Olympic peaks stood etched against a clou
 
 "Okay, I officially retract every skeptical East Coast comment I ever made about Washington weather," Megan announced, leaning her elbows against the white steel deck rail beside Alex's manual wheelchair while shielding her eyes against the dazzle off the water. "Even for a kid born on the South Shore in <say as="Kwin-zee">Quincy</say>, this <say as="harbor">hahbah</say> breeze is dead-on perfect. It is seventy-three degrees in mid-July, there is zero Tidewater humidity trying to melt my kneecaps, and that mountain back there looks fake. Like somebody painted it onto a movie backdrop."
 
-Chloé laughed, stepping up to Alex's other side with three paper cups of steaming hot cocoa from the galley counter balanced neatly in a cardboard carrier. She handed one to Megan, tucked a napkin under Alex's cup as she slotted it into his wheelchair's side holder, and claimed the third for herself. "<lang="fr-CA" trans="Wait until January before you sign a blood oath about the weather, cousin,">Attends au mois de janvier avant de signer un pacte de sang sur la météo, cousine,</lang>" she teased, before translating with a wink, "Though I have to admit, Seattle is definitely showing off for us."
+Chloé laughed, stepping up to Alex's other side with four paper cups of steaming hot cocoa from the galley counter balanced neatly in a cardboard carrier. She handed one to Megan and one to Sarah, tucked a napkin under Alex's cup as she slotted it into his wheelchair's side holder, and claimed the fourth for herself. "<lang="fr-CA" trans="Wait until January before you sign a blood oath about the weather, cousin,">Attends au mois de janvier avant de signer un pacte de sang sur la météo, cousine,</lang>" she teased, before translating with a wink, "Though I have to admit, Seattle is definitely showing off for us."
 
-Alex took a slow, contented sip of the rich chocolate, letting the steady diesel thrum of the ferry deck vibrate up through his footrests. His Northwood High diploma was sitting safely in a frame on his bedroom bookshelf back on Lisa Court. Orientation packets for CCHR Virginia Beach and Chloé's freshman fall schedule at VDU were waiting neatly on their desks at home. Nobody was crying into a suitcase tomorrow morning. Tomorrow afternoon, all three of them were boarding the exact same Gateway Airlines flight back to Norfolk together.
+Alex took a slow, contented sip of the rich chocolate, letting the steady diesel thrum of the ferry deck vibrate up through his footrests. His Northwood High diploma was sitting safely in a frame on his bedroom bookshelf back on Lisa Court. Orientation packets for CCHR Virginia Beach and Chloé's freshman fall schedule at VDU were waiting neatly on their desks at home. Nobody was crying into a suitcase tomorrow morning. Tomorrow afternoon, all four of them were boarding the exact same Gateway Airlines flight back to Norfolk together.
+
+A few feet down the rail, Sarah stood with her face tipped into the wind, eyes closed, breathing in the cold pine and salt like someone tasting a memory. "Two and a half hours north and I'd be standing in the hospital parking lot where I was born," she said quietly when she opened her eyes. "I didn't know how much I missed this air until right now."
 
 He tapped the keys of his Quantum Note resting in his lap.
 
 <aac>Look at the ramp on Pier 52,</aac> the compact speaker voiced clearly over the cry of the gulls. <aac>Wide enough for two chairs side by side. And low-floor TAPS buses waiting right outside the terminal.</aac>
 
-"I saw them when we walked down from Pioneer Public Market!" Chloé said, her face lighting up as she leaned her shoulder affectionately against his upper arm. An hour earlier, the three of them had rolled through the bustling brick arcade of Pioneer Public Market, laughing as fishmongers hurled whole silver salmon over the ice counters and splitting warm cinnamon-apple and beef-and-cheese pastries outside Babushka's without checking a watch once. "You're already mapping out bus transfers in your head, aren't you, Miller?"
+"I saw them when we walked down from Pioneer Public Market!" Chloé said, her face lighting up as she leaned her shoulder affectionately against his upper arm. An hour earlier, the four of them had rolled through the bustling brick arcade of Pioneer Public Market, laughing as fishmongers hurled whole silver salmon over the ice counters and splitting warm cinnamon-apple and beef-and-cheese pastries outside Babushka's without checking a watch once. "You're already mapping out bus transfers in your head, aren't you, Miller?"
 
 <aac>Research,</aac> Alex typed, a crooked, unguarded grin tugging at his lips. <aac>For 2006. When we come back with a moving van instead of carry-on bags.</aac>
 
-Megan turned from the railing, studying the two eighteen-year-olds side by side in the bright Puget Sound sunshine—Alex relaxed, sun-warmed, and completely secure; Chloé radiant and untroubled, her arm looped naturally around his push-handle as the ferry horn sounded a deep, resonant blast for the slip.
+Megan turned from the railing, studying the two eighteen-year-olds side by side in the bright Puget Sound sunshine—Alex relaxed, sun-warmed, and completely secure; Chloé radiant and untroubled, her arm looped naturally around his push-handle as the ferry horn sounded a deep, resonant blast for the slip—and then her best friend, still gazing north up the water.
 
-"Deal," Megan said, raising her cocoa cup toward the approaching skyline. "Three years in Tidewater to stack up degrees, build up a war chest, and get my <say as="wicked smart">wicked smaht</say> cousin upgraded tech. Then Cascadia won't know what hit it."
+"Deal," Megan said, raising her cocoa cup toward the approaching skyline. "Three years in Tidewater to stack up degrees, build up a war chest, and get my <say as="wicked smart">wicked smaht</say> cousin upgraded tech. Then Cascadia won't know what hit it—and Jenkins gets to come home."
 
-Chloé clinked her paper cup gently against Megan's, then tapped both against Alex's cup on his armrest. "<lang="fr-CA" trans="To the Tidewater Pact—and to coming back together.">Au pacte de Tidewater—et à notre retour ensemble.</lang>"
+Chloé clinked her paper cup gently against Megan's and Sarah's, then tapped all three against Alex's cup on his armrest. "<lang="fr-CA" trans="To the Tidewater Pact—and to coming back together, all four of us.">Au pacte de Tidewater—et à notre retour ensemble, tous les quatre.</lang>"
 
-As the ferry glided smoothly between the timber pilings and the hydraulic passenger gangway lowered onto the Seattle dock, Alex unlocked his brakes and rolled forward between his two favorite people in the world, savoring a horizon that held nothing to fear and everything to build.
+As the ferry glided smoothly between the timber pilings and the hydraulic passenger gangway lowered onto the Seattle dock, Alex unlocked his brakes and rolled forward with Chloé at his side and Megan and Sarah a half step behind, savoring a horizon that held nothing to fear and everything to build.
 
 # Monarch Commons & Unbroken Sanctuary
 
@@ -5235,7 +5287,7 @@ Alex braked cleanly and brought his right hand up to his keypad, already typing 
 
 Vera's head snapped up, her fingers jerking off the rubber grip as if it had turned red-hot.
 
-Walking side by side up the library ramp from Megan's parked Holt sedan in the visitor lane were eighteen-year-old Chloé Mason—wearing a navy Virginia Dominion University sweatshirt with her linguistics satchel slung across her chest—and twenty-one-year-old Megan in tailored senior-seminar slacks, joined two paces to the right by Sarah Jenkins hugging her Introductory Psychology binder below the Pacific-blue, forest-green, and snow-white Vancouver Cascades enamel pin on her backpack strap. True to her October promise, Megan had canceled her Dominion Village dorm contract well before VDU's spring deadline and moved into the Millers' spare bedroom on Lisa Court for her senior year, using her VDU senior commuter parking hangtag to chauffeur car-barred freshman Chloé up and down Interstate 264 every weekday before swinging by CCHR on Fridays to collect Alex.
+Walking side by side up the library ramp from Megan's parked Holt sedan in the visitor lane were eighteen-year-old Chloé Mason—wearing a navy Virginia Dominion University sweatshirt with her linguistics satchel slung across her chest—and twenty-one-year-old Megan in tailored senior-seminar slacks, joined two paces to the right by Sarah Jenkins hugging her Introductory Psychology binder below the Pacific-blue, forest-green, and snow-white Vancouver Cascades enamel pin on her backpack strap. True to her October promise, Megan had canceled her Dominion Village dorm contract well before VDU's spring deadline and moved into the Millers' spare bedroom on Lisa Court for her senior year, using her VDU senior commuter parking hangtag to chauffeur car-barred freshman Chloé up and down Interstate 264 every weekday—while Sarah, equally true to hers, pulled into the Lisa Court driveway at eight-fifteen every morning to fold Alex's chair into her trunk and drive him to CCHR, and on Fridays the two cars met at the library turnaround so all four of them could ride north together for lunch.
 
 "Excuse me?" Vera blinked, her syrupy smile stiffening at the corners as Chloé stepped effortlessly to Alex's right wheel and rested two fingers lightly, respectfully against her own wrist until Alex looked up and smiled at her in unmistakable relief.
 
@@ -5249,17 +5301,17 @@ Alex didn't flinch, and he didn't look down. Having his entire circle standing i
 
 A couple of passing students glanced over at the unmistakable firmness of the synthesized dismissal. Color surged up Vera's neck. For half a second she opened her mouth as if to argue with Chloé instead, caught the twin wall of ice in Chloé's hazel eyes and Megan's folded arms, and spun on her heel toward Lot B without another word.
 
-Megan let out a slow whistle under her breath, her warm <say as="Kwin-zee">Quincy</say> cadence full of gratitude as she bumped Sarah's shoulder. "Remind me to buy Sarah an extra iced mocha, cuz. When Sarah mentioned at midweek study group that somebody in Student Development was getting wicked weird and territorial, she wasn't exaggerating—and there's no shot Vera tries that stunt twice."
+Megan let out a slow whistle under her breath, her warm <say as="Kwin-zee">Quincy</say> cadence full of gratitude as she bumped Sarah's shoulder. "Remind me to buy Sarah an extra iced mocha, cuz. When Sarah mentioned on the drive home Tuesday that somebody in Student Development was getting wicked weird and territorial, she wasn't exaggerating—and there's no shot Vera tries that stunt twice."
 
 <aac>Wait two minutes,</aac> Alex typed calmly, pivoting his chair back toward the faculty wing. <aac>Letting Dr. Albright know I want a different table group starting Monday. Paper trail first. Lunch second.</aac>
 
 "That's my brilliant partner," Chloé grinned, squeezing his shoulder proudly.
 
-Thirty-five minutes later, CCHR's drama might as well have belonged to another planet. Beneath a canopy of golden-leafed Tidewater oaks outside Monarch Commons on VDU's Hampton Boulevard quad, the three of them claimed a wide sunlit brick courtyard table scattered with iced teas, deli wraps, Chloé's spiral French phonetics notebook, and two open MagnaByte laptops.
+Thirty-five minutes later, CCHR's drama might as well have belonged to another planet. Beneath a canopy of golden-leafed Tidewater oaks outside Monarch Commons on VDU's Hampton Boulevard quad, the four of them claimed a wide sunlit brick courtyard table scattered with iced teas, deli wraps, Chloé's spiral French phonetics notebook, Sarah's psychology flashcards, and two open MagnaByte laptops.
 
 "<lang="fr-CA" trans="Alright, Monsieur Miller, quiz me on alveolar trill transcriptions before my two o'clock tutorial or I'm stealing half your kettle chips,">Bon, Monsieur Miller, interroge-moi sur les transcriptions avant mon cours de deux heures sinon je vole la moitié de tes croustilles,</lang>" Chloé laughed, nudging her notebook toward his lap tray while campus life hummed easily around them.
 
-Megan stretched her legs out in the warm autumn sun, watching Alex cue up a practice prompt in flawless Québécois French on his device, both eighteen-year-olds laughing so hard over a mangled tongue twister that passersby smiled along with them. Keeping the trio twenty minutes apart instead of three thousand miles apart hadn't merely spared them homesickness; it had made them untouchable.
+Megan stretched her legs out in the warm autumn sun beside Sarah, watching Alex cue up a practice prompt in flawless Québécois French on his device, both eighteen-year-olds laughing so hard over a mangled tongue twister that passersby smiled along with them. Splitting the four of them across two campuses twenty minutes apart instead of three thousand miles apart hadn't merely spared them homesickness; it had made them untouchable.
 
 ***
 
@@ -5269,7 +5321,7 @@ By nine o'clock on Christmas Eve, the Mason house on Lisa Court smelled glorious
 
 In the living room, Uncle David Leclerc threw both hands into the air at the television screen as a Boston Brawlers defenseman cleared the puck cleanly out of the crease against the Montréal Voyageurs. "<lang="fr-CA" trans="Referee, open your eyes! That was interference in two languages!">Arbitre, ouvre tes yeux! C'était de l'obstruction dans les deux langues!</lang>"
 
-On the sofa, Alex and Megan—wearing matching black-and-gold Brawlers knit caps—solemnly tapped knuckles over a plate of sugar cookies while Chloé groaned and tossed a crumpled red ribbon harmlessly onto Alex's lap. Only an hour earlier, lifelong friend Sarah Jenkins had stopped by in her Pacific-blue, forest-green, and snow-white Vancouver Cascades knit toque to drop off warm gingerbread before heading home to her parents' Christmas Eve dinner—greeting Mémère Madeleine in effortless Canadian French, backing fellow Canadian Chloé one hundred percent that a winter knit hat is called a toque rather than a beanie, and cheerfully reminding both the Boston fans and the Montréal household that her Coquitlam-born loyalty belonged to the Vancouver Cascades, the best hockey team on earth and way better than both Montréal and Boston, *eh*.
+On the sofa, Alex and Megan—wearing matching black-and-gold Brawlers knit caps—solemnly tapped knuckles over a plate of sugar cookies while Chloé groaned and tossed a crumpled red ribbon harmlessly onto Alex's lap. Wedged into the armchair beside them in her Pacific-blue, forest-green, and snow-white Vancouver Cascades knit toque sat Sarah Jenkins, who had arrived at four with her parents and a tray of warm gingerbread and had no intention of leaving before midnight. She had greeted Mémère Madeleine in effortless Canadian French, backed fellow Canadian Chloé one hundred percent that a winter knit hat is called a toque rather than a beanie, and was now cheerfully reminding both the Boston fans and the Montréal household that her Coquitlam-born loyalty belonged to the Vancouver Cascades, the best hockey team on earth and way better than both Montréal and Boston, *eh*.
 
 ### Part 2: A Practical Covenant & Crushed on Paper
 
@@ -5305,9 +5357,9 @@ On Monday morning, January 5, 2004, inside a sunlit chamber at the Virginia Beac
 
 The final, pathetic postscript from Vera Kowalski arrived in the Millers' mailbox on a breezy Tuesday afternoon in April 2004 inside a stiff cream envelope bearing a Portsmouth return address.
 
-Alex and Chloé were across town studying in the CCHR computer lab when James Miller slit the envelope open at the kitchen counter. Inside was a two-page demand letter co-signed by Vera and her mother, Robyn Kowalski, claiming Vera was pregnant from the previous autumn and threatening public humiliation unless the Miller family agreed to immediate financial support.
+Alex and Chloé were across town studying in the CCHR computer lab with Sarah when James Miller slit the envelope open at the kitchen counter. Inside was a two-page demand letter co-signed by Vera and her mother, Robyn Kowalski, claiming Vera was pregnant from the previous autumn and threatening public humiliation unless the Miller family agreed to immediate financial support.
 
-When Alex, Chloé, and Megan came home together at five o'clock—Megan pulling her Holt sedan into the Lisa Court driveway after their afternoon campus run—and read the letter around the Millers' kitchen island, Megan actually stared at the page in stunned, incredulous silence before bursting into a sharp bark of laughter.
+When Alex, Chloé, and Megan came home together at five o'clock—Megan pulling her Holt sedan into the Lisa Court driveway after their afternoon campus run, with Sarah's car right behind—and read the letter around the Millers' kitchen island, Megan actually stared at the page in stunned, incredulous silence before bursting into a sharp bark of laughter.
 
 "Wait a second," Megan said, her native <say as="Kwin-zee">Quincy</say> cadence sharpening with disbelief as she pointed at the date Vera had cited. "She never even got Alex out of the CCHR courtyard! Does she seriously not know that four witnesses watched him shut her down in broad daylight outside the library—or is she just banking on Uncle James writing a hush-money check out of embarrassment? No shot that bluff lasts forty-eight hours, cuz."
 
@@ -5317,7 +5369,7 @@ James didn't even raise his voice. "We don't negotiate with extortionists," he s
 
 By Thursday afternoon, James Miller's downtown Norfolk family-law attorney had dispatched a courier-delivered legal packet directly to Portsmouth: a certified physician's affidavit confirming Alex's pre-existing, medically documented infertility, sworn campus witness statements from Megan Carter and Sarah Jenkins alongside Dr. Albright's September seminar log, and a formal, blistering Cease and Desist notice promising immediate criminal fraud and harassment referrals if Vera or Robyn Kowalski ever contacted Alex, Chloé, or any member of their families again.
 
-Silence fell out of Portsmouth like a slammed vault door. Alex never laid eyes on Vera Kowalski again, turning back to his compiler code beside his wife and cousin without losing a single night's sleep.
+Silence fell out of Portsmouth like a slammed vault door. Alex never laid eyes on Vera Kowalski again, turning back to his compiler code beside his wife, his cousin, and the friend who drove him to campus every morning, without losing a single night's sleep.
 
 # Standing Tall in Tidewater
 
@@ -5333,11 +5385,11 @@ With a whisper-quiet hydraulic whirr, the sliding passenger door of their silver
 
 Inside the lowered cabin, twenty-one-year-old Alex Miller released his floor tie-downs with the press of a console switch and rolled effortlessly down the ramp onto the sidewalk—no disassembled wheels, no lifted frame in the trunk of Chloé's retired Horizon Avalon, just clean, unassisted motion from curb to doorway.
 
-"Every single time that ramp folds down, I feel like cheering," Chloé laughed, locking the minivan with a chirp of her keyring—now adorned with her own upperclassman VDU commuter parking permit—while Megan hopped out of the passenger seat carrying a bakery box tied in blue twine. After spending the entire 2003–2004 academic year happily quartered together under the Lisa Court umbrella while December VDU *Magna Cum Laude* graduate Megan lived in the Millers' spare bedroom and finished her spring technical-communication certificate, their May 2004 move into their accessible two-bedroom Buckner Boulevard apartment had turned their spare room's U-shaped trio of desks into a powerhouse household—Chloé finishing her upper-division linguistics thesis, Alex acing his cross-enrolled VDU systems courses, Megan working full-time as a sharp-eyed technical writer, and lifelong friend Sarah Jenkins dropping over twice a week from her parents' Virginia Beach home after transferring from CCHR into VDU's Psychology program and hinting ever more warmly that she planned to head back home to the Pacific Northwest once she earned her B.S. in May 2006.
+"Every single time that ramp folds down, I feel like cheering," Chloé laughed, locking the minivan with a chirp of her keyring—now adorned with her own upperclassman VDU commuter parking permit—while Megan hopped out of the passenger seat carrying a bakery box tied in blue twine. After spending the entire 2003–2004 academic year happily quartered together under the Lisa Court umbrella while December VDU *Magna Cum Laude* graduate Megan lived in the Millers' spare bedroom and finished her spring technical-communication certificate, their May 2004 move into their accessible two-bedroom Buckner Boulevard apartment had turned their spare room's U-shaped trio of desks—plus a fourth pulled into the open end of the U—into a powerhouse household: Chloé finishing her upper-division linguistics thesis, Alex acing his cross-enrolled VDU systems courses, Megan working full-time as a sharp-eyed technical writer, and Sarah Jenkins, who had driven Alex to CCHR every single morning of freshman year, still sleeping at her parents' Virginia Beach home but spending nearly every evening at that fourth desk after transferring from CCHR into VDU's Psychology program, hinting ever more warmly that she planned to head back home to the Pacific Northwest once she earned her B.S. in May 2006.
 
 Better still, parked two spaces down from their gleaming Wayfarer sat the tall white commercial sprinter van they had fought eleven relentless months to bring to their curb.
 
-Upstairs in their living room—where blue, green, and yellow ceramic mugs lined the kitchen drying rack—James, Emily, Thomas, and Sophie rose eagerly from the sofa as mobility technician Dave finished peeling the protective plastic off two towering deliveries: a matte-black Quantum Glide motorized wheelchair and a crisp new Quantum Communicator Pro V running Quantum OS XN Professional with full English, Québécois French, and Metropolitan French voices pre-installed.
+Upstairs in their living room—where blue, green, yellow, and Sarah's Pacific-blue-and-forest-green teal ceramic mugs lined the kitchen drying rack—James, Emily, Thomas, and Sophie rose eagerly from the sofa alongside Sarah as mobility technician Dave finished peeling the protective plastic off two towering deliveries: a matte-black Quantum Glide motorized wheelchair and a crisp new Quantum Communicator Pro V running Quantum OS XN Professional with full English, Québécois French, and Metropolitan French voices pre-installed.
 
 When Pinnacle Health Assurance had rubber-stamped its predictable initial denial the previous summer—claiming a motorized standing function was "not medically necessary" and Alex's aging five-year-old Communicator XT remained "functional"—they had miscalculated badly. They hadn't realized Alex lived with a professional technical writer and a fearless bilingual researcher. Over steaming pots of coffee at their kitchen table, Megan had translated Chloé's fierce documentation and Alex's physical-therapy evaluations—proving how passive supported standing with molded knee bolsters and thoracic harnessing prevents spastic hip and hamstring contractures, offloads sitting pressure, preserves bone density, and decompresses breathing—into forty-two pages of airtight regulatory citations until Pinnacle Health Assurance capitulated in full.
 
@@ -5357,9 +5409,9 @@ With the reclined column and straps carrying every ounce of his frame, Alex brou
 
 <aac>Chloé... I can see your eyes,</aac> the rich, natural voice spoke softly.
 
-Chloé laughed through her tears, pressing her forehead briefly to his shoulder before Alex kept one hand in hers and opened his left arm toward Megan. Megan crossed the carpet in two strides and hugged her cousin fiercely—the girl who had guarded him on elementary playgrounds and dismantled insurance bureaucracy line by line—before Alex drew Chloé back under his right arm, locking both women into a tight, unshakeable three-person embrace while all four parents wept openly on the sofa behind them.
+Chloé laughed through her tears, pressing her forehead briefly to his shoulder before Alex kept one hand in hers and opened his left arm toward Megan. Megan crossed the carpet in two strides and hugged her cousin fiercely—the girl who had guarded him on elementary playgrounds and dismantled insurance bureaucracy line by line—before Alex drew Chloé back under his right arm, locking both women into a tight, unshakeable embrace and catching Sarah's eye over Megan's shoulder until she laughed through her tears and stepped in to make it four, while all four parents wept openly on the sofa behind them.
 
-That Sunday night, nobody squinted around a small laptop screen. After Alex stood tall at the kitchen counter himself—opening the upper cabinet to take down three tall glasses and pouring each one full of ice-cold milk with Megan's steady hand resting lightly beside his—he docked by the sofa, slid their battered DVD of *Galaxy Marauders 3* into the new optical drive on his Quantum Communicator Pro V, toggled on the closed captions so every cheesy laser-battle line stayed crystal clear, and grinned as Chloé and Megan curled up against both of his shoulders.
+That Sunday night, nobody squinted around a small laptop screen. After Alex stood tall at the kitchen counter himself—opening the upper cabinet to take down four tall glasses and pouring each one full of ice-cold milk with Megan's steady hand resting lightly beside his—he docked by the sofa, slid their battered DVD of *Galaxy Marauders 3* into the new optical drive on his Quantum Communicator Pro V, toggled on the closed captions so every cheesy laser-battle line stayed crystal clear, and grinned as Chloé and Megan curled up against both of his shoulders and Sarah claimed the armchair before heading home to her parents' house.
 
 ***
 
@@ -5381,7 +5433,7 @@ Before packing up their East Coast life, there was one non-negotiable victory la
 
 By the second week of August 2006, the living room on Buckner Boulevard had become a neat canyon of taped moving cartons labeled in Megan's unmistakable block print.
 
-Spread across the center of their dining table—right beside four iced coffees in Alex's blue mug, Chloé's green mug, Megan's yellow mug, and Sarah's brand-new Pacific-blue-and-forest-green teal mug before those, too, went into bubble wrap—lay a thick overnight courier packet from Snohomish County, Washington.
+Spread across the center of their dining table—right beside four iced coffees in Alex's blue mug, Chloé's green mug, Megan's yellow mug, and Sarah's well-loved Pacific-blue-and-forest-green teal mug that had lived in their cupboard since the day they moved in, before all four went into the same bubble-wrapped box—lay a thick overnight courier packet from Snohomish County, Washington.
 
 "Ground-floor corner three-bedroom at Cedar Park in Lynnwood," Chloé read aloud, tracing the architectural floor plan with the tip of her pen while Alex leaned in at table height beside her. "Zero threshold steps from the reserved van stall right outside our building, thirty-six-inch interior doorways, roll-under bathroom vanity in our primary suite, two sunny bedrooms down the hall for Meg and Sarah, a wide den alcove ready for all four desks, and a ten-minute sidewalk roll from the Lynnwood Transit Center so TAPS express buses can shoot us straight into downtown Seattle whenever we don't feel like driving."
 
@@ -6452,7 +6504,7 @@ Sitting in his spoked manual wheelchair with his back turned comfortably toward 
 
 <aac>Two against one and you are still going to lose by fifty points,</aac> his synthesized voice shot back, earning an immediate outraged groan from his older cousin and a delighted laugh from Sarah as she tucked her feet under her on the sofa in a festive cranberry-red sweater.
 
-Across the winter-green lawn next door, every window of the Mason house already shone warm against the crisp overcast afternoon. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had rolled down I-64 from Stanstead late the evening before, and since noon Emily Miller had been over in Sophie Mason's kitchen helping crimp pie crusts around four savory spiced pork *tourtières*. Around one-thirty, Uncle David had popped across the driveway in his Montréal Voyageurs cardigan just long enough to ruffle Alex's hair and make him promise to set the cordless speakerphone right beside the living-room television at eight o'clock Eastern so Chloé wouldn't miss a single goal from her apartment in Lynnwood.
+Across the winter-green lawn next door, every window of the Mason house already shone warm against the crisp overcast afternoon. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had completed the long winter haul south from Stanstead late the evening before—down Interstate 91 to Interstate 95 and the Merritt Parkway, across the Tappan Zee onto the Garden State Parkway and New Jersey Turnpike, over the Delaware Memorial Bridge on Interstate 295 down Delaware Route 1, U.S. 113, and U.S. 13 across the Chesapeake Bay Bridge-Tunnel to Interstate 64, and finally off Indian River Road and Kempsville Road into Lisa Court—and since noon Emily Miller had been over in Sophie Mason's kitchen helping crimp pie crusts around four savory spiced pork *tourtières*. Around one-thirty, Uncle David had popped across the driveway in his Montréal Voyageurs cardigan just long enough to ruffle Alex's hair and make him promise to set the cordless speakerphone right beside the living-room television at eight o'clock Eastern so Chloé wouldn't miss a single goal from her apartment in Lynnwood.
 
 Ten minutes before Megan and Sarah arrived, James Miller—enjoying a rare full Christmas Eve day off from the office—had zipped up his navy wool parka in the front hallway and jingled his car keys.
 
@@ -6863,7 +6915,7 @@ Parked cozily beside the glowing living-room Christmas tree with his back turned
 
 ![Inside the cozy Miller living room on Lisa Court at 2:30 PM on Christmas Eve 2003 beside a glowing brick fireplace and multicolored Christmas tree with the front curtains drawn, eighteen-year-old Alex Miller sits in his spoked manual wheelchair typing with a happy grin on his chunky beige 1999 Quantum Communicator XT laptop across an oak coffee table of mulled cider mugs, soft pretzels, and trivia cards while twenty-one-year-old cousin Megan Carter and friend Sarah Jenkins laugh from the floral sofa.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_christmas_eve_trivia_decoy.jpg#fullwidth)
 
-Next door across the winter lawn, every window of the Mason house glowed golden against the overcast December chill. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had arrived down I-64 from Stanstead the night before, and Emily Miller had been in Sophie's kitchen since noon rolling pastry dough for four spiced pork *tourtières*. Earlier at two-fifteen, James Miller—enjoying a full Christmas Eve holiday off from work—had pulled on his winter parka, jingled his car keys in the foyer, and told Alex he was driving up toward Military Highway to pick up the pre-ordered Chesapeake oysters, bags of ice, and a heavy-duty outdoor extension cord before five o'clock closing traffic backed up every intersection in Virginia Beach.
+Next door across the winter lawn, every window of the Mason house glowed golden against the overcast December chill. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had completed the long haul south from Stanstead the night before—down Interstate 91 to Interstate 95 and the Merritt Parkway, over the Tappan Zee onto the Garden State Parkway and New Jersey Turnpike, across the Delaware Memorial Bridge on Interstate 295 down Route 1, U.S. 113, and U.S. 13 over the Chesapeake Bay Bridge-Tunnel onto Interstate 64, and off Indian River Road and Kempsville Road into the neighborhood—and Emily Miller had been in Sophie's kitchen since noon rolling pastry dough for four spiced pork *tourtières*. Earlier at two-fifteen, James Miller—enjoying a full Christmas Eve holiday off from work—had pulled on his winter parka, jingled his car keys in the foyer, and told Alex he was driving up toward Military Highway to pick up the pre-ordered Chesapeake oysters, bags of ice, and a heavy-duty outdoor extension cord before five o'clock closing traffic backed up every intersection in Virginia Beach.
 
 For the next two hours, Megan and Sarah kept the Millers' living room lively with fierce trivia rounds, terrible *Galaxy Marauders* impressions, and a quick focus check on the desktop USB webcam so they could email Lynnwood a crisp snapshot of the *Réveillon* spread at eight o'clock Eastern. Even with occasional pangs whenever his eyes drifted to the hand-painted wooden snowflake Chloé had hung on the tree in eleventh grade, Alex felt deeply grateful that Megan and Sarah had spent their whole afternoon making sure the house never felt empty.
 
@@ -8440,7 +8492,7 @@ Parked cozily beside the glowing living-room Christmas tree with his back turned
 
 ![Inside the cozy Miller living room on Lisa Court at 2:30 PM on Christmas Eve 2003 beside a glowing brick fireplace and multicolored Christmas tree with the front curtains drawn, eighteen-year-old Alex Miller sits in his spoked manual wheelchair typing with a happy grin on his chunky beige 1999 Quantum Communicator XT laptop across an oak coffee table of mulled cider mugs, soft pretzels, and trivia cards while twenty-one-year-old cousin Megan Carter and friend Sarah Jenkins laugh from the floral sofa.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_christmas_eve_trivia_decoy.jpg#fullwidth)
 
-Next door across the winter lawn, every window of the Mason house glowed golden against the overcast December chill. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had driven down Interstate 64 from Stanstead the evening before, and Emily Miller had been in Sophie's kitchen since noon rolling pastry dough for four spiced pork *tourtières*. Earlier at two-fifteen, James Miller—enjoying a full Christmas Eve holiday off from work—had pulled on his navy winter parka, jingled his car keys in the foyer, and told Alex he was driving up toward Military Highway to pick up the pre-ordered Chesapeake oysters, bags of ice, and a heavy-duty outdoor extension cord before five o'clock holiday traffic backed up every intersection in Virginia Beach.
+Next door across the winter lawn, every window of the Mason house glowed golden against the overcast December chill. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had completed the long winter drive south from Stanstead the evening before—down Interstate 91 to Interstate 95 and the Merritt Parkway, over the Tappan Zee onto the Garden State Parkway and New Jersey Turnpike, across the Delaware Memorial Bridge on Interstate 295 down Route 1, U.S. 113, and U.S. 13 over the Chesapeake Bay Bridge-Tunnel onto Interstate 64, and off Indian River Road and Kempsville Road into Lisa Court—and Emily Miller had been in Sophie's kitchen since noon rolling pastry dough for four spiced pork *tourtières*. Earlier at two-fifteen, James Miller—enjoying a full Christmas Eve holiday off from work—had pulled on his navy winter parka, jingled his car keys in the foyer, and told Alex he was driving up toward Military Highway to pick up the pre-ordered Chesapeake oysters, bags of ice, and a heavy-duty outdoor extension cord before five o'clock holiday traffic backed up every intersection in Virginia Beach.
 
 For the next two hours, Megan and Sarah kept the Millers' living room lively with fierce trivia rounds, terrible *Galaxy Marauders* impressions, and a quick focus check on the desktop USB webcam so they could email Lynnwood a crisp snapshot of the *Réveillon* spread at eight o'clock Eastern. Even when his eyes drifted affectionately toward the hand-painted wooden snowflake Chloé had hung on the tree in eleventh grade, Alex felt deeply grateful for the two women keeping him company by the fire.
 
@@ -8702,7 +8754,7 @@ Parked cozily beside the glowing living-room Christmas tree with his back turned
 
 ![Inside the cozy Miller living room on Lisa Court at 2:30 PM on Christmas Eve 2003 beside a glowing brick fireplace and multicolored Christmas tree with the front curtains drawn, eighteen-year-old Alex Miller sits in his spoked manual wheelchair typing with a happy grin on his chunky beige 1999 Quantum Communicator XT laptop across an oak coffee table of mulled cider mugs, soft pretzels, and trivia cards while twenty-one-year-old cousin Megan Carter and friend Sarah Jenkins laugh from the floral sofa.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_christmas_eve_trivia_decoy.jpg#fullwidth)
 
-Next door across the winter lawn, every window of the Mason house glowed golden against the overcast December chill. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had arrived down Interstate 64 from Stanstead the evening before, and Emily Miller had been in Sophie's kitchen since noon rolling pastry dough for four spiced pork *tourtières*. Earlier at two-fifteen, James Miller—enjoying a full Christmas Eve holiday off from work—had pulled on his winter parka, jingled his car keys in the foyer, and told Alex he was driving up toward Military Highway to pick up the pre-ordered Chesapeake oysters, bags of ice, and a heavy-duty outdoor extension cord before five o'clock holiday traffic backed up every intersection in Virginia Beach.
+Next door across the winter lawn, every window of the Mason house glowed golden against the overcast December chill. Mémère Madeleine, Uncle David Leclerc, Aunt Geneviève, Mathieu, and Isabelle had completed the long winter drive south from Stanstead the evening before—down Interstate 91 to Interstate 95 and the Merritt Parkway, over the Tappan Zee onto the Garden State Parkway and New Jersey Turnpike, across the Delaware Memorial Bridge on Interstate 295 down Route 1, U.S. 113, and U.S. 13 over the Chesapeake Bay Bridge-Tunnel onto Interstate 64, and off Indian River Road and Kempsville Road into Lisa Court—and Emily Miller had been in Sophie's kitchen since noon rolling pastry dough for four spiced pork *tourtières*. Earlier at two-fifteen, James Miller—enjoying a full Christmas Eve holiday off from work—had pulled on his winter parka, jingled his car keys in the foyer, and told Alex he was driving up toward Military Highway to pick up the pre-ordered Chesapeake oysters, bags of ice, and a heavy-duty outdoor extension cord before five o'clock holiday traffic backed up every intersection in Virginia Beach.
 
 For the next two hours, Megan and Sarah kept the Millers' living room lively with fierce trivia rounds, terrible *Galaxy Marauders* impressions, and a quick focus check on the desktop USB webcam so they could email Lynnwood a crisp snapshot of the *Réveillon* spread at eight o'clock Eastern.
 
@@ -13040,7 +13092,7 @@ With a final round of hugs and promises to call, the four of them piled into the
 
 #### The Journey North
 
-With a final check and a quiet "Here we go," Megan Carter pulled the van out of the driveway and onto the sleeping streets of Lisa Court. Alex was in his secure, locked-down position in the middle with Sarah right beside him, and Chloé was in the passenger seat, acting as co-pilot. They followed the familiar route from Woods Corner onto Centerville Turnpike, then to Indian River Road, its streetlights casting lonely pools of light in the darkness. Soon, they were merging onto I-64 West. The adventure had truly begun.
+With a final check and a quiet "Here we go," Megan Carter pulled the van out of the driveway and onto the sleeping streets of Lisa Court. Alex was in his secure, locked-down position in the middle with Sarah right beside him, and Chloé was in the passenger seat, acting as co-pilot. Guiding them out of the neighborhood onto Kempsville Road and over to Indian River Road beneath quiet pools of streetlight, they merged onto Interstate 64 toward the bay. The adventure had truly begun.
 
 Following the route James had drilled into them for years, Megan took Exit 282 for US-13 North, the direct path to the engineering marvel known as The Chesapeake Bay Bridge-Tunnel.
 
@@ -13048,7 +13100,7 @@ Following the route James had drilled into them for years, Megan took Exit 282 f
 
 For the next half-hour, they were in a world of their own, suspended over the vast, dark expanse of the Chesapeake Bay. They drove on a roadway that seemed to float on the water, before plunging into the echoing, brightly-lit tube of an underwater tunnel, then re-emerging into the salty air.
 
-Once they made landfall on the Eastern Shore, the van settled in for the long, steady drive north. They crossed into Maryland and then Delaware, where Megan guided them onto the now-fully-completed State Route 1, a smooth, modern highway that bypassed the slower local roads. They crossed the Delaware Memorial Bridge into New Jersey, the industrial landscape of the Turnpike stretching before them under a now-bright morning sky.
+Once they made landfall on the Eastern Shore, the van settled in for the long, steady drive north up U.S. Route 13 into Maryland, angling onto U.S. Route 113 North and Delaware's completed State Route 1 to bypass the slower local towns. Curving onto Interstate 295 across the Delaware Memorial Bridge into New Jersey, they joined the New Jersey Turnpike stretching ahead under a bright morning sky.
 
 Lunch was a quintessential road trip experience at a bustling service area on the New Jersey Turnpike. The four of them stretched their legs and ate burgers and fries in the noisy food court, a welcome break from the confines of the van, with Sarah taking the wheel afterward through New Jersey before handing off to Chloé north of the Hudson.
 
@@ -13058,9 +13110,9 @@ Back on the road, with Chloé now at the wheel, they followed the sacred Miller 
 
 On the other side of the Hudson River, they transitioned onto the scenic Hutchinson River Parkway, which seamlessly became Connecticut's State Route 15—the Merritt Parkway. The road was beautiful, but its narrow lanes kept Chloé alert at the wheel.
 
-Finally, in Meriden, Connecticut, came the last major turn of the trip. Chloé, wanting to be fresh for the final, most important leg of the journey, pulled into a rest stop. "Okay, Meg," she said, "your turn to drive for a bit. I want the wheel when we get to Vermont."
+Finally, after winding east through Connecticut on the Merritt Parkway and swinging onto the short Interstate 95 connector at New Haven, Chloé pulled into a service plaza before the turn north. "Okay, Meg," she said, "your turn to drive for a bit. I want the wheel when we hit the Vermont line."
 
-Megan took over, and they merged onto the wide, straight expanse of I-91 North. A sign confirmed their path: "Springfield, St. Johnsbury, VT."
+Megan took over, merging onto the wide, straight expanse of Interstate 91 North beneath overhead signs for Springfield and St. Johnsbury, Vermont.
 
 "This is it," Megan announced to the van. "The home stretch."
 
