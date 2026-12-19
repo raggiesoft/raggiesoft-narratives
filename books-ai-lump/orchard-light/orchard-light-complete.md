@@ -28,11 +28,11 @@ The world, if it could be called that, was a soft, warm, and gentle light. Alex 
 
 Three days earlier, every trace of earthly heaviness and pain had vanished the instant the doors of the midnight-teal low-floor coach had closed behind his wheelchair, carrying him peacefully into Grand Concourse Zero. Still seventy-one and silver-haired from his final winter on Lake Memphremagog, he had rolled effortlessly down the curbside ramp, passed beneath the stained-glass fanlight marked Bus Bays, and checked in at the circular mahogany pavilion in the center of the lobby. Towering seven feet tall behind the counter in a rumpled midnight-teal wool waistcoat draped with brass pocket-watch chains, the lanky, long-limbed Timekeeper had greeted him with a kind, ivory-skeletal smile—already knowing every quiet wish of Alex's heart without asking for a single form or explanation—and opened a grand, brass-hinged cosmic ledger.
 
-"Alexander James Miller," they'd said, their voice the gentle rustle of autumn leaves and turning vellum pages. "Welcome. We've been expecting you." Their gold-inked bony fingers had made a few graceful notes as a warm amber shimmer rose from the pages and dialed the brass chronometer beside the book. "Alright, my boy. For you, we're setting the clock to a very good year. You'll be twenty-five for the duration. Strong legs, clear voice, no more chair. And your home will be waiting for you in the Orchard District. It's an exact duplicate of that first apartment you three loved so much in Lynnwood."
+"Alexander James Miller," they'd said, their voice the gentle rustle of autumn leaves and turning vellum pages. "Welcome. We've been expecting you." Their gold-inked bony fingers had made a few graceful notes as a warm amber shimmer rose from the pages and dialed the brass chronometer beside the book. "Alright, my boy. For you, we're setting the clock to a very good year. You'll be twenty-five for the duration. Strong legs, clear voice, no more chair. And your home will be waiting for you in the Orchard District. It's an exact duplicate of that Cedar Park apartment the four of you loved so much in Lynnwood."
 
-Alex had ridden the Orchard streetcar out to find the small, perfect cedar-and-brick apartment waiting among the blossom trees, yet all the vibrant warmth of The Great Beyond was a meaningless blur without the two women who made a house a home. He didn't want a new sanctuary by himself; he wanted his team.
+Alex had ridden the Orchard streetcar out to find the spacious, sunlit three-bedroom cedar-and-brick home waiting among the blossom trees, yet all the vibrant warmth of The Great Beyond was a meaningless blur without the three women who made a house a home. He didn't want a new sanctuary by himself; he wanted his wife and his two guardian angels.
 
-For three long, eternal days, he was inconsolable. The terror of his sudden solitude was a sharp, hollow ache after nearly sixty unbreakable years with Chloé and Megan at his side. His only focus became the stained-glass Arrivals archways leading in from the outer platforms and the patient Timekeeper at the Main Lobby desk. "Is she here yet? Is it time?" he would ask, a dozen times a day.
+For three long, eternal days, he was inconsolable. The terror of his sudden solitude was a sharp, hollow ache after nearly sixty unbreakable years with Chloé, Megan, and Sarah at his side. His only focus became the stained-glass Arrivals archways leading in from the outer platforms and the patient Timekeeper at the Main Lobby desk. "Are they here yet? Is it time?" he would ask, a dozen times a day.
 
 And every single time, The Timekeeper, who knew with perfect certainty the exact minute Chloé's train was scheduled to glide onto the platform, would peer fondly at their ledger. "Not yet, my boy," they would say. "Not yet. Be patient."
 
@@ -44,21 +44,21 @@ She was walking in from the level-boarding train platform into the Main Lobby, h
 
 But The Timekeeper held up a gentle, vertical bony palm, stopping him in his tracks. "Patience, my boy. She has to check in first. It's the rule for everyone."
 
-Alex froze, his heart a frantic drum against his ribs. He had to wait. He watched, every second an agony, as Chloé was gently guided toward the mahogany Check-In Pavilion. And then, just as she reached the counter, a second figure stepped through the brass doors from the rail platform with a familiar, confident stride, a black and gold knit hat clutched in her hand.
+Alex froze, his heart a frantic drum against his ribs. He had to wait. He watched, every second an agony, as Chloé was gently guided toward the mahogany Check-In Pavilion. And then, just as she reached the counter, two more figures stepped hand in hand through the brass doors from the same rail platform—one striding confidently with a black-and-gold knit hat clutched in her free hand, the other beaming beside her holding a Pacific-blue, forest-green, and snow-white striped knit hat.
 
-Megan.
+Megan. And Sarah.
 
-Alex let out a sound that was half-sob, half-laugh. They were both here. His entire world had arrived on the same train.
+Alex let out a sound that was half-sob, half-laugh. All three of them were here. His entire world had arrived on the exact same train.
 
-He watched as Chloé stepped up to the desk, The Timekeeper smiling warmly and inscribing a flourishing note in their grand ledger, dialing her clock back to twenty-five as a warm golden-amber ribbon of light melted the decades from her silver curls back into vibrant coppery red. Then Megan stepped up right beside her, and The Timekeeper did the same without a word needed, setting her clock to a perfect, cool-older-sister twenty-eight as dark chestnut waves returned across her shoulders. The entire check-in took scarcely a minute, yet for Alex it was the longest, most excruciating minute of his existence. They were right there, whole and radiant and pain-free, and he couldn't touch them yet.
+He watched as Chloé stepped up to the desk, The Timekeeper smiling warmly and inscribing a flourishing note in their grand ledger, dialing her clock back to twenty-five as a warm golden-amber ribbon of light melted the decades from her silver curls back into vibrant coppery red. Then Megan and Sarah stepped up side by side, and The Timekeeper did the same without a single word needed, setting both lifelong best friends to a radiant, cool-older-sister twenty-eight as dark chestnut waves returned across Megan's shoulders and warm sunlit blonde waves tumbled across Sarah's. The entire check-in took scarcely a minute, yet for Alex it was the longest, most electric minute of his existence. All three of them stood right there, whole and radiant and pain-free, and he couldn't reach them yet.
 
-Finally, The Timekeeper made one last notation, capped their gold fountain pen, and nodded warmly, gesturing for both women to go.
+Finally, The Timekeeper made one last notation, capped their gold fountain pen, and nodded warmly, gesturing for all three women to go.
 
-They turned. They saw him. And they ran.
+They turned. They saw him standing tall. And they ran.
 
-He ran to them—actually ran on steady, effortless legs—and they met him in the center of the brass compass rose, the three of them crashing together in a hug that was everything their earthly hugs had ever been, multiplied a thousandfold. Behind them at the pavilion, The Timekeeper clasped their bony hands together in quiet, beaming satisfaction. It was a hug of reunion, of eternity, of a love that had transcended every barrier.
+He ran to them—actually ran on steady, effortless legs—and they met him in the center of the brass compass rose, all four of them crashing together in a hug that was everything their earthly hugs had ever been, multiplied a thousandfold. Behind them at the pavilion, The Timekeeper clasped their bony hands together in quiet, beaming satisfaction. It was a hug of reunion, of eternity, of a chosen family that had transcended every border and every barrier.
 
-They held each other for a long, timeless moment, a perfect three-person knot of joy and relief. When they finally pulled back, Chloé looked up at his face, her hazel eyes shining with happy tears, ready at last to hear his real voice.
+They held each other for a long, timeless moment, an unbreakable four-person knot of joy and relief. When they finally pulled back half a step, Chloé looked up at his face, her hazel eyes shining with happy tears alongside Megan and Sarah, ready at last to hear his real voice.
 
 He looked down at her, his eyes twinkling with the exact same mischievous, devoted light she had known since a sunny Virginia afternoon in 1999. He drew an easy breath, and the spoken voice that came out was warm, steady, and unmistakably his own.
 
@@ -70,24 +70,26 @@ Chloé stared at him, the rich, living sound of his voice—and the incorrigible
 
 "It is a TOQUE, you stubborn, uncivilized American man!" she cried, her own voice ringing through the stained-glass cathedral with more joy than she had ever known.
 
-Just then, Megan, her eyes bright with happy, triumphant tears, held up her own black and gold knit hat. "Sorry, Chloé," she grinned, her voice a loving echo of a lifelong New England allegiance. "I'm with him on this one. It's a beanie."
+Right on cue, Megan held up her black-and-gold knit hat with shining, triumphant tears. "No shot, Chloé," she grinned in her unmistakable <say as="Kwin-zee">Quincy</say> cadence. "I'm with cuz on this one. That's a <say as="wicked">wicked</say> good beanie."
+
+"Hold everything, <say as="Quincy">Kwin-zee</say>!" Sarah laughed through happy tears of her own, waving her Pacific-blue-and-green Vancouver Cascades hat high to deadlock the vote right on the compass rose. "Coquitlam is in the building—that makes two votes for toque, two votes for beanie, and the Vancouver Cascades still clear both the Brawlers and the Voyageurs, eh!"
 
 ***
 
 #### Story Crossroads — Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition? {#crossroads-border-shelf-edition-2057}
 
-*Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Québec—where two identical, unmarked copies sit side by side on the shelf without telling you which is which—which side of the black line gets the word as Alex, Chloé, and Megan step onto the District Departures Promenade?*
+*Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Québec—where two identical, unmarked copies sit side by side on the shelf without telling you which is which—which side of the black line breaks the two-to-two tie as Alex, Chloé, Megan, and Sarah step onto the District Departures Promenade?*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Open the United States Edition (South of the Line — 'Beanie')**](#crossroads-path-united-states-edition-beanie) — Read the American edition where Alex pulls the red-and-white knit hat onto his own head, Megan stands in Bostonian solidarity, and 'beanie' holds the porch on Blossom Crescent.
-2. [**Open the Canadian Edition (North of the Line — 'Toque')**](#crossroads-path-canadian-edition-toque) — Read the Canadian edition where Chloé reclaims her striped hat on tiptoe—and even after Alex and Megan outvote her two-to-one, the narrator sets the record straight north of the 45th Parallel.
+1. [**Open the United States Edition (South of the Line — 'Beanie')**](#crossroads-path-united-states-edition-beanie) — Read the American edition where Alex pulls the red-and-white knit hat onto his own head, Quincy-born Megan stands in Bostonian solidarity, and 'beanie' holds the porch on Blossom Crescent.
+2. [**Open the Canadian Edition (North of the Line — 'Toque')**](#crossroads-path-canadian-edition-toque) — Read the Canadian edition where Chloé reclaims her striped hat on tiptoe alongside Coquitlam-born Sarah—and north of the 45th Parallel, the narrator sets the record straight for the two toques.
 
 ***
 
 # Story Path: Open the United States Edition (South of the Line — 'Beanie') {#crossroads-path-united-states-edition-beanie}
 
-*Read the American edition where Alex pulls the red-and-white knit hat onto his own head, Megan stands in Bostonian solidarity, and 'beanie' holds the porch on Blossom Crescent.*
+*Read the American edition where Alex pulls the red-and-white knit hat onto his own head, Quincy-born Megan stands in Bostonian solidarity, and 'beanie' holds the porch on Blossom Crescent.*
 
 *[← Return to the Story Crossroads](#crossroads-border-shelf-edition-2057)*
 
@@ -111,19 +113,19 @@ Just then, Megan, her eyes bright with happy, triumphant tears, held up her own 
 
 He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chloé's hands and placed it squarely on his own head. "Nope," he said. "Beanie."
 
-Megan, standing right beside them with a triumphant, loving grin and her own black knit hat pulled snug over her dark waves, chimed in, her voice a perfect, unwavering echo of a lifelong allegiance. "He's right, you know. It's a beanie."
+Megan, standing right beside them with a triumphant <say as="Kwin-zee">Quincy</say> grin and her own black-and-gold knit hat pulled snug over her dark waves, chimed in immediately. "He's <say as="wicked">wicked</say> right, you two. That's a beanie."
 
-Laughing too hard to protest—at least for the next thirty seconds—Chloé linked her arm tightly through Alex's left elbow while Megan claimed his right. With a warm parting wave to The Timekeeper behind the mahogany pavilion, the three of them stepped through the rear stained-glass doors onto the sunlit-meets-starlight expanse of the District Departures Promenade.
+Laughing too hard to protest—even as Sarah tugged her Pacific-blue-and-green Vancouver Cascades hat snug over her blonde waves and promised Chloé in fluent Canadian French that they would steal Alex's hat back before supper—Chloé linked her arm tightly through Alex's left elbow while Megan and Sarah claimed his right. With a warm parting wave to The Timekeeper behind the mahogany pavilion, the four of them stepped through the rear stained-glass doors onto the sunlit-meets-starlight expanse of the District Departures Promenade.
 
-Fresh orchard breezes mingled with the rich aroma of melted chocolate drifting from a carved mahogany kiosk beside the tracks. Stepping up to the counter just because he could, Alex ordered three steaming ceramic mugs of stovetop hot chocolate out loud—savoring the effortless cadence of every syllable while Chloé watched his face as if hearing music for the first time. A small brass plaque above the counter reminded every traveler that fares and cocoa alike had already been paid in full.
+Fresh orchard breezes mingled with the rich aroma of melted chocolate drifting from a carved mahogany kiosk beside the tracks. Stepping up to the counter just because he could, Alex ordered four steaming ceramic mugs of stovetop hot chocolate out loud—savoring the effortless cadence of every syllable while Chloé watched his face as if hearing music for the first time. A small brass plaque above the counter reminded every traveler that fares and cocoa alike had already been paid in full.
 
-Clinking their warm mugs together beside the central brass signpost, they gazed out across a horizon built for unhurried forever. Down one gleaming set of flush terrazzo rails lay the Harbor Quarter, where accessible ferries glided across mirror-calm water toward lantern-lit boardwalks and star-moss hills. Down another waited the Ironstone Green and the Starlight Amphitheater, where analog synthesizers and guitars echoed beneath an acoustic stained-glass shell tuned so tenderly that live music never once overwhelmed sensitive ears, flanked by late-night cocoa pavilions and open rehearsal barns without a single curfew. Beyond the ridge rose the soaring glass loggia of the Infinite Archive and Maker Observatory—a boundless sanctuary of tabletop game parlors, electronics and woodworking benches where no bolt ever seized, rescued-wildlife conservatories, brass telescopes, and midnight-teal glass-dome excursion trains looping across mountain river viaducts purely for the joy of riding transit together.
+Clinking their four warm mugs together beside the central brass signpost, they gazed out across a horizon built for unhurried forever. Down one gleaming set of flush terrazzo rails lay the Harbor Quarter, where accessible ferries glided across mirror-calm water toward lantern-lit boardwalks and star-moss hills. Down another waited the Ironstone Green and the Starlight Amphitheater, where analog synthesizers and guitars echoed beneath an acoustic stained-glass shell tuned so tenderly that live music never once overwhelmed sensitive ears, flanked by late-night cocoa pavilions and open rehearsal barns without a single curfew. Beyond the ridge rose the soaring glass loggia of the Infinite Archive and Maker Observatory—a boundless sanctuary of tabletop game parlors, electronics and woodworking benches where no bolt ever seized, rescued-wildlife conservatories, brass telescopes, and midnight-teal glass-dome excursion trains looping across mountain river viaducts purely for the joy of riding transit together.
 
-When the open-air Orchard District streetcar glided silently up to the level boarding island with a cheerful two-chime bell, the three musketeers stepped aboard side by side. Ten unhurried minutes later, they hopped off onto a smooth flagstone lane winding through hills of pink and cream apple blossoms overlooking a tranquil sapphire-and-gold lake. Right behind a picket gate, bathed in eternal golden-hour light, stood an exact cedar-and-brick twin of that beloved first ground-floor apartment in Lynnwood—complete with a wide timber porch ramp, warm amber windows, and three wooden rocking chairs waiting in a row.
+When the open-air Orchard District streetcar glided silently up to the level boarding island with a cheerful two-chime bell, all four companions stepped aboard side by side. Ten unhurried minutes later, they hopped off onto a smooth flagstone lane winding through hills of pink and cream apple blossoms overlooking a tranquil sapphire-and-gold lake. Right behind a picket gate, bathed in eternal golden-hour light, stood an exact cedar-and-brick twin of their beloved three-bedroom Cedar Park home in Lynnwood—complete with a wide timber porch ramp, warm amber windows, and four wooden rocking chairs waiting in a row.
 
-Stopping at the foot of their porch with the red and white knit hat still perched victoriously on his head, Alex opened both arms and pulled Chloé and Megan into one massive, unbreakable hug.
+Stopping at the foot of their porch with the red and white knit hat still perched victoriously on his head, Alex opened both arms and pulled Chloé, Megan, and Sarah into one massive, unbreakable four-way hug.
 
-"And we have all of eternity to argue about it." And Chloé knew, with the absolute, joyous certainty of a woman who was happily and forever outvoted, that they would.
+"Two against two—and we have all of eternity to argue about it." And Chloé and Sarah knew, with joyous certainty, that they would.
 
 ***
 
@@ -131,7 +133,7 @@ Stopping at the foot of their porch with the red and white knit hat still perche
 
 # Story Path: Open the Canadian Edition (North of the Line — 'Toque') {#crossroads-path-canadian-edition-toque}
 
-*Read the Canadian edition where Chloé reclaims her striped hat on tiptoe—and even after Alex and Megan outvote her two-to-one, the narrator sets the record straight north of the 45th Parallel.*
+*Read the Canadian edition where Chloé reclaims her striped hat on tiptoe alongside Coquitlam-born Sarah—and north of the 45th Parallel, the narrator sets the record straight for the two toques.*
 
 *[← Return to the Story Crossroads](#crossroads-border-shelf-edition-2057)*
 
@@ -155,17 +157,17 @@ Stopping at the foot of their porch with the red and white knit hat still perche
 
 He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chloé's hands and placed it squarely on his own head. "Nope," he said. "Beanie."
 
-Megan, standing right beside them with a triumphant, loving grin and her own black knit hat pulled snug over her dark waves, chimed in, her voice a perfect, unwavering echo of a lifelong allegiance. "He's right, you know. It's a beanie."
+Megan, standing right beside them with a triumphant South Shore grin and her own black-and-gold knit hat pulled snug over her dark waves, chimed in immediately. "He's right, you know. Two Americans say it's a beanie."
 
-With a joyful gasp of mock outrage, Chloé reached up on tiptoe, plucked the red and white knit hat right back off her husband's brown hair, and settled it proudly atop her own coppery curls before linking her arm tightly through his left elbow while Megan claimed his right. With a warm parting wave to The Timekeeper behind the mahogany pavilion, the three of them stepped through the rear stained-glass doors onto the sunlit-meets-starlight expanse of the District Departures Promenade.
+With a joyful gasp of mock outrage, Chloé reached up on tiptoe, plucked the red and white knit hat right back off her husband's brown hair, and settled it proudly atop her own coppery curls while Sarah tugged her Pacific-blue-and-green Vancouver Cascades hat snug over her blonde waves and high-fived Chloé in cross-Canada triumph. Linking arms four abreast—Chloé on Alex's left, Megan and Sarah on his right—they gave a warm parting wave to The Timekeeper behind the mahogany pavilion and stepped through the rear stained-glass doors onto the sunlit-meets-starlight expanse of the District Departures Promenade.
 
-Fresh orchard breezes mingled with the rich aroma of melted chocolate drifting from a carved mahogany kiosk beside the tracks. Stepping up to the counter just because he could, Alex ordered three steaming ceramic mugs of stovetop hot chocolate out loud—first in warm American English and then, with a sideways wink at his wife, a polite thank-you in effortless Québécois French—while Chloé watched his face as if hearing music for the first time. A small brass plaque above the counter reminded every traveler that fares and cocoa alike had already been paid in full.
+Fresh orchard breezes mingled with the rich aroma of melted chocolate drifting from a carved mahogany kiosk beside the tracks. Stepping up to the counter just because he could, Alex ordered four steaming ceramic mugs of stovetop hot chocolate out loud—first in warm American English and then, with a sideways wink at both Canadian women, a polite thank-you in effortless Québécois French that made Sarah grin in appreciation and Chloé watch his face as if hearing music for the first time. A small brass plaque above the counter reminded every traveler that fares and cocoa alike had already been paid in full.
 
-Clinking their warm mugs together beside the central brass signpost, they gazed out across a horizon built for unhurried forever. Down one gleaming set of flush terrazzo rails lay the Harbor Quarter, where accessible ferries glided across mirror-calm water toward lantern-lit boardwalks and star-moss hills. Down another waited the Ironstone Green and the Starlight Amphitheater, where analog synthesizers and guitars echoed beneath an acoustic stained-glass shell tuned so tenderly that live music never once overwhelmed sensitive ears, flanked by late-night cocoa pavilions and open rehearsal barns without a single curfew. Beyond the ridge rose the soaring glass loggia of the Infinite Archive and Maker Observatory—a boundless sanctuary of tabletop game parlors, electronics and woodworking benches where no bolt ever seized, rescued-wildlife conservatories, brass telescopes, and midnight-teal glass-dome excursion trains looping across mountain river viaducts purely for the joy of riding transit together.
+Clinking their four warm mugs together beside the central brass signpost, they gazed out across a horizon built for unhurried forever. Down one gleaming set of flush terrazzo rails lay the Harbor Quarter, where accessible ferries glided across mirror-calm water toward lantern-lit boardwalks and star-moss hills. Down another waited the Ironstone Green and the Starlight Amphitheater, where analog synthesizers and guitars echoed beneath an acoustic stained-glass shell tuned so tenderly that live music never once overwhelmed sensitive ears, flanked by late-night cocoa pavilions and open rehearsal barns without a single curfew. Beyond the ridge rose the soaring glass loggia of the Infinite Archive and Maker Observatory—a boundless sanctuary of tabletop game parlors, electronics and woodworking benches where no bolt ever seized, rescued-wildlife conservatories, brass telescopes, and midnight-teal glass-dome excursion trains looping across mountain river viaducts purely for the joy of riding transit together.
 
-When the open-air Orchard District streetcar glided silently up to the level boarding island with a cheerful two-chime bell, the three musketeers stepped aboard side by side. Ten unhurried minutes later, they hopped off onto a smooth flagstone lane winding through hills of pink and cream apple blossoms overlooking a tranquil sapphire-and-gold lake that shimmered like Puget Sound and Lake Memphremagog rolled into one. Right behind a picket gate, bathed in eternal golden-hour light, stood an exact cedar-and-brick twin of that beloved first ground-floor apartment in Lynnwood—complete with a wide timber porch ramp, warm amber windows, and three wooden rocking chairs waiting in a row.
+When the open-air Orchard District streetcar glided silently up to the level boarding island with a cheerful two-chime bell, all four companions stepped aboard side by side. Ten unhurried minutes later, they hopped off onto a smooth flagstone lane winding through hills of pink and cream apple blossoms overlooking a tranquil sapphire-and-gold lake that shimmered like Puget Sound and Lake Memphremagog rolled into one. Right behind a picket gate, bathed in eternal golden-hour light, stood an exact cedar-and-brick twin of their beloved three-bedroom Cedar Park home in Lynnwood—complete with a wide timber porch ramp, warm amber windows, and four wooden rocking chairs waiting in a row.
 
-Stopping at the foot of their porch, Alex laughed and opened both arms, pulling Chloé and Megan into one massive, unbreakable hug. "And we have all of eternity to argue about it." And Chloé knew, with the absolute, joyous certainty of a woman who was happily and forever outvoted, that they would.
+Stopping at the foot of their porch, Alex laughed and opened both arms, pulling Chloé, Megan, and Sarah into one massive, unbreakable four-way hug. "Two against two—and we have all of eternity to break the tie." And Chloé and Sarah knew, with the absolute, joyous certainty of two proud Canadians standing shoulder to shoulder for forever, that they would.
 
 But for the record, here in Canada, it was, and always will be, a toque.
 
@@ -187,56 +189,58 @@ But for the record, here in Canada, it was, and always will be, a toque.
 
 ![Handcrafted stop-motion miniature diorama on the District Departures Promenade: standing between the carved mahogany Hot Cocoa kiosk and the level-boarding Orchard District streetcar, twenty-five-year-old Alex, Chloé, and Megan clink three steaming ceramic mugs of hot chocolate together.]({{CDN}}/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_promenade_cocoa_and_streetcar.jpg)
 
-#### Three Rocking Chairs and an Unhurried Clock
+#### Four Rocking Chairs and an Unhurried Clock
 
-Warm apple-blossom wind drifted across the cedar porch rail, carrying the faint, cheerful two-note chime of the Orchard Line streetcar rounding the stone arch bridge down by the lake. Alex stood bare-ankled on the smooth timber boards with two ceramic mugs balanced easily in one hand and a third hooked by its handle over his index finger, marveling for the hundredth time since yesterday afternoon at the simple, astonishing quiet in his own knees. Nothing trembled. Nothing pulled tight. When he shifted his weight toward the screen door and nudged it open with his hip, the movement required no planning at all.
+Warm apple-blossom wind drifted across the cedar porch rail, carrying the faint, cheerful two-note chime of the Orchard Line streetcar rounding the stone arch bridge down by the lake. Alex stood bare-ankled on the smooth timber boards with two ceramic mugs balanced easily in his left hand and two more hooked securely by their handles in his right, marveling for the hundredth time since yesterday afternoon at the simple, astonishing quiet in his own knees. Nothing trembled. Nothing pulled tight. When he shifted his weight toward the screen door and nudged it open with his hip, the movement required no planning at all.
 
 *[On other Story Paths:]*
 
-Inside the living room—an exact, sunlit twin of their first ground-floor Lynnwood apartment, right down to the warm oak trim and the wide, threshold-free hallway—Chloé sat curled sideways in the window armchair with her red-and-white striped pom-pom hat resting proudly on her knee like rescued treasure. Across the braided rug, Megan leaned against the kitchen counter in her black-and-gold knit beanie, watching Alex walk out onto the porch as if she still half expected the dream to flicker if she blinked too fast.
+Inside the living room—an exact, sunlit twin of their beloved three-bedroom Cedar Park apartment in Lynnwood, right down to the warm oak trim and the wide, threshold-free hallway—Chloé sat curled sideways in the window armchair with her red-and-white striped pom-pom hat resting proudly on her knee like rescued treasure. Across the braided rug, Megan and Sarah leaned side by side against the kitchen counter—Megan in her black-and-gold Boston Brawlers beanie and Sarah in her Pacific-blue-and-green Vancouver Cascades toque—watching Alex carry four full mugs out onto the porch without spilling a drop.
 
 * * *
 
 *[If continuing from Story Path: United States Edition Beanie:]*
 
-Inside the living room—an exact, sunlit twin of their first ground-floor Lynnwood apartment, right down to the warm oak trim and the wide, threshold-free hallway—Chloé sat curled sideways in the window armchair eyeing the red-and-white striped knit hat Alex had kept jauntily on his head since yesterday's walk from the streetcar stop. Across the braided rug, Megan leaned against the kitchen counter in her black-and-gold knit beanie, watching Alex walk out onto the porch as if she still half expected the dream to flicker if she blinked too fast.
+Inside the living room—an exact, sunlit twin of their beloved three-bedroom Cedar Park apartment in Lynnwood, right down to the warm oak trim and the wide, threshold-free hallway—Chloé sat curled sideways in the window armchair eyeing the red-and-white striped knit hat Alex had kept jauntily on his head since yesterday's walk from the streetcar stop. Across the braided rug, Megan and Sarah leaned side by side against the kitchen counter—Megan in her black-and-gold Boston Brawlers beanie and Sarah in her Pacific-blue-and-green Vancouver Cascades hat—watching Alex carry four full mugs out onto the porch without spilling a drop.
 
 
-"Okay, hold on," Megan called through the open doorway, stepping out into the golden-hour light and taking the middle mug from his hand before nudging his shoulder with hers. "Say something else absurdly ordinary. Read the street sign down by the picket gate."
+"Hold up a second, kid," Megan called through the open doorway in her fond <say as="Kwin-zee">Quincy</say> drawl, stepping out into the golden-hour light with Sarah right beside her to take two of the mugs from his hand before nudging his shoulder with hers. "Say somethin' else absurdly ordinary. Read the street sign down by the picket gate."
 
-Alex grinned, settling into the center rocking chair while Chloé padded out in thick wool socks to claim the chair on his left and Megan dropped contentedly into the one on his right. Squinting down the flagstone lane where pink and cream petals drifted across the grass without ever bruising or turning brown, he cleared his throat with mock theatrical gravity.
+Alex grinned, settling into one of the two center rocking chairs while Chloé padded out in thick wool socks to claim the rocker on his left and Megan and Sarah settled side by side on his right. Squinting down the flagstone lane where pink and cream petals drifted across the grass without ever bruising or turning brown, he cleared his throat with mock theatrical gravity.
 
 *[On other Story Paths:]*
 
-"Blossom Crescent," Alex said, his warm baritone rolling out into the morning air as naturally as breathing. Then, tilting his head toward Chloé with a slow, wicked smile, he added, "Home of two outnumbered Americans and one stubborn Canadian wearing a striped beanie."
+"Blossom Crescent," Alex said, his warm baritone rolling out into the morning air as naturally as breathing. Then, tilting his head toward Chloé and Sarah with a slow, mischievous smile, he added, "Home of two proud Americans and two stubborn Canadians wearing striped beanies."
 
 * * *
 
 *[If continuing from Story Path: United States Edition Beanie:]*
 
-"Blossom Crescent," Alex said, his warm baritone rolling out into the morning air as naturally as breathing. Then, tapping the red-and-white striped knit hat on his own head with a slow, wicked smile toward Chloé, he added, "Home of two outnumbered Americans and one honorary beanie."
+"Blossom Crescent," Alex said, his warm baritone rolling out into the morning air as naturally as breathing. Then, tapping the red-and-white striped knit hat on his own head with a slow, mischievous smile toward Chloé and Sarah, he added, "Home of two proud Americans, two outnumbered Canadians, and two winning beanies."
 
 
-Chloé gasped, clutching a hand to her maroon sweater while her eyes shone brighter than the sapphire lake beyond the trees. "Even with a brand-new voice, Alexander James Miller, you choose treason before ten o'clock in the morning?"
+Chloé gasped, clutching a hand to her maroon sweater while Sarah let out a delighted peal of Coquitlam laughter. "Even with a brand-new voice, Alexander James Miller, you choose treason before ten o'clock in the morning?" Chloé cried, her eyes shining brighter than the sapphire lake beyond the trees.
 
-"I had seventy-one years to workshop the material," Alex laughed, reaching left to lace his fingers through Chloé's warm hand and right to rest his palm over Megan's wrist on the chair arm. For a long, hushed minute nobody spoke at all. They simply rocked together in the gentle orchard breeze, listening to the soft wash of water against the timber pier below and the distant hum of a midnight-teal streetcar gliding along flush stone rails where nobody ever had to check ahead for a broken elevator or a missing curb ramp.
+"<lang="fr-CA" trans="Two toques, two beanies—and Vancouver still clears Boston and Montréal,">Deux tuques, deux tuques américaines—pis Vancouver bat encore Boston pis Montréal,</lang> eh!" Sarah cheered over her mug rim, drawing a fond groan from Megan and Chloé in stereo.
+
+"I had seventy-one years to workshop the material," Alex laughed, reaching left to lace his fingers through Chloé's warm hand and right to rest his palm across Megan's and Sarah's joined hands on the armrest. For a long, hushed minute nobody spoke at all. All four of them simply rocked together in the gentle orchard breeze, listening to the soft wash of water against the timber pier below and the distant hum of a midnight-teal streetcar gliding along flush stone rails where nobody ever had to check ahead for a broken elevator or a missing curb ramp.
 
 Down the hill, another streetcar bell chimed twice at the Blossom Crescent island stop. A silver-haired conductor in a brass-buttoned vest tipped his cap toward their porch—no timetable rushing him, no crowded commuter crush behind the open windows, just warm mahogany benches waiting whenever they felt like riding into Grand Concourse Zero.
 
 *[On other Story Paths:]*
 
-"So," Chloé murmured, leaning her temple against Alex's shoulder while pulling her red-and-white toque snug over her coppery curls. "We have zero doctors' appointments, zero leases to renew, zero snowstorms to shovel, and every single afternoon from now until the stars run out. Where does the team want to go first?"
+"So," Chloé murmured, leaning her temple against Alex's shoulder while pulling her red-and-white toque snug over her coppery curls. "We have zero doctors' appointments, zero leases to renew, zero snowstorms to shovel, and every single afternoon from now until the stars run out. Where does our crew of four want to go first?"
 
 * * *
 
 *[If continuing from Story Path: United States Edition Beanie:]*
 
-"So," Chloé murmured, leaning her temple against Alex's shoulder with a fond, indulgent shake of her coppery curls at the red-and-white beanie above his grin. "We have zero doctors' appointments, zero leases to renew, zero snowstorms to shovel, and every single afternoon from now until the stars run out. Where does the team want to go first?"
+"So," Chloé murmured, leaning her temple against Alex's shoulder with a fond, indulgent shake of her coppery curls at the red-and-white beanie above his grin. "We have zero doctors' appointments, zero leases to renew, zero snowstorms to shovel, and every single afternoon from now until the stars run out. Where does our crew of four want to go first?"
 
 
-Alex looked down at their joined hands, then out toward the stone bridge where the streetcar waited patiently in the sun. "Back to the promenade for second hot chocolate," he said, standing up and offering one hand to each of the women who had carried his heart across an entire lifetime. "Then the glass-dome excursion train over the mountain river gorge, and tonight we find out whether that Starlight Amphitheater band takes requests."
+Alex looked down at their joined hands, then out toward the stone bridge where the streetcar waited patiently in the sun. "Back to the promenade for second hot chocolate," he said, standing up effortlessly beside his wife and his two guardian angels. "Then the glass-dome excursion train over the mountain river gorge, and tonight we find out whether that Starlight Amphitheater band takes requests."
 
-Megan pushed up from her rocker with a wide grin, adjusting her black-and-gold beanie. "Lead the way, chatterbox. First round of cocoa's already paid in full."
+Megan pushed up from her rocker alongside Sarah with a wide South Shore grin, adjusting her black-and-gold beanie. "Now you're talkin', chatterbox. Lead the way—first round of cocoa's <say as="wicked">wicked</say> paid in full."
 
 ***
 

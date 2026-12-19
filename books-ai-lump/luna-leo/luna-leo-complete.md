@@ -126,7 +126,7 @@ The delay stretched on. Finally, with a lurch, the trolley moved again. Navigati
 
 Emerging near the waterfront parking garage, Grandpa Arthur led them to the Holt Rancher. "Everybody in! Next stop, Rhode Island!"
 
-Getting the car out of Boston meant braving the Central Artery south. "And here we go again!" Grandpa Arthur said. The traffic was slow, but the mood was content. Eventually, the city gave way to Route 24, heading south towards Aquidneck Island. Stella watched the familiar landscapes of home appear, memories of the day swirling happily.
+Getting the car out of Boston meant braving the Central Artery south. "And here we go again!" Grandpa Arthur said. The traffic was slow, but the mood was content. Eventually, the city gave way to Route 24, heading south towards <say as="Uh-kwid-nek">Aquidneck</say> Island. Stella watched the familiar landscapes of home appear, memories of the day swirling happily.
 
 ***
 
@@ -2726,7 +2726,7 @@ They both nodded, turning back to their computers, the quiet click-clack resumin
 
 #### 12:00 PM — Turnpike Wonders
 
-Spring Break of the twins’ sophomore year (April 2001) arrived, bringing with it the promise of their first real vacation since Stella had become their guardian. It was also the first long road trip for Stella's Holt Sentinel. Packed comfortably into the spacious blue sedan were Stella, Luna, and Leo. Following close behind in Arthur’s own comfortable car were Arthur and Eleanor Bennett. Their destination: Aquidneck Island, Rhode Island – a trip back to the grandparents' old stomping grounds.
+Spring Break of the twins’ sophomore year (April 2001) arrived, bringing with it the promise of their first real vacation since Stella had become their guardian. It was also the first long road trip for Stella's Holt Sentinel. Packed comfortably into the spacious blue sedan were Stella, Luna, and Leo. Following close behind in Arthur’s own comfortable car were Arthur and Eleanor Bennett. Their destination: <say as="Uh-kwid-nek">Aquidneck</say> Island, Rhode Island – a trip back to the grandparents' old stomping grounds.
 
 The drive north from Virginia Beach was smooth but long. Stella handled the Sentinel with growing confidence, the big car eating up the miles on US-13 and the built portions of Delaware Route 1. After crossing the Delaware Memorial Bridge and navigating onto the New Jersey Turnpike, Arthur's voice crackled over the walkie-talkie they used to communicate between cars.
 
@@ -3012,7 +3012,7 @@ Stella smiled at the joke as they finished crossing the Jamestown Bridge. As the
 
 Sure enough, as they approached the toll plaza for the Newport Bridge, Stella slowed the Sent, rolled down her window, and handed the token to the attendant. The gate lifted, and they proceeded onto the iconic green suspension bridge.
 
-"Alright, Stella," Arthur's voice came over the radio as they descended the bridge onto Aquidneck Island. "Stay straight here. We're going onto that connector... the 'highway to nowhere' they started but never finished." They followed the wide, strangely empty-feeling roadway for a short distance. "Okay, follow the signs up here towards Fall River and the Cape... we're taking the Admiral Kalbfus Road exit. In fact, it’s the only exit!"
+"Alright, Stella," Arthur's voice came over the radio as they descended the bridge onto <say as="Uh-kwid-nek">Aquidneck</say> Island. "Stay straight here. We're going onto that connector... the 'highway to nowhere' they started but never finished." They followed the wide, strangely empty-feeling roadway for a short distance. "Okay, follow the signs up here towards Fall River and the Cape... we're taking the Admiral Kalbfus Road exit. In fact, it’s the only exit!"
 
 Stella navigated the exit ramp. "Got it."
 
@@ -5898,7 +5898,7 @@ As they rode the bus back to their hotel later that night, a weary but peaceful 
 
 The morning sun filtered through the large window of their room at the Three Rivers Grand Hotel, casting a warm glow over the four of them as they stirred awake. The routine of waking up together, untangling from the blankets, and transitioning into the day was becoming a well-worn, comfortable rhythm.
 
-They started their second full day in Pittsburgh with a quiet, satisfying room service breakfast. Stella had ordered a massive spread of pancakes, eggs, and bacon, ensuring everyone was well-fueled for the day ahead. Sitting around the small table by the window, they ate while watching the morning commuter traffic cross the massive steel bridges spanning the Allegheny and Monongahela rivers. 
+They started their second full day in Pittsburgh with a quiet, satisfying room service breakfast. Stella had ordered a massive spread of pancakes, eggs, and bacon, ensuring everyone was well-fueled for the day ahead. Sitting around the small table by the window, they ate while watching the morning commuter traffic cross the massive steel bridges spanning the Allegheny and <say as="Muh-nong-guh-hay-luh">Monongahela</say> rivers. 
 
 Leo was quiet, thoughtfully chewing his bacon. The deep, heavy sleep surrounded by his fortress had restored some of his physical energy, but the underlying emotional current—the steady drumbeat of time slipping away—was still there, humming just beneath the surface. 
 
@@ -7492,7 +7492,7 @@ Luna pushed Leo's wheelchair along the wide concrete sidewalks of the Embarcader
 
 Stella took one look at the picture of the thick, creamy white soup spilling over the edges of a hollowed-out loaf of bread. Instantly, her thick, working-class Newport, Rhode Island accent—which usually only appeared when she was incredibly passionate or angry—flared to life. 
 
-"That is absolutely not chowda," Stella said, crossing her arms defensively. "That is a bowl of heavy cream and potatoes pretending to be seafood. Real chowda has a clear broth."
+"That is absolutely not <say as="chowder">chowda</say>," Stella said, crossing her arms defensively. "That is a bowl of heavy cream and potatoes pretending to be seafood. Real <say as="chowder">chowda</say> has a clear broth."
 
 "Amen to that!" a voice called out from the front of the line. 
 
@@ -10743,7 +10743,7 @@ Boarding the gleaming blue and silver Pathfinder Bus Lines coach in Norfolk felt
 
 But as day bled into night and back into day again, the reality of the four-day journey began to set in. The bus seats became instruments of discomfort. Repositioning himself to avoid pressure points was difficult in the confined space, a constant, low-level worry nagging at him. Clarissa, initially talkative, grew quiet and irritable, often lost in her headphones or staring blankly out the window, offering little conversation or assistance.
 
-Rest stops became logistical hurdles. Many older bus stations or roadside diners along their winding route – through Charlottesville, Staunton, Roanoke, Wytheville, and down into Bristol, Tennessee – had restrooms that were barely accessible, requiring awkward maneuvering or grudging help from Clarissa, whose impatience was often palpable. Leo found himself limiting his fluid intake to minimize the need, adding dehydration to his growing list of discomforts.
+Rest stops became logistical hurdles. Many older bus stations or roadside diners along their winding route – through Charlottesville, <say as="Stan-ton">Staunton</say>, Roanoke, <say as="With-vil">Wytheville</say>, and down into Bristol, Tennessee – had restrooms that were barely accessible, requiring awkward maneuvering or grudging help from Clarissa, whose impatience was often palpable. Leo found himself limiting his fluid intake to minimize the need, adding dehydration to his growing list of discomforts.
 
 He desperately wished he could message Stella or Luna during the long stretches, but his older AAC device (a bulky, dedicated unit from 1999) lacked any built-in internet or messaging capabilities. Even if he tried composing messages offline to potentially save later, Clarissa hovered whenever he used the device, making comments about wasting battery or asking pointedly what he was doing, making him quickly put it away. The technological limitations combined with Clarissa's controlling presence meant the isolation felt immense, stretching with the miles.
 
@@ -10843,7 +10843,7 @@ She quickly finished the transfer, her movements rough and hurried, and unlocked
 
 **Date:** 2003-11-24 at 16:00 America/Los_Angeles
 
-The final stretch through Yakima and Ellensburg felt like the longest part of the journey. Darkness had fully fallen by the time the Pathfinder bus finally pulled into the main Seattle terminal located downtown on Stewart Street, depositing them right into the thick of evening rush hour traffic. The relief of stopping was immense, but for Leo, it was instantly replaced by a surge of ice-cold terror.
+The final stretch through <say as="Yak-ih-maw">Yakima</say> and Ellensburg felt like the longest part of the journey. Darkness had fully fallen by the time the Pathfinder bus finally pulled into the main Seattle terminal located downtown on Stewart Street, depositing them right into the thick of evening rush hour traffic. The relief of stopping was immense, but for Leo, it was instantly replaced by a surge of ice-cold terror.
 
 Seattle.
 
@@ -16204,11 +16204,11 @@ Stella took a breath. She picked up the phone and dialed the number on the listi
 
 Stella didn't use her "Virginia General" voice. She leaned back, closed her eyes for a second, and let the vowels flatten out. She slipped into the rhythm of Ludlow Road.
 
-"Hi Barbara," Stella said, the Newport accent coming through thick and fast. "This is Stella Portah. I'm callin' about the lot on Ocean View Lane. Lot 4B."
+"Hi Barbara," Stella said, the Newport accent coming through thick and fast. "This is Stella <say as="Porter">Portah</say>. I'm callin' about the lot on Ocean View Lane. Lot 4B."
 
 "Oh, yes," Barbara said, sounding tired. "I'll be honest, Ms. Porter, I've got three developers callin' me every hour. They want to chop it up for condos."
 
-"They ain't gonna get it," Stella said sharply. "I ain't a developer, Barbara. I'm comin' home. I grew up in Newport. My grandfathah is Arthur Bennett. He ran Keystone Motors up in Middletown for thirty-five yeahs."
+"They ain't gonna get it," Stella said sharply. "I ain't a developer, Barbara. I'm comin' home. I grew up in Newport. My <say as="grandfather">grandfathah</say> is Arthur Bennett. He ran Keystone Motors up in Middletown for thirty-five <say as="years">yeahs</say>."
 
 There was a pause on the line.
 
@@ -16216,7 +16216,7 @@ There was a pause on the line.
 
 Stella smiled at Arthur, who gave her a thumbs-up.
 
-"He's sittin' right next to me," Stella said. "And he says hello. Look, Barbara, I'm not messin' around with zoning. I want that lot for a single-family home for my brothah. He uses a wheelchair. That sidewalk to the station? That's his lifeline."
+"He's sittin' right next to me," Stella said. "And he says hello. Look, Barbara, I'm not messin' around with zoning. I want that lot for a single-family home for my <say as="brother">brothah</say>. He uses a wheelchair. That sidewalk to the station? That's his lifeline."
 
 "It's a good lot," Barbara agreed. "But these developers..."
 

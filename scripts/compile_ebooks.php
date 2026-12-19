@@ -342,6 +342,14 @@ foreach ($dirs as $novelDir) {
     $content = preg_replace('/<shout>(.*?)<\/shout>/is', '**[$1]{.smallcaps}**', $content);
     $content = preg_replace('/<caps>(.*?)<\/caps>/is', '[$1]{.smallcaps}', $content);
 
+    /* `<say as="spoken pronunciation">visible text</say>` (and raw `<span aria-label="...">visible</span>`):
+     * On Web, Windows, and Apple Book Readers, `<say>` emits an `aria-label` span so screen readers
+     * pronounce regional eye-dialect ("smaht" -> "smart") and proper nouns ("Quincy" -> "Kwin-zee",
+     * "Staunton" -> "Stan-ton") naturally. For print/PDF/EPUB compilation via Pandoc, unwrap the tag
+     * so readers see the clean visible prose without raw HTML tags! */
+    $content = preg_replace('/<say\b[^>]*>(.*?)<\/say>/isu', '$1', $content);
+    $content = preg_replace('/<span\s+aria-label=(?:"[^"]*"|\'[^\']*\')\s*>(.*?)<\/span>/isu', '$1', $content);
+
     /* ------------------------------------------------------------------------
      * SUBSTEP 3C: WRITE TEMPORARY PANDOC STAGING FILES (ILLUSTRATED + TEXT-ONLY)
      * ------------------------------------------------------------------------ */

@@ -2060,7 +2060,7 @@ He didn't know why, but the name stuck in his head. *Fishersville.* It sounded q
 
 "Exit 222," Freddie whispered. "Fishersville."
 
-"We're taking the Staunton side, Freddie," Ellen corrected, signaling right. "We aren't going to Fishersville."
+"We're taking the <say as="Stan-ton">Staunton</say> side, Freddie," Ellen corrected, signaling right. "We aren't going to Fishersville."
 
 "I know," Freddie said. "Just noting the coordinates."
 
@@ -2132,7 +2132,7 @@ Jessica turned to them, her hardness melting into a grin.
 
 "Alright, recruits," she said, popping the trunk of her Civic. "Welcome to the DMZ. You made it out."
 
-"The air is thinner here," Freddie observed, looking up at the sky over Staunton. "It feels cleaner."
+"The air is thinner here," Freddie observed, looking up at the sky over <say as="Stan-ton">Staunton</say>. "It feels cleaner."
 
 "It is cleaner," Jessica agreed. "Load up. Next stop: The Iron City."
 
@@ -3898,7 +3898,7 @@ Finally, the sound of retreating footsteps echoed down the hall. The heavy fire 
 Freddie let out a breath he didn't know he was holding. He looked at his sister. She was the firewall. She had held the line.
 
 
-"We have to move," Jessica said, checking her watch. "The handover is at 13:00. Mom is meeting us in Staunton."
+"We have to move," Jessica said, checking her watch. "The handover is at 13:00. Mom is meeting us in <say as="Stan-ton">Staunton</say>."
 
 They packed quickly. Freddie folded his new orange hoodie carefully, placing it in his backpack like a sacred relic. He packed the Candidate Kit folder with the campus map. He packed the memory of the Terminal.
 
@@ -3913,7 +3913,7 @@ They walked down to Jessica's car, a battered Kyoto Citizen that she kept runnin
 "Exactly," Jessica said, merging onto the highway. "Eye on the horizon."
 
 
-They pulled off the highway in Staunton, Virginia, spotting the massive, glowing red-and-yellow sign of Zane's Market.
+They pulled off the highway in <say as="Stan-ton">Staunton</say>, Virginia, spotting the massive, glowing red-and-yellow sign of Zane's Market.
 
 It wasn't just a gas station; it was a cathedral of convenience. Twelve gas pumps sat under a brightly lit canopy, but the main attraction was the sprawling glass-fronted store. In 2002, Zane's was revolutionary—it was one of the first chains to introduce touch-screen food ordering, a beacon of high-tech caloric intake.
 
@@ -10827,7 +10827,7 @@ Vanessa didn't care. She dragged him up, hauling his dead weight until he was fo
 
 #### The Silence
 
-The bus was quiet, the engine humming a monotonous drone as it climbed the arid hills toward Yakima. The afternoon sun was hidden behind a thick layer of gray cloud cover, making the cabin feel dim and claustrophobic.
+The bus was quiet, the engine humming a monotonous drone as it climbed the arid hills toward <say as="Yak-ih-maw">Yakima</say>. The afternoon sun was hidden behind a thick layer of gray cloud cover, making the cabin feel dim and claustrophobic.
 
 Freddie sat in the window seat, pressed as far against the glass as he could get, trying to put millimeters of distance between himself and the aisle seat.
 
@@ -13289,7 +13289,7 @@ VANESSA'S AUNT = KENT. KENT = SOUTH. SOUTH IS COMPROMISED. NORTH IS CLEAN DATA.
 
 Jessica nodded, her expression fierce. "Logic is sound. We go North. What’s the target?"
 
-Freddie minimized the document and opened the web browser. He navigated to a map of the region north of Seattle—Snohomish County.
+Freddie minimized the document and opened the web browser. He navigated to a map of the region north of Seattle—<say as="Snow-hoh-mish">Snohomish</say> County.
 
 He found it. A massive gray footprint near an airfield in Everett.
 
@@ -13567,7 +13567,7 @@ The Vanguard roared past the exit. They left Kent—and the ghost of Vanessa—i
 
 #### The Iron Creek Lodge
 
-The drive south on SR-167 had turned into SR-161, winding through the Puyallup Valley.
+The drive south on SR-167 had turned into SR-161, winding through the <say as="Pew-al-up">Puyallup</say> Valley.
 
 Then, they hit the turn for State Route 7.
 
@@ -13597,7 +13597,7 @@ Paige pulled the car up to a sturdy log cabin with a wide front porch and a ston
 
 "Engine off," Paige said.
 
-The silence was instant. No sirens. No bus engines. No traffic drone. Just the sound of the wind in the trees and the rushing water of the Nisqually River nearby.
+The silence was instant. No sirens. No bus engines. No traffic drone. Just the sound of the wind in the trees and the rushing water of the <say as="Niss-kwahl-ee">Nisqually</say> River nearby.
 
 "Audio check," Freddie whispered, stepping out of the car.
 

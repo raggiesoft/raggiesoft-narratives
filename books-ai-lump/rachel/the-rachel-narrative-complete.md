@@ -18553,7 +18553,7 @@ I memorized the rule, thanked her quietly, flipped my silver phone shut in the c
 
 Cold Atlantic wind rattled the aluminum frame of our ground-floor window at the budget roadside motel off West Main Road in Middletown, carrying the faint hum of evening traffic heading south toward Newport.
 
-Across the worn carpet, a single basic queen bed took up nearly the entire room, flanked by a chipped laminate nightstand where Delores had set her zippered purse before stepping out down the open-air breezeway with the plastic ice bucket. Tucked inside that purse were both of our paper Pathfinder return tickets from Providence Kennedy Plaza back down to Norfolk, scheduled for two days after Christmas once we rode the blue-and-white OSTA Route 60 bus north off Aquidneck Island.
+Across the worn carpet, a single basic queen bed took up nearly the entire room, flanked by a chipped laminate nightstand where Delores had set her zippered purse before stepping out down the open-air breezeway with the plastic ice bucket. Tucked inside that purse were both of our paper Pathfinder return tickets from Providence Kennedy Plaza back down to Norfolk, scheduled for two days after Christmas once we rode the blue-and-white OSTA Route 60 bus north off <say as="Uh-kwid-nek">Aquidneck</say> Island.
 
 Sitting on the edge of the stiff mattress with my hands clasped between my knees, I stared at the muted television screen while the memory of the afternoon's store speakers along Broadway and Thames Street echoed stubbornly through my head. Twice in the span of an hour while we had been running holiday errands before visiting Grandma Helen and Uncle Eddie in Newport—first when Julian Lane's *Happy Holiday (The War Is Over)* drifted down from a pharmacy ceiling, and twenty minutes later when the bright analog synth chords of Preston Cole's *Wonderful Christmastime* bounced across a gift-shop doorway—the same sharp, aching question had cut straight through my ribs.
 
@@ -18836,7 +18836,7 @@ I washed the food down with the apple juice, silently calculating how many more 
 
 The transition from daylight to darkness was agonizingly slow. 
 
-After boarding the westbound coach in Richmond, the Pathfinder had steadily carved its way through the center of Virginia, making tedious, repetitive stops in Charlottesville, Staunton, and Roanoke. Every time the heavy air brakes hissed and the pneumatic doors folded open, the cold November air would momentarily flood the cabin, offering a brief, frigid gasp of oxygen before the stale, diesel-choked air sealed us back in. 
+After boarding the westbound coach in Richmond, the Pathfinder had steadily carved its way through the center of Virginia, making tedious, repetitive stops in Charlottesville, <say as="Stan-ton">Staunton</say>, and Roanoke. Every time the heavy air brakes hissed and the pneumatic doors folded open, the cold November air would momentarily flood the cabin, offering a brief, frigid gasp of oxygen before the stale, diesel-choked air sealed us back in. 
 
 By ten-thirty at night, we were grinding down the desolate, pitch-black corridor of Interstate 81. 
 
@@ -18850,7 +18850,7 @@ My Cerebral Palsy was completely redlining. The rigid, unyielding geometry of th
 
 I stared straight ahead at the dark silhouette of the seat in front of me, listening to the heavy drone of the diesel engine. 
 
-We were deep in the Appalachian mountains now, somewhere past Wytheville and barrelling toward the Federal Trade Corps stop in Marion. The absolute isolation of the geography mirrored the isolation of my reality. I was trapped in a vibrating metal tube, entirely cut off from the outside world, bleeding secret money just to survive the whims of a narcissist who was dragging me across the continent for a "vacation."
+We were deep in the Appalachian mountains now, somewhere past <say as="With-vil">Wytheville</say> and barrelling toward the Federal Trade Corps stop in Marion. The absolute isolation of the geography mirrored the isolation of my reality. I was trapped in a vibrating metal tube, entirely cut off from the outside world, bleeding secret money just to survive the whims of a narcissist who was dragging me across the continent for a "vacation."
 
 The digital clock on my Kova, glowing faintly in my pocket, silently clicked over to midnight. 
 
@@ -19330,7 +19330,7 @@ I shrank into myself. I pulled my arms tight against my chest and kept my eyes f
 
 The bus pulled out of Pasco, beginning the final, grueling ascent through Washington State. 
 
-The hours that followed were a blur of geographical milestones that barely registered in my shattered consciousness. We rolled through Yakima. We climbed higher into the state, the air growing colder as we passed through Ellensburg. The massive Pathfinder coach began its final descent over the Cascade Mountains in the mid-afternoon, racing against the gray, overcast Seattle sky. 
+The hours that followed were a blur of geographical milestones that barely registered in my shattered consciousness. We rolled through <say as="Yak-ih-maw">Yakima</say>. We climbed higher into the state, the air growing colder as we passed through Ellensburg. The massive Pathfinder coach began its final descent over the Cascade Mountains in the mid-afternoon, racing against the gray, overcast Seattle sky. 
 
 My right hip was no longer just burning. The pressure sore felt like a jagged piece of glass embedded in my tissue. Every shift of the bus over the mountain passes sent a violent shockwave of pain up my spine, but I refused to make a sound. I remained absolutely motionless, trapped in my self-imposed invisibility. 
 
@@ -19962,7 +19962,7 @@ My logical brain had told me to be polite, to respect his autonomy as an adult, 
 
 My breath hitched. The mumble on the platform. It wasn't the wind. He had literally begged me for help, and I had rolled onto the train anyway.
 
-My vision completely blurred. By the time the train began to accelerate toward Tukwila, the firewall I maintained to survive the adult world shattered. I was full-blown crying.
+My vision completely blurred. By the time the train began to accelerate toward <say as="Tuk-will-uh">Tukwila</say>, the firewall I maintained to survive the adult world shattered. I was full-blown crying.
 
 I pulled the earbuds out, letting them dangle over the wheel of my chair, and flipped my laptop open. I booted up my development environment, desperately hoping the rigid logic of the code would ground my spiraling processor.
 
@@ -19980,7 +19980,7 @@ I looked up, wiping roughly at my cheeks. Standing in the aisle was Ellen, a sen
 
 Ellen's expression instantly softened into profound empathy. She knew exactly how close Michael and I were; my workstation at the Redmond campus was practically a shrine to him and Rachel.
 
-“The train is approaching Tukwila Station… Tukwila Station… Look around for personal belongings and watch your head on the luggage rack,” the automated PA system announced overhead.
+“The train is approaching <say as="Tuk-will-uh">Tukwila</say> Station… <say as="Tuk-will-uh">Tukwila</say> Station… Look around for personal belongings and watch your head on the luggage rack,” the automated PA system announced overhead.
 
 The robotic voice was completely unaware that my heart was breaking, completely uncaring that my perimeter had failed.
 
@@ -19998,7 +19998,7 @@ I shut my laptop with a heavy snap and pulled out my cell phone. I immediately d
 
 "Where are you right now?" she asked.
 
-"I’m on the train at Tukwila, on my way to work," I replied, wiping my nose with the back of my sleeve. "I spent the night with them in Kent on my way home from the Vancouver deployment. Kristin, I think the health inspector should condemn her aunt's house. It was horrific. Has Rachel left for work yet?"
+"I’m on the train at <say as="Tuk-will-uh">Tukwila</say>, on my way to work," I replied, wiping my nose with the back of my sleeve. "I spent the night with them in Kent on my way home from the Vancouver deployment. Kristin, I think the health inspector should condemn her aunt's house. It was horrific. Has Rachel left for work yet?"
 
 "Yeah, she opens today," Kristin confirmed. "She just left the apartment. She should be on her bus now if you want to try and call her."
 
@@ -21921,7 +21921,7 @@ The heavy diesel rumble of the local Route 105 broke the morning silence. We boa
 
 The transfer was immediate. We crossed the concrete bay and boarded the Route 140, the heavy workhorse line that ran directly west through the valley. I sat next to the window, the heavy laptop bag resting on my boots, while Rachel sat pressed against my side, acting as a physical shield between me and the aisle.
 
-Thirty minutes later, the bus hissed to a stop, dropping us off in the freezing pre-dawn air at the Tukwila ARTS station.
+Thirty minutes later, the bus hissed to a stop, dropping us off in the freezing pre-dawn air at the <say as="Tuk-will-uh">Tukwila</say> ARTS station.
 
 In 2006, the Tukwila stop wasn't a heavily fortified transit center; it was a temporary, exposed facility. It consisted of long, wooden plank platforms and a few basic, open-air metal shelters built next to the heavy freight tracks. There were no secure walls, no massive lobbies, and no controlled entry points.
 
@@ -21959,7 +21959,7 @@ Rachel immediately dictated the geometry for our side of the table.
 
 She physically guided me into the forward-facing window seat, pressing me against the reinforced glass. Then, she slid into the aisle seat, completely boxing me in. She locked her knee flush against mine, wrapped her left arm entirely around my torso, and rested her head heavily on my shoulder. She was the absolute outer wall of the perimeter.
 
-The train horn sounded, a deep, vibrating blast that resonated through the floorboards. The heavy steel wheels began to turn, slowly accelerating out of Tukwila and pointing directly south toward the Green River Valley.
+The train horn sounded, a deep, vibrating blast that resonated through the floorboards. The heavy steel wheels began to turn, slowly accelerating out of <say as="Tuk-will-uh">Tukwila</say> and pointing directly south toward the Green River Valley.
 
 As the train gained speed, the digital readout above the aisle climbed steadily. *50 mph... 60 mph... 70 mph.* But as we hit cruising speed, the geography outside the window began to shift. The grey, damp morning light illuminated familiar industrial parks and sprawling warehouses.
 
@@ -22128,7 +22128,7 @@ We had made it.
 
 "Alright, pack," Jessica announced, snapping her laptop shut and sliding it into her messenger bag. "Transit math is shifting. Let's mobilize."
 
-The train hissed to a complete stop against the platform. Because Union Station was a fully operational, heavy-duty transit hub, the boarding process was much smoother than the temporary wooden planks in Tukwila. The conductor deployed the mobile mechanical lift, and Jessica navigated her wheelchair onto the metal plating with practiced precision.
+The train hissed to a complete stop against the platform. Because Union Station was a fully operational, heavy-duty transit hub, the boarding process was much smoother than the temporary wooden planks in <say as="Tuk-will-uh">Tukwila</say>. The conductor deployed the mobile mechanical lift, and Jessica navigated her wheelchair onto the metal plating with practiced precision.
 
 Kristin stepped off next, followed immediately by Rachel and me.
 
@@ -22142,7 +22142,7 @@ Jessica didn't even have to look at a map. She banked her wheelchair right, lead
 
 We walked the short distance to the transit stop and boarded the sleek, electric CTS train. I guided Jessica’s wheelchair into the designated accessible zone, while Rachel immediately boxed me into the nearest window seat, her knee locking firmly against mine.
 
-The light rail accelerated smoothly, carrying us right out over the dark, churning waters of the Willamette River via the massive, industrial Steel Bridge. I watched the city skyline reflect off the water. The psychological distance from the Green River Valley was immeasurable.
+The light rail accelerated smoothly, carrying us right out over the dark, churning waters of the <say as="Wil-lam-it">Willamette</say> River via the massive, industrial Steel Bridge. I watched the city skyline reflect off the water. The psychological distance from the Green River Valley was immeasurable.
 
 A few minutes later, the automated voice echoed through the train car. *"Next stop: Convention Center."*
 
@@ -23585,7 +23585,7 @@ Stepping out onto the stage were Avery and Hayes—The Board of Directors. Repre
 
 But as they reached the ring, the arena spotlights swept back up to the top of the entrance stage, revealing a massive, unexpected production change.
 
-A four-piece band, bathed in cyan and violet neon lights, was fully set up next to the TitanTron. There was a massive drum kit, a heavy bass guitar, and a sprawling bank of vintage synthesizers. The broadcast desk announced them as Willamette Valley's own synth-rock sensation, The Velvet Static.
+A four-piece band, bathed in cyan and violet neon lights, was fully set up next to the TitanTron. There was a massive drum kit, a heavy bass guitar, and a sprawling bank of vintage synthesizers. The broadcast desk announced them as <say as="Wil-lam-it">Willamette</say> Valley's own synth-rock sensation, The Velvet Static.
 
 The drummer clicked his sticks together, counting off the tempo, and the band launched into a blistering, heavy 1980s Darkwave track.
 
@@ -30643,7 +30643,7 @@ Thirty minutes after leaving Room 114 at The Hotel at Poly in our jeans, blue-an
 
 Built directly into the Blacksburg hillside so that both the first floor along College Avenue and the second floor on the upper quad had ground-level entrances, the three-story exterior wings and interior structural piers of Kincaid Student Center were clad in rough-cut gray Ironstone just like practically every building on the CPI campus—except right here along the front atrium lobby, where a soaring wall of floor-to-ceiling mullioned glass windows poured bright morning sunlight across the stone floor. Along the right-hand wall of the first floor sat the wood-and-Ironstone Welcome Desk, the Poly Pass ID Office window, and the wide Ironstone-framed double doors of the Commonwealth Ballroom. At the back of the lobby, a plainly visible three-story glass-and-steel passenger elevator and a continuous three-floor open staircase connected the first-floor ground level to the cantilevered second-floor balcony dining mezzanine—which held the quick-service food court overlooking the atrium right next to the entrance for the full Kincaid Commons student cafeteria—and the third-floor balcony housing the student organization suites and numbered breakout rooms from Room 301 to Room 330.
 
-Because SAACURC is the student-governed Residence Hall Association conference where every delegate is democratically elected by the on-campus residents of their university, every visiting delegation in the region had showed up proudly wearing their respective school colors and bold university t-shirts. Sitting in my parked blue manual wheelchair while Rachel stood right beside my left wheel with her fingers laced tightly through mine, the sunlit atrium looked like a living map of mid-Atlantic college spirit. All around our Virginia Dominion University delegation in our Blue and Silver VDU t-shirts stood host-school delegates from Commonwealth Polytechnic Institute in their Chicago Maroon and Burnt Orange CPI shirts beneath the hanging atrium banners, Shenandoah Valley University delegates from Harrisonburg in Purple and Gold SVU shirts, commuting delegates from Radford University fifteen minutes down the road in Red and Navy Blue RADFORD shirts, delegates from *The* University of the Piedmont in Charlottesville wearing Navy Blue and Old Gold UP shirts, and George Wythe University delegates from Northern Virginia in Forest Green and Gold GWU shirts.
+Because SAACURC is the student-governed Residence Hall Association conference where every delegate is democratically elected by the on-campus residents of their university, every visiting delegation in the region had showed up proudly wearing their respective school colors and bold university t-shirts. Sitting in my parked blue manual wheelchair while Rachel stood right beside my left wheel with her fingers laced tightly through mine, the sunlit atrium looked like a living map of mid-Atlantic college spirit. All around our Virginia Dominion University delegation in our Blue and Silver VDU t-shirts stood host-school delegates from Commonwealth Polytechnic Institute in their Chicago Maroon and Burnt Orange CPI shirts beneath the hanging atrium banners, Shenandoah Valley University delegates from Harrisonburg in Purple and Gold SVU shirts, commuting delegates from Radford University fifteen minutes down the road in Red and Navy Blue RADFORD shirts, delegates from *The* University of the Piedmont in Charlottesville wearing Navy Blue and Old Gold UP shirts, and George <say as="With">Wythe</say> University delegates from Northern Virginia in Forest Green and Gold GWU shirts.
 
 ![Michael in his parked blue manual wheelchair and Rachel standing beside him holding his hand in their royal-blue VDU t-shirts inside Kincaid Student Center, trading painted wooden clothespins with delegates wearing CPI, SVU, RADFORD, UP, and GWU school shirts]({{CDN}}/raggiesoft-books/images/scenes/rachel/b021/feb_2016_saacurc_kincaid_student_center_school_colors_clothespins.jpg)
 
@@ -30957,7 +30957,7 @@ Even though Rachel and I still rode the CVTA bus or caught rides with Ashley for
 
 #### 2:30 PM — Borrowing Mom's Car & Thanksgiving with Terry in Luray
 
-Crisp November mountain air rushed into our lungs as Rachel and I stepped out of Mom's borrowed silver sedan in Luray, Virginia, with the blue-grey ridgelines of the Blue Ridge Mountains and Massanutten Mountain framing the Page Valley on either side of us.
+Crisp November mountain air rushed into our lungs as Rachel and I stepped out of Mom's borrowed silver sedan in Luray, Virginia, with the blue-grey ridgelines of the Blue Ridge Mountains and <say as="Mass-uh-nut-in">Massanutten</say> Mountain framing the Page Valley on either side of us.
 
 I lifted a pair of white bakery boxes from the back seat while Rachel reached for my free hand, lacing her fingers tightly through mine as we started up the front walk toward our friend Terry's porch. Ever since [we had upgraded our State IDs at the Virginia Beach DMV](https://books.raggiesoft.com/rachel/behind-the-wheel-55-mph-on-ferrell-parkway-summer-2016/the-dmv-knowledge-test-55-mph-on-session-one/part-1-ellen-s-gift-upgrading-from-state-ids-passing-the-dmv-knowledge-test-on-the-first-try), completed [our Adult Behind-the-Wheel lessons](https://books.raggiesoft.com/rachel/behind-the-wheel-55-mph-on-ferrell-parkway-summer-2016/the-dmv-knowledge-test-55-mph-on-session-one/part-2-session-one-fifty-five-miles-per-hour-on-ferrell-parkway), and [passed our road tests on the first try to go onto Mom's auto insurance policy](https://books.raggiesoft.com/rachel/behind-the-wheel-55-mph-on-ferrell-parkway-summer-2016/the-45-mph-curves-passing-the-road-test-on-the-first-try/45-mph-on-the-kempsville-lynnhaven-curves-passing-the-road-test-on-the-first-try), Mom had happily lent us her car whenever we wanted to take an out-of-town trip away from our home on [Moosewood Drive](https://books.raggiesoft.com/rachel/the-director-s-perimeter/ground-zero/part-1-the-demolition-directive-the-intact-architecture). We had left Virginia Beach early that Thanksgiving Thursday morning, trading off behind the steering wheel along Interstate 64 West past Richmond and Charlottesville, turning north up Interstate 81 to New Market, and climbing the winding switchbacks of U.S. Route 211 East over New Market Gap before descending into the sunlit valley floor.
 
@@ -31003,7 +31003,7 @@ Rachel tucked her head beneath my chin with her chest pressed warm against mine 
 
 Red brake lights flared across both southbound lanes of Interstate 81 ahead of our windshield as Sunday post-Thanksgiving traffic stacked up between the rolling pastures of Rockingham County.
 
-Rachel and I had checked out of our motel on U.S. Route 211 earlier that morning, shared one last warm hug over coffee and pancakes with Terry in Luray, and climbed back over Massanutten Mountain to merge onto I-81 South at New Market for the drive home to Virginia Beach. I had the wheel for the Shenandoah Valley leg while Rachel rode shotgun, her left hand resting across the center console with her fingers laced loosely through my right hand now that we were out of the mountain switchbacks.
+Rachel and I had checked out of our motel on U.S. Route 211 earlier that morning, shared one last warm hug over coffee and pancakes with Terry in Luray, and climbed back over <say as="Mass-uh-nut-in">Massanutten</say> Mountain to merge onto I-81 South at New Market for the drive home to Virginia Beach. I had the wheel for the Shenandoah Valley leg while Rachel rode shotgun, her left hand resting across the center console with her fingers laced loosely through my right hand now that we were out of the mountain switchbacks.
 
 Just north of Harrisonburg, an overhead amber LED message board maintained by the Virginia Department of Transportation flashed in bright block letters above the highway: *CRASH AHEAD I-81 SOUTH AT MILEPOST 244 — EXPECT MAJOR DELAYS*.
 

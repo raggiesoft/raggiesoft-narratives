@@ -6078,7 +6078,7 @@ He swung the heavy van Right onto US-250 West.
 
 They turned their backs on Mule Academy Road. They turned their backs on the retreat to Norfolk.
 
-The van accelerated, heading toward Staunton, toward the junction with I-81 North, and toward the sanctuary of Annex.
+The van accelerated, heading toward <say as="Stan-ton">Staunton</say>, toward the junction with I-81 North, and toward the sanctuary of Annex.
 
 "Good," Sherry said, hearing the engine rev. "Drive safe. I'll put the coffee on."
 
@@ -6763,7 +6763,7 @@ Patrick blinked, his coffee mug halfway to his mouth, then looked from his siste
 
 By noon, the silver van was rolling off Exit 245 in Harrisonburg, and the contrast hit all four Bennetts before Tom even shut off the engine.
 
-Shenandoah Valley University sat across a broad, sunlit bowl framed by Massanutten Mountain to the east and the Blue Ridge to the west. Instead of split-level brick bunkers or narrow basement shafts, the academic buildings rose in warm gray native limestone around an expansive, dead-level grassy commons paved with six-foot-wide bluestone walkways. Automatic glass doors hummed open at grade on every corner building.
+Shenandoah Valley University sat across a broad, sunlit bowl framed by <say as="Mass-uh-nut-in">Massanutten</say> Mountain to the east and the Blue Ridge to the west. Instead of split-level brick bunkers or narrow basement shafts, the academic buildings rose in warm gray native limestone around an expansive, dead-level grassy commons paved with six-foot-wide bluestone walkways. Automatic glass doors hummed open at grade on every corner building.
 
 "Look at the slope," Patrick murmured, pushing Nichole’s purple Titan AeroMotion across the central commons with two fingers on the grips. "There isn't one. I'm barely pushing."
 
@@ -7542,7 +7542,7 @@ Patrick stopped the chair. He looked up.
 
 "Induction motors," Patrick whispered, geeking out. "Zero friction. No wheels. Just magnets."
 
-"Exactly!" Megan said, hearing him. "It connects the deepest part of campus—Powhatan Avenue—all the way to the 43rd Street corridor. It runs silently, it runs smoothly, and it’s fast."
+"Exactly!" Megan said, hearing him. "It connects the deepest part of campus—<say as="Pow-uh-tan">Powhatan</say> Avenue—all the way to the 43rd Street corridor. It runs silently, it runs smoothly, and it’s fast."
 
 She pointed to the station platform above them, accessible by a dedicated elevator shaft that was currently wrapped in white construction sheathing.
 
@@ -7567,7 +7567,7 @@ Smooth.
 
 She imagined gliding above the chaos. No curbs. No puddles. No cars cutting them off. Just a magnetic wave carrying her from Class A to Class B.
 
-"It's perfect," Patrick murmured, analyzing the engineering. "It solves the transit problem. We could get an apartment near the Powhatan station, ride the Maglev to the center of campus, and never have to load the van."
+"It's perfect," Patrick murmured, analyzing the engineering. "It solves the transit problem. We could get an apartment near the <say as="Pow-uh-tan">Powhatan</say> station, ride the Maglev to the center of campus, and never have to load the van."
 
 "It's like the monorail at a theme park," Ellen marveled. "But for school."
 
@@ -8099,7 +8099,7 @@ She tapped her screen.
 "That's my girl," Tom grinned, checking his speedometer. "We'll be eating burgers in Jersey by 1:00."
 
 
-The drive up the Eastern Shore of Maryland (US-113) was a blur of chicken trucks, flat cornfields, and speed traps in towns like Pocomoke City.
+The drive up the Eastern Shore of Maryland (US-113) was a blur of chicken trucks, flat cornfields, and speed traps in towns like <say as="Poh-kuh-mohk">Pocomoke</say> City.
 
 But as they crossed into Delaware, the game changed.
 
@@ -9802,7 +9802,7 @@ Ellen looked at Tom. "We haven't seen Mark since Christmas of ninety-nine. And t
 
 Nichole felt a strange spark of electricity run up her spine. She had only childhood vacation memories of Rhode Island, yet the idea of it carried a mythic weight. It was where her story started.
 
-"Okay, but what's the transit situation?" Patrick asked, his inner engineer taking over. He wasn't swayed by nostalgia; he needed logistics. "If we get a new place with Uncle Mark on Aquidneck Island, how do we get west across the bay to Braxton? There's no way I'm driving across the Newport Bridge in the winter."
+"Okay, but what's the transit situation?" Patrick asked, his inner engineer taking over. He wasn't swayed by nostalgia; he needed logistics. "If we get a new place with Uncle Mark on <say as="Uh-kwid-nek">Aquidneck</say> Island, how do we get west across the bay to Braxton? There's no way I'm driving across the Newport Bridge in the winter."
 
 Carol grinned. "You don't need a van. You take a boat."
 
@@ -9968,7 +9968,7 @@ Nichole reached for her cup of soda on the tray. Patrick helped her lift it. The
 
 #### The Holy Cow
 
-The morning air on Aquidneck Island was cool, carrying a dense, salty fog that rolled off the Narragansett Bay.
+The morning air on <say as="Uh-kwid-nek">Aquidneck</say> Island was cool, carrying a dense, salty fog that rolled off the Narragansett Bay.
 
 Tom pulled the van into the crowded parking lot of the BayFront Creamery on West Main Road in Middletown. The building was an unpretentious, single-story brick diner with a teal awning—the absolute heart of local morning life.
 
@@ -9976,19 +9976,19 @@ Inside, the diner hummed with the clatter of silverware and the low murmur of th
 
 Uncle Mark led the way to a large corner booth with a removable seat at the end, perfectly accommodating the Titan AeroMotion. As soon as they sat down, a waitress with a stained apron and a nametag that read *Deb* walked over with a coffee pot.
 
-"Mornin', Mahk," Deb said, not even looking at her order pad. "The usual today?"
+"Mornin', <say as="Mark">Mahk</say>," Deb said, not even looking at her order pad. "The usual today?"
 
 "You betcha, Deb," Mark grinned, his voice booming.
 
 In the twelve hours since they had arrived, Patrick and Nichole had already noticed Uncle Mark’s thick, distinct Newport accent. It was a rhythmic, flattened cadence where the letter ‘R’ was strictly optional.
 
-"But we got a special occasion today," Mark continued, gesturing grandly to the booth. "My family is up from Vuh-ginia. The twins are lookin' at Braxton State today. So we’re gonna need five Holy Cows. And Deb? Bring a round of cawfee milk for the table to stah-t us off."
+"But we got a special occasion today," Mark continued, gesturing grandly to the booth. "My family is up from <say as="Virginia">Vuh-ginia</say>. The twins are lookin' at Braxton State today. So we’re gonna need five Holy Cows. And Deb? Bring a round of <say as="coffee milk">cawfee milk</say> for the table to <say as="start">stah-t</say> us off."
 
-"Coming right up, Mahk," Deb smiled, pouring water for the table before bustling away.
+"Coming right up, <say as="Mark">Mahk</say>," Deb smiled, pouring water for the table before bustling away.
 
 Patrick looked at his uncle. "Coffee milk? Like, iced coffee?"
 
-"Oh, absolutely not," Mark said, leaning in like he was imparting a sacred truth. "Cawfee milk is an institution. It’s milk stirred up with sweet cawfee syrup. No actual coffee grounds. It is the official state drink of The State of Rhode Island and Providence Plantations. You legally cannot step foot on the BSU campus without drinking one first. It’s in the state constitution."
+"Oh, absolutely not," Mark said, leaning in like he was imparting a sacred truth. "<say as="Coffee milk">Cawfee milk</say> is an institution. It’s milk stirred up with sweet <say as="coffee syrup">cawfee syrup</say>. No actual coffee grounds. It is the official state drink of The State of Rhode Island and Providence Plantations. You legally cannot step foot on the BSU campus without drinking one first. It’s in the state constitution."
 
 Mark pointed a finger at Patrick. "You legally cannot step foot on the BSU campus without drinking one first. It’s in the state constitution. Right, Tom?"
 
@@ -11327,7 +11327,7 @@ The driveway was officially at capacity.
 
 Tom and Ellen’s heavy transport van sat next to Aunt Carol’s packed sedan. The moving trucks would arrive on Monday, but the people were here. The Virginia Beach house was empty, staged, and under contract. Carol’s New Jersey house was sold. The consolidation was complete.
 
-For the first time since 1985, the three Reynolds siblings—Mark, Ellen, and Carol—were back under the same roof on Aquidneck Island, alongside Tom, Grandma Helen, and the twins.
+For the first time since 1985, the three Reynolds siblings—Mark, Ellen, and Carol—were back under the same roof on <say as="Uh-kwid-nek">Aquidneck</say> Island, alongside Tom, Grandma Helen, and the twins.
 
 Inside the house, the energy was electric.
 
@@ -11532,7 +11532,7 @@ Nichole clicked her mouse.
 
 Patrick locked her chair into the front tie-downs, swiped his own pass, and sat in the folding jump-seat next to her.
 
-The thirty-minute ride down the spine of Aquidneck Island was smooth and quiet. Patrick watched the dark landscape roll by, checking the timeline in his head. Check-in at the Braxton State University student union was at 8:00 AM. The math was tight, but they had practiced this.
+The thirty-minute ride down the spine of <say as="Uh-kwid-nek">Aquidneck</say> Island was smooth and quiet. Patrick watched the dark landscape roll by, checking the timeline in his head. Check-in at the Braxton State University student union was at 8:00 AM. The math was tight, but they had practiced this.
 
 At 7:00 AM, the bus pulled into the Gateway Center transit hub in downtown Newport.
 
@@ -11826,7 +11826,7 @@ He held both cards up.
 
 "We signed the lease and established domicile on September first," Patrick said. "West Main Road, Portsmouth. We're currently running out the one-year clock to qualify for Rhode Island in-state tuition for next fall."
 
-The Director squinted, doing the mental geography. "Portsmouth. That’s Aquidneck Island. That’s about twenty-five miles out. That qualifies for the radius. But you must be living with family, not just renting a house with friends."
+The Director squinted, doing the mental geography. "Portsmouth. That’s <say as="Uh-kwid-nek">Aquidneck</say> Island. That’s about twenty-five miles out. That qualifies for the radius. But you must be living with family, not just renting a house with friends."
 
 Nichole reached for her mouse. She clicked a sequence of buttons she had programmed the night before, just for this scenario.
 
@@ -12735,7 +12735,7 @@ She launched the new software. The heavy loading screen of *Quantum Studio 2003*
 
 #### The Winter Test
 
-The Nor'easter hit Aquidneck Island just as the sun went down on Christmas Eve.
+The Nor'easter hit <say as="Uh-kwid-nek">Aquidneck</say> Island just as the sun went down on Christmas Eve.
 
 It wasn't a gentle holiday dusting; it was a brutal, howling blizzard. The wind shrieked off the Narragansett Bay, dumping heavy, wet snow at a rate of two inches per hour. Through the living room's picture window, the custom plexiglass bus shelter Uncle Mark had built was already half-buried in a drift.
 
@@ -13085,7 +13085,7 @@ Nichole looked at the binder. She tapped her screen.
 
 **Date:** 2004-01-06 at 11:00 America/New_York
 
-The first week of January was brutally cold. A fresh layer of snow blanketed Aquidneck Island, and the wind coming off the bay was sharp enough to sting the eyes.
+The first week of January was brutally cold. A fresh layer of snow blanketed <say as="Uh-kwid-nek">Aquidneck</say> Island, and the wind coming off the bay was sharp enough to sting the eyes.
 
 But the new Liberty commercial transport van didn't flinch. Its heavy-duty, all-wheel-drive chassis cut through the unplowed lanes of the historic cemetery with absolute authority.
 
@@ -13565,7 +13565,7 @@ She rolled two inches closer to her uncle’s elbow, reached up to pat his flann
 
 Uncle Mark blinked rapidly, clearing his throat hard behind his cider glass so his voice wouldn't crack. "You sure, kiddo? No trendy brick espresso bars out here on West Main Road."
 
-"Are you kidding?" Patrick grinned, closing the real-estate binder with a decisive *thwack* as the engineering math clicked into total focus. "Why hand a downtown landlord twenty-seven thousand dollars a year when the best machinist on Aquidneck Island already built us a zero-step wing with a hydrotherapy jetted tub? Give me four thousand from Grandma Helen’s Bridge Fund to winterize the silver van with studded snow radials, a dual-battery block heater, and Sarah Mitchell’s Red Quad Pass in the glovebox—and we keep nineteen thousand dollars sitting untouched in the credit union."
+"Are you kidding?" Patrick grinned, closing the real-estate binder with a decisive *thwack* as the engineering math clicked into total focus. "Why hand a downtown landlord twenty-seven thousand dollars a year when the best machinist on <say as="Uh-kwid-nek">Aquidneck</say> Island already built us a zero-step wing with a hydrotherapy jetted tub? Give me four thousand from Grandma Helen’s Bridge Fund to winterize the silver van with studded snow radials, a dual-battery block heater, and Sarah Mitchell’s Red Quad Pass in the glovebox—and we keep nineteen thousand dollars sitting untouched in the credit union."
 
 Tom stared at his calculator, then burst out laughing. "Accountant approved. Unanimous."
 
@@ -13597,7 +13597,7 @@ Rolling down the wide hallway after supper toward the warm steam rising from her
 
 #### Crossing the Bay in Academic Armor
 
-Freshman year proved that Aquidneck Island and Braxton State University fit together like interlocking gears.
+Freshman year proved that <say as="Uh-kwid-nek">Aquidneck</say> Island and Braxton State University fit together like interlocking gears.
 
 Armed with Sarah Mitchell’s permanent Off-Campus Medical Hardship Waiver and Patrick’s white Student Nurse clinical patch from the University Medical Center, nobody in the BSU bureaucracy ever dared mention freshman dormitories again. Four mornings a week, Nichole sat beside the panoramic heated cabin windows of the *Newport Flyer* sipping hot cocoa through a bent straw while Patrick reviewed his fluid-mechanics problem sets beside her chair, watching harbor seals bob in the catamaran’s foaming wake before gliding straight into *The Bull Run* tunnels beneath campus.
 

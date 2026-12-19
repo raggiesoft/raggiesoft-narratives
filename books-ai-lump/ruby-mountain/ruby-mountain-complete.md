@@ -48,7 +48,7 @@ Victoria let out a short, dark laugh that carried no humor.
 
 The blood drained from Richard's face.
 
-"The Whatcom County Sheriff has already been briefed, and he holds the eviction order," Victoria promised, her eyes burning with an apocalyptic finality. "The absolute second those gates swing open on State Route 20 tomorrow, the cruisers are driving straight up Prospector Road. You can either pack your bags tonight and drive your Apex Mountaineers out of my motorpool with a shred of dignity, or you can wait for the Sheriff to physically drag you off my property in handcuffs".
+"The <say as="Wot-kum">Whatcom</say> County Sheriff has already been briefed, and he holds the eviction order," Victoria promised, her eyes burning with an apocalyptic finality. "The absolute second those gates swing open on State Route 20 tomorrow, the cruisers are driving straight up Prospector Road. You can either pack your bags tonight and drive your Apex Mountaineers out of my motorpool with a shred of dignity, or you can wait for the Sheriff to physically drag you off my property in handcuffs".
 
 Victoria turned her back on them, an ultimate dismissal.
 
@@ -198,7 +198,7 @@ Victoria didn't argue. She didn't yell. She looked at the antique grandfather cl
 
 A heavy, uneasy silence settled over the adults on the sofas.
 
-"And sitting in the Ross Dam Trailhead parking lot, idling directly behind those WSDOT plows, are three Whatcom County Sheriff's cruisers," Victoria continued, her voice dropping into a lethal, uncompromising register. "I spoke to the Sheriff an hour ago. He has the eviction order signed by the Superior Court judge in his passenger seat."
+"And sitting in the Ross Dam Trailhead parking lot, idling directly behind those WSDOT plows, are three <say as="Wot-kum">Whatcom</say> County Sheriff's cruisers," Victoria continued, her voice dropping into a lethal, uncompromising register. "I spoke to the Sheriff an hour ago. He has the eviction order signed by the Superior Court judge in his passenger seat."
 
 Richard’s confident smile faltered. He looked at his sisters, who were suddenly sitting very rigidly.
 
@@ -459,7 +459,7 @@ The website updated instantly across the globe. Victoria Vance closed the termin
 
 #### The Handover
 
-The heavy, armored transport van idled in the parking lot of the Anacortes commercial medical park, its massive diesel engine a low, rhythmic rumble against the quiet Sunday afternoon.
+The heavy, armored transport van idled in the parking lot of the <say as="An-uh-kor-tez">Anacortes</say> commercial medical park, its massive diesel engine a low, rhythmic rumble against the quiet Sunday afternoon.
 
 Outside the tinted windows, the coast was washed in the gray, diffuse light of the Pacific Northwest. The air at sea level was dense, heavy with salt and moisture—a stark, almost suffocating contrast to the thin, razor-sharp atmosphere of Ruby Mountain.
 
@@ -795,7 +795,7 @@ His body, permanently conditioned for the crisp, thin, 7,000-foot oxygen of the 
 
 But his mind was perfectly sharp. And right now, his mind was focused entirely on the clock.
 
-"Vanessa," Johnny typed, his stiff, trembling fingers moving with deliberate precision across the mechanical keyboard of his heavy Quantum XN laptop. He hit the macro key. The text-to-speech software cut through the suffocating quiet of the apartment. "This is not an assessment facility. There is no barometric step-down room. You need to take me back to Anacortes. The Guardian ad Litem evaluation is supposed to start in an hour."
+"Vanessa," Johnny typed, his stiff, trembling fingers moving with deliberate precision across the mechanical keyboard of his heavy Quantum XN laptop. He hit the macro key. The text-to-speech software cut through the suffocating quiet of the apartment. "This is not an assessment facility. There is no barometric step-down room. You need to take me back to <say as="An-uh-kor-tez">Anacortes</say>. The Guardian ad Litem evaluation is supposed to start in an hour."
 
 Vanessa Hayes didn't look up from her magazine. She was sitting on the beige velvet sofa across from his wheelchair, her bare feet tucked underneath her.
 
@@ -809,7 +809,7 @@ Johnny’s chest tightened as the suffocating memory of the previous evening sur
 
 Johnny did not possess the social or experiential vocabulary to define exactly what had happened in the dark. His world on the mountain was mathematically precise, built entirely on physical boundaries, respect, and clinical routines. But his brilliant, analytical brain recognized a profound, terrifying system violation. He didn't know the legal terminology for what she had done, but he knew with sickening clarity that she had breached his physical sovereignty while he was entirely helpless to stop her.
 
-Johnny’s jaw tightened. He hadn't agreed to this 24-hour coastal evaluation because he trusted her. He was only sitting in this miserable apartment because of what she had done in the Bellingham hospital hallway last Friday. She had cornered him with a sealed Whatcom County Superior Court order. She had whispered that Adult Protective Services was going to strip Victoria of her Plenary Guardianship and seize the mountain unless he proved his independence at an Anacortes transition facility.
+Johnny’s jaw tightened. He hadn't agreed to this 24-hour coastal evaluation because he trusted her. He was only sitting in this miserable apartment because of what she had done in the Bellingham hospital hallway last Friday. She had cornered him with a sealed <say as="Wot-kum">Whatcom</say> County Superior Court order. She had whispered that Adult Protective Services was going to strip Victoria of her Plenary Guardianship and seize the mountain unless he proved his independence at an Anacortes transition facility.
 
 Johnny had willingly walked into the trap to protect his family's legal sovereignty. But the moment Victoria had dropped him off at the Anacortes commercial park yesterday, Vanessa had unplugged the phones, forced him out the back door, and dragged him onto a ferry to an island he couldn't escape.
 
@@ -998,7 +998,7 @@ But it was the document on the right side of her screen that was truly terrifyin
 
 Victoria was actively compiling a Prosecutorial Evidentiary Dossier to hand-deliver to the Whatcom County District Attorney. She didn't want to sue Vanessa; she wanted to annihilate her.
 
-Victoria was meticulously deconstructing the fake Guardian ad Litem order Vanessa had used to coerce them. She attached Morgan’s server telecom logs, proving definitively that the ping originated from San Juan County, not the "assessment clinic" in Skagit County. She formally cited the RCW statutes for Criminal Mistreatment in the First Degree, Unlawful Imprisonment, and Forgery of a Superior Court Seal. She was gift-wrapping a ten-year mandatory minimum prison sentence for the state prosecutors.
+Victoria was meticulously deconstructing the fake Guardian ad Litem order Vanessa had used to coerce them. She attached Morgan’s server telecom logs, proving definitively that the ping originated from San Juan County, not the "assessment clinic" in <say as="Skaj-it">Skagit</say> County. She formally cited the RCW statutes for Criminal Mistreatment in the First Degree, Unlawful Imprisonment, and Forgery of a Superior Court Seal. She was gift-wrapping a ten-year mandatory minimum prison sentence for the state prosecutors.
 
 Victoria knew she needed the documents completely flawless so she could fax them to the Superior Court clerk the exact second they hit the mainland cell towers in the Skagit Valley.
 
@@ -1030,7 +1030,7 @@ A cold spike of genuine terror hit Vanessa’s stomach. She rushed back into the
 
 He did.
 
-Vanessa’s mind went entirely blank for a fraction of a second before the reality of the situation crashed down on her. If Johnny got on a boat, he would call his family. If he called his family, Victoria Vance would realize he wasn't in Anacortes. And if Victoria Vance realized she had lied and trapped a legally incapacitated dependent on an island to milk his Trust and state benefits...
+Vanessa’s mind went entirely blank for a fraction of a second before the reality of the situation crashed down on her. If Johnny got on a boat, he would call his family. If he called his family, Victoria Vance would realize he wasn't in <say as="An-uh-kor-tez">Anacortes</say>. And if Victoria Vance realized she had lied and trapped a legally incapacitated dependent on an island to milk his Trust and state benefits...
 
 "She is going to kill me," Vanessa whispered to the empty room. "She is going to put me in federal prison."
 
@@ -1083,11 +1083,11 @@ He tossed his empty cup into the trash, exited the coffee shop, and pushed his w
 
 A small line of locals with backpacks and commuting gear had formed at the ticket window. Johnny took his place in the queue, his heart hammering a steady, nervous rhythm against his ribs. He pulled his Trust-issued debit card from his wallet, resting his thumb over the embossed numbers.
 
-He was so close. The massive green-and-white Evergreen Marine vessel, the *M/V Yakima*, was already pulling into the slip, its massive diesel engines rumbling so deeply he could feel the vibrations in the frame of his wheelchair.
+He was so close. The massive green-and-white Evergreen Marine vessel, the *M/V <say as="Yak-ih-maw">Yakima</say>*, was already pulling into the slip, its massive diesel engines rumbling so deeply he could feel the vibrations in the frame of his wheelchair.
 
 The line moved quickly. When it was his turn, Johnny rolled up to the glass window.
 
-His fingers flew across his keyboard. "One ticket to Anacortes, please," the text-to-speech software announced clearly. He held up the debit card.
+His fingers flew across his keyboard. "One ticket to <say as="An-uh-kor-tez">Anacortes</say>, please," the text-to-speech software announced clearly. He held up the debit card.
 
 The ticket agent, a woman in a heavy fleece Evergreen Marine jacket, looked down from her booth and offered a warm, easy smile. She didn't reach for the card.
 
@@ -1169,7 +1169,7 @@ Inside the cavernous van, the silence of the stopped engine was immediately fill
 
 "She probably set up a ghost P.O. Box in Anacortes and forwarded it," Ashleigh replied, her eyes locked on the empty terminal doors. "She used the mainland address to keep us away, then just rode the Evergreen ferry back and forth to collect the checks."
 
-In the third row, Victoria ignored the speculation. Her Quantum laptop was closed, and she was meticulously reading over the freshly printed, four-page *ex parte* restraining order she had faxed to a Whatcom County judge from a rest stop twenty minutes ago. The ink was barely dry, but the legal trap was fully set. She pulled a black fountain pen from her lapel, made one final, aggressive underline beneath Vanessa's name, and snapped the legal binder shut.
+In the third row, Victoria ignored the speculation. Her Quantum laptop was closed, and she was meticulously reading over the freshly printed, four-page *ex parte* restraining order she had faxed to a <say as="Wot-kum">Whatcom</say> County judge from a rest stop twenty minutes ago. The ink was barely dry, but the legal trap was fully set. She pulled a black fountain pen from her lapel, made one final, aggressive underline beneath Vanessa's name, and snapped the legal binder shut.
 
 In the passenger seat, Amanda wasn't listening to Sarah's theories or watching Victoria's legal preparations. She was staring blankly out the windshield at the deep, grey waters of the Salish Sea, and she was crying.
 
@@ -1275,7 +1275,7 @@ Johnny reached up and pulled the RespiraCore Compressor cannula out of his nose,
 
 He didn't want to sit upright anymore. He shifted sideways on the bench seat, leaning his entire body weight against Amanda. She immediately wrapped both of her arms around his chest, pulling his back flush against her side and resting her cheek firmly against his temple. She wasn't letting him go for the entire ride, and Johnny leaned into the hold, letting her physical presence completely anchor his overstimulated nervous system.
 
-The massive van pulled out of the Anacortes terminal, leaving the Evergreen Marine ferry and the island behind them.
+The massive van pulled out of the <say as="An-uh-kor-tez">Anacortes</say> terminal, leaving the Evergreen Marine ferry and the island behind them.
 
 Johnny woke up his laptop screen. He highlighted the entire three-page document he had written on the boat, copied it, and pasted it into his text-to-speech engine. He reached up and plugged a 3.5mm auxiliary cable into the headphone jack, bridging his laptop directly into the van's internal intercom system so Ashleigh could hear it through the bulkhead speakers.
 
@@ -1295,7 +1295,7 @@ Then came the hammer drop.
 
 Amanda’s grip on his chest tightened like a vise. Through the Poly-Shield partition, Ashleigh’s knuckles went bone-white on the steering wheel. Victoria’s eyes darkened into a terrifying, icy rage. The sheer, audacious scale of the lie was staggering.
 
-By the time the laptop finished reading the manifesto, they were crossing the flat, agricultural expanse of the Skagit Valley, approaching the town of Burlington where State Route 20 intersected with Interstate 5.
+By the time the laptop finished reading the manifesto, they were crossing the flat, agricultural expanse of the <say as="Skaj-it">Skagit</say> Valley, approaching the town of Burlington where State Route 20 intersected with Interstate 5.
 
 Johnny tapped Amanda’s arm and gestured to his laptop. "I need to use the restroom."
 
@@ -1317,7 +1317,7 @@ He leaned his head heavily against Amanda's shoulder, the rhythmic hum of the he
 
 #### The Island Trap
 
-The freezing wind whipping off the Salish Sea bit through Vanessa’s thin sweatshirt, but she barely felt it. She stood frozen at the chain-link fence of the Friday Harbor terminal, staring at the empty expanse of grey water where the *M/V Yakima* had been just twenty minutes ago.
+The freezing wind whipping off the Salish Sea bit through Vanessa’s thin sweatshirt, but she barely felt it. She stood frozen at the chain-link fence of the Friday Harbor terminal, staring at the empty expanse of grey water where the *M/V <say as="Yak-ih-maw">Yakima</say>* had been just twenty minutes ago.
 
 She was trapped. The island that had served as her perfect, inescapable prison for Johnny had suddenly inverted. Now, she was the one stuck behind the maritime wall, completely powerless, forced to wait for the 1:55 PM boat.
 
@@ -1399,7 +1399,7 @@ Victoria's expression didn't show an ounce of pity. It showed absolute pride.
 
 #### Prospector Road & The Ticking Clock
 
-The town of Marblemount blurred past the windows of the van—a tiny cluster of gas stations and a single diner that marked the absolute end of the lowlands. From there, State Route 20 plunged into the deep, shadowy chasm of the Skagit Gorge.
+The town of Marblemount blurred past the windows of the van—a tiny cluster of gas stations and a single diner that marked the absolute end of the lowlands. From there, State Route 20 plunged into the deep, shadowy chasm of the <say as="Skaj-it">Skagit</say> Gorge.
 
 For forty-five minutes, Ashleigh navigated the winding, two-lane highway alongside the freezing, emerald waters of Diablo Lake. The elevation was creeping up, hovering around twelve hundred feet. Early September in the North Cascades was deceptively beautiful; the sun was bright, but the shadows in the gorge were already carrying the sharp, undeniable bite of incoming autumn.
 
@@ -1479,7 +1479,7 @@ For hours, her mind had spun through catastrophic legal scenarios, but as the af
 
 *They have him,* she told herself, staring at the blank television screen. *That’s all Victoria Vance really cares about. She got her precious nephew back to her ridiculous mountain fortress.*
 
-Why would a multi-millionaire lawyer waste her time dragging a subsidized state caregiver into a Whatcom County courtroom? It would mean dragging Johnny into the public eye, putting his condition on the record, and the Vance-Whitakers guarded their privacy like paranoid shut-ins. They didn't want a messy public trial.
+Why would a multi-millionaire lawyer waste her time dragging a subsidized state caregiver into a <say as="Wot-kum">Whatcom</say> County courtroom? It would mean dragging Johnny into the public eye, putting his condition on the record, and the Vance-Whitakers guarded their privacy like paranoid shut-ins. They didn't want a messy public trial.
 
 *It's going to blow over,* Vanessa decided, the delusion solidifying into a twisted sense of relief. *They'll cut my access to the Trust, cancel the state checks, and just lock their gates. I just need to lay low.*
 
@@ -1611,7 +1611,7 @@ Victoria smiled, picking up her coffee. "Good man. Class starts in two weeks. Ta
 
 #### Pro Se
 
-The heavy double doors of Courtroom 3B swung open, and Vanessa Hayes stepped onto the polished linoleum floor of the Whatcom County Superior Court.
+The heavy double doors of Courtroom 3B swung open, and Vanessa Hayes stepped onto the polished linoleum floor of the <say as="Wot-kum">Whatcom</say> County Superior Court.
 
 She paused just inside the doorway, adjusting the lapels of her modest beige suit. She was exhausted, her shoulders tight with tension. Because the county transit buses didn't run on Sundays, she had been forced to leave San Juan Island on Saturday. She had spent the last two nights trapped in a cheap, sixty-dollar-a-night motel three blocks from the courthouse, eating vending machine food and watching local television.
 
@@ -1707,7 +1707,7 @@ Judge Harrison blinked, looking down at his paperwork, then nodded. "Noted and a
 
 Davies cleared his throat, trying to regain his footing. He stepped out from behind the table.
 
-"Your Honor, the restraining order issued against Ms. Hayes is not only baseless, it is retaliatory," Davies argued, gesturing toward Vanessa, who sat with her hands folded demurely in her lap. "Ms. Hayes is a dedicated, certified healthcare professional. She is the Director of an independent transition facility located in Anacortes, Washington. She removed Johnny from The Prospector's Keep because an isolated, high-altitude hotel is a fundamentally unsafe environment for a disabled adult."
+"Your Honor, the restraining order issued against Ms. Hayes is not only baseless, it is retaliatory," Davies argued, gesturing toward Vanessa, who sat with her hands folded demurely in her lap. "Ms. Hayes is a dedicated, certified healthcare professional. She is the Director of an independent transition facility located in <say as="An-uh-kor-tez">Anacortes</say>, Washington. She removed Johnny from The Prospector's Keep because an isolated, high-altitude hotel is a fundamentally unsafe environment for a disabled adult."
 
 Davies pointed toward the gallery, where the pack was sitting.
 
@@ -1933,7 +1933,7 @@ Vanessa opened her mouth, tears finally spilling over her cheeks, but the judge 
 
 "Bailiff," Judge Harrison commanded, looking toward the side doors.
 
-Two Whatcom County Sheriff's deputies, who had been waiting quietly in the wings, stepped into the courtroom.
+Two <say as="Wot-kum">Whatcom</say> County Sheriff's deputies, who had been waiting quietly in the wings, stepped into the courtroom.
 
 "Remand Ms. Hayes into custody on the District Attorney's active warrant for felony Medicaid fraud," the judge ordered. "And please ensure a certified copy of the respondent's Exhibit C—the fraudulent Representative Payee application—is faxed directly to the Federal Office of the Inspector General in Seattle before noon. Let the Feds deal with the wire fraud."
 
@@ -2007,7 +2007,7 @@ Johnny looked away from the screen, his gaze shifting to Morgan. "Conclusion: We
 
 Johnny nodded, his rigid muscles relaxing slightly in the ambient heat of the boiler room.
 
-For the first time in a month, a profound, earned sense of security settled over him. September had been a war. The kidnapping in Friday Harbor, his terrifying dial-up escape, and Victoria’s subsequent, scorched-earth legal annihilation of Vanessa Hayes in Whatcom County Court had pushed the family to their absolute limits.
+For the first time in a month, a profound, earned sense of security settled over him. September had been a war. The kidnapping in Friday Harbor, his terrifying dial-up escape, and Victoria’s subsequent, scorched-earth legal annihilation of Vanessa Hayes in <say as="Wot-kum">Whatcom</say> County Court had pushed the family to their absolute limits.
 
 But Victoria had won. The legal fortress was impenetrable. The state grifter was locked in a concrete cell, and Johnny was safely wrapped in the ironclad routines of his mountain. They had defeated the human element. The machines were running flawlessly. The math was solid.
 
@@ -2121,7 +2121,7 @@ Johnny’s eyes lit up. This was the exact kind of high-stakes, logistical puzzl
 
 "Current root cellar inventory," Johnny typed, his software reading the data aloud. "Potatoes, onions, and winter squash are at ninety percent capacity. The deep freezers hold three processed elk and a half-side of beef."
 
-"It's the baking staples that worry me," Diana tapped her pen against the desk. "If we get locked in early, or if the spring thaw is delayed like it was in 2001, we cannot run out of flour or yeast. I want to double the order from the Spokane mill. Six hundred pounds of flour, two hundred pounds of sugar, and an extra fifty pounds of dried legumes."
+"It's the baking staples that worry me," Diana tapped her pen against the desk. "If we get locked in early, or if the spring thaw is delayed like it was in 2001, we cannot run out of flour or yeast. I want to double the order from the <say as="Spoh-kan">Spokane</say> mill. Six hundred pounds of flour, two hundred pounds of sugar, and an extra fifty pounds of dried legumes."
 
 Victoria looked at Johnny. "Do we have the dry-storage capacity in the sub-basement for the overflow?"
 
@@ -2165,7 +2165,7 @@ It was an unspoken, non-negotiable protocol. Ashleigh was fiercely protective, a
 
 Sarah sat back down, tapping the thick manila folder against the desk. Her demeanor shifted from the warm cousin to the ruthless, hyper-competent protege of Victoria Vance.
 
-"We already have her locked in a Whatcom County cell on the kidnapping and medical negligence charges," Sarah explained, her voice sharp and clinical. "But Victoria doesn't just want her locked up. She wants her permanently erased. So, we've been tearing apart Vanessa Hayes's entire life. Johnny... she wasn't just a predator. She was a spectacularly stupid grifter."
+"We already have her locked in a <say as="Wot-kum">Whatcom</say> County cell on the kidnapping and medical negligence charges," Sarah explained, her voice sharp and clinical. "But Victoria doesn't just want her locked up. She wants her permanently erased. So, we've been tearing apart Vanessa Hayes's entire life. Johnny... she wasn't just a predator. She was a spectacularly stupid grifter."
 
 Johnny’s dark eyes locked onto the paperwork. His analytical mind engaged, eager to dissect the failed logic of his attacker. He hit the macro key on his laptop.
 
@@ -2175,7 +2175,7 @@ Sarah pulled a single sheet of paper from the top of the stack and slid it acros
 
 "She filed her fake independent living agency as a standard LLC," Sarah said, tapping the paper. "In the state of Washington, legitimate healthcare providers are legally required to register as a PLLC—a Professional Limited Liability Company. It requires state board certification to even file the paperwork. She bypassed it because she has zero medical credentials. She's completely unemployed."
 
-Ashleigh leaned in, her arm tightening reassuringly around him. "That clinic in Anacortes? The one you stopped at before the ferry? It wasn't a real DSHS transition center. She social-engineered the keys away from a commercial leasing agent on a Friday afternoon, promising him that her 'state supervisors' would sign the lease and hand over the deposit on Monday morning. It was an empty husk."
+Ashleigh leaned in, her arm tightening reassuringly around him. "That clinic in <say as="An-uh-kor-tez">Anacortes</say>? The one you stopped at before the ferry? It wasn't a real DSHS transition center. She social-engineered the keys away from a commercial leasing agent on a Friday afternoon, promising him that her 'state supervisors' would sign the lease and hand over the deposit on Monday morning. It was an empty husk."
 
 Johnny stared at the paperwork. The absolute sheer audacity of the logistical failure was staggering. He had believed he was trapped in a terrifying, state-sanctioned medical facility. In reality, he had been kidnapped by an unemployed fraudster playing house in an abandoned office suite.
 
@@ -2477,7 +2477,7 @@ Morgan drove the heavy, chained Ridgeback 4x4 van with the casual precision of a
 
 As the van descended the steep, serpentine asphalt, the atmospheric physics of the North Cascades violently asserted themselves against Johnny’s biology.
 
-At the summit, the air was freezing, razor-thin, and highly oxygenated. But as they descended past the tree line and approached Milepost 138, the elevation dropped to twelve hundred feet. The environment shifted entirely. The Skagit River gorge acted as a massive funnel, drawing the heavy, damp maritime air from Puget Sound straight up into the valley.
+At the summit, the air was freezing, razor-thin, and highly oxygenated. But as they descended past the tree line and approached Milepost 138, the elevation dropped to twelve hundred feet. The environment shifted entirely. The <say as="Skaj-it">Skagit</say> River gorge acted as a massive funnel, drawing the heavy, damp maritime air from Puget Sound straight up into the valley.
 
 The air thickened into a humid, heavy soup. It pressed into Johnny’s chest like a physical weight. His core spasticity flared, his intercostal muscles immediately struggling to process the dense moisture pooling at the base of the mountain.
 
@@ -2671,7 +2671,7 @@ Morgan shifted the Ridgeback into four-wheel-drive low. The amber strobe lights 
 
 The ascent was brutal. The tropical moisture from the Pineapple Express was actively colliding with the arctic freeze, dumping snow at an astronomical rate. Morgan drove with terrifying, surgical precision. She hit the hairpins wide, letting the heavy tires of the Ridgeback break the fresh snowpack, creating a perfect, rutted track for the champagne truck following closely behind them.
 
-As they climbed past four thousand feet, the environment began to shift. The heavy, damp, Skagit marine layer was left behind in the valley. The temperature plummeted, and the air thinned out into crisp, freezing alpine oxygen.
+As they climbed past four thousand feet, the environment began to shift. The heavy, damp, <say as="Skaj-it">Skagit</say> marine layer was left behind in the valley. The temperature plummeted, and the air thinned out into crisp, freezing alpine oxygen.
 
 Johnny felt the pressure lift from his chest. His intercostal muscles stopped fighting the humidity. He reached up, unfastened the straps of the RespiraCore Compressor mask, and pulled it off his face, taking a deep, unassisted breath of the freezing mountain air.
 
@@ -2891,7 +2891,7 @@ At 4:00 AM, the first major pulse of the collision zone had slammed into the Cas
 
 By 6:30 AM, the Owner's Quarters of the Prospector’s Keep was packed to absolute capacity.
 
-The heavy mahogany desk had been pushed back. Every single chair, sofa, and leather ottoman in Victoria’s sprawling office was occupied. For the first time since the Nisqually Earthquake, all seventeen members of the Vance-Whitaker pack were gathered in a single room. From the twenty-seven-year-old Lead Engineer down to twelve-year-old Lily, the Vanguard was assembled.
+The heavy mahogany desk had been pushed back. Every single chair, sofa, and leather ottoman in Victoria’s sprawling office was occupied. For the first time since the <say as="Niss-kwahl-ee">Nisqually</say> Earthquake, all seventeen members of the Vance-Whitaker pack were gathered in a single room. From the twenty-seven-year-old Lead Engineer down to twelve-year-old Lily, the Vanguard was assembled.
 
 The roaring fireplace cast flickering shadows over the faces of the heavy operations mechanics, the legal guardians, and the perimeter sentries. Nobody was panicking. They were waiting for their orders.
 
@@ -3221,7 +3221,7 @@ Amanda shifted in her seat, her protective instinct flaring up again, but before
 
 Emma was the oldest of the younger Whitaker cousins, and her mind was an absolute steel trap for logistics. She reached into her canvas jacket pocket and pulled out a neatly folded, multi-colored grid of papers. She smoothed them out flat on the oak wood.
 
-"We use the maritime barrier against her," Emma said, tapping the center of the paper. "She's trapped in Friday Harbor, Johnny. She doesn't have a car, which means she is entirely a slave to the Evergreen Marine ferries and Skagit Transit."
+"We use the maritime barrier against her," Emma said, tapping the center of the paper. "She's trapped in Friday Harbor, Johnny. She doesn't have a car, which means she is entirely a slave to the Evergreen Marine ferries and <say as="Skaj-it">Skagit</say> Transit."
 
 Emma looked down the table, meeting Johnny's eyes.
 
@@ -3235,7 +3235,7 @@ A collective murmur of realization swept across the table. Morgan and Clara exch
 
 Emma offered a fierce, reassuring smile. "She’ll never even see our taillights, Johnny. The math makes it impossible."
 
-Johnny stared at his younger cousin. He remembered those agonizing, exhausting transit rides with Vanessa, being dragged across three counties and onto a ferry in the freezing dawn, constantly wondering where the "Anacortes transition facility" was supposed to be.
+Johnny stared at his younger cousin. He remembered those agonizing, exhausting transit rides with Vanessa, being dragged across three counties and onto a ferry in the freezing dawn, constantly wondering where the "<say as="An-uh-kor-tez">Anacortes</say> transition facility" was supposed to be.
 
 It had all been a mirage. But sitting here now, at the head of a massive oak table surrounded by the sixteen women who had just built an impenetrable fortress of logistics around his entire future, the mirage didn't matter anymore. His schedule was locked. The pattern was safe.
 
@@ -3404,14 +3404,14 @@ Victoria turned away from the stars and sat down at the terminal. She pulled the
 She was going to burn Vanessa Hayes to the ground, and she was going to do it with paper.
 
 
-She opened the master portal for the Vance-Whitaker Trust. Vanessa had created a shell company—*Anacortes Independent Transitions, LLC*—to receive the massive monthly care stipends.
+She opened the master portal for the Vance-Whitaker Trust. Vanessa had created a shell company—*<say as="An-uh-kor-tez">Anacortes</say> Independent Transitions, LLC*—to receive the massive monthly care stipends.
 
 Victoria didn't just cancel the recurring wire transfer. Drawing on her Cr.FA (Certified Forensic Accountant) credentials, she compiled a brutal, irrefutable ledger of the fraudulent transfers. She drafted a formal Declaration of Wire Fraud, signed it under her authority as the sole Trustee, and transmitted it directly to the federal fraud division of the bank.
 
 By midnight, the LLC’s accounts would be frozen, flagged by federal regulators, and flagged for IRS review. Vanessa’s cash flow didn't just stop; it became a federal crime scene.
 
 
-Victoria pulled up the blank legal templates for the Whatcom County Superior Court. As a Master Certified Guardian and licensed Washington attorney, she didn't need to wait for a clerk to draft the addendums.
+Victoria pulled up the blank legal templates for the <say as="Wot-kum">Whatcom</say> County Superior Court. As a Master Certified Guardian and licensed Washington attorney, she didn't need to wait for a clerk to draft the addendums.
 
 She typed out an emergency, heavily redacted, under-seal addendum to Johnny’s Plenary Guardianship file. She legally documented the discovery of the abuse, citing her own authority and the witness testimony of the Core Four. This wasn't just documentation; it was a legal fortification. It ensured that no defense attorney could ever claim Victoria was acting on unverified suspicion. The Whatcom County judge would see the seal, recognize Victoria's flawless legal standing, and instantly rubber-stamp the permanent, ironclad restraining order.
 
@@ -3578,7 +3578,7 @@ Clara and Maya hit the massive stainless-steel double doors, pushing them wide o
 
 Amanda pushed Johnny into the sprawling expanse of the Keep’s primary kitchen. It was a masterpiece of stainless steel, white tile, and roaring gas burners. The air was thick with the scent of roasting garlic, reducing wine, and caramelized sugar.
 
-In the center of it all, holding a stainless-steel clipboard, was twenty-five-year-old Diana Whitaker. Her white chef’s coat was immaculate, the Vance-Whitaker crest embroidered in gold on the breast. Her dark hair was pulled back into a tight, no-nonsense bun, and she was currently walking shoulder-to-shoulder with a nervous-looking man wearing a Whatcom County Health Department polo.
+In the center of it all, holding a stainless-steel clipboard, was twenty-five-year-old Diana Whitaker. Her white chef’s coat was immaculate, the Vance-Whitaker crest embroidered in gold on the breast. Her dark hair was pulled back into a tight, no-nonsense bun, and she was currently walking shoulder-to-shoulder with a nervous-looking man wearing a <say as="Wot-kum">Whatcom</say> County Health Department polo.
 
 "The walk-in freezers are holding at negative ten," the inspector said, checking off a box on his form. "Sanitization stations are perfectly diluted. Honestly, Chef Whitaker, I don't know why my supervisor insists on sending me up here on an unannounced drop-in. This kitchen is cleaner than the hospital in Bellingham. Zero infractions. You pass with flying colors."
 
@@ -3864,7 +3864,7 @@ The first course of the 1903 menu was deployed: a rich, piping-hot beef and bone
 
 Amanda leaned slightly to her left, bringing her voice down to a whisper so only Johnny could hear.
 
-"Look at the Senator from Whatcom County at table four," she murmured, taking her soup spoon. "He’s been staring at Victoria for twenty minutes."
+"Look at the Senator from <say as="Wot-kum">Whatcom</say> County at table four," she murmured, taking her soup spoon. "He’s been staring at Victoria for twenty minutes."
 
 Johnny’s eyes tracked to table four. The Senator was sweating, barely looking at his soup.
 
@@ -3880,7 +3880,7 @@ The second course—a delicate, savory tartlet of local Dungeness crab topped wi
 
 Victoria Vance took a sip of her sparkling water. She was perfectly aware that ruling a mountain required more than just iron gates and offshore bank accounts; it required a deep, cynical understanding of Washington State politics.
 
-Whatcom and Skagit Counties were not populated by fools. The local governments knew exactly how much wealth was sitting at the top of Prospector Road. If Victoria simply walled herself off and acted like a hostile tyrant, the county commissioners would eventually find a way to bleed her—through aggressive property tax reassessments, zoning warfare, or environmental inspections.
+<say as="Wot-kum">Whatcom</say> and <say as="Skaj-it">Skagit</say> Counties were not populated by fools. The local governments knew exactly how much wealth was sitting at the top of Prospector Road. If Victoria simply walled herself off and acted like a hostile tyrant, the county commissioners would eventually find a way to bleed her—through aggressive property tax reassessments, zoning warfare, or environmental inspections.
 
 So, Victoria didn't fight the local government. She quietly subsidized it.
 
@@ -4086,7 +4086,7 @@ The Matriarch had shed her sapphire gown, now wearing comfortable silk pajamas a
 
 Amanda sat on the bed behind Johnny, wrapping her arms securely around his chest, anchoring him against her just as she had done that morning. It was the physical proof that he was safe.
 
-The room fell into a heavy, waiting silence. They all knew what needed to happen next. Johnny had been locked away in that Friday Harbor apartment for three agonizing months before he finally broke free, navigating the island ferry to Anacortes where Victoria’s extraction team had been waiting at the docks. He had survived. But the emotional extraction was just beginning.
+The room fell into a heavy, waiting silence. They all knew what needed to happen next. Johnny had been locked away in that Friday Harbor apartment for three agonizing months before he finally broke free, navigating the island ferry to <say as="An-uh-kor-tez">Anacortes</say> where Victoria’s extraction team had been waiting at the docks. He had survived. But the emotional extraction was just beginning.
 
 Johnny rested his hands on his Quantum laptop. He didn't use the text-to-speech engine. The synthetic voice felt too loud, too public for what he needed to say. Instead, he routed the text directly to the small secondary monitor resting on the kitchenette counter, where Victoria, Diana, Sarah, and Ashleigh were gathered.
 
@@ -4116,7 +4116,7 @@ Sarah nodded sharply from the other bed. "Diana’s right. Vanessa isolated him 
 
 Victoria turned away from the monitor. She walked over to the bed, kneeling down so she was at eye level with Johnny. She reached out, placing a firm, warm hand over his trembling fingers on the keyboard.
 
-"Listen to me, Johnny," Victoria said, her voice dropping into a register of absolute, unbreakable conviction. "Vanessa Hayes is currently sitting in a concrete cell in Skagit County. Saturday, when the WSDOT gate drops, she will be officially cut off from our world entirely. She is never going to touch you again. She is never going to speak to you again. I am going to build a legal wall around her so high she will spend the rest of her life suffocating behind it."
+"Listen to me, Johnny," Victoria said, her voice dropping into a register of absolute, unbreakable conviction. "Vanessa Hayes is currently sitting in a concrete cell in <say as="Skaj-it">Skagit</say> County. Saturday, when the WSDOT gate drops, she will be officially cut off from our world entirely. She is never going to touch you again. She is never going to speak to you again. I am going to build a legal wall around her so high she will spend the rest of her life suffocating behind it."
 
 Victoria gently squeezed his hand.
 
@@ -4798,7 +4798,7 @@ Johnny let out a quiet, raspy exhale of a laugh. The Gala they had been planning
 
 **Date:** 2003-10-17 America/New_York
 
-The 1897 Great Hall was the architectural crown jewel of The Prospector’s Keep. It was a cavernous, three-story expanse of exposed old-growth timber, intricate ironwork, and floor-to-ceiling reinforced glass that looked directly out over the Skagit Gorge.
+The 1897 Great Hall was the architectural crown jewel of The Prospector’s Keep. It was a cavernous, three-story expanse of exposed old-growth timber, intricate ironwork, and floor-to-ceiling reinforced glass that looked directly out over the <say as="Skaj-it">Skagit</say> Gorge.
 
 Usually, the room demanded a certain level of high-end, old-world formality. But tonight, the pack had completely conquered it.
 
@@ -4848,7 +4848,7 @@ Usually, at seven in the morning, the Great Hall was flooded with the sharp, bli
 
 Today, it was completely, claustrophobically dark.
 
-Johnny shifted his head against the pillows, looking toward the colossal, three-story, floor-to-ceiling windows that overlooked the Skagit Gorge. He couldn't see the gorge. He couldn't see the sky. The reinforced glass was entirely covered by a solid, impenetrable wall of blinding white ice and snow. The storm had completely buried the first floor of the Keep.
+Johnny shifted his head against the pillows, looking toward the colossal, three-story, floor-to-ceiling windows that overlooked the <say as="Skaj-it">Skagit</say> Gorge. He couldn't see the gorge. He couldn't see the sky. The reinforced glass was entirely covered by a solid, impenetrable wall of blinding white ice and snow. The storm had completely buried the first floor of the Keep.
 
 He didn't panic. The air in the room was warm, the heavy down comforter was heavy and safe, and the floor wasn't vibrating with the howling wind anymore. The massive snowpack had effectively insulated the building, plunging the Great Hall into the quiet, muffled stillness of a subterranean bunker.
 
@@ -5658,7 +5658,7 @@ A blast of freezing, brutally dry alpine air swept into the Great Hall, carrying
 
 Victoria looked up. "I thought the current high-pressure system was supposed to give us a week of clear skies."
 
-"The lowland forecasts say a week," Morgan corrected, tapping her logbook. "But the telemetry I just pulled off our roof sensors says otherwise. The barometric pressure is already steadily dropping. The Snow Water Equivalent pillows up on Liberty Bell are logging highly unstable density. We've got a Gulf of Alaska low-pressure system banking right toward the Skagit gorge. It's going to hit by Friday night."
+"The lowland forecasts say a week," Morgan corrected, tapping her logbook. "But the telemetry I just pulled off our roof sensors says otherwise. The barometric pressure is already steadily dropping. The Snow Water Equivalent pillows up on Liberty Bell are logging highly unstable density. We've got a Gulf of Alaska low-pressure system banking right toward the <say as="Skaj-it">Skagit</say> gorge. It's going to hit by Friday night."
 
 Morgan leaned over the table, looking directly at Victoria. "By Saturday morning, the trench Emma carved to the Ross Dam Trailhead is going to be buried under another six feet of snow. The highway won't just be closed; it will be physically impassable for anything short of a military tank."
 
@@ -5692,7 +5692,7 @@ They weren't hoteliers anymore. The mountain had closed the door, and the Vangua
 
 The Vanguard convoy moved down the unplowed void of State Route 20 like a mechanized military column.
 
-At the head of the formation was the apex predator: the fifty-ton, high-visibility orange Kodiak rotary plow. Seventeen-year-old Emma Bennett sat in the captain's chair, the 500-horsepower diesel engine roaring as she pushed the massive, spiked augers into four feet of fresh, heavy snow. She carved a flawless, sheer-walled trench down the center of the highway, throwing a fifty-foot geyser of pulverized ice over the sheer drop of the Skagit gorge.
+At the head of the formation was the apex predator: the fifty-ton, high-visibility orange Kodiak rotary plow. Seventeen-year-old Emma Bennett sat in the captain's chair, the 500-horsepower diesel engine roaring as she pushed the massive, spiked augers into four feet of fresh, heavy snow. She carved a flawless, sheer-walled trench down the center of the highway, throwing a fifty-foot geyser of pulverized ice over the sheer drop of the <say as="Skaj-it">Skagit</say> gorge.
 
 Clara and Maya Vance sat in the oversized passenger seats, fully geared up in grease-stained Iron-Weave Apparel and heavy Talon-Cleats, entirely unfazed by the terrifying drop-offs.
 
@@ -5734,7 +5734,7 @@ While the mountain men tore into the sourdough, Ashleigh and Megan marched acros
 
 The driver rolled down his window, shivering uncontrollably.
 
-"Manifest transfer," Ashleigh yelled over the howling wind, pulling a clipboard from her jacket. "Fifty cases of commercial vintage. You need to keep the cargo bay at exactly fifty-five degrees all the way to Skagit County, or the corks will pop."
+"Manifest transfer," Ashleigh yelled over the howling wind, pulling a clipboard from her jacket. "Fifty cases of commercial vintage. You need to keep the cargo bay at exactly fifty-five degrees all the way to <say as="Skaj-it">Skagit</say> County, or the corks will pop."
 
 The driver looked at the twenty-three-year-old girl, then at the towering, terrifying avalanche chutes above them. He signed the manifest with a shaking hand.
 
@@ -5818,7 +5818,7 @@ Johnny offered a single, rigid nod. *System secure.*
 
 "Go live," Victoria commanded, taking her seat.
 
-One hundred and fifty miles away, the Whatcom County Superior Court in Bellingham was dreary, damp, and suffocatingly gray. The relentless November rain pounded against the cheap municipal windows.
+One hundred and fifty miles away, the <say as="Wot-kum">Whatcom</say> County Superior Court in Bellingham was dreary, damp, and suffocatingly gray. The relentless November rain pounded against the cheap municipal windows.
 
 Vanessa Hayes sat at the defense table. She was wearing a standard-issue, faded orange county jumpsuit. Her wrists were shackled to the heavy oak table. Her attorney, a public defender who looked entirely overwhelmed by the sheer volume of the prosecution's evidence, sat nervously beside her.
 
@@ -5876,7 +5876,7 @@ Vanessa’s new public defender sat rigidly beside her, staring at his legal pad
 
 The Whatcom County District Attorney stood up. He didn't need to grandstand; Victoria Vance had already executed the psychological kill shot.
 
-"Your Honor, the State concurs with Ms. Vance's impact statement," the DA announced, opening the massive evidentiary dossier Victoria had compiled. "The defendant's actions were entirely predatory. She forged a Whatcom County Superior Court seal to coerce a family into surrendering a dependent. She committed Commercial Fraud and Theft of Services to secure an abandoned clinic in Anacortes, creating a phantom transition facility. She then transported the victim across county lines, isolating him in a subsidized apartment in Friday Harbor."
+"Your Honor, the State concurs with Ms. Vance's impact statement," the DA announced, opening the massive evidentiary dossier Victoria had compiled. "The defendant's actions were entirely predatory. She forged a <say as="Wot-kum">Whatcom</say> County Superior Court seal to coerce a family into surrendering a dependent. She committed Commercial Fraud and Theft of Services to secure an abandoned clinic in <say as="An-uh-kor-tez">Anacortes</say>, creating a phantom transition facility. She then transported the victim across county lines, isolating him in a subsidized apartment in Friday Harbor."
 
 The DA flipped a page, his tone hardening. "That constitutes Unlawful Imprisonment. Furthermore, by dragging a victim biologically acclimated to seven thousand feet down to sea level without transitioning protocols or medical hardware, she committed Criminal Mistreatment in the First Degree."
 
@@ -6046,7 +6046,7 @@ The young girls nodded slowly.
 
 "He didn't just pull ours," Victoria smiled, a cold, sharp expression that made the older cousins immediately sit up straighter. "He pulled the blanket exemption for the entire corridor. He thought he was surgically targeting The Prospector’s Keep to freeze us out."
 
-Morgan Foster let out a sudden, dark laugh from the back of the room. She was a Certified Consulting Meteorologist; she knew exactly who else operated in the Skagit gorge. "Oh, no. Tell me he didn't."
+Morgan Foster let out a sudden, dark laugh from the back of the room. She was a Certified Consulting Meteorologist; she knew exactly who else operated in the <say as="Skaj-it">Skagit</say> gorge. "Oh, no. Tell me he didn't."
 
 "He did," Victoria confirmed, her smile widening just a fraction. "He didn't read the fine print. That exact same administrative permit is used by the caretakers at Ross Lake Resort to get their off-grid diesel. And more importantly, it is the exact same permit used by Seattle City Light to run their municipal engineers up to Ross Dam."
 
@@ -6162,7 +6162,7 @@ She looked over at Johnny, who was watching her from his wheelchair.
 
 #### The Rendezvous
 
-The descent down to Milepost 134 was a masterclass in heavy tracked navigation. Emma Bennett did not drive the massive, bright-orange Kodiak rotary plow; she commanded it. The 500-horsepower diesel engine roared against the sheer granite walls of the Skagit gorge, the massive spiked augers chewing through five feet of fresh, hyper-compacted ice and throwing it in a magnificent, soaring arc off the edge of the highway.
+The descent down to Milepost 134 was a masterclass in heavy tracked navigation. Emma Bennett did not drive the massive, bright-orange Kodiak rotary plow; she commanded it. The 500-horsepower diesel engine roared against the sheer granite walls of the <say as="Skaj-it">Skagit</say> gorge, the massive spiked augers chewing through five feet of fresh, hyper-compacted ice and throwing it in a magnificent, soaring arc off the edge of the highway.
 
 In the passenger seats of the oversized cab, Clara and Maya Vance sat in their grease-stained Iron-Weave Apparel, completely unfazed by the terrifying forty-foot walls of the avalanche trench rising on either side of them.
 
@@ -6240,7 +6240,7 @@ She abandoned the plowed staging ground, driving the 500-horsepower beast comple
 
 #### The Rookie
 
-By mid-February, the Skagit gorge wasn't just cold; it was structurally hostile. The snowpack at Milepost 134 was so dense it had the tensile strength of concrete.
+By mid-February, the <say as="Skaj-it">Skagit</say> gorge wasn't just cold; it was structurally hostile. The snowpack at Milepost 134 was so dense it had the tensile strength of concrete.
 
 Sitting on the plowed, civilian side of the Ross Dam gate was a Seattle City Light heavy flatbed, its engine idling to keep the cab heated. Leaning against the hood was Henderson, the grizzled veteran municipal engineer. Standing next to him was Barrett.
 
@@ -6388,7 +6388,7 @@ The SCL engineers were safe. The grid was secure. And the mountain belonged enti
 
 The maintenance catwalk near the primary turbine intake of Ross Dam was encased in three inches of solid, black ice.
 
-Henderson and Barrett were two hours into a brutal, freezing shift, trying to manually clear a jammed hydraulic gate. The air was a biting negative ten degrees, and the roar of the Skagit River churning through the spillways below was deafening.
+Henderson and Barrett were two hours into a brutal, freezing shift, trying to manually clear a jammed hydraulic gate. The air was a biting negative ten degrees, and the roar of the <say as="Skaj-it">Skagit</say> River churning through the spillways below was deafening.
 
 "Hand me the heavy pry bar!" Henderson yelled over the rushing water, bracing his boots against the steel grating.
 
@@ -6432,7 +6432,7 @@ Henderson forced his eyes open, looking up at the jagged, snow-blind peaks of Ru
 
 Barrett didn't hesitate. He scrambled up the icy embankment, throwing open the heavy door of the Tundra-Track and ripping the VHF radio mic from the dashboard console. He cranked the dial to Channel 16—the universal emergency and distress frequency.
 
-"Mayday! Mayday! Any station on this frequency!" Barrett screamed into the receiver, his thumb gripping the transmission button so hard his knuckles ached. "This is Seattle City Light at Ross Dam! We have a man down! Critical structural trauma! I need Whatcom County Search and Rescue or a Coast Guard medevac immediately!"
+"Mayday! Mayday! Any station on this frequency!" Barrett screamed into the receiver, his thumb gripping the transmission button so hard his knuckles ached. "This is Seattle City Light at Ross Dam! We have a man down! Critical structural trauma! I need <say as="Wot-kum">Whatcom</say> County Search and Rescue or a Coast Guard medevac immediately!"
 
 He let go of the button, his chest heaving, waiting for the calm, bureaucratic voice of a 911 dispatcher or a federal rescue coordinator to answer him.
 

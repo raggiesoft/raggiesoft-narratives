@@ -20,6 +20,9 @@ Twenty-three-year-old Ryan O'Connell knelt on one knee beside the port landing s
 
 Above him, nothing about Aunt Martha's old Appalachian barn had been altered by a single board. Heavy rough-sawn oak beams, cross-braced rafters smelling of dry cedar and forty winters of mountain hay, and a solid fieldstone-and-plank back wall enclosed the entire workshop—no hidden trapdoors, no hydraulic elevators, no concrete silos beneath the pasture sod. Every rib and bulkhead of the *X-1 Stardust* had been hand-formed to clear the twelve-foot-wide opening of the barn's double sliding wooden front doors with exactly three inches to spare on either wingtip.
 
+![Inside Aunt Martha's wooden post-and-beam family barn on Progress Street NE looking out the open X-braced sliding doors at misty Appalachian twilight, standing Ryan holds rolled blue blueprints and Cassidy's hand beside Holly with her clipboard inside the full-scale white chalk outline of the X-1 Stardust while twins Evan and Tyler snap chalk keel lines and position the first riveted aluminum bulkhead rib.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-05-hangar-chalk-outline-handoff.jpg#fullwidth)
+*Autumn 1986 Keel Chalking — Inside Aunt Martha's Rigid Timber Barn: Laying out the full-scale delta wingspan in carpenter's chalk across the concrete workshop floor.*
+
 "Port pressure seal is green at fourteen-point-seven PSI," twenty-year-old Cassidy called down from the open hinged crew hatch built into the left fuselage chine just aft of the cockpit nose, resting one hand on the riveted aluminum doorframe to steady her balance on the rubber-treaded boarding step. Behind her thin wire-frame lenses, her eyes glowed under the warm amber work lamps strung along the barn rafters. "And the eight-voice harmonic oscillator is locked straight into the primary ignition bus."
 
 "How's our Mass-and-Balance ledger looking, Commander?" nineteen-year-old Evan Wright asked, wiping machine oil off his knuckles with a shop rag as his identical twin brother Tyler disconnected the external trickle-charger cable from the tail umbilical.
@@ -35,6 +38,9 @@ Iron rollers rumbled across the overhead steel rail as the double wooden barn do
 With the battery tug hooked to the nose wheel, the five of them guided the *X-1 Stardust* slowly out across the concrete threshold onto the reinforced turf apron behind the barn. She didn't look like a sleek military interceptor or a corporate showpiece; she looked unmistakably like what five relentless Commonwealth Polytechnic Institute kids had riveted together by hand under sixty-watt work bulbs—matte hand-brushed aluminum skin paneled with flush aircraft rivets, stubby delta lifting surfaces, twin compact acoustic-impulse thrusters tucked under a squared tail box, and a real, lever-latched exterior crew door swinging open on the port flank.
 
 Ryan walked back to the boarding step first and held up his left hand so Cassidy could clasp his fingers for a five-second grounding squeeze before stepping carefully over the lower sill into the compact cabin. Holly climbed in second to take the twin aft telemetry jump-seats alongside Cassidy's portable harmonic keyboard console, followed by Evan, Ryan, and finally Tyler, who pulled the heavy portside exterior hatch shut from the inside and rotated the pressure-dog lever ninety degrees until three mechanical locking pins slammed home.
+
+![Outside the open wooden doors of Aunt Martha's rigid timber barn on Progress Street NE at misty Appalachian dusk in April 1987, Holly in her olive utility vest climbs the small boarding ladder into the open portside exterior crew door of the hand-riveted brushed-aluminum X-1 Stardust spaceplane on steel landing skids as twin blue-amber pilot flames warm up aft.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-02b-boarding-hatch-pilot-ignition-dusk.jpg#fullwidth)
+*April 18, 1987 — Boarding on the Barn Apron: Holly climbs through the X-1 Stardust's hinged portside crew door with her pre-flight clipboard as the twin acoustic-impulse thrusters warm at idle.*
 
 Up front under the framed multi-pane polycarbonate canopy, there was only one row of flight seats—and zero spare millimeters.
 
@@ -83,6 +89,9 @@ Behind his shoulder, Cassidy had unclipped one glove and pressed her bare finger
 
 "There isn't any static up here at all, Ry," Cassidy breathed softly over the intercom. "Just the chord."
 
+![Inside the tight three-across riveted forward cockpit of the X-1 Stardust at 102.4 kilometers apogee above Earth's glowing blue curvature, standing Ryan sits buckled in the narrow center pilot seat directly between twin pilots Evan and Tyler while Cassidy holds the overhead grab bar beaming in zero-gravity awe and Holly logs the apogee reading on her clipboard.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-04-karman-line-cockpit-awe.jpg#fullwidth)
+*102.4 Kilometers Above Montgomery County — Three-Across Cockpit Apogee: Ryan seated squarely between twin pilots Evan and Tyler as Cassidy and Holly gaze out across Earth's glowing blue horizon.*
+
 Holly logged the apogee timestamp on her tethered pad with steady, meticulous precision before looking up past the three boys' helmets into the starfield—and right there at 102.4 kilometers above Montgomery County, before gravity gently reclaimed the hull for the long, silent glide back down to Aunt Martha's pasture, all five of them knew a sub-orbital hop was never going to be big enough.
 
 ## 340 Kilometers: The X-2 Stardust & The Cyan Bow Ring
@@ -110,6 +119,9 @@ Because widening the orbital pressure hull by thirty-two inches had finally free
 Tyler pulled the flush portside airlock door inward, rotated the twin thermal cam-locks until the green pressure annunciators lit overhead, and slid into the right-hand forward seat.
 
 "Airlock pressure test is solid at zero leak-down," Holly announced, adjusting her round glasses as she tapped the monochrome amber checklist monitor with her pencil eraser. "Orbital insertion window opens in ninety seconds. And before anybody touches that new forward ring bus once we hit three hundred and forty kilometers, remember we are only authorized for a ten-second low-power resonance ping."
+
+![Inside the widened two-tier orbital flight deck of the X-2 Stardust at 340.0 kilometers altitude, twin pilots Evan and Tyler fly forward under aurora-lit Earth horizons while Captain Ryan sits centered behind them at the command console alongside Cassidy at the harmonics desk and Holly in her olive utility vest with darker tied-back hair reviewing her clipboard.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-02-telemetry-alignment-bridge.jpg#fullwidth)
+*340.0 Kilometers Altitude — The X-2 Two-Row Orbital Bridge: Widening the pressure hull moves Captain Ryan to the elevated rear-center command station behind twin pilots Evan and Tyler, flanked by Cassidy at Harmonics and Holly at Mission Command.*
 
 In the elevated rear-center command seat right beside Cassidy's elbow, Ryan grinned and reached across the narrow aisle to link his pinky and ring finger briefly with Cassidy's hand on her armrest.
 
@@ -143,6 +155,9 @@ Outside the forward windscreen, the dark titanium nosecone of the *X-2 Stardust*
 
 Three concentric rings of brilliant, luminous cyan light expanded forward ahead of the bow into the starlit vacuum—rippling outward at exact 120-beat intervals as microscopic ice grains along their orbital vector flashed harmlessly into faint turquoise sparks twenty meters ahead of the glass and curved smoothly away around the wings.
 
+![High in 340-kilometer low Earth orbit as golden orbital sunrise breaks over Earth's limb, the two-tone swept-wing X-2 Stardust glides through vacuum with three luminous concentric cyan ripples expanding forward from its superconducting Harmonic Bow Deflector and Continuum Resonance Beacon nose ring.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-04b-continuum-ring-orbital-sunrise.jpg#fullwidth)
+*23:14 EDT — First Orbital Sunrise & Nose-Ring Test: Three concentric 120-beat cyan waves ripple ahead of the X-2 Stardust's bow ring—serving simultaneously as the Harmonic Bow Deflector and the Continuum Resonance Beacon.*
+
 "Bow deflector field is rock-steady at point-nine-eight Tesla!" Evan called out, grinning back over his shoulder from the port pilot seat as cyan ring-light reflected across all five of their glasses and canopy visors. "Zero particle strikes on the forward chine! That nose ring works like magic!"
 
 "Switching secondary winding to Beacon ping," Cassidy murmured, her heart beating fast against her harness straps as she aimed the nosecone's optical star-tracker ten degrees above the rising sun band toward a quiet yellow-orange K-type star cataloged twelve hundred light-years away in Lyra—*Kepler-442*—and keyed the four-note harmonic chord into the Continuum carrier for ten full seconds.
@@ -173,7 +188,7 @@ They weren't going to fit the next ship inside Aunt Martha's barn—and one day 
 
 **Date:** 1996-07-16 at 21:30 America/New_York
 
-![Photorealistic widescreen view inside Subterranean Launch Silo Alpha 200 feet beneath Industrial Park Road in Blacksburg. The star-cruiser U.S.S. Ad Astra rests on hydraulic launch cradles over a misting flame trench as camouflaged quarry blast doors part overhead toward the starry Virginia night sky. In the foreground, mid-20s Ryan O'Connell propels his manual wheelchair toward the open aft boarding ramp with his hands on the wheel push-rims while his sister Cassidy O'Connell—who has cerebral palsy—holds onto the ergonomic rear push-handles of Ryan's wheelchair like a walker to steady her gait, followed by Holly O'Connell with her MagnaPad and twin cousins Tyler and Evan Wright in maroon CPI shirts.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c001-p001-subterranean-silo-alpha.jpg)
+![Photorealistic widescreen view inside Subterranean Launch Silo Alpha 200 feet beneath Industrial Park Road in Blacksburg. The star-cruiser U.S.S. Ad Astra rests on hydraulic launch cradles over a misting flame trench as camouflaged quarry blast doors part overhead toward the starry Virginia night sky. In the foreground, Ryan O'Connell propels his manual wheelchair toward the open aft boarding ramp while Cassidy O'Connell holds onto his ergonomic rear push-handles like a walker, followed by Holly O'Connell and twin cousins Tyler and Evan Wright.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c001-p001-subterranean-silo-alpha.jpg)
 
 The fluorescent ballast above the mixing desk in Studio A hummed at sixty cycles per second—a cold, relentless B-natural flat that had been drilling into the back of Cassidy O'Connell's skull for four years.
 
@@ -220,6 +235,9 @@ Millions of years of subterranean groundwater flowing under the New River Valley
 The five of them rolled and walked out of the back of Studio A into the warehouse's heavy freight bay. Evan punched a six-digit harmonic sequence into the keypad beside the oversized cargo lift. With a deep hydraulic hum, the twelve-by-twelve steel platform unlocked from the concrete floor and began its smooth descent through the bedrock.
 
 For thirty seconds, rough-hewn walls of gray Ironstone and dolomite slipped past the safety grating, lit by recessed strips of cool cyan LEDs. Then the rock wall fell away, and Cassidy felt her breath catch in her chest.
+
+![Descending 200 feet beneath The Fortress warehouse on Industrial Park Road aboard the oversized steel freight platform elevator through cyan-lit karst dolomite rock walls, Ryan in his manual wheelchair, Cassidy, Holly, Evan, and Tyler look down as Subterranean Launch Silo Alpha and the berthed U.S.S. Ad Astra come into view.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-02-breaker-off-freight-lift-descent.jpg#fullwidth)
+*Two Hundred Feet Beneath Industrial Park Road: Riding the warehouse freight platform elevator down through the reinforced karst dolomite shaft into Subterranean Launch Silo Alpha.*
 
 > **FACILITY TELEMETRY // SUBTERRANEAN LAUNCH SILO ALPHA**<br>
 > **Surface Coordinates:** Industrial Park Road, Blacksburg, VA (Depth: -62.0 Meters MSL Buffer)<br>
@@ -276,6 +294,9 @@ Ryan snapped the four outer tangs into the center rotary buckle at his sternum, 
 
 "Harness green," Ryan reported, resting his forearms comfortably on the wrap-around armrest pads where secondary pitch, trim, and communications toggles were positioned directly beneath his fingertips. "Tether locked at one-point-zero Earth G."
 
+![Aboard the diamond-plate deck of the U.S.S. Ad Astra before launch, Ryan sits centered in his manual wheelchair anchored by four heavy-duty L-track floor tie-down straps and a front-buckled five-point flight harness holding his cherry-sunburst electric guitar, flanked by Evan on bass, Tyler on drums, and Cassidy at her two-tier analog synthesizers.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-02b-four-point-tiedowns-five-point-harness.jpg#fullwidth)
+*Four-Point L-Track Floor Tie-Downs & Front-Buckled Multipoint Flight Harness: Ryan's manual wheelchair tensioned rock-solid to the structural hull tracks across all four corners prior to ignition.*
+
 "Aft cargo hatch sealing now," Holly called from the starboard companionway station, tapping the master pneumatic closure switch before taking her seat beside the environmental telemetry bus and buckling her own five-point harness. Behind them, the massive stern ramp lifted from the limestone floor of Silo Alpha and sealed into the hull with a deep, airtight *thump* that cut off the last echo of the underground cavern.
 
 Cassidy buckled her five-point harness in the port-center mission seat right beside Ryan's left wheel. Through the octagonal forward viewport, the dark dolomite wall of the subterranean launch shaft rose two hundred feet toward the hidden quarry doors above Industrial Park Road.
@@ -290,7 +311,7 @@ For the first time since 1992, the air inside the cabin didn't smell like courth
 
 **Date:** 1996-07-16 at 23:45 America/New_York
 
-![Photorealistic widescreen view inside the forward cockpit of the U.S.S. Ad Astra during orbital ascent. Identical twin cousins Tyler and Evan Wright sit in the Port (Pilot) and Starboard (Copilot) leather flight seats wearing 5-point harnesses with their hands on dual flight sticks. Centered between them on the diamond-plate deck, mid-20s Ryan O'Connell sits in his manual wheelchair anchored by four heavy-duty floor ratchet tie-down straps and a 6-point aerospace chest harness over his maroon CPI shirt. Beside him, Cassidy O'Connell holds the overhead grab rail while steadying her left hand on Ryan's wheelchair push-handle, and Holly O'Connell monitors telemetry on her MagnaPad as Earth's blue horizon curves below the crimson-and-violet starfield.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c002-p001-aethelgard-cockpit.jpg)
+![Photorealistic widescreen view inside the forward cockpit of the U.S.S. Ad Astra during orbital ascent. Identical twin cousins Tyler and Evan Wright sit in the Port and Starboard leather flight seats wearing 5-point harnesses while Captain Ryan O'Connell sits centered behind them in his manual wheelchair anchored by four heavy-duty floor ratchet tie-down straps and a front-buckled flight harness alongside Cassidy and Holly.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c002-p001-aethelgard-cockpit.jpg)
 
 On the center pedestal of the *U.S.S. Ad Astra*'s cockpit, the dark ambient idle of the pre-flight board was suddenly cut by a rapid, sixteenth-note pulse—a driving, crystal-locked 120.0 BPM sequencer clock that lit the cyan and amber telemetry rings from port to starboard.
 
@@ -352,6 +373,9 @@ Outside the reinforced silica-quartz glass of the viewport, the deep indigo of t
 
 "Kármán line crossed," Evan called out, his fingers dancing over the starboard astrogation keys as Earth's curvature dropped away beneath their belly in a sweeping arc of sapphire ocean and white cloud bands. "Passing one hundred and eighty kilometers. Velocity seven point nine kilometers per second... ten point two... approaching eleven point two kilometers per second."
 
+![Looking forward across the barrier-free command bridge of the U.S.S. Ad Astra as Earth's glowing sapphire-and-gold curvature drops away outside the octagonal canopy: Ryan sits centered behind twin pilots Tyler and Evan in his manual wheelchair anchored by four heavy-duty L-track floor tie-down straps and a front-buckled five-point harness while Cassidy cheers from the port mission seat and Holly monitors orbital ascent curves on her paper clipboard.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-04-max-q-earth-curvature-climb.jpg#fullwidth)
+*Approaching 11.2 Kilometers Per Second — Breaking the Tether: Earth's blue horizon drops away beneath the U.S.S. Ad Astra's octagonal canopy with Captain Ryan anchored in the rear-center four-point wheelchair command triangle.*
+
 "Escape velocity in three," Tyler counted down, his eyes locked on the glowing cyan vector ring in the center of the HUD. "Two. One. *Mark.*"
 
 ***
@@ -371,6 +395,9 @@ He pulled the twin crimson booster disconnects back to the mechanical detent.
 *CLACK.*
 
 In a single millisecond, the thunderous acoustic-fusion roar behind the cabin bulkhead vanished.
+
+![At Main Engine Cutoff 240 miles above Earth's curved blue horizon, Ryan leans down over the right wheel of his deck-anchored manual wheelchair aboard the U.S.S. Ad Astra to pull the thick black AC amplifier power plug straight out of the brass deck socket, dropping the roaring cabin into sudden weightless silence.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-05-meco-amp-plug-pull-cutoff.jpg#fullwidth)
+*Main Engine Cutoff (MECO): Mirroring the raw November 1995 Blacksburg warehouse take two hundred and forty miles above the Atlantic—cutting the roar mid-waveform into sudden orbital stillness.*
 
 The 2.4-G chest pressure pressing them into their seats evaporated as the sub-light boosters went dark and the ship's internal deck plates settled back to a smooth, whisper-quiet 1.00G cruise. Outside the octagonal forward viewport, the blinding crimson fire of the ascent was gone—replaced by the silent, majestic sweep of the Milky Way and the distant, pulsing cyan beacon of the Harmonic Continuum corridor ahead.
 
@@ -472,7 +499,9 @@ Laughing through happy tears, Cassidy pushed off gently with the toe of her snea
 
 **Date:** 1996-07-18 at 14:00 America/New_York
 
-![Photorealistic widescreen view inside the onboard recording studio lounge of the U.S.S. Ad Astra during faster-than-light transit. Through the large panoramic windows on the left, a glowing crimson, gold, and violet nebula streams past in deep space. On the diamond-plate studio deck, mid-20s Ryan O'Connell sits in his manual wheelchair (secured by four floor ratchet tie-down straps and a 6-point harness, with rear push-handles) playing his cherry-sunburst solid-body electric guitar. Beside his wheelchair stands Cassidy O'Connell in her maroon CPI shirt and jeans, singing into a vintage condenser microphone while resting one hand lightly on Ryan's wheelchair push-handle for balance, as twins Evan and Tyler Wright play electric bass and drums and Holly O'Connell watches by the console.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c003-p002-onboard-studio-jam.jpg)
+![Photorealistic widescreen view inside the onboard recording studio lounge of the U.S.S. Ad Astra during faster-than-light transit. Through the large panoramic windows on the left, a glowing crimson, gold, and violet nebula streams past in deep space while Ryan O'Connell sits in his manual wheelchair secured by four floor ratchet tie-down straps playing his cherry-sunburst electric guitar beside Cassidy singing into a condenser microphone, Evan on bass, and Tyler on drums.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/e001-c003-p002-onboard-studio-jam.jpg)
+
+![Inside the U.S.S. Ad Astra's 0.88G onboard studio lounge with crimson-and-violet Continuum nebula clouds streaming past the port viewports, Ryan plays a soaring guitar solo from his four-point deck-anchored manual wheelchair while Cassidy sings with one hand resting lightly on his left shoulder, backed by Evan on sunburst bass and Tyler on drums.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-06b-continuum-solo-climax-viewport.jpg)
 
 By the afternoon of their second shipboard day inside the Harmonic Continuum, life aboard the *U.S.S. Ad Astra* had settled into the warm, effortless rhythm of a Progress Street house party moving at a hundred and forty thousand times the speed of light.
 
@@ -515,6 +544,9 @@ Tyler clicked his drumsticks four times at 120.0 BPM.
 Evan slid into the warm, melodic bassline, and Ryan leaned forward against his six-point harness, his fingers dancing across the rosewood fretboard of his *Sainte-Claire* as the soaring, bell-clear guitar solo of Movement III filled the cabin. Right beside his shoulder, with her hand steadying her balance on his wheelchair's push-handle, Cassidy lifted her chin toward the glowing crimson-and-violet nebula streaming past the glass and sang with an unguarded power she had never been able to reach on Earth:
 
 *I see the colors of the nebula / A place I've only seen in dreams / The reds, the blues, the purples call / Flowing in majestic streams... This is the place I was meant to be / This is the Stardust that is me!*
+
+![In a quiet moment after rehearsal aboard the U.S.S. Ad Astra in front of a panoramic viewport filled with glowing crimson, gold, and sapphire Continuum nebula clouds, Cassidy wraps both arms warmly around Ryan's shoulders as he sits in his manual wheelchair anchored to the diamond-plate deck by four heavy-duty L-track tie-down straps.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-07a-continuum-siblings-embrace-nebula.jpg#fullwidth)
+*Day 2 in the Harmonic Continuum — Safe Harbor Across Twelve Hundred Light-Years: Cassidy grounds herself with a quiet sibling embrace around Ryan's shoulders after the Movement III rehearsal.*
 
 ***
 
@@ -849,6 +881,9 @@ It was a breathtaking, manta-like amphibious glider with a wingspan nearly twent
 From a series of resonant acoustic chambers along its ventral ridge, the Chorus-Ray exhaled a deep, whale-like harmonic chord: a warm, sub-bass C-sharp and F-sharp fifth that rolled across the water, brushed against the lavender bio-silica fronds on the western headland, and set the entire cove humming in stereo.
 
 A second later, three more Chorus-Rays breached in formation fifty yards further out, adding a major third and a shimmering high octave as they glided back into the velvet surf.
+
+![On the dark basalt shoreline of Caelum-IV beneath ringed super-Jovian Vespera and its twin shepherd moons in front of the open zero-lip cargo ramp of the U.S.S. Ad Astra, Ryan O'Connell propels his manual wheelchair across glowing crimson-and-cyan mycelial veins with Cassidy walking right beside his rear push-handle and Holly, Evan, and Tyler behind them as two bioluminescent Vesperan Chorus-Rays breach out of the violet bay.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-09-first-tracks-bioluminescent-shore.jpg#fullwidth)
+*Stardate 49601.8 — Sanctuary Bay: Bioluminescent Vesperan Chorus-Rays breach across the violet swell in 120.0 BPM phase lock with the coastal mycelial veins beneath Ryan's wheels.*
 
 "Nobody lives here in cities of steel or stone," Cassidy whispered, lowering her handheld scanner to her side as she stared out at the glowing rings of water where the gliders had re-entered the sea. "There are no fortresses, no fences, and no empires. Holly... look at the coherence graph on your pad."
 
@@ -1784,6 +1819,10 @@ While Tyler and Evan stretched out on King Bed 2, Ryan transferred into the cent
 
 **Harmonic Cycle:** Stardate 51204.2 — Moon 1 Synchronous Orbit (Vespera System) • **Chronometer:** 18:00
 
+![Sweeping orbital photograph of the deep-space survey cruiser U.S.S. Ad Astra (ERR-1996) banking across the swirling amber, rose, and indigo cloud bands of the ringed super-Jovian gas giant Vespera with its forward cyan Harmonic Bow Deflector ring softly glowing.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-05-periapsis-skimming-vespera-cloudtops.jpg)
+
+![On the barrier-free forward bridge of the U.S.S. Ad Astra in synchronous Moon 1 orbit overlooking half-lit purple Caelum-IV and ringed Vespera, Captain Ryan sits in his four-point deck-anchored manual wheelchair holding Cassidy's hand behind twin pilots Evan and Tyler while Holly monitors astrometry.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-03-tidal-lock-bridge-constant-face.jpg)
+
 #### HC 18:00 — Slipping Into The Penumbra
 
 Golden ring-shine slid off the ten beveled overhead skylights of the *U.S.S. Ad Astra*'s midship observation lounge like tidewater retreating down wet glass.
@@ -1804,7 +1843,13 @@ Every harsh reflection inside the cabin disappeared. No buzzing ballast, no glar
 
 Drifting weightlessly beneath the rose-violet planetary corona, Cassidy closed her eyes and let her arms float free in the warm air. Up here behind the shadow of the giant, cerebral palsy held zero leverage over her tendons; there was no hard concrete pulling at her right ankle, no crowd noise pressing against her temples, only pure, mathematical peace.
 
+![Inside the U.S.S. Ad Astra's warm Burmese-teak midship observation lounge at 0.00G weightlessness beneath ten armored dorsal skylights framing distant sapphire Earth, Ryan and Cassidy float hand in hand beside her shock-mounted piano console above Ryan's empty four-point deck-strapped manual wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-06-anchors-weight-zero-g-skylight-piano.jpg#fullwidth)
+*Zero-Point-Zero-Zero Gravity in the Ten-Skylight Observation Lounge: Unburdened above the four-point deck-strapped chair in synchronous Moon 1 orbit.*
+
 *Float in the dark where the frequencies align. Safe in the shadow at the edge of time.*
+
+![Adrift inside Vespera's pitch-black planetary eclipse cone during The Penumbra, delicate rime frost crystals trace across the matte-charcoal hull of the U.S.S. Ad Astra (ERR-1996) while her cabin windows glow on dim ruby-red reserve battery power against the backlit violet-gold corona of Vespera's limb.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-11-ship-frosting-in-penumbra-shadow.jpg#fullwidth)
+*HC 18:00 — Deep Inside The Penumbra: Rime frost settles across the U.S.S. Ad Astra's outer titanium skin on dim reserve power as Solis-V disappears behind Vespera's rim-lit disk.*
 
 ***
 
@@ -1832,11 +1877,16 @@ Cassidy didn't wait for help. Gripping the continuous brass companionway rail to
 
 Outside the octagonal viewport, the *U.S.S. Ad Astra*'s glowing cyan bow ring flared to blinding stadium brightness—sending a towering symphonic chord surging straight across forty thousand kilometers of dark space like a lifeline thrown into a blizzard, locking onto her brother's beacon and refusing to let go.
 
+![At the U.S.S. Ad Astra's forward Harmonics workstation, Cassidy plays rapid two-handed synthesizer arpeggios beneath twin circular CRT scopes locked onto interlocking golden-and-cyan 1:1 Lissajous orbital resonance rings, flanked by Holly with her paper clipboard and Ryan with his cherry-sunburst guitar.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-09-synchronous-orbital-mathematics-console.jpg#fullwidth)
+*HC 19:08 — Locking the Continuum Resonance Carrier: Driving full harmonic gain through the forward synthesizer manual to pierce forty thousand kilometers of Roche-limit ice clutter.*
+
 ## Moon 2, Star City Orbital Ward & Reentry Plasma
 
 ### Moon 2, Star City Orbital Ward & Reentry Plasma
 
 **Harmonic Cycle:** Stardate 51204.4 — Roche Limit Debris Ring & Star City Orbital Ward • **Chronometer:** 19:15
+
+![Inside the warm seventy-degree Burmese-teak Family Stateroom aboard the U.S.S. Ad Astra at 0.88G after orbital recovery, Ryan rests with his arm around Cassidy beneath Aunt Martha's patchwork quilt beside his parked manual wheelchair and two steaming mugs of hot chocolate while Holly reads calmly and twins Evan and Tyler fingerpick an acoustic guitar on the adjacent King bed.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-08-deep-pressure-stateroom-sensory-sanctuary.jpg)
 
 #### HC 19:15 — The Roche Limit Intercept & *Star City: Orbital Ward*
 
@@ -1901,6 +1951,10 @@ As Tyler greased the main landing gear down onto the runway threshold without so
 
 **Date:** 2016-05-21 at 20:45 America/New_York
 
+![Exterior deep-space ascent photograph of the 65,000-passenger glass-domed stadium star-cruiser U.S.S. Aethelgard (ERR-2016) rising vertically into the starry night sky with sixty-five thousand warm stadium lights glowing inside its three-tier geodesic crystal dome.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-07-part-ii-ignition-aethelgard-liftoff.jpg)
+
+![At the front thirty-four-inch glass-and-steel railing of Front-Row Accessible Field-Level Section 104, Row A aboard the ascending U.S.S. Aethelgard, clean-shaven CPI sophomore Jordan Fuller in his manual wheelchair and maroon CPI shirt holds his angled MagnaPad alongside Aubrie Jean, Madison, Zoë, and Mark as Earth's blue curvature drops away outside the crystal stadium dome.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-09-jordan-family-watching-ascent.jpg)
+
 #### May 21, 2016 (20:45 EDT) — Four Ships Beneath Industrial Park Road
 
 Two hundred feet beneath the brick-and-steel warehouse of The Fortress on Industrial Park Road, the hollowed karst dolomite cavern had grown into a subterranean starport big enough to swallow an entire college football stadium whole.
@@ -1927,6 +1981,9 @@ Above the vaulted cavern ceiling—tucked out of sight behind the steep wooded r
 
 Cassidy stepped behind her dual-tier synthesizer rig on Stage-Left, buckled her waist tether, looked across the deck at Ryan's smiling eyes, and struck the opening chord of ["Escape Velocity (Ad Astra)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-01-escape-velocity-ad-astra).
 
+![Inside the packed 65,000-seat horseshoe bowl of the U.S.S. Aethelgard looking toward the Permanent North End-Stage beneath soaring geodesic crystal ribs, middle-aged Cassidy O'Connell sings the opening vocalise of Escape Velocity (Ad Astra) at her Stage-Left synthesizers beside Ryan O'Connell in his four-point deck-anchored manual wheelchair while Holly monitors Stage-Left Mission Control.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-02-cassidy-vocalise-dark-starship-stage.jpg#fullwidth)
+*May 21, 2016 — The Permanent North End-Stage Aboard U.S.S. Aethelgard (ERR-2016): Cassidy opens "Escape Velocity (Ad Astra)" beneath the soaring geodesic crystal ribs with sixty-five thousand neighbors aboard.*
+
 ***
 
 #### 20:54 EDT -> Stardate 69388.4 — The Cyan Bow Ring & Caelum-IV's Planetary Nature Preserve
@@ -1935,7 +1992,13 @@ Sixty-five thousand voices gasped as one when the *U.S.S. Aethelgard* lifted ver
 
 Out beyond the forward prow behind the North End-Stage's soaring geodesic glass ribs, a capital-scale concentric ring of blinding cyan light roared to life around the flagship's armored nosecone—carrying the exact *Harmonic Bow Deflector and Continuum Resonance Beacon* lineage Ryan and Cassidy had wound by hand for the *X-2* in 1988 up to stadium flagship scale.
 
+![Looking across the sold-out stadium bowl of the U.S.S. Aethelgard toward the Permanent North End-Stage as Earth's glowing blue-and-gold night horizon curves away outside the towering geodesic crystal dome panels behind the band.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-08-earth-horizon-curving-away.jpg#fullwidth)
+*20:54 EDT — Leaving Terrestrial Gravity Together: Earth's night horizon curves away beyond the North End-Stage's geodesic crystal dome.*
+
 At six minutes and thirty seconds—right as Tyler thundered through the peak of *Movement II: Ignition* and Ryan hit the screaming twentieth-fret cutoff—the *Aethelgard* leaped cleanly across twelve hundred light-years of the Harmonic Continuum, and internal deck gravity eased smoothly down to a gentle, floating zero-G hush for *Movement III: The Cosmos*.
+
+![During Movement III: The Cosmos at 0.00G weightlessness aboard the U.S.S. Aethelgard, Jordan Fuller floats joyfully above his four-point deck-anchored manual wheelchair in Front-Row Section 104, Row A surrounded by Aubrie Jean and his found family as crimson-and-violet nebula clouds stream across the 360-degree crystal stadium dome.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-13-zero-g-jordan-and-family-floating.jpg#fullwidth)
+*Movement III in Front-Row Section 104, Row A: Jordan Fuller floats weightlessly above his four-point deck-anchored titanium frame surrounded by Aubrie Jean and their found family beneath streaming Continuum nebulae.*
 
 All around the horseshoe bowl, sixty-five thousand white LED wristbands drifted upward like fireflies inside their seat harnesses while rose, crimson, and ultraviolet nebula streams poured directly across the 360-degree crystal stadium dome overhead. Down at the center-stage tie-down tracks, Ryan held Cassidy's left hand across the three-foot gap beside her keyboard riser to ground them both in the middle of sixty-five thousand cheering witnesses as they sang *"Held by the sun!"* together into the starlight.
 
@@ -1954,4 +2017,7 @@ High overhead along the crown of the stadium dome, twelve immense triangular cry
 Cool, salt-sweet alien evening air—smelling of warm summer rain, ozone, and cedar-moss—drifted gently down across the North End-Stage and straight across the thirty-four-inch front railing of Section 104, Row A, carrying the natural 120-beat harmonic hum of the hundred-foot glowing Mother-Grove fronds towering right outside the transparent hull walls.
 
 Standing behind her synthesizers with the breeze of her dream world ruffling her chestnut hair and sixty-five thousand hometown neighbors gazing up in wonder at the ringed gas giant hanging above the open crystal roof, forty-nine-year-old Cassidy O'Connell looked over at Ryan in his wheelchair at center stage, wiped one happy tear from beneath her glasses, and got ready to play the rest of the night under alien stars.
+
+![Hovering serenely in golden-violet Vesperan twilight above Caelum-IV's unspoiled Planetary Nature Preserve, all sixty-five thousand maroon-and-orange-clad fans remain safely aboard the U.S.S. Aethelgard's stadium bowl as The Stardust Engine holds the final chord on the Permanent North End-Stage framed by ringed Vespera and hundred-foot glowing bio-silica fronds outside the geodesic crystal dome.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-19-touchdown-mother-grove-starport.jpg#fullwidth)
+*Stardate 69388.4 — Caelum-IV's Planetary Nature Preserve: All sixty-five thousand passengers remain safely aboard the U.S.S. Aethelgard's crystal stadium bowl overlooking the glowing bio-silica fronds beneath ringed Vespera.*
 

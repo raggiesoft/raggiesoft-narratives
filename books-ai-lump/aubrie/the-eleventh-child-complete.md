@@ -380,7 +380,7 @@ Aubrey gripped the cold metal armrests, staring into the gray blur of the hallwa
 
 #### 10:00 AM — The Drive
 
-The journey began on a Wednesday in late August. Rather than taking Interstate 64 all the way north to Staunton, Aubrie Sinclair had exited at the Bowers Hill interchange in Chesapeake and steered the car onto U.S. Route 460 West—turning the trip from the flat, humid landscape of Hampton Roads to the rolling hills of the New River Valley into a grueling, seven-hour marathon across Southside Virginia. Aubrey sat silently in the passenger seat, watching the world change outside his window as they rolled westbound through an endless succession of small towns toward Lynchburg, Bedford, and Roanoke. Beyond the glass, the passing scenery was a constant, impressionistic blur of green and gray—just the way distant things had always looked to him—forcing him to squint until a dull, familiar ache began to throb behind his eyes.
+The journey began on a Wednesday in late August. Rather than taking Interstate 64 all the way north to <say as="Stan-ton">Staunton</say>, Aubrie Sinclair had exited at the Bowers Hill interchange in Chesapeake and steered the car onto U.S. Route 460 West—turning the trip from the flat, humid landscape of Hampton Roads to the rolling hills of the New River Valley into a grueling, seven-hour marathon across Southside Virginia. Aubrey sat silently in the passenger seat, watching the world change outside his window as they rolled westbound through an endless succession of small towns toward Lynchburg, Bedford, and Roanoke. Beyond the glass, the passing scenery was a constant, impressionistic blur of green and gray—just the way distant things had always looked to him—forcing him to squint until a dull, familiar ache began to throb behind his eyes.
 
 Beside him, his mother, Aubrie Sinclair, filled the car with a steady stream of anxious instructions. Her voice was a muffled, droning cadence beneath the road noise, though her sharp, reprimanding tone always managed to cut through the static.
 
@@ -9584,7 +9584,7 @@ At eight o'clock on Saturday morning, December 27th, the two-vehicle Brooks conv
 
 Inside the warm middle row of the minivan, Jordan sat buckled comfortably atop the contoured medical-grade memory-foam seat cushion Aubrie Jean had bought him in Bluewater the afternoon before, with Aubrie on his left and Zoë on his right.
 
-For the first thirty miles past Salem and Roanoke, the highway traffic moved briskly. Just as they passed Milepost 148 near Troutville in southern Botetourt County, however—still more than forty miles south of Lexington, and well before Interstate 64 ever joined I-81—a wall of blazing crimson brake lights erupted across all northbound lanes ahead of them.
+For the first thirty miles past Salem and Roanoke, the highway traffic moved briskly. Just as they passed Milepost 148 near Troutville in southern <say as="Bot-eh-tot">Botetourt</say> County, however—still more than forty miles south of Lexington, and well before Interstate 64 ever joined I-81—a wall of blazing crimson brake lights erupted across all northbound lanes ahead of them.
 
 Overhead, an amber VDOT electronic message board flashed in stark block letters:
 
@@ -9716,7 +9716,7 @@ Instantly, Stella rose smoothly to her feet—her rubber-soled equine boots maki
 
 A wide, breathless grin broke across Jordan’s face as he stroked the silky white forelock between Stella’s ears while Aubrie Jean and Madison let out a simultaneous, delighted *"Aww!"*
 
-"At the head of this table every morning," Gran Thornton said warmly to Laura Brooks, her voice carrying the proud, soothing cadence of forty years in public school classrooms, "these three have made our homeschool classroom the happiest room in Albemarle County. Because Elana struggles deeply with being apart from Stephen, we brought both of them home so I could teach them side by side. They're both seventeen now, finishing their senior year with straight A's and dual-enrollment credits from Charlottesville Community College, and come August, all three of them—Elana, Stephen, and Stella—are heading down to Blacksburg as CPI freshmen!"
+"At the head of this table every morning," Gran Thornton said warmly to Laura Brooks, her voice carrying the proud, soothing cadence of forty years in public school classrooms, "these three have made our homeschool classroom the happiest room in <say as="Al-buh-marl">Albemarle</say> County. Because Elana struggles deeply with being apart from Stephen, we brought both of them home so I could teach them side by side. They're both seventeen now, finishing their senior year with straight A's and dual-enrollment credits from Charlottesville Community College, and come August, all three of them—Elana, Stephen, and Stella—are heading down to Blacksburg as CPI freshmen!"
 
 ### Part 2: The Architecture of Care & Fall 2015 & South on 29, West on 460
 
@@ -17008,13 +17008,13 @@ Mid-October brought Commonwealth Polytechnic Institute's long Fall Break weekend
 
 For the first hour north up Interstate 81, the drive was breathtaking: the Allegheny and Blue Ridge ridgelines were ablaze in brilliant October strokes of crimson, burnt orange, and gold.
 
-Yet for Jordan, riding in the front passenger seat of Mark's SUV (Pig Pen) with Sarah, Zoë, and Hannah in the middle row while Daniel's minivan (Rubber Duck, carrying Laura, Aubrie Jean, Madison, Lauren, and Jessica) and Henry Walsh's Silverado (Watchtower, carrying Isabel, Garrett, and Kelsey) followed right behind, the last thirty miles between Lexington and Staunton carried a creeping, visceral dread.
+Yet for Jordan, riding in the front passenger seat of Mark's SUV (Pig Pen) with Sarah, Zoë, and Hannah in the middle row while Daniel's minivan (Rubber Duck, carrying Laura, Aubrie Jean, Madison, Lauren, and Jessica) and Henry Walsh's Silverado (Watchtower, carrying Isabel, Garrett, and Kelsey) followed right behind, the last thirty miles between Lexington and <say as="Stan-ton">Staunton</say> carried a creeping, visceral dread.
 
 Between Mile Marker 191 in Lexington and Mile Marker 221 in Staunton, Interstate 81 North shares a thirty-mile wrong-way concurrency with Interstate 64 East. Every green highway shield along the shoulder bore the blue-and-red EAST 64 crest—the exact interstate corridor that led straight over Afton Mountain to Richmond, Williamsburg, and Hampton Roads.
 
 Jordan had white-knuckled the passenger armrest through all thirty miles of the concurrency, trying with everything in him to be brave.
 
-As they approached Staunton, Mark clicked on his right turn signal. "Okay, J," Mark said gently. "Here's Exit 221. We're just hopping onto I-64 East for two exits to reach the Rockfish Gap entrance to the Blue Ridge Parkway. You good?"
+As they approached <say as="Stan-ton">Staunton</say>, Mark clicked on his right turn signal. "Okay, J," Mark said gently. "Here's Exit 221. We're just hopping onto I-64 East for two exits to reach the Rockfish Gap entrance to the Blue Ridge Parkway. You good?"
 
 Jordan gave a tight, shaky nod and tapped a single word on his mPad:
 
@@ -17041,7 +17041,7 @@ ZOË.Systems.Logs.KernelLog: Thread 3 (Jordan) — Severe Trauma Trigger Confirm
 ZOË.Systems.Logs.SystemSchedulerLog: Thread 1 (Self) — Recalculating Scenic_Foliage_Route: Utilize VA-285 South/East through Fishersville -> US-250 East through Waynesboro -> Rockfish Gap (Blue Ridge Parkway Milepost 0). Return_Vector: Blue Ridge Parkway South -> US-60 West through Buena Vista to Lexington (Intersects I-81 South of I-64 concurrency). Zero I-64 exposure. 10-17-2015 10:34:02
 ```
 
-Inside the quiet back booth of the Rocket Burger, after Sarah held Jordan over fries and milkshakes until his breathing steadied, Zoë presented the new zero-I-64 route: State Route 285 to U.S. 250 up to the Afton Overlook, and U.S. Route 60 West through Buena Vista to Lexington on the way home. Refusing to let his mother's ghost steal their Fall Break, Jordan moved into the middle row of Daniel's minivan between Aubrie Jean and Zoë, and twenty minutes later, rolled *S.S. Freedom* out onto the stone terrace of the Afton Overlook—gazing out over the vast golden sea of the Shenandoah Valley wrapped safely in the arms of his entire family.
+Inside the quiet back booth of the Rocket Burger, after Sarah held Jordan over fries and milkshakes until his breathing steadied, Zoë presented the new zero-I-64 route: State Route 285 to U.S. 250 up to the Afton Overlook, and U.S. Route 60 West through <say as="Byoo-nuh Vis-tuh">Buena Vista</say> to Lexington on the way home. Refusing to let his mother's ghost steal their Fall Break, Jordan moved into the middle row of Daniel's minivan between Aubrie Jean and Zoë, and twenty minutes later, rolled *S.S. Freedom* out onto the stone terrace of the Afton Overlook—gazing out over the vast golden sea of the Shenandoah Valley wrapped safely in the arms of his entire family.
 
 ***
 
@@ -18183,7 +18183,7 @@ Out in the third-floor corridor, Daniel Brooks stepped aside with Dr. Patel, his
 
 "Dr. Patel, what is the hold-up?" Daniel asked quietly. "He's nineteen years old with a ninety-nine-percent LAD blockage, and he hasn't had food or water since Friday morning. He cannot stay in limbo like this."
 
-"I share your frustration completely, Mr. Brooks," Dr. Patel said, his own expression strained. "Star City General is the only Level 1 Tertiary Heart and Vascular Center in all of Southwest Virginia—every emergency bypass and complex cardiac case from Wytheville to Lynchburg funnels into their CVICU. Because Jordan is hemodynamically stable here on continuous telemetry and heparin, he's at the very top of the inpatient transfer queue the second a post-op patient steps down out of their CVICU. I've been on the phone with Dr. Hassan's cardiothoracic team twice this morning—I'm hoping that bed opens today."
+"I share your frustration completely, Mr. Brooks," Dr. Patel said, his own expression strained. "Star City General is the only Level 1 Tertiary Heart and Vascular Center in all of Southwest Virginia—every emergency bypass and complex cardiac case from <say as="With-vil">Wytheville</say> to Lynchburg funnels into their CVICU. Because Jordan is hemodynamically stable here on continuous telemetry and heparin, he's at the very top of the inpatient transfer queue the second a post-op patient steps down out of their CVICU. I've been on the phone with Dr. Hassan's cardiothoracic team twice this morning—I'm hoping that bed opens today."
 
 Returning to Room 312, where Lauren, Aubrie Jean, and Isabel were seated around Jordan's bed, Daniel rested a steady hand on Jordan's shoulder. The agonizing Sunday wait ticked on.
 

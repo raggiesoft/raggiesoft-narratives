@@ -432,6 +432,9 @@ From the moment Tyler counted off the opening drum fill and Cassidy's bright ana
 
 In October 1986, a regional college-radio promotion rep passed that four-track cassette to an A&R scout at Apex Records in Los Angeles. Two weeks later, a courier envelope with a Sunset Boulevard return address landed on the front porch of Aunt Martha Wright's farmhouse on Progress Street NE.
 
+![Inside Aunt Martha's 1986 Progress Street NE farmhouse basement recording studio, Holly in her olive utility vest leads standing Ryan and Cassidy—warmly holding hands off the bottom tread of the thirty-six-inch open-riser wooden stairs—followed by twins Evan carrying five mugs of hot chocolate and Tyler holding drumsticks beside Aunt Martha's walnut upright piano, drum kit, and analog synthesizers.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-00-down-the-basement-stairs-1986.jpg#fullwidth)
+*Autumn 1986 — Progress Street NE (Blacksburg, VA): Down the thirty-six-inch wooden stairs from Aunt Martha's sunlit kitchen into their original basement studio, Holly leads Ryan and Cassidy—holding hands for grounding—alongside Evan with five mugs of hot chocolate and Tyler beside Aunt Martha's walnut upright piano.*
+
 ***
 
 #### November 14, 1986 (19:30 EST) — The $1.00 Kitchen-Table Cross-License
@@ -462,6 +465,9 @@ First, they loved playing for live crowds, building bigger analog synthesizer ri
 
 Second, they hated the Los Angeles music machine—and its refusal to trust their real sound.
 
+![On a glossy 1987 Los Angeles soundstage drenched in hot-pink and cyan neon grid lighting for the Electric Color music video, glasses-less Ryan on electric guitar and Cassidy at a single-tier keyboard perform in corporate neon-pop styling while Evan and Tyler are pushed back into rear dry-ice fog and Holly is excluded from the set.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1987-electric-color/ec87-02-magenta-grid-dayglo-chorus.jpg#fullwidth)
+*Summer 1987 — Los Angeles Soundstage: Apex Records' studio-mandated synth-pop video shoot for "Electric Color," with Ryan's and Cassidy's prescription glasses confiscated off-camera, Evan and Tyler relegated to rear dry-ice fog, and Holly excluded from the frame.*
+
 After an entire debut album of studio "cold war" compromises—where Apex's producers constantly tried to pit Cassidy's synthesizers against Ryan's guitars—Track 13 (["The Stardust Engine"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-13-the-stardust-engine)) was the only song on the 1987 record where Cassidy's shimmering synth pads and bright, chime-like electric-piano chorus leitmotif response (*"Stardust"*) and Ryan's distorted rock guitars and Tyler's gated-reverb drums (*"Engine"*) weren't fighting, but were blended in the exact cosmic harmony the band had intended. Yet Apex refused to press a commercial seven-inch 45 RPM single for Track 13, burying it at the very end of Side B and pouring their entire promotional budget into the bouncy dance-pop arrangement of ["Electric Color"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-01-electric-color) as the lead single instead.
 
 For six straight weeks that summer, the five of them sat around Aunt Martha's kitchen table looking at the weekly trade magazine as *"Electric Color"* sat stuck at #2 on the national charts—blocked from the #1 spot by *"La Rumba Loca,"* a three-chord summer novelty song that was inescapable on daytime radio. Even though *"Electric Color"* wasn't the rock arrangement they had wanted, they had worked hard on it, and watching their single held out of the #1 spot week after week by a novelty record genuinely stung all four of them.
@@ -469,6 +475,9 @@ For six straight weeks that summer, the five of them sat around Aunt Martha's ki
 What bewildered Ryan even more that summer was what happened whenever they tuned in to FM rock and Top 40 stations at night. Across the country, radio DJs were ignoring Apex's promotional notes, flipping the *Electric Color* vinyl LP over to the end of Side B, and playing Track 13 ("The Stardust Engine") on their own because listeners kept jamming station request lines asking for *"the cosmos-and-rockets song with the chime synth in the chorus."* Yet when Ryan asked their label rep why Track 13 wasn't showing up on the national Top 100 singles chart despite being played on the radio every night, the rep shrugged it off: under the trade chart's strict retail rule, any album track without a physical seven-inch 45 RPM single in record stores was legally ineligible to chart. In 1987, sitting at the kitchen table on Progress Street, Ryan and his sisters had no way of knowing what the raw weekly radio and retail ledgers from those eleven weeks actually showed.
 
 Worse still, without asking the band, Apex Records' marketing department took the band's name—which Ryan, Cassidy, Evan, and Tyler had chosen to celebrate their genuine love of the cosmos (*"Stardust"*) and the rocket propulsion systems that carry humanity there (*"Engine"*)—and turned it into a cheap 1980s magazine gimmick, plastering posters with Cassidy billed as *"Stardust"* and Ryan billed as *"The Engine."* Every time a press agent used the nicknames, Ryan's jaw tightened and Cassidy rolled her eyes behind her keyboard stack.
+
+![On a 1987 Apex Records soundstage marketing gimmick shoot, giant blue neon letters reading ENGINE glow over a squinting, glasses-less Ryan beside a chrome muscle-car hood on the left while giant pink neon letters reading STARDUST glow over a sequined, glasses-less Cassidy at a synthesizer on the right.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1987-stardust-engine/se87-01-neon-garage-chrome-v8-gimmick.jpg#fullwidth)
+*1987 — The Sunset Boulevard Gimmick: Turning the family's love of aerospace propulsion and cosmic harmony into literal neon "ENGINE" and "STARDUST" soundstage props.*
 
 Worse still, Apex's executives kept asking when the band was going to move permanently to Hollywood and start going to Sunset Strip industry parties.
 
@@ -1036,7 +1045,13 @@ Just as non-negotiable was what Holly christened the "Iron Dome." Because autono
 
 In the rehab gym, life ran on a second timer: the fifteen-minute pressure clock. Because Ryan had zero sensation over his ischial tuberosities, sacrum, or heels, sitting still for more than two hours would starve compressed tissue of blood flow and cause a life-threatening pressure ulcer. Using his intact T1–T9 upper-body musculature—his latissimus dorsi, pectorals, deltoids, and triceps—Ryan built the upper-body strength to lock his elbows and lift his entire torso clear off the seat cushion for thirty seconds every fifteen minutes. Without being asked, Cassidy made herself his permanent Spotter, watching her wristwatch during every therapy session and visitor hour and inventing a silent, subtle code—a single gentle tap on his shoulder every fifteen minutes that meant *"Lift"*—while learning how to help him inspect his skin with a long-handled mirror every night before sleep.
 
+![January 1991 inside Star City General Hospital's inpatient rehabilitation gym: Ryan breathes through morning spasticity on the padded blue mat table in his maroon CPI shirt and gray sweatpants while Cassidy learns passive range-of-motion leg stretches alongside a physical therapist and Holly logs every step into the black Protocol T-10 binder.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper/bk90-02-morning-mat-stretches-protocol-t10.jpg#fullwidth)
+*January 1991 — Inpatient Spinal Cord Rehabilitation Gym (Star City General Hospital): Cassidy learns Ryan's daily passive range-of-motion anti-atrophy leg stretches alongside his physical therapist while Holly records every routine into the black Protocol T-10 binder.*
+
 At T10, Ryan still had his upper abdominal muscles above his belly button, yet his lower abs, hip flexors, and glutes were paralyzed, shifting his center of gravity higher into his chest so that leaning ten degrees too far forward without bracing an elbow would pitch him right out of the seat. For six hours a day on the physical therapy mat tables, Ryan calloused his palms mastering depression transfers from bed to chair, chair to shower bench, and chair to car seat, while learning to pop the front casters of his newly fitted custom rigid-frame ultralight manual wheelchair into a balanced wheelie to clear doorway thresholds. Whenever a staircase stood in the way, Evan and Tyler worked alongside the physical therapists until they perfected their synchronized "Freight Dog" two-man lift, locking hands beneath Ryan's frame and axle tube to carry him and his chair up and down steps as his human legs.
+
+![February 1991 inside Star City General Hospital's inpatient rehabilitation gym: Ryan presses down with full upper-body strength to transfer across a wooden slide-board from the blue therapy mat into his locked manual wheelchair while Cassidy braces the front frame, twins Evan and Tyler spot closely behind him, and Holly checks off Protocol T-10.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper/bk90-04-slide-board-transfer-training.jpg#fullwidth)
+*February 1991 — Five-Cousin Transfer Drills: Ryan works across a wooden transfer slide-board from the therapy mat into his manual wheelchair with Cassidy bracing the front frame, Evan and Tyler spotting behind him, and Holly verifying Protocol T-10.*
 
 In the first week of February, when his thoracic fusion was solid enough to shed the bulky plastic TLSO clam-shell brace, Evan brought Ryan's acoustic guitar and his cherry-sunburst electric guitar up to the rehab ward so he could relearn his instrument without artificial gravity from his legs. The first time Ryan tried to play in his wheelchair, he nearly threw the guitar across the room in frustration. For twelve years, he had used his legs and hips as a counterweight—resting the contoured body of the guitar on his right thigh, leaning his torso into high-register string bends, and using his boots to stomp distortion and chorus pedals on the floor. Now, the lower horn of the guitar clanged against the wheelchair's right armrest and steel push-rim; his numb right thigh offered zero tactile feedback so the guitar kept sliding away from him; leaning forward into a solo without his lower abs made him tip forward in the cushion; and his foot pedals were completely useless. For ten minutes, Ryan sat staring at the silent fretboard with his jaw clenched. Then the Commonwealth Polytechnic Institute electrical engineer inside him took over. With Evan holding the wrench and Cassidy testing the angles, Ryan unbolted the right armrest from his ultralight wheelchair frame so his picking arm had complete clearance, shortened his leather guitar strap by four inches so the mahogany body sat higher against his lower ribs—right above the T10 line where he *could* feel every resonant vibration of the strings through his sternum—and sketched out a forty-two-inch waist-high rackmount loop switcher so he could punch every guitar effect by hand between phrases.
 
@@ -1456,6 +1471,8 @@ From 1994 to 1996, exiled from commercial radio inside their Blacksburg rehearsa
 
 **Date:** 1995-11-14 at 12:00 America/New_York
 
+![Inside the brick-walled Blacksburg warehouse recording studio control room in November 1995, Ryan O'Connell sits in his manual wheelchair with his hardshell guitar case across his lap beside the secondhand twenty-four-track analog mixing console and the ribbon-tied handwritten score of Escape Velocity (Ad Astra) while Cassidy O'Connell stands beside him resting her hand gently over his.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-01-fluorescent-cage-control-room.jpg)
+
 #### 12:00 PM — Pulling the Plug (Main Engine Cutoff)
 
 The kerosene space heater in the corner of the rented Blacksburg warehouse clicked and rattled against the November chill, barely keeping the concrete floor above fifty degrees, yet Ryan O'Connell had sweat beading along his collarbone beneath his flannel shirt.
@@ -1570,11 +1587,17 @@ Cassidy clasped both hands together under her chin, her eyes shining behind her 
 
 "Wait until The Fortress is finished and we have our own projection dome," Ryan said, reaching over to squeeze her hand. "We're just getting started."
 
+![Inside the brick-and-timber Blacksburg soundstage workshop in May 1996, Ryan in his manual wheelchair holds Cassidy's hand beside the Protocol T-10 binder and blue schematics while twins Evan and Tyler inspect the handcrafted tabletop filming miniature of the U.S.S. Ad Astra with its miniature 1:12 rear wheelchair ramp and Holly checks her clipboard in her olive utility vest.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-00-mile-marker-98-barrier-free-retrofit.jpg#fullwidth)
+*May 1996 — The Blacksburg Soundstage: Ryan holds Cassidy's hand beside the Protocol T-10 binder as Evan, Tyler, and Holly inspect the handcrafted thirty-inch tabletop filming miniature of the U.S.S. Ad Astra, complete with its milled miniature 1:12 wheelchair ramp.*
+
 ***
 
 #### October 24, 2003 (19:55 EDT) — Premiere Night Inside The Engine Room Records Planetarium
 
 Seven and a half years later, the copper-domed Ironstone rotunda of The Engine Room Records Planetarium glowed warm amber against the crisp October twilight on the edge of Blacksburg.
+
+![At crisp autumn twilight on Industrial Park Road in Blacksburg, guests in maroon CPI hoodies—including a visitor in a manual wheelchair rolling up the zero-step plaza walkway—arrive outside the two-story brick-and-Ironstone Engine Room Records building backed against the wooded limestone quarry ridge and crowned by the copper dome of the Engine Room Records Planetarium.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg#fullwidth)
+*October 24, 2003 — Industrial Park Road (Blacksburg, VA): Guests arrive at blue hour outside the zero-step entrance of The Engine Room Records Planetarium, housed beneath the ribbed copper dome atop The Fortress against the wooded quarry ridge.*
 
 Inside the circular zero-step theater, two hundred invited guests—Aunt Martha and Uncle Jack, Daniel and Sarah O'Connell, Ray Dalton, Gordy, Mac Kowalski, CPI astronomy faculty, and local Blue Ridge Transit mechanics who had waved across Industrial Park Road every evening since 1996—settled into reclined concentric velvet seats curving around the matte-black optical Star Projector in the center well.
 
@@ -1586,7 +1609,13 @@ Down in the barrier-free front-row accessible bay, thirty-nine-year-old Ryan loc
 
 Above them, the sixty-foot hemispherical plaster ceiling dissolved seamlessly into ten million pinpricks of deep-space starlight—and the opening analog synthesizer pulse of Show One, [*Sanctuary (Zero-G)*](https://music.raggiesoft.com/the-stardust-engine/2003-sanctuary-zero-g), rolled across the surround horn array at a warm, chest-deep 120 beats per minute.
 
+![Inside the circular Engine Room Records Planetarium theater on Industrial Park Road, warm cove house lights gently dim around the central matte-black optical Star Projector and front-row accessible wheelchair bays as the sixty-foot dome overhead comes alive with ringed Vespera, purple Caelum-IV, and the opening flight of Sanctuary (Zero-G).]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-02-dome-house-lights-dimming-moon1-rise.jpg#fullwidth)
+*19:55 EDT — House Lights Dimming for Show One: Concentric velvet seating and front-row barrier-free wheelchair bays curve around the optical Star Projector as "Moon 1 (Tidal Lock)" opens across the sixty-foot dome.*
+
 For the next forty-four minutes, the entire dome lifted Blacksburg effortlessly off the Earth. Across all three hundred and sixty degrees overhead, the audience drifted alongside Cassidy's *Moon 1* tidal-lock voyage—gliding past crystal orbital horizons on ["Moon 1 (Tidal Lock)"](https://music.raggiesoft.com/the-stardust-engine/2003-sanctuary-zero-g?track=1-01-moon-1-tidal-lock), slipping silently behind the colossal ringed gas giant into the breathless, rim-lit eclipse shadow of Track Seven, ["The Penumbra"](https://music.raggiesoft.com/the-stardust-engine/2003-sanctuary-zero-g?track=1-07-the-penumbra), and floating weightless into Track Ten, ["Sanctuary: Zero G"](https://music.raggiesoft.com/the-stardust-engine/2003-sanctuary-zero-g?track=1-10-sanctuary-zero-g).
+
+![Inside the darkened Engine Room Records Planetarium dome theater on Industrial Park Road, two hundred seated and front-row wheelchair guests watch overhead as the colossal ringed disk of Vespera eclipses its star in a blazing amber-and-violet corona during Track Seven, The Penumbra.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-10-dome-entering-the-penumbra-eclipse.jpg#fullwidth)
+*Track Seven Overhead — Entering The Penumbra: Two hundred Blacksburg neighbors gaze up into the rim-lit planetary eclipse shadow projected across all three hundred and sixty degrees of the dome.*
 
 Midway through Track Ten, a crackle of distorted shortwave telemetry cut straight across Cassidy's serene orbital cabin overhead—Ryan's voice transmitting a distant emergency beacon from a parallel orbit—before thirty-two live men and women of the Commonwealth Theater Company rose quietly around the darkened perimeter choral gallery behind the seating ring, their hidden warm footlights illuminating thirty-two faces in soft gold as a massive, soaring live symphonic chorus enveloped the entire planetarium dome from every direction at once.
 
@@ -1922,6 +1951,8 @@ All Ryan knew on that rainy June afternoon in 2004 was that if even one brother 
 ### Part 1: The Blue Ridge Regional Aquatic Center, The $150M Refusal & The Birth of Neon on the Huckleberry Trail
 
 **Date:** 2014-10-21 at 15:30 America/New_York
+
+![Inside the warm wood-slat live room of Studio A at The Fortress in Blacksburg during the hiatus years, middle-aged Ryan O'Connell sits in his manual wheelchair with the right armrest removed cradling his cedar-top acoustic guitar beside Cassidy O'Connell at Aunt Martha's honey-walnut family upright piano.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper/bk08-00-middle-aged-studio-intro.jpg)
 
 #### 3:30 PM — Thirty Dollars a Month at the Blue Ridge Regional Aquatic Center
 

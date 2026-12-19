@@ -4506,7 +4506,7 @@ The perimeter was locked. The house was fully accessible, and the monster from V
 
 **Date:** 2007-01-13 at 10:00 America/New_York
 
-The pneumatic hiss of the PRT Blue Line bus cutting through the crisp morning air signaled their arrival. At precisely 9:55 AM, the doors opened at the corner of Richmond Road and West Duke of Gloucester Street.
+The pneumatic hiss of the PRT Blue Line bus cutting through the crisp morning air signaled their arrival. At precisely 9:55 AM, the doors opened at the corner of Richmond Road and West Duke of <say as="Glos-ter">Gloucester</say> Street.
 
 Julian pulled a deep breath of the freezing Virginia air into his lungs. The cold bit at his cheeks, but beneath his heavy winter coat, he was entirely secure. The cobblestones of DoG Street rumbled familiarly beneath the tires of his customized manual wheelchair as his older brother, Gabriel, pushed him forward.
 

@@ -150,7 +150,7 @@ This wasn’t standard procedure. Shuttle pickups at private residences didn’t
 
 As the ramp folded away and the shuttle pulled off her street, she caught her reflection in the window: hair pulled back, travel bag at her side, the faint crease of curiosity between her brows.
 
-The ride south was quiet. No chatter from other passengers — there were none. Just the driver, focused on the road, and the occasional radio squawk from dispatch. The city slid past: the glass towers of downtown, the cranes over the shipyards, the long sweep of the Duwamish River.
+The ride south was quiet. No chatter from other passengers — there were none. Just the driver, focused on the road, and the occasional radio squawk from dispatch. The city slid past: the glass towers of downtown, the cranes over the shipyards, the long sweep of the <say as="Doo-wah-mish">Duwamish</say> River.
 
 When they turned into Pacific Aerospace Field, she saw the charter jet waiting on the tarmac — sleek, white, with the Quantum logo discreetly near the tail. A small group stood near the boarding stairs: senior executives she recognized from quarterly meetings, and two members of the legal team.
 
@@ -214,7 +214,7 @@ For now, she was in the air, in the middle of a plan so carefully stitched toget
 
 #### Providence to Boston
 
-The wheels touched down at T.F. Green with barely a bump. Jessica knew this runway — she’d landed here more times than she could count. Family visits, holidays, quick escapes home to Portsmouth. Normally, stepping off a plane here meant the trip was over, the salt air was minutes away, and she could already taste coffee milk from her favorite café on Aquidneck Island.
+The wheels touched down at T.F. Green with barely a bump. Jessica knew this runway — she’d landed here more times than she could count. Family visits, holidays, quick escapes home to Portsmouth. Normally, stepping off a plane here meant the trip was over, the salt air was minutes away, and she could already taste coffee milk from her favorite café on <say as="Uh-kwid-nek">Aquidneck</say> Island.
 
 If she’d had her way, she would have rolled straight from the gate to a bus into Providence then to the train station and to the BSTA Commuter Rail platform and let the train carry her up to Boston’s South Station. She liked the rhythm of the rails, the way the scenery slid past without the stress of traffic. Within the city, she’d have switched to a bus — far more reliable for her than the B branch of *The B’s* Green Line, whose patchy wheelchair access and infamous delays had earned it the less-than-affectionate nickname *The Bitch*. And the BSTA itself? Locals joked it stood for *Better Start Taking Alternatives*.
 
@@ -657,7 +657,7 @@ Halfway through passing the bread basket, the familiar thump of the evening pape
 
 “Harbor News,” she said. “Straight from Newport.”
 
-The front page was all Aquidneck Island: a feature on the upcoming harvest festival in Middletown, a report on ferry schedule changes, and a photo of the Tiverton High girls’ soccer team celebrating a win.
+The front page was all <say as="Uh-kwid-nek">Aquidneck</say> Island: a feature on the upcoming harvest festival in Middletown, a report on ferry schedule changes, and a photo of the Tiverton High girls’ soccer team celebrating a win.
 
 Flipping to the business section brought déjà vu — the same bold headline the *ProStan* had run that morning: Keswick Draws Record Crowds at MagnaWorld Expo. Same grainy podium photo, same focus on market impact and investor buzz.
 
@@ -2184,7 +2184,7 @@ As evening fell, the group sprawled out on the new living room floor, sharing pi
 
 When people ask me what it’s like to live here, I tell them the truth: it’s like living inside a person you love. Jessica isn’t just the oldest sister — she’s the house itself. Every wall, every hallway, every tucked‑away corner is part of her. She’s the one who holds us all, keeps our memories safe, and makes sure there’s always room for one more chair at the table.
 
-We’re in Portsmouth now, at the northern end of Aquidneck Island, where the wind off the Sakonnet River can cut through you in January, but the kitchen is always warm. The air smells faintly of salt year‑round, and in winter it’s thick with cocoa — made properly, with milk — and Coffee Milk, because in the State of Rhode Island and Providence Plantations, that’s not a novelty, it’s a birthright.
+We’re in Portsmouth now, at the northern end of <say as="Uh-kwid-nek">Aquidneck</say> Island, where the wind off the Sakonnet River can cut through you in January, but the kitchen is always warm. The air smells faintly of salt year‑round, and in winter it’s thick with cocoa — made properly, with milk — and Coffee Milk, because in the State of Rhode Island and Providence Plantations, that’s not a novelty, it’s a birthright.
 
 Dorian and I are both twenty‑eight now, but we’ve been best friends since we were ten. We met over a school project and never let go. I learned his rhythms, his silences, the way his eyes lit up when something fascinated him. He learned my signs, my quirks, and the way to make me laugh without a sound.
 

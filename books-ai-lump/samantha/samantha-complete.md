@@ -36,7 +36,7 @@ I knew whose pager it was.
 
 She waited three agonizing seconds, then rapidly punched in the phone number printed on the payphone's metal placard. She slammed the receiver back onto the hook and sprinted back to the car, sliding into the backseat and pulling the door shut just seconds before the men walked out of the store.
 
-She had been doing it at every stop. A diner in Roanoke. A rest area in Wytheville. She was leaving a trail of area codes, a digital breadcrumb trail pointing straight west.
+She had been doing it at every stop. A diner in Roanoke. A rest area in <say as="With-vil">Wytheville</say>. She was leaving a trail of area codes, a digital breadcrumb trail pointing straight west.
 
 She reached over and grabbed my trembling hand, squeezing it with a fierce, grounding pressure. *They're coming,* the pressure said. *I promise.*
 
@@ -338,7 +338,7 @@ A few minutes later, Sarah slid back into the driver's seat, handing the cup of 
 
 "Gas is full," Abbey announced, pulling her door shut. "Let's hit 81."
 
-Sarah shifted the car back into drive. The engine roared to life, and we pulled out of the flickering lights of Weber City, disappearing back into the dark, rain-slicked highway toward Wytheville, pushing relentlessly eastward.
+Sarah shifted the car back into drive. The engine roared to life, and we pulled out of the flickering lights of Weber City, disappearing back into the dark, rain-slicked highway toward <say as="With-vil">Wytheville</say>, pushing relentlessly eastward.
 
 ***
 
@@ -412,7 +412,7 @@ She didn't rush. She held the food away and waited patiently, letting the rhythm
 
 Only when the violent shaking finally subsided into a dull, exhausted tremor did she bring the food to my mouth. She held the warm biscuit with her free hand, carefully feeding me bite by bite so I wouldn't have to struggle. When I needed a drink, she lifted the large cup to my lips, letting the sharp, sweet shock of the ice-cold orange juice wash over my dry throat. The food was a revelation. It was a desperately needed spike in blood sugar and profound, biological proof that we were still alive. The four of us ate in heavy, exhausted silence as the sedan pushed forward, the quiet, mundane sounds of our meal acting as a final layer of insulation against the horrors of Kentucky.
 
-By the time we reached Staunton and merged onto Interstate 64 East, the pitch-black sky finally began to break.
+By the time we reached <say as="Stan-ton">Staunton</say> and merged onto Interstate 64 East, the pitch-black sky finally began to break.
 
 The sun crested over the horizon, flooding the heavy sedan with warm, golden light. It was a profound, physical relief. The daylight burned away the claustrophobic terror of the Appalachian night. I could finally see the dense, unyielding muscles of my cousins' backs, the sturdy reinforced stitching of their custom shirts, and the quiet, tactical focus on their faces. The monsters couldn't hide in the light, and nothing was getting past the vanguard in the front seats.
 

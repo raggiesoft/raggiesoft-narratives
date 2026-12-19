@@ -14,7 +14,7 @@ title: "The Quantum Directive: The Caretakers"
 
 The humid morning air of Virginia Beach was already clinging to us by the time my father parked the family station wagon at the Newport News (NPN) transit station. It was the summer of 1995, and I was ten years old. My little sister, Casey, was eight, and she was currently vibrating with the uncontainable energy of a child who firmly believed she was about to make a massive, life-altering decision.
 
-"I just need to see the campus," Casey insisted, marching beside my father as he pulled our rolling suitcases toward the rail platform. "I know VDU is closer, and their summer camp is great, but George Wythe has a completely different architectural profile. I need to physically walk the quad."
+"I just need to see the campus," Casey insisted, marching beside my father as he pulled our rolling suitcases toward the rail platform. "I know VDU is closer, and their summer camp is great, but George <say as="With">Wythe</say> has a completely different architectural profile. I need to physically walk the quad."
 
 My mother smiled tiredly, handing me my backpack. "You are eight, Casey. You have a decade before you have to declare a major."
 
@@ -48,7 +48,7 @@ Inside the designated accessibility car, our seating arrangement was mathematica
 
 My sister and I were seated side-by-side in the two fold-down companion seats facing Cassandra. Just behind us, Mom and Dad were settled into a standard pair of forward-facing seats, within earshot but thankfully out of the immediate blast radius of Casey's academic interrogation. 
 
-"I have already analyzed the George Wythe University computer science curriculum," Casey announced, crossing her eight-year-old arms over her chest and swinging her legs. Her feet didn’t even touch the floor of the train. "It is a highly competitive program, Cassandra. But we need to look at the macro-level logistics. VDU is practically in our backyard. The Virginia Dominion campus has excellent STEM pathways. I should know, I've toured it thoroughly."
+"I have already analyzed the George <say as="With">Wythe</say> University computer science curriculum," Casey announced, crossing her eight-year-old arms over her chest and swinging her legs. Her feet didn’t even touch the floor of the train. "It is a highly competitive program, Cassandra. But we need to look at the macro-level logistics. VDU is practically in our backyard. The Virginia Dominion campus has excellent STEM pathways. I should know, I've toured it thoroughly."
 
 "You attended a VDU summer camp orientation," Cassandra corrected mildly, pulling a thick spiral-bound college course catalog from her messenger bag and dropping it onto her lap. "That is not a collegiate tour, Casey."
 
@@ -166,7 +166,7 @@ Cassandra didn't just want to attend college. She was planning to conquer it.
 
 #### 7:30 AM — The Continental Breakfast
 
-The George Wythe University Student Union was a massive, echoing atrium of brutalist concrete and large glass windows, designed to look impressive on brochures but currently functioning as a highly inefficient echo chamber. 
+The George <say as="With">Wythe</say> University Student Union was a massive, echoing atrium of brutalist concrete and large glass windows, designed to look impressive on brochures but currently functioning as a highly inefficient echo chamber. 
 
 By 7:30 AM, the space was already swarming with nervous high school upperclassmen and their overly caffeinated parents. Tables were laden with massive stainless steel coffee urns, towers of slightly stale bagels, and sweating pitchers of orange juice. 
 
@@ -186,7 +186,7 @@ Mom sat down, looking exhausted before the day had even officially begun. Dad re
 
 As the family settled in to eat, a microphone screeched at the front of the room. A sharply dressed university administrator stepped up to the podium, adjusting the mic stand. 
 
-"Welcome, prospective students and families, to George Wythe University!" the administrator's voice boomed, echoing harshly off the concrete walls. "We are thrilled to have you here today. GWU is an institution that prides itself on looking to the future..."
+"Welcome, prospective students and families, to George <say as="With">Wythe</say> University!" the administrator's voice boomed, echoing harshly off the concrete walls. "We are thrilled to have you here today. GWU is an institution that prides itself on looking to the future..."
 
 Cassandra quietly took a bite of her bagel, her eyes fixed on the administrator. She was listening to the speech, but I could tell her processor was already running completely different calculations. She wasn't here to be sold on the university's prestige or their marketing brochures. She was here to stress-test their infrastructure. 
 
@@ -704,7 +704,7 @@ While Dad was next door sorting through our luggage, Mom was in our room, sittin
 
 Cassandra was propped up against the pillows, her college prospectus folders spread out across the blanket. Even after a grueling ten-hour day navigating the D.C. transit grid in a wheelchair, her brain was still moving at lightspeed. 
 
-"This is highly amusing," Cassandra announced suddenly, adjusting her glasses as she read over a brochure from George Wythe University. 
+"This is highly amusing," Cassandra announced suddenly, adjusting her glasses as she read over a brochure from George <say as="With">Wythe</say> University. 
 
 I was sitting cross-legged on the adjacent Queen bed, trying to draw a schematic of the Lunar Module in a spiral notebook. Casey was lying on her stomach next to me, kicking her feet in the air. 
 
@@ -712,7 +712,7 @@ I was sitting cross-legged on the adjacent Queen bed, trying to draw a schematic
 
 "The institutional friction," Cassandra explained, a rare, genuine smile pulling at the corner of her mouth. "George Wythe University is fiercely protective of its acronym. But there is a massive, incredibly well-funded private college right across the river in D.C. called *Greater Washington University*. They both aggressively claim the 'GWU' abbreviation in academic literature. The admissions office for George Wythe apparently spends half their annual budget just rerouting misdelivered mail meant for the other campus."
 
-I snorted. "That's stupid. Why don't they just call one of them George Wythe and the other one Greater Washington?"
+I snorted. "That's stupid. Why don't they just call one of them George <say as="With">Wythe</say> and the other one Greater Washington?"
 
 "Because of branding ego, David," Cassandra said logically. 
 
@@ -974,7 +974,7 @@ Casey's shoulders visibly dropped as the tension left her body. "That is highly 
 
 Dad paused, spatula in hand. "Excuse me?"
 
-Cassandra tapped the bulky screen of the laptop. "Atlas OS/2 is dead. George Wythe and Greater Washington are locked in a useless branding war. The East Coast technology sector is stagnant." She adjusted her glasses, a sharp, determined look in her eye. "I have established a direct connection to the admissions server for Northwest Pacific University in Seattle."
+Cassandra tapped the bulky screen of the laptop. "Atlas OS/2 is dead. George <say as="With">Wythe</say> and Greater Washington are locked in a useless branding war. The East Coast technology sector is stagnant." She adjusted her glasses, a sharp, determined look in her eye. "I have established a direct connection to the admissions server for Northwest Pacific University in Seattle."
 
 "Seattle," Mom repeated slowly, taking a sip of her coffee. "Cassandra, that's three thousand miles away."
 
@@ -4917,7 +4917,7 @@ Liz and I exchanged a look of pure amazement in the backseat. We hadn't stood in
 
 But as the van merged onto Interstate 5 South, the reality of Seattle's geography immediately hit us.
 
-The early winter sunset was already plunging the city into a dreary twilight. As we approached the massive, sprawling interchange where I-5 collided with I-405 and State Route 518 in Tukwila, all southbound lanes were gridlocked in a sea of red brake lights.
+The early winter sunset was already plunging the city into a dreary twilight. As we approached the massive, sprawling interchange where I-5 collided with I-405 and State Route 518 in <say as="Tuk-will-uh">Tukwila</say>, all southbound lanes were gridlocked in a sea of red brake lights.
 
 "Massive collision ahead on the Interstate," the driver announced over his shoulder, tapping the GPS display on the dashboard. "I-5 South is completely blocked. I'm taking the SR-518 exit to reroute us onto SR-99. We can take 99 all the way down into Federal Way. It's going to be stop-and-go for a while."
 
@@ -5742,7 +5742,7 @@ I looked out the window. The massive, high-speed highway we had just been drivin
 
 "Why does it just end like this?" I asked, genuinely confused. 
 
-"The 1972 Freeway Revolt," Cassandra explained, a wealth of encyclopedic lore ready to deploy. "The wealthy residents of Aquidneck Island sued to stop the highway from tearing through their farms. So, the state cancelled the northern leg. But the federal government never updated the paperwork. Do you know what direction we are currently driving?"
+"The 1972 Freeway Revolt," Cassandra explained, a wealth of encyclopedic lore ready to deploy. "The wealthy residents of <say as="Uh-kwid-nek">Aquidneck</say> Island sued to stop the highway from tearing through their farms. So, the state cancelled the northern leg. But the federal government never updated the paperwork. Do you know what direction we are currently driving?"
 
 "East?" Liz guessed.
 
@@ -5965,7 +5965,7 @@ If Kristine had seen this picture, she would have disintegrated. But sitting in 
 
 Once the massive kitchen operation was thoroughly dismantled and cleaned up, the pack transitioned from chaotic loungewear to heavy winter coats, scarves, and gloves. 
 
-We made the short, freezing walk out of the quiet, residential serenity of Mussel Bed Shoal Road to catch the southbound OSTA Route 60. The massive transit bus rumbled down the length of Aquidneck Island, bypassing the ghost-town holiday traffic and depositing us right at the Newport Gateway Center. 
+We made the short, freezing walk out of the quiet, residential serenity of Mussel Bed Shoal Road to catch the southbound OSTA Route 60. The massive transit bus rumbled down the length of <say as="Uh-kwid-nek">Aquidneck</say> Island, bypassing the ghost-town holiday traffic and depositing us right at the Newport Gateway Center. 
 
 With her heavy winter coat zipped up to her chin, Cassandra expertly navigated her wheelchair down the ramp and across the transit hub plaza, her flash pass already in hand as we boarded the waiting OSTA Route 67 bus. 
 
@@ -6395,7 +6395,7 @@ From there, we executed a seamless transfer onto the OSTA Route 12. Unlike the R
 
 "One more transfer," Mr. Delaney called out over the freezing wind whipping off the Newport harbor. 
 
-We dragged ourselves onto the OSTA Route 60. Today, the bus was running its East Main Road branch, bypassing the coastal route entirely. We rode it all the way up Aquidneck Island, finally pulling the stop-request cord at the very last stop before the towering green structure of the Mount Hope Bridge. 
+We dragged ourselves onto the OSTA Route 60. Today, the bus was running its East Main Road branch, bypassing the coastal route entirely. We rode it all the way up <say as="Uh-kwid-nek">Aquidneck</say> Island, finally pulling the stop-request cord at the very last stop before the towering green structure of the Mount Hope Bridge. 
 
 By the time we navigated Cassandra's wheelchair down Mussel Bed Shoal Road and pushed through the front door of the Delaney house, the sun was already beginning to set. 
 
@@ -6425,7 +6425,7 @@ But before anyone could experience the luxury of a private jet, we had to execut
 
 "Alright, listen up!" Erin clapped her hands together in the living room. "The OSTA Route 60 comes every thirty minutes. That is fine. But the Route 12 out of Gateway Center only runs every hundred and twenty minutes. If we miss the connection at Gateway, we are sitting on a cold bench for two hours. Move out!"
 
-We rolled Cassandra's wheelchair out the front door, dragging a mountain of luggage down Mussel Bed Shoal Road to catch the Route 60. We rode the heavy transit bus all the way down Aquidneck Island, pulling into the Newport Gateway Center with exactly four minutes to spare. 
+We rolled Cassandra's wheelchair out the front door, dragging a mountain of luggage down Mussel Bed Shoal Road to catch the Route 60. We rode the heavy transit bus all the way down <say as="Uh-kwid-nek">Aquidneck</say> Island, pulling into the Newport Gateway Center with exactly four minutes to spare. 
 
 We immediately transferred onto the Route 12, which blasted north up the highway and finally dropped us off at the main commercial passenger entrance of T.F. Green Airport (PVD). 
 
@@ -7196,7 +7196,7 @@ Before Casey could celebrate her tactical victory, a line of hotel waitstaff ent
 
 "We will go to the market, but we are absolutely skipping the so-called 'original' Siren Roasters," Cassandra replied with sharp, factual disdain. "It is a tourist trap with a three-hour line, and it is historically inaccurate. The actual first location was down on Western Avenue before they demolished the building. We are not wasting operational hours on a fake landmark."
 
-"We are, however, dedicating an entire day to the Pacific Aerospace Museum down in Tukwila," I interjected, already feeling my pulse quicken at the thought. "They have an actual SR-71 Blackbird in the great gallery."
+"We are, however, dedicating an entire day to the Pacific Aerospace Museum down in <say as="Tuk-will-uh">Tukwila</say>," I interjected, already feeling my pulse quicken at the thought. "They have an actual SR-71 Blackbird in the great gallery."
 
 "I figured we could also take the TAPS Sounder train down to Pierce County, or ride a massive passenger ferry across the Puget Sound," Liz suggested, pulling out a transit map. "The public infrastructure out here is incredible."
 
@@ -7220,7 +7220,7 @@ I collapsed onto the corner of the heavy sectional sofa, pulling Liz down with m
 
 I leaned my head back against the cushions, listening to the chaotic, overlapping conversations. It was loud, chaotic, and completely perfect. I knew they all had return flights booked for the end of the week, and that the geographic isolation would return the moment they boarded those planes, but right now? The architecture was whole. 
 
-"Hey, Cassandra," Erin said, pulling a folded-up real estate magazine out of her tote bag. "I don't know if you still follow the Aquidneck Island property markets, but did you see this?"
+"Hey, Cassandra," Erin said, pulling a folded-up real estate magazine out of her tote bag. "I don't know if you still follow the <say as="Uh-kwid-nek">Aquidneck</say> Island property markets, but did you see this?"
 
 Cassandra paused, setting her laptop on the coffee table. She and I had been born and raised on Aquidneck Island in Rhode Island before she dragged me across the country to Seattle. "I haven't looked at the Newport listings recently. What is it?"
 
@@ -7700,7 +7700,7 @@ She then turned her attention to Megan, Erin, Chloe, and Claire, along with thei
 
 My mom stepped forward, wiping a stray tear from her eye as she looked down at the blueprints. "It really is a homecoming," she smiled, looking at my dad. "With you, David, and Casey all living on the West Coast now, your father and I didn't have much keeping us in Virginia Beach. We are so incredibly glad to be going back home to Newport."
 
-"We feel the exact same way," Kate's mom agreed, stepping up beside my parents. She and her husband—the heads of the Virginia Beach Delaney branch—were also originally from Newport before they moved south. "It's going to be wonderful to be back on Aquidneck Island." She looked back at her kids with a wide smile. "Though it's going to be a completely new adventure for the kids. They were all born in Hampton Roads and grew up in Virginia Beach."
+"We feel the exact same way," Kate's mom agreed, stepping up beside my parents. She and her husband—the heads of the Virginia Beach Delaney branch—were also originally from Newport before they moved south. "It's going to be wonderful to be back on <say as="Uh-kwid-nek">Aquidneck</say> Island." She looked back at her kids with a wide smile. "Though it's going to be a completely new adventure for the kids. They were all born in Hampton Roads and grew up in Virginia Beach."
 
 "Hey, as long as the second floor has an elevator, I'm ready for the adventure," Kate grinned. 
 
@@ -8188,7 +8188,7 @@ With the May logistics fully locked in, the rest of our Tuesday was a blank canv
 
 Casey had promised to fix that. 
 
-"We are going to execute a full, three-county grid run," Casey had announced at the kitchen island, holding up her TAPS Cascade Card like it was a golden ticket. "I want you to see the true scale of the municipal transit network. We are going from Pierce County all the way up to Snohomish County using nothing but municipal buses and our TAPS Passes."
+"We are going to execute a full, three-county grid run," Casey had announced at the kitchen island, holding up her TAPS Cascade Card like it was a golden ticket. "I want you to see the true scale of the municipal transit network. We are going from Pierce County all the way up to <say as="Snow-hoh-mish">Snohomish</say> County using nothing but municipal buses and our TAPS Passes."
 
 Which was how Liz and I found ourselves standing at the Lakewood Transit Center, nearly thirty miles south of Seattle, staring at a massive, teal-and-white Atlas Motorcoach. 
 
@@ -9074,7 +9074,7 @@ The Vanguard was an impenetrable, heavily armed mountain fortress. The Delaneys 
 
 I looked up from my plate, my eyes darting between Johnny and his older cousin. 
 
-Victoria set her fork down, her expression hardening into absolute, glacial sovereignty. "Two years ago, a fraudster named Vanessa presented me with a highly detailed, completely forged prospectus for an Independent Living Facility in Anacortes. She claimed Johnny had been selected for a beta-testing job program and insisted on a strict ninety-day no-contact period for him to adjust to his new independence."
+Victoria set her fork down, her expression hardening into absolute, glacial sovereignty. "Two years ago, a fraudster named Vanessa presented me with a highly detailed, completely forged prospectus for an Independent Living Facility in <say as="An-uh-kor-tez">Anacortes</say>. She claimed Johnny had been selected for a beta-testing job program and insisted on a strict ninety-day no-contact period for him to adjust to his new independence."
 
 The entire East Coast side of the table went dead silent. Morgan Delaney’s jaw tightened, and my dad’s grip on his water glass became white-knuckled. 
 
@@ -9750,7 +9750,7 @@ Cassandra looked up, adjusting her glasses.
 
 In the corner of the room, David suddenly stopped tapping his medical kit. He looked up, his sharp, analytical eyes locking onto the outgoing CEO with sudden, intense interest.
 
-Cassandra looked highly skeptical. Quantum's own logistics desk wouldn't even authorize a flight path near the Skagit gorge in February.
+Cassandra looked highly skeptical. Quantum's own logistics desk wouldn't even authorize a flight path near the <say as="Skaj-it">Skagit</say> gorge in February.
 
 "Call the 1-800 number on the back," Steve commanded gently. "Put it on speaker."
 
@@ -10538,7 +10538,7 @@ Victoria paused at the edge of the tarmac, her dark eyes evaluating the proposal
 
 Victoria smiled, a sharp, respectful expression of mutual sovereign recognition. "Then the Vanguard will have the dining hall ready. We will see you in the summer, Cassandra."
 
-Amanda gave Cassandra a final, tight hug, then helped Johnny navigate the loading ramp. Within minutes, the helicopter lifted off, banking sharply north toward the Skagit gorge to return the pack to their high-altitude fortress.
+Amanda gave Cassandra a final, tight hug, then helped Johnny navigate the loading ramp. Within minutes, the helicopter lifted off, banking sharply north toward the <say as="Skaj-it">Skagit</say> gorge to return the pack to their high-altitude fortress.
 
 With the mountain pack safely airborne, Cassandra pivoted back to the remaining logistics of the evening. Wendy, Tom, and the Carters were booked into a luxury hotel in Downtown Redmond for the weekend.
 
@@ -10628,7 +10628,7 @@ Wendy gave her husband a warm smile. "Victoria didn't get a helicopter because s
 
 Wendy walked over and sat on the edge of the king-sized bed. 
 
-"You remember the original blueprints for that highway," Wendy reminded him. "I-96 was supposed to be the great northern artery. It was designed to run from the Evergreen Marine terminal in Anacortes, cut straight through the massive sprawl of Meridian, and punch all the way across the country to Duluth, Minnesota. It was supposed to completely replace State Route 20 and carve a safe, permanent corridor through the Skagit Gorge."
+"You remember the original blueprints for that highway," Wendy reminded him. "I-96 was supposed to be the great northern artery. It was designed to run from the Evergreen Marine terminal in <say as="An-uh-kor-tez">Anacortes</say>, cut straight through the massive sprawl of Meridian, and punch all the way across the country to Duluth, Minnesota. It was supposed to completely replace State Route 20 and carve a safe, permanent corridor through the Skagit Gorge."
 
 Tom nodded, his expression turning serious. 
 
@@ -10928,7 +10928,7 @@ Greg blinked, his brain momentarily short-circuiting as his high-value "package"
 
 "Then I suggest you keep up," David chimed in, offering the lobbyist a flat, unimpressed look as they walked.
 
-What Greg and his K Street analysts completely failed to comprehend—because they had only researched Cassandra’s current Seattle corporate zip code—was that the Vance family was playing on their home turf. Before Cassandra joined Quantum in 2000, she, David, and Casey had grown up in Virginia Beach. They had taken frugal family vacations to Washington, D.C. for years, navigating the District entirely by bus and rail. When Cassandra was touring colleges, she had famously ridden ARTS from Newport News to Alexandria, caught a bus through the chaotic Seven Corners intersection to Dunn Loring, transferred to the Orange Line to Vienna, and taken a CCT bus straight to the George Wythe University open house without blinking. They knew the Capital Transit map like the back of their hands.
+What Greg and his K Street analysts completely failed to comprehend—because they had only researched Cassandra’s current Seattle corporate zip code—was that the Vance family was playing on their home turf. Before Cassandra joined Quantum in 2000, she, David, and Casey had grown up in Virginia Beach. They had taken frugal family vacations to Washington, D.C. for years, navigating the District entirely by bus and rail. When Cassandra was touring colleges, she had famously ridden ARTS from Newport News to Alexandria, caught a bus through the chaotic Seven Corners intersection to Dunn Loring, transferred to the Orange Line to Vienna, and taken a CCT bus straight to the George <say as="With">Wythe</say> University open house without blinking. They knew the Capital Transit map like the back of their hands.
 
 They reached the elevated station mezzanine. Bright morning sunlight poured through the vaulted concrete canopy above the tracks. Directly ahead stood the long row of Capital Transit faregates.
 

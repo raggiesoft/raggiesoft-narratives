@@ -16261,7 +16261,7 @@ Wyatt paused. The voice wasn't the crisp, neutral American baseline, nor was it 
 
 The vowels were distinctively flat. The 'R's at the ends of the words were completely dropped, replaced by a smooth, coastal cadence that instantly transported Wyatt across time and space, pulling a memory of his grandfather's voice from the deep-sea welding rigs of his youth.
 
-*"The biometric stabilizers on Sub-Level 6 are locked in, Wyatt,"* Aria reported, her new Southern New England accent rolling smoothly through the room. *"I'm tellin' ya, it's wicked busy down 'ere. All fifty incubators are green. The water bubblers are primed, the thermal blankets are printed, and the decanting process has officially begun."*
+*"The biometric stabilizers on Sub-Level 6 are locked in, Wyatt,"* Aria reported, her new Southern New England accent rolling smoothly through the room. *"I'm tellin' ya, it's wicked busy <say as="down here">down 'ere</say>. All fifty incubators are green. The water bubblers are primed, the thermal blankets are printed, and the decanting process has officially begun."*
 
 Wyatt set his coffee mug down on the stone counter. His heart hammered a heavy, triumphant rhythm against his ribs. Fifty new lives. Fifty new souls, anchored by the resilient, ocean-faring culture of Newport, Rhode Island.
 
@@ -16285,13 +16285,13 @@ Cohort 3 had officially mobilized.
 
 Standing on top of one of the heavy wooden picnic tables, leading the charge, was a five-year-old boy named Thomas with a shock of light brown hair and a terrifyingly flat, nasal cadence. He was pointing an accusatory finger at a steaming bowl of thick, white, creamy soup sitting on the table.
 
-"I'm tellin' ya, Jack, it's completely wrong!" Thomas protested, his volume carrying across the pavilion. "Look at it! It looks like milk! It ain't chowdah if you can't see the bottom of the bowl!"
+"I'm tellin' ya, Jack, it's completely wrong!" Thomas protested, his volume carrying across the pavilion. "Look at it! It looks like milk! It ain't <say as="chowder">chowdah</say> if you can't see the bottom of the bowl!"
 
 "It’s New England style, Tommy," Jack explained patiently, his melodic voice completely calm as he rested his hands on his hips. "Aria synthesized it perfectly. It's got clams, potatoes—"
 
 "It's an insult to the ocean, is what it is!" a five-year-old girl named Sarah chimed in, crossing her tiny arms in a scowl. "We want the clear stuff! The Rhode Island clear! And don't try tellin' us to just drive over the bridge to get it, because traffic is backed up all the way past the toll booths today! Absolute nightmare."
 
-Jack bit the inside of his cheek to stop himself from laughing. There was no bridge. There were no toll booths. But Cohort 3’s cultural matrix was so deeply ingrained that the kids actively complained about phantom traffic jams on Aquidneck Island while staring at a pristine, untouched alien forest.
+Jack bit the inside of his cheek to stop himself from laughing. There was no bridge. There were no toll booths. But Cohort 3’s cultural matrix was so deeply ingrained that the kids actively complained about phantom traffic jams on <say as="Uh-kwid-nek">Aquidneck</say> Island while staring at a pristine, untouched alien forest.
 
 "Okay, okay," Jack surrendered, holding his hands up in defeat. "Stand down. I will go into the kitchen and manually override Aria’s synthesizer matrix. I will program in the exact recipe for Rhode Island Clear Chowder."
 

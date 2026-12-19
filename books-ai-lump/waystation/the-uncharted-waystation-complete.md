@@ -148,7 +148,7 @@ Grandma Maggie let out a tiny, sharp intake of air that sounded like glass crack
 
 The sergeant paused half a breath, looking straight and respectfully into Grandpa Walter's eyes.
 
-"Albemarle rescue crews reached your son's station wagon as fast as humanly possible, sir. Neither Arthur nor Claire suffered—it happened instantly. I am deeply sorry."
+"<say as="Al-buh-marl">Albemarle</say> rescue crews reached your son's station wagon as fast as humanly possible, sir. Neither Arthur nor Claire suffered—it happened instantly. I am deeply sorry."
 
 In the hush of the front foyer, the pot-roast lid gave one soft *tink* on the stove burner, and the brass mantel clock clicked forty-four minutes past four.
 
@@ -3488,7 +3488,7 @@ Through the tall coach window on the far side of the brick island, a white-and-c
 
 Even though Gwen and I lived down on the Southside, anyone who memorized regional bus maps the way I did knew exactly how that puzzle piece fit together. Colonial Triangle's Grey Line ran southeast straight down Route 60—Pocahontas Trail—to Elmhurst Street beside the Lee Hall shopping center at the Newport News city line, where riders stepped directly onto CVTA Route 116 to connect down Warwick Boulevard and across the harbor into Norfolk and Chesapeake.
 
-More importantly, my literal geography brain knew what lay west of the North Boundary Street brick depot: forty-five miles of rural New Kent and Henrico pine forest with zero public transit lines bridging the gap.
+More importantly, my literal geography brain knew what lay west of the North Boundary Street brick depot: forty-five miles of rural New Kent and <say as="Hen-rye-koh">Henrico</say> pine forest with zero public transit lines bridging the gap.
 
 Williamsburg was the final city on the map where seventy-five cents of pocket change and my thirty-day CVTA pass could carry me home under my own power—or where stepping inside the historic brick ARTS train and bus waiting room to use the wall payphones kept me less than an hour's drive up Interstate 64 from Grandpa Walter's porch. Once those pneumatic front doors hissed shut on North Boundary Street, getting back to Chesapeake without Tammy's cash would be impossible without calling someone to rescue me.
 
@@ -3658,7 +3658,7 @@ Ninety-five minutes later, seventy-nine-year-old Grandpa Walter pulled his silve
 
 By half past six that Tuesday evening, when our second Pathfinder cruiser hissed into the brick bus bays of downtown Roanoke beneath the darkening purple ridge of the Blue Ridge Mountains, the rigid commercial vinyl bench had already begun grinding like dry concrete underneath my tailbone and hips.
 
-Paralyzed by sudden whiplash back in Richmond when Tammy flipped from two hours of velvet kindness to threatening to leave me stranded without my wheelchair, I had frozen just long enough for her to march me up the four steep steps of Gate Two. Inside the second coach, Tammy had shoved both of my loose chromed-steel wheelchair legrests right back up onto the shallow, unlatched overhead parcel lip above her head, clamped foam cassette headphones tight over her ears through Charlottesville's afternoon glare and a ten-minute diesel stop in Staunton, and doled out one lukewarm vending-machine soda with a single pack of cheese crackers while refusing to answer one plain question about whose couch we were supposedly sleeping on in Seattle or how we were ever getting back to Virginia.
+Paralyzed by sudden whiplash back in Richmond when Tammy flipped from two hours of velvet kindness to threatening to leave me stranded without my wheelchair, I had frozen just long enough for her to march me up the four steep steps of Gate Two. Inside the second coach, Tammy had shoved both of my loose chromed-steel wheelchair legrests right back up onto the shallow, unlatched overhead parcel lip above her head, clamped foam cassette headphones tight over her ears through Charlottesville's afternoon glare and a ten-minute diesel stop in <say as="Stan-ton">Staunton</say>, and doled out one lukewarm vending-machine soda with a single pack of cheese crackers while refusing to answer one plain question about whose couch we were supposedly sleeping on in Seattle or how we were ever getting back to Virginia.
 
 <pa>Roanoke terminal—twenty-minute driver change and meal break! All passengers continuing down Interstate Eighty-One to Wytheville, Marion, Bristol, and Knoxville stretch your legs while we swap crews.</pa>
 
@@ -3668,7 +3668,7 @@ My timetable-memorizing brain ran the mileage and clock math in three seconds fl
 
 Roanoke sat two hundred and fifty-five highway miles west of Chesapeake. Tomorrow—Wednesday, August twenty-second, Week A—my Computers shift at the Emerald Creek Blue Tech started at four o'clock in the afternoon. Right up on that Roanoke departure board hung the morning eastbound schedule: a seven-o'clock Wednesday morning Pathfinder express out of Roanoke through Lynchburg and Richmond that pulled into Monticello Avenue in Norfolk at one-fifteen Wednesday afternoon—leaving nearly three full hours to spare before four o'clock! Even better, calling Grandpa Walter's house off Eden Way North or Store Four-Twenty-One right now at six-thirty Tuesday evening meant Grandpa, Gwen, and Mallory Walsh would know exactly where I was tonight before a single minute of work was ever missed.
 
-Once our new driver pulled out of Roanoke down dark Interstate 81 into the deep mountain valleys past Wytheville, no eastbound bus or car ride on Earth would get me back behind Register Two before four o'clock tomorrow afternoon.
+Once our new driver pulled out of Roanoke down dark Interstate 81 into the deep mountain valleys past <say as="With-vil">Wytheville</say>, no eastbound bus or car ride on Earth would get me back behind Register Two before four o'clock tomorrow afternoon.
 
 Ten paces away, Tammy stood leaning against a brick pillar eating a bag of vending-machine potato chips by herself while our outgoing driver and relief driver stood chatting beside the unlocked underbelly luggage door right next to my folded wheelchair.
 
@@ -3703,7 +3703,7 @@ Ten paces away, Tammy stood leaning against a brick pillar eating a bag of vendi
 
 Staring through the Roanoke depot glass at that white-letter eastbound departure board while Blue Ridge shadows purpled across the brick platform, my schedule-loving brain drew one immovable line in the concrete.
 
-Two hundred and fifty-five miles lay behind me, my tailbone already throbbed raw from seven hours without my wheelchair cushion, and once that relief driver steered south down dark Interstate 81 past Wytheville, zero buses on Earth could get me back to Emerald Creek Parkway before four o'clock tomorrow afternoon.
+Two hundred and fifty-five miles lay behind me, my tailbone already throbbed raw from seven hours without my wheelchair cushion, and once that relief driver steered south down dark Interstate 81 past <say as="With-vil">Wytheville</say>, zero buses on Earth could get me back to Emerald Creek Parkway before four o'clock tomorrow afternoon.
 
 I didn't walk over to the brick pillar to ask Tammy's permission. Swinging steadily across the concrete apron on my matte-silver single-tube Lofstrand forearm crutches straight to where our outgoing driver and relief driver stood beside the open luggage bay, I pointed directly at my folded black manual wheelchair wedged behind two suitcases.
 
@@ -4997,13 +4997,13 @@ Fifteen minutes later—with eighteen quiet minutes still remaining on the morni
 
 From the minute our westbound coach pulled away from the Columbia River out of Pasco, I couldn't make my eyes stop leaking.
 
-Wedged upright on the aisle cushion beside Tammy as dry sagebrush hills rolled past toward Yakima, I kept my jaw clenched shut and pressed the cuff of my olive canvas jacket hard across my mouth so the passengers across the aisle wouldn't hear a sound—yet quiet, hot tears kept slipping steadily down my cheeks onto my heather-navy collar mile after mile. My stomach felt hollow and sick, deep heat throbbed relentlessly from my raw left hip all the way down my thigh, and violent shivers kept running across my shoulders inside my jacket even though the back of my neck felt sticky and damp against the vinyl headrest.
+Wedged upright on the aisle cushion beside Tammy as dry sagebrush hills rolled past toward <say as="Yak-ih-maw">Yakima</say>, I kept my jaw clenched shut and pressed the cuff of my olive canvas jacket hard across my mouth so the passengers across the aisle wouldn't hear a sound—yet quiet, hot tears kept slipping steadily down my cheeks onto my heather-navy collar mile after mile. My stomach felt hollow and sick, deep heat throbbed relentlessly from my raw left hip all the way down my thigh, and violent shivers kept running across my shoulders inside my jacket even though the back of my neck felt sticky and damp against the vinyl headrest.
 
 Beside the window, Tammy's sweet restroom voice vanished before we even cleared the outskirts of Pasco.
 
 At first she ignored me and flipped through a crumpled glossy magazine; by the time our driver made a brief ten-minute highway stop in windswept Ellensburg at the foot of the Cascades, watching me sit motionless with wet eyelashes staring down at my knuckles made her dark eyebrows pinch sharp with disgust.
 
-"Would you knock it off already, Nolan?" Tammy hissed under her breath as the doors closed in Ellensburg and the diesel engine lugged uphill toward the dark, rain-swept evergreens of Snoqualmie Pass. "People walking back to the bathroom are looking right at us. Nothing bad happened back there—you're my boyfriend, for crying out loud—so quit sniffling like a five-year-old!"
+"Would you knock it off already, Nolan?" Tammy hissed under her breath as the doors closed in Ellensburg and the diesel engine lugged uphill toward the dark, rain-swept evergreens of <say as="Snow-kwahl-mee">Snoqualmie</say> Pass. "People walking back to the bathroom are looking right at us. Nothing bad happened back there—you're my boyfriend, for crying out loud—so quit sniffling like a five-year-old!"
 
 I didn't answer her. Turning my face slightly toward the center aisle while Tammy shoved her foam cassette headphones angrily back over her ears, I stared down at the scuffed rubber tips of my silver forearm crutches wedged beside my jeans as gray mountain rain began drumming hard against the coach roof over the pass.
 
@@ -5105,7 +5105,7 @@ Ms. Rivera didn't look away, didn't wince, and didn't feed me vague platitudes. 
 
 "Nolan, I want you to listen to me as plainly as a printed manual," Ms. Rivera said gently. "When a person has gone four straight days without real sleep, is running a climbing infection fever, and can barely stand upright on crutches without the room spinning, the human brain's fight-or-flight circuit physically shuts down into a freeze response to survive. Under Washington state law—Revised Code of Washington Section 9A.44.050—pressing someone into sexual contact when they are physically helpless or cognitively incapable of consent is second-degree rape. What happened behind that door in Pasco was a crime Tammy committed against you—never, ever a test of strength you failed."
 
-Even knowing Tammy had vanished into downtown Seattle rain without leaving a forwarding address in Washington, hearing both a uniformed police officer and a licensed clinical social worker state that exact boundary in plain black and white lifted an invisible ton of lead clean off my ribs. For the first time since Yakima, I exhaled all the way down to the bottom of my lungs without choking.
+Even knowing Tammy had vanished into downtown Seattle rain without leaving a forwarding address in Washington, hearing both a uniformed police officer and a licensed clinical social worker state that exact boundary in plain black and white lifted an invisible ton of lead clean off my ribs. For the first time since <say as="Yak-ih-maw">Yakima</say>, I exhaled all the way down to the bottom of my lungs without choking.
 
 Better still, twenty minutes later during afternoon rounds, my attending physician brought the exact news my homesick heart had been praying for.
 
@@ -5597,7 +5597,7 @@ Tammy's public defender, a gray-suited veteran named Mr. Hollis, had clearly ban
 
 Sitting upright on my four-inch cushion with Gwen and Mallory dead center in my line of sight behind the prosecutor's shoulder, my literal brain didn't get tangled in his phrasing—because unlike vague social small talk, courtroom testimony has one exact rule: answer the literal truth down to the minute.
 
-"No, sir, that isn't what happened," I answered evenly into the microphone without looking away from the jury box once. "Living together in Chesapeake didn't mean my body stopped belonging to me. At seven-forty-five that morning in Pasco, I hadn't slept in four days, my left sitting bone had torn open into a bloodstream infection, and the tile floor was tilting sideways when Tammy guided my arm inside, took both of my silver forearm crutches out of my hands to prop them against the wall out of reach, and threw the steel deadbolt. Before she unbuckled my belt, I told her out loud: *Tammy, please, my head's spinning, my hip hurts too bad—I don't want to right now.* She told me *shh, stop overthinking,* and kept going during the meal stop while my body froze solid, then went out front to buy coffee before our bus even re-boarded. I didn't start crying in Seattle because she broke up with me, sir. I cried silently for all five hours from Pasco across Ellensburg and Snoqualmie Pass because I already knew what she had done to me."
+"No, sir, that isn't what happened," I answered evenly into the microphone without looking away from the jury box once. "Living together in Chesapeake didn't mean my body stopped belonging to me. At seven-forty-five that morning in Pasco, I hadn't slept in four days, my left sitting bone had torn open into a bloodstream infection, and the tile floor was tilting sideways when Tammy guided my arm inside, took both of my silver forearm crutches out of my hands to prop them against the wall out of reach, and threw the steel deadbolt. Before she unbuckled my belt, I told her out loud: *Tammy, please, my head's spinning, my hip hurts too bad—I don't want to right now.* She told me *shh, stop overthinking,* and kept going during the meal stop while my body froze solid, then went out front to buy coffee before our bus even re-boarded. I didn't start crying in Seattle because she broke up with me, sir. I cried silently for all five hours from Pasco across Ellensburg and <say as="Snow-kwahl-mee">Snoqualmie</say> Pass because I already knew what she had done to me."
 
 Not a single juror coughed or shifted in the oak box. Even Judge Vance's pen paused completely still on her legal pad.
 

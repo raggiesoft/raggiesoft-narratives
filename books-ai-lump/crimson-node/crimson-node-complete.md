@@ -16,7 +16,7 @@ title: "Crimson Node"
 
 The beige plastic communication box weighed four pounds, smelled faintly of clinic disinfectant, and contained exactly thirty-two laminated picture squares.
 
-Ten-year-old Matt Miller stared down at those thirty-two squares across the sunlit oak dining table of Aunt Katrina and Uncle Casper's house in Albemarle County, his small jaw clenched so tight a muscle ticked beneath his cheek.
+Ten-year-old Matt Miller stared down at those thirty-two squares across the sunlit oak dining table of Aunt Katrina and Uncle Casper's house in <say as="Al-buh-marl">Albemarle</say> County, his small jaw clenched so tight a muscle ticked beneath his cheek.
 
 In the top-left square, a cartoon stick figure held an orange cup above the printed word THIRSTY. Next to it, a yellow smiley face announced HAPPY. Below that sat TIRED, BATHROOM, MORE, ALL DONE, COLD, and HURT. Whenever someone pressed a membrane square firmly enough to snap the dome switch underneath, a tinny, Cheerful-Clinic-Lady chip buried behind a round speaker grille chirped a pre-recorded sentence at fixed volume: *I would like a drink of water, please!*
 
@@ -116,7 +116,7 @@ She was going to learn every muscle, every medication, every airway check, and e
 
 The heavy gray plastic game cartridge seated itself inside the top slot of the Super Nova 16 with a deep, authoritative mechanical thunk, and thirteen-year-old Matt Miller pushed the rigid purple power switch straight forward with the heel of his thumb until it snapped cleanly into lock.
 
-Across the braided living-room rug of Aunt Katrina and Uncle Casper's Albemarle County house, the twenty-seven-inch cathode-ray-tube television answered instantly. First came the faint, crystalline fifteen-kilohertz flyback whine that Matt could hear three seconds before anyone else in the hallway, followed by the soft crackle of static electricity lifting the fine hairs along his knuckles, and then a razor-sharp grid of glowing horizontal scanlines organizing sixteen-bit color across curved glass.
+Across the braided living-room rug of Aunt Katrina and Uncle Casper's <say as="Al-buh-marl">Albemarle</say> County house, the twenty-seven-inch cathode-ray-tube television answered instantly. First came the faint, crystalline fifteen-kilohertz flyback whine that Matt could hear three seconds before anyone else in the hallway, followed by the soft crackle of static electricity lifting the fine hairs along his knuckles, and then a razor-sharp grid of glowing horizontal scanlines organizing sixteen-bit color across curved glass.
 
 Cold late-November rain drummed steadily against the bay window outside, turning the leftover Thanksgiving afternoon into an unbroken indoor sanctuary.
 
@@ -314,7 +314,7 @@ From that Friday in March 1997 onward, nobody in Northwood High's crowded passin
 
 #### Saturday, August 8, 1998 (10:20 AM) — Magnesium Alloy & The Red Plug Cathedral
 
-Three turns of David Miller's socket wrench locked the quarter-inch steel clamping collar Uncle Casper had precision-milled up in Albemarle County flush onto the right tubular upright of Matt's manual wheelchair, and the freshly welded swing-arm glided ninety degrees across seventeen-year-old Matt's lap without a millimeter of vertical sag.
+Three turns of David Miller's socket wrench locked the quarter-inch steel clamping collar Uncle Casper had precision-milled up in <say as="Al-buh-marl">Albemarle</say> County flush onto the right tubular upright of Matt's manual wheelchair, and the freshly welded swing-arm glided ninety degrees across seventeen-year-old Matt's lap without a millimeter of vertical sag.
 
 Out in the open Virginia Beach garage, morning sunlight glinted off fresh metal filings around David's vise while a pedestal fan blew warm August Tidewater air past the workbench.
 
@@ -448,7 +448,7 @@ Tomorrow afternoon at home, however, a stranger from the Circuit Court of the Ci
 
 #### Saturday, March 20, 1999 (2:00 PM) — The Unsolvable Equation
 
-By two o'clock Saturday afternoon, the Miller driveway and the curb out front looked like an Albemarle County diplomatic convoy had annexed Kempsville.
+By two o'clock Saturday afternoon, the Miller driveway and the curb out front looked like an <say as="Al-buh-marl">Albemarle</say> County diplomatic convoy had annexed Kempsville.
 
 Every single member of the Charlottesville family branch had driven two hundred miles down Interstate 64 that morning. Inside the wood-paneled Virginia Beach living room, six-foot-eleven David Miller and retired Navy Master Chief Uncle Peter stood shoulder to shoulder near the dining archway while Linda, Aunt Katrina, and Aunt Susan set out a quiet tray of iced tea and lemon squares. Perched along the arms of the chairs and cross-legged on the rug sat twenty-one-year-old Chloe in neat pressed slacks, Navy veterans Rachel and Emily in crisp collared shirts, and eighteen-year-old Jessica wearing the cleanest button-down Aunt Katrina had been able to wrestle over her wild dark hair.
 
@@ -2700,7 +2700,7 @@ Everybody around him—Sarah, his parents out in the reserved floor section, Sen
 
 Yet underneath the excitement, one quiet, heavy equation had been looping relentlessly inside Matt's chest all week long.
 
-Back on the first Monday afternoon of May—the same afternoon Courtney had been sent out to the suspension trailer, back when Matt had believed with complete certainty that their friendship was over forever—his mom and dad had sat him down on the living-room sofa and told him the plan. They were selling the Virginia Beach house. Right after graduation, the whole family was moving two hundred miles west up Interstate 64 to northern Albemarle County, outside Charlottesville, where his parents had bought the five-bedroom house right next door to Aunt Katrina, Uncle Casper, Aunt Susan, and Uncle Peter. The adults would live in one house, and Matt, Sarah, Shiloh, and his older female cousins would have the house next door all to themselves—the Kids House.
+Back on the first Monday afternoon of May—the same afternoon Courtney had been sent out to the suspension trailer, back when Matt had believed with complete certainty that their friendship was over forever—his mom and dad had sat him down on the living-room sofa and told him the plan. They were selling the Virginia Beach house. Right after graduation, the whole family was moving two hundred miles west up Interstate 64 to northern <say as="Al-buh-marl">Albemarle</say> County, outside Charlottesville, where his parents had bought the five-bedroom house right next door to Aunt Katrina, Uncle Casper, Aunt Susan, and Uncle Peter. The adults would live in one house, and Matt, Sarah, Shiloh, and his older female cousins would have the house next door all to themselves—the Kids House.
 
 Back on May third, leaving Virginia Beach behind had sounded like pure rescue.
 
@@ -2778,7 +2778,7 @@ He looked sharply up into Courtney's eyes, a short, questioning hum catching in 
 
 Courtney leaned in, catching both of Matt's hands in hers.
 
-"Look at the mailing address on the second line, Matty. Northern Albemarle County. When you and Sarah load up the van for the Kids House next month... I'm coming with you."
+"Look at the mailing address on the second line, Matty. Northern <say as="Al-buh-marl">Albemarle</say> County. When you and Sarah load up the van for the Kids House next month... I'm coming with you."
 
 For three full seconds, Matt sat completely still in his wheelchair while his internal processor ran the sentence twice to verify there wasn't a single misread word.
 
@@ -2874,7 +2874,7 @@ The front screen door clicked against its brass pneumatic closer, and the heavy 
 
 "One trunk load down, one laundry basket of shoes to go!" Jason Evans called cheerfully over his shoulder, setting a cardboard box holding Courtney's *University of the Piedmont* orientation binder, alarm clock, and favorite quilt beside the coat closet before jogging back out down the sunny front walk where Ryan and Valerie were closing the sedan's trunk.
 
-Adjusting the strap of her second canvas bag across her shoulder, Courtney stepped inside out of the bright Sunday afternoon glare—officially eighteen, officially graduated, and moving under the Miller roof for the final summer weeks in Virginia Beach before the July closing so everyone could test-drive daily life together inside Matt's familiar home before shifting two hundred miles west to Albemarle County.
+Adjusting the strap of her second canvas bag across her shoulder, Courtney stepped inside out of the bright Sunday afternoon glare—officially eighteen, officially graduated, and moving under the Miller roof for the final summer weeks in Virginia Beach before the July closing so everyone could test-drive daily life together inside Matt's familiar home before shifting two hundred miles west to <say as="Al-buh-marl">Albemarle</say> County.
 
 Parked six feet down the wood-paneled hallway in his heather-gray cotton t-shirt and athletic pants, Matt didn't wait for anyone to announce her. The instant Courtney cleared the threshold, his face lit up from ear to ear and he rolled smoothly forward to meet her.
 
@@ -2904,7 +2904,7 @@ Afternoon sunlight slanted across the white-walled shared bedroom in warm golden
 
 Courtney's two navy canvas duffel bags rested neatly on the beige carpet. Standing side by side near the window in soft t-shirts, jeans, and sneakers, Shiloh and Courtney faced Matt's parked manual wheelchair while Sarah stood beside the bed in full Charge-Nurse mode.
 
-"Here's why we're doing all of this right here in Virginia Beach instead of waiting until August," Sarah began, her voice calm, clear, and completely anchored. "Moving Matt into a brand-new five-bedroom house in Albemarle County is already going to throw a hundred new room echoes, doorway angles, and Husky footsteps at his sensory processor all at once. If we wait until moving day to figure out how Courtney lives under the same roof with him—and how the two of you handle his physical care when I'm stuck in an afternoon gross-anatomy lab at *The* University of the Piedmont—we're asking for an overload. So starting today, this house is our live test drive."
+"Here's why we're doing all of this right here in Virginia Beach instead of waiting until August," Sarah began, her voice calm, clear, and completely anchored. "Moving Matt into a brand-new five-bedroom house in <say as="Al-buh-marl">Albemarle</say> County is already going to throw a hundred new room echoes, doorway angles, and Husky footsteps at his sensory processor all at once. If we wait until moving day to figure out how Courtney lives under the same roof with him—and how the two of you handle his physical care when I'm stuck in an afternoon gross-anatomy lab at *The* University of the Piedmont—we're asking for an overload. So starting today, this house is our live test drive."
 
 Matt gave a crisp, approving nod from his wheelchair, typing a bold seventy-two-point line into Quantum WritePad 97 on his docked Vanguard LogicPad: <aac>"Smart architecture. Test in sandbox first."</aac>
 
@@ -3040,7 +3040,7 @@ Sarah lowered herself slowly back onto her pillow, letting out a completely sile
 
 #### Saturday, July 17 (2:15 PM) — Northern Albemarle County
 
-Two hundred miles northwest of the salt-flat Tidewater heat, the air rolling down off the Blue Ridge foothills into northern Albemarle County smelled like cut clover, warm pine resin, and dry Piedmont clay.
+Two hundred miles northwest of the salt-flat Tidewater heat, the air rolling down off the Blue Ridge foothills into northern <say as="Al-buh-marl">Albemarle</say> County smelled like cut clover, warm pine resin, and dry Piedmont clay.
 
 When the rear liftgate of the family's accessible van hummed down onto the concrete apron of the left-hand driveway just off Route 29, Matt rolled out into the July sunlight and paused at the top of the ramp to take in the twin five-bedroom colonials sitting side by side behind a single continuous cedar fence. Both mailboxes out by the cul-de-sac curb carried Charlottesville, Virginia postal stencils, though Uncle Casper had already explained with great civic satisfaction over lunch that the property line sat squarely inside Albemarle County jurisdiction.
 
@@ -3130,7 +3130,7 @@ Chloe Brooks set her stack of *University of the Piedmont* seminar binders squar
 
 "Listen up, everyone," Chloe announced over the low hum of the kitchen exhaust fan. "Takeout arrives at six-thirty, and Trent Montgomery is pulling into the driveway at six forty-five."
 
-Stretched out comfortably across the center patchwork quilt in a soft heather-gray crew-neck t-shirt and broken-in blue jeans, Matt paused mid-keystroke on the matte-black Vanguard LogicPad resting open across a cushioned lap-desk stand beside his hip. Three months into fall semester up in Albemarle County, he didn't waste time with robotic synthesized speech inside his own living room; Quantum WritePad 97 sat zoomed to crisp seventy-two-point bold letters on his angled screen so anybody within ten feet could read his dry commentary at a glance.
+Stretched out comfortably across the center patchwork quilt in a soft heather-gray crew-neck t-shirt and broken-in blue jeans, Matt paused mid-keystroke on the matte-black Vanguard LogicPad resting open across a cushioned lap-desk stand beside his hip. Three months into fall semester up in <say as="Al-buh-marl">Albemarle</say> County, he didn't waste time with robotic synthesized speech inside his own living room; Quantum WritePad 97 sat zoomed to crisp seventy-two-point bold letters on his angled screen so anybody within ten feet could read his dry commentary at a glance.
 
 Curled cross-legged beside Matt's right knee with an open Western Civilization reader in her lap, Courtney looked up with mild surprise. Over against the hallway doorway, nineteen-year-old Jessica lowered a soldering spool in her gray *SYS_FAILURE* tee, while Sarah, Shiloh, Rachel, and Emily all turned their heads from various corners of the foam nest.
 
@@ -3850,7 +3850,7 @@ When Heather eased back to eye level and picked up her *Nuclear Medicine* textbo
 
 Over the six weeks that followed, those grounding best-friend hugs became Matt's favorite weekday ritual on the hill—precisely because Heather built their friendship inside crystal-clear, unchanging concrete rules that never confused a single wire in Matt's literal brain.
 
-There was zero romantic ambiguity anywhere between them; everyone at the corner cafeteria table knew Matt's heart belonged completely to Courtney waiting across town at *The* University of the Piedmont, and Heather loved hearing Matt brag on seventy-two-point WritePad about Courtney tearing the roof off their garage microphone on Saturdays. Just as cleanly, Heather maintained her own quiet, friendly geographic boundary. When Shiloh casually invited Heather and Hailey out to the Albemarle Kids House one sunny Friday in mid-March to meet the Huskies and hear a rough garage playback, Heather smiled warmly, thanked them both, and declined gently—explaining she kept her weekends strictly walled off at home to recharge from weekday labs.
+There was zero romantic ambiguity anywhere between them; everyone at the corner cafeteria table knew Matt's heart belonged completely to Courtney waiting across town at *The* University of the Piedmont, and Heather loved hearing Matt brag on seventy-two-point WritePad about Courtney tearing the roof off their garage microphone on Saturdays. Just as cleanly, Heather maintained her own quiet, friendly geographic boundary. When Shiloh casually invited Heather and Hailey out to the <say as="Al-buh-marl">Albemarle</say> Kids House one sunny Friday in mid-March to meet the Huskies and hear a rough garage playback, Heather smiled warmly, thanked them both, and declined gently—explaining she kept her weekends strictly walled off at home to recharge from weekday labs.
 
 To Matt's systems-oriented mind, those explicit Boolean boundaries made Heather feel ten times safer, not distant. Home belonged to Courtney, Sarah, Shiloh, his cousins, and the Huskies. Campus belonged to the CCC Quad: eight-fifty-three morning hugs at Bay A when Route 7 met Route 9, noon turkey subs by the south windows, and three-forty-five afternoon goodbye hugs at Bay E before Route 9 rolled south and Route 7 rolled north. No hidden subtext. No masking required. Just his very first independent college best friend on earth, whose two warm palms landing squarely on the crests of his shoulders always meant the outside world was completely safe.
 
@@ -4004,7 +4004,7 @@ Three minutes and forty seconds later, when the Free Trolley's doors hissed open
 
 Nobody said a word. Nobody dared stare a second longer.
 
-When northbound CTS Route 7 rolled into Bay B two minutes later, Sarah took sole command of the heavy manual wheelchair, muscling chair and brother smoothly up the steep aluminum ADA ramp in one effortless drive and locking all four floor tie-downs herself. All fifteen minutes up the Route 29 corridor back to Northern Albemarle County, Shiloh sat pressed tightly against Matt's left side counting his radial pulse under her thumb while Sarah stood towering directly over his right wheel gripping the overhead stainless transit bar—forming a two-woman phalanx wall around a shattered nineteen-year-old silently crying his heart out against his chest strap.
+When northbound CTS Route 7 rolled into Bay B two minutes later, Sarah took sole command of the heavy manual wheelchair, muscling chair and brother smoothly up the steep aluminum ADA ramp in one effortless drive and locking all four floor tie-downs herself. All fifteen minutes up the Route 29 corridor back to Northern <say as="Al-buh-marl">Albemarle</say> County, Shiloh sat pressed tightly against Matt's left side counting his radial pulse under her thumb while Sarah stood towering directly over his right wheel gripping the overhead stainless transit bar—forming a two-woman phalanx wall around a shattered nineteen-year-old silently crying his heart out against his chest strap.
 
 ***
 
@@ -4128,7 +4128,7 @@ By the time Tyler Wright slid the headphones off his neck with a low whistle, a 
 
 "Because they just did—out of a moving-blanket two-car garage north of Charlottesville, with *him* producing the whole board from his wheelchair laptop," Ryan told his younger sister plainly, nodding toward Matt with unmistakable peer respect. "Six finished tracks, zero filler, rotating female vocals that punch through concrete, and it isn't even half done yet. Holly, if we let some corporate A&R shark out of Nashville or New York touch these kids and shove them into a thirty-minute box like Apex tried doing to us in eighty-nine, I'll never forgive myself."
 
-Holly O'Connell's sharp lawyer eyes traveled thoughtfully around the Albemarle circle—taking in Matt's custom steel swing-arm rig, six-foot-four Sarah and Shiloh flanking his chair like twin stone towers, Courtney holding Matt's hand without an ounce of stage vanity, and Rachel, Emily, Jessica, and Chloe standing unimpressed by fame and completely anchored to their brother and cousin. When Sarah calmly mentioned right up front that she, Shiloh, and Matt's parents held plenary joint-and-several guardianship and conservatorship over Matt's legal and financial affairs—expecting any record executive on earth to blink or back away from court-supervised paperwork—Holly O'Connell didn't blink once. Instead, a slow, formidable smile spread across the attorney's face.
+Holly O'Connell's sharp lawyer eyes traveled thoughtfully around the <say as="Al-buh-marl">Albemarle</say> circle—taking in Matt's custom steel swing-arm rig, six-foot-four Sarah and Shiloh flanking his chair like twin stone towers, Courtney holding Matt's hand without an ounce of stage vanity, and Rachel, Emily, Jessica, and Chloe standing unimpressed by fame and completely anchored to their brother and cousin. When Sarah calmly mentioned right up front that she, Shiloh, and Matt's parents held plenary joint-and-several guardianship and conservatorship over Matt's legal and financial affairs—expecting any record executive on earth to blink or back away from court-supervised paperwork—Holly O'Connell didn't blink once. Instead, a slow, formidable smile spread across the attorney's face.
 
 "Our entire label exists so disabled, neurodivergent family bands never have to ask corporate permission to protect their own people," Holly said evenly, reaching into her blazer pocket and handing two crisp cream-colored business cards stamped *ENGINE ROOM RECORDS — PROGRESS STREET NE, BLACKSBURG, VIRGINIA* directly to Matt and Sarah. "You keep one hundred percent of your masters, we route Matt's producer share cleanly into whatever court-approved conservatorship trust structure your parents and guardians specify, and nobody from Blacksburg ever tells you how to dress, tour, or rush a take. Plus, funding a hundred-and-ten-decibel eighties rock insurgency straight out of *The* University of the Piedmont's backyard might be the best check I sign all year."
 
@@ -4138,7 +4138,7 @@ Around the canvas tent, Jessica clamped both hands over her mouth to keep from s
 
 Holly O'Connell pulled two folding chairs up to the equipment table, uncapped her fountain pen to draft the plain-English independent letter of intent right there in the afternoon breeze, and shook her head warmly.
 
-"Zero artificial deadlines, Matthew," Holly told him and the cousins. "Real records take real life to earn. Go back home to Albemarle County, start your fall classes, take all the time you need, and call us when the album tells you it's finished."
+"Zero artificial deadlines, Matthew," Holly told him and the cousins. "Real records take real life to earn. Go back home to <say as="Al-buh-marl">Albemarle</say> County, start your fall classes, take all the time you need, and call us when the album tells you it's finished."
 
 # Book 4: Safe Mode & Forever
 
@@ -4306,7 +4306,7 @@ Fifteen thousand voices inside The Chancellery—the flagship indoor arena of *T
 
 Three feet behind the custom Plexiglas and heavy velvet acoustic baffle shielding Stage Left's side-monitor bay—engineered earlier that afternoon by Ryan O'Connell's front-of-house sound crew so twenty-one-year-old Matt Miller had crystal-clear studio-headphone control over his Vanguard LogicPad cue mix with zero harsh spotlight beams and zero crushing crowd sub-bass hitting his chest—Matt sat flanked by six-foot-four Sarah, Chloe, and Elise and Elodie Pelletier, watching fifteen thousand cigarette lighters and glowing flip-phone screens sway across the darkened cavern.
 
-Two hours earlier at eight-thirty, proud CPI alumni Ryan O'Connell, Cassidy O'Connell, Evan Wright, and Tyler Wright had stunned all fifteen thousand Charlottesville Rahoos into deafening cheers simply by rolling and walking out onto rival turf wearing crisp Navy Blue and Old Gold *University of the Piedmont* t-shirts out of pure, unpretentious affection for their Albemarle County labelmates. Two minutes ago, at ten-twenty-three, The Stardust Engine had blown the roof off their traditional tour-closing anthem *Electric Color*—staging it for the first and only night of their entire 2001–2002 *Across The World Tour* as a false ending at Track Thirteen.
+Two hours earlier at eight-thirty, proud CPI alumni Ryan O'Connell, Cassidy O'Connell, Evan Wright, and Tyler Wright had stunned all fifteen thousand Charlottesville Rahoos into deafening cheers simply by rolling and walking out onto rival turf wearing crisp Navy Blue and Old Gold *University of the Piedmont* t-shirts out of pure, unpretentious affection for their <say as="Al-buh-marl">Albemarle</say> County labelmates. Two minutes ago, at ten-twenty-three, The Stardust Engine had blown the roof off their traditional tour-closing anthem *Electric Color*—staging it for the first and only night of their entire 2001–2002 *Across The World Tour* as a false ending at Track Thirteen.
 
 Waiting just behind the black stage curtain ten feet from Matt's desk, Rachel wiped her palms across her jeans before climbing behind her dark-red five-piece kit beside Evan Wright's double-kick rig. Jessica flexed her fingers above a freshly warmed two-tier analog synthesizer stack. Shiloh settled her diplegic stance onto her familiar armless wooden garage stool with her crimson electric guitar strapped across her shoulder, catching Matt's eye behind the side-bay glass and flashing him two steady taps against her own wrist. Beside Emily, twenty-one-year-old Courtney took one deep diaphragm breath—zero cheerleader nerves, all locked-in garage veteran—and winked straight across at Matt.
 
@@ -4397,7 +4397,7 @@ From the hallway doorway where she had stepped in for ice cubes, Sarah stopped s
 
 #### Saturday, May 8, 2004 (8:45 PM) — Five Years on the Mat
 
-Another full year of ordinary, unglamorous adult seasons turned over northern Albemarle County.
+Another full year of ordinary, unglamorous adult seasons turned over northern <say as="Al-buh-marl">Albemarle</say> County.
 
 Nobody rushed anything. Across autumn 2003 and winter 2004, Courtney rode CTS Route 7 downtown in the rain with her briefcase, came home smelling of cool Piedmont wind, traded seamless evening transfer duty with Shiloh whenever Sarah pulled thirty-hour third-year hospital rotations at UP Medical, rubbed warm circular pressure into Matt's calves during two-o'clock-in-the-morning winter cold-snap spasms without ever losing her patience, and spent snowy Saturdays down in the moving-blanket garage tracking blistering new eighties rock demos alongside Elise, Elodie, and the cousins.
 
@@ -4489,7 +4489,7 @@ Hugging her mom and both brothers at the edge of the planks, Courtney stepped st
 
 Facing them at the head of the deck stood six-foot-eleven David Miller beside Uncle Casper—not behind a pulpit, just two dads in soft rolled-sleeve Oxford shirts smiling down at their kids.
 
-"Welcome home, everybody," David's deep, warm baritone carried effortlessly over the rustle of maple leaves without needing a loud PA speaker. "We aren't gathered between our two porches today under a marriage statute of the state—no piece of government boilerplate could ever hold or measure how this house works anyway. And keeping Matthew's guardianship strong is how this family makes sure the law always works *for* him instead of against him. What we are witnessing today, in front of every person who stood guard over these two from Kempsville to Albemarle County, is something far older and far more personal than a state contract. Today Matthew David Miller and Courtney Evans Miller are declaring a lifelong promise of partnership, shared home, and unshakeable love."
+"Welcome home, everybody," David's deep, warm baritone carried effortlessly over the rustle of maple leaves without needing a loud PA speaker. "We aren't gathered between our two porches today under a marriage statute of the state—no piece of government boilerplate could ever hold or measure how this house works anyway. And keeping Matthew's guardianship strong is how this family makes sure the law always works *for* him instead of against him. What we are witnessing today, in front of every person who stood guard over these two from Kempsville to <say as="Al-buh-marl">Albemarle</say> County, is something far older and far more personal than a state contract. Today Matthew David Miller and Courtney Evans Miller are declaring a lifelong promise of partnership, shared home, and unshakeable love."
 
 David looked down with shining paternal pride from Courtney to his son. "Courtney, Matthew—whenever you're ready."
 
@@ -4559,7 +4559,7 @@ For seven weeks his rigorously predictable meals had stopped clearing his stomac
 
 What neither Matt, Shiloh, Sarah, Chloe, nor Courtney had ever imagined—because hospital departmental hiring rosters are confidential personnel records—was who had moved quietly back up Interstate 64 from Tidewater four months after graduating from the Nuclear Medicine Technology program at Community College of Hampton Roads in May 2009.
 
-Had a single person inside the Albemarle compound known that name sat on UP Medical's payroll, Sarah would have blacklisted the zip code before breakfast and driven Matt seventy miles east to Richmond without blinking.
+Had a single person inside the <say as="Al-buh-marl">Albemarle</say> compound known that name sat on UP Medical's payroll, Sarah would have blacklisted the zip code before breakfast and driven Matt seventy miles east to Richmond without blinking.
 
 At eight-oh-eight, the heavy lead-lined vestibule door clicked open.
 
@@ -4795,7 +4795,7 @@ After thirteen relentless years of service across Northwood High's first floor, 
 
 Clamped onto the right tubular upright of thirty-year-old Matt's manual wheelchair in place of the heavy nine-pound 1998 steel swing-arm sat Uncle Casper's newest piece of Sunday machine-shop artistry: a featherlight, two-finger-smooth black-anodized aluminum swivel mount holding a sleek glass-and-aluminum MagnaByte mPad.
 
-Two years earlier, when MagnaByte's mPhone 3G had debuted built-in universal accessibility hooks and encrypted mOS instant messaging, thirty-one-year-old Senior Systems Architect Jessica Brooks and Dr. Sarah Miller had migrated the entire two-house Albemarle compound off their clicky Omni-Comm Obsidian keyboard messengers in a single weekend—wrapping all fourteen parents, cousins, and honorary Pelletier sisters inside one real-time, zero-friction family messaging bubble. Today, with custom tactile key-guard spacing overlaid cleanly onto the mPad's high-contrast retina glass so Matt's fingers kept every millimeter of physical home-row reference without hauling twelve pounds of nineties magnesium and steel through doorways, Jessica tapped open the tablet's primary communication and voice-profile setup screen.
+Two years earlier, when MagnaByte's mPhone 3G had debuted built-in universal accessibility hooks and encrypted mOS instant messaging, thirty-one-year-old Senior Systems Architect Jessica Brooks and Dr. Sarah Miller had migrated the entire two-house <say as="Al-buh-marl">Albemarle</say> compound off their clicky Omni-Comm Obsidian keyboard messengers in a single weekend—wrapping all fourteen parents, cousins, and honorary Pelletier sisters inside one real-time, zero-friction family messaging bubble. Today, with custom tactile key-guard spacing overlaid cleanly onto the mPad's high-contrast retina glass so Matt's fingers kept every millimeter of physical home-row reference without hauling twelve pounds of nineties magnesium and steel through doorways, Jessica tapped open the tablet's primary communication and voice-profile setup screen.
 
 ![On a warm October afternoon in 2011 inside the moving-blanket-lined Kids House garage studio—with the retired matte-black 1998 Vanguard LogicPad resting in honor on a walnut wall shelf beside a framed Crimson Node record plaque—thirty-year-old Matt Miller smiles from his manual wheelchair as he saves CRIMSON NODE as his permanent voice-profile ID on an inward-facing aluminum MagnaByte mPad mounted on a featherlight black-anodized swivel wheelchair arm, surrounded warmly by Courtney Evans Miller wearing her titanium commitment ring, Dr. Sarah Miller, Shiloh Brooks, and Jessica Brooks]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e004-c007-p001-magnabyte-mpad-crimson-node-profile-2011.jpg#fullwidth)
 
