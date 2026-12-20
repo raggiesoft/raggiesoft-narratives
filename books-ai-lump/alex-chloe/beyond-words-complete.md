@@ -4779,7 +4779,7 @@ Watching Chloé twist her slender new gold band thoughtfully around her left rin
 
 **Date:** 2004-06-12 at 14:00 America/New_York
 
-#### Paper Armor & Three Desks on Buckner Boulevard
+#### Paper Armor & Four Desks on Buckner Boulevard
 
 "Okay, nobody breathe on it—tell me if Lake Memphremagog is dead level!" Megan Carter called out from two steps up on the kitchen stepstool, holding the framed Québec landscape painting against the freshly painted living-room wall of their ground-floor Buckner Boulevard apartment while Sarah Jenkins steadied the stool's back legs with both hands.
 
@@ -4789,17 +4789,17 @@ Docked side by side near the hallway arch, nineteen-year-old Alex Miller tilted 
 
 <aac>Half-inch right on the left corner. Perfect.</aac>
 
-Megan tapped the picture hook home, hopped lightly down onto the rug, and dusted off her palms with a triumphant grin. "Ladies and gentleman, our first independent headquarters is officially open for business."
+Megan tapped the picture hook home, hopped lightly down onto the rug, and dusted off her palms with a triumphant grin. "Ladies and gentleman, our four-roommate headquarters is officially open for business."
 
-"Before anybody gets sentimental," Chloé announced, reaching into her jacket pocket, "one more piece of housewarming business." She pressed a freshly cut brass key into Sarah's palm. "Your parents' house is still your address, but this is still your door. Nobody knocks here."
+"And every co-tenant gets the full set," Chloé announced happily, pressing four freshly cut brass apartment keys into Alex's, Megan's, Sarah's, and her own palms around the rug. "Four names on the lease, four bedrooms and offices accounted for, zero knocking required."
 
-Sarah looked down at the key for a long second, then folded her fingers around it and pulled Chloé into a hug so tight it lifted her heels off the rug.
+Sarah closed her fingers warmly around her new brass key and pulled Chloé and Megan into a laughing three-way hug right beside Alex's chair.
 
-Looking around the bright, step-free two-bedroom apartment directly across Buckner Boulevard from the CCHR Virginia Beach campus, Chloé slipped an arm happily around Alex's shoulders. Every square foot reflected two full semesters of unhurried, rock-solid momentum. After sweeping the Spring 2004 Dean's List together—with Chloé staffing the CCHR library circulation counter while Alex ran diagnostics twenty paces away inside the glass-walled computer lab and Sarah Jenkins holding down their corner booth in the Kempsville café every single noon—VDU *Magna Cum Laude* graduate Megan Carter had wrapped up her spring technical-communication certificate and started her new full-time corporate technical-writing position. Five days later, Alex, Chloé, and Megan signed their joint Buckner Boulevard lease, arranged three matching oak desks into a U-shaped collaboration hub in the spare room, and dragged a fourth secondhand desk into the open end of the U for Sarah, who still slept at her parents' house across town but did her homework almost nowhere else.
+Looking around their bright, step-free ground-floor three-bedroom apartment directly across Buckner Boulevard from the CCHR Virginia Beach campus—with a spacious accessible primary suite for Alex and Chloé, sunlit bedrooms down the hall for Megan and Sarah, and a wide den alcove big enough for all four workstations—Chloé slipped an arm happily around Alex's shoulders. Every square foot reflected two full semesters of unhurried, rock-solid momentum. After sweeping the Spring 2004 Dean's List together—with Chloé staffing the CCHR library circulation counter while Alex ran diagnostics twenty paces away inside the glass-walled computer lab and Sarah Jenkins holding down their corner booth in the Kempsville café every single noon before finalizing her autumn transfer into VDU's Psychology B.S. program—VDU *Magna Cum Laude* graduate Megan Carter had wrapped up her spring technical-communication certificate and started her new full-time corporate technical-writing position. Five days later, Alex, Chloé, Megan, and lifelong single-by-choice Sarah had signed their joint three-bedroom Buckner Boulevard lease on Day One together and bolted four matching oak desks into a spacious collaborative square with full 360-degree turning clearance in the center.
 
 What struck both Chloé and Megan most deeply that spring was how effortlessly Alex owned every room he entered when he didn't have to burn half his energy guarding his back. Inside the glass-walled CCHR computer lab on Tuesday and Thursday afternoons, word had spread across three academic departments that the quiet nineteen-year-old in the spoked manual chair could resurrect dead flash drives that made everyone else weep. Only a week before finals, when a frantic graphic-design sophomore brought him a corrupted midterm portfolio ten minutes before submission, Alex had calmly opened a hex utility, rebuilt the broken file header line by line while pop-up browser clutter flashed harmlessly across the corner of the lab monitor without stirring a single bad memory in his chest, and handed back every recovered image with four minutes to spare. Watching through the interior glass from the circulation counter, Chloé had caught his eye and beamed with pure, unshadowed pride.
 
-Even evenings at home carried that same easy, unshakeable joy. On their very first Sunday night on Buckner Boulevard, after unpacking their signature blue, green, and yellow ceramic mugs onto the counter, Alex reached into the last box and lifted out a fourth he had ordered in secret: a rich Pacific-blue-and-forest-green teal mug, the exact colors of Sarah's beloved Vancouver Cascades. He set it in the row beside the others without a word. Sarah saw it, pressed her hand over her mouth, and didn't trust her voice for a full minute.
+Even evenings at home carried that same easy, unshakeable joy. On their very first night on Buckner Boulevard, right as they unpacked the kitchen boxes, all four signature ceramic mugs took their permanent places in a neat row beside the coffee maker from Day One: Alex's deep blue, Chloé's forest green, Megan's sunny yellow, and Coquitlam-born Sarah's rich Pacific-blue-and-forest-green Vancouver Cascades teal mug, which Alex had secretly ordered ahead of move-in day and set right beside theirs without a word—making his newest housemate press both hands over her mouth for a full minute before hugging him tight.
 
 Chloé carried four tall frosty glasses of cold milk and a giant bowl of buttered popcorn into the living room while Megan groaned theatrical protests over Alex cueing up *Galaxy Marauders 3* with English closed captions enabled on Megan's MagnaByte laptop.
 
@@ -4821,7 +4821,7 @@ Alex's five-year-old Quantum Communicator XT—grateful though he was for the fr
 
 "Let Pinnacle rubber-stamp their standard round-one denial in ninety days if they want to," Megan said briskly, opening her new work laptop beside Chloé's color-coded daily equipment log. "No shot they outlast us. Between Aunt Em's care records, Uncle James's policy citations, Chloé's classroom access notes, and a <say as="wicked smart">wicked smaht</say> regulatory brief off my keyboard, we're not stopping until Alex rolls out of here in a standing Quantum Glide with a brand-new Quantum Communicator Pro V."
 
-<aac>Pinnacle doesn't stand a chance,</aac> Alex voiced warmly, raising his blue ceramic mug against Chloé's green mug and Megan's yellow one in unified salute.
+<aac>Pinnacle doesn't stand a chance,</aac> Alex voiced warmly, raising his blue ceramic mug against Chloé's green, Megan's yellow, and Sarah's Pacific-teal mug in unified four-way salute.
 
 For three solid hours around the sunlit dining table, the eight of them worked like a seasoned engineering firm—James translating cryptic durable-medical-equipment billing codes, Emily noting shoulder-strain and spastic hip-contracture prevention benchmarks from Alex's physical therapists, Thomas organizing duplicate exhibit tabs, Sophie refilling everyone's iced tea, Chloé documenting classroom power-outlet bottlenecks sentence by sentence, Sarah drafting a crisp page on the cognitive fatigue a dying communicator battery piles onto a student halfway through a three-hour lab, and Megan shaping every paragraph—from pressure-injury offloading and bone-density preservation via passive harnessed standing to USB 2.0 educational access—into clinical, undeniable regulatory prose. When James sealed the thick certified-mail packet at five o'clock, nobody in the room looked tired; they looked unstoppable.
 
@@ -5079,19 +5079,19 @@ Confronted forty-eight hours later by James Miller's downtown Norfolk family-law
 
 #### Rolling Up the Ramp & First Standing Hug
 
-Sunlight gleamed off metallic-silver paint outside their ground-floor two-bedroom apartment at two o'clock on Sunday afternoon as Chloé pressed the remote button on her keychain and the right-side curbside sliding passenger door of their Holt Wayfarer glided smoothly open.
+Sunlight gleamed off metallic-silver paint outside their ground-floor accessible three-bedroom apartment at two o'clock on Sunday afternoon as Chloé pressed the remote button on her keychain and the right-side curbside sliding passenger door of their Holt Wayfarer glided smoothly open.
 
 With a gentle hydraulic kneel, the wide aluminum ramp unfolded onto the pavement, and twenty-one-year-old Alex Miller rolled effortlessly down onto the sidewalk under his own power—still marveling, even after months of road trips up and down Interstate 264 to Virginia Dominion University, at the quiet dignity of riding at full window height beside his wife without anyone ever lifting his body or breaking his spoked wheels down into a trunk.
 
-"Delivery van's already <say as="parked">pahked</say> by the courtyard, cuz!" twenty-three-year-old Megan Carter called excitedly, locking her blue Holt sedan one space over with a stack of VDU Commencement programs tucked under her arm while lifelong friend Sarah Jenkins—dropping by from her parents' Virginia Beach house after turning in her final VDU senior psychology capstone—hurried up the walkway beside her carrying a celebratory bakery box.
+"Delivery van's already <say as="parked">pahked</say> by the courtyard, cuz!" twenty-three-year-old Megan Carter called excitedly, locking her blue Holt sedan one space over with a stack of VDU Commencement programs tucked under her arm while housemate and lifelong best friend Sarah Jenkins—pulling into her adjacent stall in her silver sedan right after turning in her final VDU senior psychology capstone—hurried up their shared walkway beside her carrying a celebratory bakery box.
 
-Since Megan's *Magna Cum Laude* graduation from VDU's Vance College of Business in December 2003 and the trio's Spring 2004 move from their cozy year under the Lisa Court umbrella into their own accessible two-bedroom Tidewater apartment with three oak desks arranged in a U-shape and a fourth pulled into the open end for Sarah—who transferred smoothly from CCHR into VDU's Psychology program that fall, rode the silver Wayfarer up Interstate 264 with Alex and Chloé most weekday mornings, kept a spare key on her ring, and talked more wistfully every semester about returning to the Pacific Northwest after May 2006—none of them had taken their foot off the gas. While Megan launched her full-time career as a sharp-eyed technical writer, Alex and Chloé had combined their Northwood High AP credits with two consecutive VDU summer sessions to complete their full one-hundred-twenty-credit Virginia Dominion Bachelor's degrees on an accelerated three-year honors track—already accepted into North Pacific University's advanced honors and graduate research fellowships in Seattle for Autumn 2006.
+Since Megan's *Magna Cum Laude* graduation from VDU's Vance College of Business in December 2003 and the four-person household's Spring 2004 move into their own ground-floor accessible three-bedroom Tidewater apartment—complete with a step-free primary suite for Alex and Chloé, sunny bedrooms for Megan and Sarah, four brass keys, four matching oak desks arranged in a collaborative square in the wide den, and four signature ceramic mugs beside the coffee maker from Day One—none of them had taken their foot off the gas. Happily lifelong single by choice right alongside Megan, Coquitlam-born Sarah had moved in on Day One while transferring smoothly from CCHR into VDU's Psychology B.S. program, carpooling up Interstate 264 with Alex and Chloé and planning their post-graduation move west to Puget Sound together from the start. While Megan built her full-time career as a sharp-eyed technical writer, Alex and Chloé had combined their Northwood High AP credits with two consecutive VDU summer sessions to complete their full one-hundred-twenty-credit Virginia Dominion Bachelor's degrees on an accelerated three-year honors track—already accepted into North Pacific University's advanced honors and graduate research fellowships in Seattle for Autumn 2006.
 
 First, though, came the victory they had spent nearly twelve months prying out of Pinnacle Health Assurance's hands.
 
-Inside their sunlit living room—where James, Emily, Thomas, and Sophie rose from the sofa beside the kitchen counter holding their signature blue, green, and yellow ceramic mugs—mobility specialist Dave stepped back from a sleek matte-black Quantum Glide motorized wheelchair paired with a brand-new Quantum Communicator Pro V running Quantum OS XN Professional and multilingual English and Québécois French voices.
+Inside their sunlit living room—where James, Emily, Thomas, and Sophie rose from the sofa beside the kitchen counter lined with Alex's blue, Chloé's green, Megan's yellow, and Sarah's Pacific-blue-and-forest-green Vancouver Cascades teal ceramic mugs—mobility specialist Dave stepped back from a sleek matte-black Quantum Glide motorized wheelchair paired with a brand-new Quantum Communicator Pro V running Quantum OS XN Professional and multilingual English and Québécois French voices.
 
-When Pinnacle had rejected their first durable-medical-equipment submission the previous summer as "not medically necessary," Megan had marshaled every clinical citation in her technical-writing arsenal—documenting how passive supported standing with anterior knee bolsters and thoracic harnessing prevents hip-flexor contractures, preserves bone density, offloads sitting-bone pressure, and opens respiratory capacity—alongside Chloé's relentless campus logs and James's policy records until Pinnacle reversed every single denial line.
+When Pinnacle had rejected their first durable-medical-equipment submission the previous summer as "not medically necessary," Megan had marshaled every clinical citation in her technical-writing arsenal—documenting how passive supported standing with anterior knee bolsters and thoracic harnessing prevents hip-flexor contractures, preserves bone density, offloads sitting-bone pressure, and opens respiratory capacity—backed by Sarah's cognitive-fatigue research, Chloé's relentless campus logs, and James's policy records until Pinnacle reversed every single denial line.
 
 "Footplate instep straps snug, swing-away anterior knee bolsters locked green, pelvic belt and four-point chest harness dialed right into the eighty-degree recline," Dave smiled, double-checking the padded steel crossbar below Alex's kneecaps so the frame—not Alex's legs—would carry every pound of his weight before gathering his tool bag to step discreetly into the outer hallway. "Right-side toggle, Mr. Miller. Whenever you're ready to stand."
 
@@ -5103,7 +5103,7 @@ Quiet, anti-shear electric actuators hummed beneath the frame. Smoothly, fluidly
 
 <aac>Chloé... I can see your eyes,</aac> his natural new voice spoke softly.
 
-Smiling through happy tears, Alex kept Chloé's hand laced in his right and opened his left arm wide for Megan, drawing his lifelong guardian cousin and his wife together into a fierce standing embrace before waving a deeply moved Sarah in for a warm shoulder-to-shoulder hug while all four parents wept openly with joy behind them. Over cake at the dining table twenty minutes later, Alex, Chloé, and Megan made official the invitation they had been quietly plotting all spring—asking Sarah, happily lifelong single by choice alongside her best friend Megan and eager to return to the Pacific Northwest two hours south of her Coquitlam, British Columbia birthplace, to move out to Puget Sound with them in August as the permanent fourth member of their household. Sarah accepted before Megan even finished pouring the milk. That evening, after Sarah headed home glowing to share the news with her parents, Alex stood tall at the kitchen counter himself to reach the top shelf and poured three tall, frosty glasses of cold milk before cuing up *Galaxy Marauders 3* with crisp closed captions on his bright new 12.1-inch display.
+Smiling through happy tears, Alex kept Chloé's hand laced in his right and opened his left arm wide for Megan and Sarah, drawing his wife and his two lifelong guardian-angel housemates together into a fierce, joyful four-person standing embrace while all four parents wept openly with pride behind them. That Sunday evening, after their parents headed home across town, Alex stood tall at their own kitchen counter to reach the top shelf himself and poured four tall, frosty glasses of cold milk for Chloé, Megan, Sarah, and himself before cuing up *Galaxy Marauders 3* with crisp closed captions on his bright new 12.1-inch display.
 
 Even sweeter was Monday morning's quiet victory lap across Hampton Boulevard before finals week officially closed. Rolling smoothly off the Holt Wayfarer's curbside passenger ramp in Lot 7 and gliding untethered into VDU's four-story University Library alongside Chloé, Alex steered away from the wall-outlet pillars that had chained his dying five-year-old communicator for two years and headed straight into the narrow upper-floor computer-science reference stacks. Stopping before a heavy volume on distributed operating-system kernels shelved six feet above the carpet, he waved off Chloé's instinctive reflex to grab it for him with a proud, mischievous grin.
 
@@ -5113,7 +5113,7 @@ With a whisper-quiet hum of actuators, Alex rose smoothly to full standing heigh
 
 "<lang="fr-CA" trans="Show-off,">Frimeur,</lang>" Chloé whispered fondly across their sunlit table, squeezing his hand with shining eyes before opening her own MagnaByte laptop beside his.
 
-And the next morning at dawn, waking before either Chloé or Megan's alarm clocks chimed, Alex quietly transferred into his Quantum Glide, rolled into the kitchen, rose to counter height to take down his blue mug, Chloé's green mug, and Megan's yellow mug from the top cupboard himself, and greeted both women twenty minutes later with steaming Koko-Kapsels hot chocolate and freshly flipped pancakes made with Megan's steady hand resting lightly beside his at the griddle.
+And the next morning at dawn, waking before Chloé's, Megan's, or Sarah's alarm clocks chimed, Alex quietly transferred into his Quantum Glide, rolled into the kitchen, rose to counter height to take down all four signature ceramic mugs—his blue, Chloé's green, Megan's yellow, and Sarah's Pacific-blue-and-forest-green teal—from the top cupboard himself, and greeted all three of his housemates twenty minutes later with steaming Koko-Kapsels hot chocolate and freshly flipped pancakes made with Megan's steady hand resting lightly beside his at the griddle.
 
 ***
 
@@ -5123,7 +5123,7 @@ Forty-eight hours later inside Norfolk's roaring commencement arena, Virginia Do
 
 Because the university seated degree candidates by college—Dominion Arts and Letters across the left aisle, Engineering and Computational Sciences across the right—the Office of Educational Accessibility had arranged one quiet ceremonial courtesy at the base of the stage ramp so the campus's most inseparable married scholars could cross together as dual *Summa Cum Laude* marshals.
 
-When the provost read *Chloé Angélique Miller, Bachelor of Arts in Applied Linguistics* followed immediately by *Alexander James Miller, Bachelor of Science in Computer Science*, Chloé walked up the wide carpeted ramp right beside Alex's silent matte-black Quantum Glide. At the center lectern before the university president, Alex paused, engaged his standing toggle, and rose smoothly to his full height in his navy regalia and gold honors stole—shaking the president's hand eye-to-eye right beside his beaming wife as ten thousand Admirals fans, led by Megan and their families in section four, blew the roof off the arena. Twenty minutes later, when the College of Sciences marshal called *Sarah Marie Jenkins, Bachelor of Science in Psychology, Magna Cum Laude*, Alex triggered a booming celebratory horn macro from the accessible floor aisle while Chloé and Megan cheered their newest future housemate across the stage.
+When the provost read *Chloé Angélique Miller, Bachelor of Arts in Applied Linguistics* followed immediately by *Alexander James Miller, Bachelor of Science in Computer Science*, Chloé walked up the wide carpeted ramp right beside Alex's silent matte-black Quantum Glide. At the center lectern before the university president, Alex paused, engaged his standing toggle, and rose smoothly to his full height in his navy regalia and gold honors stole—shaking the president's hand eye-to-eye right beside his beaming wife as ten thousand Admirals fans, led by Megan and their families in section four, blew the roof off the arena. Twenty minutes later, when the College of Sciences marshal called *Sarah Marie Jenkins, Bachelor of Science in Psychology, Magna Cum Laude*, Alex triggered a booming celebratory horn macro from the accessible floor aisle while Chloé and Megan cheered their treasured housemate across the stage.
 
 In early July 2006, before pointing their compasses permanently west, all four graduates loaded their luggage into the spacious lowered bay of their silver Holt Wayfarer and drove north through Vermont across the border into Stanstead, Newport, and Montréal. At the Derby Line checkpoint, dual Canadian and American citizen Sarah flashed her Canadian passport and NEXUS card right alongside Chloé, greeting the border officer—and ten minutes later Mémère Madeleine on the Leclerc porch—in effortless Canadian French. For ten unforgettable summer days, Alex glided smoothly across the threshold ramps, trading jokes with Uncle David, Aunt Geneviève, Mathieu, and Isabelle while Sarah united wholeheartedly with Chloé that a winter knit hat is called a toque right before cheerfully informing both the Montréal Voyageurs faithful and Boston Brawlers loyalists Alex and Megan that her beloved Vancouver Cascades—in Pacific blue, forest green, and snow-white—were the best hockey team on earth, way better than both Montréal and Boston, *eh*. Strolling the accessible lakeside boardwalk along Lake Memphremagog together before carrying home Sophie and Thomas's cherished oil painting of the sunlit water, the four of them sketched their shared dream for a future nonprofit sanctuary in Snohomish County—the *Lynnwood Discovery and Care Center*, uniting Alex's assistive engineering, Chloé's environmental conservation education, Megan's clear open-source documentation, and Sarah's trauma-informed clinical psychology and family-care advocacy.
 
@@ -5135,7 +5135,7 @@ Alex rested his warm hand steadily over hers on the dock rail, tapping a quiet r
 
 <aac>The hill wasn't steep once we climbed it together,</aac> his voice answered gently across the water. <aac>And now all four of us get to see what awaits on the other side of the Cascades.</aac>
 
-By mid-August 2006, surrounded by taped moving cartons stacked neatly in their living room—with Sarah's well-loved Pacific-blue-and-forest-green teal ceramic mug, which had lived in their cupboard since the week they moved in, finally wrapped safely in the same box as Alex's blue, Chloé's green, and Megan's yellow mugs—all four co-tenants signed their names across the overnight courier lease for a spacious, step-free ground-floor corner three-bedroom apartment at Cedar Park in Lynnwood, Washington: primary accessible suite for Alex and Chloé, sunlit bedrooms for Megan and Sarah, and a wide four-desk collaborative den alcove ten minutes from the Lynnwood Transit Center's express TAPS buses into NPU, twenty minutes across Lake Washington from Megan's newly accepted senior technical-writing post at Quantum Corporation in Redmond, and fifteen minutes from Sarah's new community behavioral-health and family-advocacy position in Snohomish County.
+By mid-August 2006, surrounded by taped moving cartons stacked neatly in their living room—with Alex's blue, Chloé's green, Megan's yellow, and Sarah's Pacific-blue-and-forest-green Vancouver Cascades teal ceramic mugs, which had stood side by side on their counter since Day One of their Tidewater lease in 2004, wrapped safely together in the top kitchen box—all four established housemates signed their names across the overnight courier lease for a spacious, step-free ground-floor corner three-bedroom apartment at Cedar Park in Lynnwood, Washington: primary accessible suite for Alex and Chloé, sunlit bedrooms for Megan and Sarah, and a wide four-desk collaborative den alcove ten minutes from the Lynnwood Transit Center's express TAPS buses into NPU, twenty minutes across Lake Washington from Megan's newly accepted senior technical-writing post at Quantum Corporation in Redmond, and fifteen minutes from Sarah's new community behavioral-health and family-advocacy position in Snohomish County.
 
 "Three vehicles, four signatures, zero looking back—that route map looks <say as="wicked smart">wicked smaht</say>, cuz," Megan grinned on Sunday night before their dawn launch from Lisa Court, checking the five-day cross-country convoy itinerary for the silver Holt Wayfarer, her blue Holt sedan, and Sarah's silver Holt sedan glowing on Alex's Quantum World-Trekker map software.
 
@@ -5385,13 +5385,13 @@ With a whisper-quiet hydraulic whirr, the sliding passenger door of their silver
 
 Inside the lowered cabin, twenty-one-year-old Alex Miller released his floor tie-downs with the press of a console switch and rolled effortlessly down the ramp onto the sidewalk—no disassembled wheels, no lifted frame in the trunk of Chloé's retired Horizon Avalon, just clean, unassisted motion from curb to doorway.
 
-"Every single time that ramp folds down, I feel like cheering," Chloé laughed, locking the minivan with a chirp of her keyring—now adorned with her own upperclassman VDU commuter parking permit—while Megan hopped out of the passenger seat carrying a bakery box tied in blue twine. After spending the entire 2003–2004 academic year happily quartered together under the Lisa Court umbrella while December VDU *Magna Cum Laude* graduate Megan lived in the Millers' spare bedroom and finished her spring technical-communication certificate, their May 2004 move into their accessible two-bedroom Buckner Boulevard apartment had turned their spare room's U-shaped trio of desks—plus a fourth pulled into the open end of the U—into a powerhouse household: Chloé finishing her upper-division linguistics thesis, Alex acing his cross-enrolled VDU systems courses, Megan working full-time as a sharp-eyed technical writer, and Sarah Jenkins, who had driven Alex to CCHR every single morning of freshman year, still sleeping at her parents' Virginia Beach home but spending nearly every evening at that fourth desk after transferring from CCHR into VDU's Psychology program, hinting ever more warmly that she planned to head back home to the Pacific Northwest once she earned her B.S. in May 2006.
+"Every single time that ramp folds down, I feel like cheering," Chloé laughed, locking the minivan with a chirp of her keyring—now adorned with her own upperclassman VDU commuter parking permit—while Megan and Sarah hopped out carrying a bakery box tied in blue twine. After spending the 2003–2004 academic year happily anchored around Lisa Court while December VDU *Magna Cum Laude* graduate Megan finished her spring technical-communication certificate, their May 2004 move as a full four-person household into a ground-floor accessible three-bedroom Buckner Boulevard apartment—with a step-free primary suite for Alex and Chloé, sunny bedrooms down the hall for Megan and Sarah, four brass keys, and four matching oak desks arranged in a collaborative square in the den—had turned their home into an academic powerhouse: Chloé finishing her upper-division linguistics thesis, Alex acing his cross-enrolled VDU systems courses, Megan working full-time as a sharp-eyed technical writer, and Coquitlam-born Sarah Jenkins—happily lifelong single by choice alongside Megan—living right under their roof from Day One as she transferred smoothly from CCHR into VDU's Psychology B.S. program and mapped out their four-person post-graduation return to the Pacific Northwest.
 
 Better still, parked two spaces down from their gleaming Wayfarer sat the tall white commercial sprinter van they had fought eleven relentless months to bring to their curb.
 
 Upstairs in their living room—where blue, green, yellow, and Sarah's Pacific-blue-and-forest-green teal ceramic mugs lined the kitchen drying rack—James, Emily, Thomas, and Sophie rose eagerly from the sofa alongside Sarah as mobility technician Dave finished peeling the protective plastic off two towering deliveries: a matte-black Quantum Glide motorized wheelchair and a crisp new Quantum Communicator Pro V running Quantum OS XN Professional with full English, Québécois French, and Metropolitan French voices pre-installed.
 
-When Pinnacle Health Assurance had rubber-stamped its predictable initial denial the previous summer—claiming a motorized standing function was "not medically necessary" and Alex's aging five-year-old Communicator XT remained "functional"—they had miscalculated badly. They hadn't realized Alex lived with a professional technical writer and a fearless bilingual researcher. Over steaming pots of coffee at their kitchen table, Megan had translated Chloé's fierce documentation and Alex's physical-therapy evaluations—proving how passive supported standing with molded knee bolsters and thoracic harnessing prevents spastic hip and hamstring contractures, offloads sitting pressure, preserves bone density, and decompresses breathing—into forty-two pages of airtight regulatory citations until Pinnacle Health Assurance capitulated in full.
+When Pinnacle Health Assurance had rubber-stamped its predictable initial denial the previous summer—claiming a motorized standing function was "not medically necessary" and Alex's aging five-year-old Communicator XT remained "functional"—they had miscalculated badly. They hadn't realized Alex shared a three-bedroom apartment with a professional technical writer, a fearless bilingual researcher, and an honors psychology major. Over steaming pots of coffee at their kitchen table, Megan had translated Chloé's fierce documentation, Sarah's cognitive-fatigue citations, and Alex's physical-therapy evaluations—proving how passive supported standing with molded knee bolsters and thoracic harnessing prevents spastic hip and hamstring contractures, offloads sitting pressure, preserves bone density, and decompresses breathing—into forty-two pages of airtight regulatory citations until Pinnacle Health Assurance capitulated in full.
 
 Now Dave finished cinching the padded instep straps over Alex's sneakers, swung the rigid steel anterior knee-block bar across his shins until it clicked locked below his kneecaps, verified the snug tension on his wide pelvic belt and four-point padded chest harness so the chair's eighty-degree column would carry his full weight without asking his legs to strain, and grinned up at Alex. "Alright, Mr. Miller. Everything's locked green and dialed in. Ready to test the main event? Just ease that right-hand toggle forward."
 
@@ -5411,7 +5411,7 @@ With the reclined column and straps carrying every ounce of his frame, Alex brou
 
 Chloé laughed through her tears, pressing her forehead briefly to his shoulder before Alex kept one hand in hers and opened his left arm toward Megan. Megan crossed the carpet in two strides and hugged her cousin fiercely—the girl who had guarded him on elementary playgrounds and dismantled insurance bureaucracy line by line—before Alex drew Chloé back under his right arm, locking both women into a tight, unshakeable embrace and catching Sarah's eye over Megan's shoulder until she laughed through her tears and stepped in to make it four, while all four parents wept openly on the sofa behind them.
 
-That Sunday night, nobody squinted around a small laptop screen. After Alex stood tall at the kitchen counter himself—opening the upper cabinet to take down four tall glasses and pouring each one full of ice-cold milk with Megan's steady hand resting lightly beside his—he docked by the sofa, slid their battered DVD of *Galaxy Marauders 3* into the new optical drive on his Quantum Communicator Pro V, toggled on the closed captions so every cheesy laser-battle line stayed crystal clear, and grinned as Chloé and Megan curled up against both of his shoulders and Sarah claimed the armchair before heading home to her parents' house.
+That Sunday night, nobody squinted around a small laptop screen. After Alex stood tall at the kitchen counter himself—opening the upper cabinet to take down four tall glasses and pouring each one full of ice-cold milk with Megan's steady hand resting lightly beside his—he docked by the sofa, slid their battered DVD of *Galaxy Marauders 3* into the new optical drive on his Quantum Communicator Pro V, toggled on the closed captions so every cheesy laser-battle line stayed crystal clear, and grinned as Chloé and Megan curled up against both of his shoulders and Sarah tucked her feet cozily under her in the adjacent armchair before padding down the hall to her own Buckner Boulevard bedroom at midnight.
 
 ***
 
@@ -5419,7 +5419,7 @@ That Sunday night, nobody squinted around a small laptop screen. After Alex stoo
 
 Five days later, Tidewater belonged to the graduates.
 
-Under the bright arena lights of Virginia Dominion University's Spring Commencement in Norfolk, Chloé Angélique Miller walked across the stage in navy-and-silver honors cords to receive her Bachelor of Arts in Applied Linguistics and Francophone Studies—followed twenty minutes later across the College of Sciences aisle by Sarah Marie Jenkins crossing *Magna Cum Laude* for her Bachelor of Science in Psychology—while Alex, parked front and center on the accessible floor aisle between Megan and their beaming families, triggered a pre-programmed celebratory cheer in booming Québécois French from his Quantum Communicator Pro V loud enough to make the row ahead of them burst out laughing. That evening over celebratory cake at Buckner Boulevard, Alex, Chloé, and Megan made official the invitation they had been quietly planning all semester: asking Sarah—happily lifelong single by choice alongside her best friend Megan and thrilled to settle two hours south of her Coquitlam, British Columbia birthplace—to join their permanent household moving out to Puget Sound in August. Sarah said yes with tears shining in her eyes before Chloé even finished slicing the cake.
+Under the bright arena lights of Virginia Dominion University's Spring Commencement in Norfolk, Chloé Angélique Miller walked across the stage in navy-and-silver honors cords to receive her Bachelor of Arts in Applied Linguistics and Francophone Studies—followed twenty minutes later across the College of Sciences aisle by housemate Sarah Marie Jenkins crossing *Magna Cum Laude* for her Bachelor of Science in Psychology—while Alex, parked front and center on the accessible floor aisle between Megan and their beaming families, triggered a pre-programmed celebratory cheer in booming Québécois French from his Quantum Communicator Pro V loud enough to make the row ahead of them burst out laughing. That evening over celebratory cake back home at Buckner Boulevard, the four established housemates raised their blue, green, yellow, and Pacific-teal mugs to toast their upcoming August move west to Puget Sound—putting Coquitlam-born Sarah right back in her beloved Pacific Northwest two hours south of her birthplace alongside her three favorite people on earth.
 
 Forty-eight hours after that, when the dean called Alexander James Miller's name with highest honors for his dual CCHR-to-VDU computer science degree completion, Alex glided smoothly onto the ramped stage, paused before the podium, and engaged his standing toggle.
 
@@ -6648,21 +6648,21 @@ Rolling out onto the sunlit brick courtyard of the Municipal Center ten minutes 
 
 ## Paper Armor, Buckner Boulevard & The Silver Wayfarer
 
-### Three at the Kempsville Booth, Paper Armor & Rolling Up the Ramp
+### Kempsville Booth, Four Desks on Buckner Boulevard & Rolling Up the Ramp
 
 **Date:** 2004-06-12 at 13:30 America/New_York
 
-#### Three at the Kempsville Booth & Paper Armor
+#### Kempsville Booth, Four Desks & Paper Armor
 
-"Alright, official summer housewarming ruling," Sarah Jenkins announced at one-thirty on Saturday afternoon, setting a houseplant in a glazed terracotta pot squarely on the sunlit kitchen pass-through of the brand-new ground-floor apartment on Buckner Boulevard. "Whoever picked an apartment literally three hundred yards across the crosswalk from the Kempsville Building café deserves an honorary doctorate in logistics."
+"Alright, official Day-One housewarming ruling," Sarah Jenkins announced at one-thirty on Saturday afternoon, setting her glazed terracotta houseplant squarely on the sunlit kitchen pass-through of their brand-new ground-floor accessible three-bedroom apartment on Buckner Boulevard while jingling her own freshly cut brass apartment key on her Vancouver Cascades lanyard. "Picking a three-bedroom literally three hundred yards across the crosswalk from the Kempsville Building café deserves an honorary doctorate in logistics."
 
-From the open doorway of the spare bedroom—where three matching oak desks now stood bolted into a neat, wide U-shape with generous turning clearance in the middle—nineteen-year-old Alex Miller grinned behind his frames and tapped the keys of his Quantum Communicator XT, newly fitted with a fresh factory battery pack from his father.
+From the open archway of the wide den alcove—where four matching oak desks now stood bolted into a spacious collaborative square with effortless 360-degree turning clearance in the center—nineteen-year-old Alex Miller grinned behind his frames and tapped the keys of his Quantum Communicator XT, newly fitted with a fresh factory battery pack from his father.
 
-<aac>Chloé spotted the leasing sign between our library shifts in April,</aac> his synthesized voice replied brightly. <aac>And Megan measured every doorway with a steel tape before the landlord even finished his sentence.</aac>
+<aac>One shared refuge, four desks. Chloé spotted the leasing sign between our library shifts in April, and Megan measured every doorway with a steel tape before the landlord even finished his sentence.</aac>
 
-"Hey, technical writers verify specifications before signing contracts, cuz," twenty-two-year-old VDU *Magna Cum Laude* graduate Megan Carter called cheerfully from under her desk, her <say as="Kwin-zee">Quincy</say> cadence bright as she plugged surge protectors into the baseboard outlet, wearing an old Virginia Dominion University intramural t-shirt three weeks after completing her spring technical-communication certificate and starting full-time.
+"Hey, technical writers verify specifications before four co-tenants sign a lease, cuz," twenty-two-year-old VDU *Magna Cum Laude* graduate Megan Carter called cheerfully from under her desk, her <say as="Kwin-zee">Quincy</say> cadence bright as she plugged surge protectors into the baseboard outlet, wearing an old Virginia Dominion University intramural t-shirt three weeks after completing her spring technical-communication certificate and starting full-time.
 
-In the kitchen, Chloé Angélique Miller poured four tall glasses of cold lemonade, her simple gold courthouse wedding band catching the June light as she passed one to Sarah with an affectionate bump of her hip. "<lang="fr-CA" trans="Besides, Sarah, even once you transfer up to VDU Psychology this fall, our corner booth in Kempsville and our dining table here are reserved for you—you're stuck with us all the way to graduation,">En plus, Sarah, même quand tu vas transférer en psychologie à VDU cet automne, notre banquette du coin à Kempsville et notre table ici te sont réservées—t'es prise avec nous jusqu'à la graduation,</lang>" she teased warmly before repeating the promise in English.
+In the kitchen—where all four signature ceramic mugs already stood lined up beside the coffee maker from Day One: Alex's deep blue, Chloé's forest green, Megan's sunny yellow, and Coquitlam-born Sarah's Pacific-blue-and-forest-green Vancouver Cascades teal mug—Chloé Angélique Miller poured four tall glasses of cold lemonade, her simple gold courthouse wedding band catching the June light as she passed one to her newest housemate with an affectionate bump of her hip. "<lang="fr-CA" trans="Besides, Sarah, even once you start commuting up I-264 for VDU Psychology this fall, your bedroom down the hall and desk number four are locked in all the way to Puget Sound,">En plus, Sarah, même quand tu vas faire la route sur la I-264 pour la psychologie à VDU cet automne, ta chambre au bout du couloir et le bureau numéro quatre sont réservés jusqu'à Puget Sound,</lang>" she teased warmly, and Sarah answered right back in effortless Canadian French with a delighted laugh.
 
 All spring semester at CCHR Virginia Beach, the three of them had fallen into one of the happiest, easiest rhythms on campus. Every Tuesday and Thursday between Calculus I and General Biology lab, Chloé and Alex claimed the wide accessible corner table in the Kempsville Building café ten minutes before Sarah arrived from her upper-level developmental psychology seminar with a fistful of neon highlighters and campus gossip. Where Vera had once seen every friend in Alex's orbit as a rival to be driven off, Chloé and Sarah had clicked like sisters inside ten minutes on the very first morning of January classes—trading study mnemonics, quizzing Alex in rapid English and Québécois French across baskets of pretzel twists, and saving seats for one another whenever morning rain slowed campus traffic.
 
@@ -6674,7 +6674,7 @@ Seven months after Alex had ended their brief two-week acquaintance in front of 
 
 Nobody panicked, nobody raised their voice, and Alex never once had to set foot near a tunnel or courtroom. Within forty-eight hours of consulting James Miller's sharp downtown Norfolk family-law counsel, Alex completed a calm, dignified clinical urology and fertility evaluation confirming congenital azoospermia—complete biological inability to father a child, mirroring Chloé's own long-known medical history—while Sarah Jenkins gladly signed a crisp, notarized witness affidavit documenting the exact September 10 afternoon Alex had ended all contact with Vera in public. Confronted with certified medical proof of Alex's congenital infertility, a formal demand for court-supervised prenatal DNA exclusion testing, and an ironclad Cease and Desist notice promising immediate criminal fraud charges if either Kowalski ever contacted the Miller or Mason families again, Vera's attorney dropped her as a client on the spot.
 
-"Speaking of paperwork fortresses," James Miller said warmly as he walked through the open patio slider with Thomas Mason behind him carrying a toolbox for picture-hanging, "I brought the master copies of the durable-medical-equipment clinical packet so Megan and Chloé can work their magic before Monday's certified mail drop."
+"Speaking of paperwork fortresses," James Miller said warmly as he walked through the open patio slider with Thomas Mason behind him carrying a toolbox for picture-hanging, "I brought the master copies of the durable-medical-equipment clinical packet so Megan, Chloé, and Sarah can work their magic before Monday's certified mail drop."
 
 Megan popped upright from behind her desk, rubbing her palms together with the gleeful focus of a chess player spotting mate in four. "Bring it to the dining table, Uncle James! If Pinnacle Health Assurance thinks there's any shot of brushing off my <say as="wicked smart">wicked smaht</say> cousin with some rubber-stamped form letter about his five-year-old USB 1.1 port being 'adequate,' they're about to meet forty pages of peer-reviewed educational-access documentation."
 
@@ -6682,9 +6682,9 @@ Megan popped upright from behind her desk, rubbing her palms together with the g
 
 #### Friday Pizza on Buckner Boulevard & Rolling Up the Ramp
 
-That Friday evening, with the Lake Memphremagog oil painting hanging level above their sofa and three ceramic mugs—Alex's blue, Chloé's green, and Megan's yellow—standing guard beside the coffee maker, the Buckner Boulevard sanctuary hosted its inaugural housewarming dinner.
+That Friday evening, with the Lake Memphremagog oil painting hanging level above their sofa and four ceramic mugs—Alex's blue, Chloé's green, Megan's yellow, and Sarah's Pacific-blue-and-forest-green Vancouver Cascades teal—standing guard beside the coffee maker, their three-bedroom Buckner Boulevard sanctuary hosted its inaugural four-roommate pizza night.
 
-True to her September promise in the library carrel, Sarah Jenkins arrived at six-thirty bearing two piping-hot extra-large pizzas—half pepperoni and mushroom, half roasted garlic veggie—alongside two cold half-gallons of whole and chocolate milk from the corner market.
+Walking back from unpacking the last psychology textbooks in her sunny hallway bedroom next to Megan's, Sarah had ducked out to the corner pizzeria to fulfill her September carrel promise, returning at six-thirty with two piping-hot extra-large pizzas—half pepperoni and mushroom, half roasted garlic veggie—alongside two cold half-gallons of whole and chocolate milk.
 
 "No paper cups tonight," Chloé declared proudly, setting four tall glass tumblers onto the coffee table before curling up on Alex's left side while Megan claimed his right and Sarah stretched out comfortably in the armchair with a slice balanced on a ceramic plate.
 
@@ -6694,23 +6694,23 @@ True to her September promise in the library carrel, Sarah Jenkins arrived at si
 
 "Wait until Act Two when the cardboard asteroid bounces off the boom mic," Megan warned gravely, passing the pizza cutter across the coffee table while Chloé tucked her legs cozily underneath her and leaned her head against Alex's left shoulder.
 
-"Honestly, watching you three together makes total sense out of everything Megan used to brag about in elementary school," Sarah said warmly between slices, looking from the framed Lake Memphremagog painting above the couch to the effortless way Chloé and Megan left wide, natural turning lanes around every rug in the room. "This place doesn't feel like a college rental at all. It feels like home base—and fair warning, once I wrap up my VDU psych degree in May 2006, I've already got my sights set on heading back home toward the Pacific Northwest myself."
+"Honestly, living under one roof with the three of you already feels like everything Megan and I dreamed up in elementary school," Sarah said warmly between slices, looking from the framed Lake Memphremagog painting above the couch to the wide, natural turning lanes they had arranged around every rug in their home. "Zero roommate drama, four desks humming down the hall, and the day I finish my VDU psych degree with you guys in May 2006, all four of us take this exact household straight west to Puget Sound."
 
-<aac>Always an extra chair at the table whenever psych labs run late, Sarah,</aac> Alex typed gratefully, and meant every syllable.
+<aac>Best four-person roster on either coast, Sarah,</aac> Alex typed gratefully, and meant every syllable.
 
-Through the warm Tidewater summer of 2004 and into the crisp golden months that followed, that unshakeable circle carried them straight through every bureaucratic trench Pinnacle Health Assurance tried to dig. When Pinnacle issued its predictable ninety-day initial denial in September—claiming a motorized standing wheelchair feature was mere convenience rather than medical necessity—nobody in the apartment flinched. Around their dining table, James decoded the insurer's internal policy numbers, Emily documented the daily physical toll on Alex's shoulders, Chloé logged every mid-lecture battery failure of his aging Communicator XT, and Megan weaponized her professional technical-writing training to turn Alex's physical-therapy evaluations—proving how passive supported standing with anterior knee bolsters, pelvic belting, and thoracic harnessing prevents spastic contractures, offloads sitting-bone pressure, preserves bone density, and opens respiratory capacity—into an unassailable second-level clinical appeal for both a matte-black Quantum Glide standing powerchair and a brand-new Quantum Communicator Pro V running Quantum OS XN.
+Through the warm Tidewater summer of 2004 and into the crisp golden months that followed, their four-person Buckner Boulevard household carried them straight through every bureaucratic trench Pinnacle Health Assurance tried to dig. When Pinnacle issued its predictable ninety-day initial denial in September—claiming a motorized standing wheelchair feature was mere convenience rather than medical necessity—nobody in the apartment flinched. Around their dining table, James decoded the insurer's internal policy numbers, Emily documented the daily physical toll on Alex's shoulders, Chloé logged every mid-lecture battery failure of his aging Communicator XT, Sarah compiled peer-reviewed cognitive-fatigue studies on assistive communication latency, and Megan weaponized her professional technical-writing training to turn Alex's physical-therapy evaluations—proving how passive supported standing with anterior knee bolsters, pelvic belting, and thoracic harnessing prevents spastic contractures, offloads sitting-bone pressure, preserves bone density, and opens respiratory capacity—into an unassailable second-level clinical appeal for both a matte-black Quantum Glide standing powerchair and a brand-new Quantum Communicator Pro V running Quantum OS XN.
 
 And on a bright Saturday morning that October—while their appeal marched steadily toward victory—Mark at Accessible Mobility Solutions in Chesapeake handed Chloé the remote keyfob to their gleaming metallic-silver Holt Wayfarer minivan.
 
-Parked beside the wide shop apron under clear autumn skies with James, Emily, Thomas, Sophie, and Megan watching proudly, Mark pressed the button. With a smooth hydraulic hum, the right-side curbside sliding passenger door glided open, the rear suspension knelt gently toward the pavement, and the sturdy aluminum ramp unfolded cleanly onto the concrete.
+Parked beside the wide shop apron under clear autumn skies with James, Emily, Thomas, Sophie, Megan, and Sarah watching proudly side by side, Mark pressed the button. With a smooth hydraulic hum, the right-side curbside sliding passenger door glided open, the rear suspension knelt gently toward the pavement, and the sturdy aluminum ramp unfolded cleanly onto the concrete.
 
 Taking a single deep breath, Alex gripped the push-rims of his spoked manual wheelchair and rolled straight up the gentle incline under his own power—turning smoothly inside the lowered cabin until the automatic four-point floor lock clicked solidly around his frame right beside Chloé's driver's seat.
 
-Never again would anyone have to lift him over a car sill or wrestle detached wheels into a trunk. Looking across the center console at Chloé's tear-bright smile and back at Megan's triumphant thumbs-up, Alex tapped his keypad as the V6 engine purred to life.
+Never again would anyone have to lift him over a car sill or wrestle detached wheels into a trunk. Looking across the center console at Chloé's tear-bright smile and back at Megan and Sarah cheering from the middle captain's seats behind them, Alex tapped his keypad as the V6 engine purred to life.
 
 <aac>Van secured,</aac> his voice rang out warmly inside their rolling sanctuary. <aac>Next stop—standing eye to eye.</aac>
 
-As Chloé eased their silver Holt Wayfarer out into the sunlit right-hand lane toward Virginia Beach, every piece of their Tidewater foundation was locked into place—ready for October 2005 and the life-changing morning of Delivery Day.
+As Chloé eased their silver Holt Wayfarer out into the sunlit right-hand lane toward Buckner Boulevard with all four housemates aboard, every piece of their Tidewater foundation was locked into place—ready for October 2005 and the life-changing morning of Delivery Day.
 
 ***
 
@@ -7037,21 +7037,21 @@ An hour later around a long corner table at a sunny pancake house off Princess A
 
 **Date:** 2004-06-12 at 14:00 America/New_York
 
-#### One Shared Refuge, Three Desks & Paper Armor
+#### One Shared Refuge, Four Desks & Paper Armor
 
-"Sixteen inches left—hold it—stop right there!" Megan called out, crouching with a yellow steel tape measure in the spare bedroom of their sunlit ground-floor Buckner Boulevard apartment while Chloé and Thomas Mason eased the third matching oak desk flush into their U-shaped workstation layout.
+"Sixteen inches left—hold it—stop right there!" Megan called out, crouching with a yellow steel tape measure in the wide den alcove of their sunlit ground-floor three-bedroom Buckner Boulevard apartment while Chloé, Sarah Jenkins, and Thomas Mason eased the fourth matching oak desk flush into their collaborative four-desk workstation layout.
 
 From the doorway, nineteen-year-old Alex Miller surveyed the room and tapped a satisfied note into his Quantum Communicator XT, freshly revived that week with a factory-sealed replacement battery pack his father had tracked down.
 
-<aac>Perfect clearance,</aac> his device announced. <aac>Full three-sixty spin in the center. One shared refuge, three desks.</aac>
+<aac>Perfect clearance,</aac> his device announced. <aac>Full three-sixty spin in the center. One shared refuge, four desks.</aac>
 
-"And directly across the street from CCHR so nobody fights morning parking ever again," Chloé beamed, dusting off her palms and leaning down to drop a quick, happy kiss onto the top of Alex's head before heading into the kitchen for a pitcher of sweet lemon iced tea.
+"And directly across the street from CCHR so nobody fights morning parking ever again," Chloé beamed, dusting off her palms and leaning down to drop a quick, happy kiss onto the top of Alex's head before heading into the kitchen—where Alex's blue, Chloé's green, Megan's yellow, and Coquitlam-born Sarah's Pacific-blue-and-forest-green Vancouver Cascades teal ceramic mugs already stood in a proud four-mug row beside the coffee maker—for a pitcher of sweet lemon iced tea.
 
-Spring 2004 had been the happiest academic semester of Alex's life. Sitting side by side in Calculus I, English Composition, and General Biology lab on duplicated schedules—with Chloé working circulation in the CCHR library while Alex reigned over the glass-walled computer lab twenty paces away—he had finished May on the Dean's List without a single dark memory shadowing the stacks. Better yet, without a crisis hanging over their heads, campus life had been full of ordinary college laughter: Sarah Jenkins eating lunch at their sunny window table twice a week while finalizing her autumn transfer into VDU's Psychology program and talking fondly of heading back to the Pacific Northwest after her May 2006 degree, professors sending stumped freshmen straight to Alex's diagnostic station whenever a flash drive corrupted a term paper, and Chloé quizzing him on botanical Latin across the lab bench while they shared pretzel sticks between afternoon sections. Two Saturdays after spring finals, VDU *Magna Cum Laude* graduate Megan wrapped up her spring technical-communication seminar, started her new full-time corporate technical-writing job on Monday, and signed onto their accessible two-bedroom Buckner Boulevard lease on Friday.
+Spring 2004 had been the happiest academic semester of Alex's life. Sitting side by side in Calculus I, English Composition, and General Biology lab on duplicated schedules—with Chloé working circulation in the CCHR library while Alex reigned over the glass-walled computer lab twenty paces away—he had finished May on the Dean's List without a single dark memory shadowing the stacks. Better yet, without a crisis hanging over their heads, campus life had been full of ordinary college laughter: Sarah eating lunch at their sunny window table every Tuesday and Thursday while completing her CCHR transfer credits into VDU's Psychology B.S. program, professors sending stumped freshmen straight to Alex's diagnostic station whenever a flash drive corrupted a term paper, and Chloé quizzing him on botanical Latin across the lab bench while they shared pretzel sticks between afternoon sections. Two Saturdays after spring finals, VDU *Magna Cum Laude* graduate Megan wrapped up her spring technical-communication seminar and started her new full-time corporate technical-writing job, and on Friday all four of them—Alex, Chloé, Megan, and lifelong single-by-choice Sarah—signed onto their ground-floor accessible three-bedroom Buckner Boulevard lease on Day One together, claiming four brass keys, a spacious accessible primary suite for Alex and Chloé, and bright bedrooms down the hall for Megan and Sarah.
 
-"Honestly, look at this view," Megan sighed happily, her <say as="Kwin-zee">Quincy</say> voice warm with satisfaction as she straightened up from her tape measure to peer through the wide bedroom window toward the leafy green crape myrtles bordering Buckner Boulevard. "Zero dorm fire drills at two in the morning, zero <say as="parking">pahking</say> wars, a washer and dryer we don't have to feed quarters into, and my two <say as="wicked smart">wicked smaht</say> study partners ten feet away whenever corporate style guides make my eyes cross."
+"Honestly, look at this setup," Megan sighed happily, her <say as="Kwin-zee">Quincy</say> voice warm with satisfaction as she straightened up from her tape measure beside Sarah to peer through the wide window toward the leafy green crape myrtles bordering Buckner Boulevard. "Zero dorm fire drills at two in the morning, zero <say as="parking">pahking</say> wars, a washer and dryer we don't have to feed quarters into, my lifelong best friend right next door, and three <say as="wicked smart">wicked smaht</say> housemates ten feet away whenever corporate style guides make my eyes cross."
 
-"Wait until you taste Chloé's French-toast Saturdays before you sign a lifetime renewal," Emily Miller called playfully from the hallway as she carried in a stack of folded bath towels with Sophie Mason right behind her holding a framed print of Lake Memphremagog for the living room wall.
+"Plus equal Cascadia hockey representation right here on the East Coast," Sarah grinned, holding up her new brass apartment key beside her Vancouver Cascades lanyard before helping Emily Miller unpack folded bath towels while Sophie Mason centered the framed print of Lake Memphremagog on the living room wall.
 
 "Hey, my French toast got both of us an A in General Biology," Chloé protested from the kitchen doorway, balancing a tray of tall iced-tea glasses clinking with lemon wedges.
 
@@ -7059,7 +7059,7 @@ Spring 2004 had been the happiest academic semester of Alex's life. Sitting side
 
 Not even Portsmouth's last, venomous gasp in early April had managed to dent their peace for more than an afternoon.
 
-Out in the kitchen, James Miller arrived carrying a bakery box of lemon bars under one arm and a slim, crimson-stamped legal folder under the other. As the four of them gathered around the small dining table over cold glasses of tea, James laid the final courier receipt from his downtown Norfolk family-law attorney right in the middle of the placemats.
+Out in the kitchen, James Miller arrived carrying a bakery box of lemon bars under one arm and a slim, crimson-stamped legal folder under the other. As all four housemates and James gathered around the dining table over cold glasses of tea, James laid the final courier receipt from his downtown Norfolk family-law attorney right in the middle of the placemats.
 
 "Officially closed, sealed, and buried," James reported with quiet paternal satisfaction.
 
@@ -7075,9 +7075,9 @@ Chloé exhaled smoothly, resting her left hand—where her slender gold courthou
 
 <aac>Good,</aac> Alex typed briskly, already pivoting toward the thick second folder in his father's briefcase with the eager focus of an engineer tackling a real problem. <aac>Now let's talk about the real boss battle. Pinnacle Health Assurance.</aac>
 
-Megan cracked her knuckles and flipped open her work laptop beside her glass of iced tea. "Oh, I was born ready for this one, cuz," she grinned. "Uncle James got the physical therapist's standing-frame evaluation—documenting passive harnessed weight offloading, hip and hamstring contracture prevention, bone density, and respiratory decompression—plus the speech-language pathologist's report on how your five-year-old USB 1.1 port and dying Communicator XT battery impede equal classroom access, and the vendor quotes for the Quantum Glide powerchair and Quantum Communicator Pro V. They'll probably rubber-stamp a ninety-day denial on round one just to test our stamina—and there's no shot they outlast us. The day they try, Chloé and I are burying their review board under clinical regulatory prose until they wave the white flag."
+Megan cracked her knuckles and flipped open her work laptop beside her glass of iced tea. "Oh, I was born ready for this one, cuz," she grinned. "Uncle James got the physical therapist's standing-frame evaluation—documenting passive harnessed weight offloading, hip and hamstring contracture prevention, bone density, and respiratory decompression—plus the speech-language pathologist's report on how your five-year-old USB 1.1 port and dying Communicator XT battery impede equal classroom access, and the vendor quotes for the Quantum Glide powerchair and Quantum Communicator Pro V. They'll probably rubber-stamp a ninety-day denial on round one just to test our stamina—and there's no shot they outlast us. The day they try, Chloé, Sarah, and I are burying their review board under clinical regulatory prose until they wave the white flag."
 
-For the next three hours, the five of them turned their brand-new kitchen table into a joyful, laser-focused command center, building the durable-medical-equipment dossier that would soon put Alex eye-to-eye with everyone he loved.
+For the next three hours, the four housemates and their parents turned their brand-new kitchen table into a joyful, laser-focused command center, building the durable-medical-equipment dossier that would soon put Alex eye-to-eye with everyone he loved.
 
 ***
 
@@ -7087,23 +7087,23 @@ By a crisp Saturday morning in October 2004, while their formal DME appeal worke
 
 "Mrs. Miller, Mr. Miller—meet your new co-pilot," Mark, the lead technician at Accessible Mobility Solutions, announced warmly, stepping back from a gleaming metallic-silver Holt Wayfarer minivan parked beneath the bright shop lights.
 
-Standing together behind Alex's manual chair—James, Emily, Thomas, Sophie, Megan, and Chloé holding the trade-in title to her faithful old Horizon Avalon—everyone watched in hushed anticipation as Mark pressed a single button on the heavy black keyfob.
+Standing together behind Alex's manual chair—James, Emily, Thomas, Sophie, Megan, Sarah holding her camera ready, and Chloé clutching the trade-in title to her faithful old Horizon Avalon—everyone watched in hushed anticipation as Mark pressed a single button on the heavy black keyfob.
 
 With a smooth, reassuring hydraulic hum, the passenger-side sliding door glided rearward and a wide, non-slip aluminum ramp unfolded cleanly down to the concrete bay floor, accompanied by the subtle lowering of the minivan's rear suspension kneel.
 
-"Fully lowered interior floor from the rear bench all the way up to the front passenger bay," Mark explained, gesturing inside. "Power four-point automatic floor tie-down dock right beside the driver, or center-row travel configuration whenever all three of you ride up front and mid-cabin together. Go ahead and take her up, Alex."
+"Fully lowered interior floor from the rear bench all the way up to the front passenger bay," Mark explained, gesturing inside. "Power four-point automatic floor tie-down dock right beside the driver, or center-row configuration whenever all four housemates ride out together. Go ahead and take her up, Alex."
 
-Alex felt his heartbeat quicken. For nineteen years, every car trip of his life had required someone else's straining back—lifting him across a door sill while someone popped off his quick-release wheels and wrestled his folded frame into a trunk. Looking up at Chloé's shining eyes and Megan's enthusiastic two-thumbs-up, he gripped his push-rims and rolled straight onto the gentle incline.
+Alex felt his heartbeat quicken. For nineteen years, every car trip of his life had required someone else's straining back—lifting him across a door sill while someone popped off his quick-release wheels and wrestled his folded frame into a trunk. Looking up at Chloé's shining eyes, Megan's enthusiastic two-thumbs-up, and Sarah's beaming grin, he gripped his push-rims and rolled straight onto the gentle incline.
 
 Up the ramp he glided—effortlessly, smoothly, entirely under the power of his own two arms—pivoting neatly into the spacious passenger bay until the automatic floor lock clicked home beneath his frame with a solid, confidence-inspiring *clunk*.
 
 Nobody had lifted him. Nobody had dismantled a single bolt of his chair. He was sitting in his own seat, at full window height, right beside the driver's chair.
 
-Chloé climbed behind the steering wheel, blinking back happy tears as she adjusted the rearview mirror and looked straight across the console at her husband. Megan slid into the rear captain's seat behind them and patted Alex's shoulder proudly.
+Chloé climbed behind the steering wheel, blinking back happy tears as she adjusted the rearview mirror and looked straight across the console at her husband. Megan and Sarah slid into the rear captain's seats right behind them, Megan patting Alex's right shoulder proudly while Sarah snapped a joyful keepsake photo of their first full-household roll-in.
 
 <aac>Next stop, CCHR library,</aac> Alex voiced through his communicator, a luminous, triumphant grin breaking across his face. <aac>And as soon as Pinnacle caves on the standing chair, nowhere on the map is out of reach.</aac>
 
-Chloé turned the key, the smooth V6 purred to life, and their silver Holt Wayfarer glided out into the bright autumn morning—carrying the three of them steadily toward Delivery Day.
+Chloé turned the key, the smooth V6 purred to life, and their silver Holt Wayfarer glided out into the bright autumn morning—carrying all four of them steadily toward Delivery Day.
 
 ***
 
@@ -7749,13 +7749,13 @@ She knew the neighborhood like the back of her hand. She made a quick left back 
 
 The drive to Virginia Dominion University was a peaceful, liberating journey. The tension of the confrontation with Vera slowly dissipated, replaced by the easy, familiar comfort of just being with Megan. When they arrived at her apartment-style dorm, Dominion Village, she parked in a visitor spot and led him to the main front office.
 
-Inside, she checked him in with the resident advisor on duty, officially documenting him as her overnight guest for the weekend. Once the paperwork was done, they exited the office and walked around the outside of the brick building to a quieter, residential entrance that was closer to her unit. The building had no central lobby, just long, anonymous hallways.
+Inside the front lobby office, she checked him in with the resident advisor on duty, officially documenting him as her single permitted overnight guest for the weekend. Because the front lobby did not connect internally to the residential wing—and VDU required every resident to personally escort their guests—once the paperwork was done, they exited the lobby doors back outside, came around the brick-and-stucco exterior of the building to the keycard-locked residential entrance, and rolled smoothly down the first-floor hallway to Megan's first-floor one-bedroom apartment.
 
 Megan unlocked her door and pushed it open. "Welcome to my humble abode, kid," she said with a grin.
 
-The apartment was small but cozy and immaculately clean. The front door opened directly into a combined kitchen and dining area. A small but fully equipped kitchen, complete with a stove, microwave, and a full-sized dishwasher, was on the right. Straight ahead was a comfortable living room. To the left of the living room was the door to her bedroom.
+The first-floor one-bedroom unit was compact, cozy, and immaculately clean. The front entry door swung inward directly into the kitchen—equipped along the right wall with a refrigerator, a four-burner stove, a laundry-and-pantry alcove, and a sink peninsula counter separating the kitchen from a square four-chair dining table and the living room straight ahead. Off the right wall of the living room opened the door to Megan's bedroom, with a double-door closet and full bathroom tucked directly off the bedroom inside.
 
-"It's not much, but it's home," she said. "Bedroom's in there, and the bathroom is inside the bedroom to the left."
+"It's not much, but it's home," she said. "Bedroom's right through there, and the bathroom opens straight off the bedroom."
 
 Alex set his overnight bag down, his gaze taking in the space. He immediately needed to use the restroom after the long drive. Megan, seeing the look on his face, understood instantly.
 
@@ -8209,7 +8209,7 @@ Watching her eighteen-year-old cousin carefully untangle the two wired game cont
 
 If she delivered tomorrow morning's intervention all by herself, part of Alex's conflict-averse brain might try to absorb it quietly as just his fiercely protective big cousin worrying over him.
 
-Resting beside the fruit bowl sat her silver flip phone. Thirty minutes down Interstate 264 at her parents' house in Virginia Beach was Megan's lifelong best friend, Sarah Jenkins—who drove herself to and from CCHR every week, saw firsthand what Vera was doing to Alex on campus, and held a bond of unconditional trust with Alex stretching all the way back to five-year-old wooden blocks at Aunt Karen's kitchen table. Under VDU Residence Life's strict one-overnight-guest policy, Sarah couldn't stay the night in the dorm with Alex already registered on Megan's guest pass, though she could still make it up for a couple of hours tonight before the eleven-thirty visitor sign-out and drive back up for breakfast in the morning to give Alex a calm, trusted second opinion.
+Resting beside the fruit bowl sat her silver flip phone. Thirty minutes down Interstate 264 at her parents' house in Virginia Beach was Megan's lifelong best friend, Sarah Jenkins—who drove herself to and from CCHR every week, saw firsthand what Vera was doing to Alex on campus, and held a bond of unconditional trust with Alex stretching all the way back to five-year-old wooden blocks at Aunt Karen's kitchen table. Under VDU Residence Life's strict one-overnight-guest policy, Sarah couldn't stay the night in the dorm with Alex already registered on Megan's weekend pass—and Dominion Village's daily visiting hours ran strictly from ten in the morning to eleven-fifty-nine at night, with the resident required to escort their visitor in and out from the front lobby desk. Even so, Sarah could easily make it up for two and a half hours tonight before the eleven-fifty-nine sign-out and drive back up when visiting hours opened at ten sharp tomorrow morning to give Alex a calm, trusted second opinion.
 
 Looking from her phone back toward Alex waiting patiently on the sofa with two controllers in his lap, Megan weighed whether to keep their healing sanctuary quiet for just the two cousins tonight, or bring Sarah into the dorm before Sunday morning arrived.
 
@@ -8217,18 +8217,18 @@ Looking from her phone back toward Alex waiting patiently on the sofa with two c
 
 #### Story Crossroads — A Trusted Second Opinion in the Dorm: Call Sarah Up From Virginia Beach, or Keep Tonight Just the Two Cousins? {#crossroads-vdu-second-opinion-sarah-2003}
 
-*Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now—and VDU allows only one registered overnight guest. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before visitor curfew and return Sunday morning as a trusted CCHR second opinion.*
+*Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now—and VDU allows only one registered overnight guest, with daily visiting hours from 10:00 AM to 11:59 PM and mandatory resident escort from the front lobby desk around to the first-floor residential entrance. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before 11:59 PM sign-out and return at 10:00 AM Sunday with bagels as a trusted CCHR second opinion.*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
-1. [**Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew)**](#crossroads-path-invite-sarah-vdu-second-opinion) — Bring Megan's lifelong best friend up I-264 with cold chocolate milk before VDU's 11:30 PM visitor curfew and back with Sunday bagels—bringing Vera's Friday accusation and an unspoken three-way blessing out into plain English.
+1. [**Call Sarah for a Trusted Second Opinion (10:00 AM–11:59 PM Escorted Visit)**](#crossroads-path-invite-sarah-vdu-second-opinion) — Sign Megan's lifelong best friend in at the Dominion Village lobby desk with cold chocolate milk before VDU's 11:59 PM visitor cutoff and back at 10:00 AM Sunday with bagels—bringing Vera's Friday accusation, Megan and Sarah's joint winter apartment plan, and an unspoken three-way blessing out into plain English.
 2. [**Keep the Dorm Sanctuary Quiet — Handle Tomorrow's Talk One-on-One**](#crossroads-path-keep-weekend-cousins-only-mainline) — Leave the flip phone on the counter so Alex enjoys an unhurried Saturday evening of Starship Sentinels with his cousin before Megan lays out her post-graduation escape plan over Sunday breakfast.
 
 ***
 
-# Story Path: Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew) {#crossroads-path-invite-sarah-vdu-second-opinion}
+# Story Path: Call Sarah for a Trusted Second Opinion (10:00 AM–11:59 PM Escorted Visit) {#crossroads-path-invite-sarah-vdu-second-opinion}
 
-*Bring Megan's lifelong best friend up I-264 with cold chocolate milk before VDU's 11:30 PM visitor curfew and back with Sunday bagels—bringing Vera's Friday accusation and an unspoken three-way blessing out into plain English.*
+*Sign Megan's lifelong best friend in at the Dominion Village lobby desk with cold chocolate milk before VDU's 11:59 PM visitor cutoff and back at 10:00 AM Sunday with bagels—bringing Vera's Friday accusation, Megan and Sarah's joint winter apartment plan, and an unspoken three-way blessing out into plain English.*
 
 *[← Return to the Story Crossroads](#crossroads-vdu-second-opinion-sarah-2003)*
 
@@ -8240,41 +8240,43 @@ Looking from her phone back toward Alex waiting patiently on the sofa with two c
 
 **Date:** 2003-10-25 at 20:25 America/New_York
 
-![Inside Megan Carter's cozy Dominion Village college apartment living room at Virginia Dominion University on Saturday evening, October 25, 2003, twenty-one-year-old Sarah Jenkins steps smiling across the threshold wearing a yellow visitor pass clipped to her olive jacket collar and carrying a cold half-gallon carton of whole chocolate milk while Megan in a VDU sweatshirt holds three wired controllers beside an angled CRT television and cube console, and eighteen-year-old Alex Miller grins from his spoked manual wheelchair with his beige rubber-bumpered 1999 Quantum Communicator XT laptop angled toward his eyes.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_dominion_village_curfew_pass_sarah_milk.jpg)
+![Inside Megan Carter's cozy first-floor one-bedroom Dominion Village apartment at Virginia Dominion University on Saturday evening, October 25, 2003, twenty-one-year-old Sarah Jenkins steps smiling through the kitchen entry alongside her escort Megan while wearing a yellow visitor pass clipped to her olive jacket collar and carrying a cold half-gallon carton of whole chocolate milk as Megan in a VDU sweatshirt holds three wired controllers beside an angled CRT television and cube console, and eighteen-year-old Alex Miller grins from his spoked manual wheelchair with his beige rubber-bumpered 1999 Quantum Communicator XT laptop angled toward his eyes.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_dominion_village_curfew_pass_sarah_milk.jpg)
 
 #### October 25, 2003, 8:25 PM — Three Controllers & The Curfew Pass
 
-"Tell me you aren't buried in stats homework yet," Megan murmured into her silver flip phone, leaning against the narrow balcony sliding glass door of her Dominion Village apartment so her voice wouldn't carry past the kitchenette counter.
+"Tell me you aren't buried in stats homework yet," Megan murmured into her silver flip phone, stepping quietly beside the single bedroom window of her first-floor one-bedroom Dominion Village apartment with the bedroom door pulled halfway shut so her voice wouldn't carry past the kitchen peninsula to the living room.
 
 Down in Virginia Beach inside her parents' kitchen, Sarah Jenkins set a mug down hard enough to clink over the earpiece. "Just finished the chapter problems five minutes ago, Meg. Why—how's Alex holding up after yesterday?"
 
-"Way better today—he actually laughed out loud last night, wicked crushed the academic fair, and knocked out his whole week of CCHR assignments in the library," Megan said quietly, her native <say as="Kwin-zee">Quincy</say> cadence softening against the balcony glass. "Tomorrow morning I'm laying the winter escape plan on the table, though, and after watching that woman scream *'Don't touch my husband!'* at me on the CCHR curb yesterday, I don't think he should only hear it from his overprotective big cousin. You're with him on that campus every week, Sarah, and he's trusted you almost as long as he's trusted me. Any chance you feel like borrowing the highway for two hours? VDU only allows one overnight guest per apartment and Alex is already registered on my pass, so the lobby desk'll boot you at eleven-thirty sharp, though visitor <say as="parking">pahking</say> out front is wide open and I'd love you back up here for bagels tomorrow morning."
+"Way better today—he actually laughed out loud last night, wicked crushed the academic fair, and knocked out his whole week of CCHR assignments in the library," Megan said quietly, her native <say as="Kwin-zee">Quincy</say> cadence softening beside the bedroom window blinds. "Tomorrow morning I'm laying the winter escape plan on the table, though, and after watching that woman scream *'Don't touch my husband!'* at me on the CCHR curb yesterday, I don't think he should only hear it from his overprotective big cousin. You're with him on that campus every week, Sarah, and he's trusted you almost as long as he's trusted me. Any chance you feel like borrowing the highway for two and a half hours? VDU only allows one overnight guest per apartment and Alex is already registered on my pass, and daily visiting hours run ten in the morning to eleven-fifty-nine at night—plus residents have to escort visitors in and out from the lobby desk, so you'll have to sign back out before midnight. Visitor <say as="parking">pahking</say> out front is wide open, though, and I'd love you back up here when visiting hours open at ten sharp tomorrow morning with bagels."
 
-"Give me thirty-five minutes and unlock a third controller," Sarah answered without a half-second of hesitation. "I'm grabbing my keys and stopping by the corner store for whole chocolate milk on my way to Two-Sixty-Four."
+"Give me thirty-five minutes and unlock a third controller," Sarah answered without a half-second of hesitation. "I'm grabbing my keys and stopping by the corner store for whole chocolate milk on my way to Two-Sixty-Four. I'll ring your flip phone when I pull up out front so you can sign me in."
 
-When a crisp three-beat knock sounded on Megan's apartment door at five past nine, Alex looked up in puzzlement from the sofa where he was calibrating the Kyoto Entertainment Sphere menu. Megan swung the door wide—and standing in the hallway in her olive autumn jacket with a cold half-gallon carton of whole chocolate milk tucked under one arm and a temporary yellow Dominion Village visitor badge clipped to her collar was Sarah Jenkins.
+At two minutes past nine, Megan's silver flip phone chirped once from the kitchen peninsula. Tossing Alex a breezy *"Be right back in two minutes, cuz—gotta grab something by the front office,"* Megan slipped out her front door, walked down the first-floor corridor and out the residential side door, and circled the brick-and-stucco exterior of the building in the crisp October night to the front lobby office—the exact same check-in desk where she had registered Alex on Friday. Inside, she signed Sarah onto the daily visitor log under VDU's ten-to-eleven-fifty-nine visiting hours while the desk clerk clipped a temporary yellow Dominion Village visitor badge onto the collar of Sarah's olive autumn jacket. Because the front lobby did not connect internally to the residential wing and VDU required residents to escort their guests at all times, Megan and Sarah stepped right back outside the lobby doors together, walked around the brick exterior to the keycard-locked residential entrance, and came down the first-floor hallway to Megan's one-bedroom unit.
 
-"Heard two rookies were about to take on the insect fleet without a wingman," Sarah smiled warmly, toeing off her sneakers on the doormat without crowding his space. "Desk clerk downstairs made me swear in blood I'll sign this yellow pass back out before eleven-thirty curfew since your cousin already claimed the VIP overnight slot, so we've got two hours to save the sector."
+When Megan unlocked her front door and swung it open directly into the kitchen at five past nine, Alex looked up in puzzlement from the living room where he was calibrating the Kyoto Entertainment Sphere menu—and spotted Sarah Jenkins stepping smiling over the kitchen threshold right behind Megan with a cold half-gallon carton of whole chocolate milk tucked under one arm and the yellow Dominion Village visitor badge clipped to her collar.
+
+"Heard two rookies were about to take on the insect fleet without a wingman," Sarah smiled warmly, toeing off her sneakers on the kitchen doormat without crowding his space. "Desk clerk in the front lobby made Meg and me swear in blood we'll walk this yellow pass back around the building to sign out before eleven-fifty-nine since your cousin already claimed the VIP overnight slot, so we've got over two and a half hours to save the sector."
 
 Every trace of lingering guardedness vanished from Alex's shoulders at once. Keeping his gaze comfortably on the bright yellow visitor clip and the carton of chocolate milk rather than forcing eye contact, he broke into a wide, unguarded grin and tapped his Quantum Communicator XT on the coffee table.
 
 <aac>You brought whole milk. Wingman status approved. Take Player Three.</aac>
 
-For the next two hours, Megan's small upperclassman living room sounded like Aunt Karen's den back in middle school. With Alex piloting the starship *Vindicator* through dense pixelated asteroid fields while Megan fired plasma torpedoes and Sarah managed shield boosts from the floor cushion beside the coffee table, there was zero performance, zero walking on eggshells, and zero sighing over his typing pauses. When the final alien dreadnought dissolved into triumphant sparks at eleven-ten, all three of them cheered over cold glasses of chocolate milk.
+For the next two and a half hours, Megan's compact first-floor living room sounded like Aunt Karen's den back in middle school. With Alex piloting the starship *Vindicator* through dense pixelated asteroid fields while Megan fired plasma torpedoes and Sarah managed shield boosts from the floor cushion beside the coffee table, there was zero performance, zero walking on eggshells, and zero sighing over his typing pauses. When the final alien dreadnought dissolved into triumphant sparks at eleven-thirty, all three of them cheered over cold glasses of chocolate milk.
 
-At quarter past eleven, glancing respectfully at her watch so Megan's senior Residence Life record stayed spotless, Sarah rinsed her glass at the sink and slipped her jacket back on.
+At eleven-forty—leaving nearly twenty clean minutes before the eleven-fifty-nine daily visitor cutoff so Megan's senior Residence Life record stayed spotless—Sarah rinsed her glass at the peninsula sink and slipped her jacket back on while Megan grabbed her keycard to escort her back around to the front lobby desk.
 
-"Curfew pumpkin hour," Sarah said gently, offering Alex an unhurried fist-bump beside his armrest instead of swooping in uninvited. "Don't start breakfast without me tomorrow, okay? My mom reminded me that bakery off Shore Drive opens at eight, and I'm driving warm cinnamon-raisin bagels back up here by nine-thirty."
+"Almost pumpkin hour," Sarah said gently, offering Alex an unhurried fist-bump beside his armrest instead of swooping in uninvited. "Visiting hours don't open back up until ten sharp tomorrow morning, so don't start breakfast without me, okay? That bakery off Shore Drive opens at eight, and I'll be waiting out by the lobby desk with warm cinnamon-raisin bagels right at ten o'clock."
 
 <aac>Deal. Drive safe, Sarah,</aac> Alex voiced warmly.
 
-Once Sarah signed out downstairs and drove her sedan south toward her parents' house in Virginia Beach, the evening bath and bedtime routine unfolded with the same quiet, restorative dignity as Friday night. Washed clean in warm water scented with green-apple-and-chamomile shampoo and tucked safely into Megan's full-sized bed beside his lifelong protector, Alex drifted off to sleep in minutes—held inside a circle of trust that had suddenly grown twice as wide.
+Once Megan escorted Sarah out the first-floor residential entrance and around the brick exterior to sign her yellow pass out at the front lobby desk—watching Sarah wave from her sedan before heading south toward her parents' house in Virginia Beach—Megan circled back through the residential entrance into her first-floor apartment, and the evening bath and bedtime routine unfolded with the same quiet, restorative dignity as Friday night. Washed clean in warm water scented with green-apple-and-chamomile shampoo in the bathroom off Megan's bedroom and tucked safely into Megan's full-sized bed beside his lifelong protector, Alex drifted off to sleep in minutes—held inside a circle of trust that had suddenly grown twice as wide.
 
 ***
 
-#### October 26, 2003, 9:45 AM — Bagels, The Accusation, & Plain Spoken Rules
+#### October 26, 2003, 10:15 AM — Bagels, The Accusation, & Plain Spoken Rules
 
-Morning sunlight slanted across Megan's small laminate kitchen table onto a paper bakery bag of toasted cinnamon-raisin bagels, whipped cream cheese, and three mugs of hot apple cider. True to her word, Sarah had signed back in at the Dominion Village lobby desk at nine-twenty-five, fresh off the Sunday morning drive up from her parents' house in Virginia Beach.
+Morning sunlight slanted across Megan's square four-chair dining table just past the kitchen peninsula onto a paper bakery bag of toasted cinnamon-raisin bagels, whipped cream cheese, and three mugs of hot apple cider. True to her word, Sarah had pulled into visitor parking right as daily visiting hours opened at ten o'clock sharp; Megan had walked around the building to the front lobby desk to sign her back in, escorted her back outside around the brick corner through the first-floor residential entrance, and within fifteen minutes all three of them were settled around the warm bagels.
 
 Once their plates were half finished, Megan set her butter knife down gently and looked across at her cousin, with Sarah sitting quietly to her left in a soft heather-gray sweater.
 
@@ -8306,7 +8308,7 @@ Megan blinked once—and then turned her head sharply toward Sarah, her eyes wid
 
 Alex frowned slightly behind his frames, tapping a single puzzled question mark onto his screen. <aac>Didn't know what?</aac>
 
-"Hold everything—don't move an inch," Megan said, half-laughing through sudden tears in her eyes as she pushed back her chair, grabbed her MagnaByte laptop and the cordless landline handset off the counter, and set both right in the middle of the kitchen table. "It is six-fifty in the morning in Washington, and I know for a fact our favorite early-bird linguistics nerd is already awake making tea over her flashcards, because you need to hear this in literal plain English straight from all three of us at the exact same time."
+"Hold everything—don't move an inch," Megan said, half-laughing through sudden tears in her eyes as she pushed back her chair, grabbed her MagnaByte laptop and the cordless landline handset off the peninsula counter, and set both right in the middle of the dining table. "It is seven-twenty in the morning in Washington, and I know for a fact our favorite early-bird linguistics nerd is already awake making tea over her flashcards, because you need to hear this in literal plain English straight from all three of us at the exact same time."
 
 Before Alex could guess what was happening, Megan logged into Omni-Q—where Chloé's green flower icon was indeed already lit *Online (Early Study)*—and dialed Lynnwood on speakerphone.
 
@@ -8328,9 +8330,9 @@ Sarah exhaled softly, folding both hands calmly on the tabletop so Alex wouldn't
 
 "Honestly, Alex, I think it's really sweet how fiercely Meg looks out for you," Sarah said quietly, offering Megan an affectionate sideways smile before looking gently back toward Alex. "And because you and I are lifelong friends and *not* family, I actually can step up and make that offer right here on the spot. I'm not looking to compete with Chloé or trap you in drama or tell you what you're allowed to drink or who you're allowed to hug. We're deep friends first, always. I also think you're brilliant, funny, kind, and genuinely attractive—and if you want safe, unhurried physical intimacy with someone you trust completely while Chloé's away at NPU, I'm genuinely on board. With Chloé's blessing and Megan's blessing. And if you *don't* want sex right now—if you just want my friendship and rides to CCHR and stats study tables without ever touching—nothing changes between us by half an inch. Either way, you never have to let Vera mistreat you just to feel wanted."
 
-"And here's the practical half of the rescue plan, cuz," Megan added firmly, leaning forward beside Sarah. "You obviously can't move into Dominion Village right now since VDU dorms are single-occupancy only. What we *can* do starts tomorrow morning. Say the word right now, and Sarah and I will both meet you outside the Kempsville Building at CCHR tomorrow morning at eight-forty so you can end things with Vera in broad daylight with zero chance of her cornering you. You stay safe at home on Lisa Court for the next seven weeks with Sarah watching your back at CCHR every class day, and the week I graduate VDU in December, I'm leasing a real off-campus apartment—and you have an open spot to come live with me starting over Christmas break until you head west to NPU."
+"And here's the practical half of the rescue plan, cuz," Megan added firmly, leaning forward beside Sarah. "You obviously can't move into Dominion Village right now since VDU dorms are single-occupancy only. What we *can* do starts tomorrow morning. Say the word right now, and Sarah and I will both meet you outside the Kempsville Building at CCHR tomorrow morning at eight-forty so you can end things with Vera in broad daylight with zero chance of her cornering you. You stay safe at home on Lisa Court for the next seven weeks with Sarah watching your back at CCHR every class day, and the week I graduate VDU in December, Sarah and I are leasing a real ground-floor off-campus apartment together—and you have an open spot to come live with both of us starting over Christmas break!"
 
-"All four of your parents already back Megan's winter apartment plan a hundred percent, Alex," Chloé added warmly over the speakerphone from Lynnwood. "Whatever you choose with Sarah—intimate safe harbor, pure non-sexual friendship, whatever feels right to your own heart—please let the girls help you get free of Vera."
+"All four of your parents already back Megan and Sarah's winter apartment plan a hundred percent, Alex," Chloé added warmly over the speakerphone from Lynnwood. "Whatever you choose with Sarah—intimate safe harbor, pure non-sexual friendship, whatever feels right to your own heart—please let the girls help you get free of Vera."
 
 ![Around Megan Carter's sunlit Dominion Village dinette table on Sunday morning, October 26, 2003—set with a paper bakery bag of toasted cinnamon-raisin bagels, whipped cream cheese, three mugs of hot spiced cider, a charcoal landline phone on speakerphone, and Megan's early-2000s laptop angled toward the table—twenty-one-year-old Megan Carter and twenty-one-year-old Sarah Jenkins lean forward in warm, zero-pressure solidarity as Megan rests a steady hand beside eighteen-year-old Alex Miller's beige 1999 Quantum Communicator XT laptop while Alex looks down at his keys with misty-eyed relief.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_sunday_bagels_speakerphone_plain_rules.jpg#fullwidth)
 
@@ -8338,9 +8340,9 @@ In the warm Sunday quiet of Megan's kitchen, every lie Vera Kowalski had built o
 
 ***
 
-#### Story Crossroads — Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan's Plan & Sarah's Safe-Harbor Offer? {#crossroads-vdu-sunday-lifeline-decision-2003}
+#### Story Crossroads — Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan & Sarah's Apartment Plan and Safe-Harbor Offer? {#crossroads-vdu-sunday-lifeline-decision-2003}
 
-*Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan's plan to stand beside him at CCHR tomorrow and welcome him into her off-campus apartment after December graduation, and the standing permission he never knew he had from Chloé, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chloé is at NPU.*
+*Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan and Sarah's plan to stand beside him at CCHR tomorrow and welcome him into the ground-floor off-campus apartment they are leasing together after Megan's December graduation, and the standing permission he never knew he had from Chloé, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chloé is at NPU.*
 
 *Select a Story Path below to jump directly to your chosen continuation:*
 
@@ -8370,7 +8372,7 @@ In the warm Sunday quiet of Megan's kitchen, every lie Vera Kowalski had built o
 
 Crisp late-October sunshine gilded the red-brick walkway outside the Kempsville Building at CCHR Virginia Beach when Sarah Jenkins pulled her clean silver Holt sedan into the accessible drop-off zone at eight-thirty-five on Monday morning—right behind Megan Carter's dark-blue sedan, already parked at the curb after an early morning drive down Interstate 264 from Norfolk before her afternoon finance seminar.
 
-Yesterday at eleven-twenty around Megan's Dominion Village kitchen table, Alex hadn't hidden behind silence or half-measures. Wiping his eyes with the back of his sleeve while Chloé listened proudly over the speakerphone from Lynnwood, he had typed two clear sentences on his Quantum Communicator XT—first accepting Megan's Monday-morning shield and post-graduation winter apartment plan, and then looking warmly toward Sarah's hands on the tablecloth to tell her plainly that once Vera was out of his life, he would genuinely like to explore that unhurried, platonic safe harbor together at a pace that felt right to them both. When Megan and Sarah drove down to Lisa Court in a two-car convoy Sunday afternoon and briefed James, Emily, Thomas, and Sophie on the Monday-morning breakup plan, the relief across both households had been palpable.
+Yesterday at eleven-thirty-five around Megan's Dominion Village dining table, Alex hadn't hidden behind silence or half-measures. Wiping his eyes with the back of his sleeve while Chloé listened proudly over the speakerphone from Lynnwood, he had typed two clear sentences on his Quantum Communicator XT—first accepting Megan and Sarah's Monday-morning shield and post-graduation winter apartment plan, and then looking warmly toward Sarah's hands on the tablecloth to tell her plainly that once Vera was out of his life, he would genuinely like to explore that unhurried, platonic safe harbor together at a pace that felt right to them both. When Megan and Sarah drove down to Lisa Court in a two-car convoy Sunday afternoon and briefed James, Emily, Thomas, and Sophie on the Monday-morning breakup plan, the relief across both households had been palpable.
 
 Now, with Megan lifting his ultralight spoked wheelchair frame effortlessly out of Sarah's trunk and Sarah—her Pacific-blue, forest-green, and snow-white Vancouver Cascades enamel pin glinting on her backpack strap—clipping his beige Quantum Communicator XT securely onto his lap tray at the exact upward tilt his eyes preferred, eighteen-year-old Alex rolled smoothly onto the sunlit concrete plaza flanked on his left by Megan and on his right by Sarah.
 
@@ -8472,9 +8474,9 @@ Only on Thanksgiving afternoon—Thursday, November 27, 2003—did the three-tho
 
 Three evenings later over Omni-Q, a second disappointment landed—one Alex accepted without a single complaint so Chloé wouldn't carry guilt into finals week. With peak December cross-country airfares out of Sea-Tac climbing past eight hundred dollars and NPU's linguistics department assigning first-year scholarship assistants a two-week winter-break tape-cataloguing rotation ahead of January fifth classes, Chloé broke the news gently over speakerphone that she wouldn't be able to fly east to Norfolk for Christmas either. Thomas and Sophie Mason promised cheerfully over Sunday supper to mail a priority box of Mémère Madeleine's spices out to Washington so Chloé could join *Le Réveillon* over speakerphone and desktop webcam snapshots when the Leclercs drove down from Stanstead.
 
-Mid-December arrived in a triumphant flurry: straight A's across Alex's freshman CCHR transcript, Megan Carter marching across the VDU convocation floor *Magna Cum Laude* in Corporate Finance while Alex and Sarah cheered from the accessible floor aisle, and Megan picking up the keys to her new off-campus Virginia Beach apartment just ahead of the holidays. Over two steaming mugs of whole-milk hot chocolate in the Lisa Court kitchen after their final Tuesday psychology exam, Sarah reached across the counter and gave Alex's hand an affectionate, unhurried squeeze.
+Mid-December arrived in a triumphant flurry: straight A's across Alex's freshman CCHR transcript, Megan Carter marching across the VDU convocation floor *Magna Cum Laude* in Corporate Finance while Alex and Sarah cheered from the accessible floor aisle, and Megan and Sarah picking up the keys together to their new ground-floor accessible three-bedroom Buckner Boulevard apartment across from CCHR just ahead of the holidays. Over two steaming mugs of whole-milk hot chocolate in the Lisa Court kitchen after their final Tuesday psychology exam, Sarah reached across the counter and gave Alex's hand an affectionate, unhurried squeeze.
 
-"Watching you get your laugh and your confidence back these past seven weeks has been one of my favorite things ever, Alex," Sarah smiled warmly, her hazel eyes clear and completely open. "No matter what winter semester brings—whether you're crashing at Meg's new place two nights a week or counting down the semesters to Puget Sound—you never have to doubt again that you're worthy of being wanted just the way you are."
+"Watching you get your laugh and your confidence back these past seven weeks has been one of my favorite things ever, Alex," Sarah smiled warmly, her hazel eyes clear and completely open. "No matter what winter semester brings—moving into our new Buckner Boulevard place with Meg and me and counting down the semesters to Puget Sound—you never have to doubt again that you're worthy of being wanted just the way you are."
 
 <aac>You gave me back my footing, Sarah. I am always going to be grateful to you,</aac> Alex typed sincerely.
 
@@ -8630,17 +8632,17 @@ Rolling out onto the sunlit brick courtyard of the Municipal Center ten minutes 
 
 **Date:** 2004-06-12 at 14:00 America/New_York
 
-#### One Shared Refuge, Three Desks & Paper Armor
+#### One Shared Refuge, Four Desks & Paper Armor
 
-"Sixteen inches left—hold it—dead-on right there, cuz!" Megan called out, her <say as="Kwin-zee">Quincy</say> cadence bright as she crouched with a yellow steel tape measure in the spare bedroom of their sunlit ground-floor Buckner Boulevard apartment while Chloé and Thomas Mason eased the third matching oak desk flush into their U-shaped workstation layout.
+"Sixteen inches left—hold it—dead-on right there, cuz!" Megan called out, her <say as="Kwin-zee">Quincy</say> cadence bright as she crouched with a yellow steel tape measure in the wide den alcove of their sunlit ground-floor accessible three-bedroom Buckner Boulevard apartment while Chloé, Sarah Jenkins, and Thomas Mason eased the fourth matching oak desk flush into their collaborative four-desk workstation layout.
 
 From the doorway, nineteen-year-old Alex Miller surveyed the room and tapped a satisfied note into his Quantum Communicator XT, freshly revived that week with a factory-sealed replacement battery pack his father had tracked down.
 
-<aac>Perfect clearance. Full three-sixty spin in the center. One shared refuge, three desks.</aac>
+<aac>Perfect clearance. Full three-sixty spin in the center. One shared refuge, four desks.</aac>
 
-"And directly across the street from CCHR so nobody fights morning parking ever again," Chloé beamed, dusting off her palms and leaning down to drop a quick, happy kiss onto the top of Alex's head before heading into the kitchen for a pitcher of sweet lemon iced tea—just as Sarah Jenkins arrived through the open front patio slider carrying two hot pepperoni pizza boxes and a cold half-gallon of whole chocolate milk for housewarming lunch.
+"And directly across the street from CCHR so nobody fights morning parking ever again," Chloé beamed, dropping a quick, happy kiss onto the top of Alex's head while Sarah jingled her new brass apartment key happily and set four signature ceramic mugs—Alex's blue, Chloé's green, Megan's yellow, and Coquitlam-born Sarah's Pacific-blue-and-forest-green Vancouver Cascades teal—in a neat row beside the coffee maker ahead of their housewarming pizza lunch.
 
-Spring 2004 had been the most confident academic semester of Alex's life. Sitting side by side with Chloé in Calculus I, English Composition, and General Biology lab on duplicated schedules—with Chloé working circulation in the CCHR library while Alex reigned over the glass-walled computer lab twenty paces away, and Sarah joining their sunny window table twice a week like the fourth member of their crew while finalizing her autumn transfer into VDU's Psychology program and talking fondly of heading back to the Pacific Northwest once she graduated in May 2006—he had finished May on the Dean's List without a single shadow over the stacks. Once Megan's short winter lease wrapped up in June beside her new full-time corporate technical-writing job, the three housemates had consolidated under one ground-floor roof right across from campus.
+Spring 2004 had been the most confident academic semester of Alex's life. Sitting side by side with Chloé in Calculus I, English Composition, and General Biology lab on duplicated schedules—with Chloé working circulation in the CCHR library while Alex reigned over the glass-walled computer lab twenty paces away, and Sarah sharing their sunny window table twice a week while completing her CCHR transfer credits into VDU's Psychology B.S. program—he had finished May on the Dean's List without a single shadow over the stacks. The moment Megan's short winter lease wrapped up in June beside her new full-time corporate technical-writing job, all four of them—Alex, Chloé, Megan, and lifelong single-by-choice Sarah—had signed their joint three-bedroom Buckner Boulevard lease on Day One together, claiming an accessible primary suite for Alex and Chloé, sunlit bedrooms down the hall for Megan and Sarah, and a four-person household already planning its May 2006 move west to Puget Sound.
 
 Not even Portsmouth's last, venomous gasp in early April had dented their peace for more than forty-eight hours.
 
@@ -8648,7 +8650,7 @@ Five months after Alex had ended things cleanly in the sunlit Kempsville courtya
 
 "Paper armor," Chloé smiled across the kitchen table, tapping her slender gold courthouse band lightly against her glass of iced tea before nodding toward the thick durable-medical-equipment folder beside Megan's laptop. "Now let's go win your standing chair from Pinnacle Health Assurance."
 
-"Zero <say as="parking">pahking</say> headaches across the street and forty pages of clinical specs ready to roll—no shot Pinnacle outlasts this household, cuz," Megan grinned, opening her laptop beside her glass of iced tea.
+"Zero <say as="parking">pahking</say> headaches across the street, four desks humming, and forty pages of clinical specs ready to roll—no shot Pinnacle outlasts this four-roommate household, cuz," Megan grinned, opening her laptop beside Sarah's cognitive-fatigue research notes.
 
 ***
 
@@ -8656,15 +8658,15 @@ Five months after Alex had ended things cleanly in the sunlit Kempsville courtya
 
 By a crisp Saturday morning in October 2004, while their formal clinical DME appeal for the motorized standing Quantum Glide and Quantum Communicator Pro V worked steadily through Pinnacle's review board, the first major piece of physical independence rolled straight out of a clean conversion bay at Accessible Mobility Solutions in Chesapeake.
 
-"Mrs. Miller, Mr. Miller—meet your new co-pilot," lead technician Mark announced warmly, pressing a single button on the keyfob of a gleaming metallic-silver Holt Wayfarer minivan.
+"Mrs. Miller, Mr. Miller—meet your new co-pilot," lead technician Mark announced warmly, pressing a single button on the keyfob of a gleaming metallic-silver Holt Wayfarer minivan as James, Emily, Thomas, Sophie, Megan, Sarah, and Chloé watched proudly behind Alex's chair.
 
 With a smooth hydraulic hum, the passenger-side sliding door glided open, the rear suspension knelt gently, and a wide non-slip aluminum ramp unfolded flush to the concrete bay floor. Without a single person straining a back to lift him across a sill or dismantle his wheels for a trunk, nineteen-year-old Alex gripped his push-rims, rolled effortlessly up the gentle incline under his own power, and clicked cleanly into the automatic four-point floor tie-down dock right beside the driver's chair.
 
-Chloé climbed behind the steering wheel with happy tears shining in her eyes while Megan slid into the rear captain's seat behind them and squeezed Alex's shoulder proudly.
+Chloé climbed behind the steering wheel with happy tears shining in her eyes while Megan and Sarah slid into the rear captain's seats behind them, Megan squeezing Alex's right shoulder proudly as Sarah cheered and snapped a photo of their four-person crew.
 
 <aac>Next stop, Buckner Boulevard,</aac> Alex voiced with a luminous grin. <aac>And as soon as Pinnacle caves on the standing chair, nowhere on the map is out of reach.</aac>
 
-Chloé turned the key, the smooth V6 purred to life, and their silver Holt Wayfarer glided out into the bright autumn morning—carrying their Buckner Boulevard household steadily toward Delivery Day.
+Chloé turned the key, the smooth V6 purred to life, and their silver Holt Wayfarer glided out into the bright autumn morning—carrying all four Buckner Boulevard housemates steadily toward Delivery Day.
 
 ***
 
@@ -8720,7 +8722,7 @@ Over the next three weeks, having zero romantic or sexual obligations to anyone 
 
 Four days after Monday's courtyard confrontation, Vera quietly dropped the Friday Student Development section altogether, erasing the last trace of Portsmouth from Alex's weekly calendar. Free to move entirely at his own unhurried pace while living safely in his adapted bedroom on Lisa Court and counting down toward Megan's December VDU graduation, Alex rediscovered every single rhythm Vera had tried to choke out of him. At noon on Tuesdays and Thursdays in the sunlit Kempsville Building café, he and Sarah drank ice-cold cartons of whole chocolate milk over statistics worksheets, trading dry jokes with two guys from his Computer Science lab without a single glance toward the hallway glass.
 
-True to her Sunday morning promise at Megan's table, Sarah didn't treat him one iota differently for choosing a purely platonic autumn—tugging on her Pacific-blue, forest-green, and snow-white Vancouver Cascades knit toque on chilly mornings, driving them up Interstate 264 in her silver sedan on Friday evenings for three-player *Starship Sentinels* campaigns at Dominion Village, signing her yellow visitor pass out cheerfully at eleven-fifteen before VDU's overnight curfew, and beaming right alongside Megan in every 640x480 USB webcam snapshot Alex sent across Omni-Q during his nightly nine-o'clock speakerphone calls with Chloé in Lynnwood.
+True to her Sunday morning promise at Megan's table, Sarah didn't treat him one iota differently for choosing a purely platonic autumn—tugging on her Pacific-blue, forest-green, and snow-white Vancouver Cascades knit toque on chilly mornings, driving up Interstate 264 in her silver sedan on Friday evenings so Megan could sign her in at the Dominion Village front lobby desk and escort her around the brick exterior to her first-floor apartment for three-player *Starship Sentinels* campaigns, walking back around with Megan to sign her yellow visitor pass out cheerfully at eleven-forty before VDU's eleven-fifty-nine daily visitor cutoff, and beaming right alongside Megan in every 640x480 USB webcam snapshot Alex sent across Omni-Q during his nightly nine-o'clock speakerphone calls with Chloé in Lynnwood.
 
 For the first time since August, eighteen-year-old Alex Miller wasn't surviving college; he was thriving in it—whole, unpressured, and completely himself.
 
@@ -8738,7 +8740,7 @@ Only on Thanksgiving afternoon—Thursday, November 27, 2003—did the three-tho
 
 Three evenings later over Omni-Q, a second calendar disappointment landed—one Alex accepted with steady, uncomplaining grace so Chloé wouldn't carry an ounce of guilt into finals week. With December holiday airfares out of Sea-Tac climbing past eight hundred dollars and NPU's linguistics department assigning first-year scholarship assistants a two-week winter-break audio-archive cataloguing rotation ahead of January fifth classes, Chloé broke the news gently over speakerphone that flying east to Norfolk for Christmas wouldn't work out this winter either. Thomas and Sophie Mason promised cheerfully over Sunday supper to ship a priority box of Mémère Madeleine's spices out to Washington so Chloé could toast *Le Réveillon* over speakerphone and webcam snapshots when the Leclercs drove down from Stanstead.
 
-Throwing himself into December finals, Alex compared Spring 2004 CCHR schedules with Sarah over chocolate milk in the Kempsville café, cheered proudly from the accessible floor aisle of VDU's convocation arena as Megan Carter marched across the stage *Magna Cum Laude* in Corporate Finance, helped celebrate Megan picking up the keys to her new off-campus apartment, and braced himself quietly for his very first Christmas without Chloé next door.
+Throwing himself into December finals, Alex compared Spring 2004 CCHR schedules with Sarah over chocolate milk in the Kempsville café, cheered proudly from the accessible floor aisle of VDU's convocation arena as Megan Carter marched across the stage *Magna Cum Laude* in Corporate Finance, helped celebrate Megan and Sarah picking up the keys together to their new ground-floor accessible three-bedroom Buckner Boulevard apartment across from CCHR, and braced himself quietly for his very first Christmas without Chloé next door.
 
 ***
 
@@ -8866,23 +8868,23 @@ Rolling out onto the sunlit brick courtyard ten minutes later with Sarah snappin
 
 **Date:** 2004-06-12 at 14:00 America/New_York
 
-#### One Shared Refuge, Three Desks & Paper Armor
+#### One Shared Refuge, Four Desks & Paper Armor
 
-"Sixteen inches left—hold it—dead-on right there, cuz!" Megan called out, her <say as="Kwin-zee">Quincy</say> cadence ringing brightly as she crouched with a yellow steel tape measure in the spare bedroom of their sunlit ground-floor Buckner Boulevard apartment while Chloé and Thomas Mason eased the third matching oak desk flush into their U-shaped workstation layout.
+"Sixteen inches left—hold it—dead-on right there, cuz!" Megan called out, her <say as="Kwin-zee">Quincy</say> cadence ringing brightly as she crouched with a yellow steel tape measure in the wide den alcove of their sunlit ground-floor accessible three-bedroom Buckner Boulevard apartment while Chloé, Sarah Jenkins, and Thomas Mason eased the fourth matching oak desk flush into their collaborative four-desk workstation layout.
 
 From the doorway, nineteen-year-old Alex Miller surveyed the room and tapped a satisfied note into his Quantum Communicator XT, freshly revived that week with a factory-sealed replacement battery pack his father had tracked down.
 
-<aac>Perfect clearance. Full three-sixty spin in the center. One shared refuge, three desks.</aac>
+<aac>Perfect clearance. Full three-sixty spin in the center. One shared refuge, four desks.</aac>
 
-"And directly across the street from CCHR so nobody fights morning parking ever again," Chloé beamed, dropping a quick, happy kiss onto the top of Alex's head right as Sarah Jenkins walked through the front patio slider carrying two steaming pizza boxes and cold whole chocolate milk for housewarming lunch.
+"And directly across the street from CCHR so nobody fights morning parking ever again," Chloé beamed, dropping a quick, happy kiss onto the top of Alex's head while Sarah held up her own brass apartment key and lined all four signature ceramic mugs—Alex's blue, Chloé's green, Megan's yellow, and Coquitlam-born Sarah's Pacific-blue-and-forest-green Vancouver Cascades teal—beside the coffee maker ahead of their housewarming pizza lunch.
 
-Spring 2004 had been pure academic sunshine—duplicated schedules side by side in Calculus I, English Composition, and General Biology lab, Chloé working library circulation twenty paces from Alex's glass-walled computer lab diagnostic desk, and Sarah joining their window lunch table twice a week while finalizing her autumn transfer into VDU's Psychology program and talking warmly about heading back home to the Pacific Northwest after her May 2006 degree, right before Megan consolidated her short winter lease onto Buckner Boulevard beside her new full-time corporate technical-writing career.
+Spring 2004 had been pure academic sunshine—duplicated schedules side by side in Calculus I, English Composition, and General Biology lab, Chloé working library circulation twenty paces from Alex's glass-walled computer lab diagnostic desk, and Sarah sharing their window lunch table twice a week while completing her CCHR transfer credits into VDU's Psychology B.S. program. The moment Megan wrapped up her short winter lease in June alongside her new full-time corporate technical-writing career, all four of them—Alex, Chloé, Megan, and lifelong single-by-choice Sarah—signed their joint ground-floor three-bedroom Buckner Boulevard lease on Day One together, claiming an accessible primary suite for Alex and Chloé, bright bedrooms down the hall for Megan and Sarah, and a united household already mapping out its May 2006 move west to Puget Sound.
 
 Even Portsmouth's final, shameless bluff in early April had collapsed in seventy-two hours flat. Five months after Alex had ended things cleanly outside the Kempsville Building flanked by Megan and Sarah, a desperate, pregnant Vera Kowalski and her mother Robyn had hired a cautious Portsmouth attorney to mail a brazen paternity-support demand letter to Lisa Court. Armed with Alex's clinical urology panel confirming congenital azoospermia—total biological infertility—alongside an immediate demand for court-supervised prenatal DNA exclusion testing and sworn October eyewitness affidavits from Megan and Sarah, James Miller's downtown Norfolk family-law counsel forced Vera's lawyer to withdraw on the spot and served a permanent Cease and Desist notice barring Portsmouth from ever contacting their family again.
 
 "Paper armor," Chloé smiled across the kitchen table, tapping her gold courthouse band lightly against her glass of iced tea before nodding toward the thick durable-medical-equipment binder beside Megan's laptop. "Now let's go win your standing chair from Pinnacle Health Assurance."
 
-"Zero <say as="parking">pahking</say> headaches across the street and forty pages of clinical specs ready to roll—no shot Pinnacle outlasts this crew," Megan grinned, cracking her knuckles over her keyboard.
+"Zero <say as="parking">pahking</say> headaches across the street, four desks in the den, and forty pages of clinical specs ready to roll—no shot Pinnacle outlasts this four-roommate crew," Megan grinned, cracking her knuckles over her keyboard beside Sarah's psychology research notes.
 
 ***
 
@@ -8890,15 +8892,15 @@ Even Portsmouth's final, shameless bluff in early April had collapsed in seventy
 
 By a crisp Saturday morning in October 2004, while their formal clinical DME appeal for the motorized standing Quantum Glide and Quantum Communicator Pro V advanced steadily through Pinnacle's review calendar, the first major piece of physical independence rolled straight out of Accessible Mobility Solutions in Chesapeake.
 
-"Mrs. Miller, Mr. Miller—meet your new co-pilot," lead technician Mark announced warmly, pressing a single button on the keyfob of a gleaming metallic-silver Holt Wayfarer minivan.
+"Mrs. Miller, Mr. Miller—meet your new co-pilot," lead technician Mark announced warmly, pressing a single button on the keyfob of a gleaming metallic-silver Holt Wayfarer minivan as James, Emily, Thomas, Sophie, Megan, Sarah, and Chloé watched proudly behind Alex's chair.
 
 With a smooth hydraulic hum, the passenger-side sliding door glided open, the rear suspension knelt gently, and a wide non-slip aluminum ramp unfolded flush to the concrete bay floor. Gripping his push-rims, nineteen-year-old Alex rolled effortlessly up the gentle incline under his own power and clicked cleanly into the automatic four-point floor tie-down dock right beside the driver's seat without anyone lifting a pound.
 
-Chloé climbed behind the steering wheel blinking back happy tears while Megan slid into the rear captain's seat and squeezed Alex's shoulder proudly.
+Chloé climbed behind the steering wheel blinking back happy tears while Megan and Sarah slid into the rear captain's seats behind them, Megan squeezing Alex's shoulder proudly as Sarah cheered and snapped a keepsake photograph of all four housemates aboard.
 
 <aac>Next stop, Buckner Boulevard,</aac> Alex voiced with a luminous grin. <aac>And as soon as Pinnacle caves on the standing chair, nowhere on the map is out of reach.</aac>
 
-Chloé turned the key, the smooth V6 purred to life, and their silver Holt Wayfarer glided out into the bright autumn morning toward Delivery Day.
+Chloé turned the key, the smooth V6 purred to life, and their silver Holt Wayfarer glided out into the bright autumn morning carrying all four of them toward Delivery Day.
 
 ***
 
@@ -8916,9 +8918,9 @@ Chloé turned the key, the smooth V6 purred to life, and their silver Holt Wayfa
 
 ### Part 5: Two Open Doors & The Quiet House on Lisa Court
 
-**Date:** 2003-10-26 at 11:20 America/New_York
+**Date:** 2003-10-26 at 11:40 America/New_York
 
-#### October 26, 2003, 11:20 AM — Too Heavy to Lift
+#### October 26, 2003, 11:40 AM — Too Heavy to Lift
 
 Hot, silent tears spilled past Alex's lower lashes and dropped onto the wrist rest of his Quantum Communicator XT.
 
@@ -8934,7 +8936,7 @@ Across the small kitchen table, Megan and Sarah exchanged one quiet, heartbroken
 
 "Nobody here is ever going to force your hand, cuz," Megan said softly, reaching over to squeeze his fingers once with steady, unconditional warmth while Chloé murmured a gentle *"We're right here whenever you're ready, mon cher"* over the speakerphone.
 
-"Not by an inch, Alex," Sarah promised quietly, gathering the empty bakery napkins with calm grace before signing her yellow visitor pass out downstairs to drive her silver sedan back to her parents' house in Virginia Beach. "Both doors stay wide open. All you ever have to do is say the word."
+"Not by an inch, Alex," Sarah promised quietly, gathering the empty bakery napkins with calm grace before Megan escorted her back out the first-floor residential entrance and around the brick exterior to sign her yellow visitor pass out at the front lobby desk before driving her silver sedan back to her parents' house in Virginia Beach. "Both doors stay wide open. All you ever have to do is say the word."
 
 ***
 
@@ -8942,7 +8944,7 @@ Across the small kitchen table, Megan and Sarah exchanged one quiet, heartbroken
 
 The afternoon drive south down Interstate 264 to Lisa Court passed in thoughtful, gentle quiet. Inside the Millers' living room, where Megan had phoned ahead from Norfolk before packing the trunk, James, Emily, Thomas, and Sophie were all waiting with the same steady, unified love.
 
-"Megan filled us in on your talk this morning, son," James said quietly, resting a warm hand on Alex's shoulder. "We just want you to hear from all four of us that her winter apartment offer—and our backing whenever you're ready to step away from Vera—is one hundred percent real."
+"Megan filled us in on your talk this morning, son," James said quietly, resting a warm hand on Alex's shoulder. "We just want you to hear from all four of us that her and Sarah's winter apartment offer—and our backing whenever you're ready to step away from Vera—is one hundred percent real."
 
 Alex gave one small, grateful nod, unable to trust his throat or his hands with a longer reply. At the front door, Megan wrapped him in one last, tight, grounding hug before walking down the wooden porch ramp to her sedan.
 
@@ -8956,7 +8958,7 @@ The second Megan's taillights rounded the brick-ranch curve of Lisa Court and di
 
 ***
 
-*End of Story Path: Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew). [← Return to the Story Crossroads](#crossroads-vdu-second-opinion-sarah-2003)*
+*End of Story Path: Call Sarah for a Trusted Second Opinion (10:00 AM–11:59 PM Escorted Visit). [← Return to the Story Crossroads](#crossroads-vdu-second-opinion-sarah-2003)*
 
 # Story Path: Keep the Dorm Sanctuary Quiet — Handle Tomorrow's Talk One-on-One {#crossroads-path-keep-weekend-cousins-only-mainline}
 
@@ -9068,7 +9070,7 @@ Alex blinked up behind his glasses, stunned silent as two months of false scarci
 
 She reached across the table and took his hand. "We have a plan," she said, her voice dropping to an intense, loving whisper. "An escape plan for you. I've already talked about it with all of them—my parents, your parents, and the Masons. Everyone is on board."
 
-She took a deep breath. "I graduate in December. I'll be getting my own apartment, a real one, off-campus. The offer is this: you can come live with me. Starting over Christmas break. You can leave her, and you can come and be safe with me. I will make sure you get to all of your CCHR classes. I will make sure you have the space and peace to get your homework done. I will be your rock, your support, your family, until it's time for you to go and start your real life with Chloé at NPU."
+She took a deep breath. "I graduate in December. Sarah and I are getting an apartment together, a real one, off-campus. The offer is this: you can come live with both of us. Starting over Christmas break. You can leave her, and you can come and be safe with us. Sarah and I will make sure you get to all of your CCHR classes. We will make sure you have the space and peace to get your homework done. We will be your rock, your support, your family, until it's time for all of us to start your real life with Chloé."
 
 She squeezed his hand, her gaze intense. "There's a song by Kat Miles & The Resistors, 'Your Constant North,' you know the one. That's what I'll be for you, Alex. I will stand by you, every step of the way, to get you out of this. You just have to say the word."
 
@@ -9572,7 +9574,7 @@ He typed on his AAC: <aac><lang="fr-CA" trans="Yes, Chloé. Your plans are good.
 
 The GPS chimed in again: "<lang="fr-FR" trans="Stay on I-405 North for another twenty kilometers.">Restez sur I-405 Nord pendant encore vingt kilomètres.</lang>"
 
-![Inside Chloé Mason's northbound sedan merging onto Interstate 405 through misty Pacific Northwest evergreens beneath a green overhead freeway sign reading I-405 NORTH — BELLEVUE / LYNNWOOD on Wednesday morning, November 26, 2003, eighteen-year-old Chloé drives steadily with a compact 2003 dashboard GPS unit angled toward her eyes while pale, recovering eighteen-year-old Alex Miller sits wrapped in a warm plaid wool blanket in the passenger seat with tears of relief behind his glasses and his beige 1999 Quantum Communicator XT laptop open on his lap angled toward his eyes.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_i405_north_bellevue_french_gps_rescue.jpg#fullwidth)
+![Seen from the rear seat looking forward between both front bucket seatbacks and headrests inside Chloé Mason's northbound left-hand-drive sedan merging onto Interstate 405 through misty Pacific Northwest evergreens beneath a green overhead freeway sign reading 405 NORTH — BELLEVUE / LYNNWOOD on Wednesday morning, November 26, 2003, eighteen-year-old Chloé drives steadily forward in her buckled three-point seatbelt with a compact 2003 dashboard GPS unit angled toward her eyes while pale, recovering eighteen-year-old Alex Miller sits buckled forward in the front passenger seat wrapped in a warm plaid wool blanket, turning his head slightly toward her with quiet relief behind his wire-rimmed glasses.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2003_i405_north_bellevue_french_gps_rescue.jpg#fullwidth)
 
 Chloé smiled faintly. "<lang="fr-CA" trans="Twenty kilometers, Alex. Soon, you will truly be home. In our little sanctuary in Lynnwood.">Vingt kilomètres, Alex. Bientôt, tu seras vraiment chez toi. Dans notre petit sanctuaire à Lynnwood.</lang>"
 
@@ -9789,9 +9791,9 @@ Three firm knocks sounded against the apartment door on 196th Street Southwest a
 
 "Oh, sweetheart—let me look at you," Emily whispered, dropping her carry-on tote right inside the entryway to kneel carefully beside Alex's wheelchair, cradling his freshly shaved, rested cheeks between her cold palms before drawing him into a gentle, fierce embrace. Right behind her came James Miller wheeling two heavy hardshell cases containing Alex's custom desktop tower and medical supplies, flanked by Thomas and Sophie Mason carrying insulated pharmacy pouches and a bakery box from downtown Seattle.
 
-Forty-two hours earlier, sitting wrapped in a plaid blanket beside Chloé's desk after a long, healing afternoon nap, eighteen-year-old Alex had looked at Chloé's stacked North Pacific University linguistics textbooks and typed the bravest counter-proposal of his life: Chloé had worked four years for NPU, Vera Kowalski lived twenty minutes from Lisa Court, and cousin Megan was two short weeks from graduating VDU in December and wrapping up her Norfolk lease in the spring—so what if Chloé didn't give up her scholarship, Alex stayed right here in Puget Sound, and Megan moved out permanently in May?
+Forty-two hours earlier, sitting wrapped in a plaid blanket beside Chloé's desk after a long, healing afternoon nap, eighteen-year-old Alex had looked at Chloé's stacked North Pacific University linguistics textbooks and typed the bravest counter-proposal of his life: Chloé had worked four years for NPU, Vera Kowalski lived twenty minutes from Lisa Court, cousin Megan was two short weeks from graduating VDU in December and wrapping up her Norfolk lease in the spring, and Megan's lifelong best friend Sarah Jenkins—born two hours north in Coquitlam, British Columbia and finishing her CCHR Associate transfer credits in May—was already eager to transfer into a Pacific Northwest psychology program—so what if Chloé didn't give up her scholarship, Alex stayed right here in Puget Sound, and both Megan and Sarah moved out permanently in May to transfer Sarah straight into North Pacific University's Psychology B.S. program?
 
-Once the four parents saw the steady color returning to Alex's face and heard Megan lay out the spring logistics from Norfolk like a seasoned field commander, nobody had argued for returning to Tidewater. Instead, all four parents had booked the earliest Friday morning Gateway Airlines connection into Sea-Tac with everything their son needed to stay.
+Once the four parents saw the steady color returning to Alex's face and heard Megan and Sarah map out the May 2004 relocation from Tidewater like seasoned field commanders, nobody had argued for returning to Virginia. Instead, all four parents had booked the earliest Friday morning Gateway Airlines connection into Sea-Tac with everything their son needed to stay.
 
 Now, after James reassembled Alex's dual-monitor computer rig in the corner and Sophie unpacked three bags of groceries into the tiny kitchen, all six of them gathered around Chloé's desk for the first official order of business.
 
@@ -9803,9 +9805,9 @@ Chloé looked from Alex's quiet, resolute smile up to her father's proud nod and
 
 "<lang="fr-CA" trans="Only because you're staying ten miles up the interstate where I can keep an eye on you, Miller,">Seulement parce que tu restes à dix milles sur l'autoroute où je peux garder un œil sur toi, Miller,</lang>" Chloé teased through happy tears, kissing his temple as Thomas clapped both hands warmly on their shoulders.
 
-By Sunday afternoon—before the four parents flew back east to Virginia—their combined reconnaissance mission half a mile from the Lynnwood Transit Center had delivered an even bigger triumph. Gathered inside the leasing office of a quiet, evergreen-bordered complex called Cedar Park, James and Thomas co-signed a twelve-month lease on a spacious ground-floor accessible two-bedroom apartment featuring zero exterior steps, thirty-six-inch interior doorways, a wide roll-in bathroom layout where Alex would never again have to struggle over a cramped tub rim, and a sunny second bedroom already earmarked for three desks come May.
+By Sunday afternoon—before the four parents flew back east to Virginia—their combined reconnaissance mission half a mile from the Lynnwood Transit Center had delivered an even bigger triumph. Gathered inside the leasing office of a quiet, evergreen-bordered complex called Cedar Park, James and Thomas co-signed a twelve-month lease on a spacious ground-floor accessible three-bedroom corner apartment featuring zero exterior steps, thirty-six-inch interior doorways, a wide roll-in primary bathroom layout where Alex would never again have to struggle over a cramped tub rim, two sunny bedrooms down the hall ready for Megan and Sarah, and a wide sunlit den alcove already earmarked for all four roommates and four matching oak desks come May.
 
-When the property manager handed over the brass apartment keys and stepped out to copy their paperwork, Alex wheeled himself slowly across the fresh beige carpet of the empty living room and down the wide hallway to inspect the bathroom. Stopping beside the roll-under vanity and the level-entry shower stall equipped with factory-mounted stainless grab bars, he sat very still for a long moment. Only forty-eight hours earlier on 196th Street, Chloé had strained every muscle in her back helping him pivot awkwardly over a narrow porcelain tub edge while his healing skin ached.
+When the property manager handed over four freshly cut brass apartment keys and stepped out to copy their paperwork, Alex wheeled himself slowly across the fresh beige carpet of the empty living room and down the wide hallway to inspect the bathroom. Stopping beside the roll-under vanity and the level-entry shower stall equipped with factory-mounted stainless grab bars, he sat very still for a long moment. Only forty-eight hours earlier on 196th Street, Chloé had strained every muscle in her back helping him pivot awkwardly over a narrow porcelain tub edge while his healing skin ached.
 
 James walked quietly up behind him, resting a warm hand on his son's shoulder while Chloé and Emily watched from the hall.
 
@@ -9833,7 +9835,7 @@ Five days before New Year's Day, Cedar Park burst into joyous East Coast noise w
 
 Around their new dining table beneath freshly hung holiday lights, the family addressed the single remaining vulnerability of living three thousand miles west of Virginia: Washington hospital next-of-kin rights and future spousal health coverage. "No shot any emergency-room clerk out here ever tells this family to wait in the hall, cuz," Megan declared with fierce <say as="Kwin-zee">Quincy</say> loyalty, tapping the velvet ring box already tucked inside her coat pocket. On December 30, 2003, inside a wood-paneled civil chamber at the Snohomish County Courthouse in Everett with snow dusting the distant Cascade foothills, Chloé wore a winter-blue wool dress, Alex wore a pressed charcoal blazer, and Best Woman Megan proudly handed over two simple gold bands.
 
-"<lang="fr-CA" trans="Mrs. Chloé Miller of Lynnwood, Washington,">Madame Chloé Miller de Lynnwood, Washington,</lang>" Chloé whispered proudly against Alex's cheek afterward over steaming clam chowder on the Everett waterfront. "<lang="fr-CA" trans="Has a pretty good ring to it, eh?">Ça sonne plutôt bien, hein?</lang>"
+"<lang="fr-CA" trans="Mrs. Chloé Miller of Lynnwood, Washington,">Madame Chloé Miller de Lynnwood, Washington,</lang>" Chloé whispered proudly against Alex's cheek afterward over steaming clam chowder on the Everett waterfront—right before Megan's flip phone rang with a jubilant speakerphone toast from Virginia Beach, where childhood best friend Sarah Jenkins cheered their Snohomish vows in both English and fluent Canadian French, waved her freshly submitted NPU junior-transfer application over the line, and swore she was counting down the five short months until May 2004 when she and Megan would board their Sea-Tac flight together to move into Cedar Park for good. "<lang="fr-CA" trans="Has a pretty good ring to it, eh?">Ça sonne plutôt bien, hein?</lang>"
 
 That Pacific Northwest fortress proved its worth sooner than anyone expected.
 
@@ -9843,87 +9845,91 @@ Alex didn't lose a single hour of class, and he never came within two thousand f
 
 From downtown Norfolk, James Miller's family-law attorney answered Vera's bluff with devastating legal precision—attaching Alex's certified Seattle urology records from Nurse Sylvie's clinic confirming congenital azoospermia alongside a court-supervised interstate buccal DNA swab collected painlessly at a Lynnwood lab two blocks from Cedar Park. When the genetic exclusion came back at an indisputable zero percent, James's attorney served a permanent, legally binding Cease and Desist order barring Vera and Robyn Kowalski from any contact across all fifty states.
 
-When Alex hung up the speakerphone in his sunlit Lynnwood office that Tuesday afternoon, evergreen branches swaying peacefully outside the glass slider and Chloé smiling across her NPU phonetics binder beside him, the ghost of Virginia's darkest autumn simply vanished—leaving nothing ahead of them except May and Megan's arrival.
+When Alex hung up the speakerphone in his sunlit Lynnwood office that Tuesday afternoon, evergreen branches swaying peacefully outside the glass slider and Chloé smiling across her NPU phonetics binder beside him, the ghost of Virginia's darkest autumn simply vanished—leaving nothing ahead of them except May and Megan and Sarah's arrival.
 
-# Three Musketeers in Cascadia
+# Four Musketeers in Cascadia
 
 ## Nonstop to Sea-Tac & Standing Early
 
-### TAPS Route 535, Megan's Sea-Tac Arrival & Delivery Day West
+### TAPS Route 535, Megan & Sarah's Sea-Tac Arrival & Delivery Day West
 
 **Date:** 2004-05-16 at 14:30 America/Los_Angeles
 
-![Inside the sunlit glass-walled arrivals hall at Seattle-Tacoma International Airport in May 2004 with evergreen hills outside, VDU Magna Cum Laude graduate Megan Carter drops her rolling suitcase to sweep nineteen-year-old Alex Miller in his manual wheelchair and Chloé Mason in her NPU sweatshirt into a joyful three-person reunion hug.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_seatac_arrival_megan_joins_lynnwood.jpg)
+![Inside the sunlit glass-walled arrivals hall at Seattle-Tacoma International Airport in May 2004 with evergreen hills outside, VDU Magna Cum Laude graduate Megan Carter and Coquitlam-born best friend Sarah Jenkins wearing her Pacific-blue-and-forest-green Vancouver Cascades pin and toque drop their rolling suitcases to sweep nineteen-year-old Alex Miller in his manual wheelchair and Chloé Mason in her NPU sweatshirt into a joyful four-person reunion hug.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_seatac_arrival_megan_joins_lynnwood.jpg)
 
 #### Kneeling Ramps & Sea-Tac Reunion
 
 "Flight 418 from Norfolk via Chicago Midway is now on final approach at Gate B7," the concourse chime echoed across the soaring glass-walled arrivals hall at Seattle-Tacoma International Airport.
 
-Waiting just outside the security ropes with evergreen hills shimmering beyond the tall terminal windows, nineteen-year-old Alex Miller adjusted the handmade cardboard welcome sign balanced across his lap—lettered in Chloé's neat purple marker with *OFFICIALLY DONE WITH NORFOLK — WELCOME HOME, MEG!*—while Chloé bounced on the balls of her sneakers beside him in her faded purple-and-gold North Pacific University sweatshirt.
+Waiting just outside the security ropes with evergreen hills shimmering beyond the tall terminal windows, nineteen-year-old Alex Miller adjusted the handmade cardboard welcome sign balanced across his lap—lettered in Chloé's neat purple marker with *WELCOME HOME, MEG & SARAH!*—while Chloé bounced on the balls of her sneakers beside him in her faded purple-and-gold North Pacific University sweatshirt.
 
-Getting themselves down to Sea-Tac without owning an accessible van yet hadn't even required a taxi. Over the past four months of Winter and Spring Quarters, Puget Sound's public transit network had unlocked a daily independence Alex had never tasted back east. Every weekday morning, Alex and Chloé rolled ten flat minutes from Cedar Park to the Lynnwood Transit Center, where every single articulated coach on TAPS Route 535 and TAPS Route 112 knelt smoothly at the curb with an automatic flip-out front ramp. Chloé rode south to NPU's leafy Seattle quad for linguistics and archival science while Alex rode ten minutes north to his accessible systems-programming labs—meeting back at the transit bays each afternoon with iced coffees and zero reliance on anyone else's trunk.
+Getting themselves down to Sea-Tac without owning an accessible van yet hadn't even required a taxi. Over the past four months of Winter and Spring Quarters, Puget Sound's public transit network had unlocked a daily independence Alex had never tasted back east. Every weekday morning, Alex and Chloé rolled ten flat minutes from their three-bedroom Cedar Park apartment to the Lynnwood Transit Center, where every single articulated coach on TAPS Route 535 and TAPS Route 112 knelt smoothly at the curb with an automatic flip-out front ramp. Chloé rode south to NPU's leafy Seattle quad for linguistics and archival science while Alex rode ten minutes north to his accessible systems-programming labs—meeting back at the transit bays each afternoon with iced coffees and zero reliance on anyone else's trunk.
 
-Still, two musketeers had always been missing their third.
+Still, two bedrooms down the wide hallway had been waiting all winter for the other half of their four-person household.
 
-Twenty-six hours earlier in Virginia, twenty-two-year-old VDU Magna Cum Laude graduate Megan Carter had handed in the apartment keys on her Norfolk spring lease after wrapping up her post-graduate technical-communication seminar, hugged all four teary-eyed parents goodbye after dinner on Lisa Court, and boarded the dawn Gateway Airlines flight west with two checked suitcases and ten boxes already rolling across the plains via freight carrier.
+Twenty-six hours earlier in Virginia, twenty-two-year-old VDU Magna Cum Laude graduate Megan Carter had handed in the keys on her Norfolk spring lease right as lifelong best friend Sarah Jenkins—happily single by choice right alongside Megan, newly accepted into North Pacific University's upper-division Psychology B.S. program after completing her CCHR Associate transfer credits, and eager to live two hours south of her Coquitlam, British Columbia birthplace—packed up her bedroom in Virginia Beach. After hugging their teary-eyed parents goodbye over dinner on Lisa Court, both best friends had boarded the dawn Gateway Airlines flight west with four checked suitcases and freight pallets already rolling toward Snohomish County.
 
-Suddenly, a wave of deplaning passengers spilled up the escalator from the underground train—and right at the front strode Megan in jeans, sneakers, and a Boston Brawlers cap, hauling an overstuffed rolling Pullman bag.
+Suddenly, a wave of deplaning passengers spilled up the escalator from the underground train—and right at the front strode Megan in jeans, sneakers, and a Boston Brawlers cap side by side with blonde Sarah wearing a Pacific-blue-and-forest-green Vancouver Cascades pin on her denim jacket and her Cascades knit toque tucked through her backpack strap, each hauling an overstuffed rolling Pullman bag.
 
-The instant she spotted the sign on Alex's lap, Megan let go of the telescoping handle entirely. Her suitcase thumped upright on the terrazzo as she sprinted the last fifteen feet, dropped to one knee between them, and swept both Alex and Chloé into a breathless, laughing three-person reunion hug.
+The instant they spotted the sign on Alex's lap, Megan and Sarah let go of their telescoping handles in simultaneous unison. Both suitcases thumped upright on the terrazzo as the two best friends sprinted the last fifteen feet, dropped to their knees on either side of Alex's chair, and swept both Alex and Chloé into a breathless, laughing four-person reunion hug.
 
-"We did it, cuz!" Megan gasped against Alex's shoulder while Chloé wrapped an arm tightly around both of their necks. "No more countdown calendars, no more three-hour time-zone math—I live here now!"
+"We did it, cuz!" Megan gasped against Alex's right shoulder while Sarah wrapped her arms warmly around Chloé and Alex's left shoulder. "No more countdown calendars, no more three-hour time-zone math—both of us live here now!"
 
-Alex's eyes shone bright behind his glasses. Freeing one hand just enough to tap his Quantum Note, he let the cheerful voice ring out right in her ear.
+"Smell that Puget Sound cedar air, Meg—practically home turf, eh!" Sarah beamed through bright, happy tears before greeting Chloé in effortless Canadian French.
 
-<aac>About time, cuz. Desk three has been collecting dust since January.</aac>
+Alex's eyes shone bright behind his glasses. Freeing one hand just enough to tap his Quantum Note, he let the cheerful voice ring out between them.
 
-Megan pulled back just far enough to ruffle his hair and grin at Chloé, her South Shore <say as="Kwin-zee">Quincy</say> cadence bright with excitement. "Lead the way to these legendary TAPS buses, kids. Show the rookie how Cascadia rolls."
+<aac>About time, you two. Desks three and four have been collecting dust since January.</aac>
 
-Fifteen minutes later out at the airport transit island, Megan stood in open-mouthed East Coast amazement as a sleek blue-and-white articulated coach hissed smoothly down onto its air suspension right flush with the yellow tactile curb strip. With a single press of the operator's dash switch, the wide front ramp flipped cleanly onto the concrete.
+Megan pulled back just far enough to ruffle his hair and grin across at Chloé and Sarah, her South Shore <say as="Kwin-zee">Quincy</say> cadence bright with excitement. "Lead the way to these legendary TAPS buses, kids. Show the East Coast rookies how Cascadia rolls."
 
-Without needing Chloé to touch his push-handles or Megan to steady a single caster, Alex wheeled briskly up the gentle incline, maneuvered backward into the forward securement bay with practiced ease, clicked the automatic restraint lock into place, and dropped a neat handful of quarters from his jacket pocket into the farebox with a crisp metallic *clink*.
+Fifteen minutes later out at the airport transit island, Megan and Sarah stood in open-mouthed amazement as a sleek blue-and-white articulated coach hissed smoothly down onto its air suspension right flush with the yellow tactile curb strip. With a single press of the operator's dash switch, the wide front ramp flipped cleanly onto the concrete.
 
-"Okay, show-off," Megan laughed, stowing her Pullman bag in the luggage rack and dropping onto the flip-down side bench right beside his left wheel while Chloé claimed the seat across the aisle. "Back in Norfolk we had to pray the hydraulic stairwell lift didn't jam halfway up in the rain, and out here my <say as="wicked smart">wicked smaht</say> cousin is boarding faster than people with carry-on bags—and zero <say as="parking">pahking</say> headaches!"
+Without needing Chloé to touch his push-handles or Megan or Sarah to steady a single caster, Alex wheeled briskly up the gentle incline, maneuvered backward into the forward securement bay with practiced ease, clicked the automatic restraint lock into place, and dropped a neat handful of quarters from his jacket pocket into the farebox with a crisp metallic *clink*.
 
-<aac>Wait until you see the transfer up at Lynnwood Transit Center,</aac> Alex grinned, tapping his Quantum Note as the coach merged smoothly onto Interstate 5 North past emerald hillsides. <aac>TAPS Route 535 runs straight down to Bellevue and Redmond every twenty minutes, and TAPS Route 112 drops me right at the computer science lab door. Zero begging for rides.</aac>
+"Okay, show-off," Megan laughed, stowing their Pullman bags in the luggage rack with Sarah and dropping onto the flip-down side bench right beside his left wheel while Chloé and Sarah claimed the two seats directly across the aisle. "Back in Norfolk we had to pray the hydraulic stairwell lift didn't jam halfway up in the rain, and out here my <say as="wicked smart">wicked smaht</say> cousin is boarding faster than people with carry-on bags—and zero <say as="parking">pahking</say> headaches!"
 
-"Music to a commuter's ears," Chloé beamed across the aisle, reaching over to tap her sneaker playfully against Alex's footrest. "Plus, tonight I'm making Mémère Madeleine's *pâté chinois* in honor of all three roommates finally living in the same zip code."
+<aac>Wait until you see the transfer up at Lynnwood Transit Center,</aac> Alex grinned, tapping his Quantum Note as the coach merged smoothly onto Interstate 5 North past emerald hillsides. <aac>TAPS Route 535 runs straight down to Bellevue and Redmond every twenty minutes, the 800-series express shoots Chloé and Sarah right to the NPU quad, and TAPS Route 112 drops me right at the computer science lab door. Zero begging for rides.</aac>
+
+"Music to two NPU commuters' ears," Chloé beamed across the aisle, bumping shoulders happily with her new campus transit partner Sarah. "Plus, tonight I'm making Mémère Madeleine's *pâté chinois* in honor of all four housemates finally living under one roof."
 
 "Wicked good deal," Megan declared, leaning her head back happily against the transit window as downtown Seattle's towers glided past across the water, crowned by the silver needle of the Century Spire. "Though fair warning, Mason—starting tomorrow morning, the Brawlers pennant goes up over desk number three."
 
+"Right next to the Vancouver Cascades banner over desk number four, eh," Sarah shot back cheerfully, high-fiving Chloé across the armrest to cement their two-Canadian household alliance on Day One.
+
 ***
 
-#### Redmond Tech Writer, The Silver Wayfarer & Delivery Day West
+#### Redmond Tech Writer, NPU Psych, The Silver Wayfarer & Delivery Day West
 
-Having Megan Carter permanently under their Cedar Park roof acted like strapping a rocket booster onto their household.
+Having both Megan Carter and Sarah Jenkins permanently under their three-bedroom Cedar Park roof—with four brass keys on the entry hook, four matching oak desks arranged in a collaborative square in the den alcove, and four signature ceramic mugs lined up beside the coffee maker in Alex's blue, Chloé's green, Megan's yellow, and Sarah's Pacific-blue-and-forest-green teal—acted like strapping twin rocket boosters onto their household.
 
-Before June was out, Megan's VDU business-and-technical portfolio landed her a full-time junior technical-writing position across Lake Washington on Quantum Corporation's sprawling wooded campus in Redmond—riding TAPS Route 535 right from Lynnwood on commuter mornings and coming home buzzing with insider previews of upcoming developer tools that made Alex's programmer eyes light up across the dinner table.
+Before June was out, Megan's VDU business-and-technical portfolio landed her a full-time junior technical-writing position across Lake Washington on Quantum Corporation's sprawling wooded campus in Redmond—riding TAPS Route 535 right from Lynnwood on commuter mornings—while Sarah dove straight into her junior-year Psychology coursework alongside Chloé at North Pacific University and picked up a part-time Snohomish County community behavioral-health outreach fellowship ten minutes from Cedar Park.
 
-By October 2004, pooling Megan's steady Redmond paycheck with Chloé's campus archival fellowship and a proud matching gift from the Millers and Masons back in Virginia, the trio walked into a Pacific Northwest mobility dealership in Bellevue and drove home in a gleaming metallic-silver Holt Wayfarer minivan equipped with a lowered floor, power sliding side door, and fold-out aluminum passenger ramp. Watching Alex roll smoothly up into the passenger co-pilot lock-down bay on his own without anyone ever lifting his frame again turned rainy Saturday grocery runs and weekend scenic drives along Puget Sound into effortless joy.
+By October 2004, pooling Megan's steady Redmond paycheck with Chloé's archival fellowship, Sarah's outreach stipend, and a proud matching gift from their families back in Virginia, the four housemates walked into a Pacific Northwest mobility dealership in Bellevue and drove home together in a gleaming metallic-silver Holt Wayfarer minivan equipped with a lowered floor, power sliding side door, and fold-out aluminum passenger ramp. Watching Alex roll smoothly up into the passenger co-pilot lock-down bay on his own while Megan and Sarah cheered from the middle captain's seats turned rainy Saturday grocery runs and weekend drives along Puget Sound into effortless joy.
 
-Then Megan set her sights on Pinnacle Health Assurance.
+Then all four of them set their sights on Pinnacle Health Assurance.
 
 Just as Alex's aging five-year-old Quantum Communicator XT began losing battery charge mid-lecture and manual pushing wore at his shoulders, Pinnacle's out-of-state review desk issued its boilerplate first-round rejection of his durable-medical-equipment request—declaring a motorized standing function "convenience rather than medical necessity."
 
-Megan didn't even blink. Sitting at her corner of their U-shaped three-desk office with Washington State's consumer insurance statutes open beside her Redmond style manual, she teamed up with Alex's Seattle rehabilitation physician and Chloé's meticulous daily logs to file an expedited external independent review under Washington's strict patient-protection code. Faced with mandatory statutory timelines, bone-density and circulation documentation from Seattle specialists, and forty pages of surgical regulatory citations, Pinnacle Health Assurance folded five months faster than East Coast averages.
+Megan didn't even blink. Sitting at her corner of their four-desk office with Washington State's consumer insurance statutes open beside her Redmond style manual, she teamed up with Alex's Seattle rehabilitation physician, Chloé's meticulous daily logs, and Sarah's university psychology citations on assistive communication latency to file an expedited external independent review under Washington's strict patient-protection code. Faced with mandatory statutory timelines, bone-density and circulation documentation from Seattle specialists, and forty pages of surgical regulatory citations, Pinnacle Health Assurance folded five months faster than East Coast averages.
 
-On a bright Saturday morning in April 2005—with James, Emily, Thomas, and Sophie beaming live on a wide-screen video link propped on the Cedar Park pass-through counter—local mobility technician Dave finished bolting a brand-new Quantum Communicator Pro V running Quantum OS XN Professional onto the swing-away mount of a sleek matte-black Quantum Glide standing powerchair. Kneeling by the footplate, Dave strapped Alex's sneakers into the contoured heel cups, swung the heavy steel anterior knee-block bar across his shins until the molded foam bolsters clicked locked below his kneecaps, and checked the snug fit of his wide pelvic belt and four-point padded chest harness so the chair's eighty-degree reclined column would carry every pound of his weight without asking his legs to hold him up.
+On a bright Saturday morning in April 2005—with the cordless landline handset propped on speakerphone on the Cedar Park pass-through counter so James, Emily, Thomas, and Sophie could listen in live from Virginia Beach while Sarah stood ready at the desktop PC to email 640-by-480 USB webcam snapshots east—local mobility technician Dave finished bolting a brand-new Quantum Communicator Pro V running Quantum OS XN Professional onto the swing-away mount of a sleek matte-black Quantum Glide standing powerchair. Kneeling by the footplate, Dave strapped Alex's sneakers into the contoured heel cups, swung the heavy steel anterior knee-block bar across his shins until the molded foam bolsters clicked locked below his kneecaps, and checked the snug fit of his wide pelvic belt and four-point padded chest harness so the chair's eighty-degree reclined column would carry every pound of his weight without asking his legs to hold him up.
 
-"All supports locked green—right-side toggle, Mr. Miller," Dave said warmly, stepping back toward the hallway to give the three of them the room. "Take her up."
+"All supports locked green—right-side toggle, Mr. Miller," Dave said warmly, stepping back toward the hallway to give the four housemates the room. "Take her up."
 
-Heart thumping hard against the padded chest strap, twenty-year-old Alex looked from Chloé's clasped hands to Megan's fierce, proud smile—and pushed the toggle forward.
+Heart thumping hard against the padded chest strap, twenty-year-old Alex looked across Chloé's clasped hands, Megan's fierce smile, and Sarah's shining eyes—and pushed the toggle forward.
 
-Whisper-quiet anti-shear actuators engaged beneath him. Smoothly, cradling his pelvis, shins, and back firmly into the eighty-degree cushioned column, the Quantum Glide rose upward until Alex stood securely supported on the Cedar Park living room rug, evergreen treetops level with his gaze outside the window—and Chloé's wet, radiant hazel eyes directly level with his own.
+Whisper-quiet anti-shear actuators engaged beneath him, audible even over the cordless speakerphone mic on the counter. Smoothly, cradling his pelvis, shins, and back firmly into the eighty-degree cushioned column, the Quantum Glide rose upward until Alex stood securely supported on the Cedar Park living room rug, evergreen treetops level with his gaze outside the window—and Chloé's wet, radiant hazel eyes directly level with his own.
 
-Chloé stepped carefully beside his footplate without a sound and wrapped her arms around his neck above the harness; with both arms completely free, Alex closed his embrace warmly around her waist, holding his wife in the very first eye-to-eye standing hug of his entire life. When they eased back half a step, Alex tapped his lightning-fast new screen.
+Chloé stepped carefully beside his footplate without a sound and wrapped her arms around his neck above the harness; with both arms completely free, Alex closed his embrace warmly around her waist, holding his wife in the very first eye-to-eye standing hug of his entire life while Sarah clicked two crisp 640-by-480 USB webcam snapshots and hit Send to Lisa Court. When they eased back half a step, Alex tapped his lightning-fast new screen.
 
 <aac>Chloé... I can see your eyes,</aac> his natural new voice murmured into the quiet room.
 
-Keeping Chloé's hand laced in his right, Alex opened his left arm wide for Megan, who stepped straight in and hugged her cousin with everything she had before Alex pulled Chloé back under his other arm—standing tall at the center of an unbreakable three-person embrace while four tearful parents cheered from Virginia on the speaker monitor.
+Keeping Chloé's hand laced in his right, Alex opened his left arm wide for Megan and Sarah; both of his lifelong guardian angels stepped straight in at once, wrapping him and Chloé in an unbreakable four-person standing embrace right as Emily's and Sophie's joyous gasps burst over the cordless speakerphone the exact second the emailed webcam photos popped open on James's monitor back in Virginia.
 
-That night, standing tall at their accessible Cedar Park counter with blue, green, and yellow ceramic mugs gleaming behind him, Alex opened the upper cupboard himself, took down three tall glasses, poured each one full of ice-cold Washington dairy milk, cued up *Galaxy Marauders 3* with closed captions crisp across his bright 12.1-inch display, and settled onto the sofa between his two favorite women in the world.
+That night, standing tall at their accessible Cedar Park counter with their blue, green, yellow, and Pacific-teal ceramic mugs gleaming in a four-mug row behind him, Alex opened the upper cupboard himself, took down four tall glasses, poured each one full of ice-cold Washington dairy milk, cued up *Galaxy Marauders 3* with closed captions crisp across his bright 12.1-inch display, and settled onto the sofa flanked by Chloé, Megan, and Sarah.
 
-Even better was the quiet miracle of the following morning. Waking before seven while Puget Sound mist still clung to the fir branches outside, Alex transferred silently into his Quantum Glide, rolled into the kitchen, and found Megan already proofreading Redmond API notes at the dining table. With a conspiratorial wink, Megan stood by purely as backup while Alex rose to full counter height, reached the top shelf for Koko-Kapsels cocoa mix and all three of their signature mugs, and whisked steaming hot chocolate on the front burner—greeting a sleepy-eyed Chloé in the doorway with her green mug held steady in his own two hands, completely and gloriously free.
+Even better was the quiet miracle of the following morning. Waking before seven while Puget Sound mist still clung to the fir branches outside, Alex transferred silently into his Quantum Glide, rolled into the kitchen, and found Megan already proofreading Redmond API notes at the dining table. With a conspiratorial wink, Megan stood by purely as backup while Alex rose to full counter height, reached the top shelf for Koko-Kapsels cocoa mix and all four of their signature ceramic mugs—blue, green, yellow, and teal—and whisked steaming hot chocolate on the front burner, greeting sleepy-eyed Chloé and Sarah in the hallway doorway with their warm mugs held steady in his own two hands, completely and gloriously free.
 
 # Spiral Ramps & Peace Arch Horizons
 
@@ -9939,7 +9945,7 @@ Sunlight poured through the diamond-patterned glass-and-steel lattice of the Sea
 
 Gliding effortlessly up the four-story spiral book-stack ramp in his matte-black Quantum Glide beside James, Emily, Thomas, Sophie, Megan, and Sarah Jenkins, twenty-two-year-old Alex watched Chloé—still wearing her pressed purple-and-gold North Pacific University honors stole draped over her sundress from that morning's graduation ceremony—pause reverently beside the Pacific Northwest conservation stacks on Level Eight.
 
-Exactly twelve months earlier, in June 2006—right after crossing Virginia Dominion University's stage *Magna Cum Laude* with her Bachelor of Science in Psychology—lifelong friend Sarah had flown west for good to join Alex, Chloé, and Megan in Lynnwood. Happily lifelong single by choice alongside her best friend Megan and thrilled to settle back in the Pacific Northwest two hours south of her Coquitlam, British Columbia birthplace, Sarah had co-signed with the trio as they upgraded right across the Cedar Park courtyard into a spacious ground-floor accessible three-bedroom corner apartment—adding a fourth oak desk in their collaborative den alcove, placing her Pacific-blue-and-forest-green teal ceramic mug beside Alex's blue, Chloé's green, and Megan's yellow mugs on the kitchen rack, and launching her career in Snohomish County community behavioral health and family-care advocacy.
+Three vibrant years had passed since Megan and Coquitlam-born Sarah had stepped off Gateway Flight 418 together in May 2004 to complete their ground-floor accessible three-bedroom Cedar Park household—four matching oak desks humming in the sunlit den alcove and Alex's blue, Chloé's green, Megan's yellow, and Sarah's Pacific-blue-and-forest-green Vancouver Cascades teal ceramic mugs lined up beside the coffee maker every morning since. Happily lifelong single by choice alongside her best friend Megan and thriving two hours south of her British Columbia birthplace, Sarah had crossed North Pacific University's commencement stage *Magna Cum Laude* twelve months earlier in June 2006 with her own NPU Bachelor of Science in Psychology, turning her part-time Snohomish County outreach fellowship into a full-time career in community behavioral health and family-care advocacy—and today it was Chloé's turn to add a second purple-and-gold NPU diploma to their Cedar Park den wall.
 
 "Four years of cramming in campus carrels," Chloé murmured, trailing her fingertips happily along a row of bound ecological field surveys, "and this ramp is still my favorite piece of architecture on Earth. Zero freight elevators in back alleys, zero locked wheelchair lifts—everybody climbs through the exact same books together."
 
@@ -9947,7 +9953,7 @@ Alex grinned, steering smoothly to the shelf beside her where a heavy folio atla
 
 Four hours earlier inside NPU's packed stadium pavilion, all eight of them had cheered until their throats were raw as Chloé Angélique Miller crossed the stage *Magna Cum Laude* with her Bachelor of Arts in Linguistics and Environmental Archival Studies—fulfilling the exact dream Alex had refused to let her surrender on Thanksgiving Eve 2003. Better still, tucked inside Alex's own blazer pocket sat an official thick cream envelope bearing the same purple-and-gold seal: his formal upper-division transfer admission into NPU's Center for Computer Science and Engineering starting Autumn Quarter, putting him right on track for his own NPU honors degree in June 2009.
 
-"Alright, double-NPU household," Megan announced with a proud <say as="Kwin-zee">Quincy</say> grin, snapping a candid digital photo of Chloé kissing Alex's cheek right there on the spiral ramp while Sarah, Thomas, and James beamed behind them. "Dinner reservations down by the <say as="harbor">hahbah</say> are at five, cuz, and Uncle Thomas promised oysters."
+"Alright, triple-NPU household," Megan announced with a proud <say as="Kwin-zee">Quincy</say> grin, snapping a candid digital photo of Chloé kissing Alex's cheek right there on the spiral ramp while Sarah, Thomas, and James beamed behind them. "Dinner reservations down by the <say as="harbor">hahbah</say> are at five, cuz, and Uncle Thomas promised oysters."
 
 <aac>Only if we stop by Babushka's at Pioneer Public Market on the way down,</aac> Alex voiced cheerfully from his Quantum Communicator Pro V, wheeling smoothly down the sweeping ramp at the center of the family he loved.
 
@@ -10862,7 +10868,7 @@ He looked at her, at the absolute sincerity in her eyes. She understood. She alw
 
 The first week of the new year in Virginia was a period of intense, focused planning. After the trauma of Kent and the quiet healing of the holidays, the path forward for Alex and Chloé was clear. Their new semester, together, as CCHR students was about to begin. But first, there was one final, practical matter to attend to.
 
-Chloé's Canadian relatives had unanimously decided to extend their stay for the special occasion. On the cold, clear morning of Monday, January 5th, 2004, a small, international group gathered at the Virginia Beach Circuit Courthouse. It was Alex and Chloé; their four parents; Alex's grandparents; and Chloé's entire Québécois family. There was no white dress, no elaborate decorations. It was not a wedding of pomp, but one of profound, quiet purpose.
+Chloé's Canadian relatives had unanimously decided to extend their stay for the special occasion. On the cold, clear morning of Monday, January 5th, 2004, a small, international group gathered at the Virginia Beach Circuit Courthouse. It was Alex and Chloé; their four parents; Alex's grandparents; Chloé's entire Québécois family; and Megan's childhood best friend Sarah Jenkins seated right up front in her sage-green winter coat. There was no white dress, no elaborate decorations. It was not a wedding of pomp, but one of profound, quiet purpose.
 
 Chloé wore a simple, elegant blue dress. Alex wore a crisp button-down shirt and slacks. As they stood before the civil celebrant, their families filling the small ceremony room, they were nervous, but their resolve was absolute. Standing proudly by Alex's side, in the traditional role of the groom's witness, was his Best Woman, Megan Carter.
 
@@ -10890,7 +10896,7 @@ Smiling warmly, the Justice of the Peace guided them over to the low, accessible
 
 ![Moments later at an accessible oak table beside the Justice of the Peace's lectern in the Virginia Beach Circuit Courthouse, eighteen-year-old Alex Miller in his spoked manual wheelchair with his chunky beige 1999 Quantum Communicator laptop and a slender gold band on his left hand steadies the open leather-bound Civil Marriage Register as Chloé passes the pen to Best Woman Megan Carter to sign the witness line while their cross-border families applaud softly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_signing_marriage_register.jpg#fullwidth)
 
-The celebration that followed was a lively, bilingual lunch at a nearby family restaurant. Uncle David gave Alex a bone-crushing hug. "Welcome to the family, officially, my boy," he boomed. Mathieu and Isabelle teased their cousin about being an "old married lady" now.
+The celebration that followed was a lively, bilingual lunch at a nearby family restaurant. Uncle David gave Alex a bone-crushing hug. "Welcome to the family, officially, my boy," he boomed. Mathieu and Isabelle teased their cousin about being an "old married lady" now, while Sarah clinked her iced-tea glass against Megan's and promised Alex she already had their corner study booth scouted at CCHR for the first morning of spring classes.
 
 There were no grand toasts, just the warm, happy tears of their mothers and grandmothers, and the simple, profound reality of what they had just done, witnessed and supported by every single person they loved. They were Alex and Chloé Miller now. Their lives, which had been intertwined since childhood, were now legally and forever bound. They were a team, a single, cross-border family, ready to face whatever the future held, together.
 
@@ -11066,19 +11072,19 @@ He let out a shaky breath, hugging Chloé back tightly. He had executed his firs
 
 #### Gearing Up
 
-The rest of the week was a happy, domestic blur of preparation. On Thursday, they made a trip to the CCHR bookstore, a place that had felt intimidating and lonely to Alex just a few months ago. This time, they weren't alone. Megan, having officially moved into the Miller's guest room for the semester, came with them, a cheerful and essential extra set of hands.
+The rest of the week was a happy, domestic blur of preparation. On Thursday, they made a trip to the CCHR bookstore, a place that had felt intimidating and lonely to Alex just a few months ago. This time, they weren't alone. Megan, having officially moved into the Millers' guest room for the semester, came along—and waiting right outside the automatic glass doors in her Pacific-blue, forest-green, and snow-white Vancouver Cascades knit toque was Megan's lifelong best friend, Sarah Jenkins, ready to pick up her own final CCHR transfer textbooks before starting her upper-division Psychology B.S. at Virginia Dominion University in the fall.
 
-The air in the bookstore smelled of new paper and fresh ink. The three of them moved through the aisles as a seamless team. Chloé read from their shared class list, Megan navigated the tall stacks to pull down the heavy, expensive textbooks, and Alex, the designated cart driver, expertly maneuvered his wheelchair through the narrow aisles, his lap piling high with books. The quiet laughter of the three of them echoed in the near-empty store. Alex felt a thrill of pure, uncomplicated excitement, a feeling he hadn't associated with school since before Vera.
+The air in the bookstore smelled of new paper and fresh ink. The four of them moved through the aisles as a seamless team. Chloé read from their shared class list, Megan and Sarah navigated the tall stacks to pull down the heavy, expensive textbooks, and Alex, the designated cart driver, expertly maneuvered his wheelchair through the narrow aisles, his lap piling high with books. The quiet laughter of the four of them echoed in the near-empty store. Alex felt a thrill of pure, uncomplicated excitement, a feeling he hadn't associated with school since before Vera.
 
-They spent Friday afternoon in Alex's room, organizing their new school supplies. They labeled matching binders, packed their backpacks, and compared notes on which professors were rumored to be the toughest, with Megan offering her "veteran" advice from her time at VDU. It was a familiar high school ritual, but now it was imbued with the weight and freedom of their new adult lives.
+They spent Friday afternoon in Alex's room on Lisa Court, organizing their new school supplies together. They labeled matching binders, packed their backpacks, and compared notes on which professors were rumored to be the toughest—Megan offering her <say as="Kwin-zee">Quincy</say>-born VDU veteran advice ("No shot you buy the optional study guide before syllabus day, kids") while Sarah marked the quietest accessible corner tables in the Kempsville Building for their shared General Biology and statistics blocks. It was a familiar high school ritual, now imbued with the weight and freedom of their new adult lives.
 
-The contrast to the start of the Fall semester was profound. Then, he had been alone, terrified, and walking into a trap. Now, he was flanked by his best friend, his wife, his partner—and his favorite cousin, his staunchest ally. He felt like he could face anything.
+The contrast to the start of the Fall semester was profound. Then, he had been alone, terrified, and walking into a trap. Now, he was flanked by his best friend, his wife, his partner—alongside his favorite cousin and her steadfast childhood best friend. He felt like he could face anything.
 
 ***
 
 #### A New Sanctuary
 
-The night before their first day of college together was quiet and full of a soft, hopeful anticipation. They had spent the evening at the Masons' house, having a simple dinner with Thomas and Sophie. Megan, who was just as welcome at the Mason house as Alex was, had been there too, the five of them sharing a meal filled with easy laughter and encouragement for the big day ahead.
+The night before their first day of college together was quiet and full of a soft, hopeful anticipation. They had spent the evening at the Masons' house, having a simple Sunday supper with Thomas and Sophie. Megan and Sarah, both as welcome at the Mason table as Alex was, had stayed for warm dinner rolls and easy laughter—Sarah trading effortless Canadian French phrases with Sophie before hugging everyone goodnight at the porch steps to promise she would save their front lab bench in General Biology the next morning.
 
 As the evening wound down, a familiar, comfortable routine began. "Well," Chloé said, a small, happy smile on her face. "I guess we should get to bed. Big day tomorrow."
 
@@ -11104,7 +11110,7 @@ Her initial confidence began to curdle into a hot, angry confusion. Where was he
 
 The scene repeated in their next scheduled class, World History. The empty seat beside her was no longer just a space; it was a glaring, public indictment. By the end of the day, her confusion had morphed into a full-blown, paranoid rage. He had stood her up. He had defied her.
 
-And she knew exactly who was to blame. It was them. All of them. His suffocating parents, who never thought she was good enough. That mousy little "best friend" Chloé, who had wormed her way back into his life. And worst of all, that cousin of his, Megan—the perfect, pretty, quintessential "college hottie" who thought she was so clever. They had gotten to him. They had poisoned him against her. He had defied her. And he was going to pay for it.
+And she knew exactly who was to blame. It was them. All of them. His suffocating parents, who never thought she was good enough. That mousy little "best friend" Chloé, who had wormed her way back into his life. And worst of all, that cousin of his, Megan—the perfect, pretty, quintessential "college hottie" who thought she was so clever—along with her quiet blonde best friend Sarah Jenkins from Intro Psych, who had always watched Vera across the CCHR quad with skeptical hazel eyes. They had gotten to him. They had poisoned him against her. He had defied her. And he was going to pay for it.
 
 ***
 
@@ -11184,7 +11190,7 @@ James slowly replaced the receiver. He looked at his son, who was still tremblin
 
 A week later, the mail carrier delivered a certified letter to the Miller house. The return address was from a law firm in Portsmouth. James Miller signed for it, a knot of cold dread forming in his stomach. He knew, with a sickening certainty, who this was from. Vera, having been rebuffed on the phone, had decided to escalate.
 
-He didn't open it. He waited until that evening, after dinner, when all six of them—the Millers, the Masons, and Megan—were gathered in the living room. Alex and Chloé were sitting together on the sofa.
+He didn't open it. He waited until that evening, after dinner, when the whole inner circle—the Millers, the Masons, Megan, and Sarah Jenkins, who had stayed on Lisa Court after an afternoon CCHR study block—were gathered in the living room. Alex and Chloé were sitting together on the sofa.
 
 "This came today," James said, his voice grave as he held up the crisp, official-looking envelope. "It's from a lawyer in Portsmouth. I think we should all hear this together."
 
@@ -11198,7 +11204,7 @@ James's voice trailed off. The words hung in the air, a toxic, unbelievable clou
 
 Alex let out a sound—a raw, strangled sob of pure, unadulterated despair. This was his worst nightmare. He just wanted it all to go away. He wanted Vera to disappear, to leave him alone in the safe, quiet life he was trying to rebuild. He buried his face in his hands, his body shaking.
 
-Chloé and Megan were on him in an instant, a perfectly synchronized team. Chloé wrapped her arms around him, pulling him into a fierce, protective hug, her voice a low murmur of Québécois French in his ear. Megan knelt in front of him, her hands a firm, grounding pressure on his knees.
+Chloé and Megan were on him in an instant, a perfectly synchronized team, while Sarah leaned forward from the end of the sofa to steady his communicator tray before it could slip. Chloé wrapped her arms around him, pulling him into a fierce, protective hug, her voice a low murmur of Québécois French in his ear. Megan knelt in front of him, her hands a firm, grounding pressure on his knees.
 
 "What?" Chloé hissed, her eyes blazing with incredulous rage. "That's... that's impossible!"
 
@@ -11230,25 +11236,25 @@ The week after the lawyer's letter arrived was a period of quiet, focused prepar
 
 James Miller took the lead. He spent a full day researching and vetting family law attorneys in the Hampton Roads area, finally settling on a sharp, no-nonsense lawyer named Ms. Albright, who had a reputation for being a fierce advocate for her clients.
 
-The first meeting took place in Ms. Albright's downtown Norfolk office. James and Emily went, and they insisted that Alex and Chloé come with them. This was their fight, too. They arrived armed with a folder containing every piece of documentation they had: the letter from Vera's lawyer, the complete medical records confirming Alex's infertility, and a new, powerfully worded document: a signed and notarized witness statement from Megan Carter.
+The first meeting took place in Ms. Albright's downtown Norfolk office. James and Emily went, and they insisted that Alex and Chloé come with them. This was their fight, too. They arrived armed with a folder containing every piece of documentation they had: the letter from Vera's lawyer, the complete medical records confirming Alex's infertility, and two powerfully worded new documents: signed and notarized witness statements from both Megan Carter and Sarah Jenkins.
 
-Ms. Albright listened to the entire story with a calm, professional focus, her expression growing grimmer with each detail of Vera's neglect and manipulation. She read through Megan's statement, which detailed Vera's hostile, possessive behavior at CCHR and the profound, positive change in Alex's demeanor when he was away from her during the VDU Open House weekend.
+Ms. Albright listened to the entire story with a calm, professional focus, her expression growing grimmer with each detail of Vera's neglect and manipulation. She read carefully through Megan's and Sarah's statements, which corroborated Vera's hostile, isolating behavior across the CCHR Virginia Beach campus and the profound, positive change in Alex's demeanor whenever he was safely away from her orbit.
 
 When James finished speaking, Ms. Albright looked down at the medical report, then back up at them.
 
-"This is an open-and-shut case of paternity fraud," she stated, her voice devoid of any ambiguity. "Ms. Kowalski's claim is not just false; it's malicious. The medical documentation is irrefutable, and your cousin's statement," she said, nodding towards Alex, "paints a very clear picture of coercive control." She looked at James. "Your warning to her on the phone was appropriate, but now that she has engaged counsel, our response must be formal and final."
+"This is an open-and-shut case of paternity fraud," she stated, her voice devoid of any ambiguity. "Ms. Kowalski's claim is not just false; it's malicious. The medical documentation is irrefutable, and the sworn campus statements from your cousin and Ms. Jenkins," she said, nodding towards Alex, "paint a textbook picture of coercive control." She looked at James. "Your warning to her on the phone was appropriate, but now that she has engaged counsel, our response must be formal and final."
 
 ***
 
 #### The Demand
 
-That evening, the seven of them—the Millers, the Masons, and Megan—gathered again in the Millers' living room. James and Emily relayed Ms. Albright's assessment.
+That evening, all eight of them—the Millers, the Masons, Megan, and Sarah—gathered again in the Millers' living room. James and Emily relayed Ms. Albright's assessment.
 
 "She's confident we can shut this down," James said. "She's going to draft a letter stating our position and threatening a countersuit for malicious prosecution."
 
 A quiet, determined relief settled over the room. But Megan, who had been listening with a focused, intense stillness, shook her head.
 
-"It's not enough," she said, her voice cutting through the quiet. All eyes turned to her. "A countersuit threat is good, but it's just one lawyer's word against another's. Vera will just keep lying. She'll say the medical records are fake, that you're all conspiring against her. She'll drag this out for months, maybe years. You have to end it. Forever."
+"It's not enough," Megan said, her <say as="Kwin-zee">Quincy</say> cadence cutting crisp and clear through the quiet. All eyes turned to her. "A countersuit threat is good, though there's no shot one lawyer's letter stops a manipulator like Vera. She'll just keep lying. She'll say the medical records are fake, that you're all conspiring against her. She'll drag this out for months, maybe years. You have to end it. Forever."
 
 "What are you thinking, honey?" Emily asked.
 
@@ -11300,11 +11306,11 @@ Vera stared at the paper, her smirk twisting into something sharp and conspirato
 
 Mr. Henderson stood up, his professional patience finally exhausted. "Vera, I can no longer represent you. Your claim is baseless, and your refusal to accept the scientific facts puts you in significant legal jeopardy. We are done here." He showed her the door.
 
-That same afternoon, the phone rang in the Miller house. The entire family—the Millers, the Masons, and Megan—was gathered, a quiet, anxious vigil. James answered, putting the call on speakerphone.
+That same afternoon, the phone rang in the Miller house. The entire inner circle—the Millers, the Masons, Megan, and Sarah—was gathered in a quiet, anxious vigil. James answered, putting the call on speakerphone.
 
 "James," Ms. Albright said, a note of grim satisfaction in her voice. "The results are in. Zero percent probability. Alex Miller is not the father."
 
-A single, profound, collective breath of relief went through the room. Alex, sitting on the sofa between Chloé and Megan, felt a tremor of pure, unadulterated relief wash over him. Chloé and Megan immediately enveloped him in a tight, three-person hug, a fortress of loving, triumphant support.
+A single, profound, collective breath of relief went through the room. Alex, sitting on the sofa flanked by Chloé, Megan, and Sarah, felt a tremor of pure, unadulterated relief wash over him. Chloé and Megan immediately enveloped him in a tight hug while Sarah reached in warmly to squeeze his forearm, a four-strong fortress of loving, triumphant support.
 
 The final communication was not a letter, but a legal package sent via courier the next day. It contained a formal, legally binding Cease and Desist order, drafted by Ms. Albright, forbidding Vera from any and all contact with Alex, Chloé, and their families. Attached to it were two exhibits: a certified copy of the DNA test results, and a certified copy of Alex's complete medical file on his Azoospermia.
 
@@ -11316,23 +11322,25 @@ Faced with the undeniable, scientific truth, and now abandoned by her own lawyer
 
 #### A New Beginning
 
-With the threat of Vera finally, truly gone, a profound sense of peace and normalcy settled over Lisa Court. For the first time since Chloé had left for college, Alex felt like he could breathe again. He, Chloé, and Megan threw themselves into their first semester at CCHR, their shared schedules a comforting return to a happy, supportive rhythm.
+With the threat of Vera finally, truly gone, a profound sense of peace and normalcy settled over Lisa Court. For the first time since the previous summer, Alex felt like he could breathe again. He, Chloé, and Sarah threw themselves into their shared spring classes at CCHR while newly graduated VDU alumna Megan anchored their afternoons and evenings back on Lisa Court, their interlocking schedules a comforting return to a happy, supportive rhythm.
 
 The trauma of the past few months began to recede, replaced by the simple, quiet joy of being together.
 
 For Alex, the most surprising and wonderful part of his new academic life was their shared General Biology class. While he had always been a master of the digital world, the tangible, living world of biology captivated him in a new way. The lab sessions, in particular, became the highlight of his week.
 
-One afternoon, as he and Chloé were working together on a lab assignment, dissecting a preserved starfish, Megan sat on a stool at the end of their lab table. Her own classes at VDU were done for the day, and she was waiting to have a late lunch with them, quietly reading a novel.
+One afternoon, as Alex, Chloé, and lab partner Sarah were finishing a dissection of a preserved starfish together, Megan sat perched on a stool at the end of their lab table—having driven over in her car after a morning job-search session to grab late lunch with all three of them.
 
-Alex was completely absorbed in the task, fascinated by the creature's unique physiology, its ability to regenerate. He typed a question to Chloé, his AAC device full of a genuine, intellectual curiosity that had been muted for months.
+Alex was completely absorbed in the task, fascinated by the creature's unique physiology, its ability to regenerate. He typed a question to Chloé and Sarah, his AAC device full of a genuine, intellectual curiosity that had been muted for months.
 
 <aac>If it can regenerate a whole arm, could we design a support brace for an injured arm to help it heal in the right shape?</aac>
 
-Chloé looked up from her own work, a slow, brilliant smile spreading across her face. She saw the old Alex, the brilliant, curious, problem-solving Alex, shining through. "That," she said, her voice full of a quiet pride, "is a fantastic question, Alex. I have no idea. But I bet we could figure it out."
+Chloé looked up from her lab sketch, a slow, brilliant smile spreading across her face. She saw the old Alex, the brilliant, curious, problem-solving Alex, shining through. "That," she said, her voice full of quiet pride, "is a fantastic question, Alex. I have no idea. Though I bet we could figure it out."
 
-From the end of the table, Megan lowered her book, a look of pure, unadulterated pride on her face. She had been listening, and the sheer, beautiful intelligence of her cousin's mind made her heart swell. "See?" she said, her voice full of a fond, knowing warmth that encompassed both of them. "That's the <say as="wicked smart">wicked smaht</say> brain I've been telling everyone about. You're gonna change the world with that thing, cuz."
+"Leave it to you to look at marine anatomy and immediately invent assistive rehab gear," Sarah added warmly, tapping her pencil against her notebook with genuine admiration.
 
-In that moment, surrounded by the quiet hum of the science lab, with his wife on one side and his favorite cousin on the other, both looking at him with absolute belief in his brilliance, a new, shared passion was born. It wasn't just about code or language anymore. It was about the intricate, beautiful, and often fragile machinery of life itself. And for the first time in a very long time, Alex felt truly, completely, and boundlessly hopeful about the future.
+From the end of the table, Megan lowered her novel, a look of pure, unadulterated pride on her face. She had been listening, and the sheer, beautiful intelligence of her cousin's mind made her heart swell. "See?" she said, her voice full of a fond, knowing warmth that encompassed the whole table. "That's the <say as="wicked smart">wicked smaht</say> brain I've been telling everyone about. You're gonna change the world with that thing, cuz."
+
+In that moment, surrounded by the quiet hum of the science lab—with his wife at his side and Megan and Sarah beaming across the bench with absolute belief in his brilliance—a new, shared passion was born. It wasn't just about code or language anymore. It was about the intricate, beautiful, and often fragile machinery of life itself. And for the first time in a very long time, Alex felt truly, completely, and boundlessly hopeful about the future.
 
 ### Part 2: Vera’s Reckoning & Un Avenir Sans Fardeau
 
@@ -11442,11 +11450,11 @@ Vera finally, truly, seemed to grasp the totality of her defeat. She nodded slow
 
 A few days later, the official copy of the DNA report and the served Cease and Desist letter arrived from Ms. Albright’s office. Holding the documents, seeing the irrefutable proof and the legal finality in black and white, brought another wave of profound relief. It was truly, definitively over.
 
-That evening, the seven of them gathered in the Millers' living room. Alex was on the sofa, flanked by the now-familiar, comforting presence of Chloé on one side and Megan on the other. James and Emily, and Thomas and Sophie sat in the armchairs opposite them, their faces etched with a hopeful anticipation.
+That evening, all eight of them gathered in the Millers' living room—James, Emily, Thomas, and Sophie in the armchairs opposite the sofa, where Alex sat flanked by Chloé, Megan, and Sarah Jenkins, who had stayed on Lisa Court after an afternoon study session just to celebrate the final courier confirmation with the family.
 
 James held up the documents from the lawyer. "We have the final word," he said, his voice steady but full of a deep, underlying emotion. He looked directly at Alex. "Ms. Albright received the official results. The probability of paternity is zero percent. Alex, you are not the father."
 
-A collective, shuddering breath of pure relief went through the room. Emily and Sophie were openly crying, their tears ones of profound joy and release. Chloé and Megan, in perfect sync, wrapped their arms around Alex, creating a fortress of triumphant, loving support.
+A collective, shuddering breath of pure relief went through the room. Emily and Sophie were openly crying, their tears ones of profound joy and release. Chloé and Megan, in perfect sync, wrapped their arms around Alex while Sarah reached warmly across Megan's shoulder to squeeze his hand, creating an unbreakable circle of triumphant, loving support.
 
 Alex read the report himself, his eyes tracing the cold, beautiful, scientific words that officially severed the last toxic thread connecting him to Vera. He felt a weight he didn't even realize he was still carrying lift from his soul.
 
@@ -11454,37 +11462,37 @@ James then held up the other document. "And this," he said, his voice now a low,
 
 <aac>It's... really over?</aac> Alex's device voiced, the words a quiet, hopeful question.
 
-"It's really over, cuz," Megan said, squeezing his shoulder. "She has no move left to make. She's been legally and scientifically checkmated."
+"It's really over, cuz—no shot she ever comes within a mile of this family again," Megan said, squeezing his shoulder. "She has no move left to make. She's been legally and scientifically checkmated."
 
-Thomas Mason, who had been quiet, raised an imaginary glass. "A toast," he said, his voice booming with relief. "To Alex and Chloé, and to a future without burdens. *Un avenir sans fardeau*."
+Thomas Mason, who had been quiet, raised an imaginary glass. "A toast," he said, his voice booming with relief. "To Alex and Chloé, to Megan and Sarah, and to a future without burdens. *Un avenir sans fardeau*."
 
-Later that night, after the Masons had gone back next door, the house settled into a new, more peaceful normal. Chloé, knowing her place was with Alex, started to head towards his room. Megan stood up from her own chair.
+Later that night, after the Masons walked back next door and Sarah pulled on her Vancouver Cascades knit toque at the front foyer—hugging Chloé, Megan, and Alex warmly before driving home with a promise to bring coffee over Saturday morning—the house settled into a new, peaceful normal. Chloé, knowing her place was with Alex, started to head towards his room. Megan stood up from her own chair.
 
-"I'm going to turn in, too," Megan announced. "Long day." She didn't head for the guest room. She headed for the guest room that was now, and for the foreseeable future, simply "Megan's room." It was her base of operations, her home within a home, the physical manifestation of the promise she and the family had made. She was the live-in guardian, the third musketeer.
+"I'm going to turn in, too," Megan announced. "Long day." She headed down the hall to the former guest room that was now, until all four young adults found a place of their own, simply Megan's home base on Lisa Court—the physical manifestation of the promise their whole circle had made.
 
-Chloé smiled at her, a look of profound, sisterly gratitude passing between them. The conversation didn't need to be had. This was the plan. This was the team. The three of them, together, were ready to start their new, unburdened life.
+Chloé smiled at her, a look of profound, sisterly gratitude passing between them. The conversation didn't need to be had. With Chloé, Megan, and lifelong confidante Sarah standing shoulder to shoulder around Alex, the four of them were ready to start their new, unburdened life together.
 
 ### Part 3: Building the Sanctuary
 
 **Date:** 2004-02-21 at 08:30 America/New_York
 
-The day after the Cease and Desist was confirmed, a new kind of energy filled the Miller house. The heavy, anxious weight of the legal battle was gone, replaced by a bright, purposeful sense of mission. It was time to build the sanctuary.
+The weekend after the Cease and Desist was confirmed, a new kind of energy filled the Miller house. The heavy, anxious weight of the legal battle was gone, replaced by a bright, purposeful sense of mission. It was time to reinforce the sanctuary.
 
-"Alright, team," Megan announced at breakfast, her voice full of cheerful South Shore energy. "If I'm gonna be a proper resident of Lisa Court and fulfill my duties as Alex's official co-guardian and escape hatch, the guest room needs a wicked overhaul. Time to make it my room."
+"Alright, team," Megan announced at breakfast, her <say as="Kwin-zee">Quincy</say>-born voice full of cheerful South Shore energy right as Sarah Jenkins knocked twice on the kitchen storm door and stepped in carrying four iced coffees and wearing her Pacific-blue, forest-green, and snow-white Vancouver Cascades knit toque. "Jenkins is right on time! While we map out our spring plans on Lisa Court, this guest room needs a wicked overhaul—time to make it a proper command post."
 
-The project became a joyful, all-hands-on-deck family affair. Thomas and James, in their element, went to the attic and brought down the sturdy desk that had been Megan's when she was in high school. They set it up in the corner of the room, creating a perfect study and work area for her.
+The project became a joyful, all-hands-on-deck family affair. Thomas and James, in their element, went to the attic and brought down the sturdy desk that had been Megan's when she was in high school. They set it up in the corner of the room, creating a dedicated job-hunt and study station.
 
-Emily and Sophie, meanwhile, went on a mission to Landmark. They returned with new bedding in Megan’s favorite color, a set of thick, soft towels, and a cozy reading lamp. They completely transformed the impersonal guest room into Megan’s own personal space.
+Emily and Sophie, meanwhile, went on a mission to Landmark. They returned with new bedding in Megan’s favorite color, a set of thick, soft towels, and a cozy reading lamp, transforming the impersonal guest room into a warm, lived-in space.
 
-Alex and Chloé were at the heart of the operation. Chloé helped Megan clear out the closet, making space for her clothes and belongings. Alex, from his wheelchair, acted as the official "interior design consultant," giving a decisive thumbs-up or a playful thumbs-down as they debated where to put a new bookshelf.
+Alex, Chloé, and Sarah were at the heart of the operation. Chloé and Sarah helped Megan clear out the closet—pausing only to laugh when Sarah spotted Megan's black-and-gold Boston Brawlers pennant, united immediately in Canadian French with Chloé that Megan's winter cap was a toque, and cheerfully reminded the room that her hometown Vancouver Cascades were way better than both Boston and Montréal, *eh*. Alex, from his wheelchair, acted as the official interior design consultant, giving a decisive thumbs-up or a playful thumbs-down as the three women debated where to position the new bookshelf.
 
-As they worked, the conversation was easy and full of laughter. They weren't just decorating a room; they were physically and emotionally reinforcing the promise they had all made. This was no longer just a place Megan was visiting. It was her home, her base of operations. It was the physical manifestation of her commitment to be a constant, protective presence in Alex's life.
+As the four of them worked together in effortless harmony, the conversation was easy and full of laughter. Watching how naturally Alex, Chloé, Megan, and Sarah operated as a single unit beneath one roof didn't go unnoticed by Emily and Sophie watching fondly from the hallway.
 
-By the end of the afternoon, the transformation was complete. The former guest room was now, undeniably, Megan's room.
+By the end of the afternoon, the transformation was complete.
 
-She stood in the doorway, a look of profound, happy satisfaction on her face. "Okay," she said to Alex and Chloé. "The safe <say as="harbor">hahbah</say> is officially open for business."
+Megan stood in the doorway beside Sarah and Chloé, a look of profound, happy satisfaction on her face. "Okay," she said to Alex. "The safe <say as="harbor">hahbah</say> is officially open for business."
 
-Alex looked around the room, at the tangible proof of his family's love and his cousin's unwavering commitment. He looked at Chloé, who was beaming, and at Megan, his fierce protector. For the first time in a very long time, the future didn't feel like something to be survived. It felt like something to be excited about.
+Alex looked around the room at the tangible proof of his family's love—Chloé beaming beside his wheel, Megan standing proud, and lifelong friend Sarah raising her coffee cup in toast. For the first time in a very long time, the future didn't feel like something to be survived. It felt like something all four of them were about to build together.
 
 ## The Breaking Point
 
@@ -11494,41 +11502,39 @@ Alex looked around the room, at the tangible proof of his family's love and his 
 
 #### The Morning Commute
 
-The alarm clock in Alex Miller's room on Lisa Court beeped at 6:30 AM, a familiar sound heralding an entirely new kind of day. Chloé stirred beside him in their new queen-sized bed, a sleepy murmur escaping her. The past week since their quiet courthouse wedding had been a whirlwind of family, legal paperwork, and settling back into the comforting rhythm of their new, expanded household. Today was the first day of the rest of their plan.
+The alarm clock in Alex Miller's room on Lisa Court beeped at 6:30 AM, heralding another bright weekday of their spring rhythm. Chloé stirred beside him in their queen-sized bed, a sleepy murmur escaping her. The weeks since their quiet January courthouse wedding and the final collapse of Portsmouth's lies had settled into the comforting cadence of their expanded household.
 
-Down the hall, another alarm went off in what was now firmly "Megan's Room." Their mornings had quickly fallen into a new, efficient rhythm. While Alex and Chloé focused on getting ready for their first day of classes, Megan was in her own professional mindset. Her graduation from VDU meant the job hunt was on, and her days were a structured routine of updating her resume, scouring online job boards, and preparing for interviews.
+Down the hall, another alarm went off in Megan's room. While Alex and Chloé got ready for morning lectures at CCHR, Megan was deep in her post-graduation professional routine—updating her portfolio, scouring technical-writing job boards, and preparing for interviews.
 
-After a quick, cheerful breakfast with Emily and James, the three of them headed out into the crisp January air. Megan was the first to leave, hopping into her own reliable Holt sedan. "Good luck today, you two!" she called out, giving them a confident wave. "Don't cause too much trouble, kids—I'm off to <say as="park">pahk</say> myself at the library job boards! See you for dinner!" She pulled out of the driveway, off to the public library to begin her day's work of building her own future.
+After a quick, cheerful breakfast with Emily and James, the three of them headed out into the crisp February air. Megan was the first to leave, hopping into her reliable Holt sedan. "Have a great morning, you two—and tell Sarah save me a slice if study group runs past five!" she called out, giving them a confident wave. "Don't cause too much trouble, kids—I'm off to <say as="park">pahk</say> myself at the library job boards!"
 
-Alex and Chloé, meanwhile, began their own familiar routine. Chloé backed her used Horizon Avalon out of the Masons' driveway. It wasn't fancy, but it was reliable, and most importantly, the trunk was just large enough for Alex’s folded wheelchair, the tray, and the mounting arm. His primary AAC device was safely stowed in its padded laptop case on the back seat.
+Alex and Chloé, meanwhile, began their own familiar routine. Chloé backed her used Horizon Avalon out of the Masons' driveway, stowing Alex's folded wheelchair, tray, and mounting arm in the trunk while his primary AAC device rode safely in its padded case on the back seat.
 
-With James's help, Alex transferred into the passenger seat. Chloé slid behind the wheel, a confident smile on her face. "Ready for our first day of college, Mr. Miller?" she asked, a playful glint in her eye.
+With James's help, Alex transferred into the passenger seat. Chloé slid behind the wheel with a confident smile. "Ready for Dr. Sharma's morning lab, Mr. Miller?" she asked, a playful glint in her eye.
 
-Alex grinned, the morning light catching the simple gold band on his finger. He reached into his jacket pocket and pulled out his "Quantum Note QN-300." It was a wedding present from all four of their parents, a tool for the moments when his main communicator was packed away. His thumbs moved deftly over the tiny, backlit keyboard. The device's speaker was small, its synthesized voice simpler and more robotic than his main one, but the message was clear.
+Alex grinned, the morning light catching the simple gold band on his finger. Reaching into his jacket pocket, he pulled out his Quantum Note QN-300—the compact wedding gift from all four parents for moments when his main communicator was packed away—and tapped swiftly across the backlit keys.
 
 <aac>Ready, Mrs. Miller. Don't be late for biology.</aac>
 
-Chloé laughed, a bright, happy sound that filled the car. "Right. Wouldn't want to get on Dr. Sharma's bad side on day one."
+Chloé laughed, a bright, happy sound that filled the car. "Right. Wouldn't want to get on Dr. Sharma's bad side before midterms."
 
-The drive from Lisa Court to the CCHR campus was short and familiar. For Alex, it was a world away from the terrifying, lonely bus ride to Portsmouth. There was no anxiety, no dread. There was just the quiet hum of the Avalon's engine, the low melody of a rock station on the radio, and Chloé's steady presence beside him. This wasn't a journey into a hostile unknown; it was their commute.
+The drive from Lisa Court to the CCHR Virginia Beach campus was short and calm—a world away from the lonely bus ride to Portsmouth. There was no dread, only the hum of the Avalon's engine, classic rock on the radio, and Chloé's steady presence beside him.
 
 ***
 
-#### A Different First Day
+#### Anchored in Biology
 
-They pulled into the CCHR student parking lot, Chloé expertly finding a handicapped spot close to the Advanced Technology Center. As they moved towards the entrance, the campus buzzed with the energy of the first day of the spring semester. But where Alex had once felt a crushing wave of isolation, he now felt a quiet sense of belonging. He was not a lone, vulnerable student; he was one half of a team.
+They pulled into the CCHR student parking lot, Chloé finding an accessible stall close to the Advanced Technology Center. Where Alex had once felt crushing isolation on campus, he now moved through the morning crowd as half of an unshakeable partnership.
 
-They found their first class—General Biology with Dr. Sharma—and chose a spot at an accessible lab table near the front. They unpacked their matching binders and new textbooks. A few minutes later, Alex saw a familiar, welcome face in the doorway, scanning the room. It was Sarah Jenkins. She spotted him, and her face broke into a wide, genuine smile of pure relief. This was no chance meeting; it was a mission. Megan, from her new home office on Lisa Court, had been texting with Sarah all morning, coordinating this exact moment.
+Inside General Biology with Dr. Sharma, they had barely unpacked their matching binders at the front accessible lab table when Sarah Jenkins strode cheerily through the doorway in her sage-green sweater, her Pacific-blue, forest-green, and snow-white Vancouver Cascades enamel pin catching the classroom lights on her canvas strap as she set two cold cartons of whole milk beside Alex's tray.
 
-"Alex! Oh my gosh, I am so happy to see you!" Sarah said, rushing over and taking the seat next to him. "Megan told me you were back. I was so worried. You just vanished last semester, and... well, that Vera girl was telling people you'd had some kind of breakdown. I knew it didn't sound right. I'm so, so glad you're okay."
+"Morning, newlyweds!" Sarah grinned, sliding onto the third stool right beside them—fulfilling the exact promise she had made from the front oak bench of their January fifth courthouse ceremony. "Wait until you see the lab packet Dr. Sharma printed for today, Alex. And honestly, watching the two of you roll in every morning looking this rested and happy still makes my whole week."
 
-Before Alex could type, Chloé—who had remembered Sarah warmly ever since Labor Day at the Oceanfront and their senior-prom send-off on Lisa Court—stepped forward and wrapped Sarah in a fierce, grateful hug. "Chloé Miller now," she said, her voice thick with gratitude for this lifelong friend who had tried to throw Alex a lifeline in the dark. "Thank you for watching out for him last semester, Sarah. Truly."
+Chloé reached over and bumped Sarah's shoulder affectionately. "That's because this team actually looks out for one another, Jenkins," she smiled warmly.
 
-<aac>Sarah, it is really good to see you,</aac> Alex's device voiced, his tone conveying deep, genuine appreciation. <aac>Vera is gone. Chloé and I are married now. I am back for good.</aac>
+<aac>Best lab table on campus,</aac> Alex's device chimed in with quiet gratitude. <aac>And cold milk before nine o'clock earns permanent VIP status.</aac>
 
-Sarah's jaw dropped slightly as she looked at their matching gold wedding bands, then her expression turned to one of absolute delight. "Married? Oh, Alex, that's the best news I've heard all year! I knew it!" she said, looking at Chloé. "When he talked about you last semester, his whole face lit up. I knew you were the one who was important." She then beamed at them both. "Wow. Okay, this is the best start to a semester ever. It's so good to see you looking so happy and safe."
-
-The casual, kind words filled the space with a profound sense of rightness. A new, positive connection had been forged, grounded in Sarah's quiet, unwavering observation of the truth and her genuine happiness at seeing Alex finally free and with the person he truly belonged with.
+Sarah laughed softly, uncapping her highlighter as lecture began—their easy, three-way camaraderie anchoring every minute of the morning.
 
 ***
 
@@ -11576,89 +11582,65 @@ The conversation shifted then to lighter topics. But a new, deeper connection ha
 
 #### An Investment in the Future
 
-A few weeks into the spring semester, the rhythm of Alex, Chloé, and Megan's life had become a comforting, predictable melody. Mornings were a flurry of activity as the three of them got ready for their respective days—Alex and Chloé for class, Megan for her job hunt. Evenings were for shared dinners, homework, and the quiet, supportive presence of their unique, three-person household.
+By late February, the rhythm of Alex, Chloé, Megan, and Sarah's days had become one inseparable melody. Mornings launched into classes and interviews; late afternoons and evenings brought all four young adults together around the Lisa Court dining table for shared dinners, statistics and biology homework, and easy laughter.
 
-One Friday afternoon, as Chloé pulled the Avalon into her driveway, they saw Emily Miller on her front porch, a warm, excited smile on her face.
+One Friday afternoon, as Chloé pulled the Avalon into the driveway with Sarah's silver Holt sedan and Megan's car pulling in right behind them for Friday study supper, Emily Miller stepped out onto the front porch with a warm, excited smile.
 
-"There you are, you three," she said, her voice full of a happy, almost conspiratorial energy as Megan pulled in behind them in her own car. "I was just talking with Sophie and the dads. We've all been so thrilled watching you all thrive this semester, and we have an idea we're really excited about. Something for your future. Can you come on over to our place? We're all gathering in the living room."
+"Perfect timing, all four of you," Emily said, her voice full of happy, conspiratorial energy. "Sophie, the dads, and I—along with your mom and dad on the phone earlier, Sarah—have an idea we're really excited about for your future. Come on inside to the living room."
 
-Her approach was so gentle and positive that it completely defused any potential anxiety. This wasn't a summons; it was an invitation to something good.
+Fifteen minutes later, all eight of them were gathered in the Millers' living room. James and Emily sat in their armchairs, Thomas and Sophie shared the side sofa, and Alex, Chloé, Megan, and Sarah sat side by side across the main couch, a tangible sense of positive anticipation filling the room.
 
-Fifteen minutes later, all seven of them were gathered in the Millers' comfortable living room. James and Emily sat in their usual armchairs, while Thomas and Sophie had taken a spot on the sofa. Alex, Chloé, and Megan sat together on the loveseat, a tangible sense of positive anticipation filling the room.
+It was James who began, his voice full of quiet paternal pride. "Kids," he said, his gaze encompassing all four of them. "Your mothers, Thomas, and I—and Dave and Linda Jenkins across town—have been watching the four of you operate this semester. Seeing Alex and Chloé crushing classes side by side, Sarah wrapping up her CCHR transfer credits before starting upper-division Psychology at VDU this fall, and Megan launching her career... we couldn't be prouder of the team you've built."
 
-It was James who began, his voice full of a quiet, paternal pride. "Kids," he said, his gaze encompassing all three of them. "Your mothers and I have been watching you. We've seen you tackle college, Megan, you starting your job search... we're so incredibly proud of how you've built this new life after... well, after everything."
+Sophie nodded, her eyes shining. "*Oui*, such a wonderful team," she said warmly. "And watching the four of you practically living out of backpacks between three houses gave us an idea."
 
-Sophie nodded, her eyes shining. "*Oui*, so proud," she said. "To see the light back in your eyes, Alex. And to see you all working as such a wonderful team. It is a joy for all of us."
+Thomas leaned forward with a pragmatic grin. "You're four young adults building an independent life together, and both Megan and Sarah have already made clear you'd rather build a chosen-family household with your best friends than live alone in random rentals."
 
-Thomas, ever the pragmatist, leaned forward slightly. "And because you're such a great team, and because you're all young adults building a life together, we've been talking about the next logical step."
+"What we're saying," James smiled, "is that we think it's time all four of you got your own place together."
 
-"We see you all making it work between two houses," Emily continued gently. "And while it has been a wonderful, healing thing to have you all so close, we also know you deserve more. You deserve a real space that is entirely your own."
+Alex's eyes widened. Chloé's jaw dropped, while Megan and Sarah turned to stare at each other in stunned delight. <aac>All four of us? A real apartment?</aac> Alex began to type, his mind racing through rent and college budgets.
 
-A stunned silence fell as Alex, Chloé, and Megan looked at each other, trying to process where this was going.
+Thomas held up a reassuring hand. "This isn't us pushing anybody out, son—it's all three sets of parents investing in your foundation," Thomas explained. "Along with Sarah's parents pitching in her share while she finishes her VDU Psychology degree, we want to help fund an accessible ground-floor three-bedroom apartment for the four of you: a primary accessible bedroom for Alex and Chloé, a sunny second bedroom for Megan, a third bedroom for Sarah, and plenty of room for four desks so you can focus on your health, your degrees, and your careers under one roof."
 
-"What we're saying," James said, a loving smile breaking through his serious expression, "is that we think it's time the three of you got your own place."
+Sarah pressed both hands to her cheeks, her hazel eyes shining bright with emotion. "Wait—my mom and dad kept that quiet at breakfast this morning?!" she laughed breathlessly, looking from Megan's ear-to-ear <say as="Kwin-zee">Quincy</say> grin to Alex and Chloé. "Living right alongside my three favorite people on earth while I finish VDU Psychology—are you guys sure?"
 
-Alex's eyes widened. An apartment? For them? The thought was both thrilling and terrifying. Chloé’s jaw dropped in surprise. He immediately thought of the cost, the logistics. <aac>But... college... money...,</aac> he began to type.
+"Are you kidding, Sarah?" Chloé beamed, reaching across Megan to squeeze Sarah's hand. "Having both you and Megan under our roof every single day? I couldn't dream up a safer, happier household on earth."
 
-Thomas held up a hand, anticipating the question. "That's the other part of this, son," he said. "This isn't us kicking you out. This is us wanting to invest in your future. All four of us. We want to fund a two-bedroom apartment for you. One room for you and Chloé, and one for Megan. We'll take care of the rent and utilities so that you can all focus on what's important: your health, your studies, and learning how to be partners in your own home."
+<aac>Four roommates. One home. Yes, please,</aac> Alex's device voiced, full of quiet awe and unmistakable joy.
 
-Chloé turned to Alex, her face a mirror of his own shocked gratitude. Her first thought was for him. "Alex," she said, her voice full of excitement, "isn't that perfect? Megan could have her own room! We'd all be together, just like now, but in our own place. You'd always have both of us." She couldn't imagine a better, safer scenario for him while he was still healing.
-
-The sheer generosity of the offer, the profound vote of confidence from their united family, was overwhelming. This wasn't just about being given a place to live; it was about their parents fully understanding and supporting their unique, three-person sanctuary.
-
-<aac>You... you would really do that? For us?</aac> Alex's device voiced, the synthesized words full of a quiet, profound awe.
-
-"Without a second's hesitation," James Miller said, his voice thick with emotion. "You three are the best part of all of us. You deserve a happy, independent life. And we want to help you build it."
-
-Chloé finally found her voice, her eyes shimmering with tears. "I... I don't know what to say. Thank you. All of you. That's... the most amazing gift we could ever imagine."
-
-The decision was made. The next chapter wasn't just a vague future hope anymore. It had a name, and soon, it would have an address. They were going to find their first home, together.
+"Without a second's hesitation," James Miller said, his voice thick with emotion. "You four bring out the very best in each other. Now let's help you build a home of your own."
 
 ***
 
 #### Building a Foundation
 
-The excitement of finding their first apartment settled into a quiet, purposeful energy. With their new home secured, a new topic began to surface in the evenings. One night, as they were reviewing their shared budget, Chloé pointed to a line item labeled "Personal Spending/Entertainment." It was empty.
+Over the next few evenings around the Lisa Court dining table, the excitement of planning a four-person household settled into purposeful momentum. Reviewing their shared notebook budget together, Chloé tapped the blank line marked *Personal Spending & Future Puget Sound Fund*.
 
-"The parents are amazing," she said. "But I was thinking... it would be nice to be able to afford a pizza on a Friday night. And more importantly," she added, her expression turning serious, "we need to start our 'Survival Fund' for Washington. We can't rely on them forever."
+"Our parents are being unbelievably generous with the housing foundation," Chloé said, looking around at Alex, Megan, and Sarah. "Still, we want Friday-night pizza money of our own—and more importantly, a real savings chest for moving our whole four-person household out to Washington once degrees are done."
 
-Alex nodded, his focus absolute. <aac>I agree,</aac> his Quantum Communicator XT voiced. <aac>A job. For both of us. On campus.</aac>
+Alex nodded with absolute focus. <aac>I agree,</aac> his Quantum Communicator XT voiced. <aac>Campus jobs. Right now.</aac>
 
-The next day, between classes, they went to the student services office. The plan clicked into place with a perfect symmetry. Chloé saw a posting for a "Library Circulation Desk Assistant" and her face lit up. A few listings down, Alex pointed to one that read: "Student Aide, Academic Computer Labs."
+The next afternoon between classes at CCHR's student services board, everything clicked into symmetry: Chloé landed a posting as a Library Circulation Desk Assistant, Alex was hired on the spot as a Student Aide in the Academic Computer Labs, and Sarah picked up a paid peer-tutoring appointment in the Kempsville Psychology and Statistics Lab that would bridge straight into a VDU departmental assistantship in the fall.
 
-They were both offered jobs on the spot, their interviews a testament to their skills and maturity.
+When the three of them rolled back into the Miller house on Lisa Court buzzing with the news, they found Megan standing in the doorway of her room waving a formal letterhead sheet with a huge grin. "No shot you're gonna believe the timing on this, kids!" Megan cheered. "I got a job! A real one!"
 
-They returned to their apartment that afternoon, buzzing with the news. They found Megan in their small office, a huge, triumphant grin on her face. "No shot you're gonna believe this," she said, holding up a formal offer letter. "I got a job! A real one!"
+"Meg, that's incredible!" Sarah and Chloé exclaimed together, sweeping her into a three-way hug right beside Alex's chair.
 
-"Meg, that's amazing!" Chloé exclaimed, rushing to give her a hug.
+"It's wicked good," Megan beamed, her eyes shining. "Full-time Technical Writer for a medical-device company over in Norfolk, writing user manuals for clinical equipment. Best part? It's hybrid—I only have to drive the <say as="car">cah</say> into the Norfolk office two days a week, and the other three days I work from home right alongside you guys!"
 
-"It's wicked good," Megan continued, her eyes shining. "Full-time, entry-level position as a Technical Writer for a medical device company over in Norfolk. I'll be writing the user manuals for their new equipment. And the best part? It's a hybrid role. I only have to drive the <say as="car">cah</say> into the office two days a week. The rest of the time, I can work from home—from right here."
+That same afternoon, with Chloé, Megan, and Sarah gathered around his desk, Alex drafted and sent a formal workplace accommodation request asking to be stationed specifically inside the main CCHR library's glass-walled computer lab twenty paces from Chloé's circulation counter, copying Disability Support Services. Approval arrived in under an hour.
 
-A profound sense of victory settled over the three of them. It was all falling into place.
-
-That afternoon, they sat down together to draft an important email. After accepting the computer lab position, Alex, with Chloé's and Megan's help, composed a formal request for an accommodation.
-
-He wrote: "Thank you for the job offer. I am excited to accept. I do have one request regarding my placement. As you know from my student file, I have several medical conditions that can occasionally require immediate support. My wife, Chloé Miller, who has just been hired at the library circulation desk, is my primary caregiver and designated emergency contact. For my safety and well-being, it would be a necessary and deeply appreciated accommodation if I could be stationed at the computer lab located within the main library, to ensure I am in close proximity to her during my work hours."
-
-They addressed the email to the head of academic computing and CC'ed the CCHR Disability Support Services office. The reply came less than an hour later. The accommodation was approved without question.
-
-A deep, shared sense of accomplishment filled their small apartment. The three of them had done it. They were no longer just a support system; they were a fully employed household, a team of young adults, all building a future, together.
+All four future housemates clinked cold glasses of milk and iced tea around the kitchen counter. They weren't merely a support circle anymore; they were a fully employed four-person household in the making.
 
 ***
 
 #### The Breaking Point
 
-The first few weeks of their new jobs were a whirlwind of empowering, exhausting new routines. But the new schedule was demanding. Long days of classes were now followed by four-hour work shifts, and by the time they left the CCHR campus on Friday afternoon, the cumulative exhaustion of their first full week as working students had settled deep in their bones.
+The first full week of classes and campus shifts proved both empowering and bone-tiring, and by Friday afternoon a cold, driving late-winter rain had been lashing Virginia Beach since dawn. With Sarah held twenty minutes late across campus locking up the Psychology tutoring lab, Chloé and Alex made the soaked trek out to the Horizon Avalon on their own—Chloé shivering as she wrestled an umbrella against the wind while dismantling Alex's AAC mounting arm, lap tray, and titanium wheelchair frame into the trunk.
 
-To make matters worse, a miserable, cold rain had been lashing Virginia Beach all day. The short walk to Chloé's Avalon felt like a mile. When they finally reached the car, the real work began. Chloé, her hair already plastered to her face, struggled to hold a large umbrella over Alex as she began the familiar, strenuous process of dismantling his life-support system: the AAC mounting arm, the tray, and finally, the heavy titanium frame of his wheelchair.
+Watching rain plaster Chloé's hair to her cheeks while she strained her back lifting his folded frame tore at Alex's chest. By the time they pulled into Lisa Court, both of them were chilled to the marrow.
 
-Alex sat in the passenger seat, watching helplessly as the rain soaked his best friend. He hated this part. He hated watching her wrestle with his equipment after she'd already worked a full shift, hated that their escape was delayed by this necessary, fifteen-minute ordeal.
-
-Finally, after one last, muscle-straining heave, the folded chair was in the trunk. Chloé slammed it shut and slid, soaked and shivering, into the driver's seat. She let out a long, shuddering sigh, her entire body slumping with a weariness that went beyond just the rain.
-
-They drove home to Lisa Court in a tired silence. When they pulled into the driveway, Megan was waiting at the door of the Miller house, her expression immediately shifting to one of concern as she saw her two drenched and exhausted friends.
-
-She helped them get inside and settled in the living room. "You guys look like you've been through a battle," she said, handing Chloé a dry towel.
+Megan and Sarah—who had pulled in two minutes ahead of them in Sarah's silver sedan—met them right at the front door with warm bath towels and mugs of hot tea. "Whoa, you two look like you swam home across the bay," Megan said gently, wrapping a dry towel around Chloé's shoulders while Sarah crouched to dry off Alex's communicator case.
 
 "I can't do this anymore, Meg," Chloé said, her voice raw with exhaustion. "I am so, so tired. My back hurts. And I hate watching Alex get soaked while I fight with all his gear. We're working adults now. This... this isn't sustainable."
 
@@ -11688,31 +11670,27 @@ Megan sat back, a look of profound, sisterly pride on her face. Her part of the 
 
 #### The Excitement and the Learning Curve
 
-The next morning was a beautiful Saturday without a cloud in the sky. When Alex, Chloé, and Megan walked into the Millers' kitchen, they found all four parents already gathered around the dining table. But instead of textbooks, the table was covered with printouts from apartment rental websites and a large, creased map of Virginia Beach.
+The next morning was a beautiful Saturday without a cloud in the sky. When Alex, Chloé, Megan, and Sarah—who had arrived at eight-thirty with warm bagels in her Vancouver Cascades knit toque—walked into the Millers' kitchen, they found all four parents already gathered around the dining table. Instead of breakfast plates, the table was covered with fresh printouts of three-bedroom apartment listings across Tidewater and a large, creased street map of Virginia Beach.
 
-The three of them exchanged a look of complete surprise. They had just decided last night that they needed to talk to their parents about the van. They hadn't said a word about an apartment.
+The four of them exchanged a look of delighted surprise. They had walked in ready to pitch cashing in the van gift today, only to find the parents already launching Operation Move-Out at full throttle.
 
-"Good morning, you three," Emily said, her smile warm and knowing. "Sleep well?"
+"Good morning, you four," Emily said, her smile warm and knowing. "Sleep well?"
 
-"We did," Chloé said, still a little bewildered by the scene. "We, uh, we actually needed to talk to you all about something."
+"We did," Chloé said, glancing down at the highlighted listings. "Actually, we came downstairs to tell you all something too."
 
-She took a deep breath. "After yesterday, with the rain and how exhausted we both were... Alex and I talked. We think it's time to cash in our Christmas present. We're ready for the accessible van."
+She took a deep breath. "After yesterday's rain and how wiped out we were wrestling the chair into the trunk... Alex and I talked with Megan and Sarah. We think it's time to cash in our Christmas present right alongside the apartment search. We're ready for the accessible van."
 
 The four parents looked at each other, a slow, shared smile spreading across their faces.
 
-"It's funny you should say that," James said, leaning back in his chair. "Because your mothers and I have been having our own conversations. We saw how wiped out all three of you were last night. And we realized that the van is only part one of the solution."
+"It's funny you should say that," James said, leaning back in his chair. "Because your mothers, Thomas, and I saw how exhausted you were last night—and we agreed we shouldn't wait until summer to get both halves of your household rolling."
 
-"A new van will make getting to and from campus easier, *oui*," Sophie added, her eyes twinkling. "But it doesn't solve the problem of you still having to do homework at ten o'clock at night. You are all doing too much."
+"A new van makes campus runs effortless, *oui*," Sophie added, her eyes twinkling. "And pairing it right now with a ground-floor three-bedroom sanctuary close to campus means no more ten o'clock packing between different houses."
 
-"We realized," Thomas continued, getting to the point with his usual practicality, "that a ten-minute commute is still a commute. The real solution is for you three to have your own place, your own sanctuary, where you can live and work without all the extra travel."
+"We already compared notes with Sarah's folks last night," Thomas continued with his trademark practicality, "and everybody's aligned. One accessible primary bedroom for Alex and Chloé, a second bedroom for Megan, a third bedroom for Sarah, and space for all four of your desks."
 
-"So," Emily concluded, gesturing to the papers spread across the table, "we decided to get a head start. Welcome to the official first day of the Miller-Mason-Carter apartment hunt."
+"So," Emily concluded, gesturing to the printouts spread across the table, "welcome to the official launch morning of the Miller-Mason-Carter-Jenkins apartment hunt."
 
-Alex, Chloé, and Megan were speechless. They had come in ready to start a negotiation for the van and had walked into a fully-formed plan for their entire future. The relief and gratitude were so overwhelming, Chloé felt tears spring to her eyes.
-
-"Okay," she finally managed to say, a happy, watery laugh escaping her. "Okay. Let's find an apartment."
-
-They all dove into the task, a multi-generational task force on a mission. While their fathers debated logistics, Alex and Chloé were lost in the dream of it. <aac>Look at that kitchen,</aac> Alex typed on his Quantum Note. <aac>Counter space!</aac>
+Alex, Chloé, Megan, and Sarah beamed around the table, diving straight in alongside the parents like an eight-person logistics task force. While James and Thomas compared floor-plan square footage, Alex and Chloé leaned over a sunny kitchen photo. <aac>Look at that kitchen,</aac> Alex typed on his Quantum Note. <aac>Counter space!</aac>
 
 Chloé leaned over his shoulder, a happy grin on her face. "And look at that living room! Our sofa would fit perfectly by that window."
 
@@ -11732,11 +11710,11 @@ Chloé slumped back in her chair, the stark reality hitting her. This was a skel
 
 Alex’s own face had fallen. The dream of independent travel, a freedom he had so recently and wonderfully experienced, had just vanished. For those few weeks in Lynnwood, he had ridden the bus with Chloé to the NPU campus every day. He remembered the simple, profound dignity of rolling his own chair onto the bus, locking into place, and being just another commuter. He had hoped, so desperately, that he could have that same freedom here. That hope had just been dashed. He looked from Chloé to Megan, a quiet, profound sadness in his eyes.
 
-Chloé immediately reached over and took one of his hands. Megan, seeing his distress, took the other, her grip firm and reassuring.
+Chloé immediately reached over and took one of his hands. Megan took the other with a firm, reassuring squeeze while Sarah rested a steady, supportive hand on his armrest.
 
-<aac>It's okay, Chloé,</aac> his device voiced softly, though the message was as much for himself as it was for her. <aac>We have the van coming. You two are my ride. We are a team.</aac>
+<aac>It's okay, Chloé,</aac> his device voiced softly, though the message was as much for himself as it was for her. <aac>We have the van coming. The three of you are my ride. We are a team.</aac>
 
-"Dead-on we are," Megan said, squeezing his hand.
+"Dead-on we are," Megan said, squeezing his hand, while Sarah nodded warmly beside her: "Three drivers on deck whenever you say the word, Alex."
 
 "Always," Chloé added, managing a small, determined smile. "Okay," she said, taking a deep breath and turning back to the map, her resolve returning. "New plan. We no longer factor in the buses. We just find the best, safest, most accessible apartment we can, and we make it work from there. Together."
 
@@ -11746,7 +11724,7 @@ Chloé immediately reached over and took one of his hands. Megan, seeing his dis
 
 The following weekend, armed with a list of "promising" leads and their map marked with circles and notes, the practical search began. James and Thomas had volunteered to be the advance team, their practical eyes and measuring tapes essential for the first round of visits.
 
-The first stop was a charming-looking brick complex in a quiet, leafy neighborhood. The online listing had boasted "a spacious two-bedroom layout, perfect for a young couple." The rental agent, a cheerful woman named Brenda, met them in the parking lot.
+The first stop was a charming-looking brick complex in a quiet, leafy neighborhood. The online listing had boasted "a spacious three-bedroom layout, ideal for roommates or a growing household." The rental agent, a cheerful woman named Brenda, met them in the parking lot.
 
 "You're going to love this one," Brenda said, leading them towards the center of the complex. "It's a corner unit, gets wonderful afternoon light." She led them to the base of a wide, outdoor staircase. "It's right up here on the second floor."
 
@@ -11780,7 +11758,7 @@ They left that apartment too, the sense of discouragement now a heavy weight. Th
 
 The third and final visit of the day was to a large, modern complex called "Bayside Vistas." The online listing had been a beacon of hope: "ADA-compliant units available, elevator access to all floors." Chloé had called the leasing office twice to confirm the elevator's existence and was assured it was fully functional. The available unit was on the third floor.
 
-They met the agent, a harried-looking man named Gary, in the lobby. "Right this way," he said, gesturing towards a hallway. "It's unit 314, a lovely two-bedroom overlooking the courtyard."
+They met the agent, a harried-looking man named Gary, in the lobby. "Right this way," he said, gesturing towards a hallway. "It's unit 314, a lovely three-bedroom overlooking the courtyard."
 
 He led them to the elevator and pressed the "up" button. Nothing happened. The light didn't illuminate. He pressed it again, harder this time. Still nothing. A flicker of annoyance crossed his face as he jabbed the button repeatedly.
 
@@ -11826,13 +11804,13 @@ Chloé stared, her own eyes wide with wonder. The ramp was a tangible piece of h
 
 A new sense of hope bloomed. They drove to the leasing office and scheduled a tour for the following afternoon, feeling more optimistic than they had in weeks.
 
-That evening, the seven of them—the Millers, the Masons, and Megan—were gathered in the Millers' living room, watching the ten o'clock news. The lead story came on, the familiar "breaking news" graphic flashing across the screen.
+That evening, all eight of them—the Millers, the Masons, Megan, and Sarah—were gathered in the Millers' living room after dinner, watching the ten o'clock news. The lead story came on, the familiar "breaking news" graphic flashing across the screen.
 
 "We're live on the scene of a two-alarm fire at the Chesapeake Crossings apartment complex on Indian River Road..."
 
 The screen cut to dramatic, live footage. Flames licked from the roof of a two-story vinyl-sided building, a plume of thick, black smoke billowing into the night sky. The building, though not the one Alex had lived in, was horrifyingly familiar in its design.
 
-"My God," Emily whispered, her hand flying to her mouth. "James... that's... that's the complex. That's where you three were going to tour tomorrow."
+"My God," Emily whispered, her hand flying to her mouth. "James... that's... that's the complex. That's where you four were going to tour tomorrow."
 
 Alex stared at the screen, his body rigid, his earlier hope turning to ice in his veins. A reporter was interviewing a fire chief.
 
@@ -11862,29 +11840,31 @@ After their afternoon classes, Chloé and Alex were driving home, both quiet and
 
 He nudged Chloé’s arm and pointed. <aac>Chloé. What about there?</aac> his Quantum Note voiced.
 
-On a shared, unspoken whim, she turned into the apartment complex. As they walked toward the leasing office, Chloé flipped open her cell phone on speakerphone while pulling her compact pocket digital camera from her coat. "Megan," she said, "we're checking out a place across from campus on a whim. Stay on speakerphone and be our ears from afar—I'll snap digital pictures of every room for you."
+On a shared, unspoken whim, she turned into the apartment complex. Right as they parked outside the leasing office, Chloé spotted Sarah walking out to the CCHR crosswalk after her afternoon statistics tutoring shift and waved her across Buckner Boulevard, flipping open her cell phone on speakerphone while pulling her compact pocket digital camera from her coat. "Megan!" Chloé called as Sarah jogged excitedly up the sidewalk to join them. "Alex, Sarah, and I are checking out a place right across Buckner Boulevard from campus on a whim. Stay on speakerphone and be our fourth set of ears—I'll snap digital pictures of every room for you!"
 
-"On it!" Megan's cheerful voice answered over the speaker from her work desk. "It's an in-office day for me, so I'm stuck by my cubicle phone anyway. Describe everything!"
+"On it!" Megan's cheerful <say as="Kwin-zee">Quincy</say> voice answered over the speaker from her Norfolk work desk. "It's an in-office day for me, so I'm stuck by my cubicle phone anyway. Jenkins, inspect my closet square footage and describe everything!"
 
-They met the landlord, a kind, no-nonsense woman named Mrs. Gable. She had a first-floor, two-bedroom model unit available to show them immediately. Holding the flip phone on speaker so Megan could ask questions in real time while snapping crisp digital photos of every doorway and corner, Chloé narrated as they toured the apartment. The hallways were wide, the layout was open, and the amenities—a full-sized dishwasher, an in-unit washer and dryer—drew impressed comments from both Chloé and Megan.
+They met the landlord, a kind, no-nonsense woman named Mrs. Gable. Better than they could have dared hope, she had a spacious ground-floor, corner three-bedroom model unit with an open den alcove available to show them immediately. Holding the flip phone on speaker so Megan could fire off questions in real time while Chloé snapped crisp digital photos and Sarah checked doorway clearances with her pocket tape measure, they toured the apartment room by room: thirty-six-inch wide hallways, an open living area flowing into a sun-drenched study alcove wide enough for four full desks side by side, a primary accessible bedroom suite for Alex and Chloé, two bright bedrooms down the hall for Megan and Sarah, plus a full-sized dishwasher and in-unit washer and dryer.
 
-Mrs. Gable explained that the unit was already equipped with grab bars and that all the other reasonable modifications they needed could be written into the lease.
+Mrs. Gable explained that the main bathroom was already fitted with heavy-duty grab bars and that roll-under counter modifications and a smooth threshold ramp could be written directly into the lease before move-in.
 
 Over the speakerphone, Megan’s voice rang with excitement. "Guys. No shot we keep looking—this is it. Dead-on the one."
 
-<aac>Chloé. This is the one,</aac> Alex's device voiced, a profound certainty in its tone.
+"Three bedrooms, four desk spots, and literally three minutes across the crosswalk from Kempsville," Sarah breathed, grinning from Alex to Chloé. "It's tailor-made for us."
 
-"It really is," she breathed. She turned to Mrs. Gable. "We need to call our parents. Right now. Can they come see it?"
+<aac>Chloé. Sarah. This is the one,</aac> Alex's device voiced, a profound certainty in its tone.
 
-Less than twenty minutes later, the four parents arrived. They walked through the apartment, their caution melting away at the practical layout and the sheer, unadulterated happiness on their children's faces. Within the hour, they were all in the leasing office, where Chloé plugged her digital camera's USB cord into her MagnaByte laptop to email the room photos to Megan's office computer while keeping Megan live on speakerphone on Mrs. Gable's desk.
+"It really is," Chloé agreed softly, turning to Mrs. Gable. "We need to call our parents. Right now. Can they come see it?"
 
-A lease was drawn up for all three tenants: Alex, Chloé, and Megan.
+Less than twenty minutes later, the Millers and Masons arrived—with Sarah's parents confirming excitedly by phone ten minutes after that. Walking through the spacious ground-floor three-bedroom layout and seeing the sheer, unguarded joy on all three present roommates' faces melted away every trace of caution. Within the hour, everyone gathered in the leasing office, where Chloé plugged her digital camera's USB cord into her MagnaByte laptop to email the room photos to Megan's office computer while keeping Megan live on speakerphone on Mrs. Gable's desk.
 
-"Now, for the signatures," Mrs. Gable said. "Alex and Chloé are here, but what's the best way to get Megan's signature?"
+A lease was drawn up for all four co-tenants: Alex, Chloé, Megan, and Sarah.
+
+"Now, for the signatures," Mrs. Gable smiled, watching Alex, Chloé, and Sarah sign their lines cleanly in blue ink. "Three of you are right here—what's the best way to get Megan's signature?"
 
 James Miller, ever the planner, glanced toward the speakerphone. "Meg, you're at the office, right? Do you have a fax machine there?"
 
-"Yep, there's one right down the hall in the mailroom," Megan replied, "and I just saw Chloé's photos hit my inbox—that spare-room desk space is wicked nice!"
+"Yep, there's one right down the hall in the mailroom," Megan replied, "and I just saw Chloé's photos hit my inbox—bedroom two and that four-desk study alcove are wicked nice!"
 
 "Perfect," James said to Mrs. Gable. "Could you please fax the signature pages of the lease and the addendum to her office number?" He jotted down the fax digits Megan read out over the line. "She'll sign them and fax them right back to you."
 
@@ -11902,7 +11882,7 @@ As they left the office, the weight of the past month of searching lifted comple
 
 #### Project Freedom
 
-The apartment hunt on Saturday had been an exhilarating success, cementing the first half of their new future. On Sunday afternoon, the "family of six" plus Megan reconvened in the Millers' living room to tackle the second, equally important project: cashing in the Christmas present. The mission was to find the perfect accessible van.
+The apartment hunt on Saturday had been an exhilarating success, cementing the first half of their new four-person future. On Sunday afternoon, the Millers and Masons plus Megan and Sarah reconvened in the Millers' living room to tackle the second, equally important project: cashing in the Christmas present. The mission was to find the perfect accessible van.
 
 "Okay," Megan said, pulling up a chair to the family's desktop computer. "Before we start randomly looking, I think we have a pretty solid lead. Remember how I told you about my coworker's van?"
 
@@ -11912,7 +11892,7 @@ Alex and Chloé both nodded, remembering the conversation from that miserable, r
 
 "That's a fantastic lead, Megan," James said, navigating to the Holt Automotive website. "Let's build one."
 
-The screen filled with the image of a shiny new Holt Wayfarer. The four parents immediately fell into their familiar roles, debating engine sizes and safety features. Chloé was on her laptop, reading driver reviews, while Megan offered insights based on what she'd seen of her coworker's van.
+The screen filled with the image of a shiny new Holt Wayfarer. The four parents immediately fell into their familiar roles, debating engine sizes and safety features. Chloé and Sarah leaned over Chloé's laptop reading long-term reliability and winter-handling reviews, while Megan offered insights based on what she'd seen of her coworker's van.
 
 "His is a silver SXT," Megan noted. "He said the power sliding doors on that trim level are a must-have for the ramp conversion."
 
@@ -11934,7 +11914,7 @@ By the end of the afternoon, they had a printout with a picture of a silver Holt
 
 #### Shopping for a Van
 
-The next day, the "family of six" plus Megan set out on their mission. Megan had taken a personal day off from work; this was a trip she refused to miss. Her own aging Holt sedan was starting to show its years, and she had decided that today, she would also find a new, more reliable car for herself.
+The next morning—with CCHR's Monday morning lecture canceled for faculty in-service—the Millers, the Masons, Megan, and Sarah set out together on their dealership mission. Megan had taken a personal day off from work; this was a milestone none of the four future housemates wanted to miss. Her own aging Holt sedan was starting to show its years, and she had decided that today she would also find a newer, more reliable car to pair alongside Sarah's clean silver Holt sedan.
 
 Their first stop was a massive Holt Automotive dealership off Virginia Beach Boulevard. They were immediately descended upon by a slick salesman named Rick. After twenty minutes of fruitless back-and-forth trying to get him to understand their specific, non-negotiable needs for the accessible van, the family stood up as one to walk out.
 
@@ -12008,35 +11988,39 @@ Megan let out a breath she hadn't realized she was holding and broke into a wide
 
 With that confirmed, Megan's own deal was made. Stan, true to his character, gave her a fair, straightforward price on the new sedan and a good value for her trade-in, completely free of the high-pressure tactics they had endured all morning.
 
-They left the dealership an hour later, their mission a resounding success on two fronts. The order for the new accessible van was in. And Megan had a brand-new car. They all gathered in the parking lot, where Alex, Megan, and Chloé climbed into Megan's new sedan for the triumphant ride home.
+They left the dealership an hour later, their mission a resounding success on two fronts. The factory order for the new accessible van was in, and Megan had a brand-new Starry Night Blue Metallic sedan. Out in the sunny Chesapeake parking lot, Alex, Chloé, Megan, and Sarah piled together into Megan's new car for the triumphant ride home ahead of the parents.
 
-As they drove back to Lisa Court, the three of them were already making plans. The new Holt Wayfarer would be their primary vehicle. To ensure maximum flexibility and safety, both Chloé and Megan would be listed on the insurance, and both would have their own set of keys. And for Megan's new sedan, the arrangement would be the same. It wasn't just "Megan's car" and "their van." It was their fleet, a shared resource for their new, interconnected life, a tangible symbol of the promise they had all made to take care of each other, no matter what.
+As they cruised back toward Lisa Court, the four future roommates were already mapping out their household logistics. Once converted, the silver Holt Wayfarer would serve as their primary accessible vehicle—with Chloé, Megan, and Sarah all listed on the policy and each carrying her own set of keys—backed up seamlessly by Megan's new blue Holt sedan and Sarah's reliable silver Holt sedan whenever work shifts in Norfolk or classes split across town. It wasn't "Megan's car," "Sarah's car," and "their van." It was one shared household fleet, a rolling symbol of the promise all four of them had made to look out for one another every mile of the road ahead.
 
 ## Spring Break
 
-### A Quiet Day Trip & The Three Musketeers
+### A Quiet Day Trip & The Four Musketeers
 
 **Date:** 2004-03-06 at 09:00 America/New_York
 
 #### A Quiet Day Trip
 
-The first week of March 2004 arrived, bringing with it CCHR's Spring Break. The lease on their first apartment was signed, the move-in date a tangible promise on the horizon. The week stretched before them, an open expanse of time to simply be together and dream.
+The first week of March 2004 arrived, bringing with it CCHR's Spring Break. The four-signature lease on their ground-floor three-bedroom Buckner Boulevard apartment was signed, the April move-in date a tangible promise on the horizon. The week stretched before them, an open expanse of time to dream together.
 
-The morning after the successful apartment and car hunt, the three of them were having a lazy breakfast at the Miller house. Alex was watching a nature documentary.
+At breakfast in the Miller kitchen, Alex, Chloé, Megan, and Sarah lingered over pancakes while a wildlife documentary played softly in the den.
 
-<aac>I wish we could just drive to Stanstead,</aac> his Quantum Note voiced, a wistful tone in its simpler, synthesized voice. <aac>See your family. Show them pictures of the new apartment.</aac>
+<aac>I wish we could just drive to Stanstead,</aac> Alex's Quantum Note voiced wistfully. <aac>See your family. Show them pictures of our new apartment.</aac>
 
-Chloé looked at him, her heart aching with a familiar empathy. "I know, my love," she said softly, taking his hand. "And we will. Soon."
+Chloé looked at him, her heart warming with instant empathy. "I know, my love," she said softly, taking his hand. "And we will. Soon."
 
-Megan, sipping her coffee, chimed in, a genuine curiosity in her voice. "You know, I'd wicked love to go up there with you guys someday. To see where you're from, Chloé. Meet the rest of the family, see this famous Lake Memphremagog I've heard so much about." She then sighed, a small, responsible sound. "Just not this week—I've gotta drive into the office tomorrow and Friday for new employee training."
+Megan, sipping her coffee, chimed in with genuine curiosity. "You know, Sarah and I would wicked love to go up there with you guys once we're settled. Meet the rest of the Leclerc clan and see this famous Lake Memphremagog we've heard so much about."
 
-"Right," Chloé said, an idea sparking. She looked at Alex. "Well, since Megan has to be a responsible adult, how about a compromise for us? A mini-adventure, just the two of us, tomorrow? To celebrate the new place."
+"My Canadian passport is always ready in my desk drawer, eh," Sarah grinned over her mug, "even if Uncle David is going to have to hear some truth about the Vancouver Cascades."
 
-"That's a great idea," Megan said enthusiastically. "You two deserve a day to yourselves after all this."
+Megan sighed good-naturedly. "Just not this week—I've gotta drive into Norfolk tomorrow and Friday for new-hire documentation training, and Sarah's covering Dr. Reynolds's psychology data-coding shift on campus."
 
-A new plan quickly formed. The next morning, while Megan headed to Norfolk for work, Alex and Chloé packed a small bag with snacks and drinks and climbed into her Horizon Avalon. They were heading to Newport News, to The Commonwealth Nature Center. It was a place Alex had loved as a child but hadn't visited in years, and it felt like the perfect destination to nurture the passion for biology that had been reawakened in his CCHR lab class.
+"Right," Chloé said, an idea sparking as she looked at Alex. "Since our two housemates have responsible adult schedules tomorrow, how about a compromise? A quiet mini-adventure, just the two of us, to celebrate the new place?"
 
-This was their first real "outing" as a married couple without the loving, protective orbit of their parents or their favorite cousin. The drive across the Hampton Roads Bridge-Tunnel was filled with easy chatter and the sound of the classic rock station on the radio. As they walked (and wheeled) through the center's exhibits, a comfortable, intellectual intimacy enveloped them.
+"Do it!" Sarah encouraged warmly, seconded immediately by Megan: "Dead-on—you two deserve a quiet day to yourselves after the month we just conquered."
+
+The next morning, while Megan headed to Norfolk and Sarah headed to the psychology lab, Alex and Chloé packed snacks and drinks into her Horizon Avalon and drove across the Hampton Roads Bridge-Tunnel to Newport News and The Commonwealth Nature Center—a place Alex had loved as a boy that felt tailor-made for the biology passion reawakened in Dr. Sharma's class.
+
+This was their first unhurried outing alone as a married couple outside the loving orbit of their parents and roommates. Classic rock hummed softly on the radio on the drive up, and inside the center's cool exhibits an easy intellectual intimacy wrapped around them.
 
 They spent a long time in the cool darkness of the Appalachian Cove exhibit, watching the otters swim their slick, joyful loops. In the Virginia's World of Darkness gallery, Alex was captivated by the silent flight of a barn owl. He would point, and Chloé would lean in, reading the placards aloud, her voice a soft murmur against the ambient sounds of the museum.
 
@@ -12050,87 +12034,63 @@ It was a day devoid of high drama or life-altering decisions. It was quiet, it w
 
 #### The Family Investment
 
-The following Saturday was declared "Operation: Furnish the Future." The mission: to acquire the large, essential pieces of furniture for the new apartment. All seven of them—Alex, Chloé, Megan, and their four parents—piled into two cars and headed for "The Furniture Showcase," a massive showroom off Virginia Beach Boulevard.
+The following Saturday was declared "Operation: Furnish the Future." The mission: to acquire the foundational furniture for their three-bedroom Buckner Boulevard apartment. All eight of them—Alex, Chloé, Megan, Sarah (carrying her bedroom-three window measurements and her parents' housewarming furniture check), and the Millers and Masons—convoyed down Virginia Beach Boulevard to The Furniture Showcase.
 
-The moment they walked in, the generational divide in priorities became lovingly, comically apparent. James and Thomas, armed with a measuring tape, assessed practicality. Emily and Sophie debated aesthetics. And Megan, the veteran of student-apartment living, was focused on durability and multi-functionality.
+The moment they walked in, the generational divide in priorities became lovingly, comically apparent. James and Thomas, armed with steel measuring tapes, assessed clearance and build quality. Emily and Sophie debated warm fabrics. And veteran college roommates Megan and Sarah teamed up immediately on durable, multi-functional desks and bookshelves for their four-desk study alcove.
 
-Alex and Chloé moved through the showroom as a quiet, efficient unit at the center of this loving chaos. They listened to their parents' differing opinions, but their own focus was singular: finding what worked for *them*.
+Alex and Chloé moved through the showroom at the calm center of the joyful bustle, focused on finding pieces that worked seamlessly for all four of them.
 
-The great sofa debate lasted for nearly an hour, with the parents deadlocked. While they argued, Alex and Chloé found it. Tucked away in a different section was a simple, modern sectional. It was stylish but not fussy, the fabric was a durable, soft chenille, and most importantly, the legs were high enough to easily accommodate Alex's wheelchair footrests.
+The great sofa debate lasted nearly forty minutes until Alex and Chloé spotted a clean-lined, spacious modern chenille sectional tucked one aisle over—plush enough to seat all four roommates easily on movie nights, with frame legs elevated high enough to clear Alex's wheelchair footrests without catching.
 
-They exchanged a look—a silent, perfect communication. This was it.
+They exchanged one silent, certain look. This was it.
 
-Alex wheeled over to his parents. <aac>We found one,</aac> his Quantum Communicator XT announced, its voice cutting through the debate. He led them over to the sectional.
+Alex wheeled over to his parents. <aac>We found one,</aac> his Quantum Communicator XT announced, leading the group back to the sectional.
 
-The four parents stopped and looked. It was the perfect compromise. "Well, I'll be," James said, a slow, impressed grin spreading across his face. "Kid's got good taste."
+The four parents stopped and looked. "Well, I'll be," James grinned. "Kid's got dead-on taste."
 
-The same process repeated for the kitchen table and, they thought, their new queen-sized bed. When they finally proceeded to the sales desk, they had selected the foundational pieces of a home.
+Within another hour they had selected a sturdy oak dining set for six, twin full-and-queen bedroom sets for Megan's sunny second bedroom and Sarah's sunny third bedroom, four matching oak workstation desks for the living-room study alcove, and a queen bed frame for Alex and Chloé's accessible primary suite—all scheduled for delayed delivery right after Monday, April fifth.
 
-"Alright," James said to the salesperson after the items were rung up. "Now, this is all for our kids' new apartment, but it won't be ready for them to move in for a few more weeks. We need to schedule the delivery for on or after Monday, April 5th."
+On the ride back to Lisa Court in the Masons' minivan—with Alex, Chloé, Megan, and Sarah sharing the middle and rear benches—Alex looked thoughtfully out the window before tapping his Quantum Note.
 
-"Not a problem at all," the salesperson replied, tapping on his keyboard. "We do delayed deliveries all the time."
+<aac>Our primary bedroom has plenty of turning clearance, right?</aac> he typed, glancing from Chloé to Megan and Sarah. <aac>I keep thinking about my first night back from Washington, when being in a new room felt overwhelming until my team was close by. Even with Meg and Sarah right across the hallway in bedrooms two and three... could we upgrade our queen order to a king bed? Easier transfers every night, and plenty of room if a bad dream hits or the four of us pile in with a movie on stormy nights.</aac>
 
-As they drove home in the Masons' minivan, the mood was triumphant. The furniture was bought. Their future was no longer just a floor plan; it had a sofa, a table, and a bed, all waiting patiently for them to come home.
+Chloé's heart melted at his quiet candor. "Of course, Alex," she said immediately, squeezing his fingers. "Having extra space to stretch out and transfer comfortably without ever feeling cramped makes all the sense in the world."
 
-In the quiet of the minivan, Alex, who had been looking thoughtfully out the window, turned to Chloé and Megan, who were seated on either side of him. He reached for his Quantum Note.
+"Honestly, that's <say as="wicked smart">wicked smaht</say>, cuz," Megan agreed warmly, leaning forward from beside Sarah. "With all four of our desks set up out in that sunny study alcove instead of eating up bedroom floor space, a king frame fits your primary room with feet to spare—and Sarah and I are literally ten paces across the hall whenever you call."
 
-<aac>The apartment...</aac> he typed. <aac>It's two bedrooms, right?</aac>
+"Count on it," Sarah smiled warmly. "Four doors, one fortress."
 
-"That's right," Chloé said, a little confused. "One for us, and one for Megan."
-
-He paused, gathering his thoughts. <aac>I remember... the first night I came home. From Washington. I was so scared. And I needed both of you. We all slept on the sofa bed.</aac>
-
-Megan and Chloé both looked at him, a wave of deep, loving understanding washing over them. They knew what he was asking.
-
-<aac>This new place...</aac> he continued, his vulnerability a profound act of trust. <aac>It's a big change. I'm... nervous. It's not home yet. I want to feel safe. I want...</aac> He looked from Chloé's eyes to Megan's. <aac>I want us to share a room. All three of us. Like we did that first night.</aac>
-
-Chloé’s heart melted. She would have moved heaven and earth to make him feel secure. The thought of him being in a separate room from his two primary protectors while he was still healing felt, in that moment, completely wrong. "Of course, Alex," she said softly, without a moment's hesitation. "Of course. That's a great idea."
-
-Megan, on his other side, immediately chimed in, her voice full of a bright, practical warmth. "That's actually <say as="wicked smart">wicked smaht</say>. My work-from-home setup can get pretty messy anyway. It would be way better to turn that second bedroom into a dedicated, three-person office for all of us. We can put our desks in there and keep the bedroom as a pure sanctuary."
-
-A visible wave of relief washed over Alex's face. <aac>Really? You would both be okay with that?</aac>
-
-"Are you kidding?" Megan said, giving his shoulder a firm, reassuring squeeze. "It's the perfect plan."
-
-Chloé grinned. "Well," she said, a new, triumphant energy in her voice as she pulled out her phone. "In that case, I need to call The Furniture Showcase." She dialed the number. "Hi, yes, I was just there with my family, order number 743... Yes, the Miller-Mason party... We need to make a small change to our order. The queen-sized bed? We'd like to upgrade that to a king."
+Visibly relieved, Alex grinned as Chloé pulled out her flip phone right there in the driveway and called The Furniture Showcase—updating order number 743 from a queen to a full king sanctuary.
 
 ***
 
 #### Domestic Details
 
-With the large furniture secured and its April delivery scheduled, the next mission was to acquire the small, everyday items that would truly make the apartment theirs. On a sunny Tuesday afternoon, Alex, Chloé, and Megan piled into Megan's new sedan and headed to the sprawling Landmark at the corner of South Independence and Buckner Boulevards. This was their first major shopping trip as a household, armed with a long list and a budget funded by a joint checking account their parents had helped them set up.
+With the major furniture locked in for April delivery, Tuesday afternoon belonged to the four housemates themselves. Piling together into Megan's new blue Holt sedan, Alex, Chloé, Megan, and Sarah headed to the sprawling Landmark at South Independence and Buckner Boulevards for their very first household supply run, armed with a shared checklist and their new joint household debit card.
 
-The vast, brightly lit aisles of Landmark were a world of infinite choices. They started in the home goods section, their shopping cart rattling before them.
+Rattling a wide cart down the bright home-goods aisles, the towel debate came first. Chloé gravitated straight toward a stack of ultra-plush resort bath sheets, prompting Alex to wheel closer and deadpan on his Quantum Note: <aac>Very nice. Also very expensive. Are we drying ourselves with cashmere?</aac>
 
-The towel debate was first. Chloé immediately gravitated towards a set of plush, deep teal towels. Alex, ever the pragmatist, wheeled closer and typed on his Quantum Note. <aac>Very nice. Also very expensive. Are we drying ourselves with cashmere?</aac>
+Megan and Sarah both burst out laughing. "Kid's dead-on, Chloé—four roommates on a budget!" Megan grinned, spotting soft, thick cotton towels on sale in classic navy and coastal sage. "Half navy, half sage—compromise?"
 
-Megan laughed. "Kid's dead-on, Chloé. We're on a budget." She spotted a display of perfectly good, soft towels in a classic navy blue, on sale. "Compromise?"
+<aac>Compromise approved,</aac> Alex typed, and eight fresh towels went into the cart.
 
-<aac>Compromise,</aac> Alex agreed, and the navy towels went into the cart.
+In the bedding aisle, pausing before the king comforter sets, Alex felt one brief flutter of nerves about moving out from Lisa Court—until Chloé squeezed his left hand, Megan clapped a steady palm on his right shoulder, and Sarah held up a soft heather-grey cotton duvet cover with an easy, grounding smile.
 
-They moved through the aisles as a seamless team. The next big decision was bedding for their new king-sized bed. As they stood before a wall of sheets and comforters, Alex grew quiet, a flicker of his old anxiety crossing his face.
+"Four roommates under one roof, Alex," Sarah reminded him gently. "Nobody's ever more than ten feet away."
 
-Megan noticed it instantly. "Hey," she said softly, placing a hand on his shoulder. "You're thinking about the room again, aren't you?"
+His shoulders dropped completely at ease. Pointing cleanly to the warm neutral grey comforter set—<aac>That one,</aac>—he earned a simultaneous *"Great pick!"* from all three women.
 
-Alex gave a small, hesitant nod.
+After loading sturdy flatware and crisp white dinner plates for four, Chloé and Sarah stopped dead in front of the stoneware rack and lifted down four simple, oversized ceramic mugs: deep blue for Alex, warm green for Chloé, cheerful sunny yellow for Megan, and a rich Pacific-blue-and-forest-green teal glaze that made Sarah beam on sight.
 
-"Listen to me, cuz," Megan said, her voice firm but full of love. "This is our decision. All three of us. Having one big, safe bedroom for all of us and turning the other room into a massive office for our world domination plans is the smartest idea we've had. It's perfect."
+"Let me guess—Vancouver Cascades colors even in the coffee cupboard, Jenkins?" Megan teased with an affectionate <say as="Kwin-zee">Quincy</say> eye-roll.
 
-"She's right, Alex," Chloé added, taking his hand. "I wouldn't want it any other way. The most important thing is that you feel safe. And you're safest when you're with us. Both of us."
+"Best team on earth deserves the best mug on the counter, eh," Sarah laughed, setting all four mugs proudly side by side in the basket.
 
-His shoulders visibly relaxed. The reassurance, so freely and lovingly given, was exactly what he needed to hear. He looked at the bedding options, his focus returning. He pointed to a simple, cozy-looking comforter set in a warm, neutral grey. <aac>That one.</aac>
+"Non-negotiable," Chloé declared happily. "For our very first morning coffee and hot chocolate on Buckner Boulevard."
 
-"Good choice," Chloé and Megan said in near-perfect unison, which made them all laugh.
+<aac>Non-negotiable,</aac> Alex echoed with a wide smile.
 
-They found a sturdy set of silverware and simple, white ceramic dishes. In the mug section, Chloé found three simple, oversized mugs: one deep blue for Alex, one warm green for her, and one a cheerful, sunny yellow for Megan.
-
-"Okay," she said, holding them up. "These are non-negotiable. For our first morning coffee and hot chocolate in the new place."
-
-<aac>Non-negotiable,</aac> Alex typed, a warm smile spreading across his face.
-
-As they finally made their way to the checkout, their cart was full to bursting with the humble architecture of a first home: bath towels, dishes, a king-sized comforter, a cutting board, a new welcome mat, and three perfect mugs. Chloé swiped their new debit card, and Alex carefully entered the PIN. It was a simple, mundane transaction, but it felt monumental.
-
-They packed the bags into the back of Megan's new car, the new items a tangible promise of the life they were about to build. This wasn't a gift from their parents. These were things they had chosen, together, as a team, as a family.
+At the register, with their cart brimming with towels, dishes, bedding, a welcome mat, and four signature ceramic mugs, Chloé swiped their household debit card and Alex entered the PIN—packing Megan's trunk full of everyday pieces chosen together by all four of them.
 
 ***
 
@@ -12138,13 +12098,13 @@ They packed the bags into the back of Megan's new car, the new items a tangible 
 
 To escape the happy chaos of furniture shopping and paint swatches, Alex and Chloé decided to spend a quiet Thursday afternoon at a place of pure, uncomplicated memory: the Fairlawn Recreation Center.
 
-As they were gathering their swimsuits and towels in their apartment, Megan looked up from her work laptop at the kitchen table, a wistful smile on her face.
+As they were gathering their swimsuits and towels back on Lisa Court, Megan looked up from her work laptop at the kitchen table with a wistful smile—echoed a minute later by a quick text from Sarah finishing her afternoon psychology lab shift.
 
-"You guys are going to Fairlawn?" she asked. "I'm so jealous. I haven't been there in forever."
+"You guys are going to Fairlawn?" Megan asked. "I'm so jealous. Neither Sarah nor I have been in ages."
 
-"You should come with us," Chloé said, the invitation immediate and genuine.
+"Both of you should come with us!" Chloé invited immediately.
 
-Megan sighed, gesturing to her screen. "I wish I could, but I have to finish writing this user manual by five. That's the downside of a new job—no spring break." She then grinned. "But you two have fun. And the next time you go, I am definitely coming. I'd love to see it again."
+Megan sighed, gesturing to her screen. "I have to turn in this medical-device manual draft by five, and Sarah's proctoring stats makeups till four-thirty—downside of real adult schedules. Next trip, though, all four of us are jumping in."
 
 "It's a date," Chloé promised.
 
@@ -12174,9 +12134,9 @@ The moment Alex slid from his chair into the warm, buoyant water, the world fell
 
 #### The Quiet Before the Move
 
-Friday was a day of quiet, purposeful domesticity. With the major errands done and their move-in date just over a week away, the three of them settled into the easy rhythm of life on Lisa Court. The day was a preview of the life they were about to build, a blend of shared responsibilities and easy companionship.
+Friday was a day of quiet, purposeful domesticity. With the major errands done and their move-in date just over a week away, all four future housemates settled into an easy packing rhythm across Lisa Court and Sarah's car trunk.
 
-The morning was dedicated to "The Great Purge." Megan, a veteran of several dorm move-outs, was the designated taskmaster. She helped Chloé go through her childhood bedroom, sorting items into three piles: "Keep," "Donate," and "What were you even thinking?"
+The morning was dedicated to "The Great Purge." Megan and Sarah, veterans of merciless closet clean-outs, helped Chloé sort her childhood bedroom into three piles: "Keep," "Donate," and "What were you even thinking?"
 
 Alex, from his wheelchair, was the official, and often ruthless, judge. Chloé would hold up an old, forgotten t-shirt from a middle school band.
 
@@ -12196,161 +12156,129 @@ The day was filled with these small, intimate moments. They weren't just packing
 
 ***
 
-#### The Three Musketeers
+#### The Four Musketeers
 
-On the final Saturday of their Spring Break, the sun was shining, and the air was warm with the promise of spring. After a week of practical errands and quiet domesticity, Alex had an idea.
+On the final Saturday of their Spring Break, bright Virginia sunshine warmed the morning air. Around the breakfast table, with Sarah dropping over early after packing up two boxes of psychology books at her parents' house, Alex made an announcement.
 
-<aac>Fairlawn,</aac> his Quantum Communicator XT announced at the breakfast table. <aac>All three of us. Today.</aac>
+<aac>Fairlawn,</aac> his Quantum Communicator XT declared. <aac>All four of us. Today.</aac>
 
-Megan, who was planning a quiet day of reading, looked up, a surprised smile on her face. "Me too? Are you sure?"
+Megan looked up from her mug with a delighted grin while Sarah's eyes lit up at once. "Both of us? Official roommate initiation?" Sarah laughed.
 
-"Absolutely," Chloé said, her own face breaking into a grin. "It's a requirement. And we're getting you a membership. It's non-negotiable."
+"Absolutely," Chloé beamed. "We're sponsoring Fairlawn memberships for both of you right at the front desk. Non-negotiable."
 
-An hour later, they arrived at the familiar, beloved recreation center. After enthusiastically sponsoring a new membership for Megan, they headed for the second floor. This time, however, the routine was different. Alex had a plan. He was already wearing his swimsuit bottoms, water shoes, and a comfortable swim shirt top under his regular clothes.
+An hour later, the four of them rolled into the beloved recreation center. After enthusiastically setting up new memberships for Megan and Sarah at Deb's second-floor counter, Alex unveiled his quiet surprise: he was already wearing his swim trunks, water shoes, and rash-guard swim shirt beneath his street clothes.
 
-<aac>You guys go on ahead,</aac> his device voiced to Chloé and Megan, a look of quiet, determined independence on his face. <aac>I've got this. I'll meet you on the pool deck.</aac>
+<aac>You three go on ahead,</aac> his device voiced to Chloé, Megan, and Sarah with quiet, determined independence. <aac>I've got this. Meet you on the pool deck.</aac>
 
-He didn't need their help in a private restroom this time. He confidently wheeled himself into the men's locker room. He was able to transfer to a bench, change out of his street clothes, and pack everything, including his AAC device, into a locker by himself. It was a simple act, but for him, it was a monumental declaration of independence.
+Wheeling confidently into the men's locker room on his own, he transferred smoothly onto the bench, stowed his street clothes and AAC device inside an accessible locker by himself, and met all three women out on the warm tile deck minutes later wearing a look of quiet triumph.
 
-He met them out on the pool deck a few minutes later, a look of profound, quiet victory on his face.
+The next hour was pure, uncomplicated joy. All four housemates—Alex, his wife, his cousin, and their lifelong friend—swam, splashed, and floated effortlessly in the warm, buoyant water, not a patient and caregivers, simply four young adults celebrating the home they were days away from sharing.
 
-The next hour was pure, uncomplicated joy. The three of them—Alex, his wife, and his favorite cousin—swam, and splashed, and floated in the warm, chlorinated water. They were not a patient and his caregivers; they were just three young adults enjoying a beautiful Saturday.
+Gathering in the chest-deep shallow end where the water supported Alex's balance effortlessly on the pool floor, Alex looked from Chloé, his anchor, to Megan, his lifelong guardian, and to Sarah, their gentle, steadfast ally—and opened both arms wide. Laughing together, all three women splashed straight into his embrace at once, locking arms into a joyful, buoyant four-person standing hug that sealed the foundation of their new life.
 
-They all met in the shallow end. Alex, standing steady on the pool floor, looked at Chloé, his anchor, and then at Megan, his guardian. He opened his arms wide, a silent, joyful invitation. He wanted this hug from Chloé just as much as he wanted it from Megan. They both swam into his embrace at the same time, the result a happy, chaotic, and laughing tangle of limbs. It was a perfect, three-person standing hug that was a testament to the new, unshakeable foundation of his life.
-
-For Alex, the moment was perfect. He was in his favorite place, surrounded by his two favorite people in the entire world. The struggles of the past, the anxieties of the future—they all melted away in the warm, buoyant water. There was only this: the simple, profound, and absolutely perfect joy of being safe, loved, and together.
+Floating safe at the center of the three women he trusted most on earth, every old shadow melted into the warm water—leaving only the simple, unshakeable joy of the Four Musketeers, ready to go home together.
 
 ## A New Home
 
-### The Keys & A New (Old) Trusted Friend
+### The Keys & Four Under One Roof
 
 **Date:** 2004-04-02 at 15:00 America/New_York
 
 #### The Keys
 
-The first week of April arrived on a wave of warm, sunny Virginia weather, a perfect parallel to the bright hope that filled their small household. The day had finally come. Their apartment was ready.
+The first week of April arrived on a wave of warm, sunny Virginia weather, matching the bright anticipation humming through all four young adults. Move-in weekend had finally arrived.
 
-After their last class on Friday afternoon, Alex and Chloé walked across Buckner Boulevard from the CCHR campus. They met Megan, who had just finished her workday, in the parking lot of their new apartment complex. The three of them walked together to the leasing office, a quiet, purposeful team ready to take the next big step.
+After their last Friday afternoon lecture, Alex, Chloé, and Sarah crossed Buckner Boulevard together from the CCHR campus and met Megan—fresh off wrapping up her workday early—outside the leasing office of their new complex. Side by side, the four co-tenants headed inside to take the next big step together.
 
-They met the landlord, Mrs. Gable, who greeted them with a warm, genuine smile.
+Mrs. Gable greeted them across the counter with a warm, genuine smile.
 
-"Everything is all set for you three," she said. "The modifications were completed this morning, right on schedule. I think you'll be very pleased." She handed Chloé a small envelope. Inside were three shiny new keys on a simple metal ring.
+"Everything is all set for the four of you," Mrs. Gable announced. "The threshold ramp and kitchen modifications wrapped up this morning right on schedule. I think you're going to love it." She handed Chloé a crisp manila envelope containing four shiny new brass keys on a simple metal ring.
 
-Chloé took them, her hand trembling slightly. She immediately handed one to Alex and one to Megan. They all looked at their keys, then at each other, their faces beaming with pure, unadulterated joy. This was it. The key to their future, to their first home, just in time for the weekend.
+With fingers trembling slightly with excitement, Chloé slipped three keys off the ring—handing one to Alex, one to Megan, and one to Sarah before holding up the fourth in her own palm. Looking from the gleaming brass in their hands up into one another's beaming faces, all four roommates felt the reality click home at once.
 
-<aac>Thank you, Mrs. Gable,</aac> Alex's device voiced, the words full of a gratitude that went beyond just the keys. <aac>For everything.</aac>
+<aac>Thank you, Mrs. Gable,</aac> Alex's device voiced, carrying gratitude for far more than brass and deadbolts. <aac>For everything.</aac>
 
-"It's my pleasure," she replied kindly. "Welcome home. Have a wonderful weekend moving in."
+"My pleasure entirely," Mrs. Gable smiled. "Welcome home, all four of you. Have a wonderful weekend moving in."
 
 ***
 
 #### The First Look
 
-The three of them walked to their new apartment, their footsteps echoing slightly in the quiet afternoon breezeway. Chloé's hand was shaking so much that it took her a moment to get the key into the lock. With a satisfying click, she opened the door.
+Walking down the shady ground-floor breezeway together, Chloé slid her new key into the lock until the bolt turned with a crisp, satisfying click and pushed the front door wide.
 
-They stepped inside, and a profound sense of peace washed over them. The apartment was clean, empty, and smelled of fresh paint. The late afternoon sun streamed through the sliding glass door, illuminating dust motes dancing in the air.
+A wave of quiet peace greeted them. Fresh cream paint smelled clean in the late-afternoon sunlight slanting through the patio glass, illuminating every thoughtful accessibility modification Mrs. Gable's crew had completed: a smooth, low-angle wooden threshold ramp into the living room, open roll-under workspace beneath the kitchen sink and prep counter, and heavy-duty stainless grab bars anchored solidly into the bathroom studs.
 
-The first thing they noticed were the modifications. A sturdy, gently sloped wooden ramp led seamlessly from the doorway into the main living area. In the kitchen, the cabinet doors beneath the sink and a section of the counter had been removed, creating a perfect, accessible workspace for Alex. They went into the main bathroom and saw the heavy-duty, industrial-grade grab bars securely bolted to the wall around the tub.
+"It's real," Chloé whispered with a soft, watery laugh.
 
-It was all exactly as promised. It was perfect.
+"It's home," Megan corrected gently, looping one arm around Chloé's shoulders and the other around Sarah's.
 
-Chloé let out a soft, watery laugh of sheer relief. "It's real," she whispered.
+Rolling smoothly down the thirty-six-inch hallway, Alex inspected the sun-lit four-desk study alcove off the living room, peeked into Megan's sunny second bedroom on the left and Sarah's sunny third bedroom right across the hall, and glided into the spacious primary accessible bedroom at the end, spinning one full, effortless circle in the middle of the carpet before looking back at the three women smiling from the doorway.
 
-Megan put an arm around her, a proud, happy smile on her face. "It's home," she corrected gently.
+Spotting one brief flicker of post-Kent vulnerability behind his lenses at the size of the new chapter, Megan stepped right beside his wheel and rested a steady hand on his shoulder. "King bed lands right against that wall tomorrow, cuz, with our four-desk command center twenty feet away and Sarah and me ten steps across the hallway."
 
-Alex navigated his wheelchair through the wide hallway, peeking into the smaller second bedroom, then moving into the larger master bedroom. He did a slow, triumphant circle in the middle of the room, then looked back at the two women who were his entire world, a flicker of his old anxiety in his eyes.
+"Every single person under this roof has your back, Alex," Sarah added warmly, tapping her brass key gently against her palm. "Zero strangers, zero eggshells—just our crew."
 
-Megan saw it instantly and walked over, placing a firm, grounding hand on his shoulder. "Hey," she said softly. "This is it. The big one is our room. All three of us, and that giant king-sized bed we ordered. The other one is our three-person office for world domination."
+"And that Cease and Desist order follows us everywhere we live," Chloé promised fiercely, lacing her fingers through his. "This apartment is our fortress."
 
-Chloé came and stood beside her, taking Alex's hand. "She's right, Alex," she said, her voice full of a quiet, unwavering certainty. "There's no need to worry about privacy. We're all adults, and we're a team. We help you with bathing and toileting, we share everything else. This is just... an extension of that. This is about making sure you feel safe."
+Looking from Chloé to Megan to Sarah, Alex let out a long, peaceful breath.
 
-Megan squeezed his shoulder. "We know you're scared," she added, her voice full of a deep, sisterly love. "And that's okay. We're both here. We're both going to help you heal. You take as long as you need."
-
-"And we promise," Chloé finished, her gaze direct and fierce, "she will never find this address. The Cease and Desist letter is still in place, and it follows you wherever you go. This place is a fortress. Our fortress."
-
-Alex looked from Chloé's face to Megan's, at the absolute, unconditional love and support in their eyes. He let out a breath he hadn't realized he was holding.
-
-<aac>It's ours,</aac> his Quantum Communicator XT stated, the two simple words now filled not just with hope, but with a deep and profound sense of security.
+<aac>It's ours,</aac> his Quantum Communicator XT declared—two simple words ringing with unshakeable security.
 
 ***
 
 #### The Big Move
 
-Saturday morning on Lisa Court was a study in organized chaos. A small moving truck was parked between the Miller and Mason houses, its bay doors wide open. The entire "family of seven"—Alex, Chloé, Megan, and all four parents—were in constant, purposeful motion. This was Moving Day.
+Saturday morning turned both Lisa Court and the Buckner Boulevard curb into a joyful symphony of teamwork. Between the small rental moving van, Megan's blue Holt sedan, and Sarah's silver Holt sedan—loaded early that morning with help from Dave and Linda Jenkins as Sarah packed up her childhood bedroom across Virginia Beach—all three families pitched in to launch the new household.
 
-James and Thomas, the undisputed masters of logistics, directed the loading of the truck. Their teamwork was a marvel of paternal efficiency, a seamless flow of "Okay, I'll take this end," and "Watch that corner." They moved between the two houses, grabbing boxes of books from Alex's room and then crossing the lawn to retrieve a small bookshelf from Chloé's, a physical manifestation of the two homes truly becoming one.
+James and Thomas directed the heavy lifting with paternal precision while Emily, Sophie, and Sarah's parents ferried kitchen boxes and linens. Inside the sunny ground-floor three-bedroom apartment, Megan hauled garment racks into bedroom two while Sarah unpacked crates of developmental psychology textbooks, statistics binders, and a framed childhood snapshot of Coquitlam's Coast Mountains onto the built-in shelves of bedroom three right across the hall.
 
-Emily and Sophie were in charge of the more delicate operations, carefully packing the last of the kitchen supplies and linens. Megan, a whirlwind of energetic practicality, was the essential floater, helping the dads with a heavy box one minute and running into the house to grab packing tape for the moms the next.
+At noon sharp, the large delivery truck from The Furniture Showcase rumbled into the courtyard. Under Alex's proud supervision from the center of the living room, the crew assembled the high-clearance chenille sectional, the oak dining table, Megan's and Sarah's beds down the hall, four matching oak desks arranged cleanly inside the bright study alcove, and finally the centerpiece king-sized bed inside Alex and Chloé's primary accessible suite.
 
-At the center of it all were Alex and Chloé, the directors of the operation. They weren't just being moved; they were actively curating the pieces of their childhoods they wanted to bring into their new adult life. It was a bittersweet but exciting rite of passage, sifting through old memories to decide what would make the journey with them.
+By late afternoon, after sharing celebratory slices of pizza on paper plates around the living room, the beaming parents hugged all four roommates at the threshold.
 
-Around noon, just as they were loading the last of the boxes, a second, larger truck rumbled down the street. This one was from "The Furniture Showcase."
+"We got you across the goal line, team," Emily smiled misty-eyed. "Making it yours is the fun part."
 
-"Ah," James said, a triumphant grin on his face. "The centerpiece has arrived."
+"Call if you need so much as a screwdriver," Sophie added warmly. "Tonight belongs to the four of you."
 
-All activity on Lisa Court ceased. The entire family convoyed over to the new apartment to meet the delivery truck. The delivery men, with practiced efficiency, unloaded the massive components of a brand-new, king-sized bed.
-
-They all watched, a hushed, expectant audience, as the frame was assembled in the center of the master bedroom. It was the first official piece of furniture in their new home, a powerful, tangible symbol of the unique sanctuary they were building. It wasn't just a bed; it was a promise of safety, of comfort, and of the unconditional, loving support of their entire family.
-
-By late afternoon, the moving truck was empty, and the small apartment was a cozy, chaotic maze of cardboard boxes and disassembled furniture. The parents, having done the heavy lifting, were visibly tired but beaming with pride.
-
-"Okay, team," Emily said, giving each of the "kids" a long, proud hug. "We've gotten you here. The rest is up to you."
-
-"Call us if you need anything," Sophie added. "Anything at all. But for tonight, this is your space. Make it your own."
-
-One by one, the four parents departed, leaving Alex, Chloé, and Megan standing in the middle of their new living room, surrounded by the architecture of their future. The exhaustion was a deep, satisfying ache. They had done it. They were home. Now, the real work—and the real fun—of turning a collection of boxes into a life could begin.
+As the parents' taillights pulled away, Alex, Chloé, Megan, and Sarah stood together amid neat stacks of labeled cartons in their own sunlit living room—tired to the bone and grinning from ear to ear.
 
 ***
 
 #### The First Night
 
-After a celebratory pizza dinner eaten on the floor of their new living room with their parents, Alex, Chloé, and Megan were finally alone. The silence in the apartment was a new kind of quiet. It wasn't the silence of an empty house; it was the silence of *their* own space.
+In the peaceful quiet of their very own space, Megan clapped her hands together with brisk <say as="Kwin-zee">Quincy</say> determination. "Alright, roommates—Operation Make It Livable starts right now."
 
-They were surrounded by boxes, but it didn't feel chaotic. It felt like potential.
+Moving in effortless four-way rhythm, Chloé unpacked the box marked *FIRST NIGHT KITCHEN*, lining up their four oversized Landmark ceramic mugs—Alex's deep blue, Chloé's warm green, Megan's sunny yellow, and Sarah's Pacific-blue-and-forest-green teal—beside the coffee maker. Megan stocked the bathrooms with fresh navy and sage towels, while Sarah and Alex routed surge protectors cleanly behind all four oak desks in the study alcove so every computer and textbook had its home before Monday classes.
 
-"Okay, team," Megan said, clapping her hands together with a determined energy. "Operation: Make It Livable begins now."
+After all four teamed up to snap crisp sheets and the warm heather-grey comforter across the new primary king bed, Alex paused beside the hallway bath with quiet, honest trust.
 
-They worked together in a comfortable, practiced rhythm. Chloé took charge of the kitchen, unpacking the box labeled "FIRST NIGHT ESSENTIALS," which contained their three oversized mugs—one blue, one green, one yellow—and the coffee maker. Megan tackled the bathroom, stocking it with the towels and toiletries they had bought at Landmark. Alex, meanwhile, carefully unpacked his most precious possessions: his computer and a stack of favorite books, setting them up in their new shared office.
+<aac>First bath in a new place,</aac> his Quantum Communicator XT voiced softly as he looked to Chloé and Megan. <aac>Could you two spot the transfer tonight so my brain knows the routine works the exact same way here?</aac>
 
-Their final task of the night was a symbolic one: making their new, shared king-sized bed. The three of them worked together, unfurling the new sheets and settling the heavy grey comforter into place. Standing back, they looked at the bed that would be their sanctuary.
+"Always, my love," Chloé smiled immediately, echoed right beside her by Megan: "You got it, cuz—same pit crew, brand-new fortress." While Sarah discreetly put the kettle on for decaf chamomile tea in the kitchen and set warm dry towels outside the door, Chloé and Megan helped Alex through a calm, seamless evening soak that erased the last trace of unfamiliarity from the new walls.
 
-It was in that quiet moment that Alex turned to them, his expression a mixture of exhaustion and a quiet, vulnerable hope.
-
-<aac>I need a bath,</aac> his Quantum Communicator XT voiced. He paused, his gaze moving from Chloé to Megan and back again. <aac>I need... both of you. To help. I need to know we are a team. Here.</aac>
-
-The request hung in the air, a profound act of trust. He needed to be sure that the fortress of safety he had on Lisa Court had successfully moved with them to this new, unfamiliar place.
-
-Chloé’s smile was soft and immediate. "Of course, Alex," she said, her voice full of a quiet, unwavering love. "Always."
-
-"You got it, cuz," Megan added, her own expression one of deep, sisterly affection. "The three musketeers, remember? That's a three-person job."
-
-They helped him into the bathroom, their movements a seamless, collaborative dance in the new space. It was the first time they had worked together in this way, and their practiced, respectful care was a testament to their unique bond. As he sat in the warm, clean water of his very first bath in his very own home, with Chloé on one side and Megan on the other, a profound sense of peace washed over him. He was safe. His team was here.
-
-Later, after they were all in their pajamas, they climbed into the massive, comfortable king-sized bed. Alex settled in the middle. Chloé curled up on one side, and Megan on the other.
-
-He was flanked, held, and protected. The last lingering anxieties about the new apartment, the new life, the changes—they all melted away. In the quiet of their very own home, on the first night of the rest of their lives, he was exactly where he was supposed to be, surrounded by the two people who were his entire world. He was home.
+Half an hour later in pajamas, after clinking their four signature mugs in the doorway and trading warm goodnights as Megan and Sarah ducked ten feet across the hallway into bedrooms two and three, Alex settled beneath the grey comforter beside Chloé—listening to the soft, reassuring murmur of his whole chosen family safely under one roof. He was home.
 
 ***
 
-#### A New (Old) Trusted Friend
+#### Four Under One Roof
 
-A few weeks into living in their Buckner Boulevard sanctuary across from the CCHR campus, the two-bedroom apartment had also become a lively evening study hall. One brisk April night, Alex, Chloé, and Megan's lifelong best friend, Sarah Jenkins—who still lived ten minutes away with her parents in Virginia Beach while finishing her final CCHR transfer semester before starting her junior year in Virginia Dominion University's Psychology program that fall—were spread out around the living room, surrounded by textbooks and notebooks, preparing for their shared statistics final. Tossed atop Sarah's canvas backpack beside the sofa was her favorite knit winter toque bearing the Pacific-blue, forest-green, and snow-white crest of the Vancouver Cascades. Having trusted Sarah almost as instinctively as he trusted Megan ever since elementary school, Alex felt completely unguarded with her at their table.
+Three weeks into April, their three-bedroom Buckner Boulevard apartment across from CCHR hummed like it had been theirs for years. One brisk weekday evening ahead of finals—the final stretch of Sarah's CCHR transfer semester before she began commuting up Interstate 264 to her junior year in Virginia Dominion University's Psychology B.S. program that fall—Alex, Chloé, and Sarah were spread across the living-room sectional and rug quizzing one another for their shared statistics exam. Draped casually across the arm of the sofa just outside Sarah's bedroom-three doorway sat her favorite knit winter toque bearing the Pacific-blue, forest-green, and snow-white crest of the Vancouver Cascades.
 
-Just after six, the front door opened, and Megan Carter walked in, looking tired but happy after a long in-office day at her new job.
+Just after six, the front deadbolt clicked and Megan Carter walked in, tired and smiling after an in-office day in Norfolk with two hot pizza boxes balanced on one forearm.
 
-"Hey, team—and hey, Jenkins!" Megan grinned, dropping her work bag by the door after <say as="Kwin-zee">Quincy</say> instinct made her pause to eyeball the Pacific-blue-and-green knit hat on the rug. "Took me ten minutes to <say as="park">pahk</say> the <say as="car">cah</say> out front, and the first thing I see inside my own apartment is a Vancouver Cascades beanie? Tell me you're at least keeping these two honest on standard deviations. I brought pizza."
+"Evening, housemates!" Megan called, dropping her laptop bag by the study alcove before her South Shore <say as="Kwin-zee">Quincy</say> instinct made her pause to eyeball the Pacific-blue-and-green knit hat on the armrest. "Took me ten minutes to <say as="park">pahk</say> the <say as="car">cah</say> out front, and the first thing greeting me in our own living room is a Vancouver Cascades beanie? Tell me you're at least keeping these two honest on standard deviations, Jenkins. I brought pepperoni."
 
-"First of all, Carter, it's a toque, not a beanie," Sarah laughed, bouncing up to hug her oldest friend while Chloé pumped a triumphant fist in instant Canadian solidarity and cleared a spot for the warm boxes. "Second, you two Boston Brawlers fans and Miss Montréal Voyageurs over here can argue Original Six history until midnight, and the Vancouver Cascades are still the best hockey team on earth—way better than both Montréal and Boston, eh! Besides, once I finish my Psychology B.S. at VDU in May 2006 and head back home to the Pacific Northwest, I'll finally be close enough to catch home games on West Coast time again."
+"First of all, roomie, it's a toque, not a beanie," Sarah laughed, bouncing up from the rug to grab plates from their kitchen cupboard while Chloé pumped a triumphant fist in instant Canadian solidarity. "Second, you two Boston Brawlers fans and Miss Montréal Voyageurs over here can argue Original Six history until midnight, and the Vancouver Cascades are still the best hockey team on earth—way better than both Montréal and Boston, eh! Wait until all four of us finish our degrees in May 2006 and move this whole household out to Puget Sound—I'll finally be back on West Coast time two hours south of Coquitlam catching home games!"
 
-"Oh, no shot—hear that, cuz?" Megan groaned delightedly as Chloé gasped in mock Québécois outrage and Alex grinned over his calculator. "Two Canadians in our living room, united on hats and dead wrong about hockey."
+"Oh, no shot—hear what we signed a lease with, cuz?" Megan groaned delightedly as Chloé gasped in mock Québécois outrage and Alex grinned behind his frames. "Two Canadians on the grocery roster, united on hats and dead wrong about hockey."
 
-Alex’s face lit up as he wheeled over to hug Megan. As they pulled back, Alex looked from Megan to Chloé and then to Sarah. Months earlier, Vera had screamed in jealous rage when he dared call Megan his favorite woman in the world—making him feel ashamed of the purest, oldest loyalties in his life. Here in his own living room, surrounded by the three women who had stood in his corner since childhood, he felt an overwhelming urge to reclaim those words out loud.
+Wheeling over to give Megan a welcome-home hug, Alex pulled back and looked around the bright living room from Megan to Chloé to Sarah. Months earlier, Vera had screamed in jealous rage when he dared call Megan his favorite woman in the world—trying to make him ashamed of the purest loyalties in his life. Sitting inside the three-bedroom home all four of them shared, he tapped his keys to reclaim every single word out loud.
 
-<aac>Megan, Chloé, Sarah,</aac> his Quantum Communicator XT voiced, clear and steady. <aac>Vera tried to make me feel like having people who care about me was something wrong.</aac> He looked proudly at his cousin, his wife, and their lifelong friend. <aac>Megan is my favorite cousin in the whole wide world. Chloé is my partner in everything. And Sarah—even with your questionable Cascades loyalty—thank you for always having our backs since we were kids.</aac>
+<aac>Megan, Chloé, Sarah,</aac> his Quantum Communicator XT voiced, clear and steady. <aac>Vera tried to convince me that having people who care about me was something wrong.</aac> Looking proudly across the open pizza boxes at his cousin, his wife, and their lifelong friend and roommate, he added, <aac>Megan is my favorite cousin in the whole wide world. Chloé is my partner in everything. And Sarah—even with Cascades colors in our mug rack—having all four of us under one roof is the best thing we ever built.</aac>
 
-Sarah's eyes glistened with immediate, heartfelt emotion through her soft laugh. "Always, Alex," she said softly, squeezing his shoulder just as naturally as she had held his hand on the walk to Cosmic Comics back in eighth grade. "Team Megan and Team Alex for life—nobody ever gets between this crew again."
+Sarah's hazel eyes glistened through her soft laugh as she set four cold glasses of milk on the coffee table and squeezed Alex's shoulder—just as naturally as she had held his hand walking to Cosmic Comics in eighth grade. "Team Megan and Team Alex for life," Sarah said softly. "Four keys on the ring, and nobody ever gets between this household again."
 
-Megan blinked back happy tears of her own, exchanging a warm, grateful look with Chloé over the open pizza boxes. Every lingering shadow of isolation had been swept out of the room. They spent the rest of the evening eating pepperoni pizza on the living-room rug, trading old Northwood High stories, debating Brawlers versus Voyageurs versus Cascades, and quizzing one another for their exam—four lifelong allies safe inside the fortress they had built together.
+Megan blinked back happy mist of her own, meeting Chloé's warm, grateful smile across the table. Eating hot pepperoni pizza on their living-room rug while trading Northwood stories, debating Brawlers versus Voyageurs versus Cascades, and drilling statistics formulas into the night, the four housemates rested completely safe inside the sanctuary they called home.
 
 ## The Long Wait
 
@@ -12362,15 +12290,15 @@ Megan blinked back happy tears of her own, exchanging a warm, grateful look with
 
 #### A Marathon, Not a Sprint
 
-The summer of 2004 settled over Virginia Beach with a familiar, hazy warmth. For Alex, Chloé, and Megan, it was their first summer as a truly independent household, and their small apartment had become a perfect sanctuary. The spring semester at CCHR had been a resounding success. Alex, in particular, had found a new and profound passion in his biology lab, a spark of intellectual curiosity that had been dormant for too long.
+The summer of 2004 settled over Virginia Beach with a familiar, hazy warmth. For Alex, Chloé, Megan, and Sarah, it was their first summer as a truly independent four-person household, and their ground-floor three-bedroom Buckner Boulevard apartment had become a joyful sanctuary. The spring semester at CCHR had been a resounding success—Alex discovering a lasting passion in biology lab, Chloé thriving at the library, and Sarah completing her CCHR transfer credits with honors ahead of starting her junior year in Virginia Dominion University's Psychology B.S. program that August.
 
-Life was good. But a familiar, frustrating reality hummed just beneath the surface. Alex’s equipment was failing. His "Quantum Communicator XT" was now almost permanently tethered to a wall outlet, its battery life a constant source of anxiety. His ultralight manual wheelchair was starting to take a toll on his shoulders after long days navigating the sprawling CCHR campus. The fight for an upgrade had begun, but as the months ticked by, they were learning that the process was, as Alex had predicted, a battle.
+Life was good. Still, a frustrating reality hummed beneath the surface. Alex’s equipment was failing. His Quantum Communicator XT was almost permanently tethered to a wall outlet, and his ultralight manual wheelchair took a daily toll on his shoulders across the CCHR campus. The fight for an upgrade had begun, and as the weeks ticked by, the process was proving every bit the battle Alex had predicted.
 
-One afternoon in early June, James Miller stopped by the apartment, a thick folder of paperwork in his hand. He found the three of them in their shared office, each focused on their own work—Alex and Chloé reviewing their fall semester syllabi, and Megan working on a project for her technical writing job.
+One afternoon in early June, James Miller stopped by the apartment with a thick folder of paperwork in hand. He found all four housemates working side by side in their four-desk study alcove—Alex and Chloé reviewing fall CCHR syllabi, Sarah organizing her VDU upper-division psychology reading list, and Megan editing a clinical user manual for work.
 
-"Hey, kids," James said, taking a seat at their small kitchen table. "Just wanted to give you an update. I got off the phone with the insurance case manager again."
+"Hey, kids," James said, taking a seat at their dining table. "Just got off the phone with the insurance case manager again."
 
-The three of them immediately stopped what they were doing and gathered at the table. Chloé, who had been making them all iced tea, paused, an expectant look on her face. "Any good news?"
+All four of them immediately paused their screens and gathered around the table as Chloé poured five tall glasses of sweet iced tea. "Any good news?" Chloé asked.
 
 James let out a long, weary sigh. "News, yes. Good? That depends on your definition. We've officially submitted everything—the physical therapist's evaluation, the speech pathologist's report, the vendor's quotes... it's all in." He tapped the thick folder. "Now it goes to their 'durable medical equipment review board.' They have ninety days to respond."
 
@@ -12406,7 +12334,7 @@ Her words proved prophetic as the fall semester of 2004 progressed. It became cl
 
 The most glaring issue was the single, painfully slow USB 1.1 port on his Communicator XT. His CCHR professors were now distributing large files on fast, newfangled flash drives. For his classmates, transferring a 100-megabyte project was a matter of seconds. For Alex, it was an agonizing ten-minute ordeal. More often than not, he would have to pass the flash drive to Megan. She would transfer the file to her modern work laptop in an instant, and then burn it onto a CD-R for him—a multi-step, inefficient workaround that left him feeling isolated and dependent.
 
-The lack of a modern optical drive was another constant headache. He couldn't burn a CD to back up his own projects. And as DVDs became the dominant format for both software and movies, he was left out. Movie nights now consisted of the three of them huddling around Megan's or Chloé's MagnaByte laptop, because his own larger, wheelchair-mounted display couldn't play them.
+The lack of a modern optical drive was another constant headache. He couldn't burn a CD to back up his own projects. And as DVDs became the dominant format for both software and movies, he was left out. Movie nights now consisted of all four roommates huddling around Megan's or Sarah's laptop on the coffee table because Alex's own larger, wheelchair-mounted display couldn't play them.
 
 The new batteries were a good bandage, but they couldn't heal the underlying wound. They had solved the power problem, but they couldn't solve the problem of time. Alex's digital world was shrinking, his tools becoming less a gateway and more a cage. The long, slow wait for the insurance company's approval wasn't just an inconvenience; it was a daily, grinding reminder of the gap between the life he wanted to live and the technology he was stuck with.
 
@@ -12420,7 +12348,7 @@ The fall semester was a blur of challenging classes, busy work shifts, and the c
 
 A wave of pure, unadulterated joy shot through Chloé. "It's ready?" she breathed, her voice trembling slightly. "It's really ready?"
 
-That Saturday, the entire "family of six" plus Megan piled into two cars for the drive to the accessibility vendor's workshop in Chesapeake. Chloé drove her old, faithful Horizon Avalon, with Alex in the passenger seat. Megan followed behind in her own new sedan, with the four parents. It was the last time Chloé would ever have to break down Alex's wheelchair and heave it into the trunk. The feeling was profound.
+That Saturday, the Millers and Masons plus Megan and Sarah convoyed out to the accessibility vendor's workshop in Chesapeake. Chloé drove her faithful Horizon Avalon with Alex in the passenger seat while Megan and Sarah followed with the four parents—the very last morning Chloé would ever have to dismantle Alex's wheelchair and heave it into a trunk.
 
 The vendor's location wasn't a flashy showroom, but a large, clean, industrial garage. Mark, the technician, greeted them with a warm smile.
 
@@ -12448,9 +12376,9 @@ The drive home was quiet, filled with a shared, unspoken sense of awe. This wasn
 
 #### The Expected Rejection
 
-The ninety-day review period passed with a slow, grinding silence. In early September, the anticipated letter arrived. It came not to their apartment, but to the Miller house on Lisa Court, as James was managing the complex insurance battle. He brought it over that evening, his face a mask of grim, weary resolve. The three of them were in their office, working on homework.
+The ninety-day review period passed with a slow, grinding silence. In early September, the anticipated letter arrived at Lisa Court, and James brought it straight over to Buckner Boulevard that evening, his face set in grim resolve. All four housemates were at their desks—Sarah just home from her afternoon VDU psychology lecture up in Norfolk—when he slid the thick envelope onto the dining table.
 
-"Well, kids," James said, sliding the thick envelope onto Megan's desk. "We got the official response from the insurance company."
+"Well, kids," James said quietly. "We got the official response from Pinnacle Health Assurance."
 
 Chloé's heart leaped with a hope she immediately tried to squash. "And?" she asked, her voice barely a whisper.
 
@@ -12468,7 +12396,7 @@ The room was silent for a long moment. Alex had been listening, his expression u
 
 "Yes, son," James said, his voice a low growl of shared anger. "They do. They think if they say 'no' enough times, we'll get tired and go away." He then reached into his briefcase and pulled out another, even thicker, stack of papers. "And now, we prove them wrong."
 
-He spread the new forms on the table. It was the appeal paperwork. "This is just the next round," James explained, his voice now full of a quiet, fierce determination. "They denied it. We expected that. Now, we appeal. We get another, more strongly worded, letter of medical necessity. We submit testimonials from all three of you about how the current equipment is failing. We don't give up. We just fight harder."
+He spread the new forms on the table. It was the appeal paperwork. "This is just the next round," James explained, his voice now full of a quiet, fierce determination. "They denied it. We expected that. Now, we appeal. We get another, more strongly worded letter of medical necessity, and we attach signed daily-living testimonials from all four of you documenting how the current equipment is failing. We don't give up. We just fight harder."
 
 Chloé came and stood behind Alex, her hands resting on his shoulders. At the same time, Megan moved to his side, her own hand a firm, grounding presence on his arm. They were a silent, unshakeable wall of support on either side of him. The denial letter, with its cold, clinical dismissal of his needs, still lay on the table. It hurt. It was a profound, deeply personal insult. But looking at his dad's resolute face, and feeling the steady, unwavering presence of both Chloé and Megan beside him, Alex knew this wasn't an ending. It was just the end of the beginning. The battle was far from over.
 
@@ -12492,7 +12420,7 @@ James, sitting at the head of the table, acted as the veteran commander of this 
 
 Megan's eyes lit up as she pulled the physical therapist's chart beside her keyboard. "There's our hammer," she said, already typing rapidly. "We frame every single line around internal medical necessity—offloading sitting-bone pressure to prevent tissue breakdown, stretching tight hip-flexor and hamstring spasticity before permanent contractures set in, preserving lower-limb bone density, and opening his diaphragm and digestion. Let them try calling bone density and contracture prevention a 'convenience.'"
 
-They worked for hours, a seamless, five-person team. James deciphered the insurance codes. Emily provided the gentle reminders about the human cost. Chloé was the passionate engine, providing the raw, emotional truth of their struggle. Megan was the translator, shaping that truth and the physical therapist's biomechanical findings into the cold, irrefutable, regulatory language of the appeal. And Alex was the subject matter expert, providing the raw data of his own life.
+They worked for hours, a seamless six-person war room. James deciphered the insurance codes. Emily anchored every paragraph in the human cost. Chloé poured out the raw daily log of mid-lecture battery failures. Sarah pulled peer-reviewed rehabilitation psychology studies from VDU's university database demonstrating how reliable communication speed and postural autonomy directly prevent cognitive fatigue and social isolation in young adults. Megan translated every biomechanical finding and clinical citation into cold, irrefutable regulatory prose. And Alex served as lead subject-matter expert, supplying the lived data of his own body.
 
 He detailed the chronic pain in his shoulders from propelling his manual chair across campus. He logged the tight evening muscle spasms in his hips and hamstrings after twelve straight hours folded at ninety degrees, and provided a detailed list of the software his aging communicator could no longer run, directly impacting his computer science coursework.
 
@@ -12594,23 +12522,19 @@ He gave a single, firm nod. <aac>Yes,</aac> his device voiced, the word simple a
 
 Chloé gently took the handles of his wheelchair, her touch a familiar, comforting weight. It was an unspoken agreement, an act of care that he accepted without question. Tonight, he didn't need to be independent; he needed to be taken care of.
 
-The short walk across Buckner Boulevard to their apartment complex felt like the final leg of an exhausting marathon. When Chloé unlocked the door, the first thing they saw was Megan, who looked up from her laptop at the kitchen table, a welcoming smile on her face. Her smile faltered the moment she saw Alex.
+The short walk across Buckner Boulevard to their apartment complex felt like the final leg of an exhausting marathon. When Chloé unlocked the door, Megan and Sarah both looked up immediately from the dining table—Megan closing her work laptop and Sarah capping her VDU highlighter—their welcoming smiles faltering the instant they took in Alex's pale face, haunted eyes, and trembling fingers.
 
-She took in his pale face, the bruised, haunted look in his eyes, the almost imperceptible tremor in his hands. She knew that look. It was the quiet, exhausted aftermath of an autistic meltdown. She didn't need an explanation.
+Neither needed an explanation; both recognized the quiet, hollowed-out aftermath of a sensory and trauma meltdown at a glance.
 
-"Okay," Megan said, her voice immediately shifting into a calm, practical, and deeply caring tone. She stood up, closing her laptop. "Chloé, you get him settled on the sofa. I'm making dinner tonight."
+"Okay," Megan said gently, shifting at once into calm, practical care. "Chloé, get him settled on the sectional. Sarah's got the lights, and I'm making dinner."
 
-Chloé looked at her, a wave of profound gratitude washing over her. She nodded, her own focus narrowing to Alex's immediate need for comfort. She wheeled him into the living room and helped him transfer to the sofa.
+Without a word of fuss, Sarah clicked off the bright overhead ceiling fixture in favor of a single warm corner lamp and unfolded Alex's soft knit throw blanket beside Chloé as Chloé helped him transfer onto the cushions. Out in the kitchen, Megan went straight to the stove, and minutes later the comforting aroma of butter melting in a skillet and ham sizzling filled the quiet apartment.
 
-Megan went to work in the kitchen. She didn't ask what he wanted; she already knew his ultimate comfort meal. A few minutes later, the familiar, comforting scent of butter melting in a hot pan and ham sizzling filled the small apartment.
+Soon Megan and Sarah carried out four plates of golden-brown grilled ham and cheese sandwiches with crispy potato chips and four tall glasses of ice-cold milk.
 
-She soon emerged from the kitchen carrying three plates. On each was a perfectly golden-brown grilled ham and cheese sandwich, served with a side of crispy potato chips and a tall glass of ice-cold milk. She handed one plate to Chloé, then turned to Alex.
+<aac>Megan. Sarah,</aac> Alex's Quantum Communicator XT voiced softly from its stand beside the sectional. <aac>Stay with us. Please.</aac>
 
-<aac>Megan,</aac> his Quantum Communicator XT voiced softly from its stand near the sofa. <aac>Sit with us. Please.</aac>
-
-"Of course, cuz," she said, her voice full of a deep, unwavering love.
-
-She placed their plates on trays and then settled onto the sofa on Alex's other side. He was now flanked, a perfect, protective cocoon. They ate their simple, comforting meal in a shared, peaceful silence.
+"Of course, cuz," Megan murmured warmly, settling onto his open side while Chloé curled close against his other shoulder and Sarah took the adjacent end of the sectional with quiet, unhurried grace so he felt surrounded without ever feeling crowded.
 
 When they were done, Alex, utterly spent, leaned his head against Chloé's shoulder. She immediately wrapped her arm around him, pulling him close. At the same time, he leaned back into Megan, who mirrored the gesture, her own arm coming to rest around his back, her hand a steady, grounding presence.
 
@@ -12620,35 +12544,27 @@ He was surrounded. Held. Protected. As he listened to the familiar, comforting s
 
 #### The Approval
 
-The seasons turned. The fall of 2004 gave way to a cold Virginia winter, which then thawed into the hopeful spring of 2005. The domestic rhythm of their small apartment had become a beautiful, healing thing. The shared king-sized bed was a sanctuary, a nightly fortress of safety and comfort for Alex, flanked by his two most trusted protectors. The constant, loving, and completely non-sexual intimacy had worked a quiet miracle on him; the fear that Vera had poisoned his mind with had slowly receded, replaced by a profound sense of trust. The simple, everyday sight of Chloé or Megan getting changed in their shared room no longer caused him to flinch. It was just a normal part of their shared life. The two women had also fallen into a seamless, supportive partnership in caring for his needs, their teamwork a quiet testament to their shared love for him.
+The seasons turned. Fall 2004 gave way to a brisk Virginia winter and thawed into the bright spring and summer of 2005. Inside their three-bedroom Buckner Boulevard apartment, the daily rhythm of the four housemates worked a quiet, lasting miracle on Alex's nervous system: peaceful nights beside Chloé in their spacious primary king suite, Megan working her hybrid technical-writing days ten paces down the hall from bedroom two, and Sarah commuting cheerfully up Interstate 264 to VDU Psychology from bedroom three and filling their evenings with calm empathy, cold chocolate milk, and playful Vancouver Cascades hockey debates. Surrounded by deep, unpressured chosen-family trust, the residual hypervigilance Vera had left behind steadily dissolved.
 
-But the battle with the insurance company dragged on, a slow-moving war of attrition fought over faxes and phone calls.
+Still, the battle with Pinnacle Health Assurance dragged on across months of faxes, clinical addenda, and follow-up calls.
 
-Then, one crisp afternoon in early October of 2005, a full year after the initial denial, James Miller's phone rang. It was the accessibility vendor.
+Then, on a crisp afternoon in early October 2005—a full year after the initial denial—James Miller's phone rang. It was the accessibility vendor.
 
-That evening, all four parents arrived at the apartment, their faces alight with a kind of suppressed, joyful energy that was immediately palpable. Alex, Chloé, and Megan were just finishing dinner.
+That evening, right as Alex, Chloé, Megan, and Sarah were clearing dinner plates from the dining table, all four parents arrived at the apartment practically glowing with suppressed joy.
 
-"What's going on?" Chloé asked, looking from her mom's beaming face to her dad's triumphant grin. "You all look like you just won the lottery."
+"What's going on?" Chloé asked, looking from her mother's beaming face to her father's grin. "You all look like you just won the lottery."
 
-"Better," James said, his voice thick with emotion. He pulled a piece of paper from his jacket pocket. It wasn't a thick, formal letter. It was a simple work order confirmation from the vendor.
+"Better," James said, his voice thick with emotion as he drew a single vendor work-order confirmation from his jacket pocket and looked straight at Alex. "Son... they approved it. Pinnacle gave final authorization."
 
-He looked directly at Alex. "Son," he began, his voice breaking slightly. "They approved it. The insurance company finally gave the final approval."
+Stunned silence froze all four roommates around the table.
 
-A stunned silence fell over the room as the three of them processed the words.
+"They approved... everything?" Chloé whispered.
 
-"They approved... everything?" Chloé whispered, her voice full of disbelief.
+"Everything," Emily confirmed through shining tears. "The Quantum Glide XT standing power chair and the new Quantum Communicator Pro V with the full multilingual software suite. Officially ordered from the manufacturer this morning."
 
-"Everything," Emily confirmed, her own eyes shining with tears. "The 'Quantum Glide XT Stand--Up' power chair. The new 'Quantum Communicator Pro V' with all the software. It's all been officially ordered from the manufacturer as of this morning. The long wait is over."
+Megan let out a booming South Shore whoop—"Yes! Wicked! No shot they could hold out forever!"—while Sarah clapped both hands over her mouth through instant happy tears.
 
-Megan let out a whoop of pure, unadulterated joy. "Yes! Wicked! Finally!"
-
-Alex stared at his father, his mind struggling to grasp the reality. After a year of fighting, of being told his needs weren't valid, of making do with failing technology... he had won. *They* had won.
-
-He looked at Chloé, whose face was a mirror of his own shocked, dawning joy. He looked at Megan, who was already crying happy tears. He looked at their four parents, a united, unwavering team. The victory wasn't just his; it was theirs.
-
-His fingers, for once, were still on his keyboard. He didn't need his device for this. The single, shuddering sob that escaped him was a sound of pure, unadulterated relief, a year of frustration and anger and hope all washing away at once.
-
-Chloé was beside him in an instant, her arms wrapping around him in a fierce, celebratory hug. Megan was on his other side, her own arms joining the embrace. Their parents closed in around them, a loving, protective circle. The battle was over. The new equipment was on its way. Their future, a future where Alex could stand tall and speak with a voice that wasn't chained to a wall, was about to begin.
+Looking from Chloé's radiant face to Megan, to Sarah, and to their four steadfast parents, Alex didn't even need his keyboard; the single, shuddering breath of pure relief that escaped him said everything a year of endurance had earned. Chloé, Megan, and Sarah closed in around his chair at once in a fierce four-way celebratory embrace while their parents wrapped the whole circle in love. Their new chapter—where Alex could stand eye to eye with everyone he cherished—was finally on its way.
 
 ***
 
@@ -12664,13 +12580,13 @@ Chloé was beside him in an instant, her arms wrapping around him in a fierce, c
 
 **Date:** 2005-10-28 at 10:00 America/New_York
 
-![Inside their sunlit Virginia Beach apartment in October 2005 with blue, green, and yellow ceramic mugs on the kitchen counter behind them, twenty-year-old Alex Miller is supported securely in the gently reclined standing column of his new matte-black Quantum Glide standing power wheelchair—cradled by a padded chest H-harness, wide pelvic support belt, rigid steel-mounted anterior knee bolsters, and strapped footplates—sharing the very first eye-to-eye standing hug of his life with Chloé Mason while cousin Megan Carter smiles through proud tears with her hand over her heart.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg)
+![Inside their sunlit Virginia Beach apartment in October 2005 with blue, green, yellow, and teal ceramic mugs on the kitchen counter behind them, twenty-year-old Alex Miller is supported securely in the gently reclined standing column of his new matte-black Quantum Glide standing power wheelchair—cradled by a padded chest H-harness, wide pelvic support belt, rigid steel-mounted anterior knee bolsters, and strapped footplates—sharing the very first eye-to-eye standing hug of his life with Chloé Mason while cousin Megan Carter and housemate Sarah Jenkins smile through proud tears.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg)
 
 #### Delivery Day
 
-The air in Alex and Chloé's apartment across the street from CCHR was thick with an almost unbearable anticipation. It was a crisp autumn day, nearly a year after the family had made the decision to pursue new equipment for Alex. A year of specialists, evaluations, mountains of paperwork, and a grinding, persistent battle with the insurance company had all led to this moment. Today was Delivery Day.
+The air inside their three-bedroom Buckner Boulevard apartment across the street from CCHR was thick with electric anticipation. Nearly a year and a half after the four housemates had turned their dining table into an appeals war room, Delivery Day had arrived.
 
-A large van from their accessibility vendor was parked outside. In their small living room, which had been their sanctuary for over a year now, two large cardboard boxes dominated the space. All four parents—James, Emily, Thomas, and Sophie—and Megan were gathered, perched on the edge of the sofa and kitchen chairs, their faces a mixture of excitement and nervous hope. A friendly, competent technician named Dave was carefully unboxing the first, revealing the sleek, black frame of a state-of-the-art power wheelchair.
+Outside sat the tall white sprinter van from their accessibility vendor; inside their living room, two towering shipping cartons dominated the rug. All four parents—James, Emily, Thomas, and Sophie—along with Megan and Sarah (who had swapped her Friday VDU senior psychology lab weeks in advance so nothing on earth could pull her out of their apartment today) perched eagerly around the sectional and dining chairs as technician Dave unboxed the sleek matte-black frame of Alex's new Quantum Glide standing power chair.
 
 While Dave worked on the chair, he unboxed the second package: Alex’s new AAC device. "This one's a beast," Dave said, clearly impressed. "Natively running Quantum OS XN Professional, and we had the vendor pre-install the French-Canadian MUI pack you ordered. It's also got the latest Vocal-Path Suite Pro on it," he added, "fully loaded with the newest American English, Québécois French, and Metropolitan French voices. She's ready to fly."
 
@@ -12678,7 +12594,7 @@ After mounting the new device on its swing-away left arm and transferring Alex's
 
 "See how that works?" Dave explained warmly, giving the steel knee bar a reassuring pat as he sat back on his heels. "Your legs don't have to push against gravity at all, Alex. Between the knee bolsters locking your shins from the front, the pelvic belt anchoring your hips back into the seat pad, and the chest harness cradling your upper trunk, the frame carries your weight for you. And we've got the top of the lift programmed to an eighty-degree gentle recline—never a dead-vertical ninety—so gravity leans you comfortably back into the cushions while leaving both of your arms completely free. While you're elevated, the drive computer automatically drops into low-speed indoor mode so you can turn or glide across the room rock-steady." He paused, his eyes twinkling. "Now... for the main event. Ready to try standing?"
 
-A tremor of fear and excitement went through Alex. He had spent twenty years in a world measured from four feet off the floor; he had never once stood up, and he had never once hugged another human being standing up in his entire life. He looked at Chloé, and then at Megan, his two anchors. He looked at his parents, and at Thomas and Sophie, their expressions full of love. He took a deep breath and gave Dave a firm nod.
+A tremor of fear and excitement went through Alex. He had spent twenty years in a world measured from four feet off the floor; he had never once stood up, and he had never once hugged another human being standing up in his entire life. He looked at Chloé, at Megan, and at Sarah—his three unwavering housemates—and then at his parents and Thomas and Sophie beaming behind them. Taking a deep breath, he gave Dave a firm nod.
 
 "Okay," Dave said, talking him through it. "Swing-away knee bar is locked green, straps are snug. It's the toggle on the right side of your joystick. Just a gentle push forward."
 
@@ -12698,27 +12614,25 @@ The new, more natural-sounding synthesized voice spoke the words, clear and full
 
 <aac>Chloé... I can see your eyes.</aac>
 
-A fresh wave of happy tears streamed down Chloé's face. As she squeezed his hand, Alex, still standing, turned his gaze to his cousin. Megan was standing nearby, her own face a mask of pure, unadulterated pride and joy for him. He opened his other arm, a silent, clear invitation.
+A fresh wave of happy tears streamed down Chloé's face. As she squeezed his hand, Alex, still standing tall, turned his gaze to his cousin and her lifelong best friend standing side by side near the study alcove—Megan beaming with fierce, misty pride and Sarah smiling through happy tears with both hands pressed over her heart. Alex opened his left arm wide.
 
-Megan closed the distance in two steps and wrapped him in a fierce, powerful hug of her own. This hug was different. It was a hug of profound, sisterly gratitude, a thank you for being his rescuer, his guardian, and his unwavering friend. He held her just as tightly, his own silent thank you for everything she had done.
+Megan closed the distance in two strides, wrapping her cousin in a tight, sisterly standing hug of pure gratitude before Alex looked warmly past her shoulder and beckoned Sarah straight in beside them. Stepping gently up to his right side as Chloé linked her arm around Sarah's waist, Sarah hugged him warmly—and Alex drew Chloé, Megan, and Sarah together into one unbreakable four-person standing embrace.
 
-When they pulled back, Alex didn't let go. He kept one arm around Megan's shoulders and reached again for Chloé's hand, pulling her back in. He then wrapped his other arm around his wife, bringing both of them into a three-person embrace.
-
-He stood there, strong and tall, a fortress of love on either side of him, holding the two most important women in the entire world. From the sofa, their four parents watched, openly weeping with joy. This was it. This was the first moment of the rest of his new, unburdened life.
+Supported tall and steady at the center of the three women who made Buckner Boulevard home, with all four parents openly weeping with joy on the sofa behind them, Alex stood eye to eye with the future they had fought for together.
 
 ***
 
 #### The First Morning
 
-The morning after Delivery Day, Alex woke before the alarm, his mind buzzing with new possibilities. He looked around their small apartment, a space he had only ever been able to navigate, not truly interact with. He decided to do something he had never been able to do in his entire life: make a warm drink for his two favorite women.
+The morning after Delivery Day, Alex woke before dawn, his mind buzzing with quiet excitement. Looking around their sleeping three-bedroom apartment, he decided to do something he had never been able to do in his twenty years on earth: make morning hot chocolate from scratch for his three favorite women.
 
-He quietly transferred from the mattress into his new chair while the steel knee-block gate was swung open, fastened his pelvic belt and padded instep straps, swung the molded knee bolsters across his shins until the latch clicked green, and buckled his four-point chest harness himself. As he drove into the kitchen, he saw Megan already sitting at the kitchen table, her laptop open, the soft glow of the screen illuminating her face. She looked up, eyeing the latched standing harness with a warm, conspiratorial smile. "And where do you think you're going, Mister?" she whispered playfully. "Wicked early <say as="starter">stahtah</say> shift in the kitchen?"
+Transferring quietly from the king mattress into his Quantum Glide while Chloé slept peacefully beside him, he secured his instep straps, pelvic belt, anterior knee bolsters, and four-point chest harness himself and glided silently into the kitchen—where early-riser Megan was already reviewing notes on her laptop at the table. Eyeing his green-latched standing harness, she flashed a warm, conspiratorial grin. "And where do you think you're going, Mister?" she whispered playfully. "Wicked early <say as="starter">stahtah</say> shift in the kitchen?"
 
-He smiled back and typed on his Quantum Note. <aac>Making hot chocolate. A surprise. For Chloé.</aac>
+He smiled back and tapped his Quantum Note. <aac>Hot chocolate. A surprise. For Chloé, Sarah, and you.</aac>
 
-Megan's smile widened. "I'm in," she whispered back. "I'll be your silent partner in crime, just in case something goes wrong."
+Megan's grin widened. "I'm in," she whispered back. "Silent sous-chef on standby."
 
-With a deep, anticipatory breath, he engaged the standing toggle. Supported snugly back into the eighty-degree cushioned column with both hands free, he reached up and opened the top cupboard himself for the very first time, taking down three mugs—his blue one, Chloé's green one, and Megan's yellow one.
+With a deep breath, Alex engaged the standing toggle. Supported snugly into the eighty-degree cushioned column with both hands completely free, he reached up, opened the top kitchen cupboard himself for the very first time, and lifted down all four of their signature ceramic mugs—his deep blue one, Chloé's warm green one, Megan's sunny yellow one, and Sarah's Pacific-blue-and-forest-green Vancouver Cascades teal one.
 
 *[On other Story Paths:]*
 
@@ -12735,53 +12649,49 @@ Gliding smoothly in the chair's low-speed standing mode to the refrigerator, he 
 
 Alex held the measuring cup, and Megan gently placed her hands over his, providing a firm, steadying support so that not a single drop was spilled as he poured the milk. He was in charge, but she was his rock. He measured out the cocoa and turned on the stove, the entire process slow, deliberate, and for him, utterly revolutionary.
 
-When Chloé finally woke to the rich, sweet aroma of chocolate, she walked into the kitchen to find an impossible, beautiful scene. Alex was standing at the counter, a proud, triumphant smile on his face, carefully pouring three steaming mugs of rich, creamy hot chocolate, with Megan standing by like a proud co-conspirator.
+When the rich aroma of simmered chocolate drifted down the hallway, Chloé and sleepy-eyed Sarah—wrapped in her flannel Vancouver Cascades cardigan—walked into the kitchen side by side and stopped dead in wonder. Standing tall at the counter with Megan beaming beside him, Alex was carefully pouring four steaming mugs of rich, creamy hot chocolate.
 
-"Oh, Alex," Chloé whispered, her voice thick with emotion. She took the green mug he offered her, their fingers brushing. The three of them stood there for a long moment, just sipping the rich, sweet drink in a comfortable, shared silence. It was a beautiful Saturday morning, and they had the whole day ahead of them.
+"Oh, Alex," Chloé whispered, her voice thick with emotion as she accepted her warm green mug and Sarah took her Pacific-teal mug with shining hazel eyes. All four housemates stood together around the counter for a long, quiet moment, sipping the sweet cocoa in the golden Saturday morning light.
 
-Chloé took another sip, her eyes never leaving Alex's face. "So," she began softly, "how are you feeling? Your first morning with the new chair."
+Chloé took another sip, her eyes never leaving Alex's face. "So," she asked softly, "how does your very first morning feel?"
 
-Alex's smile widened. He gestured for them to follow him to the kitchen table. He sat, the chair smoothly lowering him to a perfect height, and typed on his new Quantum Communicator Pro V.
+Lowering smoothly to table height beside them, Alex tapped his new Quantum Communicator Pro V.
 
-<aac>Tall,</aac> the device voiced, a note of simple wonder in its more natural tone. <aac>I feel tall. And... capable.</aac> He paused, then added, <aac>It was good. Making the hot chocolate. I felt... useful.</aac>
+<aac>Tall,</aac> the natural new voice answered with simple wonder. <aac>I feel tall. And... capable. Making hot chocolate for the three of you felt really good. Useful.</aac>
 
-The word "useful" hung in the air, so full of a quiet, profound longing that it made both Chloé's and Megan's hearts ache. Chloé reached across the table and took his hand. "You've always been useful, Alex. You're the smartest person I know."
+That single word—"useful"—made all three women's hearts swell. Chloé squeezed his hand across the tabletop. "You've always been the heart of this house, Alex. Now let's test that counter height for real—who's up for four-way Saturday pancakes?"
 
-"But this is different," she added, her voice full of a bright, new excitement. "This is a whole new thing for us." Her eyes lit up with an idea. "Are you hungry? Do you want to... I don't know... help me make some pancakes? For real this time? As a team?"
+<aac>Yes,</aac> Alex beamed.
 
-A look of pure, unadulterated joy spread across Alex's face. <aac>Yes.</aac>
-
-For the next half-hour, their small kitchen was filled with the sounds and smells of their first true culinary collaboration. Chloé mixed the batter, and Alex, standing at his accessible counter section with Megan providing a steady hand when needed, was in charge of the electric griddle. He carefully poured the batter, and for the very first time in his life, he flipped a pancake.
-
-They ate at their small kitchen table, the stacks of slightly misshapen but delicious pancakes a testament to their morning's adventure. It was more than just breakfast. It was a new frontier. It was the first of a thousand small, wonderful, everyday moments of partnership that his new freedom had just unlocked. It was the first meal they had ever truly made together.
+For the next half hour, their kitchen rang with laughter—Chloé whisking batter, Sarah slicing strawberries and brewing coffee, Megan steadying the ladle when needed, and Alex standing tall at the electric griddle to flip his very first pancake for the four-person household he loved.
 
 ***
 
 #### The First Movie Night
 
-Sunday evening settled over their small apartment, a quiet, comfortable end to a revolutionary weekend. The excitement of Alex's new freedom still hummed in the air. After a simple dinner of leftovers, Alex wheeled over to the small shelf where they kept their modest collection of DVDs.
+Sunday evening settled cozily over Buckner Boulevard. After dinner, Alex wheeled over to their DVD shelf and tapped his new screen.
 
-<aac>Movie night?</aac> his Quantum Communicator Pro V voiced, its new, clearer speakers filling the room. <aac>On my screen this time.</aac>
+<aac>Movie night?</aac> his Quantum Communicator Pro V projected clearly. <aac>On my screen this time.</aac>
 
-A warm, happy smile spread across Chloé's face. For the past year, movie nights had consisted of the three of them huddling together, squinting at a small MagnaByte laptop screen. "I thought you'd never ask," she said. "Your turn to pick."
+Chloé beamed. For the past year and a half, movie nights had meant all four roommates huddling shoulder to shoulder around a small laptop screen on the coffee table. "Your celebration, Miller—your pick."
 
-He selected an old favorite, a classic, famously terrible sci-fi film they had all seen a dozen times. With a new, confident dexterity, he wheeled back to his chair's docking station by the sofa and transferred himself onto the familiar cushions.
+Selecting a famously cheesy sci-fi DVD from the rack, Alex docked his chair beside the sectional and transferred onto the center cushions just as Megan and Sarah walked in from loading the dishwasher.
 
-Megan, who had been cleaning up in the kitchen, came into the living room, a playful, long-suffering sigh on her lips. "Are we seriously watching *Galaxy Marauders 3* again?" she asked, though her eyes were twinkling. "No shot—I thought we agreed that movie was a cinematic war crime, cuz."
+"Are we seriously watching *Galaxy Marauders 3* again?" Megan groaned with twinkling eyes while Sarah burst out laughing. "No shot—I thought the four of us voted that rubber alien suit a cinematic war crime, cuz."
 
-<aac>It is a masterpiece,</aac> Alex typed, a grin on his face.
+<aac>It is a masterpiece,</aac> Alex typed with a grin, seconded immediately by Sarah: "Hey, any movie with duct-taped laser blasters pairs great with popcorn, eh."
 
-"It's his celebration," Chloé said, "he gets to pick the masterpiece."
+"He gets executive veto tonight," Chloé ruled happily.
 
 *[On other Story Paths:]*
 
-Megan just smiled. As much as she teased them about their questionable taste in bad sci-fi, she wouldn't miss this for the world. It wasn't about the movie. It was about seeing her cousin smile, hearing him laugh, and watching him be happy and truly *himself* for the first time since before Vera. She settled onto the sofa on Alex's other side as Chloé returned from the kitchen with a big bowl of popcorn and three tall glasses of ice-cold milk.
+Megan smiled fondly—knowing how much it meant simply watching her cousin laugh and thrive completely as himself for the first time since before Vera—and settled onto Alex's right side with Sarah curling onto the corner chaise beside her right as Chloé returned from the kitchen carrying a giant bowl of buttered popcorn and four tall glasses of ice-cold milk.
 
 * * *
 
 *[If continuing from Story Path: Chloe Stays At Cchr Together, Virginia Dominion Trio, Accept Sarah Cchr Anchor, Megan Intercepts Vera, Vdu Escape Sarah Safe Harbor, Vdu Escape Platonic Anchor:]*
 
-Megan just smiled. As much as she teased them about their questionable taste in bad sci-fi, she wouldn't miss this for the world. It wasn't about the movie. It was about seeing her cousin smile, hearing him laugh, and watching him stand fully in his own independence. She settled onto the sofa on Alex's other side as Chloé returned from the kitchen with a big bowl of popcorn and three tall glasses of ice-cold milk.
+Megan grinned and settled onto Alex's right side with Sarah curling her legs onto the corner chaise beside her right as Chloé returned from the kitchen carrying a giant bowl of buttered popcorn and four tall glasses of ice-cold milk.
 
 
 "Okay, movie master," Chloé said, curling up beside him. "Do your thing."
@@ -12798,15 +12708,15 @@ Alex looked at Megan and gave her a small, grateful nod. He then typed to confir
 
 "Oh," Chloé said, a wave of understanding and love washing over her. It was another small, essential detail about the incredible, complex mind of the man she loved, a detail his cousin already knew from a lifetime of quiet observation. "Of course. That makes perfect sense."
 
-He finally hit "Play." The opening credits rolled, the sound from his new integrated stereo speakers filling their living room. He swung the communicator's mounting arm into the perfect viewing position for all three of them. Chloé leaned her head on one of his shoulders, and Megan leaned hers on the other.
+He finally hit "Play." The opening credits rolled, the sound from his new integrated stereo speakers filling their living room as he angled the swing-away arm into clear view for all four of them—Chloé and Megan leaning against his shoulders while Sarah raised her cold glass of milk in quiet toast.
 
-It was more than just a movie. It was a celebration. It was the simple, universal pleasure of sharing a story, made possible by a new piece of technology. But more than that, it was the quiet joy of being able to read the words on the screen, of drinking a glass of milk without fear, of being safe and comfortable in their very own home, surrounded by the two women who loved him more than anything. It was a simple pleasure, but for them, it was revolutionary.
+It was more than a movie; it was the everyday joy of reading captions clearly on his own bright display, drinking cold milk without fear, and resting safe inside their shared home surrounded by the three women who cherished him most.
 
 ***
 
 #### A New Day on Campus
 
-The next morning, after a shared breakfast, their paths diverged for the first time since Delivery Day. Megan, ever the responsible professional, headed off to her in-office day at work. Alex and Chloé, meanwhile, walked across the street to the CCHR campus, the world feeling tangibly different. The crisp autumn air was the same, the familiar red brick of the academic buildings was unchanged, but Alex moved through it all with a new, quiet confidence. He was no longer just navigating the campus; he was an active participant in it, his new power chair gliding silently and effortlessly over the pavement.
+The next morning after breakfast around their four-mug table, the household split cleanly into weekday motion: Megan drove off to her Norfolk office day, Sarah headed up Interstate 264 to her senior VDU Psychology seminar, and Alex and Chloé crossed Buckner Boulevard onto the CCHR campus—Alex gliding silently and effortlessly across the red-brick plaza in his new Quantum Glide.
 
 They were both off from their work-study jobs today, so after their morning classes, they headed to the library to work on their respective research papers.
 
@@ -12922,15 +12832,15 @@ He looked up and met her gaze across the library. His synthesized voice wasn't n
 
 #### A Healthy Friendship
 
-The CCHR café in the Kempsville Building was packed with the lunchtime rush, a loud, chaotic, and happy hum of student life. Alex, Chloé, and Sarah Jenkins—who had driven down from Norfolk between her final senior Psychology seminars at Virginia Dominion University to meet them for lunch, her Pacific-blue, forest-green, and snow-white Vancouver Cascades lanyard tucked neatly into her jacket pocket—had managed to snag a corner booth, their trays laden with sandwiches and bottled sodas. The conversation was easy and animated, a comfortable mix of comparing final-semester research papers and talking through the rapidly approaching summer.
+The CCHR café in the Kempsville Building was packed with the lunchtime rush, a loud, happy hum of student life. Alex, Chloé, and their Buckner Boulevard housemate Sarah Jenkins—who had driven straight down Interstate 264 from her morning senior Psychology seminar at Virginia Dominion University to grab lunch with them before walking back across the street to their three-bedroom apartment together, her Pacific-blue, forest-green, and snow-white Vancouver Cascades lanyard tucked neatly into her jacket pocket—had snagged a sunny corner booth laden with sandwiches and bottled sodas.
 
-"I'm telling you," Sarah said, laughing as she set her VDU Psychology binder aside, "if I have to run one more regression table for my senior thesis before May commencement, my brain is going to melt."
+"I'm telling you," Sarah laughed, setting her VDU Psychology thesis binder down beside her tray, "if I have to run one more regression table at my desk tonight before May commencement, Megan is going to find me asleep on my keyboard."
 
-<aac>I find statistics soothing,</aac> Alex's device voiced, a hint of his dry humor in the synthesized tone. <aac>The logic is very calm. Unlike Vancouver Cascades playoff overtime.</aac>
+<aac>I find statistics soothing,</aac> Alex's device voiced with his trademark dry humor. <aac>The logic is very calm. Unlike Vancouver Cascades playoff overtime in our living room.</aac>
 
-"Hey, watch it, Miller!" Sarah grinned, pointing a french fry across the table at him before glancing cheerfully at Chloé. "Chloé and I may be one hundred percent united as proud Canadians that a winter knit hat is a toque and never a beanie, yet I will remind both of you right now—Boston Brawlers and Montréal Voyageurs alike—that the Vancouver Cascades are the best hockey team on earth. Way better than both Montréal and Boston, eh!"
+"Hey, watch it, roomie!" Sarah grinned, pointing a french fry across the table at him before glancing cheerfully at Chloé. "Chloé and I may be one hundred percent united under our roof as proud Canadians that a winter knit hat is a toque and never a beanie, yet I will remind both of you right now—Boston Brawlers and Montréal Voyageurs alike—that the Vancouver Cascades are the best hockey team on earth. Way better than both Montréal and Boston, eh!"
 
-"<lang="fr-CA" trans="On the toque, complete solidarity. On the Cascades, keep dreaming, my friend!">Pour la tuque, solidarité totale. Pour les Cascades, continue de rêver, mon amie!</lang>" Chloé teased back in rapid Canadian French, bumping Alex's shoulder as Sarah laughed and replied in equally effortless Canadian French, "<lang="fr-CA" trans="We'll see when I'm back on Pacific time!">On verra bien quand je serai de retour à l'heure du Pacifique!</lang>"
+"<lang="fr-CA" trans="On the toque, complete solidarity. On the Cascades, keep dreaming, my friend!">Pour la tuque, solidarité totale. Pour les Cascades, continue de rêver, mon amie!</lang>" Chloé teased back in rapid Canadian French, bumping Alex's shoulder as Sarah laughed and answered in equally effortless Canadian French, "<lang="fr-CA" trans="Wait until August when all four of us live two hours south of Vancouver!">Attends au mois d'août quand on habitera tous les quatre à deux heures au sud de Vancouver!</lang>"
 
 *[If continuing from Story Path: Chloe Stays At Cchr Together:]*
 
@@ -12957,24 +12867,18 @@ Their easy, back-and-forth rapport was a source of constant joy for Sarah. As a 
 
 *[On other Story Paths:]*
 
-As they were finishing their meal, Sarah's expression turned warm and sincere. "I just want to say one more time, Alex, right before I finish my Psychology B.S. at VDU next month and you two wrap up CCHR," Sarah said quietly. "I'm so glad you're thriving. Back during freshman year, I was genuinely worried about you."
+As they were finishing their meal, Sarah's expression turned warm and sincere. "Honestly, thinking back to freshman year when I used to worry about you across this campus—and looking at the two years the four of us have spent living together across the street since Mrs. Gable handed us our keys—makes me pretty emotional," Sarah said quietly. "Next month I finish my Psychology B.S. at VDU, you two graduate CCHR, and in August all four of us take our household home to Puget Sound."
 
 * * *
 
 *[If continuing from Story Path: Chloe Stays At Cchr Together:]*
 
-As they were finishing their meal, Sarah raised her bottled soda slightly across the table, her expression turning warm and sincere. "I just want to say how glad I am we're all finishing our degrees in the exact same May, Alex—me walking the VDU Psychology stage in Norfolk and the two of you walking for CCHR a week later," Sarah said warmly. "Watching you and Chloé take on college side by side since our first CCHR classes together has been my favorite part of these past three years."
+As they were finishing their meal, Sarah raised her bottled soda slightly across the table, her expression turning warm and sincere. "Honestly, sitting here two years to the month after Mrs. Gable handed us our four brass keys across the street makes me so grateful," Sarah said warmly. "Me walking the VDU Psychology stage in Norfolk next month, the two of you walking for CCHR right after, and then all four of us moving our household west to Puget Sound together—these past two years under one roof have been my favorite chapter ever."
 
 
-Alex's own expression softened. He reached across the table and, in a simple, profound gesture of friendship and gratitude, pulled her into a warm, one-armed hug. <aac>I am glad you are my friend, Sarah,</aac> he typed after they pulled apart. Then he glanced at Chloé, who gave him an eager, encouraging nod—confirming the idea the two of them and Megan had talked through around their Buckner Boulevard kitchen table the night before. <aac>Actually, Chloé, Megan, and I wanted to ask you something big. You keep saying you want to move back out to the Pacific Northwest after VDU graduation. Instead of getting a place out there all by yourself... do you want to join our household permanently and move out to Puget Sound with the three of us this August?</aac>
+Alex's own expression softened. Reaching warmly across the corner of the booth, he pulled his lifelong friend and housemate into a grateful one-armed hug. <aac>Putting four keys on the Buckner Boulevard ring was the smartest decision we ever made, Sarah,</aac> he typed after they eased back, glancing fondly at Chloé's beaming nod. <aac>And wait until you are two hours straight down I-5 from Coquitlam with your Canadian passport and NEXUS card ready for weekend runs—even if Meg threatens to hide your Cascades banner during playoffs.</aac>
 
-Sarah froze with her soda bottle halfway to the table, her hazel eyes widening in stunned delight. "Wait—seriously? All four of us, under one roof out in Puget Sound?"
-
-"Dead serious," Chloé beamed, reaching across the booth to squeeze Sarah's hand. "Megan nearly bounced through the ceiling when we brought it up last night. Think about it, Sarah—you'd be two hours straight down I-5 from Coquitlam with your Canadian passport and your NEXUS card ready for weekend border runs, Megan gets her lifelong best friend and fellow happily-single-by-choice partner in crime right down the hall, and Alex and I get our whole trusted Tidewater family together on the West Coast."
-
-Sarah's breath caught in a bright, watery laugh of pure joy. Having known since high school that she, much like Megan, had zero interest in dating or marriage and cherished deep, chosen-family loyalty above everything else, the thought of trading a solo cross-country leap for a permanent four-person sanctuary two hours south of her British Columbia birthplace felt like coming home twice at once.
-
-"Are you kidding me? Yes! A thousand times yes, eh!" Sarah exclaimed, wiping a happy tear from the corner of her eye and wrapping Chloé's hand in both of hers. "<lang="fr-CA" trans="Count me in for good!">Comptez sur moi pour de bon!</lang> Though Meg is going to lose her mind when I hang a Vancouver Cascades banner in our hallway!"
+Sarah laughed brightly, wiping a happy sheen from the corner of her eye. Happily lifelong single by choice right alongside her best friend Megan, she cherished their four-person chosen family above everything else on earth. "<lang="fr-CA" trans="Best household on either coast!">La meilleure maisonnée sur les deux côtes!</lang> That banner is going right inside bedroom three in Washington, eh!"
 
 Across the crowded café, Jessica and Mark were watching. Mark just raised an eyebrow in surprise. Jessica, however, scowled. "Can you believe that?" she muttered to Mark, her voice dripping with a petty, jealous spite. "Right in front of his wife. She just lets him hug other girls like that?"
 
@@ -12993,19 +12897,19 @@ After hugging Sarah, Alex turned to Chloé, his arm wrapping around her shoulder
 
 Sarah watched them, her heart full. "You two are the real deal," she said softly.
 
-The three of them resumed their conversation, already sketching out three-bedroom floor plans in Puget Sound and paying Jessica and Mark no mind at all. With Megan waiting back at Buckner Boulevard to celebrate Sarah's "yes" over takeout tonight, their trusted circle was officially expanding into a permanent household of four, completely unbothered by the gossip or judgment of those who couldn't possibly understand the depth of the trust they shared.
+The three of them resumed their conversation, sketching out three-bedroom Puget Sound floor plans on a napkin before walking back across Buckner Boulevard together to their apartment—paying Jessica and Mark no mind at all inside a four-person chosen family built on absolute, unshakeable trust.
 
 ***
 
 #### The Final Push
 
-The final weeks of the spring semester were a blur of intense focus. The excitement of their NPU acceptance letters gave way to the demanding reality of their final capstone projects. Their apartment's second bedroom, now a fully functional three-person office, became their command center.
+The final weeks of the spring semester were a blur of intense focus. The excitement of their NPU acceptance letters and Sarah's impending VDU commencement gave way to the demanding reality of final capstone projects, turning their apartment's wide four-desk study alcove into a nightly command center.
 
 Chloé's project was a labor of love, a deep, scholarly dive into "The Preservation of Regional Dialects in North American Libraries." She spent hours in the CCHR library, a place where she had once just been a student aide, now a true scholar, weaving together history, linguistics, and information science with a passionate, nuanced understanding that no non-native speaker could ever replicate.
 
 Alex's project was a different kind of masterpiece. For his Computer Science capstone, he poured every ounce of his technical genius and lived experience into designing a prototype for a more intuitive, context-aware AAC interface. His project only required a design document and a simulated presentation, but in the evenings, he would work on a secret, personal extension, writing real, functional code to bring his ideas to life.
 
-Megan was their unwavering support system, the cheerleader for their final push to the finish line—often joined in the evenings by Sarah, who drove over from her parents' house after her final VDU Psychology classes to proofread citations and bring cold cartons of chocolate milk. Megan would come home from her own job to an apartment humming with quiet, academic energy. "Kid's building something <say as="wicked smart">wicked smaht</say> in here, Jenkins—no shot the panel's ready for this," Megan grinned one Tuesday night, topping off the coffee pot while making sure everyone remembered to eat and acting as a sounding board as Chloé explained regional dialect preservation, Sarah shared insights from her trauma-and-neurodiversity coursework, and Alex demonstrated a new feature in his prototype.
+Megan anchored every evening push to the finish line, coming home from her Norfolk office days right as Sarah walked in from her final VDU Psychology seminars carrying cold cartons of chocolate milk from the corner market before settling at desk four to polish her honors thesis citations. "Kid's building something <say as="wicked smart">wicked smaht</say> in here, Jenkins—no shot the panel's ready for this," Megan grinned one Tuesday night, topping off all four ceramic mugs while Chloé refined her regional dialect archive, Sarah shared insights from her trauma-and-neurodiversity research, and Alex demonstrated a live predictive phrase bank on his prototype.
 
 The day of his capstone presentation was a triumph. He presented his design to a panel of three computer science professors, his arguments clear, logical, and revolutionary. At the end, he took a deep breath.
 
@@ -13025,7 +12929,7 @@ He and Chloé both received perfect scores on their final projects, not just for
 
 The vast hall of the Tidewater Convention Center buzzed with the energy of a thousand futures about to begin. The air was thick with the scent of hairspray and nervous excitement, all set to the familiar, stately rhythm of "Pomp and Circumstance." For Alex and Chloé, seated amongst the sea of graduates in their identical blue caps and gowns, it was the triumphant culmination of two and a half years of relentless hard work.
 
-True to their word, the CCHR administration had made the necessary accommodations. Alex and Chloé were seated together in a designated area at the end of a row, right next to the wide ramp leading up to the stage. In the audience, the "family of six" plus Megan and newly minted VDU Psychology graduate Sarah—still glowing from walking the Dominion Convocation Center stage in Norfolk Magna Cum Laude the weekend before—sat together, a proud, unified bloc of teary-eyed parents and their two fiercely loyal housemates-to-be, cameras at the ready.
+True to their word, the CCHR administration had made the necessary accommodations. Alex and Chloé were seated together in a designated area at the end of a row, right next to the wide ramp leading up to the stage. In the audience, the Millers and Masons plus Megan and newly minted VDU Psychology graduate Sarah—still glowing from crossing the Dominion Convocation Center stage in Norfolk Magna Cum Laude the weekend before—sat shoulder to shoulder, a proud, teary-eyed bloc of parents and their two fiercely loyal Buckner Boulevard housemates with cameras at the ready.
 
 *[On other Story Paths:]*
 
@@ -13286,7 +13190,7 @@ It was a small victory, but a deeply satisfying one. Alex finally got to taste a
 
 **Date:** 2006-07-23 at 10:30 America/Toronto
 
-![Inside a classic wood-paneled Montréal delicatessen in July 2006 with stacked smoked-meat rye sandwiches and kosher dill pickles on the table, Alex Miller in his matte-black motorized power wheelchair grins beside Chloé Mason and Megan Carter as an older waiter takes their order.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_montreal_smoked_meat_deli_lesson.jpg)
+![Inside a classic wood-paneled Montréal delicatessen in July 2006 with stacked smoked-meat rye sandwiches and kosher dill pickles on the table, Alex Miller in his matte-black motorized power wheelchair grins beside Chloé Mason, Megan Carter, and Sarah Jenkins as an older waiter takes their order.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_montreal_smoked_meat_deli_lesson.jpg)
 
 #### A Walk Through a Changed Town
 
@@ -13468,19 +13372,9 @@ The tourist looked around, completely bewildered as the room turned against her 
 
 Before she could process this subtle rebellion, the seasoned waiter intervened, his Québécois French calm but firm. "<lang="fr-CA" trans="Ma'am, with all due respect, this young woman is trying to learn our language. It is a beautiful thing. Please, enjoy your meal and your visit to our city.">Madame, avec tout le respect, cette jeune femme essaie d'apprendre notre langue. C'est une belle chose. S'il vous plaît, profitez de votre repas et de votre visite dans notre ville.</lang>"
 
-The woman, having been publicly and correctly identified as a tourist trying to police a local teaching an American, flushed a deep crimson. She returned to her table, defeated.
-
-Alex and Chloé watched her go, both feeling a sense of secondhand embarrassment. Alex typed on his device, his synthesized American English voice quiet but clear. <aac>That was... uncomfortable. She is wrong. Learning a language is about connection. Not about forcing people.</aac>
-
-Chloé reached across the table and squeezed his hand. "Exactly," she said, also in English. "That's not what being proud of your language is about. That's just being a bully."
-
-Megan, who had been sitting in stunned silence, finally found her voice. "Wow," she said softly. "I... I'm so sorry. I didn't mean to cause a scene."
-
-"You didn't cause anything," Chloé said, her voice fierce and protective. "She did. And now," she added, a determined grin returning, "your next lesson. How to order a smoked meat sandwich. In French. Very loudly."
-
 The woman, having been publicly and correctly identified as a tourist trying to police a local teaching an American, flushed a deep crimson. She returned to her table, defeated, but not without shooting a final, withering glare in their direction.
 
-Alex and Chloé watched her go, both feeling a sense of secondhand embarrassment. Alex typed on his device, his synthesized American English voice quiet but clear. <aac>That was... uncomfortable. She is wrong.</aac>
+Alex, Chloé, and Sarah watched her go, all feeling a wave of secondhand embarrassment. Alex typed on his device, his synthesized American English voice quiet and clear. <aac>That was... uncomfortable. Learning a language is about connection. Not about forcing people.</aac>
 
 Chloé reached across the table and squeezed his hand. "Exactly," she said. "That's not what being proud of your language is about. That's just being a bully."
 
@@ -13738,7 +13632,7 @@ They had left Virginia as four lifelong friends celebrating graduation. They ret
 
 #### Operation: Pacific Northwest
 
-The final weeks of Summer 2006 were not a time for rest. For Alex, Chloé, Megan, and Sarah, they were the launch sequence. Their Buckner Boulevard apartment, which had been a sanctuary of healing and study, was transformed into a four-person command center for "Operation: Pacific Northwest."
+The final weeks of Summer 2006 were not a time for rest. For Alex, Chloé, Megan, and Sarah, they were the launch sequence. Their three-bedroom Buckner Boulevard apartment, which had been their four-person sanctuary of shared living and study since 2004, was transformed into a full-time command center for "Operation: Pacific Northwest."
 
 The wall of their shared office was covered with a large, detailed map of Snohomish County, Washington, with bright red circles around the key transit centers—and a cheerful Pacific-blue-and-green star Sarah had drawn two hours north across the border over Coquitlam, British Columbia. A jar filled with paper slips—their symbolic "Washington Survival Fund"—sat on the corner of the desk, a tangible tracker of their shared effort.
 
@@ -13750,7 +13644,7 @@ As Chloé, Sarah, and Alex were marveling at his code, Megan, who had been refre
 
 "No shot," she whispered, her eyes wide.
 
-"What is it, Meg?" Sarah asked, leaning straight over from the folding chair beside her desk.
+"What is it, Meg?" Sarah asked, wheeling straight over from her adjacent oak desk.
 
 "I just got an email," Megan said, her voice a mixture of shock and dawning excitement. "From a senior recruiter. At Quantum Corporation."
 
@@ -13784,7 +13678,7 @@ The final interview was a lively "cultural fit" conference call with the three o
 
 The entire process took just over a week. Then, a period of tense, agonizing silence descended.
 
-The official offer came on a Tuesday afternoon while Sarah was over helping pack bookshelves. Megan was working at her desk when a new email from Quantum popped into her inbox. The subject line was simple: "An Offer of Employment from Quantum Corporation."
+The official offer came on a Tuesday afternoon while Sarah was in the living room packing their shared bookshelves. Megan was working at her desk when a new email from Quantum popped into her inbox. The subject line was simple: "An Offer of Employment from Quantum Corporation."
 
 She let out a small, sharp gasp. Alex wheeled straight over while Chloé and Sarah crowded in behind her shoulders, all four hearts pounding.
 
@@ -13834,7 +13728,7 @@ One Sunday afternoon in early August, the Millers' dining table on Lisa Court wa
 
 James Miller, the family's traditional navigator, unrolled a massive paper road atlas. Beside it, Alex had his Quantum Communicator Pro V open, displaying a detailed, color-coded route he had meticulously plotted on "Quantum World-Trekker."
 
-"Okay, team," James began, his voice full of cheerful precision. "Interstate Movers is confirmed. They'll load the furniture from Buckner Boulevard and Sarah's boxes on the twentieth and deliver everything to your Lynnwood apartment on the twenty-eighth. That gives our road crew a relaxed, five-day cross-country drive starting at dawn on the twenty-first."
+"Okay, team," James began, his voice full of cheerful precision. "Interstate Movers is confirmed. They'll load all three bedrooms and your four-desk office furniture from Buckner Boulevard on the twentieth and deliver everything to your Lynnwood apartment on the twenty-eighth. That gives our road crew a relaxed, five-day cross-country drive starting at dawn on the twenty-first."
 
 "And our three-vehicle convoy is locked in, *oui*?" Sophie asked with a warm, excited smile.
 
@@ -13942,7 +13836,7 @@ They all agreed, hurried out to the Wayfarer in the damp, ozone-charged air, and
 
 By the time they were safely inside, the heavens opened. Wind howled through the cul-de-sac trees, rain sheeted sideways across the windows, and lightning strobed across the summer dusk.
 
-Inside the Mason house, however, all was warm and bright. Sophie had prepared a massive farewell feast, with the Millers, the Carters, and Sarah's proud parents all gathered under one roof to send their four graduates west—and with Sarah's silver Holt sedan already parked beside Megan's blue Holt sedan and the Wayfarer out front so she could sleep over on Lisa Court ahead of their 5:30 AM launch. Around the crowded table, laughter, happy tears, and plans for autumn visits in Puget Sound drowned out every clap of thunder.
+Inside the Mason house, however, all was warm and bright. Sophie had prepared a massive farewell feast, with the Millers, the Carters, and Sarah's proud parents all gathered under one roof to send their four graduates west—and with Sarah's silver Holt sedan, Megan's blue Holt sedan, and the Wayfarer already parked side by side out front after emptying their three-bedroom Buckner Boulevard apartment so all four housemates could sleep over on Lisa Court ahead of their 5:30 AM launch. Around the crowded table, laughter, happy tears, and plans for autumn visits in Puget Sound drowned out every clap of thunder.
 
 Late that evening, after the storm had rumbled out over the Atlantic and the visiting relatives had hugged them all goodnight, Alex, Chloé, Megan, and Sarah crossed the damp grass to the Miller house one last time. The moving truck was packed; the Buckner Boulevard apartment stood swept and empty; three thousand miles of open highway waited at dawn.
 
@@ -14130,7 +14024,7 @@ Seven minutes later at the Lynnwood Transit Center bay, TAPS Route 511 hissed sm
 
 **Date:** 2006-08-28 at 11:45 America/Los_Angeles
 
-![Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chloé Mason and Megan Carter.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg)
+![Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chloé Mason, Megan Carter, and Sarah Jenkins.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg)
 
 #### A Day in the City
 
@@ -14563,7 +14457,7 @@ Back in the van, they sat in the back, now fully decked out in Canadian colors f
 
 When they finally got back to their hotel room, Alex and Megan looked at their reflections in the mirror. Two people they barely recognized, draped in the colors of the rival nation, stared back. They had made a bet, and they had lost. And they both knew, with a sinking heart, that they would have to wake up and put on this uniform of defeat all over again tomorrow.
 
-Chloé and Sarah, following them into their two-bedroom Stanstead hotel suite, leaned side by side against the doorframe with matching looks of pure, loving satisfaction. "Honestly, it's a great color on both of you, eh," Sarah chirped cheerfully.
+Chloé and Sarah, following them into their adjoining two-room Stanstead hotel suite, leaned side by side against the doorframe with matching looks of pure, loving satisfaction. "Honestly, it's a great color on both of you, eh," Sarah chirped cheerfully.
 
 Megan threw a hotel pillow straight at her best friend, which Sarah caught effortlessly with a laugh.
 
@@ -14709,7 +14603,7 @@ The instant they cleared the sliding glass doors into the Seattle departure loun
 
 **Date:** 2010-03-27 at 14:00 America/Los_Angeles
 
-![On the rain-slicked second-story covered concrete walkway outside their Lynnwood apartment in March 2010 framed by misty Pacific Northwest evergreens, twenty-four-year-old Chloé Miller in a teal rain jacket steps confidently toward the wet top step carrying a heavy box of donated textbooks in the split-second before her sneaker reaches the rainwater puddle while twenty-seven-year-old Megan Carter reaches out half a step behind her in caution and Alex Miller watches from the open doorway in his matte-black Quantum Glide powerchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_lynnwood_rainy_walkway_book_box_threshold.jpg)
+![On the rain-slicked ground-floor covered concrete breezeway porch outside their accessible Lynnwood apartment in March 2010—featuring a gentle 1:12 concrete ADA wheelchair ramp with steel handrails sloping smoothly down along the left side to the accessible parking sidewalk alongside two short concrete shortcut steps straight ahead to the curb—twenty-four-year-old Chloé Miller in a teal rain jacket steps confidently toward the wet top shortcut step carrying a heavy box of donated textbooks in the split-second before her sneaker reaches the rainwater puddle while twenty-seven-year-old Megan Carter reaches out half a step behind her in caution and twenty-four-year-old Alex Miller in wire-rimmed glasses watches from the open ground-floor doorway in his matte-black Quantum Glide powerchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_lynnwood_rainy_walkway_book_box_threshold.jpg)
 
 #### The Accident
 
@@ -14723,7 +14617,7 @@ The accident, when it happened, was mundane and completely unexpected. On a rain
 
 "I'm good," Chloé insisted with a determined grin. "I'm stronger than I look."
 
-She headed out the door and started down the covered but slick concrete steps of their apartment building's exterior walkway. Megan and Alex were just behind her in the doorway.
+She headed out the ground-floor doorway onto their covered concrete breezeway porch—where a gentle concrete ADA wheelchair ramp sloped down along the left side to the accessible parking bay while two short concrete shortcut steps led straight down to the curb in front of Megan's bumper—and cut toward the two slick concrete steps. Megan and Alex were just behind her in the doorway.
 
 Her foot slipped on a wet patch. She tried to catch herself, but the weight of the box threw her off balance. She went down hard, her left ankle twisting beneath her with a sickening, audible snap—a painful, ironic mirror to the right ankle fracture she had suffered as a teenager. The box of books crashed to the ground, its contents spilling across the wet concrete.
 
@@ -14753,7 +14647,7 @@ It was the only immediate solution. Chloé couldn't ride alone, and Alex's power
 
 <aac>I'll meet you there!</aac> his AAC device blared as the ambulance doors closed, the synthesized voice a raw shout. <aac>I promise!</aac>
 
-He watched the ambulance pull away, its sirens wailing, and his mind snapped into focused logistics. Waiting for Sarah to fight Saturday afternoon traffic down from Everett to pick him up and double back would cost thirty precious minutes. There was a faster direct line. He pulled out his phone, his fingers flying as he brought up the Transit Authority of the Puget Sound (TAPS) bus schedule. He had to get to the hospital. Now.
+He watched the ambulance pull away, its sirens wailing, and his mind snapped into focused logistics. Waiting for Sarah to fight Saturday afternoon traffic down from Everett to pick him up and double back would cost thirty precious minutes. There was a faster direct line. Pulling out his phone as he rolled smoothly down their porch's gentle concrete ADA ramp onto the Lynnwood sidewalk, his fingers flew across the screen to bring up the Transit Authority of the Puget Sound (TAPS) bus schedule. He had to get to the hospital. Now.
 
 The journey on the low-floor city bus was an agonizing ordeal of its own. Every stop, every traffic light felt like an eternity. Alex finally arrived at the hospital, wheeling himself into the emergency department alongside Sarah—who had parked the silver Wayfarer in the accessible bay sixty seconds earlier and sprinted through the sliding glass doors—just as Chloé was being wheeled back for X-rays with Megan walking steadfastly beside her gurney.
 
@@ -14808,35 +14702,35 @@ And so a capable home-health nurse named Patricia joined their morning routine f
 
 #### Setback One - The Infection
 
-The first few weeks of recovery were a frustrating grind. Alex was a whirlwind of focused, adaptive energy, taking over all the household chores and acting as Chloé's unwavering logistical support. Megan, for her part, was the evening and weekend reinforcement, her calm, steady presence a comforting constant. But about three weeks after her surgery, a new complication arose.
+The first few weeks of recovery were a frustrating grind. Alex was a whirlwind of focused, adaptive energy, taking over the daytime household logistics, while Megan and Sarah split the evening and weekend care shifts, their calm, steady dual presence a comforting constant. About three weeks after Chloé's surgery, however, a new complication arose.
 
 "Hey, guys," Chloé said one evening, her voice tight with a pain that was different from the deep ache of a healing bone. "My ankle is killing me. It's hot, and it's throbbing."
 
-Alex was beside her in an instant, his face a mask of concern. Megan, who was sitting nearby, came over to take a look. She gently placed the back of her hand near the incision site, her expression turning serious.
+Alex was beside her in an instant, his face a mask of concern. Megan and Sarah, who were sorting clinic paperwork at the dining table nearby, came straight over to look. Megan gently placed the back of her hand near the incision site while Sarah checked the swelling around the surgical dressing, both of their expressions turning serious.
 
-"She's right, Alex," Megan said, her voice low and worried. "It feels really warm. Warmer than it should. I think we need to call the doctor's after-hours line."
+"She's right, Alex," Megan said, her voice low and worried as Sarah reached for the discharge folder with the surgeon's number. "It feels really warm. Warmer than it should. We need to call the doctor's after-hours line right now."
 
 A trip back to the doctor the next morning confirmed their fears: a post-surgical infection had set in around the incision site. The news was a major blow. It meant a course of powerful antibiotics that left Chloé feeling nauseous and even more fatigued. More importantly, it delayed the start of her physical therapy, pushing her recovery timeline back by several weeks.
 
-The light at the end of the tunnel had just gotten much, much further away, and now the three of them had to face a new, dispiriting battle together.
+The light at the end of the tunnel had just gotten much further away, and now the four of them had to face a new, dispiriting battle together.
 
 ***
 
 #### Setback Two - The Catastrophe
 
-Weeks later, the infection was finally cleared. Chloé, now more than two months into her recovery, was finally given the green light to begin partial weight-bearing physical therapy. She went into her first session full of a desperate, fragile hope. Alex and Megan were both there with her, a silent, two-person cheering section, their own faces a mixture of nervous excitement and unwavering support.
+Weeks later, the infection was finally cleared. Chloé, now more than two months into her recovery, was given the green light to begin partial weight-bearing physical therapy. She went into her first session full of a desperate, fragile hope. Alex, Megan, and Sarah had all cleared their afternoon calendars to be there with her—a loving, three-person cheering section whose faces held equal parts nervous excitement and unwavering support.
 
-The reality was brutal. Her ankle was incredibly stiff, the muscles in her leg had atrophied, and the first attempt to put even a little weight on it sent a sharp, terrifying pain through her foot. The physical therapist was patient, guiding her through the simple exercises at the parallel bars.
+The reality was brutal. Her ankle was stiff, the muscles in her lower leg had atrophied, and the first attempt to put even a fraction of weight on it sent a sharp, terrifying jolt through her foot. The physical therapist was patient, guiding her through simple weight-shift exercises at the parallel bars.
 
-"Just a little more, Chloé," the therapist encouraged. "You're doing great. Alex and Megan are right here for you."
+"Just a little more, Chloé," the therapist encouraged. "You're doing great. Your husband and your whole crew are right here for you."
 
-Gritting her teeth, Chloé tried to take another small, supported step. But her weakened leg trembled, her ankle buckled, and in a split second of instability, she stumbled. She reached for the parallel bars, but her grip slipped. She went down.
+Gritting her teeth, Chloé tried to take another small, supported step. Her weakened leg trembled, her ankle buckled, and in a split second of instability, she stumbled. Reaching for the parallel bars, her palm slipped—and she went down.
 
-The sound of her own horrified scream was followed by a sickening, familiar crack. The pain was immediate, white-hot, and a thousand times worse than the first time.
+The sound of her horrified cry was followed by a sickening, familiar crack. The pain was immediate, white-hot, and a thousand times worse than the first time.
 
-For a half-second, the entire room was frozen in a tableau of pure horror. Then, Alex and Megan were in motion. Megan was on the floor beside Chloé in an instant, her face ashen. Alex was frantically getting the attention of the therapist, his Quantum Communicator Pro V already preparing a message, a raw, guttural sound of pure terror escaping him.
+For a half-second, the entire gym froze in pure horror. Then Alex, Megan, and Sarah were in motion—Megan and Sarah dropping onto the mat on either side of Chloé in an instant with ashen faces while Alex urgently signaled the therapist, his Quantum Communicator Pro V already voicing for emergency transport as a raw, guttural sound of terror escaped him.
 
-Chloé had fallen. She had re-broken the same ankle. And the three of them were now facing a new, even more devastating chapter in her long, painful recovery.
+Chloé had fallen and re-broken the same surgical ankle—and all four of them were now facing an even more grueling chapter in her long, painful recovery.
 
 ***
 
@@ -14902,7 +14796,7 @@ The evening nurse—a kind woman with a familiar prairie lilt who had stepped qu
 
 Alex grinned, his heart soaring as he squeezed Chloé's hand. <aac>I love you, Chloé. My wife. My best friend. My girlfriend.</aac>
 
-![Inside a warmly lit Lynnwood hospital recovery room in spring 2010, twenty-four-year-old Chloé Miller rests propped against hospital pillows under a soft blue blanket while twenty-four-year-old Alex Miller sits beside her bed in his motorized matte-black Quantum Glide powerchair with its swing-away AAC screen angled toward his eyes, holding her hand tenderly above the blanket as the slender gold courthouse wedding band on his left ring finger catches the light and twenty-seven-year-old Megan Carter stands beside him with bottled water and a proud, misty smile.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_lynnwood_hospital_next_of_kin_gold_band.jpg#fullwidth)
+![Inside a warmly lit Lynnwood hospital recovery room in spring 2010, twenty-four-year-old Chloé Miller rests propped against hospital pillows under a soft blue blanket while twenty-four-year-old Alex Miller in wire-rimmed glasses sits beside her bed in his motorized matte-black Quantum Glide powerchair with its swing-away AAC screen angled toward his eyes, holding her hand tenderly above the blanket as the slender gold courthouse wedding band on his left ring finger catches the light and twenty-seven-year-old Megan Carter and twenty-seven-year-old Sarah Jenkins beam side by side beside him with proud, misty smiles.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_lynnwood_hospital_next_of_kin_gold_band.jpg#fullwidth)
 
 "I love you too, Alex," she whispered, her laughter mixing with happy tears. "My husband. My best friend. My boyfriend."
 
@@ -14950,7 +14844,7 @@ For the next hour, the four of them were lost in the creative storm, their share
 
 "He's dead right, cuz," Megan continued. "You're sketching a twenty-year empire on a five-year budget. No shot we pull all of that off on day one. We gotta focus. What's the <say as="smart">smaht</say>, achievable first step?"
 
-Chloé stopped pacing, looking at the sprawling, continent-spanning plan on the table alongside Sarah. All three of them knew Megan was right. The sheer complexity was overwhelming.
+Chloé stopped pacing, looking across the sprawling, continent-spanning plan on the table at Alex and Sarah. Everyone around the table knew Megan was right. The sheer complexity was overwhelming.
 
 "Okay," Chloé said, a new resolve in her voice. "New plan. We start with what we know now. We start with home." She drew a bold circle around the words "Pacific Northwest." "We focus on the ecosystems of the Puget Sound area. That's our primary mission. We keep the rest," she tapped the other sketches, "on the back burner. For future expansions."
 
@@ -15000,7 +14894,7 @@ The Lynnwood Discovery and Care Center now had its unique identity. It wouldn't 
 
 **Date:** 2010-06-19 at 07:30 America/Vancouver
 
-![On the golden-hour timber observation deck atop Summit Peak overlooking Vancouver's harbor, skyline, snow-dusted mountains, and red aerial Summit Tram cable cars, Alex Miller sits in his matte-black motorized power wheelchair flanked warmly by Chloé and Megan.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_vancouver_summit_peak_overlook.jpg)
+![On the golden-hour timber observation deck atop Summit Peak overlooking Vancouver's harbor, skyline, snow-dusted mountains, and red aerial Summit Tram cable cars, Alex Miller sits in his matte-black motorized power wheelchair flanked warmly by Chloé Mason, Megan Carter, and Coquitlam-born Sarah Jenkins.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_vancouver_summit_peak_overlook.jpg)
 
 #### The Peace Arch Crossing
 
@@ -15042,7 +14936,7 @@ Their journey was a multi-stage transit adventure. They took the SkyLink to the 
 
 On the North Shore at Lonsdale Quay, they made a seamless low-floor bus transfer winding up through the towering evergreens of North Vancouver. Their first stop was the Lynn Canyon Salmon Hatchery, where they spent an hour studying the viewing channels—Alex photographing ramp sightlines for wheelchair-using kids while Sarah jotted notes in her clinical notebook on how the rushing water acoustics and shaded forest boardwalks kept visiting families calm and engaged.
 
-Their final destination was the main event. The bus dropped them at the base of Summit Peak, and all four boarded the red aerial Summit Tram for a panoramic climb above the dense Douglas fir canopy. At the crisp, cool summit, Sarah snapped a golden-hour photo of Alex flanked by Chloé and Megan on the timber observation deck overlooking Vancouver's harbor before the four of them spent an unhurried hour at the Grizzly Bear Refuge watching two massive rescued grizzlies, Kodiak and Sitka, forage in their expansive mountain enclosure—direct, ethical inspiration for the Salish Sea habitats and sensory viewing zones they dreamed of building together.
+Their final destination was the main event. The bus dropped them at the base of Summit Peak, and all four boarded the red aerial Summit Tram for a panoramic climb above the dense Douglas fir canopy. At the crisp, cool summit, a friendly park ranger snapped a golden-hour photo of all four housemates—Alex flanked warmly by Chloé, Megan, and Coquitlam-born Sarah—on the timber observation deck overlooking Vancouver's harbor before the four of them spent an unhurried hour at the Grizzly Bear Refuge watching two massive rescued grizzlies, Kodiak and Sitka, forage in their expansive mountain enclosure—direct, ethical inspiration for the Salish Sea habitats and sensory viewing zones they dreamed of building together.
 
 As the afternoon began to wane, they rode the Summit Tram back down the mountain, their minds buzzing with ideas, and retraced their accessible transit loop—bus, Harbour Ferry, and SkyLink—arriving back at their van in Surrey as the sun dipped toward the Strait of Georgia.
 
@@ -15098,13 +14992,15 @@ A slow, brilliant smile spread across his face. He reached for his Quantum Commu
 
 "Really?" Chloé breathed, a tear of pure joy slipping down her cheek.
 
-<aac>Yes,</aac> he repeated. Then he looked from his cousin in the armchair to Sarah at the end of the sofa—his two lifelong guardian angels who had stood watch over their world from Virginia Beach all the way to Lynnwood. <aac>But only if my Best Woman and Chloé's Maid of Honor are both free that weekend.</aac>
+<aac>Yes,</aac> he repeated. Then he looked from his cousin in the armchair to Sarah at the end of the sofa—Megan's childhood best friend since kindergarten, and the two lifelong guardian angels who had stood watch over his world from Virginia Beach all the way to Lynnwood. <aac>With Megan standing in the Best Man's place as my Best Woman—and Sarah standing right beside her on my side as my Groomswoman.</aac>
 
-"Sarah," Chloé said immediately, reaching across Alex to squeeze Sarah's hand, "there is nobody on earth I want standing beside me at that altar more than you—right across from Meg."
+Sarah's breath caught in pure delight, pressing both hands to her cheeks before smiling through sudden bright tears. "On the groom's side right beside Meg? Try stopping me, Alex!"
 
-Megan let out a happy, tearful laugh. "Are you kidding me, cuz?" she said, her voice thick with emotion. "No shot you're throwing that party without the two of us standing guard. You try having a wedding without us. Just try."
+"Are you kidding me, cuz?" Megan laughed through happy tears of her own, reaching over to high-five her best friend. "Best Woman and Groomswoman holding down your flank at the altar—no shot anybody in North America has better backup than that!"
 
-Sarah laughed through her own bright tears, wrapping both Chloé and Alex in a warm, fierce hug. "Wild horses couldn't keep your two guardian angels away—especially in Canada!"
+Chloé beamed at the three of them, squeezing Alex's fingers warmly. "Which leaves the *dame d'honneur* spot on my side wide open for my cousin Isabelle—she's going to scream loud enough for all of Stanstead to hear when we tell her on Saturday!"
+
+Sarah wrapped both Alex and Chloé in a warm, fierce hug as Megan joined right in. "Wild horses couldn't keep your two guardian angels off your side of that arch—especially in Canada!"
 
 The decision was made. In the quiet of their Lynnwood apartment, a new, joyful, and incredibly exciting plan had just been born. They were going home to get married. For real this time.
 
@@ -15130,11 +15026,15 @@ The reaction was an immediate, joyous, and tearful explosion of happiness from a
 
 After the initial wave of excitement, Alex and Chloé had one more important piece of official wedding business for the whole family to witness. Alex angled the webcam wide enough to frame all four housemates together on the Lynnwood sofa.
 
-<aac>Megan,</aac> his device voiced, its tone full of deep, heartfelt affection. <aac>You were my Best Woman at the courthouse. I want the whole family to hear me ask you to stand beside me again—for the real thing. With Sarah standing right beside Chloé as Maid of Honor.</aac>
+<aac>Megan,</aac> his device voiced, its tone full of deep, heartfelt affection. <aac>You stood in the Best Man's place as my Best Woman at the courthouse. I want the whole family to hear me ask you to be my Best Woman again for the real thing—with Sarah standing right beside you on my side as my Groomswoman.</aac>
 
-Megan, beaming with pride from Alex's left while Chloé hugged Sarah joyfully on his right, now had tears streaming freely down her cheeks. Megan leaned in and pulled her cousin into a fierce hug. "Are you kidding me, cuz?" she said, her voice thick with emotion and carrying loud and clear over the microphone. "You and Sarah and Chloé are my whole crew—there's nowhere else on earth I'd rather stand. Wickedly honored. A thousand times, yes!"
+Megan, beaming with pride on Alex's left while Sarah squeezed his right shoulder with shining eyes, had happy tears streaming freely down her cheeks as she pulled her cousin into a fierce hug. "Are you kidding me, cuz?" Megan said, her voice carrying loud and clear over the microphone. "Sarah's been my best friend since we were five, and standing side by side behind you is where the two of us belong for life. Wickedly honored. A thousand times, yes!"
 
-"Best Maid of Honor assignment in history," Sarah called into the webcam with a radiant, tear-bright grin as her parents and Aunt Karen cheered from the Virginia window.
+"Proudest Groomswoman in two countries!" Sarah called into the webcam with a radiant, tear-bright grin as her parents and Aunt Karen cheered from the Virginia window.
+
+Then Chloé leaned toward the camera, her hazel eyes sparkling toward the Stanstead kitchen screen. "<lang="fr-CA" trans="And Isabelle—my cousin, my sister of the heart—will you stand beside me as my Maid of Honour, my dame d'honneur?">Et Isabelle—ma cousine, ma sœur de cœur—veux-tu te tenir à mes côtés comme ma dame d'honneur?</lang>"
+
+In the Stanstead window, Isabelle clapped both hands over her mouth and let out an ecstatic shriek—"<lang="fr-CA" trans="Your dame d'honneur?! Yes, a thousand times yes!">Ta dame d'honneur?! Mais oui, mille fois oui!</lang>"—while Uncle David and Aunt Geneviève cheered and hugged her from both sides.
 
 A fresh wave of happy, tearful cheers erupted from the laptop speakers. The chapter of their practical marriage, born of necessity, was officially over. The new chapter, their real beginning, was about to be planned, with their entire, united, cross-border family ready to help build the perfect celebration.
 
@@ -15144,7 +15044,7 @@ A fresh wave of happy, tearful cheers erupted from the laptop speakers. The chap
 
 **Date:** 2010-08-28 at 09:00 America/Los_Angeles
 
-![Inside a wood-paneled Seattle custom tailor shop in August 2010, twenty-five-year-old Alex Miller is supported securely in the unfolded standing column of his matte-black power wheelchair—cradled by a padded chest H-harness, wide pelvic positioning belt, steel-mounted anterior knee bolsters, and strapped footplates—before a three-way mirror as the master tailor fits his bespoke charcoal tuxedo lapels cleanly around the harness while Megan, James, and Thomas watch proudly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_seattle_bespoke_tuxedo_standing_mirror.jpg)
+![Inside a wood-paneled Seattle custom tailor shop in August 2010, twenty-five-year-old Alex Miller is supported securely in the unfolded standing column of his matte-black power wheelchair—cradled by a padded chest H-harness, wide pelvic positioning belt, steel-mounted anterior knee bolsters, and strapped footplates—before a three-way mirror as the master tailor fits his bespoke charcoal tuxedo lapels cleanly around the harness while Megan, Sarah, James, and Thomas watch proudly.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_seattle_bespoke_tuxedo_standing_mirror.jpg)
 
 #### Boots on the Ground
 
@@ -15192,9 +15092,9 @@ Chloé, Megan, and Sarah looked at one another and burst into a shared, happy la
 
 With a venue in Stanstead now secured thanks to Aunt Geneviève's tireless "boots on the ground" reconnaissance, the next phase of planning began: the wedding attire. For an event this important, video calls and online shopping would not suffice. In a coordinated, cross-country effort, both sets of parents flew out to Seattle for a long weekend dedicated to a single, joyful mission.
 
-The weekend was split into two distinct operations. On Saturday morning, "Team Bride" assembled. Chloé, Maid of Honor Sarah, Best Woman Megan, Sophie, and Emily descended upon a chic, understated bridal boutique in downtown Seattle. The atmosphere was a happy, bubbling mixture of excitement and nervous energy.
+The weekend was split into two distinct operations. On Saturday morning, the Seattle bridal-boutique scouting party assembled: Chloé, Sophie, Emily, Best Woman Megan, and Groomswoman Sarah descended upon a chic, understated bridal shop downtown, dialing cousin Isabelle in Stanstead into the loop with digital swatch photos for her autumn-burgundy *dame d'honneur* dress.
 
-Chloé was initially overwhelmed by the sea of white and ivory dresses, but her team was a seamless blend of support. Sophie provided quiet, maternal reassurance. Emily kept organized notes on each silhouette. Sarah watched Chloé's shoulders and breathing with her calm psychologist's eye, making sure the bright mirrors never turned stressful, while picking out her coordinating deep-sapphire Maid of Honor gown alongside Megan's emerald-green Best Woman dress. And Megan kept the whole room grounded with honest, loving South Shore commentary.
+Chloé was initially overwhelmed by the sea of white and ivory dresses, yet her circle was a seamless blend of support. Sophie provided quiet, maternal reassurance. Emily kept organized notes on each silhouette. Sarah watched Chloé's shoulders and breathing with her calm psychologist's eye, making sure the bright mirrors never turned stressful, while she and Megan selected their coordinating groom's-side formal gowns—emerald green for Best Woman Megan and deep sapphire for Groomswoman Sarah, matching satin pocket-square accents for Alex's side of the arch. And Megan kept the whole room grounded with honest, loving South Shore commentary.
 
 After trying on several dresses—some too fussy, some too plain—the consultant brought out one more. It was a simple, elegant A-line gown with a delicate lace overlay and a graceful, flowing skirt that was beautiful without being cumbersome. It was perfect for traveling and perfect for a heartfelt ceremony overlooking a lake.
 
@@ -15206,7 +15106,7 @@ Megan just shook her head, a slow, awestruck grin on her face as Sarah squeezed 
 
 Chloé looked at her reflection, and for the first time, the "real wedding" felt truly, breathtakingly real.
 
-Meanwhile, "Team Groom" was on a different, but no less important, mission. Alex, his father James, his father-in-law Thomas, and his Best Woman Megan, arrived at a high-end custom tailor's shop in the city. They knew a standard, off-the-rack suit would never work for the unique requirements of Alex's "Quantum Glide" power chair.
+That afternoon, "Team Groom" assembled in full force. Alex, his father James, his father-in-law Thomas, Best Woman Megan, and Groomswoman Sarah arrived at a high-end custom tailor's shop in the city—Megan and Sarah both taking careful mental notes on every strap and buckle so the two of them could help Alex dress smoothly on the morning of the ceremony. They knew a standard, off-the-rack suit would never work for the unique requirements of Alex's Quantum Glide power chair.
 
 The tailor, a distinguished older gentleman with a measuring tape draped around his neck, treated the consultation with the seriousness of an engineering project.
 
@@ -15216,7 +15116,7 @@ Alex, with his own deep appreciation for design and function, was an active part
 
 The "moment" came when the tailor pinned the charcoal mock-up cleanly around the matte-black chest harness while Alex rested securely in his unfolded standing column before the three-way oak mirror. Alex looked at his reflection. Every strap and bolster supporting his Cerebral Palsy looked intentional, dignified, and cohesive—not an afterthought hidden under bunched cloth, and not a pretend posture his legs couldn't hold, but a true groom standing supported, confident, and sharp. He saw the man that Chloé saw.
 
-James and Thomas stood back, watching their son, their faces a mixture of profound pride and a deep, quiet joy. Megan just beamed, giving him a huge, unqualified thumbs-up.
+James and Thomas stood back, watching their son, their faces a mixture of profound pride and a deep, quiet joy, while Best Woman Megan and Groomswoman Sarah beamed side by side, giving him a dual, unqualified thumbs-up.
 
 They left the shop having commissioned a piece of clothing that wasn't just a suit, but a masterpiece of adaptive design, a perfect fusion of style and function.
 
@@ -15243,7 +15143,7 @@ But Alex was frozen. He sat before his Quantum Communicator Pro X, the blank scr
 
 He could feel the familiar, buzzing static of an autistic overload beginning to build in his mind. The words wouldn't come. His hands, which could fly across a keyboard to write complex code, were clenched and still. He just stared, his breathing becoming shallow, the world starting to narrow to a single, panicked point.
 
-Megan and Sarah, attuned to every subtle shift in Alex's posture after four years under the same Lynnwood roof and a lifetime of friendship, caught the change in his breathing at the exact same second. Sarah quietly reached over to click off the bright overhead ceiling fixture, leaving only the warm desk lamp so the room softened instantly, while Megan rose without a fuss, walked over, and knelt beside Alex's power chair with a firm, grounding hand on his knee.
+Megan and Sarah, attuned to every subtle shift in Alex's posture after more than six years sharing one household roof and a lifetime of friendship, caught the change in his breathing at the exact same second. Sarah quietly reached over to click off the bright overhead ceiling fixture, leaving only the warm desk lamp so the room softened instantly, while Megan rose without a fuss, walked over, and knelt beside Alex's power chair with a firm, grounding hand on his knee.
 
 "Hey, cuz," Megan said, her voice a low, calm, and steady anchor in his swirling storm. "Writing vows sounds wicked <say as="hard">hahd</say> when you call it that, doesn't it? Trying to cram everything inside your <say as="heart">haht</say> onto one blank screen."
 
@@ -15501,7 +15401,7 @@ The journey to their own wedding began on a grey, drizzly Puget Sound morning. T
 
 The flight from Seattle to Chicago was the longest leg of their journey. Pre-boarding the Gateway Airlines jet together, they slipped straight into their practiced four-person travel geometry across the center aisle: Chloé at the window, Alex in his non-negotiable middle-seat sanctuary, Megan on the aisle beside him, and Sarah directly across the narrow aisle in the opposite aisle seat with their snack bag and noise-reducing headphones at the ready.
 
-For Alex, that middle seat wasn't confinement; it was a warm, protective cocoon between his bride and his Best Woman, with Maid of Honor Sarah right within arm's reach across the aisle.
+For Alex, that middle seat wasn't confinement; it was a warm, protective cocoon between his bride and his Best Woman, with Groomswoman Sarah right within arm's reach across the aisle.
 
 As the plane lifted into the clouds, pressing them back into their seats, he felt a familiar flicker of travel anxiety. Without a word, Chloé laced her fingers through his left hand, Megan draped a steadying arm around his right shoulder, and Sarah leaned across the aisle with an easy, reassuring smile, tapping her knuckles lightly against Megan's wrist to pass over Alex's favorite mints. He was surrounded, grounded, and completely safe.
 
@@ -15541,7 +15441,7 @@ They stayed together in that quiet harbor until the trembling faded completely. 
 
 The single full day they had in Virginia before the flight to Montréal was a masterclass in the Miller-Mason-Carter family's loving, practical efficiency. Lisa Court was transformed into a bustling, two-house command center for "Operation: Stanstead Wedding."
 
-The Miller house was the official headquarters for "Team Attire." The living room had become a makeshift bridal salon. Chloé stood on a small stool in her ivory lace gown while Emily and Sophie worked as a seamless bilingual hem-check team. Best Woman Megan carefully steamed her emerald-green dress beside Maid of Honor Sarah, who was steaming her coordinating deep-sapphire gown, while Aunt Karen, Jessica, and Cassie packed the garments into breathable travel sleeves amid the scent of lavender sachets and happy laughter.
+The Miller house was the official headquarters for "Team Attire." The living room had become a makeshift formal salon. Chloé stood on a small stool in her ivory lace gown while Emily and Sophie worked as a seamless bilingual hem-check team. Best Woman Megan carefully steamed her emerald-green dress right beside Groomswoman Sarah, who was steaming her coordinating deep-sapphire gown for Alex's side of the altar, while Aunt Karen, Jessica, and Cassie packed the garments into breathable travel sleeves amid the scent of lavender sachets and happy laughter.
 
 Across the lawn, the Mason house was the hub for "Team Logistics." James, Thomas, and Steve Carter were at the dining room table, surrounded by a sea of paperwork. They were the generals of the operation, confirming the flight manifest, printing out detailed itineraries for every family member, and double-checking that all passports and travel documents were in order. Their conversation was a low, serious hum of rental car confirmations and hotel booking numbers.
 
@@ -15583,11 +15483,11 @@ Chloé immediately stepped forward, a calm, happy confidence on her face. "<lang
 
 The officer, as was Chloé’s right under Canadian law, switched seamlessly. "<lang="fr-CA" trans="Absolutely, Ma'am. Your passports, please.">Absolument, Madame. Vos passeports, s'il vous plaît.</lang>"
 
-The process was smooth and flawless. One by one, the family members presented their documents. Dual-citizen Sarah handed over her crisp blue Canadian Passport right beside Chloé's, answering the officer's questions in effortless, native-fluent Canadian French—"<lang="fr-CA" trans="Born in Coquitlam, British Columbia, and here as Maid of Honor for our best friends!">Née à Coquitlam, en Colombie-Britannique, et ici comme demoiselle d'honneur pour nos meilleurs amis!</lang>"—earning a delighted smile from the officer. When it was Alex's turn, the officer asked him the standard questions in French about the purpose and length of his stay; Alex, using his Echo Bridge Axon software, answered in clear, natural Québécois. Finally, the officer turned to Megan.
+The process was smooth and flawless. One by one, the family members presented their documents. Dual-citizen Sarah handed over her crisp blue Canadian Passport right beside Chloé's, answering the officer's questions in effortless, native-fluent Canadian French—"<lang="fr-CA" trans="Born in Coquitlam, British Columbia, and standing on the groom's side for our best friends' wedding!">Née à Coquitlam, en Colombie-Britannique, et debout du côté du marié pour le mariage de nos meilleurs amis!</lang>"—earning a delighted smile from the officer. When it was Alex's turn, the officer asked him the standard questions in French about the purpose and length of his stay; Alex, using his Echo Bridge Axon software, answered in clear, natural Québécois. Finally, the officer turned to Megan.
 
 "<lang="fr-CA" trans="And you, Miss?">Et vous, Mademoiselle?</lang>"
 
-Megan, drawing on four years of Lynnwood kitchen-table immersion and Chloé's patient tutoring, answered with a steady poise that surprised every relative in line except her three housemates. "<lang="fr-CA" trans="I am here for my cousin's wedding.">Je suis ici pour le mariage de mon cousin,</lang>" she replied, her grammar clean and only the faintest trace of <say as="Kwin-zee">Quincy</say> rounding the edges before she grinned. "<lang="fr-CA" trans="I am his 'Best Woman'.">Je suis sa 'Best Woman'.</lang>"
+Megan, drawing on more than six years of shared kitchen-table immersion with Chloé and Sarah, answered with a steady poise that surprised every relative in line except her three housemates. "<lang="fr-CA" trans="I am here for my cousin's wedding.">Je suis ici pour le mariage de mon cousin,</lang>" she replied, her grammar clean and only the faintest trace of <say as="Kwin-zee">Quincy</say> rounding the edges before she grinned. "<lang="fr-CA" trans="I am his 'Best Woman'.">Je suis sa 'Best Woman'.</lang>"
 
 The CBSA officer's professional demeanor cracked into an impressed smile as he stamped their passports. "<lang="fr-CA" trans="Welcome to Canada, and congratulations to you all.">Bienvenue au Canada, et félicitations à vous tous,</lang>" he said.
 
@@ -15607,47 +15507,51 @@ Upstairs in the quiet warmth of the Leclerc house, with Sarah tucked into the co
 
 **Date:** 2010-10-08 at 09:00 America/Toronto
 
-![On the sunlit golden-hour flagstone lakeside terrace of Le Manoir Massawippi overlooking vibrant autumn hills across Lake Massawippi, twenty-eight-year-old Best Woman Megan Carter in her emerald-green gown walks steadily down the white-chair aisle gripping the rear push handles of twenty-five-year-old groom Alex Miller's matte-black Quantum Glide power wheelchair—pushing her seated, tuxedo-clad cousin whose hands rest calmly in his lap off the joystick in pure tribute to their lifelong bond—toward the white floral arch where his father James and the secular celebrant wait as Mémère Madeleine dabs happy tears.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_megan_symbolic_aisle_push.jpg)
+![On the sunlit golden-hour flagstone lakeside terrace of Le Manoir Massawippi overlooking vibrant autumn hills across Lake Massawippi, twenty-eight-year-old Best Woman Megan Carter in her emerald-green gown walks steadily down the white-chair aisle gripping the rear push handles of twenty-five-year-old groom Alex Miller's matte-black Quantum Glide power wheelchair—pushing her seated, tuxedo-clad cousin whose hands rest calmly in his lap off the joystick in pure tribute to their lifelong bond—while Groomswoman Sarah Jenkins walks proudly beside them in deep sapphire toward the white floral arch where his father James and the secular celebrant wait as Mémère Madeleine dabs happy tears.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_megan_symbolic_aisle_push.jpg)
 
 #### Les Préparatifs
 
 The day of their wedding dawned bright and clear over the Eastern Townships, the surface of Lake Massawippi a glittering sheet of glass. At Le Manoir Massawippi, the atmosphere was a quiet hum of joyful, nervous energy.
 
-In the bridal suite, a sun-drenched room overlooking the autumn gardens, a scene of loving chaos was unfolding. The room was a symphony of soft Canadian French, laughter, and the scent of hairspray and fresh flowers. Chloé sat in a tall chair as a stylist pinned the last coppery curls into place, her mother Sophie kneeling beside her with tearful pride while Maid of Honor Sarah Jenkins—already radiant in her deep-sapphire gown—chatted effortlessly in fluent Canadian French with Sophie and Mémère Madeleine while holding Chloé's teacup and keeping a calming, sisterly hand resting lightly against Chloé's wrist whenever the pre-ceremony excitement spiked.
+In the bridal suite, a sun-drenched room overlooking the autumn gardens, a scene of loving Québécois family chaos was unfolding. The room was a symphony of rapid Canadian French, warm laughter, and the scent of hairspray and fresh white roses. Chloé sat in a tall chair as a stylist pinned the last coppery curls into place, her mother Sophie kneeling beside her with tearful pride while her cousin and Maid of Honour—her *dame d'honneur*—Isabelle Leclerc stood radiant in a deep autumn-burgundy gown, holding Chloé's teacup and resting a steady, sisterly hand lightly against Chloé's wrist whenever pre-ceremony butterflies fluttered up.
 
-Her Tante Geneviève, a whirlwind of practical, efficient energy, was directing the final preparations. "<lang="fr-CA" trans="Isabelle, my dear, go get some water for your cousin. Jessica, are the dresses ready?">Isabelle, ma chérie, va chercher de l'eau pour ta cousine. Jessica, est-ce que les robes sont prêtes?</lang>"
+Her Tante Geneviève, a whirlwind of practical, efficient energy, was directing the final preparations. "<lang="fr-CA" trans="Isabelle, my dear, pass the veil pins to your aunt. Jessica, are the bouquets misted and ready?">Isabelle, ma chérie, passe les épingles à voile à ta tante. Jessica, est-ce que les bouquets sont rafraîchis et prêts?</lang>"
 
-Her cousins Isabelle and Jessica finished steaming the bridesmaids' gowns while Sarah double-checked the emergency sewing kit and slipped down the corridor for sixty seconds to tap the groom's suite door and flash Megan a reassuring thumbs-up that the bride was calm, glowing, and right on schedule. Mémère Madeleine, the undisputed matriarch, presided from a cushioned armchair by the window, dabbing happy tears.
+While cousin Jessica checked the ribbons on the floral stems and Isabelle tucked the emergency sewing kit into her clutch, Mémère Madeleine, the undisputed matriarch, presided from a cushioned armchair by the window, dabbing happy tears.
 
-For Chloé, the morning was a surreal, beautiful dream. Every few minutes, she would catch her own reflection in the mirror, and a fresh wave of happy, nervous butterflies would flutter in her stomach. This was real. This was happening.
+For Chloé, the morning was a surreal, beautiful dream. Every few minutes, she would catch her own reflection in the mirror beside her mother and her *dame d'honneur* Isabelle, and a fresh wave of happy, nervous butterflies would flutter in her stomach. This was real. This was happening.
 
-Finally, it was time. With the help of Sophie, Aunt Geneviève, and Maid of Honor Sarah, Chloé stepped into her elegant ivory A-line gown. As Sophie zipped up the back and Sarah smoothed the delicate lace train into place, Chloé turned to the full-length mirror.
+Finally, it was time. With the loving help of Sophie, Tante Geneviève, and *dame d'honneur* Isabelle, Chloé stepped into her elegant ivory A-line gown. As Sophie zipped up the back and Isabelle carefully smoothed the delicate lace train into place, Chloé turned to the full-length mirror.
 
 The woman staring back at her was a bride. The simple, graceful dress, the delicate lace, her hair swept up in a soft, romantic style—it was all perfect. A quiet, profound sense of peace settled over her, chasing away the last of the nervous jitters. This wasn't just a party; it was the public declaration of a love that had been the quiet, steady anchor of her entire life.
 
-"<lang="fr-CA" trans="Oh, my sweet,">Oh, ma belle,</lang>" Sophie whispered, her own tears now flowing freely as she gently fixed Chloé's veil. "<lang="fr-CA" trans="You are so beautiful.">Tu es si belle.</lang>"
+"<lang="fr-CA" trans="Oh, my sweet,">Oh, ma belle,</lang>" Sophie whispered, her own tears now flowing freely as she and Isabelle gently secured Chloé's veil. "<lang="fr-CA" trans="You are so beautiful.">Tu es si belle.</lang>"
 
-Chloé just looked at her mom in the mirror, her own eyes shining. The room was full of the most important women in her life, a fortress of love and support. She was ready.
+Chloé smiled at her mother, her grandmother, her aunt, and her *dame d'honneur* in the mirror, her own eyes shining. Surrounded by the women of her blood family, she was ready.
 
-Down the hall, in the groom's suite, the atmosphere was completely different. It was a space of quiet, focused calm. Thomas Mason was carefully laying out the men's tuxedos. James Miller was on the phone, confirming the final transportation arrangements for the guests. And Alex was sitting in his power chair by the window, staring out at the lake, his hands clenched tightly on his armrests.
+Down the hall, in the groom's suite, the atmosphere was a sanctuary of quiet, focused calm. Thomas Mason had laid out the pressed charcoal tuxedo on the valet stand, James Miller was finishing a quiet phone check on the guest shuttle vans from North Hatley, and Alex sat in his power chair beside the tall window, gazing out across Lake Massawippi with his fingers clenched tight against his armrests.
 
-He understood the tradition. He knew he wasn't supposed to see Chloé in her dress until the ceremony. But knowing it and feeling it were two very different things. The sudden, enforced separation from his wife, his anchor, on the most important day of his life, was a profound disruption to his autistic mind. The carefully constructed safety of their shared world had been temporarily fractured, and he was struggling.
+He understood the tradition. He knew he wasn't supposed to see Chloé in her gown until she walked onto the terrace. Knowing the rule logically and feeling the sudden absence physically, however, were two very different things. Being separated from his wife and anchor for hours on the biggest morning of his life rattled every routine in his autistic mind, leaving the edges of the unfamiliar suite feeling too bright and unmoored.
 
-He wasn't alone. Megan Carter, in her role as both Best Woman and lifelong guardian, had not left his side for a single moment. She sat in the armchair beside him, a quiet, unwavering, and completely non-demanding presence. She didn't try to distract him or tell him not to be anxious. She just *was*. Her presence was a silent, powerful promise: *I know this is hard. I've got you.*
+He wasn't facing that quiet storm alone—not for a single second. Flanking his chair on either side sat both of his lifelong guardian angels: Best Woman Megan Carter, already dressed in her emerald-green gown, and Groomswoman Sarah Jenkins, Megan's childhood best friend since kindergarten, serene and radiant in coordinating deep sapphire. Neither woman crowded him with chatter or told him not to feel anxious. Sarah had quietly angled the heavy window sheers to soften the direct glare off the water and set a glass of cold water within easy reach of his hand, while Megan sat steady and unhurried beside his left armrest—two lifelong anchors holding the room completely safe around him.
 
-When it was time for Alex to get dressed, the team of James Miller and Megan Carter went to work. James, with a father's practiced and loving care, helped his son into the bespoke charcoal tuxedo, sliding the wide matte-black pelvic positioning belt cleanly through the Seattle tailor's satin-bound side pass-throughs, latching the swing-away steel anterior knee-block bar smoothly over the structured trouser knees, and fastening the padded black instep straps over his polished dress shoes. Megan, in her role as his first and truest friend, took charge of the finishing details—buckling his four-point matte-black chest harness neatly across the tailored jacket canvas so it sat crisp and dignified beneath his lapels, straightening his black bow tie, and brushing a stray speck of lint from his shoulder.
+When it was time for Alex to get dressed, James, Megan, and Sarah moved together with practiced, affectionate teamwork. With a father's gentle, experienced hands, James helped his son into the bespoke charcoal tuxedo, threading the wide matte-black pelvic positioning belt cleanly through the Seattle tailor's satin-bound side pass-throughs, latching the swing-away steel anterior knee-block bar smoothly over the structured trouser knees, and fastening the padded black instep straps over his polished dress shoes. Then Best Woman Megan and Groomswoman Sarah stepped in side by side for the finishing touches: Megan buckled his four-point matte-black chest harness crisply across the tailored jacket canvas beneath his lapels and straightened his black silk bow tie with a fond <say as="Kwin-zee">Quincy</say> wink, while right alongside her, Sarah fastened his brushed-silver cufflinks, pinned the fresh white rose boutonnière securely onto his left lapel above the harness strap, and smoothed his shoulders with a warm, steadying smile.
 
-He looked in the mirror. Every support strap and bolster belonged right where it was. He was a groom—confident, supported, and sharp—and he was also a man who was deeply missing his other half.
+![Inside the sunlit groom's suite at Le Manoir Massawippi overlooking vibrant autumn maples and Lake Massawippi in October 2010, twenty-five-year-old groom Alex Miller sits in his matte-black Quantum Glide power wheelchair wearing his bespoke charcoal tuxedo with its swing-away AAC display angled toward his eyes while Best Woman Megan Carter in her emerald-green gown straightens his black bow tie above his tailored four-point chest harness and Groomswoman Sarah Jenkins right alongside Megan in her deep-sapphire gown pins a white rose boutonnière onto his left lapel as his father James watches proudly by the window.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_grooms_suite_megan_sarah_helping_alex.jpg#fullwidth)
 
-He looked at Megan, a quiet plea in his eyes, before tapping a short request on his screen.
+Alex looked into the full-length mirror, framed by his father, his Best Woman, and his Groomswoman. Every support strap and bolster sat exactly where it belonged—dignified, sharp, and unmistakably him.
 
-<aac>Meg. Flip the drive levers into freewheel for the aisle. I don't want to drive myself down there alone. Will you push me in?</aac>
+Looking from Megan to Sarah, a quiet plea softened his eyes before he tapped a short request onto his screen.
 
-Megan's breath caught. For a full second she couldn't even speak; then her eyes flooded with fierce, shining pride as she knelt beside his chair and pulled him into a firm, grounding hug, the kind she had been giving him since they were kids.
+<aac>Meg. Flip the drive levers into freewheel for the aisle. I don't want to drive myself out there alone. Will you push me in—with Sarah walking right beside us?</aac>
 
-"Nothing in this world could stop me, cuz—straight from the <say as="heart">haht</say>," she whispered, her South Shore cadence soft and steady in his quiet storm. "Sarah's got Chloé right down the hall, and in twenty minutes we're all meeting under that arch on the terrace. It's gonna be wicked beautiful. I promise."
+Megan's breath caught. Her eyes flooded with fierce, shining pride as she knelt beside his left armrest and wrapped him in a firm, grounding hug while Sarah knelt on his right, resting her warm hand steady over his wrist and Megan's shoulder.
 
-He held on for a long moment, drawing on her strength. He was terrified. But he was also ready.
+"Nothing in this world could stop us, cuz—straight from the <say as="heart">haht</say>," Megan whispered, her South Shore cadence low and rock-solid. "Isabelle's got Chloé right down the hall, Sarah and I got both your flanks right here, and in twenty minutes we're meeting your bride under that arch. It's gonna be <say as="wicked">wicked</say> beautiful. Promise."
+
+"Every single step down those flagstones, Alex," Sarah murmured warmly beside them. "Right alongside Meg, all the way to the arch."
+
+Drawing deep, steady strength from both of his guardian angels, Alex exhaled slowly and nodded. He was still nervous—and he was completely ready.
 
 ***
 
@@ -15657,15 +15561,15 @@ The late afternoon sun cast a golden, shimmering light across Lake Massawippi, t
 
 Then the processional strings began, and every head along the flagstone aisle turned toward the terrace doors.
 
-Alex did not touch his joystick. Walking steadily behind his matte-black Quantum Glide in her emerald-green gown, Best Woman Megan Carter stepped onto the sunlit flagstones with both hands resting gently and surely on his rear push handles, guiding him down the aisle herself.
+Alex did not touch his joystick. Walking steadily behind his matte-black Quantum Glide in her emerald-green gown, Best Woman Megan Carter stepped onto the sunlit flagstones with both hands resting gently and surely on his rear push handles, guiding him down the aisle herself while Groomswoman Sarah Jenkins walked in calm, proud lockstep half a pace beside them in deep sapphire.
 
-Every single member of the inner family knew that Alex's motorized power chair needed zero assistance to roll across level stone. That Megan was pushing her cousin down the aisle to his wedding altar was pure, unmistakable symbolism—a silent, living tribute to the eight-year-old girl who had planted herself between him and playground bullies under a Virginia Beach oak tree, the teenager who had steered his manual chair through crowded mall corridors, and the lifelong Best Woman who had walked beside him every mile it took to reach this terrace. Across the front rows, Aunt Karen and Emily Miller were already dabbing at their eyes before the two cousins were halfway to the arch.
+Every single member of the inner family knew that Alex's motorized power chair needed zero assistance to roll across level stone. That Megan was pushing her cousin down the aisle to his wedding altar with her childhood best friend Sarah walking faithfully at their side was pure, unmistakable symbolism—a living tribute to the eight-year-old cousin who had planted herself between him and playground bullies under a Virginia Beach oak tree, the best friend who had timed his gravity-racer runs and guarded his quiet corners since elementary school, and the two lifelong guardian angels who had walked beside him every mile from Tidewater to Lynnwood. Across the front rows, Aunt Karen, Emily Miller, and Sarah's mother were already dabbing at their eyes before the three of them were halfway to the arch.
 
-Reaching the right side of the floral arch beside James, Megan paused for two practiced, unhurried seconds—bending smoothly to click the dual drive-motor levers out of ceremonial freewheel back into locked powered stability so the standing actuators would arm safely, giving the latch on his padded steel anterior knee bolsters one reassuring check—before kissing the crown of Alex's hair and stepping proudly into her Best Woman spot just behind his shoulder.
+Reaching the groom's side of the floral arch beside James, Megan paused for two practiced, unhurried seconds—bending smoothly to click the dual drive-motor levers out of ceremonial freewheel back into locked powered stability so the standing actuators would arm safely, giving the latch on his padded steel anterior knee bolsters one reassuring check—before kissing the crown of Alex's hair and stepping proudly into her Best Woman spot just behind his shoulder, with Groomswoman Sarah taking her place right beside Megan on Alex's flank.
 
-Moments later, Maid of Honor Sarah Jenkins walked gracefully down the sunlit flagstones in her deep-sapphire gown, catching Alex's eye with a warm, steadying smile that made his shoulders drop half an inch before taking her place on the opposite side of the white floral arch—Alex's two lifelong guardian angels flanking the altar side by side.
+Moments later, Chloé's cousin and Maid of Honour—her *dame d'honneur*—Isabelle Leclerc walked gracefully down the sunlit flagstones in her autumn-burgundy gown, beaming fondly across at Alex before taking her place on the bride's side of the white floral arch.
 
-A heartbeat later, the music swelled, and Chloé stepped onto the head of the aisle on the arm of her father, Thomas. She was radiant, her ivory lace A-line gown catching the golden lakeside light, her hazel eyes locked on one person and one person only. When she reached the arch, Thomas kissed her cheek, handed Chloé's bouquet to Sarah, and placed his daughter's hand warmly into Alex's waiting fingers while James gave his son's shoulder a proud squeeze and took his seat beside Emily in the front row.
+A heartbeat later, the music swelled, and Chloé stepped onto the head of the aisle on the arm of her father, Thomas. She was radiant, her ivory lace A-line gown catching the golden lakeside light, her hazel eyes locked on one person and one person only. When she reached the arch, Thomas kissed her cheek, Chloé handed her white-rose bouquet to *dame d'honneur* Isabelle, and Thomas placed his daughter's hand warmly into Alex's waiting fingers while James gave his son's shoulder a proud squeeze and took his seat beside Emily in the front row.
 
 The celebrant began, her voice warm and welcoming, starting, as was right and proper, in French. "*Bonjour à tous, et bienvenue,*" she said, her words primarily for the Leclerc family. "*Nous sommes réunis aujourd'hui dans ce lieu magnifique pour célébrer l'amour extraordinaire entre Chloé et Alex.*"
 
@@ -15681,7 +15585,7 @@ Instead, keeping his eyes locked on his bride, Alex rested his right fingers ove
 
 Beneath the soft whisper of lakeside wind, the Quantum Glide's anti-shear electric actuators hummed smoothly to life. Cradled firmly by the wide pelvic positioning belt anchoring his hips, the rigid U-shaped anterior knee bolsters locking his shins, his strapped footplates, and the four-point padded chest harness tailored cleanly across his charcoal tuxedo, the seat pan and backrest unfolded upward in one continuous, fluid motion—lifting Alex steadily out of his seated crouch into his eighty-degree supported standing column until he stood tall, secure, and completely eye-to-eye with Chloé beneath the floral arch.
 
-![On the sunlit flagstone lakeside terrace of Le Manoir Massawippi in October 2010 overlooking autumn foliage across Lake Massawippi, twenty-five-year-old groom Alex Miller rises eye-to-eye with bride Chloé Mason beneath a white floral arch—securely supported by the reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair with his Echo Bridge Axon display mounted at his left—while Best Woman Megan Carter beams behind him in emerald green and astonished wedding guests press hands to their hearts seeing him stand for the first time.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_vows_ceremony.jpg#fullwidth)
+![On the sunlit flagstone lakeside terrace of Le Manoir Massawippi in October 2010 overlooking autumn foliage across Lake Massawippi, twenty-five-year-old groom Alex Miller rises eye-to-eye with bride Chloé Mason beneath a white floral arch—securely supported by the reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair with his Echo Bridge Axon display mounted at his left—while Best Woman Megan Carter in emerald green and Groomswoman Sarah Jenkins in deep sapphire beam side-by-side behind Alex, Maid of Honour Isabelle Leclerc smiles tearfully in autumn burgundy behind Chloé, and astonished wedding guests press hands to their hearts seeing him stand for the first time.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_vows_ceremony.jpg#fullwidth)
 
 An audible, collective gasp swept across the rows of white chairs on both sides of the flagstone aisle.
 
@@ -15699,11 +15603,11 @@ He finished his vows, the final, resonant <aac>I am forever yours</aac> hanging 
 
 Still supported securely in his standing frame with both hands cradling Chloé's waist, Alex leaned gently forward as Chloé stepped close beside his footplate and kissed him—eye to eye, level and unhurried—while the entire lakeside terrace rose to its feet around them in a roaring, tearful standing ovation.
 
-![Beneath the white floral arch on the sunlit flagstone terrace of Le Manoir Massawippi overlooking autumn Lake Massawippi, twenty-five-year-old Alex Miller—securely cradled in the eighty-degree reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds bride Chloé Miller in her ivory lace gown by the waist for an unhurried, deeply romantic eye-to-eye wedding kiss while Best Woman Megan Carter and the entire wedding crowd stand and applaud in a tearful ovation.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_romantic_kiss.jpg#fullwidth)
+![Beneath the white floral arch on the sunlit flagstone terrace of Le Manoir Massawippi overlooking autumn Lake Massawippi, twenty-five-year-old Alex Miller—securely cradled in the eighty-degree reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds bride Chloé Miller in her ivory lace gown by the waist for an unhurried, deeply romantic eye-to-eye wedding kiss while Best Woman Megan Carter in emerald green and Groomswoman Sarah Jenkins in deep sapphire applaud on Alex's left, Maid of Honour Isabelle Leclerc cheers in autumn burgundy holding Chloé's bouquet on Chloé's right, and the entire wedding crowd stands in a tearful ovation.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_romantic_kiss.jpg#fullwidth)
 
 As the cheers echoed off the water and Alex eased the toggle back to glide smoothly down to seated cruise height, the sheer voltage of everything that had just happened—Megan's symbolic walk down the aisle, feeling dozens of gasped breaths as he stood at the altar, Chloé's hands in his, and Echo Bridge Axon executing without a single flaw—crashed over his nervous system all at once. It was too much. A sharp tremor started in his fingers, his eyes widening with the familiar, sudden static of sensory and emotional overload.
 
-Chloé, Megan, and Sarah caught it in the exact same instant. While Sarah stepped smoothly in front of the terrace parlor doorway with a warm Maid of Honor smile to guide congratulatory relatives toward the ballroom mocktail bar so nobody crowded him, Chloé and Megan guided Alex inside the quiet, pre-planned safe room just off the terrace, with Sarah slipping in right behind them carrying a pitcher of ice water before clicking the latch shut.
+Chloé, Megan, and Sarah caught it in the exact same instant. While Sarah stepped smoothly in front of the terrace parlor doorway with a warm Groomswoman smile—catching *dame d'honneur* Isabelle's understanding nod as Isabelle guided congratulatory relatives toward the ballroom mocktail bar so nobody crowded him—Chloé and Megan guided Alex inside the quiet, pre-planned safe room just off the terrace, with Sarah slipping in right behind them carrying a pitcher of ice water before clicking the latch shut.
 
 The moment the door closed, he let go, his body shaking with silent, overwhelming sobs—not of fear or sadness, but of pure, unadulterated joy and relief.
 
@@ -15715,7 +15619,7 @@ Chloé knelt in front of him while Megan and Sarah flanked his chair on either s
 
 "Every single person on that terrace felt every word in both languages, Alex," Sarah murmured warmly, pressing a cool glass of water gently into his hand once his breathing steadied.
 
-He looked at his bride, his Best Woman, and their Maid of Honor—the four-person household that had carried him to this lakeside altar—and felt the static melt into pure peace. The ceremony was over. The party was waiting. And he was ready.
+He looked at his bride, his Best Woman, and his Groomswoman—the four-person household that had carried him to this lakeside altar—and felt the static melt into pure peace. The ceremony was over. The party was waiting. And he was ready.
 
 ***
 
@@ -15731,11 +15635,11 @@ Seated in his power chair with his glass of cold water, he listened with a growi
 
 He gave all three of them a firm, confident nod. <aac>Yes. Let's go have a party.</aac>
 
-When the four of them made their grand entrance—Best Woman Megan and Maid of Honor Sarah walking in arm-in-arm just ahead of Alex and Chloé—a warm, thunderous cheer went up from the assembled guests. The band struck up a lively tune, and the reception officially began, a joyous fusion of all their worlds.
+When the wedding party made their grand entrance—*dame d'honneur* Isabelle and Mathieu leading off with a joyous Québécois wave, followed directly by Best Woman Megan and Groomswoman Sarah walking in arm-in-arm just ahead of Alex and Chloé—a warm, thunderous cheer went up from the assembled guests. The band struck up a lively tune, and the reception officially began, a joyous fusion of all their worlds.
 
 The master of ceremonies, a bilingual friend of the Leclerc family, stepped up to the microphone, announcing them not as strangers starting out, but as lifelong partners celebrating the public promises of their romantic love alongside the chosen family who lived every day beside them.
 
-The seating chart was a masterpiece of logistical diplomacy by Emily and Geneviève. Right at the center head table sat Alex and Chloé flanked directly by Best Woman Megan and Maid of Honor Sarah, while across the ballroom the Miller, Carter, and Jenkins parents from Virginia Beach mingled seamlessly with the Leclerc clan from Québec, swapping childhood Tidewater stories for Eastern Townships lore in two languages at every table.
+The seating chart was a masterpiece of logistical diplomacy by Emily and Geneviève. Right at the center head table sat Alex and Chloé, flanked on Alex's side by Best Woman Megan and Groomswoman Sarah and on Chloé's side by *dame d'honneur* Isabelle and cousin Mathieu, while across the ballroom the Miller, Carter, and Jenkins parents from Virginia Beach mingled seamlessly with the Leclerc clan from Québec, swapping childhood Tidewater stories for Eastern Townships lore in two languages at every table.
 
 The food was a testament to their blended heritage. On one side of the buffet was a station serving classic Virginia-style pulled pork barbecue with all the fixings. On the other, a massive, steaming platter of authentic Québécois Tourtière, a savory, spiced meat pie that Uncle David had personally ensured was made from a treasured family recipe.
 
@@ -15840,11 +15744,11 @@ Inside the quiet parlor, Sarah clicked the heavy oak door shut, sealing out the 
 
 **Date:** 2010-10-08 at 19:30 America/Toronto
 
-![Inside the warm string-lit stone-and-timber reception ballroom of Le Manoir Massawippi behind a newly drawn burgundy velvet curtain, jovial silver-haired Uncle David Leclerc—wearing a crisp white chef's apron tied proudly over his black tuxedo and bow tie—hands the first steaming porcelain plate of authentic Québécois poutine across pans of golden hand-cut fries, white squeaky cheese curds, and a copper pot of rich sauce brune gravy to seated twenty-five-year-old groom Alex Miller in his matte-black Quantum Glide powerchair, who reaches out with pure triumphant joy flanked by laughing bride Chloé in ivory lace and grinning Best Woman Megan in emerald green.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_celebratory_poutine_victory.jpg)
+![Inside the warm string-lit stone-and-timber reception ballroom of Le Manoir Massawippi behind a newly drawn burgundy velvet curtain, jovial silver-haired Uncle David Leclerc—wearing a crisp white chef's apron tied proudly over his black tuxedo and bow tie—hands the first steaming porcelain plate of authentic Québécois poutine across pans of golden hand-cut fries, white squeaky cheese curds, and a copper pot of rich sauce brune gravy to seated twenty-five-year-old groom Alex Miller in his matte-black Quantum Glide powerchair, who reaches out with pure triumphant joy flanked by laughing bride Chloé in ivory lace, grinning Best Woman Megan in emerald green, and beaming Groomswoman Sarah in deep sapphire.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_celebratory_poutine_victory.jpg)
 
 #### L'Unité Inséparable
 
-Fifteen minutes later, the door to the quiet parlor opened. Alex emerged with Chloé on one side, Megan on the other, and Maid of Honor Sarah walking half a step beside them, an unbreakable four-person phalanx of calm. The emotional squall had passed, leaving behind a deep, settled peace. He was ready to rejoin his own wedding.
+Fifteen minutes later, the door to the quiet parlor opened. Alex emerged with Chloé on one side, Best Woman Megan on the other, and Groomswoman Sarah walking half a step beside them, an unbreakable four-person phalanx of calm. The emotional squall had passed, leaving behind a deep, settled peace. He was ready to rejoin his own wedding.
 
 As the four of them re-entered the ballroom, a respectful hush fell for a moment before the band, catching Sarah's gentle nod to the MC, struck up a warm, mid-tempo acoustic set. Their families saw the relaxed set of Alex's shoulders and the steady presence of his bride and his two guardian angels, and a collective wave of relief washed across the room.
 
@@ -15862,9 +15766,11 @@ The first to speak was the bride's father, Thomas Mason. He stood, a glass of Or
 
 Next, James Miller stood, his own eyes shining. He spoke in clear, heartfelt English. "I have to agree with my good friend Thomas, though I'm not even going to try to say it as elegantly as he did," he said, a warm laugh rippling through the American guests. "When our son Alex met Chloé, it was like a light turned on in his world. She taught him how to be brave. She showed him a world of friendship he had never known. And then, she saved his life. Chloé, you are more than a daughter-in-law to us; you are our daughter in every way that matters. To Alex and Chloé, my son and my new daughter. I love you both."
 
-Next, the MC invited Maid of Honor Sarah Jenkins to the microphone. Standing tall in deep sapphire beside the head table, Sarah opened smoothly in flawless Canadian French for Mémère Madeleine and the Leclerc tables—"<lang="fr-CA" trans="Good evening to the whole Leclerc family, and thank you for welcoming our Lynnwood household like your own children.">Bonsoir à toute la famille Leclerc, et merci d'accueillir notre foyer de Lynnwood comme vos propres enfants,</lang>"—drawing a delighted murmur of appreciation from the Québec side of the hall before switching gracefully between French and English so every table could follow along.
+Next, the MC welcomed Chloé's cousin and Maid of Honour—her *dame d'honneur*—Isabelle Leclerc to the microphone. Radiant in autumn burgundy, Isabelle spoke first in affectionate Québécois French and then warm English, recalling how fourteen-year-old Chloé had come home to Stanstead from her very first summer on Lisa Court talking nonstop about the brilliant boy next door, and thanking Alex, Megan, and Sarah for building a home out west where her cousin laughed every single day of her life.
 
-"I was born outside Vancouver in Coquitlam, grew up in Virginia Beach as Megan's shadow since kindergarten, and for the past four years I've had the privilege of sharing a three-bedroom apartment in Lynnwood with these three extraordinary people," Sarah continued warmly. "As a psychologist, people sometimes ask me what genuine emotional safety looks like. Every single evening at our dining table, I get to see it live. It looks like Chloé learning every nuance of Alex's silence until she speaks his heart fluently. It looks like Alex staying up past midnight writing his own bilingual voice software from scratch so every grandparent in this room could hear his vows clearly. And it looks like the four of us building a home where nobody ever has to apologize for how their body moves or how their mind works. <lang="fr-CA" trans="To Chloé and Alex—cheers!">À Chloé et Alex—santé!</lang> My chosen sister, my chosen brother, and the beating heart of our household!"
+Then the MC turned toward the groom's side of the head table and invited Groomswoman Sarah Jenkins forward. Standing tall in deep sapphire beside Megan, Sarah opened smoothly in flawless Canadian French for Mémère Madeleine and the Leclerc tables—"<lang="fr-CA" trans="Good evening to the whole Leclerc family, and thank you for welcoming our Lynnwood household like your own children.">Bonsoir à toute la famille Leclerc, et merci d'accueillir notre foyer de Lynnwood comme vos propres enfants,</lang>"—drawing a delighted murmur of appreciation from the Québec side of the hall before switching gracefully between French and English so every table could follow along.
+
+"I was born outside Vancouver in Coquitlam, grew up in Virginia Beach as Megan's shadow since kindergarten, and standing on Alex's side of that arch today beside my lifelong best friend is one of the greatest honors of my life," Sarah continued warmly. "For more than six years—ever since the four of us signed our very first three-bedroom apartment lease together back in college—I've had the privilege of sharing a home with these three extraordinary people. As a psychologist, people sometimes ask me what genuine emotional safety looks like. Every single evening at our dining table, I get to see it live. It looks like Chloé learning every nuance of Alex's silence until she speaks his heart fluently. It looks like Alex staying up past midnight writing his own bilingual voice software from scratch so every grandparent in this room could hear his vows clearly. And it looks like the four of us building a home where nobody ever has to apologize for how their body moves or how their mind works. <lang="fr-CA" trans="To Chloé and Alex—cheers!">À Chloé et Alex—santé!</lang> My chosen sister, my chosen brother, and the beating heart of our household!"
 
 Warm applause rolled from wall to wall before the MC announced, "And finally, a few words from our Best Woman, Megan Carter."
 
@@ -15953,23 +15859,23 @@ As the evening began to wind down, the dance floor a happy, chaotic mix of class
 
 The MC's voice was a warm, quiet hush over the room. He spoke first in French, then in English. "Ladies and gentlemen, for the final dance of the evening, Alex has a special request. This song... it was a favorite of a person who caused him a great deal of pain. Tonight, surrounded by the people who truly love him, he is not just listening to it. He is taking it back."
 
-He continued, his voice full of a deep, heartfelt respect. "This is not a dance of romance. It is a dance of victory. It is a dance to celebrate the two women who have shown him what it truly means 'to be loved more.' Please welcome to the floor, for one last dance, Alex, his wife Chloé, and his Best Woman, Megan."
+He continued, his voice full of deep, heartfelt respect. "This is not simply a dance of romance. It is a dance of victory—a dance to celebrate the three women who share his home and have shown him every day what it truly means 'to be loved more.' Please welcome to the floor, for one last dance together, Alex, his wife Chloé, his Best Woman Megan, and his Groomswoman Sarah."
 
-There was no confusion in the room, only a profound, quiet understanding. The guests parted, creating a space in the center of the dance floor.
+There was no confusion in the room, only a profound, quiet understanding. The guests parted, creating a wide circle in the center of the dance floor.
 
-Alex, who had been sitting at their table, glided smoothly to the center of the polished oak floor and engaged the standing toggle of his chair, letting the reclined standing column, pelvic belt, chest harness, and anterior knee bolsters lift and support him securely at his full eye-to-eye height with both arms free. Chloé and Megan, who were in on the plan, walked onto the floor from either side of him.
+Alex, who had been sitting at their head table, glided smoothly to the center of the polished oak floor and engaged the standing toggle of his chair, letting the reclined standing column, pelvic belt, chest harness, and anterior knee bolsters lift and support him securely at his full eye-to-eye height with both arms free. Chloé, Megan, and Sarah—all four housemates in on the plan—walked onto the floor together to meet him.
 
-They met in the middle. He didn't choose between them. He simply opened his arms.
+He didn't have to choose among them. He simply opened his arms wide.
 
-Chloé stepped into his embrace on one side, her head finding its familiar place on his shoulder. Megan stepped into his embrace on the other, her own arm wrapping securely around his back. Alex's arms, in turn, held them both, one around his wife, the other around his cousin.
+Chloé stepped into his embrace on his right, her head finding its familiar place against his shoulder, while Megan stepped in on his left and Sarah wrapped her arms warmly around Megan's and Chloé's shoulders to complete their four-person circle, Alex's arms holding his bride and his lifelong guardians close together at the center.
 
-![Late at night in the center of the candlelit stone-and-timber ballroom of Le Manoir Massawippi, twenty-five-year-old Alex Miller—securely elevated in the eighty-degree reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds both wife Chloé in her ivory lace gown and Best Woman cousin Megan Carter in her emerald-green gown in a peaceful, triumphant three-person embrace while their tearful parents watch from the perimeter tables.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_three_musketeers_final_dance.jpg#fullwidth)
+![Late at night in the center of the candlelit stone-and-timber ballroom of Le Manoir Massawippi, twenty-five-year-old Alex Miller—securely elevated in the eighty-degree reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds wife Chloé in her ivory lace gown alongside Best Woman cousin Megan Carter in her emerald-green gown and Groomswoman Sarah Jenkins in her deep-sapphire gown in a peaceful, triumphant four-person household embrace while their tearful parents watch from the perimeter tables.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_three_musketeers_final_dance.jpg#fullwidth)
 
-As the band launched into a powerful, moving, and ultimately triumphant rendition of the song, it wasn't a dance in the traditional sense. It was a slow, gentle, three-person sway in the center of the room. A quiet, perfect, and unbreakable circle of love. It was a symbolic act of conquering his last demon. He was surrounded not by the needy, possessive "love" of his past, but by the true, selfless, and powerful love of his present.
+As the band launched into a powerful, moving, and ultimately triumphant rendition of the song, it wasn't a dance in the traditional sense. It was a slow, gentle, four-person sway in the center of the candlelit room—a quiet, unbreakable circle of love uniting their entire household. Surrounded not by the needy, possessive control of his past, but by the selfless, enduring devotion of his wife and his two lifelong guardian angels, every shadow of the past vanished for good.
 
-From the edge of the dance floor, Maid of Honor Sarah stood arm-in-arm beside their four tearful parents, her eyes shining with quiet pride as she watched the sanctuary all four housemates helped carry every single day in Lynnwood shine in full view of everyone they loved.
+From the perimeter tables, *dame d'honneur* Isabelle and all six of their tearful parents watched in shining pride as the sanctuary their four children carried every single day back home shone in full view of everyone they loved.
 
-As the final, soaring notes faded into a hushed, reverent silence, Alex, Chloé, and Megan held on for one long breath before Sarah stepped forward to wrap her arms gently around their shoulders at the edge of the floor. The wedding was complete, the ghosts of the past were gone for good, and their real life together stood wide open ahead of them.
+As the final, soaring notes faded into a hushed, reverent silence, Alex, Chloé, Megan, and Sarah held onto one another for one long, grateful breath. The wedding was complete, the ghosts of the past were gone forever, and their real life together stood wide open ahead of them.
 
 ***
 
@@ -15993,7 +15899,7 @@ After quiet goodnights across the open hallway, Alex settled into the middle of 
 
 In a small, dimly lit apartment in Portsmouth, Virginia, the glow of a laptop screen cast long shadows on the wall. Vera Kowalski, now in her late thirties, sat hunched forward, a look of grim, obsessive focus on her face. She had found the link to the wedding livestream through a third-hand connection. She had been watching for hours, a sour knot of envy and impotent rage tightening in her gut.
 
-She watched the sunlit lakeside terrace, the happy, well-dressed guests, and the nauseatingly theatrical processional—Megan, the meddling cousin, marching Alex down the flagstone aisle in emerald green with her hands on his push handles like a smug guard dog, Sarah Jenkins, Megan's sanctimonious blonde shadow from college, standing sentry on the opposite side of the white floral arch in deep sapphire as Maid of Honor, and Chloé floating down the stones in ivory lace as if she owned him. Through Chloé's vows, Vera glared past both Megan and Sarah at Alex. *Her* Alex. Sitting quietly in his chair where he had always belonged.
+She watched the sunlit lakeside terrace, the happy, well-dressed guests, and the nauseatingly theatrical processional—Megan, the meddling cousin, marching Alex down the flagstone aisle in emerald green with her hands on his push handles like a smug guard dog while Sarah Jenkins, Megan's sanctimonious blonde shadow from college, walked right beside her in deep sapphire to stand double sentry behind Alex's shoulder as Groomswoman, Chloé's French-Canadian cousin taking the opposite side of the white floral arch in burgundy as *dame d'honneur*, and Chloé floating down the stones in ivory lace as if she owned him. Through Chloé's vows, Vera glared past both Megan and Sarah at Alex. *Her* Alex. Sitting quietly in his chair where he had always belonged.
 
 And then it was Alex's turn to speak—and something happened on the livestream that made Vera physically recoil from the laptop screen.
 
@@ -16018,7 +15924,7 @@ She was still reeling from the shock when the Master of Ceremonies returned to t
 
 Vera froze. Her. He was talking about *her*.
 
-"...a dance to celebrate the two women who have shown him what it truly means 'to be loved more.'..."
+"...a dance to celebrate the three women who share his home and have shown him what it truly means 'to be loved more.'..."
 
 And then, the music started. The powerful, soaring opening notes of "My Constant North." *Her* song.
 
@@ -16092,7 +15998,7 @@ All three heads snapped around as Coquitlam-born Sarah Jenkins reached into her 
 
 Megan leaned forward, wagging a playful finger at her sister-in-law. "Even so, Chloé, we're still worried about you. Technically you were born on the Vermont side of the line. You're an American citizen—it's <say as="hard">hahd</say> watching you root against your own birth certificate."
 
-The entire Leclerc clan erupted in theatrical, good-natured boos as Chloé pressed a hand dramatically to her chest in mock horror, backed solidly by her fellow Canadian Maid of Honor.
+The entire Leclerc clan erupted in theatrical, good-natured boos as Chloé pressed a hand dramatically to her chest in mock horror, backed solidly by her fellow Canadian Sarah and her *dame d'honneur* Isabelle.
 
 "It was an accident of hospital geography!" Chloé declared over the roaring laughter. "Two toques to two beanies—and on this side of the border, *it is a toque, you two uncivilized Americans!*"
 
@@ -16138,7 +16044,7 @@ After one final, tearful circle of embraces with the Leclerc clan at the termina
 
 At the inspection booth, where dual-citizen Chloé and dual-citizen Sarah presented their U.S. passports and NEXUS cards alongside Alex's and Megan's, the CBP officer worked steadily down the family stack—*thunk, thunk, thunk*—until she reached the four Lynnwood housemates. Pausing with a faint, amused smile, she looked up across the counter.
 
-"I heard about you four from the arrivals shift," the officer murmured warmly. "The newlyweds, the Best Woman, and the Maid of Honor. Congratulations—welcome back to the United States, and safe travels home."
+"I heard about you four from the arrivals shift," the officer murmured warmly. "The newlyweds, the Best Woman, and the Groomswoman. Congratulations—welcome back to the United States, and safe travels home."
 
 Chloé blushed with a happy laugh as Alex's device voiced a warm <aac>Thank you.</aac>
 
@@ -16156,7 +16062,7 @@ Boarding their westbound jet into their familiar four-seat pod across the aisle�
 
 **Date:** 2011-10-15 at 18:30 America/New_York
 
-![On a sunlit downtown Boston brick sidewalk surrounded by cheering black-and-gold hockey fans and drifting golden confetti in Fall 2011, Chloé blushes and laughs in an oversized black-and-gold jersey and Brawlers beanie while Alex grins from his matte-black motorized power wheelchair high-fiving Megan.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_boston_brawlers_parade_beanie_payback.jpg)
+![On a sunlit downtown Boston brick sidewalk surrounded by cheering black-and-gold hockey fans and drifting golden confetti in Fall 2011, Chloé blushes and laughs in an oversized black-and-gold jersey and Brawlers beanie while Alex grins from his matte-black motorized power wheelchair high-fiving Megan as Sarah Jenkins laughs beside them in her Pacific-blue-and-forest-green Vancouver Cascades toque.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2011_boston_brawlers_parade_beanie_payback.jpg)
 
 #### The Boston Showdown
 
@@ -16670,7 +16576,7 @@ That afternoon, they put on clean cloth masks, opened the sliding glass door, an
 
 **Date:** 2020-05-16 at 11:30 America/Los_Angeles
 
-![Driving along a sunlit Snohomish County country road past green pastures and grazing horses in May 2020 with the minivan windows rolled down, Chloé Mason smiles from the U.S. left-hand driver's seat while Alex Miller in his motorized power wheelchair rests peacefully beside Megan Carter in the accessible second row.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2020_snohomish_country_drive_open_windows.jpg)
+![Driving along a sunlit Snohomish County country road past green pastures and grazing horses in May 2020 with the minivan windows rolled down, Chloé Mason smiles from the U.S. left-hand driver's seat beside Sarah Jenkins in the front passenger seat while Alex Miller in his motorized power wheelchair rests peacefully beside Megan Carter in the accessible second row.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2020_snohomish_country_drive_open_windows.jpg)
 
 #### The New Normal
 
@@ -16798,7 +16704,7 @@ Megan blinked. "Hold up—Boxing Day? Like prizefighting on the twenty-sixth?"
 
 Laughter erupted from Stanstead—and right beside Megan on the Lynnwood sofa, Coquitlam-born Sarah burst out laughing too. "<lang="fr-CA" trans="Oh, Uncle David, we definitely have to initiate our two Americans!">Oh, Oncle David, il faut absolument initier nos deux Américains!</lang>" Sarah grinned in effortless Canadian French before turning back to a betrayed-looking Megan. "It's Canada's biggest post-Christmas shopping free-for-all, Meg. Think Black Friday with winter coats and poutine."
 
-"Traitor! You've lived with me since two thousand six and never warned me?" Megan demanded, grinning despite herself as Chloé clapped with glee. The cultural mission for their two resident Americans was set.
+"Traitor! You've lived under the same roof with me since two thousand four and never warned me?" Megan demanded, grinning despite herself as Chloé clapped with glee. The cultural mission for their two resident Americans was set.
 
 ***
 
@@ -17168,7 +17074,7 @@ Megan let out a low, reverent whistle. "A working universal binary in one day—
 
 **Date:** 2024-10-15 at 09:00 America/Los_Angeles
 
-![Inside the cedar-and-stone aquatic gallery of the Lynnwood Discovery and Care Center, founders Alex Miller in his motorized power wheelchair, Chloé Mason, and Megan Carter watch rescued North American river otters swim playfully past an underwater viewing window.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2025_ldcc_river_otter_habitat_gallery.jpg)
+![Inside the cedar-and-stone aquatic gallery of the Lynnwood Discovery and Care Center, founders Alex Miller in his motorized power wheelchair, Chloé Mason, Megan Carter, and Sarah Jenkins watch rescued North American river otters swim playfully past an underwater viewing window.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2025_ldcc_river_otter_habitat_gallery.jpg)
 
 #### A Montage of Progress
 
@@ -17208,7 +17114,7 @@ Before anyone could finish cheering, Megan's eyes widened even further as she cl
 
 Alex, Chloé, and Sarah leaned in, curious.
 
-"Cedar Park has carried us since two thousand six," Megan said, a huge, radiant South Shore grin breaking across her face, "yet we're four adults running two companies out of a three-bedroom! Guys—even with these wicked wild Puget Sound housing prices, we have enough cash reserve right here to buy a house. A spacious, barrier-free four-bedroom single-story house with a real <say as="yard">yahd</say>, a workshop for Alex, and room for all four of us right here in Lynnwood!"
+"Cedar Park has carried our four-person household for nearly two decades," Megan said, a huge, radiant South Shore grin breaking across her face, "yet we're four adults running two companies out of a three-bedroom! Guys—even with these wicked wild Puget Sound housing prices, we have enough cash reserve right here to buy a house. A spacious, barrier-free four-bedroom single-story house with a real <say as="yard">yahd</say>, a workshop for Alex, and room for all four of us right here in Lynnwood!"
 
 Sarah clapped both hands over her mouth in pure delight while Chloé threw her arms around Alex's shoulders. Their two thriving enterprises were finally buying a permanent Lynnwood home built to fit their four-person family.
 
@@ -17410,7 +17316,7 @@ With one crisp click of her mouse, Megan dispatched the covenant—not closing a
 
 **Date:** 2028-09-14 at 10:30 America/Los_Angeles
 
-![Inside the sunlit cedar-and-glass hall of the Lynnwood Discovery and Care Center in September 2028, founder Alex Miller sits in his matte-black eye-gaze motorized power wheelchair on the left while Chloé Mason and Megan Carter sign the Independent Clinical DME Charter at the center table and sixteen-year-old Maya on the right claps joyfully while supported securely in the reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of her metallic-teal standing power wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_open_covenant_press_signing.jpg)
+![Inside the sunlit cedar-and-glass hall of the Lynnwood Discovery and Care Center in September 2028, founder Alex Miller sits in his matte-black eye-gaze motorized power wheelchair on the left while Chloé Mason, Megan Carter, and Sarah Jenkins sign the Independent Clinical DME Charter at the center table and sixteen-year-old Maya on the right claps joyfully while supported securely in the reclined standing column, padded chest H-harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of her metallic-teal standing power wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_open_covenant_press_signing.jpg)
 
 #### Sunshine as Disinfectant
 
@@ -17488,7 +17394,7 @@ Maya let out a bright, watery laugh, raising her right fist slightly for a caref
 
 **Date:** 2028-07-19 at 09:30 America/Los_Angeles
 
-![In their sunlit timber-framed Echo Bridge founders' office overlooking Pacific Northwest evergreens in July 2028, Megan Carter sits poised at her workstation ready to send their refusal to Pinnacle Health Assurance while Alex Miller in his motorized power wheelchair and Chloé Mason stand united beside her.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_rejection_letter_send_it.jpg)
+![In their sunlit timber-framed Echo Bridge founders' office overlooking Pacific Northwest evergreens in July 2028, Megan Carter sits poised at her workstation ready to send their refusal to Pinnacle Health Assurance while Alex Miller in his motorized power wheelchair, Chloé Mason, and Sarah Jenkins stand united beside her.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_rejection_letter_send_it.jpg)
 
 #### The Rejection Letter
 
@@ -17664,7 +17570,7 @@ As golden late-afternoon sun slanted across all four desks, the four lifelong pa
 
 **Date:** 2030-08-20 at 15:00 America/Toronto
 
-![On the wide wooden back porch of the Leclerc farmhouse in Stanstead overlooking rolling green Eastern Townships hills in late summer 2030, forty-five-year-old Alex Miller sits in his sleek matte-black eye-gaze motorized power wheelchair smiling tenderly between astonished, tear-shining Chloé and Megan.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg)
+![On the wide wooden back porch of the Leclerc farmhouse in Stanstead overlooking rolling green Eastern Townships hills in late summer 2030, forty-five-year-old Alex Miller sits in his sleek matte-black eye-gaze motorized power wheelchair smiling tenderly among astonished, tear-shining Chloé Mason, Megan Carter, and Sarah Jenkins.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg)
 
 The late summer of 2030 found Alex, Chloé, Megan, and Sarah, now in their mid- to late forties, taking a rare and much-needed vacation together. They were back in the Eastern Townships of Québec, staying with Chloé's cousins, Mathieu and Isabelle, in Stanstead. The Lynnwood Discovery and Care Center and Echo Bridge, LLC were in the capable hands of Lily Thompson, Ethan, and their senior clinical and engineering staff, allowing all four co-founders this unhurried respite.
 
@@ -17723,7 +17629,7 @@ It was the most romantic, most devoted declaration of love he had ever made.
 
 **Date:** 2032-10-02 at 10:00 America/Toronto
 
-![On a step-free cedar dock overlooking sparkling Lake Memphremagog framed by brilliant red-and-gold Québec autumn maples in October 2032, mid-forties Alex Miller in his matte-black motorized power wheelchair shares warm cider beside Chloé Mason, Megan Carter, and cousins Mathieu and Isabelle.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2032_memphremagog_lakeside_dock_autumn_fellowship.jpg)
+![On a step-free cedar dock overlooking sparkling Lake Memphremagog framed by brilliant red-and-gold Québec autumn maples in October 2032, mid-forties Alex Miller in his matte-black motorized power wheelchair shares warm cider beside Chloé Mason, Megan Carter, Sarah Jenkins in her Pacific-blue-and-forest-green Vancouver Cascades toque, and cousins Mathieu and Isabelle.]({{CDN}}/raggiesoft-books/images/scenes/alex-chloe/2032_memphremagog_lakeside_dock_autumn_fellowship.jpg)
 
 #### Warm Cider on Lake Memphremagog
 
@@ -17743,7 +17649,7 @@ True to his quiet declaration on the Stanstead porch two summers earlier, Alex h
 
 High overhead, a long, ragged V-formation of white snow geese honked across the valley, banking south over the shimmering water. Watching those wings catch the sun, Chloé rested her hand gently over Alex's wrist, grateful beyond words for the clear-eyed honesty that had shaped their semi-retirement plan over the past eighteen months.
 
-Originally, they had imagined moving east year-round once their senior leadership teams were ready. Yet during a three-week trial stay the previous January—when an Arctic front had plunged the Eastern Townships to twenty degrees below zero for ten straight days—both Chloé and Megan had seen immediately what the brutal deep-winter freeze did to Alex's aging Cerebral Palsy spasticity. Even inside a heated house, stepping onto a ramp in subzero wind locked his forty-seven-year-old shoulders, hips, and hands into exhausting, painful spasms that took hours of warm blankets to ease, whereas Puget Sound's mild forty-five-degree evergreen winter mist kept his muscles noticeably looser and gentler.
+Originally, they had imagined moving east year-round once their senior leadership teams were ready. Yet during a three-week trial stay the previous January—when an Arctic front had plunged the Eastern Townships to twenty degrees below zero for ten straight days—Chloé, Megan, and Sarah had all seen immediately what the brutal deep-winter freeze did to Alex's aging Cerebral Palsy spasticity. Even inside a heated house, stepping onto a ramp in subzero wind locked his forty-seven-year-old shoulders, hips, and hands into exhausting, painful spasms that took hours of warm blankets to ease, whereas Puget Sound's mild forty-five-degree evergreen winter mist kept his muscles noticeably looser and gentler.
 
 Rather than forcing an impossible choice between Chloé's beloved Québec homeland and the Pacific Northwest coast that was gentler on Alex's body in winter—and forty minutes south of the border from Sarah's beloved Vancouver Cascades home ice—the four co-founders had sat down with Lily and Ethan in Lynnwood and with Mathieu and Isabelle in Stanstead to design a joyful binational rhythm. Together, they had founded *Le Centre de Découverte et de Soin des Cantons-de-l’Est* right here in the Townships under Mathieu and Isabelle's day-to-day co-leadership, linked directly to the Lynnwood Discovery and Care Center through the Cascadia–Cantons Fellowship.
 
