@@ -1811,7 +1811,7 @@ While Tyler and Evan stretched out on King Bed 2, Ryan transferred into the cent
 
 "Goodnight, Ry. Goodnight, Cass," Holly murmured sleepily against his shoulder—and within sixty seconds, the fiercest band manager in two star systems was fast asleep between the people she loved most.
 
-# Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward
+# Book 2: Twin Moons — Sanctuary Zero-G & Star City: Orbital Ward
 
 ## Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit
 
@@ -1880,11 +1880,11 @@ Outside the octagonal viewport, the *U.S.S. Ad Astra*'s glowing cyan bow ring fl
 ![At the U.S.S. Ad Astra's forward Harmonics workstation, Cassidy plays rapid two-handed synthesizer arpeggios beneath twin circular CRT scopes locked onto interlocking golden-and-cyan 1:1 Lissajous orbital resonance rings, flanked by Holly with her paper clipboard and Ryan with his cherry-sunburst guitar.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-09-synchronous-orbital-mathematics-console.jpg#fullwidth)
 *HC 19:08 — Locking the Continuum Resonance Carrier: Driving full harmonic gain through the forward synthesizer manual to pierce forty thousand kilometers of Roche-limit ice clutter.*
 
-## Moon 2, Star City Orbital Ward & Reentry Plasma
+## Moon 2, Star City: Orbital Ward & Reentry Plasma
 
-### Moon 2, Star City Orbital Ward & Reentry Plasma
+### Moon 2, Star City: Orbital Ward & Reentry Plasma
 
-**Harmonic Cycle:** Stardate 51204.4 — Roche Limit Debris Ring & Star City Orbital Ward • **Chronometer:** 19:15
+**Harmonic Cycle:** Stardate 51204.4 — Roche Limit Debris Ring & Star City: Orbital Ward • **Chronometer:** 19:15
 
 ![Inside the warm seventy-degree Burmese-teak Family Stateroom aboard the U.S.S. Ad Astra at 0.88G after orbital recovery, Ryan rests with his arm around Cassidy beneath Aunt Martha's patchwork quilt beside his parked manual wheelchair and two steaming mugs of hot chocolate while Holly reads calmly and twins Evan and Tyler fingerpick an acoustic guitar on the adjacent King bed.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-08-deep-pressure-stateroom-sensory-sanctuary.jpg)
 
