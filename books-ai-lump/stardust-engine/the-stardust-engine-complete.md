@@ -598,11 +598,15 @@ Ten feet away by the power distribution boxes, Holly clicked her fountain pen sh
 
 ![October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg)
 
-![Under stark cold steel-blue spotlights on Track 4 ('If You Walked Away'), twenty-two-year-old Cassidy O'Connell stares sideways behind her forward-facing two-tier synthesizer in visceral abandonment panic while Ryan glances back in protective alarm.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-07-track4-cold-blue-spotlights-abandonment-terror.jpg)
+![Under stark cold steel-blue spotlights near the end of Track 4 ('If You Walked Away'), Ryan is the first person in the building to spot Cassidy's rising abandonment panic—about to flash the family's coded emergency stop signal to Evan and Tyler just as Arthur Pembrook strides out of the Stage-Right exit shadow to cut him off.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s04-ryan-coded-stop-signal-to-twins.jpg)
 
-![On Track 5 ('Light Up the Night'), Ryan plants himself at the front lip of the plywood apron between the monitor wedges to draw every incoming fan's eyes onto himself while Cassidy cries silently on classical muscle memory behind her synthesizer.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-09-track5-ryan-front-lip-shielding-cassidy.jpg)
+![Out at the mid-floor Front-of-House soundboard gate during Track 5 ('Light Up the Night'), twenty-year-old Holly O'Connell clutches her yellow legal pad and lanyard stopwatch and bolts into a dead sprint toward the backstage corridor after taking Gordy's glowing Clear-Com call.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s04-holly-sprinting-from-foh-aisle.jpg)
+
+![At the start of Track 6 ('My Anchor Holds'), Ryan's empty center microphone stand sits unattended in the foreground while his twenty-foot coiled guitar cable stretches taut across eight feet of bare unpainted plywood to Cassidy's synthesizer riser where Ryan stands right beside his sister.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s01-empty-center-mic-coiled-cable-to-cassidy.jpg)
 
 ![During the guitar solo of Track 6 ('My Anchor Holds'), Ryan stands pressed firmly back-to-back against Cassidy behind her two-tier synthesizer under warm golden-amber and cobalt spotlights, transferring steady deep-pressure grounding straight into his sister's spine.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12-track6-spine-to-spine-closeup-solo.jpg)
+
+![Split second behind the Stage-Left black velour curtain after Track 7: Ryan holds a tearful Cassidy safely upright in his left arm as she covers her ears against the arena roar while handing his unplugged cherry-sunburst guitar off to bearded monitor engineer Gordy, with twins Evan and Tyler flanking them into the corridor.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s04-behind-curtain-catch-gordy-guitar-handoff.jpg)
 
 ![Inside dimly lit Dressing Room 3 under a single warm amber corner lamp after Track 7, Cassidy sobs hard in Ryan's arms beneath his heavy wool coat as Ryan cries quietly, Holly snuggles tight beside both of them staying strong, and identical twins Evan and Tyler stand sentry before the bolted number 3 steel door.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-13-dressing-room-3-collapse-and-sentries.jpg)
 
@@ -628,7 +632,7 @@ Ryan looked up from his guitar neck. The headliners on this fall arena leg of th
 
 Tyler tapped his drumsticks against his knee, his brow darkening. "He's been standing by the Stage-Right curtain tapping that gold watch every night since Cleveland."
 
-"It gets better," Holly added, holding up her legal pad. "Apex hired a remote recording truck out in the loading dock to roll twenty-four-track tape off the Front-of-House board tonight for a live tour release. And Pembrook barely hid the fact that he gave the house engineer mixing notes from L.A. A&R."
+"It gets better," Holly added, holding up her legal pad. "Apex hired a remote recording truck out in the loading dock to roll twenty-four-track two-inch analog tape off the Front-of-House board tonight for a live tour release—one single thirty-minute master reel at fifteen inches per second, with zero spare tape if we pause for even two minutes. Pembrook's got fifteen Midwest radio program directors sitting upstairs behind the VIP lounge glass waiting for *'Light Up the Night,'* and he barely hid the fact that he gave the house engineer mixing notes from L.A. A&R."
 
 Ryan felt his shoulders stiffen. "What kind of mixing notes?"
 
@@ -701,9 +705,9 @@ It wasn't a slip of breath control. As she sang the final chorus—*"If you walk
 
 When the final piano chord decayed and she leaned toward the microphone to whisper the outro—*"Don't walk away... Thank you so much"*—her voice broke on the last word, followed by a tiny, choked intake of breath before she jerked her head back from the mic.
 
-Ryan's hand went straight to the volume knob of his guitar, ready to roll it to zero, walk over to her riser, and take her off the stage right then and there.
+Ryan was the first person in the building to catch it. His hand dropped straight to the volume knob of his guitar, ready to roll it to zero, and he had just started turning his shoulder to flash Evan and Tyler their coded emergency stop signal for the three-minute breathing reset the family always kept in reserve whenever sensory overload hit. Ray Dalton's crew behind the curtain wouldn't have minded losing three minutes out of their own changeover—Ray had known Ryan and Cassidy were autistic since they were little kids in Blacksburg. To Los Angeles executives in 1989, however—in a business where no law or recording contract on earth required a label to give an artist three minutes of grace, and where suits sneered at anyone who spoke in full sentences and still needed sensory space, brushing off an autistic young woman's neurological panic as stage fright or diva nerves—pausing a thirty-minute two-inch master tape reel in front of fifteen radio program directors upstairs was corporate heresy.
 
-Out of the Stage-Right curtain, Arthur Pembrook lunged two steps onto the apron, his face purple under the blue work light, jabbing three fingers violently at his gold watch and shouting across the stage: *"THREE MORE! PLAY THE SINGLE OR I PULL THE PLUG ON YOUR TOUR SUPPORT TONIGHT!"*
+Before Ryan could even lift his fingers off the fretboard to finish the signal, Arthur Pembrook beat him to the deck—lunging two steps out of the Stage-Right curtain, his face purple under the blue work light, jabbing three fingers violently at his gold watch and shouting across the stage: *"NO DEAD AIR! THREE MORE! PLAY THE SINGLE OR I PULL THE PLUG ON YOUR TOUR SUPPORT TONIGHT!"*
 
 Behind her keyboards, Cassidy flinched at Pembrook's shout as if she had been struck. Looking at Ryan in sheer terror that stopping the concert would cause the label to destroy her brother's career, she shook her head once, clamped her jaw shut, and locked her trembling fingers onto the opening synthesizer patch of Track 5: ["Light Up the Night"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-05-light-up-the-night-live-in-chicago).
 
@@ -834,11 +838,11 @@ As Cassidy stared up at him with tears shining in her eyes, Ryan tightened his h
 
 Looking up into her brother's eyes as his arms tightened around her, Cassidy gave a small, trembling, deeply appreciative nod, exhaled a long breath that had no fear left in it, and rested her cheek right back down over his heart.
 
-### Part 2: The Headliner's Nuclear Option, Attorney David Gideon & The Route 4 Law Clerk
+### Part 2: The Headliner's Nuclear Option & Attorney David Gideon on the Line
 
 **Date:** 1989-10-14 at 22:45 America/Chicago
 
-![Inside Stage-Left Monitor World beside the black stage curtain during Track 5, veteran Iron Ridge monitor engineer Gordy presses his cue headphone to his ear and hits the glowing Clear-Com call button to alert Holly while headliner Ray Dalton dispatches security chief Mac Kowalski down the backstage corridor.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-10-track5-stage-left-gordy-ray-mac-dispatch.jpg)
+![Outside the closed number 3 steel door of Dressing Room 3 in the fluorescent cinderblock corridor, six-foot-five Iron Ridge security chief Mac Kowalski folds his arms like a brick wall, stopping Apex representative Arthur Pembrook cold.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s03-mac-kowalski-blocking-pembrook-outside-door3.jpg)
 
 ![At 10:45 PM inside Ray Dalton's backstage production office in Chicago, forty-six-year-old Ray Dalton leans calmly beside a glowing red-LED speakerphone connecting Century City entertainment attorney David Gideon while Ryan stands beside twenty-year-old Holly writing Gideon's direct number on her yellow legal pad, pale Arthur Pembrook folds his Sunset Boulevard thermal fax in defeat, and Mac Kowalski blocks the closed door.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg)
 
@@ -914,13 +918,17 @@ Holly's dark eyes widened just a fraction behind her round glasses before she un
 
 "Thank you, Mr. Gideon," Holly said steadily. "I'll call you in August."
 
-Pembrook backed out of the production office thirty seconds later without saying another word. Unable to punish the band without detonating Iron Ridge's tour—and humiliated to the bone—Apex's executive suite retreated into the only petty revenge left to them: quietly burying all radio and retail promotion for the live Chicago album once it rolled off the pressing plants, slapping a grotesque pastel-heart illustration over the sleeve, and hoping the general public would never hear the first fifteen seconds of Track One.
+Pembrook backed out of the production office thirty seconds later without saying another word, disappearing up the concrete service stairs toward the executive elevator bank with his thermal fax buried inside his jacket.
 
-***
+Ray Dalton clicked off the speakerphone, picked up his cotton bar towel, and clapped one warm, calloused hand over Ryan's shoulder. "Go wake your sister up easy and get your gear loaded onto the semi, kids. Gordy's riding Front-of-House behind your console in Minneapolis on Tuesday."
+
+### Part 3: Route 4 from The Law School & The First Century City W-2 Envelope
+
+**Date:** 1990-09-10 at 10:15 America/New_York
 
 #### September 10, 1990 (10:15 EDT) — Route 4 from *"The Law School"* & The First W-2 Envelope
 
-Eleven months later, bright early-autumn sunshine slanted across the asphalt turnaround loop at Falling Branch Park & Ride just off Interstate 81 Exit 118, warming the former US-460 Bypass construction staging parcel across the road from Falling Branch Elementary School.
+Bright early-autumn sunshine slanted across the asphalt turnaround loop at Falling Branch Park & Ride just off Interstate 81 Exit 118, warming the former US-460 Bypass construction staging parcel across the road from Falling Branch Elementary School.
 
 Ryan leaned against the front fender of Aunt Martha's station wagon with his hands tucked into the pockets of his maroon CPI jacket, watching a cream-and-maroon forty-foot Stalwart transit coach nose smoothly into the commuter shelter bay. Across the recessed matte-black header above the windshield glowed the crisp amber matrix sign:
 
@@ -956,7 +964,7 @@ Across the oak table, Cassidy wrapped both hands around her warm mug, her wire-f
 
 "You're learning how all their locks work," Cassidy said softly.
 
-"Every single gear and tumbler, Cass," Holly promised, tapping two fingers over the corner of the legal ledger before taking a sip of her hot chocolate. "We have one studio album left on Apex's paper after they dump the Chicago live tape out this winter. By the time we ever have to sit across a table from Sunset Boulevard again, there won't be a single paragraph in sixty-two pages they can hide behind."
+"Every single gear and tumbler, Cass," Holly promised, tapping two fingers over the corner of the legal ledger before taking a sip of her hot chocolate. "Apex already dumped the Chicago live tape into cutout bins behind a pastel-heart cartoon sleeve with zero radio promotion just because Mr. Dalton blocked them from fining us. We still owe Sunset Boulevard one more studio album on paper—and if they ever try pulling another stunt across a conference table, I want to know every single clause in sixty-two pages by heart."
 
 ## Chapter 2: Mile Marker 98 & Protocol T-10 (December 10, 1990)
 
