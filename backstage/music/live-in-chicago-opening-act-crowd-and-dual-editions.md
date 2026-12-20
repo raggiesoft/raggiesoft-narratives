@@ -33,7 +33,17 @@ Behind the scenes in `RaggieSoft Backstage` and our visual continuity production
 
 ---
 
-## 2. Why Apex Refused Even a Three-Minute Breathing Reset (`October 14, 1989` Historical Context)
+## 2. Why *If You Walked Away* Broke Cassidy Specifically Tonight in Chicago (`Stop #9 of 40`)
+
+Chicago (`October 14, 1989`) was neither the opening night nor the finale of **Ray Dalton and Iron Ridge's** forty-city autumn arena run—it was **Show #9** (following Cleveland and heading toward Minneapolis on Tuesday, with thirty-one arenas still remaining). Three compounding events converged on that single Saturday in Chicago for the **very first time on the tour**:
+
+1. **Quietly Added to the Setlist After *Neon Hearts* Proved a Commercial Dud:** For the first eight stops of the tour, *"If You Walked Away"* was **not** on The Stardust Engine's thirty-minute opening setlist. Back when Cassidy recorded the vocal in the studio, it had simply been a standard late-1980s radio breakup song—a harmless pop convention on a lyric sheet. Only as early sales and radio numbers came back flat—proving *Neon Hearts* was stalling as a commercial dud—did Apex quietly slip *"If You Walked Away"* onto the setlist in time for Chicago's live album recording and the fifteen radio program directors upstairs.
+2. **The Same-Day Afternoon Promotional Video Shoot (`October 14, 1989`):** Hours before soundcheck on the day of the Chicago concert, Apex double-dipped on its Chicago travel budget by dragging Ryan and Cassidy through a daytime promotional video shoot for *"If You Walked Away"* where the director physically coached Ryan—take after take—to turn his back on Cassidy at the keyboard and walk away from her. Watching her real older brother rehearse walking out of her life on camera suddenly morphed an abstract 1980s breakup ballad into **real, raw, literal terror** that Ryan would walk away from her—and left Ryan so disgusted with Apex's fake romantic-couple angle that the very first thing he did on the live `7:30 PM` microphone was announce, *"And this is my sister, Cassidy!"*
+3. **First-Time Erasure of *"The Stardust Engine"* Leitmotif (On the Live Album Tape!) + Holly Moved to FOH:** On all eight previous tour stops, Cassidy's gleaming `"Stardust"` chorus synthesizer leitmotif had rung out clearly through the house PA while **Holly** stood ten feet away at the Stage-Left curtain. Tonight—on the exact concert being recorded onto two-inch master tape for the live album—Holly had to walk `120` feet out to Front-of-House to audit the board, and Apex's engineer muted Cassidy's chorus synthesizer leitmotif for the **very first time**, scrambling her acoustic orientation twelve minutes before she had to sing *"If You Walked Away"* live.
+
+---
+
+## 3. Why Apex Refused Even a Three-Minute Breathing Reset (`October 14, 1989` Historical Context)
 
 Both Ryan and Cassidy are autistic, and by 1989 the five cousins had a well-practiced stage reset routine ready whenever sensory or literal-lyric overload hit—a brief three-minute pause that headliner **Ray Dalton** (who had known them since childhood in Blacksburg) would have gladly absorbed out of Iron Ridge's own changeover. **Arthur Pembrook** and **Apex Records** flatly forbade pausing the show for four interlocking 1989 reasons:
 
