@@ -596,11 +596,21 @@ Ten feet away by the power distribution boxes, Holly clicked her fountain pen sh
 
 **Date:** 1989-10-14 at 19:15 America/Chicago
 
+![October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg)
+
+![Under stark cold steel-blue spotlights on Track 4 ('If You Walked Away'), twenty-two-year-old Cassidy O'Connell stares sideways behind her forward-facing two-tier synthesizer in visceral abandonment panic while Ryan glances back in protective alarm.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-07-track4-cold-blue-spotlights-abandonment-terror.jpg)
+
+![On Track 5 ('Light Up the Night'), Ryan plants himself at the front lip of the plywood apron between the monitor wedges to draw every incoming fan's eyes onto himself while Cassidy cries silently on classical muscle memory behind her synthesizer.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-09-track5-ryan-front-lip-shielding-cassidy.jpg)
+
+![During the guitar solo of Track 6 ('My Anchor Holds'), Ryan stands pressed firmly back-to-back against Cassidy behind her two-tier synthesizer under warm golden-amber and cobalt spotlights, transferring steady deep-pressure grounding straight into his sister's spine.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12-track6-spine-to-spine-closeup-solo.jpg)
+
+![Inside dimly lit Dressing Room 3 under a single warm amber corner lamp after Track 7, Cassidy sobs hard in Ryan's arms beneath his heavy wool coat as Ryan cries quietly, Holly snuggles tight beside both of them staying strong, and identical twins Evan and Tyler stand sentry before the bolted number 3 steel door.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-13-dressing-room-3-collapse-and-sentries.jpg)
+
 #### October 14, 1989 (19:15 CDT) — Fifteen Minutes to Downbeat (Backstage at Midwest Horizon)
 
 The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray.
 
-Through the cinderblock wall of Dressing Room 3, twenty-five-year-old Ryan O'Connell could feel the low-frequency thrum of eighteen thousand people filing into the indoor arena bowl overhead. Every time a section of upper-deck bleachers stamped their feet, the sixty-cycle hum of the overhead fluorescent lighting ballast rattled in its metal housing.
+Through the cinderblock wall of Dressing Room 3, twenty-five-year-old Ryan O'Connell could feel the hollow, echoing rumble of early arrivals beginning to trickle through the concourse turnstiles into the vast eighteen-thousand-seat indoor arena bowl overhead. Every time a delivery cart rolled across the upper concourse or a cluster of early concertgoers thumped down the concrete aisle stairs above them, the sixty-cycle hum of the overhead fluorescent lighting ballast rattled in its metal housing.
 
 Ryan sat on the edge of a battered vinyl road case, running a chromatic warmup scale up and down the rosewood fretboard of his unplugged cherry-sunburst electric guitar just to give his fingers a predictable grid. Across from him, twenty-two-year-old Cassidy sat on the corner of the low fabric couch with her eyes closed and her hands pressed flat under her thighs, rocking almost imperceptibly to block out the flicker of the fluorescent tubes. Behind the door, twenty-one-year-old twins Evan and Tyler Wright were taping their wrists and stretching their shoulders.
 
@@ -610,7 +620,7 @@ The door swung open, and twenty-year-old Holly O'Connell stepped inside carrying
 
 "Not an inch," Holly said, pulling the dressing-room door shut behind her to cut off the hallway noise. "Our friends in the headlining dressing room even walked down the hall with me and asked him face-to-face. They told him they already had two drum risers and an extra keyboard line wired on the main deck so you four could come back out during their encore and jam for the last fifteen minutes of the night."
 
-Ryan looked up from his guitar neck. The headliners on this fall arena leg of the 1989 *Neon Hearts* Tour were old family friends—seasoned arena veterans who had known the O'Connells for years and had personally lobbied to bring The Stardust Engine out on the road with them so the kids wouldn't get eaten alive by major-label road politics.
+Ryan looked up from his guitar neck. The headliners on this fall arena leg of the 1989 *Neon Hearts* Tour—Ray Dalton and Iron Ridge—were old family friends, seasoned heartland-rock veterans who had known the O'Connells since childhood in Blacksburg and had personally lobbied to bring The Stardust Engine out on the road with them so the kids wouldn't get eaten alive by major-label road politics.
 
 "What did Pembrook say?" Ryan asked.
 
@@ -644,9 +654,9 @@ Ryan stood up, slung the leather strap of his sunburst guitar over his shoulder,
 
 #### 19:30 CDT — Onstage at Midwest Horizon: The Buried Leitmotif & The Breakdown
 
-When the house lights dropped inside Midwest Horizon and the four of them walked out onto the vast plywood deck in front of eighteen thousand screaming teenagers, the wall of sound hit Ryan like a physical gale.
+When the upper house lights only dimmed halfway inside Midwest Horizon and the four of them walked out onto the narrow twelve-foot strip of bare plywood apron in front of the black headliner curtain, the cavernous arena bowl looked half-asleep and enormous.
 
-Out beyond the blinding pink and teal beams of the overhead lighting trusses, the arena bowl stretched back into cavernous darkness. Somewhere out in the center of that floor sat the Front-of-House mixing island where Holly had gone to stand guard, completely invisible behind the sea of raised hands and theatrical haze.
+Out beyond the pink and teal glare of the front lighting truss, long banks of empty maroon seats stretched up into the rafters, broken only by a scattering of early arrivals sitting down in pockets across the lower bowl and a few clusters of teenagers leaning against the front floor barricade. Up in the glowing concrete concourse tunnels, fans carrying sodas and tour shirts for Ray Dalton and Iron Ridge were only just beginning to wander down the aisle steps to find their rows. A hundred and twenty feet out on the open arena floor sat the Front-of-House mixing island where Holly had gone to stand guard with her stopwatch.
 
 Ryan stepped up to the center-stage vocal microphone, planted his sneakers wide, and spoke clearly into the capsule so there could be zero confusion about who they were:
 
@@ -703,7 +713,7 @@ Charging all the way out to the front lip of the stage as Tyler kicked into the 
 
 > *"Are you ready to light up the night, Chicago?!"*
 
-All through *"Light Up the Night,"* Ryan stalked the front edge of the stage like a man possessed, windmilling chords and pointing his guitar neck into the upper bleachers so every camera lens and every teenager in the front rows looked at him instead of at the keyboard riser.
+All through *"Light Up the Night,"* Ryan stalked the front edge of the plywood apron like a man possessed, windmilling chords and pointing his guitar neck toward the steadily filling lower bowl so every headliner fan filtering down the aisles and every teenager along the front rail looked at him instead of at the keyboard riser.
 
 Behind him, Cassidy was surviving on pure, mechanical autopilot. Seventeen years of classical muscle memory moved her hands across the keys and pushed the high vocal harmonies out of her throat on cue—but every time Ryan glanced back over his shoulder between verses, he could see tears streaming silently down her cheeks and her shoulders hitching as she gasped for air whenever her face turned away from the microphone.
 
@@ -740,7 +750,7 @@ Without dropping a single note of his lead melody, Ryan took one step backward o
 
 He planted his feet wide, locked his shoulder blades firmly against hers from behind, and leaned ten pounds of steady, unyielding weight into her spine while he played the soaring guitar solo.
 
-Out in the arena seats, eighteen thousand kids cheered at what looked like a rehearsed rock-and-roll stage move between the lead guitarist and the keyboard player.
+Out across the arena seats, where twenty-odd minutes of steady concourse traffic had slowly filled the once-empty lower and upper bowls with thousands of fans waiting for Iron Ridge, a genuine roar went up at what looked like a rehearsed rock-and-roll stage move between the lead guitarist and the keyboard player.
 
 Up on that riser, Ryan felt the violent tremor in Cassidy's ribcage transfer straight into his own back. Every note he bent on the rosewood neck of his sunburst guitar vibrated through his sternum, through his spine, and directly into hers—giving her the exact physical deep-pressure anchor she needed to keep her knees locked and her hands on the ivory keys through the bridge and the final chorus.
 
@@ -758,7 +768,7 @@ Those final three minutes and twenty-seven seconds were a blur of pure survival 
 
 #### 20:00 CDT — Dressing Room 3: The Perimeter & The Vow
 
-The instant the stage lights dropped to dark blue for the intermission changeover while eighteen thousand people roared (03:20), Ryan didn't wave and he didn't bow.
+The instant the stage lights dropped to dark blue for the eight-o'clock intermission changeover while the now-packed arena bowl roared on its feet (03:20), Ryan didn't wave and he didn't bow.
 
 He yanked the quarter-inch plug out of his guitar jack, thrust the sunburst guitar blindly into Gordy's waiting hands at the edge of the Stage-Left wing, and wrapped both arms around Cassidy's waist the exact millisecond they cleared the heavy black velour side-stage curtain.
 
@@ -828,6 +838,10 @@ Looking up into her brother's eyes as his arms tightened around her, Cassidy gav
 
 **Date:** 1989-10-14 at 22:45 America/Chicago
 
+![Inside Stage-Left Monitor World beside the black stage curtain during Track 5, veteran Iron Ridge monitor engineer Gordy presses his cue headphone to his ear and hits the glowing Clear-Com call button to alert Holly while headliner Ray Dalton dispatches security chief Mac Kowalski down the backstage corridor.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-10-track5-stage-left-gordy-ray-mac-dispatch.jpg)
+
+![At 10:45 PM inside Ray Dalton's backstage production office in Chicago, forty-six-year-old Ray Dalton leans calmly beside a glowing red-LED speakerphone connecting Century City entertainment attorney David Gideon while Ryan stands beside twenty-year-old Holly writing Gideon's direct number on her yellow legal pad, pale Arthur Pembrook folds his Sunset Boulevard thermal fax in defeat, and Mac Kowalski blocks the closed door.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg)
+
 #### October 14, 1989 (22:45 CDT) — The Speakerphone in Dressing Room 1
 
 Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the concrete cinderblock stairwell like distant summer thunder.
@@ -840,7 +854,7 @@ The moment the headlining band—Ray Dalton and Iron Ridge, the platinum heartla
 
 Ryan stopped beside Mac Kowalski's massive shoulder, keeping his voice low so it wouldn't carry through the closed steel door behind him. "We played seven songs in twenty-nine minutes and forty seconds, Arthur. Holly timed every downbeat from the Front-of-House pit."
 
-"I'm not talking about the clock!" Pembrook hissed, slapping the curled thermal fax with the back of his fingers. "*'And this is my sister, Cassidy!'* Straight into an open live microphone with twenty-four tracks of two-inch master tape rolling in the dock! Two and a half years Creative Services spent building the romance mystery around *Electric Color* and *Neon Hearts*, and you blow the whole angle sky-high in front of eighteen thousand people without clearing a syllable of stage banter with A&R! Los Angeles is drafting a formal tour-support suspension and a fifty-thousand-dollar breach-of-publicity chargeback effective Monday morning!"
+"I'm not talking about the clock!" Pembrook hissed, slapping the curled thermal fax with the back of his fingers. "*'And this is my sister, Cassidy!'* Straight into an open live microphone with twenty-four tracks of two-inch master tape rolling in the dock! Two and a half years Creative Services spent building the romance mystery around *Electric Color* and *Neon Hearts*, and you blow the whole angle sky-high into a live Chicago arena PA without clearing a syllable of stage banter with A&R! Los Angeles is drafting a formal tour-support suspension and a fifty-thousand-dollar breach-of-publicity chargeback effective Monday morning!"
 
 Down the corridor, the heavy oak door of Dressing Room 1 swung wide open.
 
@@ -1435,7 +1449,7 @@ Ryan looked across the courtroom at the twelve jurors. Then he looked over at th
 
 Five minutes later, when Julian's defense counsel tried to argue that the executive had simply made an "honest mistake" about the singers' relationship, the prosecutor wheeled a courtroom boombox up to the jury rail and pressed PLAY on People's Exhibit B: the opening fifteen seconds of [*Live in Chicago*](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago), released by Julian's own label four years earlier.
 
-Across the silent courtroom, twenty-five-year-old Ryan's voice echoed out of the tape deck over the roar of eighteen thousand fans at Midwest Horizon:
+Across the silent courtroom, twenty-five-year-old Ryan's voice echoed out of the tape deck over the cavernous slapback and scattered opening-act cheers of Midwest Horizon:
 
 > *"Hello Chicago! I'm Ryan O'Connell! And this is my sister, Cassidy! And we are The Stardust Engine!"*
 
@@ -2244,7 +2258,7 @@ At 15:00 on Saturday, May 21, 2016, the digital aviation chronometer mounted to 
 
 Ryan didn't need to look up from the fretboard of his 1986 cherry-sunburst solid-body electric guitar to know what the chime meant. Twenty-five years and five months after the black ice on Interstate 81 at Mile Marker 98 near Newbern, Virginia had severed his spinal cord at the tenth thoracic vertebra, his body didn't run on rock-and-roll time anymore. It ran on Protocol T-10.
 
-"Three o'clock, Ry," Cassidy said softly from the corner of the concrete locker room, setting down her thermos of warm lemon-and-honey tea beside her vintage eight-voice analog polysynth flight case. Even at fifty—dressed in her vintage maroon CPI Class of 1989 alumni T-shirt with her black leather stage jacket draped over the back of her chair—his younger sister still had that quiet, watchful radar that never turned off around him. "Four hours to the seven-o'clock pre-launch check. Have you finished the electrolyte bottle?"
+"Three o'clock, Ry," Cassidy said softly from the corner of the concrete locker room, setting down her thermos of warm lemon-and-honey tea beside her vintage eight-voice analog polysynth flight case. Even at forty-nine—dressed in her vintage maroon CPI Class of 1989 alumni T-shirt with her black leather stage jacket draped over the back of her chair—his younger sister still had that quiet, watchful radar that never turned off around him. "Four hours to the seven-o'clock pre-launch check. Have you finished the electrolyte bottle?"
 
 "Last ounce right here," Ryan said, smiling as he set his polishing cloth across the guitar strings, drained the measured sixteen-ounce bottle of water, and pressed his palms down against the anodized push-rims of his titanium manual wheelchair to lift his hips clear of the cushion for fifteen seconds.
 
@@ -2645,7 +2659,7 @@ As the final golden chord faded into the Appalachian night and the stadium shook
 
 > *"Thank you so much..."*
 
-Twenty-six years ago at Midwest Horizon on *Live in Chicago*, she had whispered those exact four words at the end of *"If You Walked Away"* when she was twenty-four years old, exhausted to the point of collapse, and terrified of being abandoned. Tonight, at fifty, surrounded by sixty-five thousand people who loved her for exactly who she was, those same four words sounded like pure victory.
+Nearly twenty-seven years ago at Midwest Horizon on *Live in Chicago*, she had whispered those exact four words at the end of *"If You Walked Away"* when she was twenty-two years old, exhausted to the point of collapse, and terrified of being abandoned. Tonight, at forty-nine, surrounded by sixty-five thousand people who loved her for exactly who she was, those same four words sounded like pure victory.
 
 Without breaking the deep-space atmosphere, a canopy of cool indigo planetarium lasers fanned out overhead as the band glided upward through the two interlocking instrumental movements of The Apoapsis Suite—["Apoapsis"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-02-apoapsis) and ["Second Apoapsis"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-03-second-apoapsis)—into the sweeping vocal horizon of ["The Spectrum (True Color)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-04-the-spectrum-true-color) (*"And we are seeing the true spectrum! / A billion stars burning ultraviolet and blue"*) and the indigo planetarium calm of ["Moon 1: Tidal Lock"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-05-moon-1-tidal-lock) (*"No matter how I turn, no matter where I fly / You are the only anchor in my sky / Yeah, I'm in a tidal lock with you!"*).
 
