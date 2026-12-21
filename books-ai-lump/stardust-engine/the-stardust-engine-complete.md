@@ -671,7 +671,7 @@ Forced to stand fifteen feet upstage with his back turned squarely to his sister
 
 *"Cue Ryan—walk now, slow and cold, don't look back at her! Push the dolly in tight on her face!"*
 
-Every instinct inside Ryan's body screamed at him to stop and turn around. Both he and Cassidy were autistic; since the afternoon Cassidy had taken her first uneven steps across the living-room rug at 124 Draper Road with cerebral palsy tightening her gait, their entire shared world had run on absolute literal honesty. They didn't play passive-aggressive games, they didn't pretend to be angry for effect, and Ryan never, under any circumstances, turned his back and walked out of a room when Cassidy was distressed.
+Every instinct inside Ryan's body screamed at him to stop and turn around. Both he and Cassidy were autistic; since the afternoon Cassidy had taken her first uneven steps across the living-room rug in the family house on Draper Road with cerebral palsy tightening her gait, their entire shared world had run on absolute literal honesty. They didn't play passive-aggressive games, they didn't pretend to be angry for effect, and Ryan never, under any circumstances, turned his back and walked out of a room when Cassidy was distressed.
 
 On a studio lyric sheet back in April, *if you walked away, my world would fall apart* had been harmless fictional ink about two imaginary radio strangers. Inside this freezing blue warehouse—watching her real older brother leave his guitar behind on its stand, turn his back flat to her keyboard, and walk steadily away into the blue mist take after take while a thirty-five-millimeter lens pushed twelve inches from her glasses—Cassidy's mind had zero theatrical firewall left to separate acting from reality.
 
@@ -1286,9 +1286,9 @@ Ray Dalton clicked off the speakerphone, picked up his cotton bar towel, and cla
 
 Bright early-autumn sunshine slanted across the asphalt turnaround loop at Falling Branch Park & Ride just off Interstate 81 Exit 118, warming the former US-460 Bypass construction staging parcel across the road from Falling Branch Elementary School.
 
-Ryan leaned against the front fender of Aunt Martha's station wagon with his hands tucked into the pockets of his maroon CPI jacket, watching a cream-and-maroon forty-foot Stalwart transit coach nose smoothly into the commuter shelter bay. Across the recessed matte-black header above the windshield glowed the crisp amber matrix sign:
+Ryan leaned against the front fender of Aunt Martha's station wagon with his hands tucked into the pockets of his maroon CPI jacket, watching a cream-and-maroon forty-foot Blue Ridge Transit bus nose smoothly into the commuter shelter bay. Behind the recessed glass header above the windshield, fluorescent chartreuse flip-dots clicked smoothly between two alternating destination screens:
 
-<led>4 | CPI CBURG | VIA FALLING BRANCH</led>
+<led type="flip-dot">4 | CPI CBURG | VIA FALLING BRANCH || 4 | THE LAW SCHOOL | SIMMONS RD</led>
 
 With a deep pneumatic sigh, the right-side folding doors parted against the concrete curb, and the exterior speaker chimed over the morning breeze:
 
@@ -1925,7 +1925,7 @@ They didn't need any of it. Listening to Cassidy's voice echo off the cinder-blo
 
 #### May 18, 1996 (11:15 EDT) — The Lump Sum, Industrial Park Road & The Twenty-Four-Inch Fleet
 
-"Read line fourteen on the Richmond wire confirmation one more time, Hols," Evan said, leaning both elbows against the tailgate of the family station wagon parked on the gravel shoulder of Industrial Park Road while across the two-lane asphalt a cream-and-maroon Blue Ridge Transit Stalwart bus rolled out of the maintenance garage gates.
+"Read line fourteen on the Richmond wire confirmation one more time, Hols," Evan said, leaning both elbows against the tailgate of the family station wagon parked on the gravel shoulder of Industrial Park Road while across the two-lane asphalt a cream-and-maroon Blue Ridge Transit bus rolled out of the maintenance garage gates.
 
 Twenty-seven-year-old Holly O'Connell stood in the warm May sunshine in her olive canvas utility vest and crisp white collared shirt, holding a bound leather portfolio stamped with the seal of the Virginia State Lottery Office in Richmond alongside a surveyed deed plat for twelve acres of flat industrial land backed directly against a steep, wooded limestone quarry ridge on the southern edge of Blacksburg.
 
@@ -2061,7 +2061,7 @@ Cassidy stood up from her chair and rested her right hand lightly on Ryan's left
 
 #### 10:00 AM — The 4:15 AM Winter Call Time: What the Network Was Really Trying to Pull
 
-At 10:00 AM sharp, after rolling two blocks over to Industrial Park Road, Ryan, Cassidy, Evan, and Tyler walked and wheeled into Holly's sunlit, glass-walled corner office on the second floor of The Fortress—looking out across the autumn orange and gold oak trees toward the cream-and-maroon *Stalwart* buses of the Blue Ridge Transit garage.
+At 10:00 AM sharp, after rolling two blocks over to Industrial Park Road, Ryan, Cassidy, Evan, and Tyler walked and wheeled into Holly's sunlit, glass-walled corner office on the second floor of The Fortress—looking out across the autumn orange and gold oak trees toward the cream-and-maroon buses of the Blue Ridge Transit garage.
 
 Thirty-year-old Holly sat behind her oak desk in a tailored charcoal blazer over her maroon CPI ringer t-shirt, her shoulder-length brown hair tied back in a neat ponytail and her glasses perched on her nose, surrounded by color-coded legal binders, arena stage-ramp blueprints, and a multi-line speakerphone.
 
@@ -3336,7 +3336,7 @@ Rolling down the stage-left hydraulic ramp into the South End Zone tunnel two mi
 
 Thirty minutes later, after Ryan had changed into a dry maroon CPI hoodie and Evan had secured their guitars in the rear acoustic lounge of the family's 2015 Prairie Coachworks RLFD30—the thirty-foot Restyled Low-Floor executive shuttle coach they had purchased in 2015 to succeed their beloved 2004 Launch Customer #001 shuttle immortalized on the album cover of [Progress Street](https://music.raggiesoft.com/the-stardust-engine/2004-progress-street)—Tyler took the CDL driver's seat, released the air brakes, and eased the coach quietly out of the South End Zone service gate onto Beamer Way.
 
-With its amber LED destination sign dimmed to *OUT OF SERVICE // PROGRESS STREET* and its Obsidian Midnight and Cosmic Nebula livery blending into the night, the thirty-foot low-floor coach paused at the crosswalk beside the Crucible Bus Loop. From his locked wheelchair securement bay behind the front passenger window, Ryan looked out at the fleet of white-and-maroon sixty-foot articulated Blue Ridge Transit buses—built by the very same Prairie Coachworks factory in Winnipeg—staged nose-to-tail along the curb, their amber LED destination signs flashing *CBURG TRANS CTR* and GO FORGERS! in alternating letters.
+With its amber LED destination sign dimmed to *OUT OF SERVICE // PROGRESS STREET* and its Obsidian Midnight and Cosmic Nebula livery blending into the night, the thirty-foot low-floor coach paused at the crosswalk beside the Crucible Bus Loop. From his locked wheelchair securement bay behind the front passenger window, Ryan looked out at the fleet of white-and-maroon sixty-foot articulated Blue Ridge Transit buses staged nose-to-tail along the curb, their amber LED destination signs alternating between <led>CBURG TRANS CTR || GO FORGERS!</led>.
 
 Right at the front bay of the lead articulated shuttle, under the warm amber streetlamps, Ryan spotted the same young man in the manual wheelchair from Section 104, Row A, Seat 1—laughing with the transit supervisor in the high-visibility vest before smoothly spinning his chair 180 degrees and backing up the low-floor front ramp in reverse with two effortless, confident pulls on his handrims, followed closely by his blonde partner and his three friends.
 

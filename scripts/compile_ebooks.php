@@ -279,10 +279,10 @@ foreach ($dirs as $novelDir) {
      * Notice `\1` in `</\1>`: that "backreference" ensures `<asl>` only closes on `</asl>`, etc. */
     $content = preg_replace('/<(asl|sgn|sms|pa)>(.*?)<\/\1>/is', '*$2*', $content);
 
-    /* `<led>...</led>`: Transit bus amber LED destination matrix signs -> `` `[913 | VA BEACH / SHORE & PLEAS HSE]` ``.
-     * `preg_replace_callback()` invokes this anonymous function for every `<led>` tag,
-     * supporting both HTML attributes (`<led route="913" line1="VA BEACH" line2="..."/>`)
-     * and pipe-delimited inner text (`<led>913 | VA BEACH | SHORE & PLEAS HSE</led>`). */
+    /* `<led>...</led>`: Transit bus destination signs -> `` `[913 | VA BEACH / SHORE & PLEAS HSE]` ``.
+     * Supports optional `type="amber|flip-dot|white|rollsign"`, HTML attributes (`route="..." line1="..." line2="..."`),
+     * pipe-delimited inner text (`<led>913 | VA BEACH | SHORE & PLEAS HSE</led>`), and `||` multi-screen alternating signs
+     * (unrolled side-by-side in static EPUB/PDF eBooks as `` `[Screen 1]` `[Screen 2]` ``). */
     $content = preg_replace_callback('/<led\b([^>]*?)(?:\/>|>(.*?)<\/led>)/isu', function($matches) {
         $attrStr = $matches[1] ?? '';
         $rawInner = $matches[2] ?? '';
@@ -293,32 +293,46 @@ foreach ($dirs as $novelDir) {
                 $attrs[strtolower($m[1])] = trim($m[2] !== '' ? $m[2] : ($m[3] ?? ''));
             }
         }
-        $route = $attrs['route'] ?? '';
-        $lines = [];
-        if (isset($attrs['line1']) || isset($attrs['line2'])) {
+        $defaultRoute = $attrs['route'] ?? '';
+        $hasMultiPipe = strpos($rawInner, '||') !== false;
+        $badges = [];
+
+        if (!$hasMultiPipe && (isset($attrs['line1']) || isset($attrs['line2']))) {
+            $lines = [];
             if (($attrs['line1'] ?? '') !== '') $lines[] = $attrs['line1'];
             if (($attrs['line2'] ?? '') !== '') $lines[] = $attrs['line2'];
+            $joinedLines = implode(' / ', $lines);
+            $label = ($defaultRoute !== '' && $joinedLines !== '')
+                ? ($defaultRoute . ' | ' . $joinedLines)
+                : ($defaultRoute !== '' ? $defaultRoute : $joinedLines);
+            $label = str_replace('`', "'", trim($label));
+            if ($label !== '') $badges[] = "`[{$label}]`";
         } else {
-            /* Normalize `<br>` tags and newlines into `|` pipes, then split into trimmed segments. */
-            $norm = preg_replace('/<br\s*\/?>|\R/iu', '|', $rawInner);
-            $parts = array_values(array_filter(array_map('trim', explode('|', (string)$norm)), fn($s) => $s !== ''));
-            if ($route === '' && count($parts) >= 3) {
-                /* 3+ segments: 1st segment is the route number; remaining segments form top & bottom lines. */
-                $route = array_shift($parts);
-                $lines = [$parts[0], implode(' ', array_slice($parts, 1))];
-            } elseif (count($parts) >= 2) {
-                $lines = [$parts[0], implode(' ', array_slice($parts, 1))];
-            } elseif (count($parts) === 1) {
-                $lines = [$parts[0]];
+            foreach (explode('||', $rawInner) as $rawFrame) {
+                $route = $defaultRoute;
+                $lines = [];
+                /* Normalize `<br>` tags and newlines into `|` pipes, then split into trimmed segments. */
+                $norm = preg_replace('/<br\s*\/?>|\R/iu', '|', $rawFrame);
+                $parts = array_values(array_filter(array_map('trim', explode('|', (string)$norm)), fn($s) => $s !== ''));
+                if ($route === '' && count($parts) >= 3) {
+                    /* 3+ segments: 1st segment is the route number; remaining segments form top & bottom lines. */
+                    $route = array_shift($parts);
+                    $lines = [$parts[0], implode(' ', array_slice($parts, 1))];
+                } elseif (count($parts) >= 2) {
+                    $lines = [$parts[0], implode(' ', array_slice($parts, 1))];
+                } elseif (count($parts) === 1) {
+                    $lines = [$parts[0]];
+                }
+                $joinedLines = implode(' / ', $lines);
+                $label = ($route !== '' && $joinedLines !== '')
+                    ? ($route . ' | ' . $joinedLines)
+                    : ($route !== '' ? $route : $joinedLines);
+                /* Sanitize any stray backtick inside `$label` so our inline code `` `[...]` `` never breaks. */
+                $label = str_replace('`', "'", trim($label));
+                if ($label !== '') $badges[] = "`[{$label}]`";
             }
         }
-        $joinedLines = implode(' / ', $lines);
-        $label = ($route !== '' && $joinedLines !== '')
-            ? ($route . ' | ' . $joinedLines)
-            : ($route !== '' ? $route : $joinedLines);
-        /* Sanitize any stray backtick inside `$label` so our inline code `` `[...]` `` never breaks. */
-        $label = str_replace('`', "'", trim($label));
-        return $label !== '' ? "`[{$label}]`" : '';
+        return implode(' ', $badges);
     }, $content);
 
     /* `<lang trans="English translation">Foreign phrase</lang>` -> `*Foreign phrase* (English translation)`.
