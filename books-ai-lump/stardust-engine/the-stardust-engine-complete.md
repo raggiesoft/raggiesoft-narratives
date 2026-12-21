@@ -345,7 +345,7 @@ Six years later, finals week at Commonwealth Polytechnic Institute was a test of
 
 In August 1985, when eighteen-year-old Cassidy, eighteen-year-old twins Evan and Tyler, and sixteen-year-old early-admitted freshman Holly joined twenty-one-year-old Ryan at CPI, the university housing office had initially tried to assign the incoming freshmen to standard multi-story residence halls across campus. The family hadn't hesitated for a second.
 
-Evan and Tyler's mother, Aunt Martha Wright, owned a classic two-story wood-frame farmhouse with a full concrete basement on Progress Street NE, three blocks off the CPI campus boundary. That August, Aunt Martha had moved her own rocking chair and tea kettle into the upstairs front bedroom as their official live-in landlord, signing a formal $1.00-a-year family lease at the kitchen table. Because CPI's housing regulations exempted incoming freshmen who lived locally with an immediate adult relative, living with Aunt Martha on Progress Street NE meant sixteen-year-old Holly and eighteen-year-old Cassidy, Evan, and Tyler could bypass the freshman dormitories completely—keeping the five of them under one roof where the kitchen was quiet, the basement was theirs, and Aunt Martha kept a pot of chicken noodle soup on the stove during exams.
+Sarah O'Connell's sister—Evan and Tyler's mother, Aunt Martha Wright—owned a classic two-story wood-frame farmhouse with a full concrete basement on Progress Street NE, three blocks off the CPI campus boundary. While Ryan, Cassidy, and Holly's happily married parents, Daniel and Sarah O'Connell, remained right across town at the family house on Draper Road, Aunt Martha moved her own rocking chair and tea kettle into the upstairs front bedroom of the Progress Street farmhouse that August as the five cousins' official live-in landlord, signing a formal $1.00-a-year family lease alongside signed, notarized local-residency and aunt-custodianship paperwork from Daniel and Sarah placing sixteen-year-old Holly legally under her aunt's roof. Because CPI's housing regulations exempted incoming freshmen who legally resided locally with an immediate adult relative, that signed Progress Street residency file meant sixteen-year-old Holly and eighteen-year-old Cassidy, Evan, and Tyler could bypass the freshman dormitories completely—keeping all five cousins under one quiet roof where the basement was theirs and Aunt Martha kept a pot of chicken noodle soup on the stove during exams.
 
 At 01:15 AM on December 12, 1985, while Aunt Martha slept upstairs with her foam earplugs in, the concrete basement of the Progress Street NE house was vibrating.
 
@@ -437,23 +437,55 @@ In October 1986, a regional college-radio promotion rep passed that four-track c
 
 ***
 
-#### November 14, 1986 (19:30 EST) — The $1.00 Kitchen-Table Cross-License
+#### November 14, 1986 (19:30 EST) — Uncle Ray, David Gideon on the Kitchen Line & The $1.00 Cross-License
 
-The night before Apex Records' East Coast A&R representative flew into Roanoke to sign the band to a multi-album recording contract, seventeen-year-old Holly O'Connell cleared the dinner dishes off Aunt Martha's oak kitchen table on Progress Street NE, set down five silver dollars from her pocket, and laid out a four-page legal instrument she had drafted using reference volumes from the Pendleton Library stacks.
+The night before Apex Records' East Coast A&R representative flew into Roanoke to sign the band to a multi-album recording contract, a battered dark-blue pickup truck crunched up the gravel driveway of Aunt Martha's farmhouse on Progress Street NE, and forty-three-year-old Ray Dalton climbed up the front porch steps carrying a yellow legal pad under one arm and Iron Ridge's compact road-case thermal fax machine in the other.
 
-Ryan picked up his copy and squinted at the heading: *MUTUAL PARTNERSHIP & PERPETUAL INTELLECTUAL PROPERTY CROSS-LICENSE AGREEMENT*.
+None of the five cousins were related to Ray Dalton by blood, yet every single one of them had called him Uncle Ray for as long as they could talk. Born and raised three miles outside Blacksburg off Route 460, Ray had been a twenty-something Montgomery County carpenter and local club guitarist back in the mid-seventies when he used to babysit Ryan, Cassidy, Holly, Evan, and Tyler on Draper Road and over at Aunt Martha's house. Watching Uncle Ray sit cross-legged on the living-room rug picking twelve-bar chord changes on a worn acoustic guitar after bedtime stories—and then watching their own childhood babysitter break into the music business and build Ray Dalton and Iron Ridge into a national rock act—was the entire reason the kids had fallen in love with playing music in the first place, determined to follow in Uncle Ray's footsteps.
+
+The moment Daniel and Sarah O'Connell—happily married across town at the Draper Road house—and Sarah's sister Aunt Martha mentioned that a Sunset Boulevard record label was flying a representative into Roanoke with sixty-two pages of California contract paper, Uncle Ray had come straight over to the Progress Street farmhouse, snapped a modular two-way phone splitter onto Aunt Martha's kitchen wall jack for his road-manager's portable Group 3 fax roller, and dialed a private evening number in Century City, California—quietly paying the billable consultation fee of heavyweight entertainment attorney David Gideon out of his own pocket so the kids wouldn't owe a thin dime.
+
+For the past two hours, seventeen-year-old Holly O'Connell had been sitting beside Uncle Ray at the cleared oak kitchen table with two commercial-law reference volumes from the Pendleton Library stacks and the ten-foot coiled phone cord stretched across her notebook, writing down every structural clause David Gideon walked her through under the Virginia Uniform Partnership Act before typing the clean four-page agreement on her portable typewriter. Now Holly set five silver dollars from her pocket in the center of the oak table and laid out the finished legal instrument while Aunt Martha warmed a pot of hot chocolate with whole milk on the stove.
+
+Ryan picked up the top sheet and squinted at the heading: *MUTUAL PARTNERSHIP & PERPETUAL INTELLECTUAL PROPERTY CROSS-LICENSE AGREEMENT*.
 
 "What's this, Hols?" Ryan asked, tapping the page. "Apex's contract is sitting in the living room."
 
-"Apex's contract is sixty-two pages of California boilerplate written by lawyers who think five college kids from Montgomery County don't know what a controlled-composition clause is," Holly said, uncapping her fountain pen while Aunt Martha poured five mugs of hot chocolate at the stove. "If we sign Apex's paper tomorrow morning as individuals without a prior recorded Virginia partnership instrument in place, Apex can try to claim they own the trademark to The Stardust Engine, split us up, or hold our songs hostage if a session ever goes sideways."
+"Apex's contract is sixty-two pages of California boilerplate written by lawyers who think five college kids from Montgomery County don't know what a controlled-composition clause is," Holly said, uncapping her fountain pen. "Mr. Gideon just walked Uncle Ray and me through every single trap in their standard recording agreement over the phone. If we sign Apex's paper tomorrow morning as individuals without a prior Virginia partnership instrument already notarized and dated first, Apex can try to claim they own the trademark to The Stardust Engine, split us up, or hold our songs hostage if a session ever goes sideways."
 
-She pointed to Paragraph 4 on page three.
+She pointed to Paragraph 4 on page three, right where she had adapted Gideon's exact reversion architecture to Virginia partnership law.
 
-"We sign this tonight in front of a Montgomery County notary—five equal partners, one dollar of consideration each," Holly explained, her dark eyes steady. "It vests 100% of our band name, our logos, and our compositions in the five of us jointly and severally, and it states explicitly that any third-party recording license we grant tomorrow is strictly conditional upon the preservation of the five-member family unit and our mutual dignity. If any label ever commits a material breach or tries to force one of us to do something unlawful, their license to our name and our catalog terminates automatically."
+"Five equal partners, one dollar of consideration each," Holly explained, her dark eyes steady. "It vests 100% of our band name, our logos, and our compositions in the five of us jointly and severally, and it states explicitly that any third-party recording license we grant tomorrow is strictly conditional upon the preservation of the five-member family unit and our mutual dignity. If any label ever commits a material breach or tries to force one of us to do something unlawful, their license to our name and our catalog terminates automatically. Once all five of us sign, Uncle Ray faxes the executed pages to Century City so Mr. Gideon and his paralegal can verify every word before Uncle Ray's notary friend stamps the seal."
 
 Evan looked at his twin brother and grinned. "Remind me never to get on the wrong side of your little sister, Ry."
 
-"Sign on the line, Ev," Ryan said, exchanging a proud look with Cassidy before picking up the pen. "And pass the silver dollar."
+"Sign on the line, Ev," Ryan said, exchanging a grateful look with Uncle Ray and Cassidy before signing above his typed name and sliding a silver dollar across the oak grain. Twenty-two-year-old Ryan, nineteen-year-old Cassidy, and nineteen-year-old twins Evan and Tyler each signed in turn—and then seventeen-year-old Holly proudly signed her own name on the fifth partner line, carried all four crisp sheets over to the counter, and fed them one by one into Uncle Ray's humming road fax.
+
+Less than four minutes after the final page cleared the rubber roller, the kitchen wall telephone rang sharply.
+
+Holly picked up the receiver on the first ring. "Hello, Mr. Gideon—did all four pages come through clearly?"
+
+Through the earpiece came David Gideon's crisp, unhurried Century City baritone—amused, gentle, and dead serious all at once. *"Crystal clear, Holly. My paralegal and I just read every line off the thermal roll. Your Paragraph 4 reversion architecture is textbook, and you didn't miss a single comma—which is why I'm stopping you right now before that notary touches his stamp to page four. How old did Ray tell me you are?"*
+
+Holly blinked behind her round glasses, standing up a little straighter by the kitchen wall. "Seventeen, Mr. Gideon. I turn eighteen in the spring. Why? My parents signed the notarized residency and aunt-custodianship paperwork with CPI and Montgomery County last August stating that I legally live right here at the Progress Street house with my mother's sister, Aunt Martha."
+
+*"And that signed residency file is wonderful for keeping the university registrar from sticking you in a freshman dorm,"* Gideon replied smoothly over the long-distance line. *"It proves where you legally reside and lets your Aunt Martha sign an emergency medical slip. What it does not do, under either Virginia Code or California contract law, is turn a seventeen-year-old into an emancipated eighteen-year-old adult with unvoidable commercial capacity. Ryan is twenty-two, and Cassidy, Evan, and Tyler are nineteen—their signatures bind tonight. Yours is voidable for infancy until your eighteenth birthday unless a natural parent co-signs as custodial guarantor. If you leave that fifth line standing alone, Sunset Boulevard's business-affairs lawyers will spot your birthdate tomorrow morning and try to carve you out of the partnership governance."*
+
+For half a second, Holly's ears turned bright pink behind her glasses—caught cold on her very own birthday after two hours of feeling like a seasoned corporate lawyer.
+
+*"Don't look mortified—every good contract lawyer only misses capacity once,"* Gideon added warmly, reading her silence across two thousand miles of copper wire. *"Are your mother and father nearby?"*
+
+"Happily married and ten minutes across town on Draper Road," Holly said, already reaching for a fresh sheet of typing paper and her pen. "Tell me the exact parental-guarantor block to type at the bottom of page four, Mr. Gideon, and I'll attach a certified copy of Aunt Martha's Progress Street residency file right behind it."
+
+Twenty minutes later, headlights swept past the farmhouse pantry window as Daniel and Sarah O'Connell pulled their station wagon up behind Uncle Ray's pickup truck, stepping into Sarah's sister Martha's warm kitchen still wearing their autumn wool coats. While Aunt Martha poured two more mugs of hot chocolate at the stove, Daniel and Sarah read through their youngest daughter's newly typed *Natural-Parent Consent & Custodial Co-Signature Rider*—referencing Holly's legal Progress Street residence under Aunt Martha's roof alongside their full parental ratification—and proudly signed both of their names right beneath Holly's ink before Uncle Ray's friend from the Montgomery County notary desk pressed his brass seal into the paper.
+
+When Holly fed the re-executed fourth page and the attached residency sheet back through Uncle Ray's fax machine, the return verification sheet curled out of the thermal slot six minutes later bearing two sets of Century City initials and one handwritten line across the top margin in black felt-tip pen:
+
+*VERIFIED COMPLETE BY GIDEON & PARALEGAL DESK — FAX US YOUR ONE-PAGE RATIFICATION ON YOUR 18TH BIRTHDAY, AND KEEP SENDING YOUR DRAFTS FOR US TO CHECK. NICE WORK, COUNSELOR. — D.G.*
+
+Uncle Ray chuckled warmly across the oak table, tapping two calloused guitar fingers beside Holly's silver dollars. "Careful, Daniel. David just told me on the line he's never seen a seventeen-year-old fix a statutory defect that fast—he thinks you've got an attorney under Aunt Martha's roof."
+
+Holly stood by the counter holding the warm thermal fax sheet in both hands, staring at that single underlined word—*Counselor*—as the future she wanted at CPI clicked permanently into focus inside her chest.
 
 ***
 
@@ -485,9 +517,9 @@ The answer was always the same: never.
 
 The moment a tour leg or a studio mixing block wrapped, Ryan, Cassidy, Holly, Evan, and Tyler caught the first flight back to Virginia, drove straight up Route 460 into the New River Valley, and carried their duffle bags back through the front door of Aunt Martha's farmhouse on Progress Street NE—where they were just five CPI students who shoveled their aunt's front walk when it snowed, drank hot chocolate with milk at the kitchen table, and slept under their own roof.
 
-## Neon Hearts, The Glasses Concession & The Soundstage Doorway (1989)
+## Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts (1989)
 
-### Neon Hearts, The Glasses Concession & The Soundstage Doorway
+### Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts
 
 **Date:** 1989-07-18 at 14:10 America/Los_Angeles
 
@@ -515,78 +547,40 @@ Cassidy slid her wire-frame glasses up onto her nose and blinked twice, her shou
 
 "Everything is too wet in here," Cassidy whispered, her eyes darting toward the overhead rain bar and the hissing dry-ice canisters. "And they put pink glitter grease on my eyelids again. It feels like sand whenever I blink."
 
-"Two songs, Cass," Ryan said softly, turning his wrist so his palm pressed warm and solid against the back of her hand. "We finish the lip-sync passes on the title track, we get through the ballad, and Holly already has us booked on the red-eye back to Roanoke tonight. By lunchtime tomorrow we'll be eating Aunt Martha's grilled cheese at the kitchen table."
+"One song, Cass," Ryan said softly, turning his wrist so his palm pressed warm and solid against the back of her hand. "We finish the lip-sync passes on the title track, we wash that pink grease off your face in the dressing trailer, and Holly already has us booked on the red-eye back to Roanoke tonight. By lunchtime tomorrow we'll be eating Aunt Martha's grilled cheese at the kitchen table."
 
-"Places for Take One on the ballad!" Marcus Bell shouted through a bullhorn from beside the dolly track, clapping his hands twice as an assistant slammed a wooden slate in front of the 35mm Panavision lens. "Kill the pink hearts to fifty percent! Bring up the blue streetlamp outside the alley door, and let's get the rain bar dripping!"
+"Places for Take Six on the title track!" Marcus Bell shouted through a bullhorn from beside the dolly track, clapping his hands twice as an assistant slammed a wooden slate in front of the thirty-five-millimeter motion-picture lens. "Bring all three neon hearts up to a hundred percent, hit the pink-and-cyan floor grid, and let's get the rain bar dripping!"
 
 ***
 
-#### 16:45 PDT — Blocking the Exit Door (*"If You Walked Away"*)
+#### 16:45 PDT — Faceless Silhouettes in the Fog & Catching the Red-Eye Home
 
-By quarter to five, the title track was in the can, and the air inside Soundstage 4 had dropped to fifty-eight degrees under the artificial rain rig.
+By quarter to five, the Burbank soundstage smelled like wet shellac, burnt hairspray, and hot neon-transformer ozone.
 
-Marcus Bell hopped off the camera dolly in his black leather vest, walked straight between Ryan and the keyboard riser, and pointed toward a tall brick-veneer stage flat at the far end of the wet plywood alley. Set into the brick flat was a heavy wooden prop door beneath a glowing blue exit sconce and a drifting curtain of backlit water droplets.
+Marcus Bell hopped off the camera dolly in his black leather vest and walked straight onto the illuminated pastel checkerboard acrylic between Ryan and Cassidy's synthesizer stand. Behind them, three ten-foot bent-glass neon hearts hummed in searing magenta and electric cyan above a waist-deep wall of pink dry-ice vapor that swallowed Evan's bass rig and Tyler's drum riser up to the crash cymbals.
 
-"All right, listen up, because this is the money shot that sells ["If You Walked Away"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-04-if-you-walked-away) to late-night cable," Bell said, catching Ryan by the shoulder of his pastel pink-and-teal windbreaker and physically turning him forty-five degrees away from Cassidy's keyboards. "Forget the guitar on this setup—prop master, take his guitar! Ryan, you're standing here at the edge of the streetlamp with your hands in your jacket pockets. Cassidy's behind you at the upright synth pouring her heart out on the second verse."
+"All right, last master pass for the final chorus of ["Neon Hearts"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-01-neon-hearts)!" Bell called out, gesturing a prop assistant over to pull Ryan's center vocal microphone stand completely off the checkerboard floor while leaving only Cassidy's chrome boom mic standing behind her silver-painted prop synthesizer. "Lose the guy's mic stand—he doesn't sing lead on the chorus hook, and it clutters the two-shot! Ryan, move three feet closer to Cassidy's right shoulder, keep the guitar clean and low, and give me a warm newlywed look toward her keyboard when she sings *'You've got my neon heart.'*"
 
-Ryan kept his grip on the neck of his cherry-sunburst guitar when the prop assistant reached for it. "I play rhythm acoustic and clean electric swells all through the second verse, Marcus."
+Ryan's fingers tightened around the maple neck of his cherry-sunburst guitar. "Evan and Tyler sing the gang backing vocals with me on every chorus, Marcus, and you've got ten gallons of pink fog burying their whole riser."
 
-"Not in this cut you don't," Bell said impatiently, waving the prop assistant in to lift the strap over Ryan's shoulder before Ryan could argue without causing a scene in front of thirty union crew members. "Nobody tunes in to watch a guy chord an electric guitar during a heartbreak ballad. The whole hook the press loves about you two is the mystery—are they together, are they breaking up, is the guy about to leave her behind for good? That tension is pure platinum."
+"The rhythm section is atmospheric texture, kid," Bell said briskly without looking up from his viewfinder loupe. "Daytime music television buys the romance up front—*Stardust* on the vocal mic, her husband on guitar right beside her, three neon hearts glowing overhead. Roll playback! Rain on! Action!"
 
-Behind them on the riser, Cassidy's head snapped up behind her wire-frame glasses.
+For two straight years, Apex's publicity bios had deliberately omitted every mention of Ryan and Cassidy growing up under the same roof in Blacksburg—cropping Holly out of press photos, brushing off regional Virginia college papers, and letting every countdown host in America wink and assume that *R. O'Connell* and *C. O'Connell* were young newlyweds. Up on the rear scaffolding through the drifting chemical mist, Evan and Tyler caught Ryan's eye and rolled their eyes in identical twin disgust before locking into the muted pantomime pass so they could all get off the soundstage before dark.
 
-Ryan turned half an inch back toward Pembrook by the monitors, his jaw tightening. For two straight years, Apex's publicity bios had deliberately omitted every mention of Ryan and Cassidy growing up under the same roof in Blacksburg—cropping Holly out of press photos, brushing off regional Virginia college papers, and letting every countdown host in America wink and assume that R. O'Connell and C. O'Connell were young newlyweds.
+Cold water misted down off the overhead sprinkler pipe onto the shoulders of Ryan's borrowed pastel color-block windbreaker as the studio playback horns blasted the glossy, distortion-free Los Angeles mix of *"Neon Hearts"*—the track where producer Vance Sterling had literally locked Ryan's overdrive pedals inside the studio office safe so not a single rough Blacksburg edge survived on tape:
 
-"Marcus," Ryan said, keeping his voice low so it wouldn't echo off the soundstage rafters, "we don't need breakup melodrama. Let me stand beside the keyboard riser and sing the harmony line with her the way we wrote it."
+> *"You've got my neon heart*
+> *Shining for you in the dark*
+> *It's an electric-colored feeling*
+> *And it all starts with you..."*
 
-"Arthur signed off on the storyboard on Friday, kid," Bell shot back without even glancing at the monitors. He walked Ryan six paces down the painted alley toward the brick exit flat and pointed flatly at the brass doorknob under the rain bar. "Here's your blocking. When playback hits *'They build these walls so high and steep,'* you look back over your shoulder at Cassidy one time—conflicted, torn up, weighing whether you're done with the whole relationship. Then on the chorus—*'If you walked away, my world would fall apart'*—you turn your back on her completely, walk down the wet pavement to that door, put your hand on the brass knob, and push it open six inches into the street fog like you're walking out of her life. Hold that silhouette in the doorway until the bridge."
+At least through the thin gold rims of her own prescription glasses, Cassidy didn't have to squint blind into the glare anymore. Keeping her eyes fixed safely on Ryan's right hand strumming three feet from her elbow rather than the thirty-five-millimeter camera lens pushing down the steel tracks toward them, she played every bright analog keyboard inversion cleanly to the final fade.
 
-Ryan looked past Bell's pointing arm toward the keyboard riser.
+*"Hold the two-shot under the center heart... three, two, one—and CUT! That's a picture wrap on the title single!"* Bell shouted, slapping the side of the camera magazine.
 
-Twenty feet away through the drifting chemical fog, Cassidy wasn't looking at the camera lens, and she wasn't looking at Marcus Bell.
+Ryan didn't wait ten seconds for the wardrobe crew. Slipping the wet pastel windbreaker off his shoulders and handing it back to the rack assistant, he pulled a clean folded white towel from their own road bag and passed it straight to Cassidy so she could wipe the gritty pink glitter off her eyelids before the house work lights even came up.
 
-She was staring at Ryan's back—and at the wooden prop door at the end of the alley—with all the color draining out of her face beneath the heavy stage foundation.
-
-Ryan felt a cold knot twist behind his sternum. Marcus Bell thought he was staging thirty seconds of disposable 1989 television melodrama. Bell didn't know—and didn't care—how Cassidy's autistic mind processed visual scripts. Cassidy didn't have a cynical Hollywood compartment in her brain where watching the person she trusted most in the world turn his back on her, walk down a dark hallway, and open an exit door stayed safely quarantined inside *"pretend."* Once her eyes saw Ryan physically rehearse walking away from her while her own recorded voice pleaded with him not to go, that exact visual frame would burn itself onto optic nerve and memory like live cinema film.
-
-"I'm not opening the door and walking out," Ryan said quietly.
-
-Pembrook stepped out from behind the video village monitors, folding his arms over his tailored suit jacket. "We are four thousand dollars an hour into overtime on this stage, Ryan, and every dollar of a reshoot comes straight out of your tour recoupment ledger. Walk to the chalk mark on the chorus and touch the doorknob so Marcus can get his master shot, or we scrub the fall tour budget tonight."
-
-Across the damp plywood, Holly's eyes locked onto Ryan's from the edge of the lighting cable ramps. Over on the riser, terrified as always that any pushback from her would cost her brother and cousins everything they had worked for, Cassidy swallowed hard, gripped the edges of her keyboard stand with both hands, and gave Ryan one tiny, rigid nod.
-
-Ryan's stomach turned over. Slowly, keeping his eyes on his sister for one second longer, he tapped two fingers twice against his own breastbone—their childhood signal from Blacksburg High School hallways that meant *I'm still right here*—before stepping onto the yellow tape cross under the artificial rain bar.
-
-"Roll playback!" Bell barked over the bullhorn. "Rain on! Action!"
-
-Cold water misted down across the shoulders of Ryan's pastel windbreaker as the massive studio playback horns boomed Cassidy's isolated vocal stem across the dark soundstage:
-
-> *"If you walked away...*
-> *My world would fall apart..."*
-
-Standing on the tape cross with his empty hands shoved into the pockets of a windbreaker he didn't even own, Ryan hated every step before his sneakers even moved.
-
-*"Turn on the beat, Ryan!"* Bell shouted over the music from behind the camera dolly. *"Don't look back at her! Shoulders square, walk to the door, hand on the brass knob—show me you're thinking about leaving!"*
-
-Forcing his jaw shut until his teeth hurt, Ryan turned his shoulders toward the brick flat, took five slow steps away from the keyboard riser through the swirling dry-ice vapor, and rested his right palm flat against the cold brass doorknob beneath the blue exit bulb.
-
-Even with his back turned and the playback speakers roaring at ninety-five decibels, he didn't need eyes in the back of his head to know what was happening behind him on the riser. He could feel Cassidy's panicked stare drilling straight between his shoulder blades through the wet nylon of the jacket, as real and heavy as physical touch. Every fiber of his body screamed at him to let go of the fake brass knob and turn around.
-
-*"Hold the silhouette in the fog... three, two, one—and CUT!"* Bell yelled, slapping the side of the camera magazine. *"Check the gate! Hair and makeup, blot Cassidy's cheeks before we move the dolly in for her close-up—she's sweating right through the powder!"*
-
-She wasn't sweating.
-
-Ryan didn't wait for the gate check, and he didn't wait for the stylist hovering with a powder puff. Letting go of the brass knob as if it were red-hot iron, he pivoted on his heel, strode straight back through the drifting fog past the dolly track, stepped around the makeup assistant, and took both of Cassidy's ice-cold hands off the keyboard keys into his own.
-
-Up close behind her thin gold wire-frame lenses, Cassidy's pupils were dilated wide against the blue stage spots, a single hot tear cutting a clean track down through the pink cosmetic shimmer on her left cheekbone while her breath hitched silently through her nose.
-
-"It's a plywood wall with sandbags behind it, Cass," Ryan whispered fiercely, leaning down right in front of her keyboard tier so his body blocked the entire video village from her line of sight and pressing her knuckles tight against his warm palms. "Look behind the flat—there isn't even a hallway on the other side of that door. It's painted lumber and C-stands. I didn't go anywhere."
-
-"I saw your back," Cassidy whispered, her fingers clamping onto his thumbs with bruising strength while she fought not to let the makeup crew hear her voice shake. "The music played, and I sang the words, and you turned around and walked to the door."
-
-"Never in real life," Ryan promised softly, holding her hands firm until the rapid flutter of her pulse against his thumbs dropped one notch, then two. "Not on Progress Street, not on a tour bus, not anywhere. Let them point their camera at whatever fake wooden door they want for twenty more minutes—when they turn the lights off tonight, we walk out to the van together."
-
-Ten feet away by the power distribution boxes, Holly clicked her fountain pen shut over three dense pages of soundstage cost notes, tucked the spiral ledger tightly under her arm, and stared across the cables at Arthur Pembrook's back with the cold, unblinking stillness of a nineteen-year-old already counting the days until law school.
+Ten feet away by the power distribution boxes, twenty-year-old Holly clicked her fountain pen shut over three dense pages of itemized soundstage recoupment charges—and Arthur Pembrook's verbatim excuse about their eyeglasses—tucked the spiral ledger tightly under her arm, and nodded once toward the heavy soundstage elephant doors where their airport shuttle van was already idling for Burbank and the overnight connection home to Virginia.
 
 # Book 2: Live in Chicago & Mile Marker 98 (1989–1990)
 
@@ -646,9 +640,25 @@ Behind the matte-black synthesizer, Cassidy froze.
 
 Her fingers stopped resting lightly on the home-octave ivory keys and stiffened against the keybed. Behind her round wire-frame glasses, her hazel-brown eyes widened as Marcus physically rotated Ryan's shoulders a full hundred and eighty degrees until Ryan's back faced his sister and pointed down the dark brick bay toward the heavy gray steel exit door beneath its glowing red *EXIT* sign.
 
-"Wait," Ryan said immediately, twisting his head back over his shoulder toward Cassidy while resisting the director's grip. "Marcus, hold on—she sings better when she can see my right hand keeping time on the fretboard—"
+"Wait," Ryan said immediately, twisting his head back over his shoulder toward Cassidy while resisting the director's grip. "Marcus, hold on—we don't need breakup melodrama. She sings better when she can see my right hand keeping time on the fretboard. Let me stand beside the keyboard and sing the harmony line with her the way we wrote it."
 
-"She's singing a song called *'If You Walked Away,'* kid, not *'Watch My Brother Count Bars,'*" Pembrook cut in flatly from beside the CRT cart. "Turn around, hit your chalk mark on the chorus, and walk out the door. Roll playback!"
+"Nobody tunes in to watch a guy chord an electric guitar during a heartbreak ballad," Marcus Bell shot back impatiently, walking Ryan six paces across the wet concrete toward the gray steel exit door and pointing flatly at the panic bar. "The whole hook the press loves about you two is the mystery—are they together, are they breaking up, is the guy about to leave her behind for good? When playback hits *'They build these walls so high and steep,'* you look back over your shoulder at Cassidy one time—conflicted, weighing whether you're done with the whole relationship. Then on the chorus, you turn your back on her completely, walk down the wet concrete to that door, and push it open into the fog like you're walking out of her life."
+
+Ryan looked past Bell's pointing arm toward the synthesizer.
+
+Twenty feet away through the drifting mist, Cassidy wasn't looking at the camera lens, and she wasn't looking at Marcus Bell. She was staring at Ryan's back—and at the heavy gray steel exit door at the end of the brick bay—with all the color draining out of her face.
+
+Ryan felt a cold knot twist behind his sternum. Marcus Bell thought he was staging thirty seconds of disposable 1989 television melodrama. Bell didn't know—and didn't care—how Cassidy's autistic mind processed visual scripts. Cassidy didn't have a cynical Hollywood compartment in her brain where watching the person she trusted most in the world turn his back on her, leave his guitar behind, and open an exit door stayed safely quarantined inside pretend. Once her eyes saw Ryan physically rehearse walking away from her while her own recorded voice pleaded with him not to go, that exact visual frame would burn itself onto optic nerve and memory like live cinema film.
+
+"I'm not opening the door and walking out," Ryan said quietly.
+
+Arthur Pembrook stepped out from behind the playback monitor cart, folding his arms over his tailored suit jacket. "She's singing a song called *'If You Walked Away,'* kid, not *'Watch My Brother Count Bars,'* and every dollar of a blown location day comes straight out of your tour recoupment ledger. Walk to the chalk mark on the chorus and push that door open so Marcus gets his master shot, or we scrub your tour support tonight."
+
+Across the wet concrete, Holly's eyes locked onto Ryan's from the edge of the cable ramps. Over behind the synthesizer, terrified as always that any pushback on her account would cost her brother and cousins everything they had worked for, Cassidy swallowed hard, gripped the edges of her Vektron chassis with both hands, and gave Ryan one tiny, rigid nod.
+
+Ryan's stomach turned over. Slowly, keeping his eyes on his sister for one second longer, he tapped two fingers twice against his own breastbone—their childhood signal from Blacksburg High School hallways that meant *I'm still right here*—before stepping onto the yellow tape cross.
+
+"Roll playback!" Bell barked. "Fog on! Action!"
 
 ***
 
@@ -675,19 +685,23 @@ Every instinct inside Ryan's body screamed at him to stop and turn around. Both 
 
 On a studio lyric sheet back in April, *if you walked away, my world would fall apart* had been harmless fictional ink about two imaginary radio strangers. Inside this freezing blue warehouse—watching her real older brother leave his guitar behind on its stand, turn his back flat to her keyboard, and walk steadily away into the blue mist take after take while a thirty-five-millimeter lens pushed twelve inches from her glasses—Cassidy's mind had zero theatrical firewall left to separate acting from reality.
 
-"Cut! Reset the fog machine—give me twice the density around the guitar stand for Take Five!" Marcus shouted.
+"Cut! Reset the fog machine—give me twice the density around the guitar stand for Take Five!" Marcus shouted, slapping the side of the camera magazine. "And hair and makeup, blot Cassidy's cheeks before we move the dolly in for her close-up—she's sweating right through the powder!"
 
-Ryan didn't wait half a second for the camera dolly to brake.
+She wasn't sweating.
+
+Ryan didn't wait half a second for the camera dolly to brake, and he didn't wait for the stylist hovering with a powder puff.
 
 ![Between takes inside the Chicago brick loft as a crew member refills dry-ice fog, Ryan stands beside Cassidy holding her left hand protectively above her matte-black synthesizer while glaring back at the director and Arthur Pembrook.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-05-cut-between-takes-ryan-rushing-back-hand-squeeze.jpg#fullwidth)
 
-Spinning on his heel before the playback tape had even clicked off, Ryan strode straight back across the puddled concrete to the Vektron stand and covered Cassidy's left hand with both of his own right above the synthesizer panel.
+Spinning on his heel before the playback tape had even clicked off, Ryan strode straight back across the puddled concrete past the makeup assistant to the Vektron stand, stepped right into Cassidy's line of sight to block Video Village, and covered Cassidy's ice-cold left hand with both of his own right above the synthesizer panel.
 
-Her fingers were ice-cold and trembling perceptibly against the black metal chassis.
+Up close behind her round wire-frame lenses, Cassidy's pupils were dilated wide against the steel-blue spots, a single hot tear cutting a clean track down her left cheekbone while her breath hitched silently through her nose.
 
-"I'm right here, Cass," Ryan said softly, squeezing her knuckles with firm, steady pressure while turning his head to glare daggers across the wet floor at Marcus Bell and Arthur Pembrook conferring beside the camera magazine. "It's just blocking marks on concrete. You know I'm not going anywhere, right? Look at my coat sleeve—I'm right here."
+"I'm right here, Cass," Ryan whispered fiercely, squeezing her knuckles with firm, steady pressure while turning his head to glare daggers across the wet floor at Marcus Bell and Arthur Pembrook conferring beside the camera magazine. "It's just yellow tape marks on warehouse concrete. Look at my coat sleeve—I didn't go anywhere."
 
-"Every time you pass the guitar stand and don't pick it up," Cassidy whispered, her voice barely audible beneath the hiss of the crewman pouring fresh dry-ice pellets into the fogger drum behind them, "my chest feels like the floor is dropping out."
+"I saw your back," Cassidy whispered, her fingers clamping onto his thumbs with bruising strength beneath the hiss of the crewman pouring fresh dry-ice pellets into the fogger drum behind them. "You walked past the guitar stand without picking it up, and the music played, and I sang the words, and you turned around and walked to the door."
+
+"Never in real life," Ryan promised softly, holding her hand firm until the rapid flutter of her pulse against his thumb dropped one notch, then two. "Not on Progress Street, not on a tour bus, not anywhere. When they turn these lights off tonight, we walk out to the van together."
 
 "Tell them we have enough coverage," Ryan said, starting to raise his voice toward the dolly track. "Four takes is plenty—"
 
@@ -794,7 +808,7 @@ The steel door swung open, and Holly stepped inside carrying her thick yellow le
 
 "Not an inch," Holly said, pulling the dressing-room door shut behind her to cut off the hallway noise. "Ray Dalton and two of the guys from Iron Ridge even walked down the hall with me from Dressing Room 1 and asked him face-to-face. Ray told him his crew already had two drum risers and an extra stereo keyboard line patched on the main deck so you four could come back out during Iron Ridge's encore and jam for the last fifteen minutes of the night."
 
-Ryan looked up from his fretboard. Ray Dalton and Iron Ridge were old family friends from home, seasoned heartland-rock veterans who had watched the O'Connells and Wrights grow up in Blacksburg and had personally used their headliner clout to bring The Stardust Engine out on this forty-city autumn arena run so the five cousins wouldn't get eaten alive on the road alone.
+Ryan looked up from his fretboard. None of the five of them were related to Ray Dalton by blood, yet he had been Uncle Ray to all five cousins since they were toddlers in Montgomery County—their regular seventies babysitter back before he broke into the music business himself with Iron Ridge, and the very reason the kids had picked up instruments and dreamed of playing music in the first place, following right in Uncle Ray's footsteps. Uncle Ray had personally used his headliner clout with Apex Records to insist that The Stardust Engine be his opening act on this forty-city autumn arena run—treating the tour as a real-world mentoring session so the five cousins could learn the ropes of arena touring alongside someone they trusted completely instead of getting eaten alive on the road alone.
 
 "What did Pembrook say?" Ryan asked.
 
@@ -806,7 +820,7 @@ Tyler tapped his drumsticks sharply against his knee, his brow darkening. "He's 
 
 Ryan felt his shoulders stiffen. "What kind of mixing notes?"
 
-"The kind where I don't trust them within ten feet of Cassidy's synthesizer faders," Holly said grimly. "I'm walking out to the Front-of-House mixing island on the arena floor for the entire thirty minutes. I'm going to stand right behind the board engineer's stool with my stopwatch and write down every single channel move he makes. If he touches her levels or tries to claim you ran thirty seconds over curfew, I want every timestamp in ink."
+"The kind where I don't trust them within ten feet of Cassidy's synthesizer faders," Holly said grimly. "I'm walking out to the Front-of-House mixing island—slightly right of center behind the rear rows of floor folding chairs—for the entire thirty minutes. I'm going to stand right behind the board engineer's stool with my stopwatch and write down every single channel move he makes. If he touches her levels or tries to claim you ran thirty seconds over curfew, I want every timestamp in ink."
 
 On the couch, Cassidy opened her eyes. Under the harsh white tube light of the cinderblock room, her face looked pale behind her round wire-frame glasses.
 
@@ -828,11 +842,11 @@ Ryan stood up, slung the leather strap of his sunburst guitar over his shoulder,
 
 #### 19:30 CDT — Track 1: *"The Stardust Engine"* (The Sister Introduction & The Sabotaged Leitmotif)
 
-When the upper house lights only dimmed halfway inside Midwest Horizon and the four of them walked out onto the cramped twelve-foot strip of bare unpainted plywood ahead of the heavy black velour curtain hiding Iron Ridge's towering headliner rig, the cavernous arena bowl looked half-asleep and enormous.
+When the upper house lights only dimmed halfway inside Midwest Horizon and the four of them stepped out from behind the Audience-Left stage-wing curtain onto the full-width concert stage pressed back against the North arena-floor entryway tunnel—squeezed onto the cramped twelve-foot strip of bare unpainted plywood ahead of the tall black velour mid-stage curtain hiding Iron Ridge's towering headliner rig—the cavernous stadium bowl looked half-asleep and enormous.
 
-Out beyond the pink and teal glare of the front lighting batten, vast banks of empty maroon seats stretched all the way up into the shadowed steel roof trusses, broken only by a scattering of early arrivals sitting in loose pockets across the lower bowl and a couple dozen curious teenagers leaning on their elbows along the front metal floor barricade. Up in the bright concrete concourse portals, early headliner fans carrying paper soda cups and Iron Ridge tour shirts were only beginning to wander down the aisle steps to look for their rows. A hundred and twenty feet out on the open hockey-floor plywood sat the roped-off Front-of-House mixing island where Holly had taken her post behind the console with her lanyard stopwatch.
+Out beyond the six-foot front security barricade and the pink-and-teal glare of the overhead box trusses, three neat blocks of locked floor-level folding chairs stretched forty rows back across the flat arena floor, surrounded on three sides by vast raked banks of empty maroon stadium seats rising past the glass ribbon of VIP luxury skyboxes into the shadowed steel roof trusses and the dark center-hung four-sided scoreboard. Only scattered clusters of early arrivals sat across the rows of floor folding chairs and the lower bowl, with a couple dozen eager teenagers standing right in front of their first-row chairs along the steel floor barricade. Up in the bright concrete concourse portals, early headliner fans carrying paper soda cups and Iron Ridge tour shirts were only beginning to wander down the stepped bowl aisles and the straight longitudinal floor aisles to look for their rows. A hundred and twenty feet out, positioned slightly right of center directly behind the rear rows of floor folding chairs and ahead of the South lower bowl, sat the roped-off Front-of-House mixing island where Holly had taken her post behind the console with her lanyard stopwatch.
 
-Cassidy stepped behind her matte-black two-tier Vektron synthesizer rack at Stage-Right, adjusting the black vocal boom microphone angled cleanly to mouth height before her glasses. Behind them, Tyler climbed onto the compact wooden drum riser and Evan planted his boots beside his bass cabinet.
+Cassidy stepped behind her matte-black two-tier Vektron synthesizer rack on the Audience-Left side of the apron—just ten feet outside the open black side curtain where Iron Ridge's monitor engineer Gordy sat at Monitor World—adjusting the black vocal boom microphone angled cleanly to mouth height before her glasses. Behind them, Tyler climbed onto the compact wooden drum riser and Evan planted his boots beside his bass cabinet toward the Audience-Right side of the deck.
 
 Ryan walked straight up to his black center-stage vocal microphone stand, planted his canvas sneakers wide on the bare plywood, looked once toward the tinted glass of the upper VIP skybox where Pembrook's radio program directors were watching, and spoke clearly into the live microphone capsule so there could never again be an ounce of confusion anywhere in America about who stood beside him:
 
@@ -880,9 +894,9 @@ By the time all four of them locked together on the final crashing chorus at sev
 
 #### 19:35 CDT — Track 2: *"Neon Hearts"* (The Gold Watch & Fifteen Beats Faster)
 
-Before the final cymbal wash of *"The Stardust Engine"* had even finished decaying into the rafters, Ryan caught movement in the Stage-Right wing shadow under the glowing red *EXIT* sign.
+Before the final cymbal wash of *"The Stardust Engine"* had even finished decaying into the rafters, Ryan caught movement in the Audience-Right stage-wing shadow behind Evan's bass stack, keeping well clear of Gordy's Monitor World desk over on the opposite Audience-Left wing.
 
-Arthur Pembrook had stepped right up to the edge of the heavy black side curtain—close enough for every musician on the plywood apron to see him—lifting his left wrist and tapping two impatient fingers against the face of his gold watch while glaring straight at Ryan over the *"my sister"* introduction.
+Arthur Pembrook had stepped right up to the gap in the heavy black side-masking curtain beside the stage-manager tech rack—close enough for every musician on the plywood apron to see him—lifting his left wrist and tapping two impatient fingers against the face of his gold watch while glaring straight at Ryan over the *"my sister"* introduction.
 
 ![From the Stage-Right wing under the glowing red EXIT sign on the right, Arthur Pembrook taps his gold wristwatch impatiently while Cassidy at her synth boom mic, Ryan at his center guitar mic, Evan, and Tyler launch into Track 2 before the sparse early arena bowl.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-03-track2-neon-hearts-pembrook-gold-watch.jpg#fullwidth)
 
@@ -940,7 +954,7 @@ When the arrangement dropped down to Tyler's pulsing four-on-the-floor kick drum
 
 ![1989 concert photograph of Ryan raising both hands high overhead behind his center vocal mic stand to rally the front-barricade clap-along while Cassidy sings into her synth boom mic on the left and Tyler and Evan drive the groove.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t3-s06-ryan-overhead-clapalong-breakdown.jpg#fullwidth)
 
-Just inside the black side curtain on the Stage-Right cinderblock wall, however, Arthur Pembrook wasn't watching the crowd clap along. With the black receiver of the conduit-fed house wall telephone pressed tight to his right ear—connected to the Apex promo rep upstairs in the VIP lounge—Pembrook checked his gold watch again, his expression hard and impatient for the ballad salvage pivot coming up next on line four.
+Just inside the black side-masking curtain in the Audience-Right truss wing, however, Arthur Pembrook wasn't watching the floor rows stand up and clap along. With the black receiver of the wired production house telephone mounted inside the black stage-manager road-case rack pressed tight to his right ear—connected to the Apex promo rep upstairs in the VIP lounge—Pembrook checked his gold watch again, his expression hard and impatient for the ballad salvage pivot coming up next on line four.
 
 ![From the Stage-Right wing cinderblock wall under the red EXIT sign, Arthur Pembrook holds the handset of a conduit-fed black wall telephone to his ear while checking his gold watch as The Stardust Engine finishes Track 3 on the plywood stage to the left.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t3-s05-lower-bowl-rising-pembrook-wing-intercom.jpg#fullwidth)
 
@@ -954,36 +968,32 @@ Every warm pink, amber, and magenta PAR lamp overhead snapped dark at once—plu
 
 ![Wide 1989 arena photograph as warm lights snap off, isolating Cassidy at her synth boom mic and Ryan at his center guitar mic inside two stark vertical shafts of cold steel-blue spotlight before the steadily filling lower bowl.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s02-lights-drop-cold-blue-piano-intro.jpg#fullwidth)
 
-Ryan saw what happened to his sister in the very first measure of Track 4: ["If You Walked Away"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-04-if-you-walked-away-live-in-chicago).
+When the first icy piano chord of Track 4 (["If You Walked Away"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-04-if-you-walked-away-live-in-chicago)) rang out under those two stark blue beams, Ryan felt his own jaw tighten—it was the exact same cold steel-blue color temperature as the West Loop brick warehouse three hours earlier.
 
-It was the exact same cold steel-blue color temperature as the West Loop brick warehouse three hours earlier.
+Ten feet away behind his center microphone stand, however, wrapped inside the loud wash of his own angled guitar monitor wedge, Ryan initially thought Cassidy's practiced classical piano mask was holding steady through the opening verse. Her spine stayed upright behind her two-tier Vektron rack, and seventeen years of muscle memory placed every weighted minor-key chord inversion right on the beat—giving no hint over the stage speakers yet that having her *"Stardust Engine"* leitmotif stripped out of the house PA with Holly a hundred and twenty feet out at Front-of-House had just collided head-on with fourteen afternoon camera takes of watching her brother turn his back and walk out a steel exit door.
 
-Even from ten feet across the plywood deck, Ryan could see the sudden sheen of cold sweat break out along Cassidy's forehead and the rigid, locked angle of her wrists hovering over the lower weighted piano tier. With Holly a hundred and twenty feet out on the floor instead of standing ten feet away in the Stage-Left wing, Cassidy had already spent eleven minutes fighting the acoustic disorientation of having her *"Stardust Engine"* leitmotif stripped out of the house PA—and now she had to sing *"If You Walked Away"* live on stage for the first time in her life, with every cell in her body dragging her straight back to fourteen afternoon takes of watching Ryan turn his back and walk out a steel exit door.
+![Medium 1989 concert photograph under cold steel-blue spotlights showing Cassidy pale and stricken behind her round glasses and synth boom mic as abandonment terror floods over her while Ryan plays at his center guitar mic.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-07-track4-cold-blue-spotlights-abandonment-terror.jpg#fullwidth)
 
-![Medium 1989 concert photograph under cold steel-blue spotlights showing Cassidy pale and stricken behind her round glasses and synth boom mic as abandonment terror floods over her while Ryan watches anxiously from his center guitar mic.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-07-track4-cold-blue-spotlights-abandonment-terror.jpg#fullwidth)
-
-Ryan knew his sister's mind as intimately as he knew his own pulse. Up until one-thirty this afternoon, *"If You Walked Away"* had been nothing more than a harmless eighties radio breakup song on studio tape. Tonight, under those two freezing blue beams while Apex pushed its fake husband-and-wife melodrama in front of fifteen radio directors upstairs, Cassidy's autism left zero theatrical distance between the lyric and her real life—singing those verses out loud felt like living inside a waking nightmare where Ryan walked off the stage and left her stranded alone in the roar.
+Up until one-thirty this afternoon, *"If You Walked Away"* had been nothing more than a harmless eighties radio breakup song on studio tape. Tonight, under those two freezing blue beams while Apex pushed its fake husband-and-wife melodrama in front of fifteen radio directors upstairs, Cassidy's autism left zero theatrical distance between the lyric and her real life—singing those verses out loud felt like living inside a waking nightmare where Ryan walked off the stage and left her stranded alone in the roar:
 
 > *"They build these walls so high and steep*
 > *With promises they never keep*
 > *But we have a fortress, strong and true*
 > *I'm safe as long as I have you..."*
 
-Ten feet inside the dark Stage-Left wing curtain, seated behind the glowing green VU meters of Iron Ridge's massive forty-channel monitor desk, Ray Dalton's veteran bearded monitor engineer Gordy abruptly sat bolt upright on his work stool and pressed his right hand hard against the earcup of his closed-back cue headphones.
+Twelve feet away on the open Audience-Left wing deck—tucked just behind the left edge of the mid-stage black curtain right at the top of the Audience-Left five-step rear stairs, sixty feet across the stage from where Arthur Pembrook stood over on the opposite Audience-Right wing—Uncle Ray's veteran bearded monitor engineer Gordy became the very first person backstage, and the first person anywhere in the arena, to realize something was seriously wrong with Cassidy.
 
-![From the Stage-Left monitor wing on the left looking across the stage toward the audience on the right, bearded monitor engineer Gordy presses one hand tight to his cue headphones in alarm as he hears Cassidy's ragged breathing between vocal phrases while Ryan glances anxiously across from center stage.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s05-gordy-cue-headphones-catching-breath-hitch.jpg#fullwidth)
+![From the Audience-Left Monitor World wing looking diagonally across the stage toward the audience, bearded monitor engineer Gordy presses one hand tight to his closed-back cue headset in alarm as he hears Cassidy quietly starting to cry between vocal phrases before anyone on stage can hear it over the wedges.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s05-gordy-cue-headphones-catching-breath-hitch.jpg#fullwidth)
 
-Out in the main arena bowl, the Front-of-House vocal noise gate automatically muted Cassidy's microphone channel between sung lines so the crowd heard only clean piano and smooth vocal sustain. Inside Gordy's pre-fader cue mix at Stage-Left, however, there was no noise gate—and between every single line of the second verse, Gordy was hearing twenty-two-year-old Cassidy gasping for air in shallow, ragged hitches on the edge of full hyperventilation.
+Out in the main stadium bowl, the Front-of-House vocal noise gate automatically muted Cassidy's microphone channel between sung lines so the crowd heard only clean piano and smooth vocal sustain, and out on the plywood apron the hundred-and-five-decibel stage wedges drowned out every quiet breath ten feet away from Ryan. Inside Gordy's isolated, un-gated pre-fader cue headset at Monitor World, however, Cassidy's vocal mic was soloed raw in his ears—and right in the middle of the second verse, before Ryan or the twins on stage had caught a single crack in her sung notes, Gordy sat bolt upright on his work stool and pressed his right hand hard against his earcup. Between every sung phrase, twenty-two-year-old Cassidy was quietly starting to cry, taking shallow, ragged gasps in the dark as she fought desperately with everything she had to hold her voice together.
 
-Coming out of the clean keyboard solo in the bridge at two-forty-five, Ryan heard Cassidy's voice crack directly inside his floor monitor wedge.
+Out on the stage deck, it took until two-forty-five—coming out of the clean keyboard solo in the bridge—for Cassidy's distress to break loud enough to punch through Ryan's floor monitor wedge.
 
 ![Tight close-up under stark steel-blue stage light of Cassidy behind her round wire-frame glasses and vocal boom microphone as tears spill down her cheeks and her vibrato splinters into shallow, panicked breaths on the final chorus.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s03-bridge-shallow-breath-splinter.jpg#fullwidth)
 
-It wasn't a slip of pitch or breath support. As she sang the final chorus—*"If you walked away / My world would fall apart"*—her clear soprano vibrato splintered into a high, exposed tremor. She was staring straight across the plywood deck at Ryan with wide, swimming eyes, her chest rising and falling in rapid, panicked gasps as if the air in the arena had turned to crushed glass.
+It wasn't a slip of pitch or breath support. As she sang the final chorus—*"If you walked away / My world would fall apart"*—her clear soprano vibrato splintered into a high, exposed tremor, tears spilling past her round wire-frame glasses as her chest rose and fell in rapid, panicked gasps. When the final blue-lit piano chord decayed and she leaned toward her boom microphone to whisper the quiet coda—*"Don't walk away... Thank you so much"*—her voice broke audibly on the last word, followed by a tiny, choked sob before she jerked her chin back from the capsule.
 
-When the final blue-lit piano chord decayed and she leaned toward her boom microphone to whisper the quiet coda—*"Don't walk away... Thank you so much"*—her voice broke audibly on the last word, followed by a tiny, choked intake of breath before she jerked her chin back from the capsule.
-
-Ryan was the first person on stage to catch it.
+On stage, Ryan was the very first band member to realize something was wrong with his sister—catching that micro-fracture in her voice before Evan or Tyler back on the rhythm risers even knew she wasn't just leaning into an emotional ballad.
 
 ![Under cold steel-blue stage lighting, Ryan grips the volume knob of his cherry-sunburst guitar behind his center mic stand—just about to turn and flash the family's coded stop signal to alert twins Evan and Tyler as Cassidy trembles behind her synth boom mic—right as Arthur Pembrook already strides through the Stage-Right EXIT doorway.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s04-ryan-coded-stop-signal-to-twins.jpg#fullwidth)
 
@@ -1033,11 +1043,11 @@ Ten feet behind Cassidy's riser inside the dark Stage-Left monitor wing, however
 
 Standing right behind Gordy's stool at the monitor console were Ray Dalton himself and Iron Ridge's six-foot-five, two-hundred-and-eighty-pound security chief, Mac Kowalski. Having heard Cassidy hyperventilating and crying between every single chorus inside his pre-fader cue headphones, Gordy slammed his palm down on the flashing white Front-of-House Clear-Com call strobe and barked straight into his boom headset while Ray pointed decisively down the concrete backstage hallway, sending Mac Kowalski moving down the corridor at a fast, heavy clip.
 
-A hundred and twenty feet out in the center of the arena floor, the white call-beacon strobe on the Front-of-House intercom box flashed bright beside Holly's elbow.
+A hundred and twenty feet out behind the rear rows of floor folding chairs at the right-of-center Front-of-House mixing island, the white call-beacon strobe on the intercom box flashed bright beside Holly's elbow.
 
 ![At the mid-floor Front-of-House mixing pit gate, twenty-year-old Holly O'Connell drops the wired Clear-Com handset, clutches her yellow legal pad and lanyard stopwatch against her olive vest, and bolts into a dead sprint up the side floor aisle toward backstage.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s04-holly-sprinting-from-foh-aisle.jpg#fullwidth)
 
-Holly snatched the black intercom handset to her ear for four seconds, heard Gordy's warning, dropped the handset straight back onto its hook without wasting a breath on the house engineer, clutched her yellow legal pad and stopwatch tight against her olive vest, and bolted out the mixing-pit gate into a flat-out sprint down the side floor Vomitory tunnel toward backstage.
+Holly snatched the black intercom handset to her ear for four seconds, heard Gordy's warning, dropped the handset straight back onto its hook without wasting a breath on the house engineer, clutched her yellow legal pad and stopwatch tight against her olive vest, and bolted out the mixing-pit gate into a flat-out sprint straight forward up the outer floor aisle past forty rows of folding chairs, ducking behind the black stage-side masking curtain into the North floor-entryway backstage tunnel.
 
 Down in the cinderblock corridor underneath the lower bowl, forty-five seconds before Track 5 ended overhead, Mac Kowalski cleared two catering runners out of the hallway outside Dressing Room 3 while breathless Holly reached inside the open steel doorway, flipped the wall toggle to kill the buzzing overhead fluorescent tubes, and clicked on the single warm amber table lamp in the far corner.
 
@@ -1132,15 +1142,15 @@ Willing the second hand forward one measure at a time, all four of them came dow
 
 The millisecond the front lighting batten dropped to dark intermission blue while the packed arena bowl thundered on its feet, Ryan didn't wave and he didn't bow.
 
-He yanked the right-angle quarter-inch plug straight out of his guitar jack, thrust the cherry-sunburst guitar blindly into Gordy's waiting hands just inside the Stage-Left wing, and wrapped his left arm solidly around Cassidy's waist the exact instant they cleared the heavy black velour side curtain out of sight of the crowd.
+He yanked the right-angle quarter-inch plug straight out of his guitar jack, thrust the cherry-sunburst guitar blindly into Gordy's waiting hands just inside the Audience-Left Monitor World wing curtain, and wrapped his left arm solidly around Cassidy's waist the exact instant they cleared the heavy black velour side curtain out of sight of the crowd.
 
 ![Split second behind the heavy Stage-Left black velour curtain as arena applause roars outside: Ryan holds a tearful Cassidy upright in his left arm while she clamps her hands over her ears, handing his unplugged cherry-sunburst guitar off to bearded engineer Gordy as twins Evan and Tyler close in beside them.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s04-behind-curtain-catch-gordy-guitar-handoff.jpg#fullwidth)
 
 The second the heavy velvet fell shut behind them, Cassidy's legs gave out completely.
 
-She didn't even make it down the three rubber-matted wooden stage steps on her own feet. A raw, broken sob tore out of her chest as her round wire-frame glasses slipped askew across the bridge of her nose and one hand clamped hard over her ear, her entire frame convulsing against Ryan's ribs as the dam she had held shut since Track 4 shattered all at once.
+She didn't even make it down the five rubber-treaded rear stage steps behind the backdrop curtain on her own feet. A raw, broken sob tore out of her chest as her round wire-frame glasses slipped askew across the bridge of her nose and one hand clamped hard over her ear, her entire frame convulsing against Ryan's ribs as the dam she had held shut since Track 4 shattered all at once.
 
-"I've got you, Cass, I've got you," Ryan breathed into her hair. Without wasting a second letting her knees hit the wood, Ryan hooked his right arm securely underneath both of her knees and wrapped his left arm firmly around her upper back, lifting his sister clean off her feet in a solid deadlift cradle carry down the rubber-matted steps onto the concrete hallway floor, where Evan and Tyler vaulted off the back of the drum riser and closed in tight on either side of them like a four-person phalanx.
+"I've got you, Cass, I've got you," Ryan breathed into her hair. Without wasting a second letting her knees hit the wood, Ryan hooked his right arm securely underneath both of her knees and wrapped his left arm firmly around her upper back, lifting his sister clean off her feet in a solid deadlift cradle carry down the rubber-treaded stage stairs onto the concrete floor and straight through the wide North arena-floor entryway tunnel into the under-bowl cinderblock corridor, where Evan and Tyler hurried down the steps right behind them and closed in tight on either side like a four-person phalanx.
 
 ![In the painted cinderblock backstage corridor of The Midwest Horizon Arena, Ryan carries a sobbing Cassidy completely off the floor in a protective deadlift cradle carry—her round wire-frame glasses tilted askew across her nose as tears stream down her cheeks—flanked closely by twins Evan and Tyler toward the open number 3 steel door held by twenty-year-old Holly and guarded by Mac Kowalski.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s04b-ryan-deadlift-carrying-cassidy-to-door3.jpg#fullwidth)
 
@@ -1200,19 +1210,19 @@ Looking up into her older brother's wet eyes, Cassidy gave one small, trembling,
 
 **Date:** 1989-10-14 at 22:45 America/Chicago
 
-![At 10:45 PM inside Ray Dalton's backstage production office in Chicago, forty-six-year-old Ray Dalton leans calmly beside a glowing red-LED speakerphone connecting Century City entertainment attorney David Gideon while Ryan stands beside twenty-year-old Holly writing Gideon's direct number on her yellow legal pad, pale Arthur Pembrook folds his Sunset Boulevard thermal fax in defeat, and Mac Kowalski blocks the closed door.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg)
+![At 10:45 PM inside Uncle Ray Dalton's backstage production office in Chicago, forty-six-year-old Ray Dalton leans calmly beside a glowing red-LED speakerphone connecting Century City entertainment attorney David Gideon while Ryan keeps a protective arm around Cassidy in her gray crewneck sweater, twenty-year-old Holly writes Gideon's direct private line on her yellow legal pad, twins Evan and Tyler stand behind their cousins, pale Arthur Pembrook holds his Sunset Boulevard thermal fax in defeat, and Mac Kowalski blocks the closed door.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg)
 
 #### October 14, 1989 (22:45 CDT) — The Speakerphone in Dressing Room 1
 
 Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the concrete cinderblock stairwell like distant summer thunder.
 
-Cassidy was asleep on the low fabric sofa inside Dressing Room 3 beneath Ryan's heavy wool coat, her breathing finally deep and even while Evan and Tyler sat quietly beside her tuning acoustic guitars with the volume rolled to zero. Out in the cinderblock corridor, however, Arthur Pembrook had not gone back to his hotel.
+Cassidy was finally breathing evenly again, though she was still pale and quiet behind her round glasses in her gray crewneck sweater, staying tucked right against Ryan's side as all five cousins—Ryan, Cassidy, Holly, Evan, and Tyler—stepped out of Dressing Room 3 together so Cassidy wouldn't have to be separated from her brother for a single second before heading out to the tour van. Out in the cinderblock corridor, however, Arthur Pembrook had not gone back to his hotel.
 
 The moment the headlining band—Ray Dalton and Iron Ridge, the platinum heartland-rock veterans whose sold-out forty-city arena run was bankrolling Apex Records' entire fourth-quarter balance sheet—walked off the Stage-Left ramp with sweat-soaked towels draped around their necks, Pembrook stepped out of the production office doorway waving three curled pages of thermal fax paper from Sunset Boulevard.
 
-"Don't bother loading your keyboard racks onto the semi tonight, O'Connell!" Pembrook snapped as Ryan and Holly stepped out into the hallway to thank Gordy and Mac Kowalski before loadout. "I just got off the phone with Business Affairs in Los Angeles! Do you have any idea how much retail marketing money you just set on fire out there on a live twenty-four-track remote truck?!"
+"Don't bother loading your keyboard racks onto the semi tonight, O'Connell!" Pembrook snapped, blocking all five cousins in the fluorescent hallway before they could reach Gordy and Mac Kowalski. "I just got off the phone with Business Affairs in Los Angeles! Do you have any idea how much retail marketing money you just set on fire out there on a live twenty-four-track remote truck?!"
 
-Ryan stopped beside Mac Kowalski's massive shoulder, keeping his voice low so it wouldn't carry through the closed steel door behind him. "We played seven songs in twenty-nine minutes and forty seconds, Arthur. Holly timed every downbeat from the Front-of-House pit."
+Beside Ryan's ribs, Cassidy went rigid, her fingers twisting hard into the front of Ryan's plaid flannel shirt as Evan and Tyler immediately stepped up on either side of their cousins. Ryan kept his right arm steady around Cassidy's shoulder and held his voice low and level. "We played seven songs in twenty-nine minutes and forty seconds, Arthur. Holly timed every downbeat from the Front-of-House pit."
 
 "I'm not talking about the clock!" Pembrook hissed, slapping the curled thermal fax with the back of his fingers. "*'And this is my sister, Cassidy!'* Straight into an open live microphone with twenty-four tracks of two-inch master tape rolling in the dock! Two and a half years Creative Services spent building the husband-and-wife mystery around *Electric Color* and *Neon Hearts*, and you blow the whole angle sky-high into a live Chicago arena PA without clearing a syllable of stage banter with A&R! Los Angeles is drafting a formal tour-support suspension and a fifty-thousand-dollar breach-of-publicity chargeback effective Monday morning!"
 
@@ -1220,13 +1230,21 @@ Down the corridor, the heavy oak door of Dressing Room 1 swung wide open.
 
 Ray Dalton stepped out into the fluorescent light still wearing his sweat-darkened denim stage vest, wiping guitar rosin off his knuckles with a white cotton bar towel. Behind him stood Gordy with his coiled Clear-Com headset slung over one shoulder.
 
-Ray Dalton was forty-six years old, born and raised three miles outside Blacksburg off Route 460. Back in the late seventies, before Iron Ridge had ever cut a gold record, Ray had bought guitar strings alongside Daniel O'Connell at the downtown hardware counter and watched Ryan, Cassidy, Holly, Evan, and Tyler waddle across Aunt Martha Wright's front lawn in grass-stained sneakers when they were barely tall enough to reach a piano bench.
+Ray Dalton was forty-six years old, born and raised three miles outside Blacksburg off Route 460—and even though he didn't share a drop of biological blood with the O'Connells or the Wrights, all five cousins had affectionately called him Uncle Ray since they were little kids in the seventies. Back before Iron Ridge had ever cut a record or played outside Southwest Virginia, young Ray had been their regular babysitter on Draper Road and at Aunt Martha's farmhouse, teaching them their very first chords after bedtime stories and inspiring all five of them to get into music in the first place so they could follow in Uncle Ray's footsteps. Three Novembers earlier at Aunt Martha's kitchen table, Uncle Ray had plugged his road fax into the kitchen wall jack and paid out of his own pocket to put his Century City attorney David Gideon on the telephone to guide seventeen-year-old Holly through drafting their one-dollar partnership shield—checking every faxed page with his and his paralegal's eyes in a mentorship that had inspired Holly to pursue a career in law—and Ray had insisted on making The Stardust Engine his opening act on this forty-city arena tour specifically as a mentoring session so the kids could learn the ropes with someone they trusted.
 
-Ray didn't raise his voice. He didn't have to.
+Uncle Ray didn't raise his voice. He didn't have to.
 
-"Step inside my production office for thirty seconds, Arthur," Ray said calmly, holding the adjacent door open with one boot. "You too, Ryan. Bring your little sister."
+"Step inside my production office for thirty seconds, Arthur," Ray said calmly, holding the adjacent door open with one boot.
 
-Pembrook blinked, instantly switching to his sycophantic executive tone as he followed Apex's biggest cash cow into the carpeted production room. "Ray, great show tonight—nineteen thousand paid at the box office! Look, don't trouble yourself with opening-act label housekeeping, Business Affairs is handling—"
+Then Uncle Ray turned toward the five cousins, and every trace of steel left his face at once. He knew better than anyone on Earth than to separate Cassidy from Ryan after an overload like tonight—and having watched Cassidy grow up since she was small, he knew just as clearly that if an older adult asked her into a closed office right after a label executive had been shouting threats in the hallway, sheer terror that she or her family were in trouble would send her straight into a second meltdown unless he took that fear off the table first.
+
+"Cassidy, sweetheart—look at Uncle Ray for a second," Ray said very gently, keeping his tone warm, slow, and completely plain. "Listen to me carefully: nobody from The Stardust Engine is in trouble. Not you, not Ryan, not Holly, not Evan, and not Tyler. None of you did a single thing wrong tonight. Okay?"
+
+Behind her glasses, Cassidy's tight shoulders dropped half an inch against Ryan's chest, and she gave Uncle Ray a small, shaky nod.
+
+"Come on in here with Ryan and Holly and the boys so both sisters and all five of you stay right together while we settle this," Ray added softly, gesturing Ryan—with Cassidy tucked securely under his arm—alongside Holly, Evan, and Tyler into the quiet, carpeted production room.
+
+Pembrook blinked, instantly switching to his sycophantic executive tone as he followed Apex's biggest cash cow inside. "Ray, great show tonight—nineteen thousand paid at the box office! Look, don't trouble yourself with opening-act label housekeeping, Business Affairs is handling—"
 
 "Shut the door, Mac," Ray said.
 
@@ -1240,7 +1258,7 @@ Ray tossed his bar towel onto the equipment trunk, leaned across the laminated p
 
 All the color vanished from Arthur Pembrook's face in half a second. Across every executive dining room from Sunset Boulevard to Sixth Avenue, there wasn't a music-business vice president alive who didn't recognize the voice of entertainment attorney David Gideon—or know what happened to a record company's quarterly stock price the morning a David Gideon demand letter hit the trade papers.
 
-"Arthur Pembrook from Apex A&R is standing right across the desk from me, David," Ray Dalton said conversationally, resting both calloused hands on the edge of the table while looking straight into Pembrook's eyes, "alongside Ryan and Holly O'Connell. Arthur was just explaining how Apex Business Affairs wants to pull tour support and fine a twenty-five-year-old kid fifty grand because he introduced his own sister as his sister on a concert stage—right after Arthur's Front-of-House engineer sabotaged her keyboard faders and nearly put her in the hospital on Track Four."
+"Arthur Pembrook from Apex A&R is standing right across the desk from me, David," Ray Dalton said conversationally, resting both calloused hands on the edge of the table while looking straight into Pembrook's eyes, "alongside all five of the kids—Ryan, Cassidy, Holly, Evan, and Tyler. Arthur was just explaining how Apex Business Affairs wants to pull tour support and fine a twenty-five-year-old kid fifty grand because he introduced his own sister as his sister on a concert stage—right after Arthur's Front-of-House engineer sabotaged her keyboard faders and nearly put her in the hospital on Track Four."
 
 Pembrook's mouth opened and closed without a sound. "Ray—wait a minute, wait just a damn minute, nobody put anybody in the hospital, that's a standard promotional image clause—"
 
@@ -1260,23 +1278,23 @@ Pembrook looked at Ray Dalton's unblinking eyes, looked at Mac Kowalski blocking
 
 "And *'If You Walked Away'* is off their live setlist permanently," Holly spoke up clearly from beside Ryan's elbow, holding her open legal pad and chrome stopwatch steady against her hip. "And your Front-of-House engineer doesn't touch Channel 9 through Channel 14 on Cassidy's synthesizer sub-snake for the rest of the tour."
 
-*"I didn't catch the young lady's name, Ray,"* David Gideon said over the speakerphone, a sudden note of genuine professional interest warming his crisp baritone.
+*"Good evening, Holly,"* David Gideon said over the speakerphone, an unmistakable note of warm familiarity and mentor's pride entering his crisp baritone at the sound of her voice. Ever since Uncle Ray had first introduced the kids over Aunt Martha's kitchen telephone in November 1986, Holly had faxed her typed partnership minutes, her eighteenth-birthday ratification addendum, and every copyright worksheet straight to Gideon's Century City office so he or his senior paralegal could verify with their own eyes that she had every clause written down accurately—though until tonight, five college kids from Blacksburg had never asked Gideon to step onto the record against Apex on a formal litigation retainer. *"Still keeping cleaner logs than half the associates on my floor, I hear. How are Ryan, Cassidy, Evan, and Tyler holding up in there?"*
 
-"That's Holly O'Connell, David," Ray said, the corner of his mouth lifting for the first time all night. "Twenty years old. Drafted their five-way Virginia intellectual-property cross-license out of the college library stacks when she was seventeen so Apex couldn't touch their band name."
+"We're all right here together, Mr. Gideon," Holly answered steadily, glancing warmly toward Cassidy tucked under Ryan's arm. "And I'll have tonight's timestamped Front-of-House console audit faxed to your paralegal desk before we leave the building so your office can verify my notes."
 
-A quiet, appreciative chuckle came over the line from Century City. *"Is that a fact? Miss O'Connell, what are you studying back in Virginia when you aren't auditing Front-of-House mixing consoles with a stopwatch?"*
+A quiet, appreciative chuckle came over the line from Century City. *"I wouldn't expect anything less from you, Holly. Remind me—you're sitting for the LSAT in December to start at Commonwealth Polytechnic's School of Law next fall, aren't you?"*
 
-"Pre-law and business administration at Commonwealth Polytechnic Institute, Mr. Gideon," Holly answered politely, her posture straight. "I sit for the LSAT in December to start my J.D. at CPI School of Law next fall."
+"December second, Mr. Gideon," Holly said, her posture straight. "Ever since you stopped me on that faxed signature page in Aunt Martha's kitchen because I was seventeen and needed Mom and Dad to co-sign beside my Progress Street residency papers, I haven't wanted to study anything else."
 
-*"Good,"* David Gideon said decisively. *"First: as of ten-fifty-two Central Time tonight, Mr. Pembrook, please advise Apex Business Affairs that Gideon, Steinberg & Associates represents The Stardust Engine jointly alongside Iron Ridge on all label communications—pro bono through the remainder of this tour leg. Second: Miss O'Connell, take down my private direct number from Ray's desk before you leave that room. The afternoon your first-semester law schedule is posted next August, you call my office directly. My firm doesn't believe in unpaid student internships—if you're sharp enough to draft a partnership shield at seventeen, I'll put you to work auditing major-label royalty ledgers from Virginia on a real W-2 law-clerk payroll while you earn your degree."*
+*"Best two hours of consultation Ray ever talked me into,"* David Gideon said decisively. *"Now listen carefully, both of you. First: up to tonight I've only been checking Holly's faxed drafts from the sidelines—as of ten-fifty-two Central Time tonight, Mr. Pembrook, please advise Apex Business Affairs that Gideon, Steinberg & Associates formally steps onto the record representing The Stardust Engine directly alongside Iron Ridge on all label communications, completely pro bono through the remainder of this tour leg. Second: Holly, write down my private direct partner line off Uncle Ray's desk before you leave that room. The afternoon your first-semester law schedule is posted next August, you call me directly. My firm doesn't believe in unpaid student internships—you've already been sending my paralegal cleaner contract drafts than second-year law clerks for three years, so while you earn your J.D. in Virginia, I'm putting you on a real W-2 law-clerk payroll auditing live major-label royalty ledgers."*
 
-Holly's dark eyes widened just a fraction behind her round glasses before she uncapped her fountain pen and wrote the ten-digit Century City number neatly across the top margin of her legal pad.
+Holly's dark eyes widened just a fraction behind her round glasses before she uncapped her fountain pen and wrote the ten-digit Century City direct line neatly across the top margin of her legal pad.
 
 "Thank you, Mr. Gideon," Holly said steadily. "I'll call you in August."
 
 Pembrook backed out of the production office thirty seconds later without saying another word, disappearing up the concrete service stairs toward the executive elevator bank with his thermal fax buried inside his jacket.
 
-Ray Dalton clicked off the speakerphone, picked up his cotton bar towel, and clapped one warm, calloused hand over Ryan's shoulder. "Go wake your sister up easy and get your gear loaded onto the semi, kids. Gordy's riding Front-of-House behind your console in Minneapolis on Tuesday."
+Ray Dalton clicked off the speakerphone, picked up his cotton bar towel, gave Cassidy a warm, unhurried nod from across the desk without crowding her space, and clapped one calloused hand gently over Ryan's free shoulder. "Go get some warm food in you and let my crew load your gear onto the semi tonight, kids. Nobody's touching your setlist again, and Gordy's riding Front-of-House behind your console in Minneapolis on Tuesday."
 
 ### Part 4: Route 4 from The Law School & The First Century City W-2 Envelope
 
