@@ -592,164 +592,486 @@ Ten feet away by the power distribution boxes, Holly clicked her fountain pen sh
 
 ## Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)
 
-### Part 1: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow
+### Part 1: Take Fourteen in the Brick Loft: The Afternoon Shoot for 'If You Walked Away'
+
+**Date:** 1989-10-14 at 13:15 America/Chicago
+
+![October 14, 1989 at 1:30 PM inside a blacked-out Chicago brick warehouse loft showing a camera assistant holding a Take 1 clapperboard before a 35mm dolly camera while Cassidy behind her matte-black synthesizer and Ryan beside his guitar stand smile calmly in their eyeglasses.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-01-chicago-afternoon-clapperboard-innocent-start.jpg)
+
+#### October 14, 1989 (13:15 CDT) — Blackout Curtains, Prescription Wire-Frames & Take One
+
+Cold Lake Michigan rain water hissed off the garden-sprayer nozzles of two stagehands in rubber boots, leaving dark, mirror-slick puddles across the scarred concrete floor of the third-story West Loop brick warehouse.
+
+Along the tall arched factory windows facing the freight alley, heavy squares of black duvetyne cloth had been gaffer-taped over the glass to turn one-fifteen on a gray Saturday afternoon into artificial midnight. Overhead, a temporary pipe batten hung with steel-blue and violet lighting cans threw sharp diagonal beams through waist-high curls of dry-ice vapor drifting past a rented cast-iron streetlamp prop.
+
+"Camera speeds!" the first assistant cameraman called from behind the twin-magazine thirty-five-millimeter motion-picture camera mounted on steel dolly tracks.
+
+A young slate loader in a denim vest stepped in front of the lens, held up the black-and-white wooden clapperboard marked *SCENE 1 / TAKE 1*, and snapped the hinged stick shut with a dry wooden crack.
+
+Behind her single-tier matte-black Vektron synthesizer on its crossed steel stand, twenty-two-year-old Cassidy O'Connell offered a polite, unguarded smile toward the camera lens. Five feet to her right, twenty-five-year-old Ryan O'Connell stood in a charcoal wool overcoat beside his cherry-sunburst electric guitar resting on a low tubular floor stand, returning a calm nod of his own.
+
+For the first ten minutes of setup, at least, two small mercies had kept the unfamiliar warehouse room bearable.
+
+The first was resting right on the bridges of their noses. Back in the summer of 1987 during the Los Angeles promotional shoots for [*Electric Color*](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color), Apex Records' styling crew had confiscated both Ryan's rectangular frames and Cassidy's round wire-frame eyeglasses five minutes before call time, declaring that television pop stars didn't wear prescription wire-frames and leaving both siblings squinting nearly blind through hot studio fog. After two years of Holly sending relentless, coldly itemized safety memos citing stage-edge trip hazards, Apex Creative Services had finally caved for [*Neon Hearts*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts)—airily acting this afternoon as if nobody on Sunset Boulevard had ever realized the O'Connells actually needed corrective lenses to see across a room.
+
+The second reason Cassidy's shoulders were still relaxed inside the stiff charcoal-tweed blazer the wardrobe stylist had pinned around her lavender knit sweater was the song itself.
+
+Through all eight opening-act arena dates of the fall tour so far—from Pittsburgh and Detroit through last night's loadout in Cleveland—Track Four of *Neon Hearts*, ["If You Walked Away"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-04-if-you-walked-away), had never once been on their thirty-minute live setlist. Back when they had tracked the ballad inside a quiet Los Angeles studio booth in the spring, Cassidy had treated it simply as a harmless, standard late-eighties radio breakup song. Every pop record on top-forty radio carried one slow piano heartbreaker, and on a printed lyric sheet under warm studio headphones, the lines had been nothing more than chord inversions, breath marks, and four-four meter.
+
+Then the heavy fire door behind the playback cart banged open, and Arthur Pembrook marched across the wet concrete carrying a fistful of curling thermal fax pages straight from the hotel business center.
+
+![Arthur Pembrook holding flat sales-chart fax pages beside a 4:3 CRT monitor as a leather-jacketed film director steps between Cassidy and Ryan on the wet brick warehouse floor.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-02-pembrook-stalled-chart-director-blocking.jpg#fullwidth)
+
+"Hold the playback! Cut the tape!" Pembrook barked before the portable reel deck had finished four bars of the piano intro.
+
+Out in the dark cable shadows behind the wheeled road case holding the fourteen-inch color playback monitor, twenty-year-old Holly O'Connell looked up sharply from her yellow legal pad. Beside her, twenty-one-year-old identical twins Evan and Tyler Wright—whom the Los Angeles director had banished behind the camera line an hour ago, leaving an unmanned prop drum kit sitting empty in the rear dry-ice haze so the lens only framed the two O'Connells—straightened up with identical scowls.
+
+Pembrook didn't even glance toward the twins. Slapping the stack of curling thermal fax sheets against the back of his hand beside the television monitor, he gestured the director—a sleek forty-something West Coast commercial shooter named Marcus Bell in a black lambskin jacket and viewfinder loupe—straight onto the wet brick floor between Cassidy and Ryan.
+
+"Sunset Boulevard just pulled the week-four retail SoundScan and national top-forty add sheets," Pembrook said, his voice tight and loud enough to echo off the brick rafters. "*Neon Hearts* is stalling flat in thirty-two markets. The title single isn't clearing mid-chart rotation, and retail reorders dropped forty percent Tuesday. Los Angeles isn't burning six thousand dollars on a Saturday afternoon location crew in Chicago just to shoot two kids smiling beside a streetlamp like a college recital."
+
+Ryan felt a muscle tighten along his jaw. "The call sheet Holly signed on Thursday said performance coverage, Arthur. Cassidy at the Vektron, me on rhythm guitar."
+
+"Thursday's numbers weren't on the senior vice president's desk!" Pembrook snapped, jabbing one finger toward Ryan's chest while Marcus Bell stepped squarely between Ryan and Cassidy's synthesizer. "We're pivoting third-quarter salvage promotion onto *'If You Walked Away'* effective Monday morning, and the ballad only sells if the camera plays the hook on the sleeve!"
+
+Ryan knew exactly what hook Pembrook meant, and it made his stomach turn every single time someone from California said it out loud.
+
+For two and a half years, nobody in the general public—not the afternoon radio DJs, not the teen-magazine blurbs, not the arena crowds filtering in early with sodas—had known that Ryan and Cassidy O'Connell were brother and sister. Seeing *C. O'Connell* and *R. O'Connell* printed side by side on the *Electric Color* and *Neon Hearts* liner credits, Apex Records' marketing department had deliberately packaged them as a young husband-and-wife team. Sunset Boulevard had never known what to do with a five-cousin Blacksburg synth-rock band; as far as the eleventh floor in Los Angeles was concerned, Evan and Tyler were replaceable session silhouettes, Holly was an irritating nineteen- and twenty-year-old bookkeeper to keep off camera, and the entire commercial product was Cassidy singing lead out front with Ryan standing quietly at her side as her guitar-playing husband.
+
+"Leave the sunburst on the floor stand, Ryan," Marcus Bell said briskly, stepping in to plant both palms on Ryan's wool-coated shoulders as if adjusting a department-store mannequin. "You don't touch a guitar and you don't get a vocal mic in this cut—we're playing pure marital split. While Cassidy sings the first verse at the keyboard, I want you turning your back flat to her, buttoning the coat, and walking straight away from her down the wet concrete toward that gray steel exit door."
+
+![Close-medium 1989 set photograph showing Cassidy freezing in sudden unease behind her solid-rear-panel matte-black synthesizer while the leather-jacketed director grips Ryan's shoulder to turn his back to Cassidy and points toward a gray steel exit door.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-03-director-coaching-ryan-turn-your-back.jpg#fullwidth)
+
+Behind the matte-black synthesizer, Cassidy froze.
+
+Her fingers stopped resting lightly on the home-octave ivory keys and stiffened against the keybed. Behind her round wire-frame glasses, her hazel-brown eyes widened as Marcus physically rotated Ryan's shoulders a full hundred and eighty degrees until Ryan's back faced his sister and pointed down the dark brick bay toward the heavy gray steel exit door beneath its glowing red *EXIT* sign.
+
+"Wait," Ryan said immediately, twisting his head back over his shoulder toward Cassidy while resisting the director's grip. "Marcus, hold on—she sings better when she can see my right hand keeping time on the fretboard—"
+
+"She's singing a song called *'If You Walked Away,'* kid, not *'Watch My Brother Count Bars,'*" Pembrook cut in flatly from beside the CRT cart. "Turn around, hit your chalk mark on the chorus, and walk out the door. Roll playback!"
+
+***
+
+#### 14:40 CDT — Cold Blue Dry-Ice & Four Hours of Walking Out the Door
+
+By two-forty in the afternoon, the damp warehouse air smelled of chilled carbon-dioxide fog fluid, ozone from the hot transformer ballasts overhead, and cold wet brick.
+
+Up on the pipe grid, the lighting gaffer had killed the last warm amber filament in the streetlamp prop and swapped every overhead gel to stark, clinical steel-blue.
+
+"Playback rolling—Take Four, mark!"
+
+Out of the portable wedge speaker beside the dolly rails rolled Cassidy's studio piano intro, cavernous and lonely against the bare brick walls.
+
+![1989 behind-the-scenes set photograph showing Cassidy pale and stricken at her boom mic behind her matte-black synthesizer while Ryan walks away with his back turned into blue mist past his abandoned guitar stand as the 35mm camera crew rolls.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-04-take-four-ryan-walking-away-into-blue-fog.jpg#fullwidth)
+
+> *"The streetlights make a blurry line*
+> *Across this quiet room of mine..."*
+
+Forced to stand fifteen feet upstage with his back turned squarely to his sister and his hands shoved into the pockets of the dark wool overcoat while his cherry-sunburst guitar sat abandoned on its tubular stand between them, Ryan stared at the dented panic bar of the gray steel exit door and hated every step Marcus Bell was calling out beside the dolly.
+
+*"Cue Ryan—walk now, slow and cold, don't look back at her! Push the dolly in tight on her face!"*
+
+Every instinct inside Ryan's body screamed at him to stop and turn around. Both he and Cassidy were autistic; since the afternoon Cassidy had taken her first uneven steps across the living-room rug at 124 Draper Road with cerebral palsy tightening her gait, their entire shared world had run on absolute literal honesty. They didn't play passive-aggressive games, they didn't pretend to be angry for effect, and Ryan never, under any circumstances, turned his back and walked out of a room when Cassidy was distressed.
+
+On a studio lyric sheet back in April, *if you walked away, my world would fall apart* had been harmless fictional ink about two imaginary radio strangers. Inside this freezing blue warehouse—watching her real older brother leave his guitar behind on its stand, turn his back flat to her keyboard, and walk steadily away into the blue mist take after take while a thirty-five-millimeter lens pushed twelve inches from her glasses—Cassidy's mind had zero theatrical firewall left to separate acting from reality.
+
+"Cut! Reset the fog machine—give me twice the density around the guitar stand for Take Five!" Marcus shouted.
+
+Ryan didn't wait half a second for the camera dolly to brake.
+
+![Between takes inside the Chicago brick loft as a crew member refills dry-ice fog, Ryan stands beside Cassidy holding her left hand protectively above her matte-black synthesizer while glaring back at the director and Arthur Pembrook.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-05-cut-between-takes-ryan-rushing-back-hand-squeeze.jpg#fullwidth)
+
+Spinning on his heel before the playback tape had even clicked off, Ryan strode straight back across the puddled concrete to the Vektron stand and covered Cassidy's left hand with both of his own right above the synthesizer panel.
+
+Her fingers were ice-cold and trembling perceptibly against the black metal chassis.
+
+"I'm right here, Cass," Ryan said softly, squeezing her knuckles with firm, steady pressure while turning his head to glare daggers across the wet floor at Marcus Bell and Arthur Pembrook conferring beside the camera magazine. "It's just blocking marks on concrete. You know I'm not going anywhere, right? Look at my coat sleeve—I'm right here."
+
+"Every time you pass the guitar stand and don't pick it up," Cassidy whispered, her voice barely audible beneath the hiss of the crewman pouring fresh dry-ice pellets into the fogger drum behind them, "my chest feels like the floor is dropping out."
+
+"Tell them we have enough coverage," Ryan said, starting to raise his voice toward the dolly track. "Four takes is plenty—"
+
+"Don't even start, O'Connell!" Pembrook called over from Video Village before Ryan could take a step toward the camera. "We haven't shot the medium doorway pass, the tight lens on the keyboard, or the alley exit! We are on the clock until five-fifteen and you owe the label usable broadcast reels!"
+
+Thirty feet back behind the black duvetyne drape of Video Village, where a thick wooden warehouse pillar separated the sidelined family from the camera tracks, Holly's fountain pen scratched rapidly across her yellow legal pad.
+
+![Behind Video Village in the dark brick warehouse shadows, twenty-year-old Holly writes on her yellow legal pad beside identical strawberry-blonde twins Evan and Tyler glaring at Arthur Pembrook smirking over a 4:3 CRT monitor showing Cassidy's frightened face.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-06-holly-twins-sidelined-behind-crt-monitor.jpg#fullwidth)
+
+Standing shoulder-to-shoulder beside Holly in her olive canvas utility vest and round wire-frame glasses, Evan and Tyler had their arms folded tight across their chests, muscles knotted in their forearms as they stared past the glowing fourteen-inch CRT playback monitor where Arthur Pembrook stood with one hand tucked casually into his tailored suit pocket.
+
+On the curved glass of the monitor, Cassidy's close-up from Take Four flickered in cold blue monochrome—her eyes wide, her lower lip trembling as she stared past the camera toward the spot where Ryan had walked out of frame.
+
+Pembrook wasn't frowning at the monitor anymore. The corner of his mouth was curled upward in a thin, satisfied smirk.
+
+"Look at the glass on that eighty-five-millimeter lens, Marcus," Pembrook murmured loudly enough for Holly and the twins to hear every syllable over the hum of the CRT transformer. "You couldn't pay a soap-opera actress in Burbank ten grand to fake tears that real. Every heartbroken kid in a shopping mall is gonna buy that single Monday. Roll Take Six—and keep him walking all the way through the steel door this time."
+
+Beside Holly, Tyler took half a step forward with his jaw locked before Evan hooked two fingers firmly inside his twin brother's olive shirt cuff and Holly touched the back of Tyler's wrist without lifting her pen from the timestamp column on her pad.
+
+"Write it down, Hols," Evan muttered under his breath, never taking his eyes off the back of Pembrook's slick hair. "Every take. Every word."
+
+"Already on page four," Holly whispered back, her dark eyes cold behind her glasses.
+
+***
+
+#### 16:45 CDT — Take Fourteen & The Tonight-Setlist Ambush
+
+Three hours and fifteen minutes into the shoot, the cold damp of the third-story brick warehouse had soaked straight through the soles of Ryan's leather boots.
+
+Take Eight had been a wide crane push. Take Ten had been a medium pull past the abandoned sunburst guitar stand. Take Twelve had been a tight focus rack on Cassidy's hands shaking over the weighted keys. Every single time the assistant slapped the wooden clapperboard, the portable speakers filled the dark loft with the exact same pleading chorus, and Marcus Bell ordered Ryan to walk twenty-five feet away from his sister and push open the heavy gray steel exit door into the raw October wind off the alley.
+
+"Scene One, Take Fourteen—last pass for the end-chorus doorway! Playback rolling!"
+
+![Cold steel-blue 1989 close-medium photograph of Cassidy crying behind her round glasses at the microphone behind her matte-black synthesizer while Ryan steps out through the open gray steel exit doorway past his abandoned sunburst guitar.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-07-take-fourteen-exit-door-slam-raw-terror.jpg#fullwidth)
+
+> *"If you walked away*
+> *My world would fall apart*
+> *You hold the only key*
+> *To unlock my quiet heart..."*
+
+Up at the black boom microphone behind her Vektron synthesizer, Cassidy wasn't acting and she wasn't lip-syncing to a harmless pop track anymore.
+
+Fourteen consecutive repetitions of watching her lifelong anchor leave his guitar untouched on its stand, turn his wool-coated back to her, and step out through the open steel doorway into the gray brick alley had burned a deep, jagged groove straight into her nervous system. Behind her round wire-frame glasses, real tears spilled over her lower lashes in the cold steel-blue backlight, her throat constricting around the whispered final line as the heavy hydraulic closer on the warehouse exit door pulled the steel slab shut behind Ryan's heels with a hollow metallic thud.
+
+*"And... cut! Print Fourteen! That's a wrap on camera—strike the blackout cloth, boys, we've got to clear the freight elevator by five-thirty!"*
+
+Ryan shoved the heavy steel alley door back open from the outside landing so fast the panic bar clanged against the brick wall.
+
+He crossed the thirty feet of wet concrete in six long strides, stripped off the stiff charcoal wardrobe coat, and pulled his own soft red-and-charcoal plaid concert flannel out of their open equipment trunk, draping it straight around Cassidy's shivering shoulders as he guided her down onto the corner of a foam-lined black road case.
+
+Overhead, two grips began yanking the black duvetyne sheets off the tall arched windows, flooding the smoky warehouse floor with flat, dreary five-fifteen Chicago twilight.
+
+![At 5:15 PM wrap in the Chicago brick loft as grips pull down window blackout curtains, Cassidy wipes off lip gloss on a black road case beneath Ryan's plaid flannel while Ryan holds her hand, Holly and twins Evan and Tyler stand behind them, and Arthur Pembrook points to a typed evening setlist.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-08-wrap-515pm-setlist-ambush-and-vow.jpg#fullwidth)
+
+Sitting hunched on the road case beneath Ryan's flannel while Holly, Evan, and Tyler closed ranks immediately behind them, Cassidy pulled a folded white tissue from her pocket and scrubbed the wardrobe stylist's sticky pink lip gloss off her mouth as if trying to wipe the entire afternoon off her skin. Her left hand stayed locked inside Ryan's right hand so tightly Ryan could feel her pulse racing through her fingertips.
+
+"We need forty-five minutes of quiet in the van and hot tea before soundcheck," Holly told Arthur Pembrook briskly, capping her pen and tucking her yellow legal pad under her arm as Pembrook strolled over buttoning his double-breasted suit jacket.
+
+Pembrook checked his gold wristwatch with a flick of his cuff and held out a fresh sheet of crisp white laser-printed paper instead.
+
+"Forget soundcheck—Iron Ridge's crew already line-checked your backline on the front twelve feet of plywood at Midwest Horizon, and doors open at six-thirty," Pembrook said smoothly, tapping his index finger against the fourth line of the typed page. "More importantly, here's tonight's revised thirty-minute setlist for the remote recording truck. Los Angeles dropped *'Static on the Wire'* from the four-slot and moved *'If You Walked Away'* in ahead of *'Light Up the Night.'* Fifteen Midwest radio program directors are sitting upstairs in the VIP skybox at seven-thirty sharp to hear the new single live, and the twenty-four-track truck is rolling two-inch master tape for the tour album."
+
+Dead silence dropped over the five cousins in the middle of the noisy, striking film set.
+
+Beside Ryan on the road case, Cassidy's fingers went rigid around the crumpled tissue.
+
+"Arthur, no," Ryan said, his voice dropping an octave as he stood half-shielding his sister on the case. "*'If You Walked Away'* hasn't been rehearsed with the live arena rig once on this tour. You just put her through four hours of blue-lit hell in here—we are not springing that song on her cold on a live two-inch tape recording in two hours."
+
+Pembrook didn't raise his voice; he simply tapped the crystal of his gold wristwatch twice and looked straight past Ryan at the loading-elevator doors.
+
+"Seven songs, thirty minutes, seven-thirty to eight o'clock sharp, O'Connell—starting with your thirty-minute opener and hitting *'If You Walked Away'* at number four," Pembrook said coldly. "Play the sheet Sunset Boulevard paid for, keep the cute husband-and-wife mystique intact for the program directors upstairs, or don't bother plugging in your amplifiers in Minneapolis on Tuesday. Van leaves the alley in ten minutes."
+
+Pembrook turned on his dress heels and walked toward the freight elevator without looking back.
+
+Behind the road case, Tyler's fists clenched so hard his knuckles went white, while Holly's jaw set into flint as she took the typed setlist sheet so Cassidy wouldn't have to touch it.
+
+Sitting beside his trembling sister on the black road case while film grips coiled heavy power cables across the wet concrete around them, Ryan tightened his arm firmly around Cassidy's shoulders beneath his plaid flannel.
+
+*Keep the cute husband-and-wife mystique intact,* Pembrook had said.
+
+Ryan looked down at Cassidy's pale profile behind her round wire-frame glasses, felt the rapid, frightened tremor still running through her wrists, and made up his mind right there on the third floor of that damp Chicago warehouse—two hours and fifteen minutes before he would step up to an open live microphone at The Midwest Horizon Arena with twenty-four tracks of two-inch master tape rolling in the loading dock.
+
+Los Angeles could own the lighting battens, the remote truck, and the thirty-minute clock.
+
+They didn't own the truth about who his sister was. And tonight, right at seven-thirty, the very first thing eighteen thousand seats in Chicago were going to hear on tape was her real name—and the fact that she was his sister.
+
+### Part 2: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow
 
 **Date:** 1989-10-14 at 19:15 America/Chicago
 
-![October 14, 1989 at 4:45 PM inside a blacked-out Chicago brick loft warehouse during Take 14 of the daytime promotional video shoot for 'If You Walked Away': real tears glisten behind Cassidy O'Connell's round wire-frame glasses behind her matte-black synthesizer as Ryan's sunburst guitar sits abandoned on its floor stand and Ryan steps out through the open steel exit door into the gray alley.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-07-take-fourteen-exit-door-slam-raw-terror.jpg)
+![October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright, with vocal boom microphones at both Cassidy's synthesizer station and Ryan's center stand.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg)
 
-![At 5:15 PM wrap inside the Chicago brick loft warehouse, exhausted Cassidy wipes off the stylist's pink lip gloss on a black road case beneath Ryan's plaid concert flannel while Ryan holds her hand tight, Holly and twins Evan and Tyler stand behind them, and Arthur Pembrook holds out the revised evening setlist adding 'If You Walked Away' to tonight's live-album concert.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-08-wrap-515pm-setlist-ambush-and-vow.jpg)
-
-![October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg)
-
-![Under stark cold steel-blue spotlights near the end of Track 4 ('If You Walked Away'), Ryan is the first person in the building to spot Cassidy's rising abandonment panic—about to flash the family's coded emergency stop signal to Evan and Tyler just as Arthur Pembrook strides out of the Stage-Right exit shadow to cut him off.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s04-ryan-coded-stop-signal-to-twins.jpg)
-
-![Out at the mid-floor Front-of-House soundboard gate during Track 5 ('Light Up the Night'), twenty-year-old Holly O'Connell clutches her yellow legal pad and lanyard stopwatch and bolts into a dead sprint toward the backstage corridor after taking Gordy's glowing Clear-Com call.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s04-holly-sprinting-from-foh-aisle.jpg)
-
-![At the start of Track 6 ('My Anchor Holds'), Ryan's empty center microphone stand sits unattended in the foreground while his twenty-foot coiled guitar cable stretches taut across eight feet of bare unpainted plywood to Cassidy's synthesizer riser where Ryan stands right beside his sister.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s01-empty-center-mic-coiled-cable-to-cassidy.jpg)
-
-![During the guitar solo of Track 6 ('My Anchor Holds'), Ryan stands pressed firmly back-to-back against Cassidy behind her two-tier synthesizer under warm golden-amber and cobalt spotlights, transferring steady deep-pressure grounding straight into his sister's spine.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12-track6-spine-to-spine-closeup-solo.jpg)
-
-![Split second behind the Stage-Left black velour curtain after Track 7: Ryan holds a tearful Cassidy safely upright in his left arm as she covers her ears against the arena roar while handing his unplugged cherry-sunburst guitar off to bearded monitor engineer Gordy, with twins Evan and Tyler flanking them into the corridor.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s04-behind-curtain-catch-gordy-guitar-handoff.jpg)
-
-![Inside dimly lit Dressing Room 3 under a single warm amber corner lamp after Track 7, Cassidy sobs hard in Ryan's arms beneath his heavy wool coat as Ryan cries quietly, Holly snuggles tight beside both of them staying strong, and identical twins Evan and Tyler stand sentry before the bolted number 3 steel door.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-13-dressing-room-3-collapse-and-sentries.jpg)
-
-#### October 14, 1989 (19:15 CDT) — Fifteen Minutes to Downbeat (Backstage at Midwest Horizon)
+#### October 14, 1989 (19:15 CDT) — Fifteen Minutes to Downbeat in Dressing Room 3
 
 The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray.
 
-Through the cinderblock wall of Dressing Room 3, twenty-five-year-old Ryan O'Connell could feel the hollow, echoing rumble of early arrivals beginning to trickle through the concourse turnstiles into the vast eighteen-thousand-seat indoor arena bowl overhead. Every time a delivery cart rolled across the upper concourse or a cluster of early concertgoers thumped down the concrete aisle stairs above them, the sixty-cycle hum of the overhead fluorescent lighting ballast rattled in its metal housing.
+Through the painted cinderblock wall of Dressing Room 3, Ryan could feel the hollow, echoing rumble of early arrivals beginning to trickle through the concourse turnstiles into the eighteen-thousand-seat indoor arena bowl overhead. Every time a concession cart rolled across the upper concourse or a cluster of early concertgoers thumped down the concrete aisle stairs above them, the sixty-cycle hum of the overhead fluorescent lighting ballast rattled in its metal housing.
 
-Ryan sat on the edge of a battered vinyl road case, running a chromatic warmup scale up and down the rosewood fretboard of his unplugged cherry-sunburst electric guitar just to give his fingers a predictable grid. Across from him, twenty-two-year-old Cassidy sat on the corner of the low fabric couch with her eyes closed and her hands pressed flat under her thighs, rocking almost imperceptibly to block out the flicker of the fluorescent tubes. Behind the door, twenty-one-year-old twins Evan and Tyler Wright were taping their wrists and stretching their shoulders.
+Ryan sat on the edge of a battered vinyl road case in his unbuttoned dark red-and-charcoal plaid flannel and charcoal tee—none of the four performers allowed so much as a maroon Commonwealth Polytechnic Institute sweatshirt on stage under Apex Records' strict wardrobe rider because the label held no collegiate trademark license—running a chromatic warmup scale up and down the rosewood fretboard of his unplugged cherry-sunburst electric guitar just to give his fingers a predictable grid. Across from him, Cassidy sat on the corner of the low fabric couch in her oversized heather-gray cable-knit crewneck sweater with her eyes closed and her hands pressed flat under her thighs, rocking almost imperceptibly to shake off the lingering chill of the West Loop brick warehouse. Behind the door, Evan and Tyler were wrapping white athletic tape around their wrists and stretching their shoulders.
 
-The door swung open, and twenty-year-old Holly O'Connell stepped inside carrying a thick legal pad and a chrome stopwatch on a black lanyard. Her jaw was set in the tight, square line that always meant she had just finished arguing with someone from Los Angeles.
+The steel door swung open, and Holly stepped inside carrying her thick yellow legal pad and a chrome stopwatch on a black lanyard. Her jaw was set in the tight, square line that always meant she had just finished going toe-to-toe with someone from Los Angeles.
 
-"Did Pembrook budge?" Evan asked, pausing with a roll of white athletic tape in his hand.
+"Did Pembrook budge on the encore?" Evan asked, pausing with the roll of athletic tape in his hand.
 
-"Not an inch," Holly said, pulling the dressing-room door shut behind her to cut off the hallway noise. "Our friends in the headlining dressing room even walked down the hall with me and asked him face-to-face. They told him they already had two drum risers and an extra keyboard line wired on the main deck so you four could come back out during their encore and jam for the last fifteen minutes of the night."
+"Not an inch," Holly said, pulling the dressing-room door shut behind her to cut off the hallway noise. "Ray Dalton and two of the guys from Iron Ridge even walked down the hall with me from Dressing Room 1 and asked him face-to-face. Ray told him his crew already had two drum risers and an extra stereo keyboard line patched on the main deck so you four could come back out during Iron Ridge's encore and jam for the last fifteen minutes of the night."
 
-Ryan looked up from his guitar neck. The headliners on this fall arena leg of the 1989 *Neon Hearts* Tour—Ray Dalton and Iron Ridge—were old family friends, seasoned heartland-rock veterans who had known the O'Connells since childhood in Blacksburg and had personally lobbied to bring The Stardust Engine out on the road with them so the kids wouldn't get eaten alive by major-label road politics.
+Ryan looked up from his fretboard. Ray Dalton and Iron Ridge were old family friends from home, seasoned heartland-rock veterans who had watched the O'Connells and Wrights grow up in Blacksburg and had personally used their headliner clout to bring The Stardust Engine out on this forty-city autumn arena run so the five cousins wouldn't get eaten alive on the road alone.
 
 "What did Pembrook say?" Ryan asked.
 
-"'Absolutely not,'" Holly quoted flatly. "He said Apex Records didn't put tour support behind [*Neon Hearts*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts) for us to go out there and play ten-minute progressive rock jams with the headliner. He said we have a strict thirty-minute box—7:30 to 8:00 PM sharp—and if we aren't off the deck at 8:00, he's having the house electrician pull the power on our backline."
+"'Absolutely not,'" Holly quoted flatly. "He said Apex Records didn't put tour support behind [*Neon Hearts*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts) for us to go out there and play ten-minute progressive rock jams with a heartland band. He said we have a strict thirty-minute box—seven-thirty to eight o'clock sharp—and if we aren't off the deck at eight, he's having the house electrician pull power on our backline."
 
-Tyler tapped his drumsticks against his knee, his brow darkening. "He's been standing by the Stage-Right curtain tapping that gold watch every night since Cleveland. And dragging Ryan and Cass through four hours of camera setups this afternoon before we even got a soundcheck was flat-out cruel."
+Tyler tapped his drumsticks sharply against his knee, his brow darkening. "He's been standing by the Stage-Right curtain tapping that gold watch every night since Cleveland. And springing *'If You Walked Away'* onto tonight's sheet after putting Cass and Ryan through four hours of camera takes this afternoon is flat-out deliberate."
 
-Ryan glanced across the narrow room at his sister on the couch. Ever since 1987's [*Electric Color*](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color), nobody in the general public had even known that Ryan and Cassidy O'Connell were brother and sister. Seeing two twenty-somethings sharing the last name O'Connell at the front of the stage, Apex Records' marketing department had deliberately packaged them as a husband-and-wife team—barely knowing what to do with a five-cousin Blacksburg synth-rock band and really only wanting Cassidy singing lead out front while Ryan stood quietly at her side as her guitar-playing husband.
-
-For the first eight arenas of the fall tour, *"If You Walked Away"* hadn't even been on their thirty-minute setlist. Back when they had tracked the song in the studio, Cassidy had thought of it simply as a harmless, standard late-eighties radio breakup song—every pop record on the airwaves had one, and in a quiet vocal booth the words had been nothing more than melody and meter. Then the early retail and radio numbers had come in confirming [*Neon Hearts*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts) was stalling out as a commercial dud. Panicking, Sunset Boulevard had quietly slipped *"If You Walked Away"* onto tonight's Chicago setlist—and earlier this afternoon, ahead of the concert, an Apex promotional film crew had spent four straight hours under cold blue lights directing Ryan, take after take, to play the departing husband turning his back on Cassidy at the keyboard and walking away out the door.
-
-Watching her real older brother physically rehearse walking away and leaving her alone had rewired the entire song inside Cassidy's head in a single afternoon, morphing an ordinary eighties breakup ballad into raw, literal terror—and leaving a cold knot of disgust burning behind Ryan's sternum at how far Los Angeles was willing to push its fake husband-and-wife angle.
-
-"It gets worse," Holly added, holding up her legal pad. "Apex hired a remote recording truck out in the loading dock to roll twenty-four-track two-inch analog tape off the Front-of-House board tonight for a live tour release—one single thirty-minute master reel at fifteen inches per second, with zero spare tape if we pause for even two minutes. Pembrook's got fifteen Midwest radio program directors sitting upstairs behind the VIP lounge glass waiting for the new ballad pivot and *'Light Up the Night,'* and he barely hid the fact that he gave the house engineer mixing notes from L.A. A&R."
+"It gets worse," Holly said, holding up her legal pad. "I walked out to the loading dock ten minutes ago to check the remote truck. They have one single ten-and-a-half-inch reel of two-inch, twenty-four-track analog master tape threaded on the transport at fifteen inches per second—thirty-two minutes of physical tape total, with zero spare reel budgeted for a second roll. And Pembrook handed the house Front-of-House engineer a folded page of A&R mixing notes right before doors opened."
 
 Ryan felt his shoulders stiffen. "What kind of mixing notes?"
 
-"The kind where I don't trust them within ten feet of Cassidy's synthesizer faders," Holly said grimly. "I'm going out to the Front-of-House mixing pit on the arena floor for the whole thirty minutes. I'm going to stand right behind the board engineer with my stopwatch and write down every single channel move he makes. If he touches your levels or tries to claim you ran over time, I want it in writing."
+"The kind where I don't trust them within ten feet of Cassidy's synthesizer faders," Holly said grimly. "I'm walking out to the Front-of-House mixing island on the arena floor for the entire thirty minutes. I'm going to stand right behind the board engineer's stool with my stopwatch and write down every single channel move he makes. If he touches her levels or tries to claim you ran thirty seconds over curfew, I want every timestamp in ink."
 
-On the couch, Cassidy opened her eyes. Under the harsh white light of the room, her face looked pale.
+On the couch, Cassidy opened her eyes. Under the harsh white tube light of the cinderblock room, her face looked pale behind her round wire-frame glasses.
 
-"You won't be by the curtain?" Cassidy asked softly.
+"You won't be by the Stage-Left curtain?" Cassidy asked softly.
 
-Holly walked over, knelt in front of the couch, and squeezed Cassidy's hands. "It's a hundred and twenty feet out on the floor, Cass, so I won't be able to make it back to the wings before your last song ends. Keep your eyes on Ryan, okay? Seven songs, thirty minutes, and then we're done for the night."
+Holly walked over, knelt on the low industrial carpet in front of the couch, and squeezed both of Cassidy's cold hands. "The mixing island is a hundred and twenty feet out on the main floor, Cass, so I won't be able to make it back to the wings before your last song ends. Keep your eyes on Ryan, okay? Seven songs, thirty minutes, and then we're off the deck for the night."
 
 Cassidy swallowed hard and gave a small nod, though her fingers stayed cold against her palms.
 
-Three sharp raps sounded against the steel door.
+Three sharp raps banged against the steel door.
 
 *"Five minutes, Stardust!"* Arthur Pembrook's nasal voice barked through the metal. *"Seven-thirty on the dot! Don't make me come back down this hall!"*
 
 Ryan stood up, slung the leather strap of his sunburst guitar over his shoulder, and reached down to offer Cassidy his hand.
 
-"Come on, Cass," Ryan murmured, letting her grip his forearm as they walked out into the concrete corridor behind Holly, Evan, and Tyler. "Just thirty minutes. Stick with me."
+"Come on, Cass," Ryan murmured, letting her grip his forearm to steady her gait as they walked out into the concrete corridor behind Holly, Evan, and Tyler. "Thirty minutes. Stick right with me."
 
 ***
 
-#### 19:30 CDT — Onstage at Midwest Horizon: The Buried Leitmotif & The Breakdown
+#### 19:30 CDT — Track 1: *"The Stardust Engine"* (The Sister Introduction & The Sabotaged Leitmotif)
 
-When the upper house lights only dimmed halfway inside Midwest Horizon and the four of them walked out onto the narrow twelve-foot strip of bare plywood apron in front of the black headliner curtain, the cavernous arena bowl looked half-asleep and enormous.
+When the upper house lights only dimmed halfway inside Midwest Horizon and the four of them walked out onto the cramped twelve-foot strip of bare unpainted plywood ahead of the heavy black velour curtain hiding Iron Ridge's towering headliner rig, the cavernous arena bowl looked half-asleep and enormous.
 
-Out beyond the pink and teal glare of the front lighting truss, long banks of empty maroon seats stretched up into the rafters, broken only by a scattering of early arrivals sitting down in pockets across the lower bowl and a few clusters of teenagers leaning against the front floor barricade. Up in the glowing concrete concourse tunnels, fans carrying sodas and tour shirts for Ray Dalton and Iron Ridge were only just beginning to wander down the aisle steps to find their rows. A hundred and twenty feet out on the open arena floor sat the Front-of-House mixing island where Holly had gone to stand guard with her stopwatch.
+Out beyond the pink and teal glare of the front lighting batten, vast banks of empty maroon seats stretched all the way up into the shadowed steel roof trusses, broken only by a scattering of early arrivals sitting in loose pockets across the lower bowl and a couple dozen curious teenagers leaning on their elbows along the front metal floor barricade. Up in the bright concrete concourse portals, early headliner fans carrying paper soda cups and Iron Ridge tour shirts were only beginning to wander down the aisle steps to look for their rows. A hundred and twenty feet out on the open hockey-floor plywood sat the roped-off Front-of-House mixing island where Holly had taken her post behind the console with her lanyard stopwatch.
 
-Ryan stepped up to the center-stage vocal microphone, planted his sneakers wide, and spoke clearly into the capsule so there could be zero confusion about who they were:
+Cassidy stepped behind her matte-black two-tier Vektron synthesizer rack at Stage-Right, adjusting the black vocal boom microphone angled cleanly to mouth height before her glasses. Behind them, Tyler climbed onto the compact wooden drum riser and Evan planted his boots beside his bass cabinet.
+
+Ryan walked straight up to his black center-stage vocal microphone stand, planted his canvas sneakers wide on the bare plywood, looked once toward the tinted glass of the upper VIP skybox where Pembrook's radio program directors were watching, and spoke clearly into the live microphone capsule so there could never again be an ounce of confusion anywhere in America about who stood beside him:
 
 > *"Hello Chicago! I'm Ryan O'Connell! And this is my sister, Cassidy! And we are The Stardust Engine!"*
 
-Tyler cracked four rimshots, and they launched into Track 1: ["The Stardust Engine"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-01-the-stardust-engine-live-in-chicago).
+Four rimshots cracked off Tyler's hickory sticks, and all four of them slammed headlong into the opening downbeat of Track 1: ["The Stardust Engine"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-01-the-stardust-engine-live-in-chicago).
 
-For the first fifty seconds, locked inside the roar of his own stage monitor wedge, Ryan felt the familiar surge of electricity as Evan's bass and Tyler's double-kick drums drove the opening verses: *"We found the fire in the wires / We found the heart in the machine..."*
+![1989 archival concert photograph of The Stardust Engine hitting the opening downbeat on twelve feet of bare unpainted plywood with both Cassidy behind her two-tier matte-black synthesizer and Ryan at center cherry-sunburst guitar singing into their station boom microphones.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t1-s02-high-gain-intro-riff-downbeat.jpg#fullwidth)
 
-Then they hit the first chorus (01:19)—*"We are the Stardust Engine! / Racing through the night / We're burning on the fuel of a brand new light!"*
+For the first fifty seconds, wrapped inside the tight, punchy roar of his own angled floor monitor wedge, Ryan felt the familiar jolt of Blacksburg electricity surge down his arms as Evan's driving bassline and Tyler's double-kick pulse propelled the opening verses across the plywood deck. Across at Stage-Right, Cassidy leaned into her boom mic with a flash of genuine relief at hearing the word *sister* ring out across eighteen thousand seats, trading the opening vocal lines cleanly with Ryan: *"We found the fire in the wires / We found the heart in the machine..."*
 
-Right on the tail of *"brand new light!"* (01:29), Ryan opened up the rhythm pocket and listened for Cassidy's pride and joy: the soaring vocal call and gleaming analog synthesizer leitmotif response (*Ba-da-DA-da-DAAA!*) that she had written in the Progress Street NE basement in December 1985—the four-second dialogue between her voice and her Vektron synth that gave *"The Stardust Engine"* its heart.
+Out beyond the cinderblock loading-dock doors behind the arena wall, inside the darkened mobile recording trailer parked beside the shore-power cables, twenty-four red channel meters danced across the console bridge as the single ten-and-a-half-inch Pancakes reel of two-inch magnetic master tape spun smoothly at fifteen inches per second—locking Ryan's unapproved introduction and every channel split from the stage onto permanent oxide.
 
-Instead, when the slapback echo returned off the rear concrete wall of the eighteen-thousand-seat arena, Ryan's stomach dropped into ice water.
+![Inside the cramped wooden-paneled mobile recording truck parked at the Chicago arena loading dock, a twenty-four-track two-inch analog tape machine rolls a single master reel at fifteen inches per second beneath glowing warm VU meters.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t1-s01-remote-truck-2inch-tape-reel.jpg#fullwidth)
 
-In the house PA speakers hanging from the ceiling trusses, his distorted rhythm guitar and Tyler's snare drum were blasting at full volume—but Cassidy's chorus call-and-response was completely gone.
+Up on stage, they hit the first chorus right at the one-minute-nineteen mark—*"We are the Stardust Engine! / Racing through the night / We're burning on the fuel of a brand new light!"*
 
-On all eight previous stops of the tour, her gleaming brass synthesizer response had bounced clearly off the back of every arena bowl. Tonight, for the very first time—on the exact concert being recorded onto two-inch tape for their live album—ten feet to his left, Ryan could see Cassidy's right hand striking the upper keyboard manual on cue after *"brand new light!"* and *"shining so bright!"*, playing the bright, brassy cosmic leitmotif response with everything she had. It was coming through their onstage floor wedges just fine, which meant her keyboard rack was working perfectly. Out at the Front-of-House console—and inside the twenty-four-track remote recording truck rolling tape out in the loading dock—the label's engineer had deliberately buried her synthesizer channel and bulldozed the chorus pocket with dry, chugging guitars, erasing the very call-and-response that was Cassidy's greatest musical pride and joy.
+Right on the tail of *"brand new light!"*, Ryan opened up his rhythm-guitar voicing to leave clear harmonic air for Cassidy's deepest musical pride and joy: the four-second soaring vocal call and gleaming analog brass synthesizer leitmotif response (*Ba-da-DA-da-DAAA!*) she had composed in Aunt Martha's Progress Street NE basement in December 1985—the exact musical conversation between her voice and her upper Vektron manual that gave their self-titled anthem its heartbeat.
 
-Across the deck, Cassidy heard the hollow, synthless house slapback bouncing off the back of the arena at the exact same second (02:04). Dependent on the acoustic return of her synthesizer leitmotif to orient her timing under the roaring stage lights, she visibly faltered in the middle of the second verse—her vocal phrasing scrambling and repeating the verse lines (*"They tried to ground us, keep us small..."*) in momentary disorientation as she looked across the stage at Ryan in heartbreak and confusion before Ryan, Evan, and Tyler locked the downbeat hard to pull her into the second chorus and the guitar solo (02:46, where her sparkling synthesizer duet was likewise completely muted from the house mix).
+Instead, when the acoustic slapback echo bounced off the far concrete curved wall of the cavernous, mostly empty arena bowl half a second later, Ryan's stomach dropped into ice water.
 
-Ryan's jaw clenched so hard his molars ached. Over on the drum riser, Tyler was glaring daggers toward the Front-of-House pit.
+![Out at the roped-off mid-floor Front-of-House mixing console 120 feet from the stage, twenty-year-old Holly O'Connell glares at the label house engineer pulling down Cassidy's synthesizer channel faders while writing timestamps on her yellow legal pad.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-02-track1-buried-leitmotif-foh-sabotage.jpg#fullwidth)
 
-When Cassidy finished introducing Track 2 (["Neon Hearts"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-02-neon-hearts-live-in-chicago)) and Tyler counted off the beat, the twins didn't play it at the polite studio tempo. Furious at the sabotaged house mix that had stripped Cassidy's beloved leitmotif out of their signature song—and furious at Pembrook standing in the Stage-Right wing tapping his gold watch under the exit sign—Evan and Tyler pushed the rhythm section fifteen beats per minute faster, tearing through *"Neon Hearts"* and straight into Track 3 (["Dancing in the Neon"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-03-dancing-in-the-neon-live-in-chicago)) with the raw, snarling ferocity of a Blacksburg garage band trying to break out of a cage.
+Up in the massive house PA line arrays hanging from the arena rafters, Ryan's distorted rhythm guitar and Tyler's snare drum were blasting at full arena volume—but Cassidy's chorus synthesizer response was completely gone.
 
-Across the deck behind her three-tier synthesizer rig, however, Cassidy wasn't angry. She was drowning.
+On all eight previous arenas of the fall tour, her bright analog brass fanfare had rung effortlessly off the upper balcony concrete. Tonight, for the very first time—on the exact performance rolling onto two-inch master tape for their live album—ten feet to his left, Ryan could see Cassidy's right hand striking the upper keyboard manual right on cue after *"brand new light!"* and *"shining so bright!"*, playing the leitmotif with everything she had. He could hear it clearly inside their onstage floor wedges, which proved her Vektron outputs and stage direct boxes were working flawlessly. Out at the mid-floor Front-of-House island—where Holly was furiously writing channel numbers and timestamps onto her yellow legal pad behind the stone-faced house engineer—the engineer had yanked Cassidy's upper synthesizer faders down into the floor and bulldozed the chorus pocket with dry, chugging guitars.
 
-Ryan saw it the second *"Dancing in the Neon"* ended and the stage lights shifted to cold blue spotlights for Track 4: ["If You Walked Away"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-04-if-you-walked-away-live-in-chicago).
+Across the bare plywood, Cassidy heard that hollow, synthless house slapback return off the rear arena concrete at the exact same instant.
 
-Even from twenty feet away across the center deck, Ryan could see the sheen of sweat on Cassidy's forehead and the rigid, locked angle of her wrists over the lower weighted piano tier. With Holly a hundred and twenty feet out at the floor console instead of standing ten feet away at the Stage-Left curtain, Cassidy had already spent twelve minutes fighting the disorienting acoustic shock of hearing her *"Stardust Engine"* leitmotif muted out of the house PA for the very first time—and now she had to sing *"If You Walked Away"* live for the first time on the tour, barely three hours after watching the promotional video director block Ryan to walk out the door and leave her behind.
+![Close-medium 1989 stage photograph showing Cassidy looking startled across her solid-rear-panel matte-black two-tier synthesizer and vocal boom mic toward Ryan at his center mic stand as the missing house PA slapback scrambles her second-verse timing.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t1-s04-cassidy-missing-slapback-scramble.jpg#fullwidth)
 
-Ryan knew his sister's mind the way he knew his own breathing. Up until noon today, *"If You Walked Away"* had just been a standard eighties breakup song from a studio lyric sheet. Now, after four afternoon hours of watching her brother turn his back and walk away on camera while Apex quietly shoved the ballad onto tonight's live-album setlist to salvage a stalling record, Cassidy's autism gave those lyrics zero theatrical distance—singing that song tonight meant living inside a waking nightmare where Ryan walked out the door and left her alone in the noise.
+Because Cassidy relied on the physical room return of her synthesizer brass line to anchor her rhythmic place inside big echoing spaces, the sudden acoustic hole threw her off balance right at the top of the second verse. Her breath caught behind her boom microphone, her phrasing stumbling and repeating the opening verse lines (*"They tried to ground us, keep us small..."*) in momentary disorientation as she turned a startled, heartbroken look across the ten feet of bare plywood toward Ryan.
+
+Ryan immediately leaned toward her, stamping his left sneaker visibly on the quarter-note downbeat while Evan and Tyler locked the bass-and-snare pocket like iron rails beneath her boots to pull her cleanly back onto the grid for the second chorus.
+
+When the arrangement opened into the bridge guitar solo at two-forty-six—where Cassidy's sparkling upper-register arpeggio counter-melody was likewise completely buried out in the house mix—Ryan planted one canvas sneaker up on his front monitor wedge and drove every bent note on his cherry-sunburst fretboard twice as hard to carry the harmonic space they had stolen from his sister, while behind him Tyler and Evan glared daggers straight out toward the Front-of-House board.
+
+![1989 concert photograph showing Ryan planting one foot on his monitor wedge beside his center mic stand to drive the Track 1 guitar solo on his cherry-sunburst guitar while Cassidy plays behind her boom mic on the left and twins Tyler and Evan glare fiercely toward Front-of-House.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t1-s05-ryan-guitar-solo-twins-glaring-foh.jpg#fullwidth)
+
+By the time all four of them locked together on the final crashing chorus at seven-thirty-four, even with half the house work lights still burning overhead and thousands of empty maroon seats rising behind them, the small knots of early arrivals clustered against the front steel barricade were pumping their fists and shouting back the refrain on sheer, undeniable live energy.
+
+![From behind the front floor barricade at 7:34 PM, two dozen early concertgoers raise their hands cheering as Cassidy behind her synth boom mic, Ryan at center guitar mic, Tyler on drums, and Evan on bass slam the final chorus of The Stardust Engine.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t1-s07-final-chorus-early-crowd-won-over.jpg#fullwidth)
+
+***
+
+#### 19:35 CDT — Track 2: *"Neon Hearts"* (The Gold Watch & Fifteen Beats Faster)
+
+Before the final cymbal wash of *"The Stardust Engine"* had even finished decaying into the rafters, Ryan caught movement in the Stage-Right wing shadow under the glowing red *EXIT* sign.
+
+Arthur Pembrook had stepped right up to the edge of the heavy black side curtain—close enough for every musician on the plywood apron to see him—lifting his left wrist and tapping two impatient fingers against the face of his gold watch while glaring straight at Ryan over the *"my sister"* introduction.
+
+![From the Stage-Right wing under the glowing red EXIT sign on the right, Arthur Pembrook taps his gold wristwatch impatiently while Cassidy at her synth boom mic, Ryan at his center guitar mic, Evan, and Tyler launch into Track 2 before the sparse early arena bowl.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-03-track2-neon-hearts-pembrook-gold-watch.jpg#fullwidth)
+
+Behind her Vektron rack, Cassidy swallowed, leaned into her boom microphone to give the brief spoken title cue for Track 2 (["Neon Hearts"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-02-neon-hearts-live-in-chicago)), and looked back toward the drum riser.
+
+Up in the illuminated concrete vomitory portals circling the mid-bowl concourse, a steadier trickle of concertgoers wearing denim jackets and Iron Ridge tour shirts was beginning to step out of the concession tunnels with sodas and cardboard popcorn tubs in hand, glancing down toward the stage as they started descending the aisle stairs.
+
+![Looking out from a glowing concrete concourse vomitory portal into the dimly lit Chicago arena bowl as incoming headliner fans carrying sodas and wearing denim jackets filter down the aisle stairs while The Stardust Engine performs on the distant plywood stage.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t2-s04-concourse-vomitory-fans-entering.jpg#fullwidth)
+
+Back on the drum riser, Tyler did not count off *"Neon Hearts"* at the polite, mid-tempo radio pace printed on the Los Angeles click sheet.
+
+Furious at the house engineer who had gutted Cassidy's synthesizer response out of their signature song—and equally furious at Pembrook standing fifteen feet to their right tapping that gold watch like a factory foreman—Tyler barked a rapid four-count and cracked the snare a full fifteen beats per minute faster than the studio record.
+
+![Tight 1989 stage photograph of Ryan snarling into his center vocal boom mic on his cherry-sunburst guitar alongside identical strawberry-blonde twins Tyler pounding his drum kit and Evan driving his electric bass fifteen beats per minute faster.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-04-track2-twin-engine-plus15-bpm-snarl.jpg#fullwidth)
+
+Evan locked his sunburst bass straight into his twin brother's blistering kick-drum pulse with a fierce, teeth-bared grin, turning the slick sophomore title track into a raw, urgent sprint that rattled the plywood deck boards under Ryan's sneakers: *"Walking fast on the wet concrete / Neon buzzing down the midnight street..."*
+
+High above the opposite side of the arena bowl, behind the soundproof plate glass of the wood-paneled VIP skybox lounge, fifteen invited Midwest top-forty radio program directors sat and stood with cocktails and folded press kits beside two smiling Apex regional promo men—peering down at the four furiously accelerating kids on the twelve-foot apron as if trying to reconcile the polite husband-and-wife synth-pop press bio in their folders with the garage-rock freight train coming through the ceiling speakers.
+
+![Inside the warm-lit upper VIP skybox lounge looking down through wide plate glass at the distant stage below, fifteen 1989 radio program directors in blazers and suits watch with arms crossed beside nervous Apex Records promotional staff.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t2-s03-vip-skybox-15-radio-directors.jpg#fullwidth)
+
+Down on the deck, that extra fifteen beats per minute gave Cassidy a brief, exhilarating burst of pure kinetic momentum. When the bridge opened at the two-minute mark for her lead analog synthesizer solo, she leaned forward behind her boom mic with a flash of defiant joy, her fingers flying cleanly across both manuals at sprint velocity so fast even the attenuated house channel cut a bright, singing streak straight up into the rafters while Ryan grinned proudly across from his center mic stand.
+
+![Close-medium 1989 concert photograph of Cassidy grinning behind her round glasses and boom vocal mic as her hands fly across her two-tier matte-black synthesizer during the +15 BPM Track 2 solo while Ryan smiles proudly beside his center vocal mic on the right.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t2-s06-cassidy-defiant-analog-solo-plus15.jpg#fullwidth)
+
+Out at the Front-of-House mixing pit a hundred and twenty feet away, Holly kept her left thumb poised over the chrome split button of her lanyard stopwatch, watching the glowing red digital timecode and writing down every single fader move the house engineer made with courtroom precision.
+
+![At the Front-of-House mixing console on the arena floor, twenty-year-old Holly O'Connell checks her chrome lanyard stopwatch in one hand and logs fader settings onto her yellow legal pad while watching Cassidy perform at her synth boom mic on stage.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t2-s05-holly-foh-stopwatch-logging-plus15-bpm.jpg#fullwidth)
+
+***
+
+#### 19:38 CDT — Track 3: *"Dancing in the Neon"* (Winning the Concourse Aisles)
+
+With zero pause for dead air—and forty-five seconds already shaved off Pembrook's thirty-minute clock thanks to the twins' breakneck tempo—Cassidy held down a shimmering fifth chord on the lower manual and leaned right up to her boom microphone to introduce Track 3 (["Dancing in the Neon"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-03-dancing-in-the-neon-live-in-chicago)):
+
+> *"I wanna see you dancing to this one, Chicago!"*
+
+![1989 stage photograph showing Cassidy leaning smiling into her synth boom microphone to call out to the early Chicago floor dancers while Ryan stands ready behind his center mic stand and twins Tyler and Evan lock in behind them.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t3-s04-cassidy-spoken-intro-scattered-dancers.jpg#fullwidth)
+
+Eight minutes into the set, something unmistakable was happening out across the lower bowl of Midwest Horizon.
+
+Instead of ignoring the unbilled opening act and shuffling eyes-down to their seats the way arena crowds usually treated a seven-thirty support slot, dozens of incoming Ray Dalton fans descending the concrete aisle stairs with sodas and popcorn boxes were stopping mid-step on the landings, turning toward the stage, and nodding their heads in time with the groove.
+
+![Wide 1989 arena photograph from the lower-bowl seating tier showing incoming concertgoers carrying sodas and popcorn pausing mid-step on the concrete aisle stairs to watch The Stardust Engine play under pink and cyan lights on the distant plywood apron.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-05-track3-dancing-in-the-neon-aisles-filling.jpg#fullwidth)
+
+At the back of the narrow plywood deck, Evan and Tyler were locked into the kind of telepathic rhythm pocket only identical twins who had shared a basement practice rug since middle school could generate—Evan's right hand digging crisp, percussive eighth notes out of his bass strings two feet from Tyler's hi-hat stand while both of them watched Cassidy's shoulders like hawks.
+
+![Close two-shot of identical strawberry-blonde twins Tyler Wright on his acoustic drum kit and Evan Wright in his olive overshirt on his sunburst electric bass locking a tight, driving rhythm pocket on the bare wooden riser.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t3-s03-evan-tyler-tight-groove-pocket.jpg#fullwidth)
+
+Up front, Ryan stepped within three feet of the monitor wedges, trading the rapid-fire *"Don't stop the beat / Feel the rhythm in your feet"* chorus hooks across the bare plywood with Cassidy as the clusters of teenagers along the front metal barricade jumped and danced under the wash of pink and cyan PAR cans.
+
+![Energetic 1989 stage photograph of Cassidy behind her synth boom mic and Ryan behind his center guitar mic trading vocal hooks across the bare plywood apron as front-row teenagers dance along the steel floor barricade.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-06-track3-cassidy-ryan-front-rail-energy.jpg#fullwidth)
+
+When the arrangement dropped down to Tyler's pulsing four-on-the-floor kick drum and Cassidy's staccato synth riff for the one-fifty-three breakdown, Ryan let his cherry-sunburst guitar hang on its leather strap behind his center microphone stand and threw both arms straight overhead, clapping high on two and four until three whole sections of early arrivals in the lower bowl were clapping back in crisp arena unison.
+
+![1989 concert photograph of Ryan raising both hands high overhead behind his center vocal mic stand to rally the front-barricade clap-along while Cassidy sings into her synth boom mic on the left and Tyler and Evan drive the groove.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t3-s06-ryan-overhead-clapalong-breakdown.jpg#fullwidth)
+
+Just inside the black side curtain on the Stage-Right cinderblock wall, however, Arthur Pembrook wasn't watching the crowd clap along. With the black receiver of the conduit-fed house wall telephone pressed tight to his right ear—connected to the Apex promo rep upstairs in the VIP lounge—Pembrook checked his gold watch again, his expression hard and impatient for the ballad salvage pivot coming up next on line four.
+
+![From the Stage-Right wing cinderblock wall under the red EXIT sign, Arthur Pembrook holds the handset of a conduit-fed black wall telephone to his ear while checking his gold watch as The Stardust Engine finishes Track 3 on the plywood stage to the left.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t3-s05-lower-bowl-rising-pembrook-wing-intercom.jpg#fullwidth)
+
+***
+
+#### 19:41 CDT — Track 4: *"If You Walked Away"* (Cold Blue Spotlights & The Three-Finger Ambush)
+
+The instant the final bright chord of *"Dancing in the Neon"* cut off, the house lighting operator executed the cue sheet Los Angeles had faxed over that afternoon.
+
+Every warm pink, amber, and magenta PAR lamp overhead snapped dark at once—plunging Evan and Tyler into deep indigo shadow and dropping two stark, freezing shafts of clinical steel-blue spotlight straight onto Cassidy's synthesizer rack and Ryan's center microphone stand.
+
+![Wide 1989 arena photograph as warm lights snap off, isolating Cassidy at her synth boom mic and Ryan at his center guitar mic inside two stark vertical shafts of cold steel-blue spotlight before the steadily filling lower bowl.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s02-lights-drop-cold-blue-piano-intro.jpg#fullwidth)
+
+Ryan saw what happened to his sister in the very first measure of Track 4: ["If You Walked Away"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-04-if-you-walked-away-live-in-chicago).
+
+It was the exact same cold steel-blue color temperature as the West Loop brick warehouse three hours earlier.
+
+Even from ten feet across the plywood deck, Ryan could see the sudden sheen of cold sweat break out along Cassidy's forehead and the rigid, locked angle of her wrists hovering over the lower weighted piano tier. With Holly a hundred and twenty feet out on the floor instead of standing ten feet away in the Stage-Left wing, Cassidy had already spent eleven minutes fighting the acoustic disorientation of having her *"Stardust Engine"* leitmotif stripped out of the house PA—and now she had to sing *"If You Walked Away"* live on stage for the first time in her life, with every cell in her body dragging her straight back to fourteen afternoon takes of watching Ryan turn his back and walk out a steel exit door.
+
+![Medium 1989 concert photograph under cold steel-blue spotlights showing Cassidy pale and stricken behind her round glasses and synth boom mic as abandonment terror floods over her while Ryan watches anxiously from his center guitar mic.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-07-track4-cold-blue-spotlights-abandonment-terror.jpg#fullwidth)
+
+Ryan knew his sister's mind as intimately as he knew his own pulse. Up until one-thirty this afternoon, *"If You Walked Away"* had been nothing more than a harmless eighties radio breakup song on studio tape. Tonight, under those two freezing blue beams while Apex pushed its fake husband-and-wife melodrama in front of fifteen radio directors upstairs, Cassidy's autism left zero theatrical distance between the lyric and her real life—singing those verses out loud felt like living inside a waking nightmare where Ryan walked off the stage and left her stranded alone in the roar.
 
 > *"They build these walls so high and steep*
 > *With promises they never keep*
 > *But we have a fortress, strong and true*
 > *I'm safe as long as I have you..."*
 
-Coming out of the clean keyboard solo in the bridge (02:45), Ryan heard Cassidy's voice crack in his floor wedge.
+Ten feet inside the dark Stage-Left wing curtain, seated behind the glowing green VU meters of Iron Ridge's massive forty-channel monitor desk, Ray Dalton's veteran bearded monitor engineer Gordy abruptly sat bolt upright on his work stool and pressed his right hand hard against the earcup of his closed-back cue headphones.
 
-It wasn't a slip of breath control. As she sang the final chorus—*"If you walked away / My world would fall apart"*—her vibrato splintered into a high, ragged tremor. She was staring straight across the stage at Ryan with wide, glistening eyes, her chest rising and falling in shallow, panicked gasps between phrases as if the air in the arena had turned to glass.
+![From the Stage-Left monitor wing on the left looking across the stage toward the audience on the right, bearded monitor engineer Gordy presses one hand tight to his cue headphones in alarm as he hears Cassidy's ragged breathing between vocal phrases while Ryan glances anxiously across from center stage.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s05-gordy-cue-headphones-catching-breath-hitch.jpg#fullwidth)
 
-When the final piano chord decayed and she leaned toward the microphone to whisper the outro—*"Don't walk away... Thank you so much"*—her voice broke on the last word, followed by a tiny, choked intake of breath before she jerked her head back from the mic.
+Out in the main arena bowl, the Front-of-House vocal noise gate automatically muted Cassidy's microphone channel between sung lines so the crowd heard only clean piano and smooth vocal sustain. Inside Gordy's pre-fader cue mix at Stage-Left, however, there was no noise gate—and between every single line of the second verse, Gordy was hearing twenty-two-year-old Cassidy gasping for air in shallow, ragged hitches on the edge of full hyperventilation.
 
-Ryan was the first person in the building to catch it. His hand dropped straight to the volume knob of his guitar, ready to roll it to zero, and he had just started turning his shoulder to flash Evan and Tyler their coded emergency stop signal for the three-minute breathing reset the family always kept in reserve whenever sensory overload hit. Ray Dalton's crew behind the curtain wouldn't have minded losing three minutes out of their own changeover—Ray had known Ryan and Cassidy were autistic since they were little kids in Blacksburg. To Los Angeles executives in 1989, however—in a business where no law or recording contract on earth required a label to give an artist three minutes of grace, and where suits sneered at anyone who spoke in full sentences and still needed sensory space, brushing off an autistic young woman's neurological panic as stage fright or diva nerves—pausing a thirty-minute two-inch master tape reel in front of fifteen radio program directors upstairs was corporate heresy.
+Coming out of the clean keyboard solo in the bridge at two-forty-five, Ryan heard Cassidy's voice crack directly inside his floor monitor wedge.
 
-Before Ryan could even lift his fingers off the fretboard to finish the signal, Arthur Pembrook beat him to the deck—lunging two steps out of the Stage-Right curtain, his face purple under the blue work light, jabbing three fingers violently at his gold watch and shouting across the stage: *"NO DEAD AIR! THREE MORE! PLAY THE SINGLE OR I PULL THE PLUG ON YOUR TOUR SUPPORT TONIGHT!"*
+![Tight close-up under stark steel-blue stage light of Cassidy behind her round wire-frame glasses and vocal boom microphone as tears spill down her cheeks and her vibrato splinters into shallow, panicked breaths on the final chorus.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s03-bridge-shallow-breath-splinter.jpg#fullwidth)
 
-Behind her keyboards, Cassidy flinched at Pembrook's shout as if she had been struck. Looking at Ryan in sheer terror that stopping the concert would cause the label to destroy her brother's career, she shook her head once, clamped her jaw shut, and locked her trembling fingers onto the opening synthesizer patch of Track 5: ["Light Up the Night"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-05-light-up-the-night-live-in-chicago).
+It wasn't a slip of pitch or breath support. As she sang the final chorus—*"If you walked away / My world would fall apart"*—her clear soprano vibrato splintered into a high, exposed tremor. She was staring straight across the plywood deck at Ryan with wide, swimming eyes, her chest rising and falling in rapid, panicked gasps as if the air in the arena had turned to crushed glass.
 
-Ryan's heart hammered against his ribs at over one hundred and thirty beats per minute. If Cassidy refused to walk off, then the only thing he could do for the next three minutes and nineteen seconds was pull the entire arena's attention off her riser.
+When the final blue-lit piano chord decayed and she leaned toward her boom microphone to whisper the quiet coda—*"Don't walk away... Thank you so much"*—her voice broke audibly on the last word, followed by a tiny, choked intake of breath before she jerked her chin back from the capsule.
 
-Charging all the way out to the front lip of the stage as Tyler kicked into the four-on-the-floor beat, Ryan leaned over the monitor wedges and roared into his center mic:
+Ryan was the first person on stage to catch it.
+
+![Under cold steel-blue stage lighting, Ryan grips the volume knob of his cherry-sunburst guitar behind his center mic stand—just about to turn and flash the family's coded stop signal to alert twins Evan and Tyler as Cassidy trembles behind her synth boom mic—right as Arthur Pembrook already strides through the Stage-Right EXIT doorway.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s04-ryan-coded-stop-signal-to-twins.jpg#fullwidth)
+
+Instantly, Ryan's right hand dropped straight to the knurled volume knob of his cherry-sunburst guitar, ready to roll it to zero, and his left shoulder had just begun turning toward the drum riser to flash Evan and Tyler the coded three-finger emergency stop signal the five cousins kept in reserve whenever sensory overload hit so Cassidy could step behind the curtain for a three-minute breathing reset. Ray Dalton's crew wouldn't have cared a bit about absorbing three minutes out of their own eight-o'clock changeover—Ray had known Ryan and Cassidy were autistic since they were little kids in Montgomery County. To Los Angeles executives in the autumn of 1989, however—in a music business where no law or recording contract on earth required a company to grant an artist three minutes of sensory grace, and where corporate suits sneered at anyone who spoke in full sentences and still needed quiet space, brushing off neurological panic as stage fright or diva nerves—stopping a live thirty-minute two-inch tape reel in front of fifteen radio program directors upstairs was unthinkable heresy.
+
+Before Ryan's fingers could even leave the guitar strings to send the signal, Arthur Pembrook beat him to the deck.
+
+![Lunging two steps out from the Stage-Right curtain under the red EXIT sign, furious Arthur Pembrook jabs three fingers beside his gold wristwatch and shouts across the deck while Ryan glares from his guitar volume knob and tearful Cassidy flinches behind her synth boom microphone.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-08-track4-voice-crack-pembrook-three-fingers.jpg#fullwidth)
+
+Lunging two full steps out past the Stage-Right curtain onto the plywood apron, his face flushed purple under the blue work light, Pembrook jabbed three rigid fingers violently beside his gold wristwatch and barked loud enough to carry straight across the stage monitors:
+
+*"NO DEAD AIR! THREE MORE! PLAY THE SINGLE OR I PULL THE PLUG ON YOUR TOUR SUPPORT TONIGHT!"*
+
+Behind her keyboards, Cassidy flinched at Pembrook's shout as if she had been slapped.
+
+Staring across at Ryan in sheer, blinding terror that pausing the concert on her account would make Sunset Boulevard bankrupt her brother and cousins on the road, Cassidy gave one sharp shake of her head, clamped her jaw shut against the sob rising in her throat, and reached down with visibly shaking hands to punch the illuminated brass-synth preset button for Track 5: ["Light Up the Night"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-05-light-up-the-night-live-in-chicago).
+
+![Close-up on Cassidy's trembling hands and tear-streaked face behind her round glasses and boom microphone as she locks her fingers onto the glowing preset buttons and home chord of her two-tier matte-black synthesizer, refusing to let the label ruin her brother.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s06-cassidy-trembling-hands-locking-track5-patch.jpg#fullwidth)
+
+***
+
+#### 19:45 CDT — Track 5: *"Light Up the Night"* (Emergency Front-Lip Triage & Monitor World Mobilizes)
+
+Back on the drum riser, Evan and Tyler saw Cassidy lock onto the keyboard patch and understood the assignment in half a heartbeat.
+
+If Cassidy refused to walk off the deck, the worst thing they could give her right now was slow space to think—so Tyler kicked the four-on-the-floor dance-rock beat of *"Light Up the Night"* straight into high gear to keep her mind and classical piano reflexes occupied on a fast, relentless grid.
+
+Behind her two-tier synthesizer rack, desperately trying to hang on, hold her mask together, and keep herself from slipping into a full meltdown in front of thousands of strangers, Cassidy leaned forward into her boom microphone on pure rehearsed muscle memory and shouted out the crowd cue her voice had practiced at eight straight arenas:
 
 > *"Are you ready to light up the night, Chicago?!"*
 
-All through *"Light Up the Night,"* Ryan stalked the front edge of the plywood apron like a man possessed, windmilling chords and pointing his guitar neck toward the steadily filling lower bowl so every headliner fan filtering down the aisles and every teenager along the front rail looked at him instead of at the keyboard riser.
+Hearing the razor-thin strain underneath her practiced shout, Ryan immediately charged all the way up to the front lip of the plywood apron beside his center microphone stand to pull every eye in the building off her riser and onto himself.
 
-Behind him, Cassidy was surviving on pure, mechanical autopilot. Seventeen years of classical muscle memory moved her hands across the keys and pushed the high vocal harmonies out of her throat on cue—but every time Ryan glanced back over his shoulder between verses, he could see tears streaming silently down her cheeks and her shoulders hitching as she gasped for air whenever her face turned away from the microphone.
+![Charging to the very front lip of the bare plywood stage beside his center vocal boom mic, Ryan sings and windmills his cherry-sunburst guitar to pull every cheering front-rail eye onto himself while tearful Cassidy hangs on through muscle memory behind her synth boom mic on the left.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-09-track5-ryan-front-lip-shielding-cassidy.jpg#fullwidth)
 
-Halfway through the second chorus, glancing past Cassidy's riser toward the Stage-Left wing where the monitor console sat just inside the black curtain, Ryan caught a glimpse of Gordy—the headlining band's veteran monitor engineer—alongside the headliner's frontman and their six-foot-five, two-hundred-and-eighty-pound security chief, Mac Kowalski.
+For the next three minutes and nineteen seconds, Ryan stalked the front twelve inches of unpainted plywood like a man possessed—leaning out over the monitor wedges, pointing the headstock of his cherry-sunburst guitar toward the upper balconies, and throwing every ounce of showmanship he possessed at the steadily swelling arena tiers for one sole purpose: making sure every incoming fan walking down the aisles and every teenager along the front rail kept their eyes glued on him instead of looking left toward the keyboard riser.
 
-Gordy had one hand pressed tight against his closed-back cue headphones, his eyes locked on Cassidy's shaking hands, while his other hand was slamming the flashing white call button on his wired production intercom pack and barking urgently into his headset microphone. Beside him, the headliner pointed decisively down the backstage hallway, and Mac Kowalski turned and moved at a fast, purposeful clip into the corridor.
+Behind him at Stage-Right, Cassidy was surviving on pure, hollowed-out muscle memory.
 
-Over the hundred-and-ten-decibel roar of the stage amplifiers, Ryan couldn't hear a word Gordy was saying into that headset—and he didn't have half a second to wonder about it.
+![Close-medium 1989 stage photograph of Cassidy singing her high vocal harmony into her boom mic with silent tears streaming behind her round glasses as seventeen years of classical piano training move her hands on autopilot, while Ryan glances anxiously back from his center mic stand.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s02-cassidy-silent-tears-classical-autopilot.jpg#fullwidth)
 
-Because as the final synth chord of *"Light Up the Night"* faded (03:15) and Cassidy whispered a breathless *"We love you!"*, her knees buckled behind the keyboard tier.
+Seventeen years of classical piano scales moved her cold fingers cleanly across both synthesizer tiers and pushed the high chorus harmonies out of her throat on the exact sixteenth-note downbeats—yet every time Ryan glanced back over his right shoulder between vocal phrases, he saw silent tears tracking down her cheeks behind her round glasses and her shoulders hitching sharply for air the millisecond her mouth turned off-axis from the mic.
 
-She didn't fall only because both of her hands locked onto the aluminum siderails of her top synthesizer, her knuckles white, her whole body trembling like a leaf as she stared across the deck at Ryan with silent, drowning panic in her eyes.
+Ten feet behind Cassidy's riser inside the dark Stage-Left monitor wing, however, the cavalry was already moving.
 
-They still had two songs left inside Pembrook's thirty-minute box—and Cassidy wasn't going to make it through another four minutes standing alone behind that rack.
+![Inside dark Stage-Left Monitor World beside the glowing monitor console, engineer Gordy presses the flashing white Clear-Com call button and speaks urgently into his headset mic while headliner Ray Dalton points six-foot-five security chief Mac Kowalski down the backstage corridor.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-10-track5-stage-left-gordy-ray-mac-dispatch.jpg#fullwidth)
 
-Ryan didn't look at Stage-Right. He didn't care about his center-stage microphone stand or his pedalboard.
+Standing right behind Gordy's stool at the monitor console were Ray Dalton himself and Iron Ridge's six-foot-five, two-hundred-and-eighty-pound security chief, Mac Kowalski. Having heard Cassidy hyperventilating and crying between every single chorus inside his pre-fader cue headphones, Gordy slammed his palm down on the flashing white Front-of-House Clear-Com call strobe and barked straight into his boom headset while Ray pointed decisively down the concrete backstage hallway, sending Mac Kowalski moving down the corridor at a fast, heavy clip.
 
-Letting his twenty-foot coiled guitar cable trail across the plywood behind him, Ryan walked straight across the stage to Cassidy's keyboard riser, stepped up beside her auxiliary boom mic, and looked right into his sister's wet eyes as he spoke into the microphone to introduce Track 6 (["My Anchor Holds"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-06-my-anchor-holds-live-in-chicago)):
+A hundred and twenty feet out in the center of the arena floor, the white call-beacon strobe on the Front-of-House intercom box flashed bright beside Holly's elbow.
+
+![At the mid-floor Front-of-House mixing pit gate, twenty-year-old Holly O'Connell drops the wired Clear-Com handset, clutches her yellow legal pad and lanyard stopwatch against her olive vest, and bolts into a dead sprint up the side floor aisle toward backstage.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s04-holly-sprinting-from-foh-aisle.jpg#fullwidth)
+
+Holly snatched the black intercom handset to her ear for four seconds, heard Gordy's warning, dropped the handset straight back onto its hook without wasting a breath on the house engineer, clutched her yellow legal pad and stopwatch tight against her olive vest, and bolted out the mixing-pit gate into a flat-out sprint down the side floor Vomitory tunnel toward backstage.
+
+Down in the cinderblock corridor underneath the lower bowl, forty-five seconds before Track 5 ended overhead, Mac Kowalski cleared two catering runners out of the hallway outside Dressing Room 3 while breathless Holly reached inside the open steel doorway, flipped the wall toggle to kill the buzzing overhead fluorescent tubes, and clicked on the single warm amber table lamp in the far corner.
+
+![Down in the backstage cinderblock corridor outside Dressing Room 3, massive security chief Mac Kowalski clears the hallway threshold while twenty-year-old Holly switches off the harsh overhead fluorescent wall switch so only a single warm amber corner lamp glows inside.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s05-mac-holly-prepping-dressing-room-3.jpg#fullwidth)
+
+Up on the stage deck above them, Ryan couldn't hear a word of the Clear-Com loop over the hundred-and-ten-decibel roar of the stage cabinets—and as the final synth brass chord of *"Light Up the Night"* rang out at three-fifteen and Cassidy whispered a breathless *"We love you!"*, he didn't have half a second to wonder where Holly had gone.
+
+![As the final chord of Track 5 fades, Cassidy's knees buckle behind her two-tier matte-black synthesizer and boom mic, staying upright only by locking both white-knuckled hands onto the top aluminum siderails while staring across the bare plywood at Ryan in silent panic.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s03-cassidy-knees-buckling-white-knuckle-rails.jpg#fullwidth)
+
+Behind the Vektron rack, Cassidy's knees buckled three inches toward the plywood.
+
+She stayed on her feet only because both of her hands clamped white-knuckled onto the aluminum end-cheeks of her top synthesizer tier, her whole frame shaking uncontrollably as she stared across the eight feet of bare wood at Ryan with silent, drowning panic in her eyes.
+
+***
+
+#### 19:49 CDT — Track 6: *"My Anchor Holds"* (Abandoning Center Stage & Spine-to-Spine Grounding)
+
+They still had two songs—nearly eight full minutes—left inside Arthur Pembrook's thirty-minute box, and Cassidy was not going to survive another four minutes standing alone on that riser.
+
+Ryan didn't glance once toward Stage-Right. He didn't care about his center-stage microphone stand, his pedalboard, or Los Angeles' blocking diagram.
+
+![Foreground focus on Ryan's abandoned center-stage vocal microphone stand while his twenty-foot black coiled guitar cable stretches taut across eight feet of bare unpainted plywood to Cassidy's synthesizer station where Ryan now stands directly beside his sister.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s01-empty-center-mic-coiled-cable-to-cassidy.jpg#fullwidth)
+
+Leaving his center microphone stand completely empty behind him and letting his twenty-foot coiled black guitar cable unspool taut across the bare plywood deck, Ryan walked straight across the stage, stepped up onto the right edge of Cassidy's keyboard station so the side of his canvas sneaker pressed solidly against her boot, and leaned toward the auxiliary boom mic beside her rig—looking straight into his sister's wet eyes behind her glasses as he introduced Track 6 (["My Anchor Holds"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-06-my-anchor-holds-live-in-chicago)):
 
 > *"This is a song for that one person who keeps you sane... the one who's your anchor."*
 
-As Cassidy's cold fingers found the opening piano chords, Ryan stayed right on the edge of her riser, close enough that his boot touched hers. Through the first verse and chorus, and then the second, he sang every word straight to her—not as the romantic power ballad the marketing department in Los Angeles thought it was, but as the blood oath they had lived by since childhood:
+![Standing right beside Cassidy at her two-tier synthesizer station with his empty center mic stand eight feet away on the right, Ryan looks warmly into his tearful sister's eyes as he speaks the anchor dedication into the boom microphone.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s05-ryan-anchor-dedication-beside-cassidy.jpg#fullwidth)
+
+Just inside the black velour folds of the Stage-Left wing curtain—having raced back up the backstage stairs thirty seconds after dimming Dressing Room 3—Holly gripped the heavy fabric edge with her legal pad under one arm, her chest still heaving from her floor sprint as she watched Ryan plant himself immovable beside Cassidy's elbow.
+
+![From the dark folds of the Stage-Left black velour wing curtain on the left, breathless twenty-year-old Holly clutches her yellow legal pad and watches out across the stage as Ryan sings beside Cassidy at her synthesizer station before the arena crowd on the right.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s03b-holly-stage-left-watching-ryan-anchor.jpg#fullwidth)
+
+As Cassidy's cold fingers found the slow, rolling piano chords, Ryan sang every single line of the first and second verses looking straight at her—not as the glossy husband-and-wife power ballad Sunset Boulevard thought it was selling, but as the quiet blood promise the two of them had lived by since childhood in Blacksburg:
 
 > *"But when the world is spinning out of my control*
 > *You're the one true thing that I can hold*
@@ -758,101 +1080,125 @@ As Cassidy's cold fingers found the opening piano chords, Ryan stayed right on t
 > *You are the shelter, you are the truth*
 > *My anchor in this crazy youth..."*
 
-At the end of the second chorus (02:10), right as the arrangement opened up for the guitar solo, a dry, silent sob wrenched Cassidy's chest. Her right foot slipped an inch on the sustain pedal as her balance wavered.
+Out beyond the footlights by seven-fifty-four, twenty-four minutes of steady concourse traffic had transformed the once-hollow arena bowl: thousands of Iron Ridge fans now filled row after row across both the lower maroon bowl and the upper tiers, swaying quietly and holding up scattered flickering pocket lighters as the soaring chorus echoed up into the rafters.
 
-Without dropping a single note of his lead melody, Ryan took one step backward onto the center of the keyboard riser, pivoted one hundred and eighty degrees, and pressed his spine flush and solid against Cassidy's back.
+![Wide 1989 arena photograph at 7:54 PM looking across thousands of fans now filling the lower and upper tiers with scattered warm lighter flames glowing in the dark bowl while Ryan stands right beside Cassidy at her left-side synthesizer station.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s02-wide-swelling-arena-chorus.jpg#fullwidth)
 
-He planted his feet wide, locked his shoulder blades firmly against hers from behind, and leaned ten pounds of steady, unyielding weight into her spine while he played the soaring guitar solo.
+Right at the end of the second chorus—two minutes and ten seconds in, just as Tyler's tom fill opened the measure for the lead guitar solo—a dry, silent sob wrenched hard through Cassidy's ribs. Her right boot slipped an inch off the sustain pedal as her knees wavered again.
 
-Out across the arena seats, where twenty-odd minutes of steady concourse traffic had slowly filled the once-empty lower and upper bowls with thousands of fans waiting for Iron Ridge, a genuine roar went up at what looked like a rehearsed rock-and-roll stage move between the lead guitarist and the keyboard player.
+Without dropping a single sixteenth note of his opening solo phrase, Ryan took one deliberate step backward onto the center of the keyboard mat, pivoted a full hundred and eighty degrees, and pressed his spine flush and solid against Cassidy's back.
 
-Up on that riser, Ryan felt the violent tremor in Cassidy's ribcage transfer straight into his own back. Every note he bent on the rosewood neck of his sunburst guitar vibrated through his sternum, through his spine, and directly into hers—giving her the exact physical deep-pressure anchor she needed to keep her knees locked and her hands on the ivory keys through the bridge and the final chorus.
+![Close-up during the guitar solo of My Anchor Holds under warm golden-amber and cobalt spotlights showing Ryan pressed firmly spine-to-spine against tearful Cassidy behind her solid-rear-panel two-tier synthesizer and left boom vocal microphone.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12-track6-spine-to-spine-closeup-solo.jpg#fullwidth)
 
-"Almost there, Cass," Ryan mouthed over his shoulder as the final chord of *"My Anchor Holds"* rang out (04:15) and he shouted *"We love you, Chicago!"* into the boom mic. "One more. Three minutes and I've got you."
+He planted his feet wide, locked his shoulder blades squarely against hers from behind, and leaned ten steady, unyielding pounds of warm counterweight straight into her spine while he bent the crying sustain notes of the guitar solo up the rosewood neck.
 
-Without stepping off her riser, Ryan shouted the intro to Track 7 (["Electric Color"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-07-electric-color-live-in-chicago)):
+Out across the packed seating tiers, a genuine, rolling wave of cheers rose from thousands of rock fans who assumed they were watching a classic, rehearsed arena-guitar hero pose between the lead guitarist and the keyboard player.
+
+Up on that narrow square of plywood, Ryan felt the violent tremor inside Cassidy's ribcage transfer straight through two layers of cotton and wool into his own shoulder blades. Every sustained note vibrating through the mahogany body of his sunburst guitar hummed through his sternum, through his spine, and directly into hers—giving her the exact continuous deep-pressure physical anchor she needed to keep her knees locked and her trembling hands moving cleanly through the bridge and the final chorus.
+
+![Tight over-the-shoulder close-up at the piano outro fade of Track 6 as Ryan stays pressed back-to-back against Cassidy behind her synthesizer and left boom mic, turning his head slightly to mouth a quiet reassurance over his shoulder.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s04-ryan-mouthing-one-more-over-shoulder.jpg#fullwidth)
+
+"Almost there, Cass," Ryan mouthed quietly over his shoulder as the final piano chord rang out at four-fifteen and he leaned toward the boom mic to call out *"We love you, Chicago!"* "One more. Three minutes and I've got you."
+
+***
+
+#### 19:54 CDT — Track 7: *"Electric Color"* (Shared Microphone & The Final Three-Minute Sprint)
+
+Ryan never stepped off Cassidy's keyboard mat.
+
+Leaving his center-stage stand abandoned eight feet away for the rest of the night, he stayed planted two feet from Cassidy's right elbow so she could feel his shoulder right beside hers. Drawing on that physical anchor and the very last reserves of her rehearsed stage muscle memory as Evan and Tyler slammed straight into the driving up-tempo pulse of their debut hit, Track 7 (["Electric Color"](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago?track=1-07-electric-color-live-in-chicago)), Cassidy leaned into her boom microphone and called out over the rising roar of the seven-fifty-seven changeover crowd:
 
 > *"Thank you, Chicago! You've been beautiful! This is our last song!"*
 
-Those final three minutes and twenty-seven seconds were a blur of pure survival adrenaline. Standing two feet from Cassidy's right elbow while Evan and Tyler drove the rhythm section at breakneck speed, Ryan carried the weight of the vocal hooks whenever Cassidy's breath caught, willing the clock forward one measure at a time until all four of them slammed down together on the final crashing chord (03:12):
+![High-energy wide 1989 concert photograph at 7:57 PM showing the now-packed Chicago arena bowl cheering ahead of the eight-o'clock changeover while Ryan stays planted right beside Cassidy's synthesizer station driving Track 7 alongside Evan and Tyler.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12b-track7-electric-color-packed-bowl-sprint.jpg#fullwidth)
+
+Those final three minutes and twenty-seven seconds were a blur of pure survival protective instinct.
+
+Standing shoulder-to-shoulder with his sister at her keyboard boom microphone while Evan and Tyler pushed the rhythm section at ferocious sprint velocity, Ryan leaned right onto the same capsule alongside Cassidy—carrying the full chest weight of every high chorus hook (*"Oh, I'm seeing in electric color!"*) whenever Cassidy's breath hitched so not a single drop in vocal level ever betrayed her distress to the radio directors upstairs.
+
+![Medium 1989 stage photograph showing Ryan and Cassidy leaning shoulder-to-shoulder into Cassidy's single keyboard boom microphone to belt the chorus of Electric Color together while Cassidy's fingers stay locked on her two-tier synthesizer.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s02-ryan-sharing-cassidy-mic-chorus-sprint.jpg#fullwidth)
+
+By the time Ryan tore into the two-oh-five finale guitar solo right beside her elbow, all three tiers of the nearly full arena bowl were on their feet clapping and roaring in the bright magenta-and-cyan wash—eighteen thousand heartland rock fans completely won over by four twenty-something cousins from Virginia who had walked onto twelve feet of bare plywood twenty-eight minutes earlier to rows of empty maroon plastic.
+
+![Wide stage-to-arena 1989 photograph during the 2:05 finale guitar solo of Electric Color showing three packed tiers of The Midwest Horizon Arena standing and cheering on their feet as Cassidy behind her synth boom mic, Ryan at center-left guitar, Tyler, and Evan sprint for the finish.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s05-packed-standing-bowl-final-solo.jpg#fullwidth)
+
+Willing the second hand forward one measure at a time, all four of them came down together on the final crashing chord at seven-fifty-nine and forty seconds:
 
 > *"Thank you! Goodnight, everybody! We're The Stardust Engine!"*
 
 ***
 
-#### 20:00 CDT — Dressing Room 3: The Perimeter & The Vow
+#### 20:00 CDT — Behind the Curtain & Dressing Room 3: Twenty Minutes Protected by Family
 
-The instant the stage lights dropped to dark blue for the eight-o'clock intermission changeover while the now-packed arena bowl roared on its feet (03:20), Ryan didn't wave and he didn't bow.
+The millisecond the front lighting batten dropped to dark intermission blue while the packed arena bowl thundered on its feet, Ryan didn't wave and he didn't bow.
 
-He yanked the quarter-inch plug out of his guitar jack, thrust the sunburst guitar blindly into Gordy's waiting hands at the edge of the Stage-Left wing, and wrapped both arms around Cassidy's waist the exact millisecond they cleared the heavy black velour side-stage curtain.
+He yanked the right-angle quarter-inch plug straight out of his guitar jack, thrust the cherry-sunburst guitar blindly into Gordy's waiting hands just inside the Stage-Left wing, and wrapped his left arm solidly around Cassidy's waist the exact instant they cleared the heavy black velour side curtain out of sight of the crowd.
 
-The second the curtain fell behind them, Cassidy's legs gave out completely.
+![Split second behind the heavy Stage-Left black velour curtain as arena applause roars outside: Ryan holds a tearful Cassidy upright in his left arm while she clamps her hands over her ears, handing his unplugged cherry-sunburst guitar off to bearded engineer Gordy as twins Evan and Tyler close in beside them.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s04-behind-curtain-catch-gordy-guitar-handoff.jpg#fullwidth)
 
-She didn't even make it down the three wooden steps off the stage deck on her own feet. A raw, broken sob tore out of her throat as both of her hands clamped tightly over her ears, her entire frame convulsing against Ryan's chest as the dam that had held since Track 4 shattered all at once.
+The second the heavy velvet fell shut behind them, Cassidy's legs gave out completely.
 
-"I've got you, Cass, I've got you," Ryan breathed into her hair, taking almost her entire weight in his arms as he carried her down the rubber-matted steps onto the concrete floor, where Evan and Tyler vaulted off the back of the drum riser and closed in tight on either side of them like a four-person phalanx.
+She didn't even make it down the three rubber-matted wooden stage steps on her own feet. A raw, broken sob tore out of her chest as her round wire-frame glasses slipped askew across the bridge of her nose and one hand clamped hard over her ear, her entire frame convulsing against Ryan's ribs as the dam she had held shut since Track 4 shattered all at once.
 
-Ryan braced himself to have to fumble with the latch of Dressing Room 3 while shielding Cassidy from the harsh hallway lights.
+"I've got you, Cass, I've got you," Ryan breathed into her hair. Without wasting a second letting her knees hit the wood, Ryan hooked his right arm securely underneath both of her knees and wrapped his left arm firmly around her upper back, lifting his sister clean off her feet in a solid deadlift cradle carry down the rubber-matted steps onto the concrete hallway floor, where Evan and Tyler vaulted off the back of the drum riser and closed in tight on either side of them like a four-person phalanx.
 
-Instead, thirty feet down the corridor, the steel door to Dressing Room 3 was already standing open—and the buzzing overhead fluorescent tubes inside had already been switched off, leaving only the soft, warm amber glow of a single corner table lamp.
+![In the painted cinderblock backstage corridor of The Midwest Horizon Arena, Ryan carries a sobbing Cassidy completely off the floor in a protective deadlift cradle carry—her round wire-frame glasses tilted askew across her nose as tears stream down her cheeks—flanked closely by twins Evan and Tyler toward the open number 3 steel door held by twenty-year-old Holly and guarded by Mac Kowalski.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s04b-ryan-deadlift-carrying-cassidy-to-door3.jpg#fullwidth)
 
-Standing just inside the threshold holding the door open for them was Holly, her chest heaving from a dead sprint, while standing squarely outside the doorframe in the corridor was the headliner's two-hundred-and-eighty-pound security chief, Mac Kowalski.
+Thirty feet down the cinderblock corridor, the steel door to Dressing Room 3 was already standing open—with every harsh fluorescent tube overhead switched dark and only the soft, low-sensory amber glow of the corner table lamp waiting inside.
 
-Ryan didn't stop to ask how Holly had beaten them back from the center of the arena floor. He carried Cassidy straight across the threshold to the low fabric sofa against the far wall, Evan and Tyler stepped inside right behind them, and Holly immediately pulled the heavy steel door shut and threw the interior deadbolt.
+Holly stood right inside the threshold holding the heavy door open for them. Ryan carried Cassidy straight across to the low fabric sofa against the far wall, Evan and Tyler stepped inside right behind his heels, and Holly immediately pulled the two-inch steel door shut and threw the interior deadbolt with a solid metallic clunk.
 
-Inside the room were Ryan, Cassidy, Holly, Evan, and Tyler—and nobody else.
+Inside the room were Ryan, Cassidy, Holly, Evan, and Tyler—and nobody else on earth.
 
-Less than five seconds later, rapid footsteps pounded down the concrete hallway from Stage-Right, followed by Arthur Pembrook's voice barking right outside the door:
+Less than five seconds later, rapid dress-shoe footsteps pounded down the concrete corridor from Stage-Right, followed by Arthur Pembrook's voice barking right outside the painted number *3* steel door:
 
-*"Out of my way! That's my opening act in there, and I have fifteen Midwest radio program directors waiting in the VIP lounge—"*
+*"Out of my way! That's my opening act in there, and I have fifteen Midwest radio program directors waiting upstairs in the VIP lounge—"*
 
-Through the two-inch steel door, they heard the deep, unshakeable rumble of Mac Kowalski's voice cutting the label rep off cold:
+![Outside the closed steel door marked 3 in the fluorescent cinderblock backstage corridor, six-foot-five Iron Ridge security chief Mac Kowalski stands immovable with massive arms folded across his chest, stopping furious suit-clad Arthur Pembrook cold.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s03-mac-kowalski-blocking-pembrook-outside-door3.jpg#fullwidth)
 
-*"Nobody goes through this door, suit. Only the five kids inside. Take one more step toward this handle and I'll carry you out to the loading dock dumpsters myself. Turn around and walk."*
+Through the solid steel slab, the five cousins heard the deep, unshakeable gravel rumble of Mac Kowalski's voice cutting the label rep off cold:
 
-A second of dead silence followed in the corridor—and then the sound of Pembrook's dress shoes retreating rapidly back toward the arena floor.
+*"Nobody goes through this door, suit. Only the five kids inside. Take one more step toward this handle and I'll carry you out to the loading-dock dumpsters myself. Turn around and walk."*
+
+A beat of dead silence hung in the corridor—followed by the brisk click of Pembrook's dress heels retreating rapidly back toward the arena floor stairs.
 
 Inside Dressing Room 3, nobody spoke above a whisper.
 
-On the corner of the low sofa, Ryan sat braced against the backrest with twenty-two-year-old Cassidy curled up tight in his lap and arms, her knees pulled to her chest and her face buried deep against the collar of his sweat-soaked shirt.
+![Inside dimly lit Dressing Room 3 under a single warm amber corner lamp, Cassidy sobs hard in Ryan's arms beneath his heavy wool coat while Ryan cries quietly for his sister, twenty-year-old Holly snuggles close beside both of them remaining strong, and identical twins Evan and Tyler sit sentry on black road cases before the bolted number 3 door.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-13-dressing-room-3-collapse-and-sentries.jpg#fullwidth)
 
-She was crying hard—deep, shuddering sobs that racked her whole body from head to toe, her fingers twisted so tightly into the fabric over Ryan's collarbone that her knuckles were white. Every ounce of terror that *"If You Walked Away"* had triggered out under the arena lights, and every ounce of strain it had taken to hold herself upright through the last three songs, was pouring out in a flood she couldn't stop.
+On the corner of the low sofa, Ryan sat braced solid against the backrest with Cassidy curled tight in his arms, her knees drawn up and her face buried deep against the collar of his sweat-soaked flannel.
 
-Silently following the routine they had known their entire lives, Holly knelt on the carpet, gently unlaced Cassidy's stage sneakers, slipped them off her feet, and draped Ryan's heavy wool coat over her sister's shaking shoulders before sitting quietly beside Ryan's left knee. Across the room, Evan and Tyler sat side-by-side on two black road cases facing the bolted door, forming a silent inner wall between their family and the outside world.
+She was crying hard—deep, racking sobs that shook her entire frame from shoulder to heel, her fingers twisted so tightly into the flannel over Ryan's collarbone that her knuckles were white. Every ounce of abandonment terror that four afternoon hours in the West Loop brick loft had wired into *"If You Walked Away,"* and every ounce of neurological strain it had cost her to stay upright under the arena lights after Pembrook blocked their reset, poured out of her in an unstoppable twenty-minute flood.
 
-Ryan wrapped both of his arms completely around Cassidy's back and shoulders, locking his wrists together to give her firm, continuous deep-pressure grounding. Pressing his chin lightly against the crown of her head, he rocked her at a slow, steady sixty beats per minute and whispered into her hair:
+Moving silently through the family routine they had practiced since childhood, Holly slipped Cassidy's stage sneakers gently off her feet, draped Ryan's heavy wool overcoat warmly over Cassidy's shaking shoulders, and snuggled in close against Ryan's left side—wrapping one steady arm across both of her older siblings, fighting back her own sting of tears to stay an unshakeable rock for the room. Ten feet away, directly in front of the bolted number *3* steel door, Evan and Tyler sat side by side on two black road cases with their jaws set and quiet fury burning in their eyes, standing inner sentry in case anyone on earth somehow got past Mac Kowalski.
+
+Ryan wrapped both arms completely around Cassidy's back and shoulders, locking his wrists together in firm, continuous deep-pressure grounding. As another hard tremor shook her smaller frame against his chest, a quiet tear slipped warm down Ryan's own cheek behind his glasses, his heart breaking over what Sunset Boulevard had put his sister through for a chart fax. Pressing his chin gently against the crown of her chestnut hair, he rocked her at a slow, steady sixty beats per minute and whispered over and over into her hair:
 
 "Family sticks together, Cass. I'm right here. Feel my arms? I'm right here. Family sticks together. I'm not walking away from you. Never."
 
-"How did you get back here before us, Hols?" Evan asked in a low, quiet voice from the road case while Ryan held Cassidy through the waves of sobs. "You were all the way out at the FOH board."
+For fifteen minutes, then twenty, nobody checked a watch and nobody moved from their post, letting Cassidy cry safely in the amber quiet until Ryan's collar was soaked through and the ragged hitch in her chest finally slowed to match the steady rise and fall of his ribs.
 
-"Gordy tipped me off over the wired Clear-Com loop during *'My Anchor Holds,'*" Holly whispered back, resting a steady hand on Cassidy's ankle. "In the house PA, the noise gate mutes Cass's vocal mic whenever she isn't singing—so out on the floor, nobody could hear her breathing. But at Stage-Left Monitor World, Gordy's cue headphones are pre-fader. He heard her hyperventilating and crying between every chorus of *'Light Up the Night,'* and the second he and the guys saw Ryan turn around and brace her back-to-back with his spine during the solo on *'My Anchor Holds,'* Gordy hit the FOH call strobe and told me to run while Mac cleared the hall."
+When her shivering finally eased into quiet, exhausted sniffles against his collarbone, Ryan looked over the crown of her head at Holly, Evan, and Tyler—and then looked down at his sister.
 
-Ryan closed his eyes, tightening his arms around his sister as another hard tremor ran through her shoulders. For fifteen minutes, then twenty, he didn't loosen his grip by a fraction of an inch, letting her cry until his shirt was soaked through and the ragged hitch in her chest finally began to slow to match his breathing.
+"Hols," Ryan said quietly, his voice calm and absolute. "Cross *'If You Walked Away'* off the master tour setlist sheet."
 
-When her shivering finally eased into quiet, exhausted sniffles against his collarbone, Ryan looked over the top of her head at Holly, Evan, and Tyler—and then looked straight down at his sister in his arms.
+"Already crossed off," Holly whispered without a half-second of hesitation.
 
-"Hols," Ryan said quietly, his voice steady and absolute. "Cross *'If You Walked Away'* off the master setlist sheet."
+Ryan tilted his chin down so Cassidy could see his eyes behind his frames.
 
-"Done," Holly said without hesitation.
+"Cass, look at me for a second," Ryan murmured.
 
-Ryan shifted his chin slightly so he could look down at Cassidy's face.
+Slowly, still bundled beneath his heavy wool coat with Holly tucked warm against their side, Cassidy lifted her blotchy, tear-streaked face from his chest.
 
-"Cass, look at me for a second," Ryan said gently.
+"I'm making you a promise right now, with Holly, Evan, and Tyler as my witnesses," Ryan said, keeping his voice low and resonant in his chest where she could feel every word vibrate. "I don't care what Pembrook threatens, and I don't care what Los Angeles tries to pull on Monday. We are never playing *'If You Walked Away'* live again if it can possibly be helped. Never again. Nothing in this business is worth putting you through that."
 
-Slowly, still curled tight in his arms beneath the heavy wool coat, Cassidy lifted her head from his chest. Her face was blotchy and wet, her eyes red and swimming with tears in the warm amber glow of the corner lamp.
+Ryan tightened his hug firmly around her shoulders, pulling her safely in against his heart with unmistakable certainty.
 
-"I'm making you a promise right now, and Evan, Tyler, and Holly are my witnesses," Ryan said, his voice vibrating deep in his chest where she could feel every word. "I don't care what Pembrook says, and I don't care what Los Angeles threatens to do to us. We will never play *'If You Walked Away'* live again if it can possibly be helped. Never again. Nothing on earth is worth putting you through that."
+Looking up into her older brother's wet eyes, Cassidy gave one small, trembling, deeply grateful nod, exhaled a long breath that had zero terror left inside it, and rested her cheek right back down over his collarbone.
 
-As Cassidy stared up at him with tears shining in her eyes, Ryan tightened his hug grip firmly around her shoulders—pulling her in against his ribs with solid, unmistakable certainty.
-
-Looking up into her brother's eyes as his arms tightened around her, Cassidy gave a small, trembling, deeply appreciative nod, exhaled a long breath that had no fear left in it, and rested her cheek right back down over his heart.
-
-### Part 2: The Headliner's Nuclear Option & Attorney David Gideon on the Line
+### Part 3: The Headliner's Nuclear Option & Attorney David Gideon on the Line
 
 **Date:** 1989-10-14 at 22:45 America/Chicago
-
-![Outside the closed number 3 steel door of Dressing Room 3 in the fluorescent cinderblock corridor, six-foot-five Iron Ridge security chief Mac Kowalski folds his arms like a brick wall, stopping Apex representative Arthur Pembrook cold.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s03-mac-kowalski-blocking-pembrook-outside-door3.jpg)
 
 ![At 10:45 PM inside Ray Dalton's backstage production office in Chicago, forty-six-year-old Ray Dalton leans calmly beside a glowing red-LED speakerphone connecting Century City entertainment attorney David Gideon while Ryan stands beside twenty-year-old Holly writing Gideon's direct number on her yellow legal pad, pale Arthur Pembrook folds his Sunset Boulevard thermal fax in defeat, and Mac Kowalski blocks the closed door.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg)
 
@@ -864,11 +1210,11 @@ Cassidy was asleep on the low fabric sofa inside Dressing Room 3 beneath Ryan's 
 
 The moment the headlining band—Ray Dalton and Iron Ridge, the platinum heartland-rock veterans whose sold-out forty-city arena run was bankrolling Apex Records' entire fourth-quarter balance sheet—walked off the Stage-Left ramp with sweat-soaked towels draped around their necks, Pembrook stepped out of the production office doorway waving three curled pages of thermal fax paper from Sunset Boulevard.
 
-"Don't bother loading your keyboard racks onto the semi tonight, O'Connell!" Pembrook snapped as Ryan and twenty-year-old Holly stepped out into the hallway to thank Gordy and Mac Kowalski before loadout. "I just got off the phone with Business Affairs in Los Angeles! Do you have any idea how much retail marketing money you just set on fire out there on a live twenty-four-track remote truck?!"
+"Don't bother loading your keyboard racks onto the semi tonight, O'Connell!" Pembrook snapped as Ryan and Holly stepped out into the hallway to thank Gordy and Mac Kowalski before loadout. "I just got off the phone with Business Affairs in Los Angeles! Do you have any idea how much retail marketing money you just set on fire out there on a live twenty-four-track remote truck?!"
 
 Ryan stopped beside Mac Kowalski's massive shoulder, keeping his voice low so it wouldn't carry through the closed steel door behind him. "We played seven songs in twenty-nine minutes and forty seconds, Arthur. Holly timed every downbeat from the Front-of-House pit."
 
-"I'm not talking about the clock!" Pembrook hissed, slapping the curled thermal fax with the back of his fingers. "*'And this is my sister, Cassidy!'* Straight into an open live microphone with twenty-four tracks of two-inch master tape rolling in the dock! Two and a half years Creative Services spent building the romance mystery around *Electric Color* and *Neon Hearts*, and you blow the whole angle sky-high into a live Chicago arena PA without clearing a syllable of stage banter with A&R! Los Angeles is drafting a formal tour-support suspension and a fifty-thousand-dollar breach-of-publicity chargeback effective Monday morning!"
+"I'm not talking about the clock!" Pembrook hissed, slapping the curled thermal fax with the back of his fingers. "*'And this is my sister, Cassidy!'* Straight into an open live microphone with twenty-four tracks of two-inch master tape rolling in the dock! Two and a half years Creative Services spent building the husband-and-wife mystery around *Electric Color* and *Neon Hearts*, and you blow the whole angle sky-high into a live Chicago arena PA without clearing a syllable of stage banter with A&R! Los Angeles is drafting a formal tour-support suspension and a fifty-thousand-dollar breach-of-publicity chargeback effective Monday morning!"
 
 Down the corridor, the heavy oak door of Dressing Room 1 swung wide open.
 
@@ -932,7 +1278,7 @@ Pembrook backed out of the production office thirty seconds later without saying
 
 Ray Dalton clicked off the speakerphone, picked up his cotton bar towel, and clapped one warm, calloused hand over Ryan's shoulder. "Go wake your sister up easy and get your gear loaded onto the semi, kids. Gordy's riding Front-of-House behind your console in Minneapolis on Tuesday."
 
-### Part 3: Route 4 from The Law School & The First Century City W-2 Envelope
+### Part 4: Route 4 from The Law School & The First Century City W-2 Envelope
 
 **Date:** 1990-09-10 at 10:15 America/New_York
 
@@ -958,7 +1304,7 @@ Even though Commonwealth Polytechnic Institute's Christiansburg branch down at t
 
 Today, however, she wasn't just carrying casebooks. As Ryan merged onto the US-460 Bypass heading north toward Progress Street NE, Holly reached into the zippered inside pocket of her olive vest and pulled out a crisp cream-colored airmail envelope stamped with a Century City, California return address.
 
-Twenty minutes later, inside Aunt Martha's sunlit honey-oak kitchen on Progress Street NE, twenty-three-year-old Cassidy poured three steaming ceramic mugs of hot chocolate with whole milk at the stove while Evan and Tyler came up the thirty-six-inch wooden basement stairs wiping soldering rosin off their fingers.
+Twenty minutes later, inside Aunt Martha's sunlit honey-oak kitchen on Progress Street NE, Cassidy poured three steaming ceramic mugs of hot chocolate with whole milk at the stove while Evan and Tyler came up the thirty-six-inch wooden basement stairs wiping soldering rosin off their fingers.
 
 Holly slid a brass letter opener under the flap of the Century City envelope right in the middle of the oak table and unfolded two perforated blue-and-white sheets.
 
