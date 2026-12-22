@@ -1795,9 +1795,9 @@ First, the newly assigned Apex executive overseeing their third studio album, Ju
 
 Refusing to sleep upstairs in the luxury suites while Ryan was stranded on the ground level, Cassidy, Holly, Evan, and Tyler had dragged five mattresses down the spiral staircase on their very first night in Beverly Hills and camped together on the floor of the formal dining room beside Ryan's chair. Every morning and evening, Evan and Tyler locked their forearms beneath Ryan's frame and carried their cousin up and down the twenty front steps by hand.
 
-Second, Julian Vance had spent the entire month obsessed with a woman none of them had ever met: pop megastar Cydele.
+In truth, the only reason the five of them had tolerated three weeks inside that Beverly Hills trap at all was the single word Julian Vance and the studio had pitched to them at the start of the project as the title of their third album: *Friction*.
 
-Earlier that autumn, Cydele had dominated every television network and tabloid rack in America with her explicit, boundary-pushing 1992 shock-value album *Sanctuary* and its accompanying coffee-table photography book. Back at Apex Towers, Julian Vance had looked at the runaway sales numbers for Cydele's *Sanctuary*, looked at The Stardust Engine's upcoming third album—which Ryan and Cassidy had titled *Friction* as a hard science-fiction concept piece about the atmospheric re-entry of a spacecraft hull—and decided he wanted a piece of Cydele's shock-value pie.
+The moment Julian had presented that title across the conference speakerphone back in August, Ryan and Cassidy had traded a stunned, wide-eyed look across Aunt Martha's oak kitchen table. Living inside their quiet Blacksburg world of astrophysics lectures, soldering irons, and Saturday-morning cartoons—completely oblivious to Sunset Strip pop-tabloid gossip or whatever rival pop stars were rumored to be cooking up in Hollywood—the four musicians had genuinely believed Apex Records was finally relenting and letting them explore their lifelong love of the cosmos. To Ryan and Cassidy, *Friction* meant one glorious, unmistakable thing: the white-hot atmospheric plasma friction of an orbital space shuttle re-entering Earth's upper thermosphere at Mach 25. Cassidy had stayed up half the night sketching concept artwork of a winged orbiter hull glowing crimson and gold as it cut through the ionosphere, and in the studio they had poured every ounce of that orbital physics into their new centerpiece demo, *"Atmosphere"* (*"Here comes the friction, feel the fire"*). Even when wardrobe handed them stiff dark clothes at noon that Friday, not one of the five cousins had the faintest clue that the studio meant anything other than spaceflight.
 
 ***
 
@@ -1829,27 +1829,31 @@ In the shadows near the loading bay door, twenty-three-year-old Holly stood with
 
 ***
 
-#### September 18, 1992 (16:05 PST) — Part 2: The "Dirty Mirror"
+#### September 18, 1992 (16:05 PST) — Part 2: The Explicit Lyrics Sheet, Shot 12 & The "Dirty Mirror"
 
 The four musicians huddled together instantly between the road cases, forming a tight human windbreak the way they had on freezing Blacksburg bus stops since 1978. Cassidy pressed her forehead into Ryan's shoulder, her teeth chattering, and Ryan wrapped both arms around her back, rubbing her upper arms briskly through his leather sleeves to chafe warmth back into her muscles. Holly stepped into the circle and unscrewed the red plastic cup from the top of the stainless-steel thermos in her legal bag, filling the corner with the rich steam of hot cocoa made with whole milk on the Beverly Hills stove that morning.
 
-A young production assistant scurried across the concrete floor carrying a silver catering tray.
+Before Ryan could even take a sip, Julian Vance strode across the concrete floor in his tailored Italian overcoat, clutching a crisp stack of freshly typed lyric sheets in one hand while a nervous young production assistant scurried half a step behind him carrying a silver catering tray.
 
-"Mr. Vance wanted to make sure you were... comfortable before the next setup," the PA murmured, staring at his sneakers so he wouldn't have to meet their eyes.
+"Break's over in two minutes—we're moving straight into Shot 12," Julian announced briskly, dealing the typed pages directly into Ryan's lap and handing copies to Holly, Cassidy, Evan, and Tyler. "Here's the finalized title track my Los Angeles writers just finished for *Friction*. Read the lyrics over right now so the two of you get into the proper headspace before you step onto the mark—and I had craft bring over a little pick-me-up so everybody loosens up for Shot 12."
 
-On the silver tray sat an unopened bottle of champagne, four glass flutes, and an ornate vintage pocket mirror covered in four neat lines of fine white powder beside a tightly rolled hundred-dollar bill.
+Julian turned back toward the lighting umbrellas to confer with the crew while the production assistant set the silver tray down on the low road case directly at eye level with Ryan's wheelchair.
 
-Ryan, Cassidy, Evan, Tyler, and Holly stared down at the silver tray in baffled silence.
+"Mr. Vance wanted to make sure you were... comfortable before Shot 12," the PA murmured, staring at his sneakers so he wouldn't have to meet their eyes.
 
-Ryan frowned. When Ryan's brain was cold, tired, and overloaded by buzzing floodlights, it defaulted to literal, mechanical problem-solving. He looked at the pocket mirror, and all he registered was an optical surface that hadn't been wiped down before leaving the prop closet.
+Beside Ryan's elbow, Holly looked down at the typed *"Friction"* lyrics sheet Julian had just handed them, and every trace of color drained out of her face behind her glasses. Across the top of the page sat the heading *TRACK 01: "FRICTION"*—and beneath it sat verse after verse of unsubtle, explicitly sexualized romantic lyrics written for Ryan and Cassidy to sing to each other, without a single space shuttle, heat shield, or orbital re-entry line anywhere on the paper. Next to Holly, Evan and Tyler went rigid as they began reading the first stanza, keeping the page angled away from a shivering Cassidy.
 
-"What is this?" Ryan asked, pointing a calloused guitar finger at the pocket mirror. "It's filthy."
+Ryan hadn't even read past the bold title line in his lap yet, because when Ryan's brain was cold, tired, and overloaded by buzzing halogen floodlights, it locked straight onto whatever physical problem was sitting directly in front of his eyes. On the silver tray sat an unopened bottle of champagne, four glass flutes, and an ornate vintage pocket mirror covered in four neat lines of fine white powder beside a tightly rolled hundred-dollar bill.
+
+Ryan frowned at the tray. All his literal engineer's mind registered was an optical surface that hadn't been wiped down before leaving the prop closet.
+
+"What is this?" Ryan asked, setting the unread lyric sheet across his knees and pointing a calloused guitar finger at the pocket mirror. "It's filthy."
 
 "Sir... the... this is for—" the PA stammered.
 
-"It's covered in plaster dust," Ryan said, his voice flat with impatience. His sister was freezing, it was past four o'clock, and the label was wasting time with dirty props. He reached out and picked up a clean white cocktail napkin from the corner of the tray.
+"It's covered in plaster dust," Ryan said, his voice flat with impatience. His sister was freezing, it was past four o'clock, Julian was barking about some Shot 12 setup, and the label was wasting time with dirty props. He reached out and picked up a clean white cocktail napkin from the corner of the tray.
 
-"Ryan, don't—" Holly started, her eyes widening as she recognized what was on the glass, but Ryan's hand was already moving.
+"Ryan, wait—" Holly started, looking up sharply from the explicit lyric sheet as she realized what was sitting on the glass, but Ryan's hand was already moving.
 
 With a single, fastidious sweep of the cocktail napkin, Ryan wiped the pocket mirror completely clean, sweeping all five hundred dollars of Julian Vance's high-grade Peruvian cocaine into the paper square, crumpled it into a neat ball, and tossed it straight into the plastic trash barrel beside the road case—right on top of the wet coffee grounds and used paper towels.
 
@@ -1863,7 +1867,7 @@ The production assistant let out a tiny, strangled squeak.
 
 Thirty seconds later, Julian Vance stood over the plastic trash barrel, staring down into the wet coffee grounds.
 
-Ryan looked up at the executive. Neither he nor Cassidy nor the twins were glaring at Julian in rock-and-roll defiance; they were looking at the trembling, red-faced man in his expensive Italian suit with genuine, bewildered concern. Holding the red plastic cup from Holly's thermos in both hands, Ryan wheeled half a turn forward and held the steaming mug out toward him.
+Ryan looked up at the executive. Neither he nor Cassidy nor the twins were glaring at Julian in rock-and-roll defiance; Ryan hadn't even finished reading the sheet across his knees yet, and he was looking at the trembling, red-faced man in his expensive Italian suit with genuine, bewildered concern. Holding the red plastic cup from Holly's thermos in both hands, Ryan wheeled half a turn forward and held the steaming mug out toward him.
 
 "You look cold, Mr. Vance," Ryan said earnestly. "Here. Holly brought hot chocolate."
 
@@ -1875,13 +1879,13 @@ His face turned a dangerous, mottled purple. With a wild backhand swing, Julian 
 
 Julian spun on his heel and stalked toward the camera tripod. "Give me the shot list."
 
-Photographer Kevin Mitchell flinched, clutching his aluminum clipboard against his chest. "Mr. Vance, we haven't even discussed the framing for the—"
+Photographer Kevin Mitchell flinched, clutching his aluminum clipboard against his chest. "Mr. Vance, we haven't even discussed the framing for Shot 12—"
 
 "I said give it to me!"
 
 Julian ripped the aluminum clipboard out of Kevin's hands, yanked the cap off a thick black permanent marker—letting the plastic cap clatter across the concrete—and flipped to the back page of the storyboard.
 
-It was Shot 12—the centerpiece concept Julian had secretly drafted to out-shock Cydele's *Sanctuary*:
+It was Shot 12:
 
 > `SHOT 12: CASSIDY / RYAN. "THE LOVERS." ACTION: FULL SIMULATED INTERCOURSE (RYAN ON TOP). NOTE: ATMOSPHERIC. HEAT. TENSION.`
 
@@ -1891,23 +1895,23 @@ He marched back across the concrete floor and stopped directly in front of Ryan'
 
 Ryan was leaning down with a clean napkin, wiping a splash of spilled hot chocolate off his right wheel fender. When he looked up, he saw Julian's eyes track slowly down over his paralyzed legs, over the aluminum push-rims, and across the frame of the chair. Julian's upper lip curled into a cold, predatory sneer of pure disgust.
 
-Julian shoved the aluminum clipboard hard into Ryan's chest.
+Julian shoved the aluminum clipboard hard into Ryan's chest—pinning it right against the ghostwritten *"Friction"* lyrics sheet resting in Ryan's lap.
 
-"We're skipping the warm-up," Julian said, his voice dropping to a low, venomous rasp. "You want to act like children drinking cocoa and watching cartoons? Fine. Now you're going to act like adults. Read the direction. Do it on the floor right now—or I put all five of you in default for two million dollars in unrecouped studio debt before you even reach the airport."
+"We're skipping the warm-up," Julian said, his voice dropping to a low, venomous rasp. "You want to act like children drinking cocoa and watching cartoons? Fine. You've got the lyrics in your lap, and now you're going to act like adults. Read the direction. Do it on the floor right now—or I put all five of you in default for two million dollars in unrecouped studio debt before you even reach the airport."
 
-Ryan looked down at the clipboard resting against his leather jacket.
+Ryan looked down at the clipboard resting on top of the typed lyrics sheet in his lap.
 
-He blinked at the torn black ink smudge, then read the remaining typed words:
+His eyes dropped first across the explicit, sexualized chorus lines Julian had handed him two minutes earlier—and then up to the torn black ink smudge on the storyboard sheet clipped above it:
 
 > `SHOT 12: CASSIDY / RYAN. THE LOVERS. FULL [█████████] INTERCOURSE.`
 
-For three seconds, Ryan's brain stalled completely. He stared at the letters, his engineering mind frantically searching for a technical definition that made sense. *Intercourse? Like social discourse? Like two spacecraft docking in orbit?*
+For three seconds, Ryan's brain stalled completely. He stared at the explicit verses and the storyboard letters together, his engineering mind frantically searching for a technical definition that made sense. *Intercourse? Like social discourse? Like two spacecraft docking in orbit?*
 
-Then Ryan looked up into Julian Vance's eyes. He saw the sneer. He glanced across the concrete floor at Cassidy, who was standing under the buzzing floodlight in her thin black slip dress, hugging her shivering arms around her ribs, completely unaware of what was written on the page.
+Then Ryan looked up into Julian Vance's eyes. He saw the sneer. He glanced across the concrete floor at Cassidy, who was standing under the buzzing floodlight in her thin black slip dress, hugging her shivering arms around her ribs, completely unaware of what was written on the clipboard.
 
 The realization hit Ryan with the physical violence of the tractor-trailer on Interstate 81.
 
-It wasn't a metaphor.
+None of it—not the album title Julian had pitched them, not those explicit ghostwritten lyrics in his lap, and not Shot 12—was a metaphor for spaceflight.
 
 Ryan's right hand began to shake so hard the aluminum clip rattled against the steel armrest of his wheelchair. Twenty-five hundred miles from the Blue Ridge Mountains, the family fortress they had built since childhood on Draper Road was under direct, vile assault.
 
@@ -1919,9 +1923,9 @@ Behind the tripod, photographer Kevin Mitchell went dead white and immediately c
 
 By the loading bay door, Holly O'Connell clicked her ballpoint pen shut.
 
-Ryan heard the sharp metallic click in the stunned silence. He saw Holly glance down at the stopwatch clipped to her legal pad—4:17 PM—look once at Ryan's shaking hands, look once at Cassidy frozen in horror under the light, and then lock her eyes onto the clipboard in Ryan's lap.
+Ryan heard the sharp metallic click in the stunned silence. He saw Holly glance down at the stopwatch clipped to her legal pad—4:17 PM—look once at Ryan's shaking hands, look once at Cassidy frozen in horror under the light, and then lock her eyes onto the clipboard and the ghostwritten lyrics sheet in Ryan's lap.
 
-Holly didn't scream, and she didn't run. She picked up her leather legal bag and walked across the concrete floor—the steady, rhythmic click of her low heels cutting through the dead quiet of the warehouse as she stepped straight between Julian Vance and her brother's wheelchair, reached down, and took the marked-up clipboard sheet out of Ryan's hands as Exhibit A.
+Holly didn't scream, and she didn't run. She picked up her leather legal bag and walked across the concrete floor—the steady, rhythmic click of her low heels cutting through the dead quiet of the warehouse as she stepped straight between Julian Vance and her brother's wheelchair, reached down, and took both the marked-up Shot 12 clipboard sheet and the ghostwritten *"Friction"* lyrics out of Ryan's hands as Exhibit A.
 
 ## Chapter 2: The Subpoena, The Felony Trial & The Wilderness (1992–1995)
 
@@ -1961,7 +1965,11 @@ Ryan felt Cassidy's hand tighten around his forearm.
 
 A heavy silence fell over the conference room.
 
-"We did close the civil exit with Marcus Thorne's general counsel twenty minutes ago by fax—Apex has already voided the two-million-dollar debt and signed 100% of your master tapes, copyrights, trademarks, and distribution rights over to the Engine Room Records entity you formed this morning in terror," Gideon said grimly. "But the quiet, private exit is gone, Holly. This isn't a civil contract dispute anymore. They've frozen Julian's assets, they're convening a Grand Jury, and a detective is on his way to this office right now. You aren't just contract litigants anymore. You're the subpoenaed complaining witnesses in a public felony prosecution."
+"We did close the civil exit with Marcus Thorne's general counsel twenty minutes ago by fax—Apex has already voided the two-million-dollar debt and signed 100% of your master tapes, copyrights, trademarks, and distribution rights over to the Engine Room Records entity you formed this morning in terror," Gideon said grimly. "Thorne's own general counsel practically choked telling me how badly Sunset Boulevard stepped on a landmine here. All summer, L.A. executives have been losing their minds over industry rumors that pop star Cydele is secretly working on some explicit, shock-value project called *Sanctuary*—rumors I know none of the five of you back in Blacksburg ever heard a syllable about. When Julian Vance came up with the title *Friction* to chase those *Sanctuary* rumors and pitched the word to you, you kids naturally thought the label was finally letting you make a record about an orbital space shuttle re-entering Earth's atmosphere—while Vance kept his sexualized campaign hidden until Shot 12."
+
+Holly's jaw tightened behind her glasses. "He didn't even know Ryan and Cassidy were brother and sister, David."
+
+"Not a clue," Gideon confirmed, shaking his head in cold disbelief. "And it gets worse for Apex. Because Apex National Promotion quietly buried their October 1989 Chicago humiliation rather than flagging the artist file, Vance had zero idea what happened during *Live in Chicago*—no idea Ryan went off-script on the live arena mic without label authorization to introduce Cassidy as his sister, and no idea fifteen Midwest radio program directors were sitting right upstairs in the VIP skybox as witnesses and threatened to blacklist Apex Records from airplay across the entire midwestern United States if Sunset Boulevard ever pushed that fake marriage angle again. Vance never listened to a single note of *Live in Chicago* before walking into that warehouse yesterday. Which is why Marcus Thorne folded on the civil side in ten minutes flat. Unfortunately, Holly, the quiet, private exit is gone. This isn't a civil contract dispute anymore. The District Attorney has frozen Julian's assets, they're convening a Grand Jury, and a detective is on his way to this office right now. You aren't just contract litigants anymore. You're the subpoenaed complaining witnesses in a public felony prosecution."
 
 That evening, after giving their initial sworn statements to the LAPD detectives, the five of them boarded a red-eye flight east out of Los Angeles, drove up Interstate 81 into the autumn mist of the Blue Ridge Mountains, and rolled Ryan's wheelchair up the wooden ramp onto the front porch of Aunt Martha Wright's farmhouse on Progress Street NE—where Aunt Martha was waiting at the door with a quilt for Cassidy and a fresh pot of cocoa on the stove.
 
@@ -1983,7 +1991,7 @@ Sitting in their motel room in Los Angeles the morning before they were schedule
 > **'HE ORDERED US TO COMMIT INCEST!'**  
 > **INSIDE THE SICK 'ALBUM COVER' PLOT THAT TOOK DOWN L.A.'S MOST HATED EXEC!**  
 > **'CLEAN' ROCK FAMILY (THEY DRINK HOT CHOCOLATE!) REFUSED 'COCAINE-FUELED' PREDATOR'S 'SICK FANTASY'!**  
-> *In bombshell testimony this week, star witness Kevin Mitchell broke down on the stand: "I shoot the Summit Wishbook! I shoot children on Santa's lap! I was horrified! He lied to all of us!" Meanwhile, the defense's claim that the executive "didn't know they were siblings" was blasted by prosecutors, who confirmed through manager Holly O'Connell that the executive had dined with the band's parents at their Virginia home...*
+> *In bombshell testimony this week, star witness Kevin Mitchell broke down on the stand: "I shoot the Summit Wishbook! I shoot children on Santa's lap! I was horrified! He lied to all of us!" Meanwhile, the defense's excuse that the newly hired executive "honestly didn't know they were siblings" blew up in court after prosecutors revealed that fifteen Midwest radio program directors had witnessed Ryan O'Connell defy label orders live on stage in Chicago three years earlier to introduce Cassidy as his sister—and had threatened to blacklist every Apex Records artist from airplay across the Midwest...*
 
 Ryan folded the newspapers shut and pushed them into the wastebasket so Cassidy wouldn't have to look at the headlines.
 
@@ -2019,7 +2027,7 @@ Ryan looked across the courtroom at the twelve jurors. Then he looked over at th
 
 "I told him," Ryan said, his voice low, steady, and ringing through every corner of the courtroom, "that she was my sister."
 
-Five minutes later, when Julian's defense counsel tried to argue that the executive had simply made an "honest mistake" about the singers' relationship, the prosecutor wheeled a courtroom boombox up to the jury rail and pressed PLAY on People's Exhibit B: the opening fifteen seconds of [*Live in Chicago*](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago), released by Julian's own label four years earlier.
+Five minutes later, when Julian's defense counsel tried to argue that the executive had simply made an "honest mistake" about the singers' relationship—insisting Vance had never been briefed on the band's October 1989 Chicago show or the fifteen Midwest radio program directors who had witnessed Ryan's unauthorized onstage introduction and threatened a region-wide Apex airplay blacklist—the prosecutor wheeled a courtroom boombox up to the jury rail and pressed PLAY on People's Exhibit B: the opening fifteen seconds of [*Live in Chicago*](https://music.raggiesoft.com/the-stardust-engine/1990-live-in-chicago), commercially released by Julian's own label two years before Julian ever coined the title *Friction*.
 
 Across the silent courtroom, twenty-five-year-old Ryan's voice echoed out of the tape deck over the cavernous slapback and scattered opening-act cheers of Midwest Horizon:
 
