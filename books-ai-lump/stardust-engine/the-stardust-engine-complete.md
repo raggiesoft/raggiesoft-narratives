@@ -1296,7 +1296,119 @@ Pembrook backed out of the production office thirty seconds later without saying
 
 Ray Dalton clicked off the speakerphone, picked up his cotton bar towel, gave Cassidy a warm, unhurried nod from across the desk without crowding her space, and clapped one calloused hand gently over Ryan's free shoulder. "Go get some warm food in you and let my crew load your gear onto the semi tonight, kids. Nobody's touching your setlist again, and Gordy's riding Front-of-House behind your console in Minneapolis on Tuesday."
 
-### Part 4: Route 4 from The Law School & The First Century City W-2 Envelope
+### Part 4: Uncle Ray's Sunday Knock, The Fifteen Radio Stations & Cassidy's Sole Vote
+
+**Date:** 1989-10-15 at 11:20 America/Chicago
+
+![Archival October 1989 photograph inside VIP Skybox Suite B at The Midwest Horizon Arena overlooking the floor seating and sixty-foot North End-Stage, where fifteen Midwest FM radio program directors—led by Chicago rock programmer Lou Kowalczyk—threw out Apex Records' fake newlywed press folders and pledged to champion The Stardust Engine on honest blood-family terms.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t2-s03-vip-skybox-15-radio-directors.jpg)
+
+#### October 15, 1989 (11:20 CDT) — The Fax Sheet on the Laminate Table
+
+Pale mid-November-cool autumn sunlight filtered through the heavy beige drapes of Suite 414 at the O'Hare Parkway Motor Hotel, catching the quiet curl of steam rising off five ceramic mugs of hot chocolate arranged around the round walnut-laminate breakfast table.
+
+Nobody had set an alarm clock before eleven. After loading the equipment trailer past midnight and driving twenty minutes out toward the suburban highway interchange ahead of Monday's haul north to Minneapolis, Ryan and Holly had unplugged the wall-mounted bedside ringer in the adjoining room so Sunset Boulevard couldn't wake Cassidy. Now, dressed in her soft gray Commonwealth Polytechnic sweatshirt with her wire-frame glasses resting comfortably on the bridge of her nose and a folded hotel blanket draped across her lap, Cassidy sat tucked right beside Ryan's left elbow, turning her warm mug slowly between both palms while Evan and Tyler buttered toast at the kitchenette counter.
+
+Three unhurried, rhythmic knocks sounded against the outer hallway door—two low taps and a pause, followed by one soft knuckle tap.
+
+Every cousin in the room knew that knock from Draper Road and Progress Street before Holly even reached the deadbolt.
+
+When Holly swung the heavy corridor door open, forty-six-year-old Ray Dalton stood in the quiet carpeted hallway wearing a faded flannel shirt and dark jeans, holding his worn brown leather road notebook in one hand and four curled pages of fresh hotel-desk thermal fax paper in the other.
+
+"Morning, kids," Uncle Ray said quietly, stepping inside only after glancing toward Cassidy to make sure the sudden light from the corridor didn't make her squint. "Sorry to interrupt breakfast. Lou Kowalczyk over at Chicago FM and fourteen other radio program directors tracked down my room extension at ten-thirty this morning, and all fifteen of them asked me to walk down the hall and talk to the five of you in person before anybody puts a single Monday playlist on the wire."
+
+At the kitchenette counter, Tyler set down the butter knife. Evan pulled two extra vinyl-backed chairs over to the round table as Uncle Ray sat down across from Ryan and Cassidy without crowding her side of the table.
+
+"Wait—the fifteen radio directors from the upstairs luxury box?" Holly asked, reaching instinctively for her yellow legal pad and fountain pen beside her mug of hot chocolate. "Arthur Pembrook spent half of yesterday afternoon threatening us with what those fifteen programmers were going to say if we didn't smile through his champagne toast at eight-oh-five."
+
+A slow, deeply satisfied grin creased the corners of Uncle Ray's eyes.
+
+"Yeah, well, Arthur forgot one small detail when he invited fifteen Midwestern radio lifers into a glass box overlooking a live concert stage," Ray said. "Lou Kowalczyk in Chicago and Danny Novak up in Milwaukee have known me since seventy-eight, and both of them stopped by our dressing room corridor at six-fifteen yesterday evening before riding up the VIP elevator. I already warned them that whatever fairy tale Los Angeles printed in those pink folders upstairs was pure garbage—that you five are brother, sisters, and blood twin cousins from Blacksburg who grew up gazing up at the night sky and chasing the deep vastness of the cosmos, and that they needed to keep their ears wide open at seven-thirty for Track Thirteen."
+
+Beside Ryan, Cassidy looked up over the rim of her cocoa mug, blinking behind her round glasses. "They knew what the pink folders said?"
+
+"Every word of it, sweetheart," Uncle Ray said gently. "Apex handed out embossed pink press kits pitching you and Ryan to fifteen radio stations as pop music's favorite young husband-and-wife duo—Mr. and Mrs. O'Connell, pouring out their newlywed road troubles while two hired backing players named Evan and Tyler kept time in the dark."
+
+Tyler let out an incredulous snort from behind Ryan's chair. "Hired backing players?! We share half a strand of DNA and Aunt Martha's kitchen table!"
+
+"That's pretty much what thirteen Top-Forty and Adult Contemporary directors said at seven-thirty and ten seconds when Ryan walked up to that center mic and introduced his little sister to nineteen thousand people," Ray chuckled softly. "Lou told me half the room nearly spit out their club soda, and Danny spotted your Front-of-House engineer potting down Cassidy's upper keyboard channel on the Track Thirteen chorus right through the skybox glass. By the time Track Four hit those cold blue lights and Arthur came barking out of the wing curtain, there wasn't a single director left in that room listening to Apex's promo men. Not one of them mistook you for some Hollywood diva, Cass. Every last one of them saw a brave kid terrified out of her wits and giving everything in her bones not to quit on her family while her big brother held her upright."
+
+Cassidy's fingers tightened softly around her warm ceramic mug, her shoulders easing back against the cushioned chair as Ryan rested his right hand steadily over her forearm.
+
+"When eight-oh-five rolled around," Ray continued, "Detroit's program director told Apex's junior rep to pack his instant camera away before Arthur even reached the elevator. When Pembrook walked off that lift empty-handed at eight-oh-seven trying to feed them some slick line about backstage temperament, Indianapolis told him cold to save the spin and leave you kids alone—and all fifteen directors walked straight out of the suite and left every one of those Mr. and Mrs. O'Connell liner cards sitting in the trash can. Except for one clean copy Lou tucked into his briefcase so Holly can lock it in her legal files."
+
+Holly's fountain pen paused mid-line, an appreciative gleam lighting up behind her glasses. "Tell Mr. Kowalczyk he just became my favorite witness in Illinois."
+
+"You can tell him yourself in about ten minutes," Uncle Ray said, tapping his leather notebook lightly against the walnut laminate. "Because those fifteen stations cover Chicago, Milwaukee, Detroit, Minneapolis, Indianapolis, St. Louis, and Cincinnati—and before they walked down the ramp for our set last night, all fifteen program directors made a hallway pact. Starting Monday morning, they want to throw Sunset Boulevard's single schedule out the window and play the songs from [*Electric Color*](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color) and [*Neon Hearts*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts) that were actually meant to be heard—right alongside the singles, introduced strictly as who you really are. Before they pull a single cartridge off the rack, though, Lou asked me to get your family's permission."
+
+Ray flipped open his leather notebook and read down the list Lou had dictated over the telephone. They wanted to pull ["The Stardust Engine"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-13-the-stardust-engine) straight off the back of the 1987 studio CD—with Cassidy's gleaming four-second chime-synthesizer chorus answer ringing out at full studio volume—and put it into regular FM rotation alongside ["Not Your Doll"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-07-not-your-doll), ["Chain Reaction"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-06-chain-reaction), ["Side by Side"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-03-side-by-side), ["Same Old Song"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-05-same-old-song), ["Quiet on the Set"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-08-quiet-on-the-set), ["After the Show"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-10-after-the-show), ["Plastic Sky"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-02-plastic-sky), ["Break the Walls"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-08-break-the-walls), and ["Hollow Sound"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-02-hollow-sound). At the same time, their daytime Top-Forty and commuter crews wanted to keep spinning the intended singles and arena favorites—["Neon Hearts"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-01-neon-hearts), ["Light Up the Night"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-07-light-up-the-night), ["My Anchor Holds"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-03-my-anchor-holds), ["Electric Color"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-01-electric-color), ["Dancing in the Neon"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-04-dancing-in-the-neon), and every other released cut across those twenty-two studio tracks—scrubbed clean of every fake Hollywood romance blurb.
+
+Ryan looked across the table at Evan, Tyler, Holly, and Cassidy. Evan's face broke into the first real grin any of them had worn since Friday night in Detroit.
+
+"They actually want to play *'Not Your Doll'* and *'The Stardust Engine'* on seven major-market radio stations?" Evan asked.
+
+"Every day of the week," Uncle Ray nodded.
+
+"Yes—a hundred times yes on all twenty-two of those," Ryan said immediately, while Holly, Evan, and Tyler nodded in unison, and Cassidy smiled warmly over her mug at the thought of her unmuted Track Thirteen chime hook sailing across seven states.
+
+Then Uncle Ray closed his leather notebook, rested one palm gently over the four curled sheets of thermal fax paper, and held up his other hand before anyone else at the table could say another word.
+
+The entire suite went quiet.
+
+"Now," Ray said softly, turning his eyes directly and solely to Cassidy, "that leaves Track Four on *Neon Hearts*—[*'If You Walked Away'*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-04-if-you-walked-away). And before Ryan or Holly or the boys open their mouths, Lou Kowalczyk and I agreed on one ground rule before I walked down this hall: nobody else in this room gets a vote on that song."
+
+Beside Cassidy, Ryan closed his mouth at once and gave a slow, firm nod. Across the table, Holly capped her fountain pen and folded both hands quietly over her legal pad, while Evan and Tyler leaned back against the kitchenette counter without making a sound. Yesterday afternoon inside that freezing West Loop brick loft, it hadn't been Holly or the twins forced to stand behind a keyboard for four straight hours watching a film director rotate Ryan's back toward a steel exit door fourteen times in a row, and last night under those two cold steel-blue arena spotlights, it had been Cassidy's chest locking up in real, raw terror and Cassidy's heart breaking in front of thousands of strangers.
+
+"Lou told me to tell you straight, Cass," Uncle Ray said, keeping his voice unhurried and completely free of pressure. "All fifteen music directors upstairs think the studio vocal you cut back in April on *'If You Walked Away'* is an extraordinary record—the kind of honest eighties ballad that could rescue *Neon Hearts* all by itself. But every single one of those fifteen men and women watched what your record company put you through last night. They gave me their word that not one transmitter across all seven states will spin a single second of *'If You Walked Away'* unless Cassidy O'Connell personally says yes. If you say leave it in the album sleeve forever, they bury the cart tomorrow morning and play *'My Anchor Holds'* and *'Not Your Doll'* instead. Nobody gets mad, nobody asks twice, and either way, Ryan's promise stands—you never have to play it on a live stage again as long as you live."
+
+Cassidy sat very still for a long moment, looking down at her pale reflection in the dark hot chocolate before glancing up at Uncle Ray's folded thermal pages.
+
+"What's written on the fax pages, Uncle Ray?" Cassidy asked quietly.
+
+"Lou wanted you to see how their DJs would actually introduce the song on the air if you ever did say yes—depending on what radio program is broadcasting—so there wouldn't be any surprises or studio spin sneaking onto a microphone behind your back," Ray answered, sliding the four smooth thermal sheets flat across the walnut-laminate table toward Cassidy's mug, angled squarely toward her eyes. "Take all the time you want to read it."
+
+Cassidy adjusted her round wire-frame glasses with one fingertip and leaned over the curled top page, with Ryan reading silently over his sister's shoulder only after she tilted the corner slightly so he could see it too.
+
+> **FROM:** Lou Kowalczyk, Program Director — Chicago FM Rock & The Midwest Fifteen Coalition<br>
+> **TO:** Ray Dalton (For Cassidy O'Connell — Personal & Confidential)<br>
+> **SUBJECT:** Proposed On-Air Broadcast Copy & Blood-Family Artist Fact Sheet ("If You Walked Away")<br>
+>
+> Mandatory Seven-State Studio Policy: All Apex Records October 14 publicity folders have been discarded. On every broadcast shift across all fifteen participating stations, on-air hosts will identify The Stardust Engine strictly as a blood-related Virginia family band—brother Ryan O'Connell on guitar and vocals, younger sister Cassidy O'Connell on lead vocals and synthesizers, maternal identical twin cousins Evan Wright and Tyler Wright on bass and drums, and youngest sister Holly O'Connell managing band affairs from Blacksburg, Virginia. Zero romantic-duo claims or tabloid speculation will air on any shift.<br>
+>
+> Afternoon Drive & Daytime Top-Forty Hit Radio: Fast ten-second intro riding the opening piano bars right up to Cassidy's first sung line—crediting Blacksburg, Virginia's real-deal family rock band, brother Ryan O'Connell, twin cousins Evan and Tyler Wright, and Ryan's younger sister Cassidy O'Connell stepping up to the studio microphone with one of the powerhouse eighties vocals of the autumn.<br>
+>
+> Evening Call-In Love-Song & Nighttime Dedication Hours: Warm evening delivery honoring listener dedications—whether for couples, far-from-home college siblings, or lifelong family anchors—while stating plainly on the air that Cassidy and Ryan O'Connell aren't a Hollywood couple at all, they're brother and sister from the Blue Ridge Mountains of Virginia backed by their twin cousins Evan and Tyler, singing about holding onto the people who never let your world fall apart.<br>
+>
+> FM Album-Rock Evening Blocks & Double-Shots: Paired back-to-back with *Not Your Doll*, *Chain Reaction*, or all four minutes of Track Thirteen, *The Stardust Engine*, crediting Cassidy's classical keyboard work and telling rock listeners to stay tuned right past the final piano chord to hear what this five-cousin Virginia rock group sounds like with the studio handcuffs off.<br>
+>
+> Weekend Top-Forty Countdown Programs & Campus Late-Night Synth-Rock Shows: Setting the public record straight for listeners nationwide who assumed sharing the last name O'Connell meant husband and wife—highlighting Ryan's live Chicago stage introduction of his sister Cassidy, their blood cousins Evan and Tyler, and youngest sister Holly, noting that fans will only catch this studio piano ballad on the radio while the band keeps their live concerts pure high-voltage rock, and spotlighting Verse Three's fortress lyric as five blood-related Virginia cousins standing together.
+
+Silence held around the hotel breakfast table while Cassidy read the bottom paragraph a second time.
+
+Back in April at Studio A in Los Angeles, singing *"If You Walked Away"* behind a studio glass window hadn't hurt her at all. Back then, an eighties breakup ballad had simply been a standard piece of pop grammar—no different from singing ["Another Night"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-10-another-night) two years earlier—and she had actually been quietly proud of how steady and clear her high register sounded over the acoustic piano and Verse Three's quiet line about having a fortress, strong and true. What had poisoned the song yesterday was an executive suite pretending her own big brother was a husband about to turn his back and walk out an alley exit door on their bond.
+
+Looking down at Lou Kowalczyk's thermal fax paper, every bit of that poison had been scrubbed clean off the page. Every DJ from Chicago and Detroit to St. Louis and Minneapolis—whether talking fast over a four-twenty commuter ramp, taking a nine-o'clock nighttime phone dedication, pairing her vocal with *"Not Your Doll"* on a rock block, or counting down the weekend hits—was going to tell millions of listeners the plain, unvarnished truth that she, Ryan, Holly, Evan, and Tyler were blood brother, sisters, and twin cousins who belonged together as a family.
+
+Slowly, the tight crease between Cassidy's eyebrows vanished completely, replaced by a bright, unmistakable smile behind her round glasses.
+
+"They're really going to tell everybody on the radio that you're my brother, Holly's our little sister, and Evan and Tyler are our twin cousins?" Cassidy asked, looking straight across the table at Uncle Ray.
+
+"Every shift, every station, every time the needle drops," Uncle Ray promised warmly. "Lou put his word on it."
+
+Cassidy set both palms flat beside the faxed talking points, her eyes clear and genuinely happy as she nodded once without a trace of hesitation.
+
+"Then yes," Cassidy said clearly. "Tell Mr. Kowalczyk and all fifteen radio stations they have my permission to play *'If You Walked Away'*—just like he wrote on this sheet."
+
+Around the table, four held breaths let out all at once in quiet, smiling relief. Ryan gave his sister's shoulder a warm, proud squeeze as Evan reached across the counter to tap knuckles gently against Tyler's wrist.
+
+"You sure, Cass?" Ryan asked softly, checking her eyes one time just as he always did.
+
+"I'm sure," Cassidy smiled, lifting her warm ceramic mug of hot chocolate again. "I liked how I sang it in April before Arthur messed with it. And if every DJ on the radio tells people we're all blood family—and I never have to sing it under those cold blue stage lights again—then I want people to hear our record."
+
+Uncle Ray reached out, tapped two knuckles lightly against the tabletop beside Cassidy's coaster with deep respect, and stood up toward the suite's wall telephone. "Let me ring Lou's studio hotline right now before his Monday music log goes to the printer. Holly—Lou asked if you could type or write up a one-page official family-band biography sheet from the hotel front-desk fax so all fifteen music directors have your approved dates and spellings pinned right inside their control booths."
+
+Holly uncapped her fountain pen before Uncle Ray had even finished dialing the area code, turning to a fresh yellow sheet with a crisp, determined smile. "Tell Mr. Kowalczyk it'll hit his Chicago fax machine in fifteen minutes—with a duplicate copy going straight to Mr. Gideon's paralegal desk in Century City, just in case Sunset Boulevard wakes up Tuesday morning and tries to complain."
+
+### Part 5: Route 4 from The Law School & The First Century City W-2 Envelope
 
 **Date:** 1990-09-10 at 10:15 America/New_York
 
@@ -1334,7 +1446,7 @@ Tyler let out a low whistle over the rim of his hot chocolate mug. "He wasn't bl
 
 "Every single clerk in his building," Holly said quietly, smoothing the perforated check stub flat beside her Contracts casebook with genuine pride in her voice. "His office manager told me on the phone Friday that Mr. Gideon grew up watching record companies work twenty-year-old kids to death for 'industry exposure,' so nobody sweeps a floor or cites a statute under his roof off the clock. And look at Schedule C in the training packet he sent me—he's having me audit real container-breakage deductions, free-goods reserves, and producer cross-collateralization traps on live major-label accounts."
 
-Across the oak table, Cassidy wrapped both hands around her warm mug, her wire-frame glasses fogging slightly from the rising cocoa steam as she looked from the Century City check stub up to her younger sister's face. Over the winter and spring following Chicago, the strangest double edge of their career had played out across every car radio in Virginia: the studio single of ["If You Walked Away"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-04-if-you-walked-away) that Apex had rushed out in autumn panic had caught fire with listeners nationwide, climbing all the way to number one on the national singles chart—reaching the summit that ["Electric Color"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-01-electric-color) had missed at number two three summers earlier and single-handedly rescuing [*Neon Hearts*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts) from being a commercial dud. Yet even with a breakout number-one hit suddenly carrying the album back up the retail racks, Ryan, Holly, Evan, and Tyler hadn't wavered once on their Dressing Room 3 promise, backing every refusal with David Gideon's letterhead whenever Sunset Boulevard demanded they put the ballad back into their live show.
+Across the oak table, Cassidy wrapped both hands around her warm mug, her wire-frame glasses fogging slightly from the rising cocoa steam as a quiet, genuine smile touched her mouth while she looked from the Century City check stub up to her younger sister's face. Over the eleven months since that Sunday morning in Rosemont—when Uncle Ray had laid Lou Kowalczyk's blood-family DJ talking points on their hotel breakfast table and let Cassidy cast the sole vote on whether radio could touch ["If You Walked Away"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-04-if-you-walked-away)—the best kind of justice had played out across FM dials from the Great Lakes all the way home to Virginia. True to their word, the fifteen Midwest stations had introduced Ryan, Cassidy, Holly, Evan, and Tyler strictly as blood siblings and twin cousins across every broadcast shift, spinning ["The Stardust Engine"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-13-the-stardust-engine), ["Not Your Doll"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-07-not-your-doll), ["Chain Reaction"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-06-chain-reaction), ["Side by Side"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-03-side-by-side), and ["Plastic Sky"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-02-plastic-sky) right alongside ["Neon Hearts"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-01-neon-hearts), ["Light Up the Night"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-07-light-up-the-night), and ["My Anchor Holds"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-03-my-anchor-holds). When Apex National Promotion had furiously objected that Tuesday morning, all fifteen stations had threatened on a single conference call to pull every Apex Records artist off their transmitters at noon and get David Gideon on the line to make it legally airtight—forcing Sunset Boulevard to back down in twenty minutes flat while Cassidy's April studio vocal climbed all the way to number one nationwide to rescue [*Neon Hearts*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts) on the family's honest terms without ever having to be played on a live stage again.
 
 "You're learning how all their locks work," Cassidy said softly.
 
