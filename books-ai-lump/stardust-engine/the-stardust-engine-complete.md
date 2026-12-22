@@ -517,9 +517,83 @@ The answer was always the same: never.
 
 The moment a tour leg or a studio mixing block wrapped, Ryan, Cassidy, Holly, Evan, and Tyler caught the first flight back to Virginia, drove straight up Route 460 into the New River Valley, and carried their duffle bags back through the front door of Aunt Martha's farmhouse on Progress Street NE—where they were just five CPI students who shoveled their aunt's front walk when it snowed, drank hot chocolate with milk at the kitchen table, and slept under their own roof.
 
-## Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts (1989)
+## Chapter 4: 'The Promise,' The Six-Week Neon Hearts Rush & The Glasses Concession (1989)
 
-### Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts
+### Part 1: 'Count Your Blessings,' Cydele's 'Worship' & Six Weeks to Build Neon Hearts From Scratch
+
+**Date:** 1989-03-02 at 20:05 America/Los_Angeles
+
+#### March 2, 1989 (20:05 PST) — The Only Empty Row on Apex's Whiteboard
+
+Warm sepia light flickered out of the nineteen-inch color television bolted above the Studio A tape vault, bathing Arthur Pembrook's silk tie in golden front-porch nostalgia while five college kids from Blacksburg sat in miserable silence along the leather control-room sofa.
+
+On the screen, pop megastar Cydele smiled in soft home-movie grain beside small-town kids holding frosted glass bottles of Cobalt Cola, birthday candles glowing on a wooden kitchen table while a robed choir clapped uplifting gospel harmonies behind the chorus of her brand-new single, *"Worship."* Across the bottom of the primetime GBS network broadcast faded the script title of Cobalt Cola's five-million-dollar commercial: *Count Your Blessings*.
+
+Arthur Pembrook slapped the top of the television cabinet so hard the rabbit-ear antenna vibrated.
+
+"Did you see that?!" Pembrook crowed, spinning toward producer Vance Sterling behind the mixing console. "Two hundred million living rooms from Maine to California eating gospel-pop right out of Cobalt Cola's palm! Every family sponsor on Madison Avenue is going to be begging for choir hooks by Monday morning, and we've already got our master reel sitting on the two-inch rack!"
+
+On the leather sofa, twenty-four-year-old Ryan O'Connell traded a slow, bone-tired look with twenty-one-year-old Cassidy, twenty-one-year-old twins Evan and Tyler, and nineteen-year-old Holly, who had her yellow legal pad balanced over one knee beside a paper cup of lukewarm hot chocolate from the hallway break counter.
+
+None of the five of them were religious. Not even a little bit.
+
+Growing up between Draper Road and Aunt Martha Wright's farmhouse on Progress Street NE, their idea of wonder had always come out of telescope eyepieces, orbital-mechanics textbooks, and analog synthesizer oscillators—not Sunday-morning televangelist broadcasts. They had never wanted to record a gospel-pop song in the first place, and they had told A&R so three times before leaving Virginia.
+
+The only reason The Stardust Engine were sitting inside Studio A on Sunset Boulevard listening to playback reels of a studio-commissioned synth-gospel single called ["The Promise"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-11-the-promise-corporate-demo) was a scheduling accident on a fourth-floor whiteboard. Back in late January, when rumors of Cydele's *"Worship"* project first leaked across Los Angeles, Apex Records had scrambled to rush a wholesome religious-pop crossover single out before Easter—only to discover that every other artist on their roster was already locked in the middle of a project. Uncle Ray Dalton and Iron Ridge were deep in forty-city arena tour rehearsals, the label's adult-contemporary singers were mid-tour in Europe or locked in final mastering, and five CPI students back in Blacksburg waiting on studio dates for Album Two happened to be the single open row on the entire corporate calendar.
+
+"Well—one of our two reels is ready for Monday pressing, anyway," Vance Sterling muttered dryly behind the mixing board, holding up a heavy brass padlock key and glaring straight across the console at Ryan. "Reel One, the clean pass. Assuming your guitarist doesn't try smuggling another overdrive pedal past my assistant."
+
+Beside Ryan's elbow, Tyler bit the inside of his cheek to keep from grinning.
+
+Forty-eight hours earlier, after Holly had warned her brother, sister, and cousins that flatly refusing to roll tape would hand Business Affairs an excuse to declare a contract default, the four musicians had swallowed their pride on Take One. On that first two-inch reel, Cassidy had sung *"I can feel The Promise! Shining down on me / I can hear The Call!"* cleanly over sterile digital bells, Evan and Tyler had kept the rhythm polite and four-square, and Ryan had plugged straight into Vance's clean direct-injection box—playing an eight-bar bridge solo so tiny, polite, and sanitized it could have aired uncut on *The 777 Circle* down in Virginia Beach without rattling a teacup.
+
+Then Vance had made the mistake of asking for a backup reel *"with just a little more conviction heading out of the bridge."*
+
+Ryan had given him conviction, all right. Right on *"Just let the feeling take you high!"* on [Reel Two](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-12-the-promise-sabotage-demo), Ryan had kicked in the high-gain distortion box hidden beside his sneaker—remembering every moral-panic sermon from the fifties onward claiming electric rock and roll was devil-worshipping music—and shredded a longer, face-melting, pinch-harmonic rock and roll guitar solo straight through the middle of Apex's squeaky-clean choir arrangement until Vance lunged across the talkback button and cut the tape machine dead. Within ten minutes, Vance had locked every distortion pedal Ryan owned inside the Studio A office safe.
+
+"Forget Reel Two," Pembrook waved dismissively, already reaching for his briefcase by the studio door. "Reel One is pure Sunday gold. Rest your voices tonight, kids—Creative Services is shooting the soft-focus sleeve proofs Monday, and *'The Promise'* ships to duplicate plants Tuesday noon!"
+
+"I feel like I'm wearing somebody else's church clothes," Cassidy whispered quietly to Ryan once the heavy acoustic door latched behind Pembrook, tugging miserably at the cuff of her gray sweater behind her wire-frame glasses. "People back at CPI are going to hear that chorus and think we joined a revival tent."
+
+"We delivered the session the contract required, Cass," Holly murmured steadily, tapping her fountain pen once against her legal pad. "Let's just get through tomorrow's mix check without giving Business Affairs ammunition."
+
+***
+
+#### March 3, 1989 (16:20 PST) — Burning Crosses on Television & Slamming on the Brakes
+
+At twenty minutes past four the very next afternoon, Ryan didn't even have time to tune his unplugged cherry-sunburst guitar before the heavy oak acoustic door of Studio A flew inward hard enough to bounce off its rubber floor stop.
+
+Arthur Pembrook stood breathless in the threshold, every drop of smug color drained out of his face, clutching a crumpled sheaf of wire-service teletypes in one fist.
+
+"Kill the board!" Pembrook barked at Vance Sterling before the tape assistant could even thread Reel One onto the mastering hub. "Pull *'The Promise'* off the spindle right now! Lock both two-inch reels in the basement vault, pull the work order off Tuesday's pressing log, and shred every single line of choir copy Creative Services typed this morning!"
+
+Behind the console, Vance Sterling blinked in disbelief, one hand frozen over the master fader. "Arthur, what are you talking about? Eighteen hours ago you stood under that television telling me Cobalt Cola just handed us the sound of nineteen-eighty-nine!"
+
+Pembrook jabbed a shaking finger up at the nineteen-inch color monitor, where an afternoon cable news anchor was cutting between footage of angry television commentators on *The 777 Circle* and three seconds of a blazing nighttime music-television premiere.
+
+"Cydele dropped the actual *'Worship'* broadcast clip three hours ago!" Pembrook hissed, his voice cracking half an octave. "There aren't any front porches or birthday candles in it, Vance—she's dancing across a hillside in front of burning wooden crosses! Every religious coalition and televangelist network in North America just went on live television demanding a coast-to-coast boycott of Cobalt Cola! Cobalt's board of directors is in emergency session pulling *'Count Your Blessings'* off every network in the country, Madison Avenue won't touch a gospel-pop crossover record with a forty-foot pole, and the fifth floor will fire anybody who lets a religious pop single leave this building!"
+
+Across the tracking-room glass and the control-room sofa, absolute stillness held for three full seconds.
+
+Then, very quietly, twenty-one-year-old Cassidy let out a long, bright breath she seemed to have been holding in her chest for three straight weeks. Behind his bass case, Evan clapped one hand silently over his mouth so Pembrook wouldn't see the enormous grin breaking across his face, while Tyler sagged back against the sofa cushions looking like a condemned man who had just been handed a governor's pardon.
+
+Ryan lowered his guitar pick and rested his free hand warmly over Cassidy's wrist. Not one of them cared a nickel about Cydele or Cobalt Cola's ad budget—all five of them were just flooding with pure, unadulterated relief that The Stardust Engine would never have to release a gospel-pop record they hadn't believed a single word of.
+
+"Wait a second, Arthur," Vance Sterling said sharply, spinning his chair toward the red grease-pencil calendar mounted beside the patchbay. "We spent all of February building their spring LP around *'The Promise'*! Business Affairs already locked in the pressing plant and national retail end-caps for April eighteenth! That's six weeks from Tuesday!"
+
+"And April eighteenth does not move by twenty-four hours!" Pembrook snapped, wiping sweat from his temple with his folded pocket square. "Quarterly distribution advances are already booked against that street date! Throw the whole February board in the incinerator, start completely from scratch Monday morning at nine sharp, and build me ten tracks of glossy, safe, radioactive-free eighties neon pop—just like *Electric Color*, romantic, upbeat, zero choirs, zero sermons, and zero controversy! You've got six weeks to put ten finished masters on the lathe, Vance. Make it happen!"
+
+The acoustic door slammed shut behind Pembrook's heels, leaving the low sixty-cycle hum of the console power supply filling the room.
+
+Vance Sterling rubbed both temples for five long seconds, stared at the locked office safe still holding Ryan's distortion pedals, and reached into a Manila publisher's folder for a stack of spare eighty-eight-key synth-pop and breakup-ballad chord charts—including a fresh four-minute piano lead sheet near the middle of the pile titled ["If You Walked Away"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-04-if-you-walked-away) alongside a hastily scribbled title concept on top of his yellow pad reading [*Neon Hearts*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts).
+
+"You heard Sunset Boulevard," Sterling sighed, sliding the blank track-sheet clipboard across the console glass. "Ten brand-new songs from scratch in forty-two days, kids, and the overdrive pedals stay in my safe. Ryan—we need a smooth, mid-tempo keyboard track ready to cut first thing Monday morning."
+
+Ryan looked from the vanished *"Promise"* reels to Cassidy's relieved, quiet smile beside him, then down at the blank ruled paper in his lap as the opening verse of a five-and-a-half-minute synth-pop Trojan Horse he was already naming ["Hollow Sound"](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts?track=1-02-hollow-sound)—complete with a third verse about executives terrified of a burning cross—began writing itself clean inside his head.
+
+"Sure thing, Vance," Ryan said evenly, uncapping his pen. "We'll have Track Two waiting for you Monday morning."
+
+### Part 2: Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts
 
 **Date:** 1989-07-18 at 14:10 America/Los_Angeles
 
@@ -537,7 +611,7 @@ Ryan didn't trust himself to answer Pembrook out loud. Instead, he picked up bot
 
 All through the summer of 1987—across the blinding strobe lights of the ["Electric Color"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-01-electric-color) shoot and the scorching propane flame-bars of the absurdly overbudget backlot shoot for ["Light Up the Night"](https://music.raggiesoft.com/the-stardust-engine/1987-electric-color?track=1-07-light-up-the-night)—the label's stylists had snatched both of their glasses off their noses twenty seconds before rolling film, snapping that horn-rims and wire frames ruined the romance on television. Ryan had spent two entire summers squinting into blurred halos of pink and cyan light, counting floor cables by memory so Cassidy wouldn't trip over a lighting stanchion in three-inch heels while directors shouted at them to lean their foreheads together like newlyweds.
 
-Now [*Neon Hearts*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts) had been out for five weeks, and the sophomore record was stalling out in the middle of the retail charts. Radio program directors weren't biting on the glossy Los Angeles production that had sanded every ounce of Blacksburg rock off Evan and Tyler's rhythm section, record-store reorders had slowed to a trickle, and the fifth floor on Sunset Boulevard was suddenly desperate enough to concede the eyeglasses if it kept their two lead singers quiet through a sixteen-hour promotional video shoot.
+Now [*Neon Hearts*](https://music.raggiesoft.com/the-stardust-engine/1989-neon-hearts)—the album they had been forced to build from scratch and rush through Studio A in six frantic weeks after Apex panicked over Cydele's *"Worship"* controversy and scrapped *"The Promise"* in March—had been out for three months, and the hurried sophomore record was stalling out in the middle of the retail charts. Radio program directors weren't biting on the rushed Los Angeles title single that had sanded every ounce of Blacksburg rock off Evan and Tyler's rhythm section, record-store reorders had slowed to a trickle, and the fifth floor on Sunset Boulevard was suddenly desperate enough to concede the eyeglasses if it kept their two lead singers quiet through a sixteen-hour promotional video shoot.
 
 "Here, Cass," Ryan murmured, unfolding the thin gold wire temples and handing them gently to his sister before slipping his own dark rectangular frames back onto the bridge of his nose.
 
