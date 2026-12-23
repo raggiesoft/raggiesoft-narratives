@@ -2281,7 +2281,153 @@ Sitting in his chair with the warm brass prongs of the unplugged power cord rest
 
 They didn't need any of it. Listening to Cassidy's voice echo off the cinder-block walls as her ship touched down on that distant world inside her head, Ryan made himself a quiet promise right there on the concrete floor: one day, no matter what it took, they were going to play *Ad Astra* under the open stars inside The Crucible, and sixty-five thousand people were going to watch his sister land on her new world.
 
-### Part 2: The Lump Sum, The Blacksburg Soundstage Models & The Twin Moons Planetarium
+### Part 2: Exit 150 (Daleville), The Quick Pick Pattern & 'Build Us a Fortress'
+
+**Date:** 1996-04-27 at 22:38 America/New_York
+
+#### April 27, 1996 (22:38 EDT) — Exit 150 (Daleville, Botetourt County) & The Nine-Step Ladder
+
+"Twenty-one minutes before the Saturday machine locks out, folks—anybody else want a shot at two billion before I pull the drawer?" the night clerk behind the laminate counter called out cheerfully as the electronic door chime dinged above Ryan's head.
+
+Outside under the bright white canopy lights of the travel-plaza gas station off Interstate 81 South at Exit 150 in Daleville—thirty-eight miles down the valley from Lexington in <say as="Bot-eh-tot">Botetourt</say> County and forty-four miles shy of Blacksburg—Tyler stood in his maroon CPI windbreaker topping off the dual saddle tanks of their hand-controlled touring van while Evan checked the ratchet straps over Cassidy's synthesizer flight cases in the rear cargo bay.
+
+Inside the warm convenience-store aisle, thirty-one-year-old Ryan rolled clear of the rubber entrance mat in his brushed-titanium manual wheelchair, pausing on the linoleum to plant both palms on his left padded armrest and unbolted right seat tube for his scheduled thirty-second pressure-relief lift. Behind his backrest, twenty-nine-year-old Cassidy kept her left hand resting lightly on his contoured rubber rear push-handle after two straight hours standing behind her keyboard stack inside a packed two-hundred-and-eighty-seat historic theater up in Lexington.
+
+Four years into what music writers liked to call their Wilderness Years—self-releasing *The Warehouse Tapes* out of a cold rented cinder-block bay in Blacksburg, splitting eight-hundred-dollar theater door guarantees after hall rent, and keeping their silent 1991 Montgomery County pact never to dip a finger into Ryan's sacred Virginia medical-equipment trust or ask Uncle Ray Dalton for a second dime—a sold-out Saturday night in Rockbridge County where three hundred college kids sang every word back to them felt plenty rich to Ryan already.
+
+"Whole milk, two boxes of cocoa packets, and salted pretzels for Tyler," twenty-seven-year-old Holly murmured, pulling a cold half-gallon carton from the dairy cooler in her olive utility vest while running show receipts in her head. "Ry, you have forty minutes left on your four-hour clock before Christiansburg Mountain—use the accessible restroom down by the soda fountain before we merge back onto 81."
+
+"Heading there right now, boss," Ryan said warmly.
+
+Up above the chrome cash register, however, a bright red matrix sign was holding half a dozen late-night travelers spellbound in front of the counter: *AMERICAN DREAM — EST. JACKPOT $2.04 BILLION.*
+
+Across all thirty-one participating states and the Commonwealth of Virginia, the multi-state *American Dream* lottery hadn't produced a single grand-prize winner since before Thanksgiving. Nineteen consecutive twice-weekly rollovers had pushed the annuitized jackpot past two billion dollars for the first time in American history, turning every convenience store from Maine to California into a Saturday-night beehive before the eleven o'clock Eastern drawing cutoff.
+
+Five minutes later, when Ryan rolled back up the tiled aisle with dry, warm hands to meet his sisters at the register, the rush of interstate truckers had cleared out the glass doors. Holly was counting crisp bills out of the Lexington petty-cash pouch for the milk and pretzels—while Cassidy stood six inches to her left, gazing quietly through her thin oval wire-frame glasses at the boxy green Virginia State Lottery terminal humming beside the penny tray.
+
+Cassidy didn't care a whit about mansions, yachts, or fur coats. Since the autumn of 1992—when the downtown Los Angeles warehouse and the grueling criminal testimony of *People v. Julian* had made her swear off speaking a single syllable to reporters for the rest of her life—the only luxury Cassidy had ever wanted was a warm room with zero buzzing fluorescent ballasts where nobody behind a desk could ever yell at her family again.
+
+"Can the computer pick one set of numbers by itself?" Cassidy asked the gray-haired clerk softly, reaching into the pocket of her rust-colored knit cardigan for two crumpled one-dollar bills left over from her Lexington dinner per diem.
+
+"Sure can, honey—two-dollar *American Dream* Quick Pick," the clerk smiled, tapping two worn white keys on the terminal keypad before the machine whirred to life.
+
+With a crisp mechanical chatter, the dot-matrix printhead stamped black ink across green-and-white security paper and fed the ticket up through the serrated metal slot. Before dropping the two dollar bills into the till, the clerk laid the fresh thermal slip face-up on the laminate counter so Cassidy could see her draw slip.
+
+Ryan rolled half a wheel-turn closer beside his sister's elbow and looked down at the printed line:
+
+*QP   03   09   18   27   36    DREAM BALL: 12*
+
+Beside his left shoulder, Cassidy tilted her head three degrees to the right, and the exact quiet, luminous smile Ryan had known since she was nine years old on Draper Road warmed her face behind her lenses.
+
+To anybody else pumping unleaded gas off Exit 150 in <say as="Bot-eh-tot">Botetourt</say> County, it was six random computer digits. To an autistic classical pianist and analog synthesist whose nervous system lived inside harmonic ratios and clean visual spacing, the random-number generator had just printed pure music across two inches of paper: three tripled to nine, followed by four spotless ascending multiples of nine—*09, 18, 27, 36*, where zero-plus-nine, one-plus-eight, two-plus-seven, and three-plus-six each summed symmetrically back to nine—resolved at the cadence by *Dream Ball 12*, the twelve chromatic semitones of a complete octave.
+
+"I really like the pattern it made," Cassidy said simply, sliding her two crumpled dollar bills across the counter to accept and pay for the computer's pick.
+
+Lifting the slip carefully by its white side margins so she didn't crease a single printed digit, Cassidy tucked the ticket flat inside the buttoned breast pocket of her rust cardigan, rested her left hand back onto Ryan's rear wheelchair push-handle to steady her stride, and walked out under the Daleville canopy lights toward the waiting van.
+
+***
+
+#### April 28, 1996 (10:25 EDT) — Sunday Morning Hot Chocolate & "Build Us a Fortress"
+
+Bright April sunshine poured through Aunt Martha's multi-pane kitchen sash windows on Progress Street NE, glinting off five steaming ceramic mugs of stovetop hot chocolate arranged around the honey-oak breakfast table.
+
+Because Ryan's morning *Protocol T-10* schedule never bent for late highway load-ins, nobody in the farmhouse had set foot in the kitchen before ten o'clock. Seated at the south corner of the table in his titanium wheelchair with a fresh maroon CPI t-shirt over his shoulders, Ryan wrapped one palm around his warm mug while Evan and Tyler leaned their heads together at the far end restringing Evan's four-string bass, and Holly sat straight-backed over her black fountain-pen ledger logging the eight hundred and twelve dollars cleared from Lexington.
+
+Across the oak grain from Holly, twenty-nine-year-old Cassidy sat in her soft gray crewneck sweater with the Sunday morning Roanoke regional newspaper folded flat beside her saucer.
+
+For three full minutes, the only sounds in the kitchen were the grandfather clock ticking out in the front hall, the soft metallic wind of Evan's bass tuning machine, and the scratch of Holly's nib across green accounting columns.
+
+Ryan happened to look up over the rim of his mug right as Cassidy went completely still.
+
+She wasn't breathing hard, and her shoulders hadn't tensed the way they did when something startled her. Instead, behind her round lenses, Cassidy's eyes were tracking left to right across a late-breaking front-page bulletin boxed in heavy black border rules below the Sunday fold—and then reaching calmly behind her shoulder into the buttoned breast pocket of her rust cardigan draped over the wooden chairback.
+
+Cassidy lifted out the flat green-and-white Daleville Quick Pick slip and laid it parallel beneath the newsprint headline.
+
+Twice, slowly and methodically, she checked each two-digit column from left to right with the tip of her right index finger.
+
+Then Cassidy pushed her wooden chair back noiselessly against the patterned linoleum, stood up with the ticket balanced level on her open palm, walked four unhurried steps around the corner of the table with her familiar gentle limp, and laid the thermal paper squarely over the middle of Holly's eight-hundred-dollar Lexington ledger.
+
+"Build us a fortress," Cassidy said quietly, "so we never have to be hurt again."
+
+Holly blinked behind her round glasses, pausing with her uncapped fountain pen half an inch above the column. "Cass? What's—"
+
+Holly's dark eyes dropped to the thermal slip—*DALEVILLE TRAVEL PLAZA #150 • SAT APR 27 1996 22:39:14 • QP 03 09 18 27 36 • DB 12*—and then flicked four feet across the oak table to the bold sixty-point banner headline upside-down on Cassidy's open Sunday paper:
+
+*LONE TICKET SOLD IN BOTETOURT COUNTY WINS ENTIRE $2.04 BILLION AMERICAN DREAM JACKPOT — NO OTHER WINNERS NATIONWIDE.*
+
+Evan's chrome string-winder slipped clean out of his fingers and clattered onto the linoleum.
+
+"Let me see that paper," Tyler whispered, lunging halfway across the table to spin the front page around while Ryan unlocked his brakes and rolled flush against Holly's elbow.
+
+Right there in black newsprint beneath the fold sat the certified Saturday-night eleven-o'clock draw verified by multi-state auditors at two in the morning: *03 — 09 — 18 — 27 — 36, Dream Ball 12. Sole Grand Prize Ticket Nationwide: One Quick Pick sold off Interstate 81 Exit 150 in Daleville, Virginia. Estimated 30-Year Annuity Value: $2,040,000,000.*
+
+Tyler stared at the green thermal slip, stared at the newspaper, and looked up at his quiet cousin with all the color drained out of his face. "Cass... two *billion* dollars? With a *B*?!"
+
+"Nobody else in the whole country matched them," Cassidy said peacefully, resting her right hand lightly on Ryan's shoulder as if anchoring *them* while the kitchen floor tilted underneath everybody else's boots. "Just the nine-ladder and the twelve."
+
+Ryan looked sideways at his youngest sister—expecting, for half a second, to see twenty-seven-year-old Holly drop her pen or burst into tears.
+
+Holly O'Connell didn't smile, didn't cheer, and didn't touch the thermal paper with her bare fingertips. Two years out of CPI School of Law—graduated *summa cum laude* in 1994, sworn into the Virginia State Bar two weeks before *The Warehouse Tapes* tour, and commissioned as a Commonwealth Notary Public specifically so no outside stranger would ever witness a family signature—Holly reached into her canvas briefcase beside her chair, pulled out an acid-free clear archival document sleeve and a pair of clean cotton master-tape handling gloves, and slid the unsigned two-dollar bearer ticket straight into protective Mylar.
+
+"Listen to me, all four of you, right this second," Holly said, her voice dropping into crystal-clear courtroom calm. "Nobody signs a personal name on the back of this ticket yet. Nobody calls anybody on an open cordless handset. And nobody breathes one syllable of the word *Daleville* outside these four walls."
+
+"Why shouldn't Cass sign the back right now so nobody steals it?" Evan asked, his pulse visibly hammering at his collar.
+
+"Because money this size destroys families within six months when you walk through the front door unprepared—and in Virginia, signing Cassidy's individual name on the back triggers two irreversible disasters at the exact same moment," Holly answered crisply, flipping open a fresh yellow legal pad and drawing two vertical columns down the sheet. "Disaster One: Virginia has zero individual lottery-winner anonymity statute. Under Virginia public-records law, if Cassidy signs her personal name on that claim line in Richmond, the Virginia State Lottery is legally required to publish *Cassidy O'Connell, Blacksburg, Virginia* to every tabloid newspaper, morning-show van, scam artist, and Sunset Boulevard vulture on Earth by five o'clock Monday afternoon. We spent four years keeping cameras off this porch after the Los Angeles trial. Nobody is putting my sister in front of a press microphone holding a cardboard check."
+
+Beside Ryan's shoulder, Cassidy let out a soft, heartfelt breath of pure relief. "Thank you, Holly."
+
+"Disaster Two is the Internal Revenue Code," Holly continued without looking up from her fountain pen. "Electing the single Cash Lump Sum on a two-point-oh-four-billion-dollar thirty-year annuity pool cuts the gross present-value cash payout roughly in half before taxes—and after thirty-nine-point-six percent federal income tax and five-point-seven-five percent Virginia state tax, net cash liquidity lands right around nine hundred and eighty million dollars. If Cassidy claims nine hundred and eighty million dollars in her solo individual name first and *then* splits or transfers shares to the rest of us, the IRS treats every dollar transferred after the claim as a taxable gift—hitting us with a *second* fifty-five-percent federal gift tax on top of the forty-five-percent income tax."
+
+Ryan whistled softly under his breath. "They tax the same money twice?"
+
+"Unless ownership vests *before* presentation in a valid pre-claim family co-ownership trust anchored to an existing partnership," Holly said, reaching down to lift the scuffed steel firebox off the bottom shelf of the kitchen hutch and unlocking it to pull out four familiar yellowed pages from November 14, 1986—their original one-dollar five-partner agreement co-signed by their parents and verified by David Gideon nearly ten years earlier. "Under Virginia Lottery regulations, a legal trust or partnership is a statutory *person* entitled to claim a bearer instrument through its Managing Trustee and Counsel of Record. We bought our van fuel and per-diem cash out of our five-way partnership box last night. Today—before nine o'clock Monday morning when I lock this Mylar sleeve inside the downtown bank vault—I am getting David Gideon and his senior tax partner on his private (310) Century City Sunday line, drafting a formal pre-claim Virginia blind claiming trust instrument—the *Forger Nation Trust*—notarizing all five of our signatures right here at Aunt Martha's table under my own Commonwealth Notary seal, and registering tomorrow afternoon to sit for the federal IRS Enrolled Agent examination myself so no Wall Street accountant or outside trustee ever holds power of attorney over this family."
+
+Ryan looked across the sunlit oak table at his twenty-seven-year-old little sister—the same kid who had worn pigtails on Draper Road and stopped an industry ambush at seventeen—and exchanged a slow, awed grin with Tyler and Evan.
+
+"Go dial Century City, counselor," Ryan said quietly. "I'll put on a second pot of cocoa."
+
+***
+
+#### May 6, 1996 (14:10 EDT) — Richmond Without Cameras & Uncle Ray's Porch Laugh
+
+Eight days later, on a warm Monday afternoon while three network satellite trucks were still parked forty-eight miles up Interstate 81 interviewing bewildered commuters beside the diesel pumps in Daleville trying to track down the phantom billionaire from <say as="Bot-eh-tot">Botetourt</say> County, the first-floor living room on Progress Street NE was completely quiet except for the gentle resonance of Aunt Martha's walnut upright piano.
+
+Gathered inside the parlor behind drawn lace curtains sat the only people on planet Earth outside Century City who knew whose cardigan pocket that Quick Pick had ridden home in: Ryan in his titanium wheelchair beside the piano bench, Cassidy playing a slow, serene major-ninth progression in her wool socks, Evan and Tyler perched on the sofa arm, Daniel and Sarah O'Connell beside Aunt Martha and Uncle Jack, and fifty-two-year-old Uncle Ray Dalton sitting in the corner wingback chair in his faded denim vest holding a ceramic mug of hot chocolate.
+
+At ten minutes past two, the corded (540) speakerphone on the oak end table rang twice.
+
+Ryan tapped the speaker key. "Progress Street."
+
+*"Ticket is validated, audited, and locked inside the Commonwealth Comptroller's wire queue for May eighteenth,"* Holly's crisp, composed voice came over the line from a quiet payphone booth two blocks off Main Street in downtown Richmond. *"Net single-payment cash lump sum after mandatory federal and Virginia statutory withholdings at source: nine hundred eighty million, four hundred twelve thousand dollars and zero cents."*
+
+Across the parlor, Uncle Jack let out a low, stunned breath into his hands while Sarah O'Connell squeezed Daniel's fingers white.
+
+"Did they try marching you out in front of the television lights?" Ryan asked, smiling sideways at Cassidy on the piano bench.
+
+*"Oh, the public-relations director wheeled a six-foot foam-core check right into the validation room with twenty-two reporters waiting behind velvet ropes in the lobby,"* Holly replied drily, and for the first time in eight days Ryan heard the tiniest spark of wicked satisfaction in his little sister's voice. *"I handed the Deputy Director my Virginia State Bar card, our notarized pre-claim Forger Nation Trust instrument linked to our 1986 partnership agreement, and a two-page statutory notice confirming that the Trustee of Record declined all ceremonial staging and photography. The only name on the Commonwealth press sheet going out at four o'clock is* Forger Nation Trust, Holly M. O'Connell, Esq., Counsel and Managing Trustee. *Half the reporters in the Richmond lobby assume it's a forty-person CPI alumni syndicate, and not one camera van is heading toward Progress Street."*
+
+At the walnut upright piano, Cassidy lifted her hands smoothly off the ivory keys, folded them in her lap, and smiled straight toward the speakerphone grille. "Come home safe, Holly. Aunt Martha made chicken and dumplings for supper."
+
+*"Just merging onto 64 West toward the valley now, Cass—see you by six,"* Holly said warmly before clicking off.
+
+Once the dial tone faded, Ryan unlocked his wheel brakes, turned ninety degrees across the red-and-navy Persian rug toward the corner wingback chair, and looked at the grizzled heartland-rock guitarist who had babysat them in the seventies, stood between them and Arthur Pembrook in Chicago, bankrolled the million-dollar policy on their 1988 van, and quietly wiped out Ryan's six-figure Roanoke hospital balance in February 1991.
+
+"Uncle Ray," Ryan began evenly, keeping his hands steady on his push-rims, "before you reach for your truck keys—five years ago in Roanoke you wired a hundred and sixty grand straight to Star City General and paid three years of commercial van insurance out of your own pocket. Holly's wire clears on the eighteenth, and we want to pay you back every—"
+
+Ray Dalton nearly snorted hot chocolate across his denim vest, barking out a deep, booming Montgomery County laugh that rattled the framed family photographs along the parlor wainscoting.
+
+"Not if you had *ten* billion dollars, kid!" Uncle Ray said, setting his mug down on a coaster and clapping one calloused guitar-player palm firmly over Ryan's shoulder. "Don't you dare insult an old man's accounting, Ry. I told you and your daddy in ninety-one and I'm telling you right now: you five earned every nickel of that hospital wire opening forty arenas for Iron Ridge. If Holly mails a single check to my farm off 460, I swear to God I'll nail it uncashed to my barn door just so her ledger never balances at the end of the month!"
+
+Across the room, Evan and Tyler burst out laughing while Daniel O'Connell shook his head with shining eyes.
+
+"Tell you what you *can* do with that Daleville slip," Uncle Ray added, his voice gentling as he nodded across the rug toward Cassidy at the upright piano and the thirty-inch balsa-and-styrene spaceship miniatures lined up along the top of the living-room bookcase. "Go buy a piece of Blacksburg rock where no landlord, no bank, and no Sunset Boulevard suit can ever set foot uninvited. Keep Engine Room Records debt-free, park the rest in government bonds where Wall Street can't touch a penny of your principal, and build that girl the biggest studio and star-dome in Southwest Virginia."
+
+Cassidy touched three bell-clear high notes near the top of the upright piano—an unhurried octave interval that lingered warmly in the quiet sunlit room.
+
+Twelve days later, on a twelve-acre flat parcel backed up against a wooded limestone quarry bluff down on Industrial Park Road, the wire from Richmond cleared—and The Fortress began.
+
+### Part 3: The Lump Sum, The Blacksburg Soundstage Models & The Twin Moons Planetarium
 
 **Date:** 1996-05-18 at 11:15 America/New_York
 
@@ -2291,11 +2437,11 @@ They didn't need any of it. Listening to Cassidy's voice echo off the cinder-blo
 
 Twenty-seven-year-old Holly O'Connell stood in the warm May sunshine in her olive canvas utility vest and crisp white collared shirt, holding a bound leather portfolio stamped with the seal of the Virginia State Lottery Office in Richmond alongside a surveyed deed plat for twelve acres of flat industrial land backed directly against a steep, wooded limestone quarry ridge on the southern edge of Blacksburg.
 
-"One single after-tax lump-sum wire transfer, cleared and settled at nine-oh-four this morning," Holly said calmly, tapping the confirmation ledger with the cap of her fountain pen while thirty-one-year-old Ryan sat beside the tailgate in his titanium manual wheelchair with twenty-nine-year-old Cassidy resting her left hand lightly on his rear push-handle. "Zero twenty-year annuity strings, and zero third-party brokerage custody."
+"One single after-tax lump-sum wire transfer—nine hundred eighty million, four hundred twelve thousand dollars—cleared and settled into the Forger Nation Trust account at nine-oh-four this morning," Holly said calmly, tapping the confirmation ledger with the cap of her fountain pen while thirty-one-year-old Ryan sat beside the tailgate in his titanium manual wheelchair with twenty-nine-year-old Cassidy resting her left hand lightly on his rear push-handle. "Zero thirty-year annuity strings, zero press cameras on Progress Street, and zero third-party brokerage custody."
 
-Three weeks earlier, Cassidy had bought a single two-dollar multi-state lottery ticket alongside a half-gallon of whole milk and hot-chocolate packets at the corner grocery off Main Street—picking the six numbers strictly from the symmetric harmonic intervals of her favorite eight-voice synthesizer patch and Ryan's tenth thoracic vertebra. When all six numbers matched the multi-state jackpot drawing that Saturday night, every out-of-town wealth manager from Charlotte to Manhattan had started ringing the Progress Street landline by noon Monday offering to manage an annual payout for two percent of gross assets.
+Three Saturdays earlier—driving south down Interstate 81 late at night from their small theater show in Lexington and pulling into the Daleville travel-plaza gas station off Exit 150 in <say as="Bot-eh-tot">Botetourt</say> County for van fuel, milk, hot-chocolate packets, and Ryan's four-hour *Protocol T-10* break—Cassidy had spent two crumpled dollar bills on a single *American Dream* Quick Pick (*03 — 09 — 18 — 27 — 36, Dream Ball 12*), accepting the machine's pick solely because her autistic musician's eye loved the clean ascending nine-step harmonic ladder and twelve-semitone octave cadence on the slip. Even after Holly had shielded Cassidy's name in Richmond behind their notarized pre-claim *Forger Nation Trust* filing, out-of-town wealth managers from Charlotte to Manhattan had spent two weeks flooding Holly's law-office fax line offering to manage the historic $2.04 Billion jackpot windfall for two percent of gross assets.
 
-Cassidy had taken one look at the glossy brochures, handed the signed ticket across Aunt Martha's oak kitchen table to her younger sister, and asked one straightforward question: whether taking the cash all at once meant outsiders would never have an excuse to call their house again.
+Holly had fed every single glossy brokerage brochure straight into the cross-cut shredder, honoring Cassidy's quiet Sunday-morning charge in Aunt Martha's kitchen—*"Build us a fortress so we never have to be hurt again"*—by making sure outsiders never had an excuse to call their house or touch their ledger.
 
 "That was the easiest calculation I ever ran," Holly told the four of them now, turning the deed plat around so Ryan and Cassidy could see the architectural footprint drawn flush against the wooded quarry bluff. "First, unlike ninety-nine percent of bands walking away from a major label, we don't owe a single dollar to buy back our catalog. When Apex panicked in David Gideon's conference room on September 19, 1992, they already assigned 100% of the original two-inch master tapes, copyrights, trademarks, and distribution rights for *Electric Color*, *Neon Hearts*, and *Live in Chicago* straight into Engine Room Records. We already own every note we ever recorded."
 
@@ -2303,11 +2449,11 @@ Tyler grinned, shading his eyes as he looked across the wide, quiet industrial p
 
 "Every single penny," Holly confirmed, her dark eyes steady and determined behind her round glasses. "I wired the full cash purchase price for this entire quarry-backed Industrial Park Road parcel twenty minutes ago—zero mortgage, zero bank covenants, zero landlords forever. The acoustic contractor breaks ground Monday on our permanent warehouse, Studio A—with seventy-degree climate control, zero fluorescent lighting ballasts anywhere in the building, and plenty of room on the hardwood tracking floor to bring Aunt Martha's walnut upright piano over onto the Persian rug—plus a heated indoor coach bay and a barrier-free crash-pad apartment with two King beds side by side whenever a mixing session runs late."
 
-Ryan looked down at the three thick graduate-school and licensing catalogs tucked underneath the deed binder in Holly's arm: tax-court enrollment packets, forensic accounting treatises, and a Master of Quantitative Finance syllabus.
+Ryan looked down at the three thick graduate-school and licensing catalogs tucked underneath the deed binder in Holly's arm: IRS Enrolled Agent and tax-law LL.M. packets, trust and fiduciary manuals, and a Chartered Financial Analyst syllabus.
 
-"And what's the stack underneath the plat, Hols?" Ryan asked, smiling slightly. "You already passed the Virginia and California bars."
+"And what's the stack underneath the plat, Hols?" Ryan asked, smiling slightly. "You already passed the Virginia Bar and notarized the whole trust yourself."
 
-"Passing two bars stops record executives from stealing from you," Holly said seriously, hugging the portfolio against her ribs. "Managing a lump-sum family endowment for the next fifty years without ever letting an outside Wall Street broker skim fees or gamble our principal means I need to know tax law, forensic auditing, quantitative bond laddering, and Delaware trust architecture better than they do. Everything left after we finish building The Fortress goes straight into AAA tax-free municipal bonds and staggered U.S. Treasury ladders. We live off a fraction of the coupon interest, we never touch a cent of Cassidy's principal, and I'm earning every financial and forensic credential they print so no outsider ever touches our books."
+"Passing the Virginia Bar stops record executives from suing us in Montgomery County," Holly said seriously, hugging the portfolio against her ribs. "Managing a nine-hundred-eighty-million-dollar family endowment for the next fifty years—and passing New York, California, and Delaware down the road when we eventually unbundle Engine Room Records into its own corporate firewalls—means I need to know federal tax representation, quantitative bond laddering, forensic auditing, and trust architecture better than Wall Street does. For now, while we're actively making records and touring, Engine Room Records stays our single operating label and everything left after we finish building The Fortress goes straight into AAA tax-free municipal bonds and staggered U.S. Treasury ladders generating thirty-seven million a year in risk-free interest. We live and press records off a fraction of the coupon interest, we never touch a cent of Cassidy's principal, and I'm earning every financial and forensic credential they print so no outsider ever touches our books."
 
 Two miles north back on Progress Street NE later that afternoon, inside the darkened temporary rehearsal bay they affectionately called the Blacksburg Soundstage, thirty-one-year-old Ryan rolled up to a waist-high black-velvet-draped plywood workbench while Evan lowered a counterweighted steel wire-rigging truss from a rented hydraulic scissor-lift on the concrete floor.
 
