@@ -1,4 +1,16 @@
 {
+    "default_path": {
+        "label": "Original Storyline",
+        "description": "Follow the complete story route as The Rachel Narrative was originally written before Story Crossroads branches were added.",
+        "choices": {
+            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
+            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
+            "middletown-christmas-2005": "stay-middletown-christmas-2005",
+            "kent-bathroom-2006": "bathroom-gentle-canon"
+        }
+    },
     "crossroads": [
         {
             "id": "delaney-custody-clause-2001",

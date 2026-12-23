@@ -1,4 +1,19 @@
 {
+    "default_path": {
+        "label": "Original Storyline",
+        "description": "Follow the complete story route as Luna & Leo was originally written before Story Crossroads branches were added.",
+        "choices": {
+            "graduation-npu-decision-2003": "olivia-enrolls-npu-farewell-trip-2003",
+            "king-street-track-4-2003": "olivia-rides-taps-to-lynnwood-2003",
+            "cchr-clarissa-tutoring-2003": "accept-clarissa-portsmouth-tutoring-2003",
+            "sibling-weekend-wednesday-call-2003": "stella-appeases-clarissa-for-friday-2003",
+            "friday-night-sofa-rule-2003": "clarissa-claims-leos-bedroom-2003",
+            "sibling-weekend-saturday-kitchen-2003": "stella-holds-back-saturday-morning-2003",
+            "sibling-weekend-2003": "endure-sibling-weekend-2003",
+            "nashville-terminal-tty-2003": "stay-on-coach-past-nashville-2003",
+            "colby-travel-plaza-2003": "endure-pathfinder-to-kent-2003"
+        }
+    },
     "crossroads": [
         {
             "id": "graduation-npu-decision-2003",

@@ -1,4 +1,12 @@
 {
+    "default_path": {
+        "label": "Original Storyline",
+        "description": "Follow the complete story route as Katie & Nathaniel was originally written before Story Crossroads branches were added.",
+        "choices": {
+            "new-years-rule-2002": "new-years-party-happens",
+            "pavilion-apology-2003": "wesley-aide-bridge"
+        }
+    },
     "crossroads": [
         {
             "id": "new-years-rule-2002",

@@ -1,4 +1,11 @@
 {
+    "default_path": {
+        "label": "Original Storyline",
+        "description": "Follow the complete story route as Luna & Leo was originally written before Story Crossroads branches were added.",
+        "choices": {
+            "sibling-weekend-2003": "pathfinder-washington-ordeal"
+        }
+    },
     "crossroads": [
         {
             "id": "sibling-weekend-2003",

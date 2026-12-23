@@ -1,4 +1,11 @@
 {
+    "default_path": {
+        "label": "Original Storyline",
+        "description": "Follow the complete story route as Jack & Sarah was originally written before Story Crossroads branches were added.",
+        "choices": {
+            "clarissa-porter-history": "after-washington-restitution"
+        }
+    },
     "crossroads": [
         {
             "id": "clarissa-porter-history",
