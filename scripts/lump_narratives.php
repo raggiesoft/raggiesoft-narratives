@@ -73,6 +73,179 @@ function slugify($string) {
 }
 
 /**
+ * Helper: Renders a compact, print-ready Markdown Pocket Transit Schedule block for
+ * static `.epub` and `.pdf` eBook editions (`compile_ebooks.php`) directly from the
+ * plain-text `raggiesoft-narratives/transit/<agency>/<route>/route.json` + `.csv` files!
+ *
+ * WHY WE SELECT KEY TIMEPOINTS ON WIDE ROUTES (> 7 COLUMNS) IN PRINT/EPUB:
+ *   An 11-column landscape bus schedule fits great inside an interactive scrollable modal
+ *   on Web/Windows/macOS, whereas a portrait 6"×9" PDF or e-ink EPUB page fits 5–6 columns
+ *   cleanly without wrapping timestamps mid-digit. Keeping `Route`, `Destination`, every
+ *   `(T)` Timed Transfer Hub, the first/last terminals, and any stop matching the story
+ *   trip gives EPUB/PDF readers a crisp, authentic printed pocket timetable!
+ */
+function renderLumpedTransitScheduleMarkdown(string $baseDir, string $rawSpec): string {
+    $parts = array_map('trim', explode('|', trim($rawSpec)));
+    $routeId = strtolower(trim($parts[0] ?? '', "/ \t\"'"));
+    if ($routeId === '' || strpos($routeId, '/') === false) {
+        return '';
+    }
+    $prefDirection = strtolower($parts[1] ?? '');
+    $prefService   = strtolower($parts[2] ?? '');
+    $rawTripSpec   = trim($parts[3] ?? '');
+    $customCaption = trim($parts[4] ?? '');
+
+    // Optional `@StopName` qualifier (`"6:35 AM@8 Forest Point"`) disambiguates trips when
+    // an earlier bus hits a different downstream stop at the exact same clock minute!
+    $highlightTrip = $rawTripSpec;
+    $highlightStopFilter = '';
+    if (strpos($rawTripSpec, '@') !== false) {
+        list($tClock, $tStop) = explode('@', $rawTripSpec, 2);
+        $highlightTrip = trim($tClock);
+        $highlightStopFilter = strtolower(trim($tStop));
+    }
+
+    $routeDir = $baseDir . '/transit/' . $routeId;
+    $routeJsonFile = $routeDir . '/route.json';
+    if (!is_file($routeJsonFile)) {
+        return '';
+    }
+    $meta = json_decode((string)@file_get_contents($routeJsonFile), true);
+    if (!is_array($meta) || empty($meta['tables']) || !is_array($meta['tables'])) {
+        return '';
+    }
+
+    // Pick the best-matching CSV table (`service` + `direction`), falling back gracefully
+    $chosenTable = $meta['tables'][0];
+    foreach ($meta['tables'] as $tbl) {
+        $svcMatch = ($prefService === '' || strtolower((string)($tbl['service'] ?? '')) === $prefService);
+        $dirMatch = ($prefDirection === '' || strtolower((string)($tbl['direction'] ?? '')) === $prefDirection);
+        if ($svcMatch && $dirMatch) {
+            $chosenTable = $tbl;
+            break;
+        }
+    }
+
+    $csvFile = $routeDir . '/' . basename((string)($chosenTable['csv'] ?? ''));
+    if (!is_file($csvFile)) {
+        return '';
+    }
+    $fh = @fopen($csvFile, 'rb');
+    if ($fh === false) {
+        return '';
+    }
+    $headers = fgetcsv($fh, 0, ',', '"', '');
+    if (!is_array($headers) || count($headers) < 3) {
+        fclose($fh);
+        return '';
+    }
+    $headers[0] = preg_replace('/^\xEF\xBB\xBF/', '', trim((string)$headers[0]));
+    $allRows = [];
+    while (($r = fgetcsv($fh, 0, ',', '"', '')) !== false) {
+        if (is_array($r) && count(array_filter($r, static fn($v) => trim((string)$v) !== '')) > 0) {
+            $allRows[] = $r;
+        }
+    }
+    fclose($fh);
+    if (empty($allRows)) {
+        return '';
+    }
+
+    // Determine which columns to include so portrait PDF/EPUB pages stay crisp (<= 6 stop columns + Route)
+    $totalCols = count($headers);
+    $keepColIndices = [0]; // Always keep `Route`
+    if ($totalCols <= 7) {
+        for ($c = 1; $c < $totalCols; $c++) {
+            $keepColIndices[] = $c;
+        }
+    } else {
+        // Always include first stop (col 2), all `(T)` Transfer Hubs, any stop column matching `$highlightTrip`, and final terminal!
+        $highlightCols = [];
+        if ($highlightTrip !== '') {
+            foreach ($allRows as $r) {
+                for ($c = 2; $c < $totalCols; $c++) {
+                    $hdrText = strtolower(trim((string)($headers[$c] ?? '')));
+                    $stopMatches = ($highlightStopFilter === '' || strpos($hdrText, $highlightStopFilter) !== false);
+                    if ($stopMatches && strcasecmp(trim((string)($r[$c] ?? '')), $highlightTrip) === 0) {
+                        $highlightCols[$c] = true;
+                    }
+                }
+            }
+        }
+        for ($c = 2; $c < $totalCols; $c++) {
+            $hdr = trim((string)$headers[$c]);
+            $isFirstOrLast = ($c === 2 || $c === $totalCols - 1);
+            $isTransferHub = (bool)preg_match('/\(T\d*\)/i', $hdr);
+            if ($isFirstOrLast || $isTransferHub || isset($highlightCols[$c])) {
+                $keepColIndices[] = $c;
+            }
+        }
+    }
+
+    $agencyCode = trim((string)($meta['agency_code'] ?? 'TRANSIT'));
+    $routeNum   = trim((string)($meta['route_number'] ?? ''));
+    $routeTitle = trim((string)($meta['route_title'] ?? ''));
+    $svcLabel   = trim((string)($chosenTable['service_label'] ?? 'Schedule'));
+    $dirLabel   = trim((string)($chosenTable['direction_label'] ?? ''));
+
+    $md = "\n\n* * *\n\n";
+    $md .= "#### Pocket Transit Schedule — {$agencyCode} Route {$routeNum}: {$routeTitle} ({$svcLabel} • {$dirLabel})\n\n";
+    if ($customCaption !== '') {
+        $md .= "*Scene Connection: {$customCaption}*\n\n";
+    }
+    if (!empty($meta['fare_note'])) {
+        $md .= "> " . trim((string)$meta['fare_note']) . "\n\n";
+    }
+
+    // Build Markdown pipe table header
+    $hdrCells = [];
+    $sepCells = [];
+    foreach ($keepColIndices as $ci) {
+        $cleanH = str_replace('|', '/', trim((string)($headers[$ci] ?? '')));
+        $hdrCells[] = $cleanH;
+        $sepCells[] = ($ci === 0) ? ':---:' : ':---:';
+    }
+    $md .= '| ' . implode(' | ', $hdrCells) . " |\n";
+    $md .= '| ' . implode(' | ', $sepCells) . " |\n";
+
+    // Identify the single best-matching story-trip row index (preferring `$highlightStopFilter` or earliest stop column)
+    $bestStoryRowIdx = -1;
+    $bestStoryColIdx = PHP_INT_MAX;
+    if ($highlightTrip !== '') {
+        foreach ($allRows as $rIdx => $r) {
+            for ($c = 2; $c < $totalCols; $c++) {
+                $hdrText = strtolower(trim((string)($headers[$c] ?? '')));
+                $stopMatches = ($highlightStopFilter === '' || strpos($hdrText, $highlightStopFilter) !== false);
+                if ($stopMatches && strcasecmp(trim((string)($r[$c] ?? '')), $highlightTrip) === 0) {
+                    if ($c < $bestStoryColIdx) {
+                        $bestStoryColIdx = $c;
+                        $bestStoryRowIdx = $rIdx;
+                    }
+                    break;
+                }
+            }
+        }
+    }
+
+    foreach ($allRows as $rIdx => $r) {
+        $isHighlightedRow = ($rIdx === $bestStoryRowIdx);
+        $outCells = [];
+        foreach ($keepColIndices as $ci) {
+            $val = str_replace('|', '/', trim((string)($r[$ci] ?? '—')));
+            if ($val === '') $val = '—';
+            $isPm = stripos($val, 'PM') !== false;
+            if ($isHighlightedRow || $isPm) {
+                $val = "**{$val}**";
+            }
+            $outCells[] = $val;
+        }
+        $md .= '| ' . implode(' | ', $outCells) . " |\n";
+    }
+    $md .= "\n";
+    return $md;
+}
+
+/**
  * ============================================================================
  * HELPER 1: `renderLumpedPartMarkdown()`
  * ============================================================================
@@ -107,6 +280,7 @@ function renderLumpedPartMarkdown(string $partFile, string $baseDir, int $chapPa
     $sceneImageAlts = [];
     $condSceneImages = [];
     $condSceneImageAlts = [];
+    $partTransitSpecs = [];
 
     /* Match the opening `--- ... ---` YAML frontmatter block if present. */
     if (preg_match('/^---([\s\S]*?)---/', ltrim($partContent), $matches)) {
@@ -186,6 +360,8 @@ function renderLumpedPartMarkdown(string $partFile, string $baseDir, int $chapPa
                         $condSceneImages[] = $listVal;
                     } elseif ($activeListKey === 'image_alt_when_matched') {
                         $condSceneImageAlts[] = $listVal;
+                    } elseif ($activeListKey === 'transit' || $activeListKey === 'transit_schedules') {
+                        $partTransitSpecs[] = $listVal;
                     }
                 }
                 continue;
@@ -216,6 +392,8 @@ function renderLumpedPartMarkdown(string $partFile, string $baseDir, int $chapPa
                     $condSceneImages[] = $fVal;
                 } elseif ($fKey === 'image_alt_when_matched' && $fVal !== '') {
                     $condSceneImageAlts[] = $fVal;
+                } elseif (($fKey === 'transit' || $fKey === 'transit_schedules') && $fVal !== '') {
+                    $partTransitSpecs[] = $fVal;
                 }
             } else {
                 $activeListKey = null;
@@ -396,7 +574,27 @@ function renderLumpedPartMarkdown(string $partFile, string $baseDir, int $chapPa
         $out .= "![{$sceneImageAlt}]({$normalizedSceneImg})\n\n";
     }
 
+    /* Expand any inline `[schedule:<agency>/<route> ...]` shortcodes directly into printable Markdown timetables */
+    $partContent = (string)preg_replace_callback(
+        '/\[schedule:([a-zA-Z0-9_-]+\/[a-zA-Z0-9_-]+)([^\]]*)\]/u',
+        static function (array $ism) use ($baseDir): string {
+            $inlineId = strtolower(trim($ism[1]));
+            $attrBlob = $ism[2] ?? '';
+            $dirAttr = preg_match('/direction\s*=\s*"([^"]+)"/i', $attrBlob, $dm) ? $dm[1] : '';
+            $svcAttr = preg_match('/service\s*=\s*"([^"]+)"/i', $attrBlob, $sm) ? $sm[1] : '';
+            $trpAttr = preg_match('/trip\s*=\s*"([^"]+)"/i', $attrBlob, $tm) ? $tm[1] : '';
+            $lblAttr = preg_match('/label\s*=\s*"([^"]+)"/i', $attrBlob, $lm) ? $lm[1] : '';
+            return renderLumpedTransitScheduleMarkdown($baseDir, "{$inlineId}|{$dirAttr}|{$svcAttr}|{$trpAttr}|{$lblAttr}");
+        },
+        (string)$partContent
+    );
+
     $out .= trim((string)$partContent) . "\n\n";
+    if (!empty($partTransitSpecs)) {
+        foreach ($partTransitSpecs as $trSpec) {
+            $out .= renderLumpedTransitScheduleMarkdown($baseDir, $trSpec);
+        }
+    }
     return $out;
 }
 

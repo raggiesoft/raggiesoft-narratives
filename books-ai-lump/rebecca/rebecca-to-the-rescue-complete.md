@@ -478,7 +478,7 @@ Pulling smoothly back out into the right-hand lane of Interstate 296 as the rain
 
 #### 6:45 PM — The Gate in the Hollow
 
-Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and coastal sword ferns as Rebecca pushed her brother's wheelchair beneath the timber arbor gate. Up at five thousand two hundred feet above State Route 20 an hour and a half earlier, early-season mountain snow had been blowing sideways through concrete screen blocks; down here in her sheltered outer-Eldridge rainforest hollow off the Whitney corridor, the same Pacific cold front poured straight down in a drenching forty-six-degree curtain. Twin amber lanterns swung gently in the downdraft, casting warm pools of gold across wet grey flagstones that curved cleanly past the stone wishing well and the lilypad pond.
+Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and coastal sword ferns as Rebecca pushed her brother's wheelchair beneath the timber arbor gate. Up at five thousand two hundred feet above State Route 20 an hour and a half earlier, early-season mountain snow had been blowing sideways through concrete screen blocks; down here in her sheltered outer-Eldridge rainforest hollow off Forest Point Drive Northeast near the timbered border of Eldridge Cove National Park, the same Pacific cold front poured straight down in a drenching forty-six-degree curtain. Twin amber lanterns swung gently in the downdraft, casting warm pools of gold across wet grey flagstones that curved cleanly past the stone wishing well and the lilypad pond.
 
 Preston hunched slightly inside his drenched navy V-neck shirt, rainwater beading on his thin wire-rimmed glasses and soaking the knees of his cuffed grey chinos. With the cold mountain extraction stiffening the cerebral palsy tightness in his legs—and the shock of the silent drive west through Meridian City still sitting heavy in his chest—his fingers stayed curled around the padded black armrests of the standard chrome hospital folding wheelchair while Rebecca's five-foot-ten stride carried them smoothly along the level stone path by the rear rubber push-handles.
 
@@ -625,6 +625,50 @@ As she turned toward the cobalt bathroom door to swap their load up into the dry
 Rebecca paused, tucked her dry oversized cardigan more securely closed over her bath wrap, and offered him a quiet, understanding smile.
 
 "Pres, I'm just so sorry," she said softly. "Let me toss our clothes into the dryer and grab an extra pair of dry sweats and a spare tee out of my dresser before we turn in—I'll keep myself completely covered and give you all the breathing room you need until your head and your heart are ready to rest. And tomorrow morning, once the sun breaks through these clouds, wait until you feel what that warm mineral spring pond out front does for sore legs."
+
+
+
+* * *
+
+#### Pocket Transit Schedule — MTA Route 348: Cedarhurst – Forest Point – Eldridge Cove (Saturdays • Outbound to Eldridge Cove)
+
+*Scene Connection: Hourly Route 348 Service Past Forest Point Dr NE & 264th Ave NE*
+
+> Standard MTA fare & contactless mPhone Wallet • Active Meridian Community College student IDs ride fare-free on all MTA buses and Metro lines.
+
+| Route | (T1) Mt. Eldridge Transit Center | (T4) Eldridge Valley Mall | (T6) East Point Park & Ride | 8 Forest Point Dr NE & 264th Ave NE | 9 Eldridge Cove National Park |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 348 | 5:45 AM | 6:15 AM | 6:45 AM | 6:55 AM | — |
+| 348S | 6:15 AM | 6:41 AM | — | — | — |
+| 348 | 6:45 AM | 7:15 AM | 7:45 AM | 7:55 AM | 8:00 AM |
+| 348S | 7:15 AM | 7:41 AM | — | — | — |
+| 348 | 7:45 AM | 8:15 AM | 8:45 AM | 8:55 AM | 9:00 AM |
+| 348S | 8:15 AM | 8:41 AM | — | — | — |
+| 348 | 8:45 AM | 9:15 AM | 9:45 AM | 9:55 AM | 10:00 AM |
+| 348S | 9:15 AM | 9:41 AM | — | — | — |
+| 348 | 9:45 AM | 10:15 AM | 10:45 AM | 10:55 AM | 11:00 AM |
+| 348S | 10:15 AM | 10:41 AM | — | — | — |
+| 348 | 10:45 AM | 11:15 AM | 11:45 AM | 11:55 AM | **12:00 PM** |
+| 348S | 11:15 AM | 11:41 AM | — | — | — |
+| 348 | 11:45 AM | **12:15 PM** | **12:45 PM** | **12:55 PM** | **1:00 PM** |
+| 348S | **12:15 PM** | **12:41 PM** | — | — | — |
+| 348 | **12:45 PM** | **1:15 PM** | **1:45 PM** | **1:55 PM** | **2:00 PM** |
+| 348S | **1:15 PM** | **1:41 PM** | — | — | — |
+| 348 | **1:45 PM** | **2:15 PM** | **2:45 PM** | **2:55 PM** | **3:00 PM** |
+| 348S | **2:15 PM** | **2:41 PM** | — | — | — |
+| 348 | **2:45 PM** | **3:15 PM** | **3:45 PM** | **3:55 PM** | **4:00 PM** |
+| 348S | **3:15 PM** | **3:41 PM** | — | — | — |
+| 348 | **3:45 PM** | **4:15 PM** | **4:45 PM** | **4:55 PM** | **5:00 PM** |
+| 348S | **4:15 PM** | **4:41 PM** | — | — | — |
+| 348 | **4:45 PM** | **5:15 PM** | **5:45 PM** | **5:55 PM** | — |
+| 348S | **5:15 PM** | **5:41 PM** | — | — | — |
+| **348** | **5:45 PM** | **6:15 PM** | **6:45 PM** | **6:55 PM** | **—** |
+| 348S | **6:15 PM** | **6:41 PM** | — | — | — |
+| 348 | **6:45 PM** | **7:15 PM** | **7:45 PM** | **7:55 PM** | — |
+| 348S | **7:15 PM** | **7:41 PM** | — | — | — |
+| 348 | **7:45 PM** | **8:15 PM** | **8:45 PM** | **8:55 PM** | — |
+| 348 | **8:45 PM** | **9:15 PM** | **9:45 PM** | **9:55 PM** | — |
+| 348 | **9:45 PM** | **10:15 PM** | **10:45 PM** | **10:55 PM** | — |
 
 ## Warm Springs and Joint Authority
 
@@ -810,15 +854,17 @@ Rebecca slapped both of his palms warmly, laughing out loud for the first whole 
 
 ### Bank A to Floor Eight
 
-**Date:** 2025-01-06 at 07:55 America/Los_Angeles
+**Date:** 2025-01-06 at 06:35 America/Los_Angeles
 
 ![Inside the monumental 1974 board-formed brutalist concrete and warm brushed-brass Level B8 Metro Transit Concourse beneath 135-story Sterling Plaza, nineteen-year-old Preston Fletcher in a warm winter jacket rolls his chrome folding manual wheelchair cleanly past the glass ADA fare gates checking his new mPhone while twenty-three-year-old Rebecca Fletcher—wearing her own college backpack right beside him—smiles and gestures toward the four gleaming brushed-brass Bank A Meridian Community College elevators.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b8-concourse-bank-a-mcc-elevators.jpg)
 
-#### 7:55 AM — The End-of-the-Line Bus at the Hollow Road
+#### 6:35 AM — Route 348 at Forest Point Drive Northeast
 
-Air brakes hissed cleanly on wet January asphalt at the turnaround loop near the end of the wooded outer-Eldridge road, and the forty-foot green-and-silver Meridian Transit Authority city bus knelt its right-front corner smoothly down to the concrete shelter pad.
+Air brakes hissed cleanly on wet January asphalt after the forty-foot green-and-silver Meridian Transit Authority city bus completed its clockwise turnaround block off Northeast 144th Street and pulled alongside the shelter pad at Forest Point Drive Northeast and 264th Avenue Northeast. Across its crisp amber front matrix display, two lines alternated steadily above the windshield: *348 MT ELDRIDGE TC* and *ORANGE LINE METRO*.
 
-With a crisp hydraulic whir, the curbside aluminum ramp flipped outward and settled flat against the concrete without a quarter-inch of gap.
+Because the visitor center gates one stop deeper into Eldridge Cove National Park didn't open to daytime bus runs until eight o'clock, Timepoint Eight right outside their hollow road served as the early-morning starting point—departing at thirty-five minutes past every single hour, seven days a week.
+
+With a crisp hydraulic whir, the bus knelt its right-front corner smoothly to the curb and flipped its aluminum ramp flat against the concrete without a quarter-inch of gap.
 
 Sitting dry beneath the shelter canopy in his warm charcoal winter parka with a waterproof navy college daypack clipped neatly behind his folding chrome backrest, nineteen-year-old Preston gripped both dry push-rims and rolled straight up the gentle slope into the heated bus aisle all by himself. Behind him—having left her all-wheel-drive wheelchair van parked dry under the cedar carport back at the hollow gate rather than fighting downtown gridlock and thirty-dollar garage ramps—twenty-three-year-old Rebecca stepped aboard carrying her own olive canvas backpack, tapping her college student pass right after Preston tapped his against the glowing green reader.
 
@@ -828,17 +874,21 @@ Sitting dry beneath the shelter canopy in his warm charcoal winter parka with a 
 
 "First day!" Preston beamed, patting the emerald *Meridian Community College* folder zipped inside his lap pouch.
 
-All the way along the twenty-two-minute feeder run from their wooded outer-Eldridge hollow road to the suburban commuter rail transfer station, Preston watched rain streak past the evergreens outside without an ounce of dread in his stomach. Up on State Route 20 inside Mount Horeb Tabernacle, forty miles of narrow gorge blacktop with zero bus shelters had been a wall keeping him trapped. Out here below Becky's two-thousand-eight-hundred-fifty-foot beanstalk, this hourly low-floor bus connected their front gate straight into every mile of Meridian City.
+At six-forty, the bus turned west onto a short stretch of State Route 20, pulling into East Point Park and Ride at 228th Avenue Northeast right on the six-forty-five hourly pulse so two commuters from a connecting rural shuttle could step across the island alongside the outbound Route 348 coach headed the opposite way. Merging onto Cedarhurst Way Northeast, they glided into the north transit bays of Eldridge Valley Mall at seven-twelve and held steadily until seven-fifteen sharp—where Rebecca pointed out a half-hourly short-turn coach parked across the island flashing *348 ELDRIDGE VLY MALL / TO MALL ONLY* on its destination board.
 
-At the suburban rail terminal, they rolled off under a continuous glass awning, rode a wide stainless transit elevator straight up to the elevated heavy-rail platform, and glided smoothly across the flush threshold into Car Three of an inbound MTA Metro train.
+"Remember that sign when we head home from the Metro station this afternoon, Pres," Rebecca told him warmly over the quiet hum of the heater. "At quarter past the hour out of Mt. Eldridge Transit Center, those short-turn trips stop right here at Eldridge Valley Mall. We always catch the forty-five-past-the-hour bus that says *348 FOREST POINT* or *348 ELDRIDGE COVE NP / VIA FOREST POINT*—that one brings us all the way home at five minutes to the hour."
 
-For thirty minutes the train hummed swiftly past rain-misted coastal pines, suburban neighborhoods, and industrial marine yards before dipping underground beneath the dense downtown canyons of Meridian City.
+"Forty-five past the hour, *FOREST POINT* or *VIA FOREST POINT*," Preston repeated happily, filing the rule into memory right away. Up inside Mount Horeb Tabernacle, forty miles of narrow gorge blacktop with zero bus shelters had been a wall keeping him trapped. Out here below Becky's two-thousand-eight-hundred-fifty-foot beanstalk, one clean hourly timetable connected their front gate to the entire county.
 
-*Next station: Sterling Plaza,* the clear overhead chime announced as amber station lights flashed past the tunnel glass. *Transfer here for Downtown lines, the Under-Mall, and Meridian Community College.*
+Right on schedule at seven-forty-two, Route 348 glided into Bay C at Mt. Eldridge Transit Center—the end-of-the-line suburban terminal of the heavy-rail Metro. Rolling off under a continuous glass awning with eight unhurried minutes to spare, they rode a wide stainless station elevator straight up to the end-of-line rail platform and glided smoothly across the flush threshold into Car Three of the seven-fifty inbound MTA Orange Line train.
+
+For forty-five minutes the heavy-rail train hummed swiftly past rain-misted coastal pines, suburban neighborhoods, and industrial marine yards before dipping underground beneath the dense downtown canyons of Meridian City.
+
+*Next station: Sterling Plaza,* the clear overhead chime announced at eight-thirty-four as amber tunnel lights gave way to vaulted concrete. *Transfer here for Downtown lines, the Under-Mall, and Meridian Community College.*
 
 ***
 
-#### 8:48 AM — Built Like a Vault, Opened With Elevators
+#### 8:35 AM — Built Like a Vault, Opened With Elevators
 
 The train glided to a silent stop, and two sets of doors parted in exact synchronization—the silver train doors and a wall of sparkling full-height glass platform screen doors sealing the track edge along Level B9.
 
@@ -915,4 +965,52 @@ Up at the lowered glass whiteboard, Professor Morales—a cheerful woman in a qu
 Preston looked down at the green cedar cutting on their slate bench, then over at Rebecca smiling proudly beside him in her black glasses and green student lanyard, while eight stories below them the clean electric hum of Meridian City carried on through the winter sun.
 
 Reaching for his pencil with steady fingers, Preston opened page one of his college notebook and wrote *Preston Fletcher & Rebecca Fletcher* right across the top line.
+
+
+
+* * *
+
+#### Pocket Transit Schedule — MTA Route 348: Cedarhurst – Forest Point – Eldridge Cove (Weekdays • Inbound to Mt. Eldridge Metro)
+
+*Scene Connection: Preston & Rebecca's 6:35 AM Winter-Quarter Commute to Mt. Eldridge Metro*
+
+> Standard MTA fare & contactless mPhone Wallet • Active Meridian Community College student IDs ride fare-free on all MTA buses and Metro lines.
+
+| Route | 9 Eldridge Cove National Park | 8 Forest Point Dr NE & 264th Ave NE | (T6) East Point Park & Ride | (T4) Eldridge Valley Mall | (T1) Mt. Eldridge Transit Center |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 348 | — | 4:35 AM | 4:45 AM | 5:15 AM | 5:42 AM |
+| 348S | — | — | — | 5:45 AM | 6:12 AM |
+| 348 | — | 5:35 AM | 5:45 AM | 6:15 AM | 6:42 AM |
+| 348S | — | — | — | 6:45 AM | 7:12 AM |
+| **348** | **—** | **6:35 AM** | **6:45 AM** | **7:15 AM** | **7:42 AM** |
+| 348S | — | — | — | 7:45 AM | 8:12 AM |
+| 348 | — | 7:35 AM | 7:45 AM | 8:15 AM | 8:42 AM |
+| 348S | — | — | — | 8:45 AM | 9:12 AM |
+| 348 | 8:30 AM | 8:35 AM | 8:45 AM | 9:15 AM | 9:42 AM |
+| 348S | — | — | — | 9:45 AM | 10:12 AM |
+| 348 | 9:30 AM | 9:35 AM | 9:45 AM | 10:15 AM | 10:42 AM |
+| 348S | — | — | — | 10:45 AM | 11:12 AM |
+| 348 | 10:30 AM | 10:35 AM | 10:45 AM | 11:15 AM | 11:42 AM |
+| 348S | — | — | — | 11:45 AM | **12:12 PM** |
+| 348 | 11:30 AM | 11:35 AM | 11:45 AM | **12:15 PM** | **12:42 PM** |
+| 348S | — | — | — | **12:45 PM** | **1:12 PM** |
+| 348 | **12:30 PM** | **12:35 PM** | **12:45 PM** | **1:15 PM** | **1:42 PM** |
+| 348S | — | — | — | **1:45 PM** | **2:12 PM** |
+| 348 | **1:30 PM** | **1:35 PM** | **1:45 PM** | **2:15 PM** | **2:42 PM** |
+| 348S | — | — | — | **2:45 PM** | **3:12 PM** |
+| 348 | **2:30 PM** | **2:35 PM** | **2:45 PM** | **3:15 PM** | **3:42 PM** |
+| 348S | — | — | — | **3:45 PM** | **4:12 PM** |
+| 348 | **3:30 PM** | **3:35 PM** | **3:45 PM** | **4:15 PM** | **4:42 PM** |
+| 348S | — | — | — | **4:45 PM** | **5:12 PM** |
+| 348 | **4:30 PM** | **4:35 PM** | **4:45 PM** | **5:15 PM** | **5:42 PM** |
+| 348S | — | — | — | **5:45 PM** | **6:12 PM** |
+| 348 | **5:30 PM** | **5:35 PM** | **5:45 PM** | **6:15 PM** | **6:42 PM** |
+| 348S | — | — | — | **6:45 PM** | **7:12 PM** |
+| 348 | — | **6:35 PM** | **6:45 PM** | **7:15 PM** | **7:42 PM** |
+| 348S | — | — | — | **7:45 PM** | **8:12 PM** |
+| 348 | — | **7:35 PM** | **7:45 PM** | **8:15 PM** | **8:42 PM** |
+| 348 | — | **8:35 PM** | **8:45 PM** | **9:15 PM** | **9:42 PM** |
+| 348 | — | **9:35 PM** | **9:45 PM** | **10:15 PM** | **10:42 PM** |
+| 348 | — | **10:35 PM** | **10:45 PM** | **11:15 PM** | **11:42 PM** |
+| 348 | — | **11:35 PM** | **11:45 PM** | 12:15 AM | 12:42 AM |
 
