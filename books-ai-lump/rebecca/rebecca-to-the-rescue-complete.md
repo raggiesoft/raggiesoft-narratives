@@ -164,7 +164,7 @@ Preston laughed softly. When the dismissal bell rang forty minutes later and thi
 
 Rain tapped softly against the wide glass patio doors overlooking the backyard stone terrace and raised cedar vegetable beds of the Fletchers' craftsman ranch house out in western Eldridge County while amber light from the Mission stained-glass pendant glowed across the honey-oak dining table. At the open left end of the table—where no wooden chair ever stood because that spot belonged to Preston's wheels—Preston rolled up close with a warm ceramic mug of hot chocolate his nineteen-year-old sister Rebecca had just carried out from the kitchen.
 
-"Extra cinnamon on top, just how you like it, Pres," Rebecca said, setting her own mug down and leaning against the table corner in her maroon flannel shirt and black rectangular glasses before heading back to her evening electronics lab at Meridian Community College.
+"Extra cinnamon on top, just how you like it, Pres," Rebecca said, setting her own mug down and leaning against the table corner in her maroon flannel shirt and black rectangular glasses before logging into her evening sophomore engineering seminar at Northwest Pacific University.
 
 Across the table, Preston's dad Martin set a crisp white folder from Meridian Children's Clinic beside the heavy brushed-steel document lockbox he had lifted off the oak buffet sideboard. Preston's mom Evelyn sat down in the chair closest to Preston's right armrest, giving his forearm a warm, reassuring squeeze.
 
@@ -390,7 +390,7 @@ Preston didn't know how enterprise SIP servers worked, yet every instinct in his
 
 On the other end of the line, car keys jingled sharply against metal before Preston even finished his last word.
 
-"I'm walking out to my SUV right now, Pres," Rebecca said, her voice dropping into fierce, rock-solid focus. "I'm calling Mom and Dad on speaker the second I hit Interstate 96 East. It's gonna take me right around an hour and fifteen minutes to reach Milepost 124—can you get yourself up to that front ground-floor gift-shop entrance where we don't need a key?"
+"I'm walking out to my wheelchair van right now, Pres," Rebecca said, her voice dropping into fierce, rock-solid focus. "I'm calling Mom and Dad on speaker the second I hit Interstate 96 East. It's gonna take me right around an hour and fifteen minutes to reach Milepost 124—can you get yourself up to that front ground-floor gift-shop entrance where we don't need a key?"
 
 "I don't have an elevator key, Becky, I—"
 
@@ -410,9 +410,9 @@ Preston snapped the dead clamshell shut, shoved it into the zippered pouch benea
 
 #### 4:50 PM — Five Thousand Two Hundred Feet in September
 
-Rain turned to wind-whipped sleet at four thousand feet on the granite switchbacks above State Route 20, and by the time Rebecca's all-wheel-drive SUV crested the five-thousand-two-hundred-foot bench ten miles west of the Ross Dam gate, thick early-season September snow was swirling sideways across the subalpine hemlocks.
+Rain turned to wind-whipped sleet at four thousand feet on the granite switchbacks above State Route 20, and by the time Rebecca's all-wheel-drive wheelchair van crested the five-thousand-two-hundred-foot bench ten miles west of the Ross Dam gate, thick early-season September snow was swirling sideways across the subalpine hemlocks.
 
-Rebecca swung her tires straight onto the zero-step concrete drop-off apron outside the brutalist entrance pavilion of Mount Horeb Tabernacle, slapped her hazard flashers on, left the engine idling with the cabin heat cranked high, and hit the pavement in her maroon-and-black plaid flannel and waterproof boots.
+Rebecca swung her tires straight onto the zero-step concrete drop-off apron outside the brutalist entrance pavilion of Mount Horeb Tabernacle, slapped her hazard flashers on, left the engine idling with the driver's door ajar and the cabin heat cranked high, and hit the pavement in her maroon-and-black plaid flannel and waterproof boots.
 
 Across the seventy-minute burn east through Meridian City on Interstate 96 and up the winding two-lane gorge highway, her hands hadn't stopped shaking once—not out of fear, out of pure incandescent rage. On three-way speakerphone before she lost cell bars in the gorge, Evelyn had burst into tears while Martin immediately conferenced in their family attorney, Mr. Lindqvist, in downtown Meridian City. Because the Fletchers' original adult guardianship and conservatorship petition from last September was still sitting in the Superior Court clerk's system—stalled only because Kendra and the church office kept claiming Preston had moved up-county for residential job training—Mr. Lindqvist was already drafting an emergency Monday-morning order empowering Rebecca, her mother, and her father to act jointly and severally the moment Preston was safely back down the mountain.
 
@@ -438,11 +438,11 @@ The gold-plated doors glided apart—and nineteen-year-old Preston rocketed stra
 
 "Hey! Hold that elevator—Brother Preston, stop right there!" a breathless man in a dark charcoal blazer barked as he cleared the top marble step of the grand stairwell thirty feet behind them.
 
-Rebecca didn't dignify him with a glance. Throwing her hip against the heavy dark-walnut entrance door beneath the vintage round fire gong, she rolled Preston smoothly across the zero-step threshold straight alongside the open front passenger door of her idling SUV.
+Rebecca didn't dignify him with a glance. Pressing the remote button on her keyfob as she threw her hip against the heavy dark-walnut entrance door beneath the vintage round fire gong, she watched the sliding side door and power fold-out ramp of her idling wheelchair van deploy onto the snow-dusted concrete apron right as she rolled Preston smoothly across the zero-step threshold.
 
-"Arm around my shoulders, kiddo—one, two, up!" Supporting his transfer just the way she had a thousand times growing up, Rebecca boosted her brother cleanly onto the heated cloth passenger seat, buckled his belt across his chest, slammed the passenger door shut, and yanked up on the center black vinyl sling of his wheelchair to collapse the chrome X-brace flat in one fluid motion.
+"Straight up the ramp into the front lock, kiddo—hold tight!" Guiding his wheels cleanly up the textured aluminum incline into the heated cabin where his frame clicked straight into the automatic floor tie-downs beside the driver's seat, Rebecca hit the power ramp retract toggle, vaulted through her open driver's door, and snapped his lap-and-shoulder belt across his chest in one fluid motion.
 
-By the time the breathless security monitor pushed out through the walnut entrance door onto the snow-dusted apron, Rebecca had already slid the folded chrome chair into the rear cargo hatch, slammed the tailgate, dropped the transmission into drive, and swept her headlights down the first granite hairpin toward State Route 20.
+By the time the breathless security monitor pushed out through the walnut entrance door onto the snowy apron, the side door had already latched flush, Rebecca had dropped the transmission into drive, and her headlights were sweeping down the first granite hairpin toward State Route 20.
 
 ***
 
@@ -452,15 +452,15 @@ Snow turned back to cold sleet halfway down the gorge, then to driving autumn ra
 
 Even through the rain-streaked windshield, the distant illuminated upper tiers of hundred-thirty-five-story Sterling Plaza glowed like a lighthouse beacon above the downtown interchange before Rebecca signaled right at Whitney onto the sweeping concrete curve of the Interstate 296 Southwest Spur.
 
-Beside her, Preston hadn't spoken three words since the mountain switchbacks, both hands tucked tight between his shivering knees while the dashboard vents blasted warm air across his soaked sleeves. Every two minutes Rebecca reached across the center console to squeeze his shoulder without pushing him to talk before he was ready—still completely unaware of whose name was written on the cream memo card he had left behind under Kendra's mirror.
+Beside her—locked securely into the front passenger wheelchair bay where the dashboard vents blasted warm air straight across his soaked sleeves—Preston hadn't spoken three words since the mountain switchbacks, both hands tucked tight between his shivering knees. Every two minutes Rebecca reached across the center console to squeeze his shoulder without pushing him to talk before he was ready—still completely unaware of whose name was written on the cream memo card he had left behind under Kendra's mirror.
 
-Half a mile past the Whitney ramp, a faint electronic chirp sounded from the zippered pouch clipped to the folded wheelchair frame behind their seats—the church flip phone's operating system rebooting into cellular search mode now that they were out of the granite gorge and back inside coastal tower coverage.
+Half a mile past the Whitney ramp, a faint electronic chirp sounded from the zippered pouch clipped under Preston's right armrest—the church flip phone's operating system rebooting into cellular search mode now that they were out of the granite gorge and back inside coastal tower coverage.
 
-Rebecca's eyes narrowed instantly in the rearview mirror. When she walked out on Matt Caldwell six weeks ago—no kids between them, just a cold marriage to a self-obsessed gym rat she thought worked an ordinary church office job—she had bought her wooded acreage out past the end of the hourly suburban bus route in her own separate name and routed every single court filing through Mr. Lindqvist's downtown post office box. Nobody connected to Mount Horeb Tabernacle was getting a GPS or cell-tower bread-crumb anywhere near her hollow road.
+Rebecca's eyes narrowed instantly in the rearview mirror. When she walked out on Matt Caldwell six weeks ago—no kids between them, just a cold marriage to a self-obsessed gym rat she thought worked an ordinary church office job—she had bought her wooded acreage out near the end of the hourly suburban bus route in her own separate name and routed every single court filing through Mr. Lindqvist's downtown post office box. Nobody connected to Mount Horeb Tabernacle was getting a GPS or cell-tower bread-crumb anywhere near her hollow road.
 
-Flicking her right blinker on, Rebecca eased onto the dry concrete apron beneath the next highway overpass, shifted into park, and reached back into the cargo bay to unzip Preston's armrest pouch.
+Flicking her right blinker on, Rebecca eased the van onto the dry concrete apron beneath the next highway overpass, shifted into park, and reached across to unzip Preston's armrest pouch.
 
-"Is that the phone they gave me?" Preston asked hoarsely, looking back over the headrest.
+"Is that the phone they gave me?" Preston asked hoarsely, looking down at her hand.
 
 "Not anymore it isn't," Rebecca said calmly. Hooking her thumbnail under the bottom notch of the cheap plastic clamshell, she popped the rear cover clean off, pulled the rectangular lithium battery out of its brass contacts so the screen died instantly to black glass, and tucked all three separated pieces back into his dry pouch so her attorney could hand the hardware to investigators on Monday.
 
@@ -576,7 +576,7 @@ Eager to give him a real future that belonged to him rather than a basement lie,
 
 ![Inside the warm white-beadboard cottage, shivering Preston sits with arms crossed in his folding chrome hospital wheelchair while Rebecca smiles warmly and gestures toward the Meridian Community College admissions page open on the black laptop on her small white desk.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-laptop-mcc-offer.jpg#fullwidth)
 
-"Now, let's talk about your future," Rebecca said, tapping the trackpad until the Meridian Community College supported-studies admissions portal filled the screen. "Yes, Kendra hurt you. Yes, that place stole a whole year after graduation and kept you away from school. I want you to get your education—and if you'd like to go to Meridian Community College this winter or spring, I will pay your application fee. Best part? An hourly Meridian Transit Authority bus stops right out on the main road past my gate, takes you straight to the Metro station, and the train drops you right underneath Sterling Plaza so you can ride Arthur Sterling's elevators straight up to the college campus all by yourself."
+"Now, let's talk about your future," Rebecca said, tapping the trackpad until the Meridian Community College supported-studies admissions portal filled the screen. "Yes, Kendra hurt you. Yes, that place stole a whole year after graduation and kept you away from school. I want you to get your education—and if you'd like to go to Meridian Community College this winter, I will pay your application fee. Even though I already earned my bachelor's degree down at Northwest Pacific University, I'll even enroll in classes right alongside you so you never have to walk onto campus alone. Best part? My cottage sits right near the end of an hourly Meridian Transit Authority bus route that connects straight to the Metro into downtown—and our college student IDs count as free bus and train fare all the way underneath Sterling Plaza."
 
 Preston shivered hard against the damp vinyl sling of his chair, his calf muscles drawing tight under his wet cuffs as water dripped off his elbow onto the walnut floorboards. "All I want to do right now is get out of these wet clothes," he grumbled.
 
@@ -625,4 +625,294 @@ As she turned toward the cobalt bathroom door to swap their load up into the dry
 Rebecca paused, tucked her dry oversized cardigan more securely closed over her bath wrap, and offered him a quiet, understanding smile.
 
 "Pres, I'm just so sorry," she said softly. "Let me toss our clothes into the dryer and grab an extra pair of dry sweats and a spare tee out of my dresser before we turn in—I'll keep myself completely covered and give you all the breathing room you need until your head and your heart are ready to rest. And tomorrow morning, once the sun breaks through these clouds, wait until you feel what that warm mineral spring pond out front does for sore legs."
+
+## Warm Springs and Joint Authority
+
+### Warm Springs and Joint Authority
+
+**Date:** 2024-09-29 at 09:15 America/Los_Angeles
+
+![On a crisp sunny Sunday morning at 2,850 feet above a dazzling white sea of valley clouds, twenty-three-year-old Rebecca Fletcher and nineteen-year-old Preston Fletcher soak in modest swimwear inside the steaming emerald geothermal mineral spring pond beside the stone sky-cottage while Preston's chrome folding manual wheelchair rests parked beside the smooth eighteen-inch slate transfer bench.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-geothermal-spring-pond-hydrotherapy.jpg)
+
+#### 9:15 AM — Ninety-Eight Degrees Above the Cloud Deck
+
+Thin ribbons of white mineral steam curled off the emerald water into blinding September sunshine, drifting past purple water-lily pads before vanishing over the forty-two-inch steel-cable cliff guardrail into an unbroken ocean of white valley clouds far below.
+
+Seated in modest dark-navy swim shorts on the submerged slate step inside the shallow end of Rebecca's natural spring pond, nineteen-year-old Preston slowly stretched both legs forward under the warm water—and stared down through the crystal-clear ripples in disbelief.
+
+"Becky... my calves aren't pulling tight at all," Preston breathed, wiggling all ten toes freely for the first time since Friday's freezing drive down off State Route 20.
+
+Resting her elbows comfortably against the smooth submerged fieldstone shelf beside him in a modest one-piece black swimsuit with her dark wavy hair pinned up in a clip and her black rectangular glasses perched dry on her nose, Rebecca smiled warmly. Six feet away on the sun-warmed flagstones, Preston's empty chrome folding wheelchair sat with its wheel locks snapped tight right beside the eighteen-inch-high smooth slate transfer bench she had mortared flush along the pond's rim.
+
+"Ninety-eight degrees year-round, straight up from a geothermal mineral fissure beneath the taproot grotto," Rebecca explained, scooping a palmful of warm spring water across her shoulders. "Down on the forest floor by the front gate, that lower lilypad pond is just cold rainwater for the frogs and painted turtles. Up here, the deep roots draw warm mineral spring water into a natural basin—no harsh chlorine stinging your eyes, and steady warmth right on stiff joints. Whenever your legs or hips tighten up after studying, fifteen minutes in here works better than three heating pads."
+
+Preston leaned his shoulders back against the smooth sun-heated stone ledge, tilting his face up toward the deep blue sky above the octagonal slate roof of the cottage turret. Below the tensioned steel safety cables at the edge of the grassy lawn, not a single roof, highway, or power line was visible—only brilliant billows of coastal stratus stretching twenty miles west toward the Olympic peaks and east toward the distant granite spine of the North Cascades.
+
+After sleeping eleven uninterrupted hours tucked safely beside his big sister in her botanical-green bedroom—waking up to fresh-dried clothes from the bathroom dryer stack and blueberry pancakes in the country kitchen—the hollow, haunted pinch around Preston's eyes had already begun to soften.
+
+"Can we show Mom and Dad how high up the clouds look?" Preston asked quietly.
+
+"We'll Face-call them right from this porch before lunch—once we ride down to my wheelchair van and drive into Meridian City to pick up your brand-new mPhone," Rebecca grinned, reaching up to dry her hands on a folded towel draped across the slate transfer bench so she could steady his pivot transfer back into his chair without slipping. "First stop Commonwealth Wireless so you have your own elevator pass in your digital wallet, second stop warm winter clothes and a proper gel seat cushion, and nine o'clock sharp tomorrow morning we meet Mom, Dad, and Mr. Lindqvist downtown at Eldridge County Superior Court."
+
+***
+
+#### 9:05 AM, Monday, September 30 — Emergency Orders in Superior Court
+
+Three blocks south of the towering bronze-and-concrete shadow of hundred-thirty-five-story Sterling Plaza, morning rain beaded against the fifth-floor probate and guardianship courtroom windows of Eldridge County Superior Court as Judge Elaine Takahashi reviewed the verified emergency declaration under Chapter 11.130 of the Revised Code of Washington.
+
+At the open left end of the oak counsel table—wearing a brand-new charcoal fleece quarter-zip sweater and dry canvas sneakers, seated comfortably atop a contoured medical gel cushion in his folding chrome wheelchair—Preston sat flanked by his mother Evelyn on one side and Rebecca on the other, with his father Martin resting a steady hand on Preston's shoulder behind his lumbar brace.
+
+"Counsel," Judge Takahashi said, looking thoughtfully over her glasses at Henrik Lindqvist before turning warmly toward Preston. "Under Washington's Uniform Guardianship, Conservatorship, and Other Protective Arrangements Act, this Superior Court ordinarily appoints an impartial Court Visitor to interview the respondent and inspect his proposed residence before entering permanent plenary letters—and when multiple co-guardians and co-conservators are appointed under RCW 11.130.050, our state's statutory default requires co-fiduciaries to act strictly together unless the court expressly orders otherwise. Given Saturday afternoon's extraction from an unkeyed fourth-basement dormitory up State Route 20, I see why petitioners are requesting both an immediate sixty-day emergency appointment today and express authority to act jointly and severally."
+
+"Precisely, Your Honor," Mr. Lindqvist replied smoothly. "Martin and Evelyn Fletcher both live with severe chronic spinal limitations, while Preston has elected to reside full-time with his older sister Rebecca at her accessible home in western Eldridge County. Empowering all three family members jointly and severally ensures that whether Preston is at a medical clinic with his parents, on campus with his sister, or targeted by a third-party benefit filing, any one of the three co-fiduciaries can invoke immediate statutory authority without waiting on three physical signatures."
+
+Judge Takahashi turned directly toward Preston rather than speaking over his head. "Mr. Preston Fletcher—before I sign this sixty-day emergency order and send Court Visitor Marisol Vega out to visit you at your sister's cottage next month ahead of your permanent hearing, I want to hear in your own words. Do you want your sister Rebecca, your mother Evelyn, and your father Martin empowered jointly and severally to protect your personal safety, your residence, and your financial affairs?"
+
+Preston nodded firmly behind his freshly cleaned wire-rimmed glasses, his left hand resting close beside Rebecca's sleeve. "Yes, Your Honor. Nobody gets to trick me into signing papers anymore—and I want to live with Becky in her cottage."
+
+Judge Takahashi smiled warmly and signed the emergency decree on the bench. "Sixty-day emergency co-guardianship and co-conservatorship granted, with express authority for Evelyn Fletcher, Martin Fletcher, and Rebecca Caldwell—pending restoration to Fletcher—to act jointly and severally under RCW 11.130.050. The Clerk of the Superior Court will issue immediate emergency Letters of Office this morning, and Ms. Marisol Vega is appointed Court Visitor to file her residential and interview report prior to our permanent confirmation hearing on November eighteenth."
+
+Twenty minutes later, inside Henrik Lindqvist's walnut-paneled conference suite two blocks north, Evelyn hugged Preston for two straight minutes while Mr. Lindqvist logged into the federal representative-payee verification portal using the clerk-certified emergency Letters of Office and Preston's nine-digit Social Security number.
+
+Sitting beside her brother with her notebook open and the metal tea tin holding the disassembled Mount Horeb Tabernacle clamshell flip phone resting squarely in the center of the polished walnut table, Rebecca watched Mr. Lindqvist's eyebrows climb half an inch above his reading glasses.
+
+"Well," Mr. Lindqvist murmured dryly, turning his monitor thirty degrees so Martin, Evelyn, and Rebecca could read the official federal audit log together. "Preston told you the literal truth down to the decimal point—and Mount Horeb Tabernacle's accounting office just handed federal prosecutors a gift-wrapped felony."
+
+Martin leaned carefully forward from the waist so he wouldn't strain his back. "They really filed under Pres's Social Security number?"
+
+"Twice," Mr. Lindqvist confirmed, printing the timestamped transcript onto heavy bond paper. "On September eighteenth of last year—twenty-four hours after Kendra Sloane drove Preston up State Route 20—Mount Horeb Tabernacle's business office transmitted an electronic organizational Form SSA-11 certifying under penalty of federal perjury that Preston was receiving monthly Supplemental Security Income and Medicaid and requesting immediate redirection of his Treasury deposits to the church's commercial bank account in Meridian City. When the automated Treasury cross-check rejected the filing because Preston has zero SSI, zero SSDI, zero Medicaid, and zero food-assistance history on file, their clerk submitted a second manual appeal three weeks later asserting his parents were concealing an active federal award. Collected proceeds: zero dollars and zero cents. Completed federal false-statement violations under Title Eighteen and Title Forty-Two: two counts."
+
+Rebecca let out a slow, razor-steady breath, every protective bone in her body locking into alignment. "Send the entire certified packet straight to the Social Security Office of Inspector General this morning, Henrik."
+
+"Already uploading," Mr. Lindqvist said crisply, tapping a second thick manila folder marked *Caldwell v. Caldwell — Amended Petition & Subpoena Duces Tecum*. He looked steadily across the walnut table at Rebecca. "Which brings us to your estranged husband. Until Saturday night, we were processing a clean, no-fault uncontested dissolution—no children, six weeks separated, simple restoration of your maiden name. Now that Preston witnessed your husband's name attached to an underground dormitory pregnancy roster inside the exact five-oh-one-c-three organization that committed federal fraud against your ward, we have probable cause for immediate court-compelled discovery of Mount Horeb Tabernacle's internal employment, stipend, clinic, and telecommunications records."
+
+Mr. Lindqvist paused gently, making sure Rebecca truly wanted the curtain pulled back rather than taking a quiet uncontested exit. "Once we serve those subpoenas, Rebecca, everything Matt Caldwell was doing behind that brass elevator key is going to land on this table in black and white. Do you want me to pull all of it?"
+
+Rebecca looked over at Preston—safe, warm, and tapping happily through the large-print accessibility settings on his brand-new mPhone beside his mother—and then looked straight back at her lawyer.
+
+"Pull every single page," Rebecca said. "I want the whole truth on the record before I take my last name back."
+
+***
+
+#### 2:10 PM, Thursday, October 17 — The Court Visitor in the Clouds
+
+Two and a half weeks later, gentle October mist drifted through the giant Douglas firs below the cliff guardrail while Court Visitor Marisol Vega—a calm, observant fifty-year-old social worker from the Eldridge County Superior Court registry—stood on Rebecca's wet flagstone sky-path staring out across two thousand eight hundred fifty feet of open valley air in quiet amazement.
+
+"I have conducted four hundred residential guardianship visits across western Washington, Ms. Fletcher," Ms. Vega admitted with an appreciative chuckle, testing the rock-solid tension of the forty-two-inch steel safety cables anchored into the mortised fieldstone piers before glancing back toward the smooth eighteen-inch slate transfer bench beside the steaming mineral pond. "You are officially my first six-and-a-half-minute tree-elevator commute—and your zero-step thresholds put half the new medical buildings in downtown Meridian to shame."
+
+"Evelyn, Martin, and I finished our Washington Courts lay guardian and conservator training certificates Tuesday night, and our Washington State Patrol background clearances and ninety-day care plan are all in that blue binder on the kitchen table," Rebecca said warmly, holding the arched front door wide as Ms. Vega stepped onto the dry walnut foyer floor. "I'll take a mug of tea out on the covered porch bench so you and Preston have complete privacy for as long as you need."
+
+Inside the bright glass sunroom wing, Preston sat waiting in his chrome wheelchair beside the round rattan table, his freshly printed *Meridian Community College* winter admission letter resting neatly beside his mPhone. For twenty-five minutes Rebecca sat quietly out on her front porch swing listening to autumn rain rustle the birch leaves, giving the Court Visitor full, unhurried room to verify on her own that nobody was pressuring her brother.
+
+When the front door clicked open again, Ms. Vega smiled warmly and waved Rebecca back inside. Seated beside the sunroom plants, Preston looked visibly proud—and noticeably relieved—as Ms. Vega snapped her leather portfolio shut.
+
+"Preston walked me through your coded laundry light flashes, his digital-wallet elevator key, and every reason he chose your cottage as his permanent home," Ms. Vega told Rebecca gently. "He was also very honest about why he wants his parents and you holding full co-guardianship and co-conservatorship jointly and severally—and why he asked you not to drop him off alone on campus this winter."
+
+Preston glanced up at Rebecca, a flicker of residual vulnerability tightening his fingers briefly on his push-rims. "I told her I kept having bad dreams that Elder Hollis or Matt's security guys might wait outside a building downtown and try to put me back in a car if nobody's with me," Preston said quietly. "Even with the court paper."
+
+Rebecca crossed the room in three steps and rested a steady, grounding hand on his shoulder. "Which is exactly why you aren't setting one wheel on that campus by yourself, Pres," she said softly, looking back at Ms. Vega. "I already graduated with my bachelor's degree from Northwest Pacific University down in Seattle, so I don't need college credits for a career—I enrolled in Preston's exact Monday-Wednesday classes at Meridian Community College strictly so I can sit right beside him and keep him company until that fear fades for good. Plus, even though my wheelchair van is parked right down at the base of the hollow, we're half a mile from the end of an hourly Meridian Transit Authority bus line that links straight to the Metro into Sterling Plaza, and active MCC student IDs count as unlimited free MTA bus and train fare. Enrolling with him saves us downtown garage headaches and buys both of us free transit straight into the tower."
+
+Ms. Vega's eyes crinkled warmly at the corners as she tucked her pen into her coat pocket. "I am recommending permanent plenary appointment with full joint-and-several authority for all three of you, zero hesitation," she said. "Enjoy your winter classes together—Judge Takahashi will see you all on November eighteenth to make it permanent."
+
+## The Subpoenaed Ledger and the Maiden Name
+
+### The Subpoenaed Ledger and the Maiden Name
+
+**Date:** 2024-11-12 at 10:30 America/Los_Angeles
+
+![Inside a walnut-paneled Downtown Meridian City law conference room with the colossal 135-story concrete-and-bronze monolith of Sterling Plaza towering outside the rain-misted autumn window, twenty-three-year-old Rebecca Fletcher sits poised beside attorney Henrik Lindqvist and subpoenaed Mount Horeb Tabernacle evidence binders while across the table a ruddy, shaken Matt Caldwell—with a white hospital discharge wristband peeking from his dress-shirt cuff beside his lawyer—stares down in defeat.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-divorce-discovery-matt-truth-revealed.jpg)
+
+#### 10:30 AM — Seven Names Below Level B2
+
+Cold November rain slanted past the towering hundred-thirty-five-story concrete piers of Sterling Plaza three blocks east, casting steel-grey daylight across two white cardboard bankers' boxes stacked at the center of Henrik Lindqvist's walnut conference table.
+
+Sitting straight in her tailored forest-green blazer with her black rectangular glasses resting cleanly on the bridge of her nose—having dropped Preston off twenty minutes earlier at her parents' warm ranch house so he wouldn't have to sit in the same zip code as Matt Caldwell today—twenty-three-year-old Rebecca turned the laminated tab of Exhibit C with completely steady fingers.
+
+For six weeks since Preston's tearful confession halfway up the beanstalk elevator, part of Rebecca's mind had still struggled to reconcile the shallow, gym-obsessed twenty-seven-year-old man she had lived with in Meridian City against a four-story subterranean cult. When she married Matt Caldwell nine months ago, she had believed him to be vain, stubborn about staying near his downtown twenty-four-hour gym, and mildly dull about his weekday administrative job up State Route 20 at Mount Horeb Tabernacle—nothing darker. Even when she walked out on him in August and filed for divorce because he sneered at her dream of living out among trees, bees, and gardens, she had walked out thinking theirs was simply an ordinary mismatched marriage.
+
+The subpoenaed Mount Horeb Tabernacle internal clinic ledger open under her right hand obliterated every last inch of that illusion.
+
+"Look at the enrollment dates in column two, Rebecca," Mr. Lindqvist said quietly from the head of the walnut table, tapping his silver pen beside the mimeographed header stamped *Horeb Tabernacle — Elevated Fruitfulness & Lineage Registry (Confidential — Levels B3 & B4)*.
+
+Rebecca read straight down the timestamped entries.
+
+Matt hadn't stumbled into an affair with Kendra Sloane after their marriage turned rocky. *Matthew R. Caldwell — Elevated Steward, Badge 014* had been inducted into Father Horeb Dougan's underground procreation roster twenty-six months ago—fourteen full months *before* he ever asked Rebecca to marry him. Across the entire nine months he came home every evening complaining about traffic on Interstate 96, tossing gym bags onto their apartment floor, and eating dinner across from Rebecca, Matt had been riding that brass-keyed gold elevator down to Levels B3 and B4 three afternoons a week to sleep with and impregnate young women trapped inside the underground dormitories.
+
+Preston had seen four names penciled onto a single clinic sheet in September. The full subpoenaed registry listed *seven* confirmed pregnancies and births logged under *M. Caldwell* across twenty-two months—with nineteen-year-old Kendra Sloane listed seventh, conceived in early August during the exact week Matt was arguing with Rebecca that moving out to a rural house in the woods wasn't "respectable" for a church administrator. Better yet, Exhibit D—subpoenaed straight from the church's Meridian bank records by parallel federal investigators—showed tax-free cash *"Lineage Honoraria"* envelopes paid out to Matt from the congregation's off-ledger reserve for every confirmed first-trimester ultrasound, alongside his signature as internal staff witness vouching for Preston Fletcher's residential intake last September.
+
+He hadn't had zero children with Rebecca by accident. To Matt, their sterile city apartment and legally respectable outer marriage had been a clean public respectable storefront while he treated vulnerable girls four floors under granite like a personal scoreboard—and he had sat smiling over Evelyn Fletcher's coffee mugs helping Kendra lure Rebecca's own disabled little brother into a windowless concrete room as cover.
+
+Disgust—cold, crystalline, and oddly liberating—settled through Rebecca's chest, burning off the very last microscopic ember of grief she had ever carried for her brief marriage.
+
+"And Exhibit G explains why his attorney begged to cancel this morning's mandatory settlement conference on Friday night," Mr. Lindqvist added dryly, sliding a forty-page certified medical production from Meridian General Hospital across the walnut blotter.
+
+Rebecca flipped open the hospital cover sheet.
+
+Four evenings earlier—twenty-four hours after federal agents from the Social Security Office of Inspector General served grand-jury document subpoenas on Mount Horeb Tabernacle's business office and Matt spotted Rebecca's mobile number flagged on the basement SIP server log from Preston's escape afternoon—Matt had gone straight to his downtown barbell club in a blind panic and collapsed flat onto the rubber deadlift platform. Paramedics had brought him into Meridian General's cardiac resuscitation bay with resting blood pressure at two hundred ten over one hundred twenty-six, crushing chest pressure, and a swollen, clotted calf vein.
+
+Because Matt's lawyer had filed an emergency declaration claiming an *"unforeseen congenital cardiac crisis"* to stall court sanctions, Judge Takahashi had signed an immediate verification subpoena for the emergency-room records.
+
+Right across page four of the inpatient endocrinology and toxicology summary sat the lab confirmation in stark clinical print: massive supraphysiologic serum testosterone paired with black-market veterinary *trenbolone* metabolites—an underground cattle-feedlot steroid with zero legal human medical prescription anywhere in the United States—and hepatotoxic oral *methandrostenolone* tablets that had driven his hematocrit into dangerous sludge-thick secondary polycythemia, scarred his liver enzymes, thickened his left ventricular heart wall into early concentric hypertrophy, and completely shut down his pituitary's natural hormone production into steroid-induced secondary infertility.
+
+Rebecca closed the hospital folder cleanly as footsteps stopped outside the frosted glass sidelight of the conference door.
+
+***
+
+#### 11:05 AM — Across the Walnut Table
+
+The heavy walnut door swung open, and Matt Caldwell walked slowly into the conference room behind a exhausted-looking family lawyer carrying a single thin leather briefcase.
+
+Rebecca barely recognized the puffed-up gym peacock she had left in August.
+
+Three days of hospital diuretics, intravenous beta-blockers, and abrupt withdrawal off underground anabolics had hollowed the swagger right out of his frame. Beneath a gray wool suit jacket that hung awkward over stiff shoulders, a white plastic Meridian General cardiology discharge bracelet still peeked out below his left shirt cuff. His jaw was blotchy and water-puffed, dark bruised circles sat under bloodshot eyes, and he walked with a rigid, cautious limp in his left calf from the anticoagulant blood-thinner regimen keeping his deep-vein clot from breaking loose toward his lungs.
+
+Matt's eyes darted once toward Rebecca—flashing half a second of old defensive bluster when he realized she wasn't crying or shrinking back.
+
+"Becky, listen—" Matt started hoarsely before his own attorney even pulled out a chair, resting one palm heavily on the chair back to catch his shallow breath. "Whatever crazy stories Preston told you after you took him off the mountain, my pastor's spiritual counseling retreats got blown completely out of—"
+
+"Sit down and do not address my client directly, Mr. Caldwell," Mr. Lindqvist cut in with quiet steel, sliding duplicate tabbed copies of Exhibits C, D, and G squarely across the polished walnut to Matt's lawyer. "Before your client utters another syllable with a court reporter sworn in down the hall, counsel, turn to tab three—Mount Horeb Tabernacle's subpoenaed *Elevated Fruitfulness Registry* bearing seven maternal clinic files matched to Matthew Caldwell—followed by tab four, the bank honorarium vouchers, and tab seven, Meridian General's Schedule Three veterinary trenbolone toxicology panel contradicting Friday's sworn continuance declaration."
+
+Matt's lawyer opened tab three. Then he flipped to tab four. Then he turned to the Meridian General toxicology report, and the color drained completely out of the attorney's cheeks.
+
+Across the table, Matt stared down at the photocopied basement clinic ledger—every single name, date, and stipend initialed in his own blocky black-marker handwriting—and his mouth shut with an audible click. Sweat beaded instantly along his hairline as his beta-blocked pulse thudded visibly in the side of his neck.
+
+"My client has zero interest in your personal property, zero interest in spousal support, and zero interest in spending another twenty-four hours tied to your legal surname," Rebecca said, speaking once in a calm, clear voice that didn't shake by a millimeter. "What you and that church tried to do to my nineteen-year-old brother is already sitting on an inspector general's desk in Seattle, and every single young woman on that basement list is going to have a certified copy of those paternity records the day she walks out into daylight and files for child support. Sign the uncontested final stipulation forfeiting every claim against my post-separation property, pay Mr. Lindqvist's full discovery fees, and never dial my number or come within five hundred yards of my brother, my parents, or me again."
+
+Matt's lawyer didn't even ask for a five-minute hallway caucus. Pulling a blue settlement pen out of his breast pocket, he turned the final stipulation packet squarely in front of Matt and pointed grimly at the bottom line.
+
+"Sign it right now, Matt," his own lawyer muttered under his breath, "before we end up referred to the prosecutor's office before lunch."
+
+Breathing hard through his nose, hands trembling noticeably from hormone crash and blood-pressure medication, Matt signed all four signature lines without lifting his eyes from the walnut grain.
+
+***
+
+#### 11:40 AM, Monday, November 18 — Rebecca Fletcher
+
+Six days later, winter sunshine broke cleanly through high Pacific clouds over Eldridge Bay as Rebecca pushed Preston's folding wheelchair out through the wide bronze-and-glass accessible doors of Eldridge County Superior Court onto the dry granite courthouse plaza.
+
+Preston held a crisp manila envelope proudly across his lap while Evelyn and Martin walked beaming on either side of them, Rebecca's wheelchair van parked half a block down the courthouse curb sweep. Inside the envelope sat two fresh Superior Court documents stamped with embossed clerk's seals ten minutes earlier: first, the three-page *Final Decree of Dissolution of Marriage*, and right behind it—entered five minutes later on the morning guardianship docket so Matt's surname wouldn't appear anywhere on her permanent court credentials—the *Permanent Order Appointing Co-Guardians and Co-Conservators* and certified *Letters of Office* under RCW 11.130.265, 11.130.360, and 11.130.050, adopting Court Visitor Marisol Vega's report in full, establishing Preston's residence at Rebecca's cottage, and empowering Evelyn Fletcher, Martin Fletcher, and Rebecca Evelyn Fletcher to act jointly and severally.
+
+Preston lifted the top sheet carefully so the November breeze wouldn't catch the corner, tracing his finger right beneath Judge Takahashi's signature to paragraph nine.
+
+"Read that line out loud one more time, Becky," Preston grinned.
+
+Rebecca stopped his chair beside a stone planter of winter heather with the soaring hundred-thirty-five-story glass and concrete crown of Sterling Plaza gleaming three blocks behind them, took a deep lungful of crisp salt-and-pine coastal air, and read the ten words that felt lighter than climbing out through the storm clouds.
+
+"*Petitioner's legal name is hereby restored to Rebecca Evelyn Fletcher.*"
+
+"We match again!" Preston cheered, holding both hands up for a double high-five.
+
+Rebecca slapped both of his palms warmly, laughing out loud for the first whole unguarded laugh she had let out all autumn. Reaching into her coat pocket, she pulled out two printed confirmation slips bearing the emerald crest of Meridian Community College—one stamped *Preston M. Fletcher — Winter Quarter Admitted Student*, and a second slip right behind it stamped *Rebecca E. Fletcher — Winter Quarter Returning Student*.
+
+"We match on the courthouse rolls, and come January sixth we're gonna match on the college roster right up inside that big tower behind us," Rebecca smiled, nodding up toward the lower campus tiers of Sterling Plaza gleaming above downtown. "No way my Northwest Pacific diploma sits on a shelf while my little brother goes anywhere near a downtown crowd alone—and those student badges mean free bus and Metro rides straight from our road into the city."
+
+## Bank A to Floor Eight
+
+### Bank A to Floor Eight
+
+**Date:** 2025-01-06 at 07:55 America/Los_Angeles
+
+![Inside the monumental 1974 board-formed brutalist concrete and warm brushed-brass Level B8 Metro Transit Concourse beneath 135-story Sterling Plaza, nineteen-year-old Preston Fletcher in a warm winter jacket rolls his chrome folding manual wheelchair cleanly past the glass ADA fare gates checking his new mPhone while twenty-three-year-old Rebecca Fletcher—wearing her own college backpack right beside him—smiles and gestures toward the four gleaming brushed-brass Bank A Meridian Community College elevators.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b8-concourse-bank-a-mcc-elevators.jpg)
+
+#### 7:55 AM — The End-of-the-Line Bus at the Hollow Road
+
+Air brakes hissed cleanly on wet January asphalt at the turnaround loop near the end of the wooded outer-Eldridge road, and the forty-foot green-and-silver Meridian Transit Authority city bus knelt its right-front corner smoothly down to the concrete shelter pad.
+
+With a crisp hydraulic whir, the curbside aluminum ramp flipped outward and settled flat against the concrete without a quarter-inch of gap.
+
+Sitting dry beneath the shelter canopy in his warm charcoal winter parka with a waterproof navy college daypack clipped neatly behind his folding chrome backrest, nineteen-year-old Preston gripped both dry push-rims and rolled straight up the gentle slope into the heated bus aisle all by himself. Behind him—having left her all-wheel-drive wheelchair van parked dry under the cedar carport back at the hollow gate rather than fighting downtown gridlock and thirty-dollar garage ramps—twenty-three-year-old Rebecca stepped aboard carrying her own olive canvas backpack, tapping her college student pass right after Preston tapped his against the glowing green reader.
+
+*Beep-chime. MCC Student Transit Pass — Zero Fare.*
+
+"Morning, you two—first day of winter quarter downtown?" the bus driver smiled while Preston swung smoothly backward into the wide curbside securement bay and clicked both wheel locks home before the automatic wheel-clamp arm locked neatly around his tire.
+
+"First day!" Preston beamed, patting the emerald *Meridian Community College* folder zipped inside his lap pouch.
+
+All the way along the twenty-two-minute feeder run from their wooded outer-Eldridge hollow road to the suburban commuter rail transfer station, Preston watched rain streak past the evergreens outside without an ounce of dread in his stomach. Up on State Route 20 inside Mount Horeb Tabernacle, forty miles of narrow gorge blacktop with zero bus shelters had been a wall keeping him trapped. Out here below Becky's two-thousand-eight-hundred-fifty-foot beanstalk, this hourly low-floor bus connected their front gate straight into every mile of Meridian City.
+
+At the suburban rail terminal, they rolled off under a continuous glass awning, rode a wide stainless transit elevator straight up to the elevated heavy-rail platform, and glided smoothly across the flush threshold into Car Three of an inbound MTA Metro train.
+
+For thirty minutes the train hummed swiftly past rain-misted coastal pines, suburban neighborhoods, and industrial marine yards before dipping underground beneath the dense downtown canyons of Meridian City.
+
+*Next station: Sterling Plaza,* the clear overhead chime announced as amber station lights flashed past the tunnel glass. *Transfer here for Downtown lines, the Under-Mall, and Meridian Community College.*
+
+***
+
+#### 8:48 AM — Built Like a Vault, Opened With Elevators
+
+The train glided to a silent stop, and two sets of doors parted in exact synchronization—the silver train doors and a wall of sparkling full-height glass platform screen doors sealing the track edge along Level B9.
+
+Preston rolled straight out onto mirror-smooth grey granite without even having to lift his front casters.
+
+Towering overhead stretched a colossal vaulted cavern of 1974 board-formed concrete arches thick enough to hold a mountain—yet unlike old subway stories Becky had read him about eastern cities that tried to build stations with nothing except escalators, sitting dead center on the wide granite platform stood an oversized, brushed-stainless-and-brass double-door elevator wide enough for two wheelchairs side by side. Across its illuminated brass header glowed crisp black letters: *↑ ELEVATOR TO B8 CONCOURSE & MERIDIAN COMMUNITY COLLEGE*.
+
+"Arthur Sterling made the city put heavy-duty elevators in every single station back in the seventies before he'd let them dig under his building," Rebecca told him warmly as they rolled inside without waiting behind a single step. "He had two kids in wheelchairs himself. He refused to let anybody build a concrete vault that left wheelchair riders behind."
+
+Ten seconds later, the doors parted onto Level B8.
+
+Preston let out a low whistle. Even eight stories underground, the B8 Metro Transit Concourse felt bigger than his entire old high school. Soaring brutalist concrete ribs met warm glowing 1970s brass collars above polished terrazzo floors; to their left, a wide ramped gallery marked *↑ B5–B7 UNDER-MALL* led up toward three sprawling underground floors of shops, restaurants, and even a warm indoor water park Becky had promised they would visit after midterms. Straight ahead stood the modernized glass fare-control gates—featuring an extra-wide forty-two-inch wheelchair lane whose clear glass paddles glided open the instant Preston held his new mPhone over the lowered blue contactless reader.
+
+Twenty paces past the fare gate, without ever stepping out into the forty-one-degree January rain, rose a monumental portal of warm brushed brass set directly into the structural foundation of the hundred-thirty-five-story skyscraper above them:
+
+*STERLING PLAZA • BANK A — MERIDIAN COMMUNITY COLLEGE (FLOORS 4–10, 12–14)*
+
+"Wait—before we go straight up to six, can we peek at Floor One for thirty seconds?" Preston asked eagerly as they rolled into the cavernous brass-and-walnut Bank A elevator cab alongside four other college students with damp umbrellas and art tubes. "Just so I can see how tall the main lobby looks?"
+
+Rebecca grinned and pressed *1* as well as *6*. "Thirty-second tour coming right up."
+
+When the brass doors glided open at street level for half a minute, Preston leaned forward an inch in his seat and stared out into the triple-height 1974 Grand Atrium of Sterling Plaza. Massive bush-hammered concrete columns soared three stories straight up to coffered ceilings hung with giant vintage amber-crystal chandeliers; across the gleaming floor stood the curved dark-marble security desk and biometric turnstiles guarding the upper corporate and residential express shafts, while rain-slicked downtown traffic shimmered beyond three-story bronze glass walls. It felt like sitting inside an unshakable steel-and-granite castle.
+
+Then the smooth Bank A doors whispered shut, heavy vibration-damped traction cables lifted them upward without the faintest rattle, and five seconds later a warm chime announced *Floor 6*.
+
+***
+
+#### 9:05 AM — Two Cards Named Fletcher
+
+The brass doors opened directly onto the sixth-floor Student Commons and Admissions Atrium of Meridian Community College.
+
+Natural coastal daylight poured through towering bronze-framed skyscraper windows overlooking downtown towers and the silver-grey chop of Eldridge Bay six floors below. Warm oak acoustic slats hung beneath the concrete structural arches, potted sword ferns bordered wide terrazzo walkways, and every single study table around the perimeter had an open, chair-free wheelchair bay built cleanly into its design.
+
+![Up on Floor 6 of Sterling Plaza inside the Meridian Community College Student Commons and Admissions Atrium overlooking Downtown Meridian City and Eldridge Bay, nineteen-year-old Preston Fletcher sits beaming in his chrome folding wheelchair beside the lowered accessible wooden advising counter while twenty-three-year-old Rebecca Fletcher stands proudly beside him as both siblings hold up their matching new Meridian Community College student ID badges.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-mcc-floor6-joint-student-ids.jpg#fullwidth)
+
+Rolling right up to the thirty-inch lowered accessible section of the wooden advising counter beneath the brushed-brass-and-emerald *MERIDIAN COMMUNITY COLLEGE* wall crest, Preston gave his name clearly to the smiling student-services coordinator—no clerk smirking over his head, no tricks, just his own voice.
+
+Two minutes later, the badge printer hummed twice and slid two glossy photo ID cards on green-and-gold lanyards across the low counter.
+
+Preston picked up both cards and grinned ear to ear, reading the bold printed names side by side:
+
+*PRESTON M. FLETCHER — STUDENT*
+
+*REBECCA E. FLETCHER — STUDENT*
+
+"Still sure you wanted to take real classes all winter just to keep me company, Becky?" Preston asked softly as Rebecca slipped her green lanyard over her glasses and helped settle his lanyard smoothly around his winter collar so the strap wouldn't twist. "You already have your whole four-year college degree from Northwest Pacific University."
+
+"Are you kidding?" Rebecca laughed, tapping her shiny new student badge affectionately against his. "First off, after everything those people up on Route 20 put you through, you aren't sitting in a public building wondering who's walking down the hall while your big sister's right here to sit beside you. Second, have you seen what downtown garages charge to park a full-size wheelchair van for six hours? These two green lanyards count as unlimited free Meridian Transit Authority bus and Metro train fare all quarter long—taking fun plant-science classes with my kid brother practically pays for itself before midterms!"
+
+Preston's chest swelled warm and steady, the quiet knot of fear that somebody from Mount Horeb Tabernacle might somehow corner him in the city loosening another notch with all five feet ten inches of his sister right at his elbow and Evelyn, Martin, and Becky's certified Superior Court Letters of Office saved right on both of their phones. Having his big sister enrolled as a real classmate beside him made the whole sixth floor feel like an unbreakable fortress.
+
+"Fifteen minutes till nine-thirty lab," Preston said, glancing up at the brass wall clock above the elevators like a seasoned commuter. "Floor Eight, Room Eight-Oh-Four!"
+
+***
+
+#### 9:22 AM — Front Center by Design
+
+Two floors higher up Bank A—three floors below the sealed eleventh-floor mechanical water tanks that fed the lower tower—the automatic double brass doors of Room 804 swung silently inward when Preston tapped the lowered stainless wall paddle.
+
+Inside stretched the brightest science classroom Preston had ever rolled into.
+
+Along the left counter glowed glass botanical terrariums filled with native Pacific Northwest ferns, hydroponic strawberry runners, and digital soil-moisture microcontroller displays. To the right, floor-to-ceiling windows looked straight across eight stories of downtown rooftops toward a patch of winter blue opening over Eldridge Bay.
+
+And right in the front-center row—not wedged awkwardly onto an exposed aisle corner where passing backpacks could clip his wheels—sat a wide two-person warm-oak and matte-slate lab workstation featuring a gleaming little brushed-brass wheelchair emblem mounted beside thirty inches of completely open, chair-free roll-under knee space, paired directly next to a single ergonomic student chair.
+
+![Inside Room 804 on Floor 8 of Sterling Plaza's Meridian Community College campus overlooking Meridian City and Eldridge Bay, nineteen-year-old Preston Fletcher sits rolled comfortably underneath the front-center ADA wheelchair lab bay with his notebook open while twenty-three-year-old Rebecca Fletcher sits right beside him in the companion student chair unpacking her botany binder and smiling warmly at her brother.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-mcc-floor8-companion-lab-bench.jpg#fullwidth)
+
+Preston rolled smoothly straight under the front-center tabletop. His knees cleared the oak apron with four inches to spare, his elbows rested level with the slate surface, and nobody in the room stared or had to squeeze around his tires.
+
+Beside him, Rebecca pulled out the companion chair, set two sharpened pencils, a large-print syllabus packet from Disability Support Services, and her own spiral notebook neatly between them, and nudged his shoulder gently with hers.
+
+Up at the lowered glass whiteboard, Professor Morales—a cheerful woman in a quilted vest carrying a tray of potted Pacific Northwest cedar and strawberry cuttings—looked out across the filling tables with a welcoming smile. "Good morning, everyone, and welcome to Environmental Horticulture and Smart Growing Systems. Go ahead and pair up with the partner at your bench—by the end of winter quarter, every two-person team in this room is going to wire, calibrate, and grow a live automated micro-garden from scratch."
+
+Preston looked down at the green cedar cutting on their slate bench, then over at Rebecca smiling proudly beside him in her black glasses and green student lanyard, while eight stories below them the clean electric hum of Meridian City carried on through the winter sun.
+
+Reaching for his pencil with steady fingers, Preston opened page one of his college notebook and wrote *Preston Fletcher & Rebecca Fletcher* right across the top line.
 
