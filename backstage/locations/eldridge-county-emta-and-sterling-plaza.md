@@ -36,6 +36,23 @@ Across fifty years of expansion (`1974–2024`), riders can tell the exact decad
 | **Generation II (`1988–2004`)** — *Coastal & `I-5` Spine Extensions* | **`Eldridge Field (`EBF`)`**, **`Northridge`** (`northernmost I-5 Red Line hub`), **`Southgate`** (`southernmost I-5 Red Line hub`), `Pinehurst` | Precast-concrete box-girder aerial and at-grade stations sheltered by **sweeping precast gull-wing concrete canopies** with continuous tinted-glass ridge skylights and dark-evergreen steel windscreens. |
 | **Generation III (`2016–2024`)** — *Modern Steel, Fritted Glass & Cedar Extension Terminals* | **`Mt. Eldridge Station`** (`Orange Line eastern terminus`), **`Anacortes Ferry Terminal`**, **`Meridian International Airport (`MDN`)`** | Modeled on modern WMATA Silver Line pavilions married to Pacific Northwest timber craft: **curved structural-steel & fritted-glass canopies** lined underneath with warm **western-red-cedar acoustic soffit baffles** and a unified **4-sided transparent glass elevator + twin transit escalators + wide granite staircase**. |
 
+### Visual Architectural Evolution Across Five Decades (`1974 → 2022`)
+
+#### Generation I-A (`1974`) — *Civic Center / Courthouse Station* (Original *Forward Thrust / Great Society* Coffered Concrete Vault)
+![Underground at Civic Center / Courthouse Station, a soaring column-free 1974 deeply coffered cast-in-place brutalist concrete vault washed by warm 3000K indirect cove uplighting frames a honed Cascade granite island platform with flashing amber edge lights, Arthur Sterling's Day-One center-platform dark-bronze-and-glass elevator, a dark-bronze CIVIC CENTER • COURTHOUSE pylon bearing the Twin-Peak EMTA crest, and an EMTA Series 7000 train signed ORANGE LINE • MT. ELDRIDGE.](https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era1a-1974-civic-center-coffered-vault.jpg)
+
+#### Generation I-B (`1974` Core + Modern Safety Screen Retrofit) — *Sterling Plaza Station, Level B9*
+![Deep beneath 135-story Sterling Plaza on Level B9, massive 1974 board-formed brutalist concrete structural arches and warm brushed-brass signage collars pair Arthur Sterling's oversized dead-center double-door Transit Elevator with retrofitted full-height glass platform screen doors.](https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era1b-1974-sterling-plaza-b9-vault.jpg)
+
+#### Generation II-A (`1992`) — *Northridge Station* (Precast-Concrete Gull-Wing Aerial `I-5` Spine Hub)
+![High above Interstate 5 in rainy Pacific Northwest daylight, 1992 Northridge Station features an angular precast-concrete gull-wing canopy on bush-hammered concrete Y-piers with a continuous bronze-tinted glass ridge skylight, dark-evergreen steel windscreens, a freestanding center-platform glass elevator descending to the 5E and 5B express bus bays, and a third-rail EMTA Series 7000 train signed RED LINE • SOUTHGATE.](https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era2a-1992-northridge-precast-gullwing.jpg)
+
+#### Generation II-B (`1999`) — *Southgate Station* (Turn-of-the-Millennium Exposed Steel Space-Frame & Clerestory Terminal)
+![At the southern Red Line terminus of Southgate Station, exposed dark-evergreen 3D tubular-steel space-frame trusses support precast roof panels and frosted clerestory daylight bands over an open-cut granite island platform flanked by sword-fern retaining walls, yellow steel hydraulic buffer stops, a center-platform glass elevator and twin escalators rising to an overpass concourse, and a northbound EMTA Series 7000 train signed RED LINE • ELDRIDGE FIELD.](https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era2b-1999-southgate-spaceframe-clerestory.jpg)
+
+#### Generation III (`2019–2022`) — *Mt. Eldridge Station* (Foothills Terminus) & *Anacortes Ferry Terminal Station* (Salish Sound Maritime Terminus)
+![On the elevated coastal island platform of 2022 Anacortes Ferry Terminal Station overlooking misty Salish Sound and a docked green-and-white Evergreen Marine double-ended ferry, a sweeping fritted-glass and warm western-red-cedar acoustic-soffit canopy shelters yellow hydraulic track buffer stops, a transparent four-sided glass elevator and twin escalators, and an eastbound EMTA Series 7000 train signed ORANGE LINE - MT. ELDRIDGE.](https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era3b-2022-anacortes-ferry-timber-terminal.jpg)
+
 ---
 
 ## 2. Master Intermodal Campus Walkthrough: `Mt. Eldridge Station` (`Zones 1–4`)
