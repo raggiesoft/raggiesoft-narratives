@@ -21,7 +21,7 @@ Then, at `10:39 PM` on **Saturday, April 27, 1996**, twenty minutes before the n
 
 ## 1. Exit 150 (`Daleville, Botetourt County`) & Cassidy's Autistic Nine-Step Harmonic Pattern
 
-Driving eighty-two miles south down Interstate 81 toward Blacksburg after a sold-out `280`-seat historic-theater show in **Lexington, Virginia**, Tyler pulled the band's hand-controlled touring van under the bright canopy lights of a travel-plaza gas station at **Exit 150 in Daleville (Botetourt County)** for fuel, whole milk, hot-chocolate packets, and thirty-one-year-old **Ryan O'Connell's** scheduled four-hour *Protocol T-10* highway stretch and accessible-restroom break.
+Driving eighty-two miles south down Interstate 81 toward Blacksburg after a sold-out `280`-seat historic-theater show in **Lexington, Virginia**, Tyler pulled the band's hydraulic wheelchair-lift touring van—driven and mechanically serviced exclusively by Tyler, Evan, and Holly, since Ryan could no longer drive after his `T10` spinal cord injury and Cassidy had never been medically cleared to drive—under the bright canopy lights of a travel-plaza gas station at **Exit 150 in Daleville (Botetourt County)** for fuel, whole milk, hot-chocolate packets, and thirty-one-year-old **Ryan O'Connell's** scheduled four-hour *Protocol T-10* highway stretch and accessible-restroom break.
 
 Above the cash register flashed a historic nationwide rollover headline: **`AMERICAN DREAM — EST. JACKPOT $2.04 BILLION`**. Across thirty-one participating states and the Commonwealth of Virginia, the multi-state *American Dream* game had gone **nineteen consecutive twice-weekly drawings since before Thanksgiving without a single grand-prize winner**.
 
