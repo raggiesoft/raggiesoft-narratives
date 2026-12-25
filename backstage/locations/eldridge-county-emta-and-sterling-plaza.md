@@ -28,7 +28,7 @@ In real-world `1968` and `May 1970`, King County voters narrowly fell short of t
 
 In the RaggieSoft universe, while Forward Thrust still failed in Seattle, **Meridian City and Eldridge County passed their 1968 rapid-transit bond**—unlocked when industrialist **Arthur Sterling** (father of two wheelchair-using children) conditioned the downtown subterranean easement beneath his 135-story **Sterling Plaza** on one non-negotiable charter rule: **zero-threshold level boarding and heavy-duty redundant center-platform elevators in every single station from Opening Day in 1974**.
 
-Across fifty years of expansion (`1974–2024`), riders can tell the exact decade an `EMTA` Metro station opened simply by looking up at its ceiling:
+Across fifty years of expansion (`1974–2024`), `EMTA`'s `750V DC` third-rail network (`100%` grade-separated, `<= 4%` ruling grade) pairs **four civil-engineering vertical profiles**—**Underground** beneath Downtown Meridian's dense grid and protected bay viewsheds (`Sterling Plaza`, `Civic Center`), **Retained Open-Cut Trench** sliced into rolling glacial ridges where cross-streets bridge naturally overhead without underground blast-fan costs (`Southgate`), **At-Grade Exclusive Corridor** inside pre-separated `I-5` / `I-96` freeway medians and freight rail corridors, and **Elevated Concrete Viaduct** over busy bus hubs, freeway flyovers, and tidal saltwater floodplains (`Mt. Eldridge`, `Northridge`, `Anacortes Ferry`)—with **three distinct architectural eras** riders can identify simply by looking up at the ceiling:
 
 | Architectural Era | Representative Stations | Defining Design Language |
 | :--- | :--- | :--- |
