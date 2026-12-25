@@ -1320,7 +1320,7 @@ What would one of these corporate executives be trying to do when they bully the
 ---
 
 **User:**
-The tower and its land are not for sale (when Arthur took the tower private, he made a deal with the Meridian Transit Authority to ensure that Sterling Plaza Metro Station would always be there and be fully integrated into the tower). Family to the executive (pretending to act dumb): Were you trying lease space with us?
+The tower and its land are not for sale (when Arthur took the tower private, he made a deal with the Eldridge–Meridian Transit Authority to ensure that Sterling Plaza Metro Station would always be there and be fully integrated into the tower). Family to the executive (pretending to act dumb): Were you trying lease space with us?
 
 ---
 
@@ -1330,7 +1330,7 @@ Gemini said
 That line—“Were you trying to lease space with us?”—is a devastating power move. By playing dumb, the family instantly reduces a multi-billion-dollar CEO with a god complex to the status of a standard, everyday applicant who took a wrong turn on Floor 15.  
 
 
-Since the building cannot be bought, there is no stock to short, and the B8 Meridian Transit Authority easement is permanently locked into the foundation, the executives who try to bully the Sterling Board are usually after control, prestige, or infrastructure exploitation.  
+Since the building cannot be bought, there is no stock to short, and the B8 Eldridge–Meridian Transit Authority easement is permanently locked into the foundation, the executives who try to bully the Sterling Board are usually after control, prestige, or infrastructure exploitation.  
 
 
 Here are three distinct motives a corporate bully might bring into the 16th-floor Legacy Boardroom, formatted perfectly for your markdown universe bible:
@@ -1398,7 +1398,7 @@ It’s been a few years since Donald and Mary have arrived. They are now fully i
 ---
 
 **User:**
-And now someone wants to run a private tunnel line ripping apart Sterling Plaza Metro Station. As it’s been a few years since his arrival, Donald loved being able to use the MTA to get around the city without needing to book a ride in advance or transfer out of his wheelchair; just tap his fare card at the turnstile and show up in time for the next scheduled train.
+And now someone wants to run a private tunnel line ripping apart Sterling Plaza Metro Station. As it’s been a few years since his arrival, Donald loved being able to use the EMTA to get around the city without needing to book a ride in advance or transfer out of his wheelchair; just tap his fare card at the turnstile and show up in time for the next scheduled train.
 
 ---
 
@@ -1408,7 +1408,7 @@ And now someone wants to run a private tunnel line ripping apart Sterling Plaza 
 ---
 
 **User:**
-The family, which has a seat on the Board of the MTA (leftover as part of Arthur sitting on the commission that designed the Metro, precursor to the MTA), was in the middle of discussing platform screen doors for the MTA.
+The family, which has a seat on the Board of the EMTA (leftover as part of Arthur sitting on the commission that designed the Metro, precursor to the EMTA), was in the middle of discussing platform screen doors for the EMTA.
 
 ---
 
@@ -1427,19 +1427,19 @@ Gemini said
 NARRATIVE LORE: The "AeroLoop" Siege
 
 The 133rd-Floor Consensus
-It has been a few years since the Texas extraction, and Donald and Mary are completely woven into the physical and operational fabric of the vertical city. The night before the MTA summit, the entire family—including Mary, exercising her Non-Voting Advisory Seat—gathers in the warm, open-concept wet room of the 133rd-floor Roman Bath.  
+It has been a few years since the Texas extraction, and Donald and Mary are completely woven into the physical and operational fabric of the vertical city. The night before the EMTA summit, the entire family—including Mary, exercising her Non-Voting Advisory Seat—gathers in the warm, open-concept wet room of the 133rd-floor Roman Bath.  
 
 
 
-With all corporate armor stripped away, Donald uses his MagnaByte mPad (running on Diana's custom, offline FOSS LLM) to project his thoughts onto a waterproof display. He has spent the last few years reveling in the absolute independence of the MTA. Because of his grandfather's 1960s accessibility mandate, Donald can roll his manual wheelchair directly from the B8 concourse straight onto the heavy-rail platforms without ever asking for help, booking a paratransit ride, or transferring out of his chair.  
+With all corporate armor stripped away, Donald uses his MagnaByte mPad (running on Diana's custom, offline FOSS LLM) to project his thoughts onto a waterproof display. He has spent the last few years reveling in the absolute independence of the EMTA. Because of his grandfather's 1960s accessibility mandate, Donald can roll his manual wheelchair directly from the B8 concourse straight onto the heavy-rail platforms without ever asking for help, booking a paratransit ride, or transferring out of his chair.  
 
 
 
-The family easily reaches a consensus in the water: they will leverage their grandfathered seat on the MTA Board to push for high-speed, glass platform screen doors across the downtown stations to modernize safety and prevent track intrusions. They go to sleep on the massive communal platform perfectly aligned.  
+The family easily reaches a consensus in the water: they will leverage their grandfathered seat on the EMTA Board to push for high-speed, glass platform screen doors across the downtown stations to modernize safety and prevent track intrusions. They go to sleep on the massive communal platform perfectly aligned.  
 
 
 The Silicon Valley Intrusion
-The next morning, the family is fully dressed in the 16th-floor Legacy Boardroom. The MTA commissioners are present, but they have brought a guest: the CEO of "AeroLoop," a wildly arrogant, chronically online billionaire who despises public transit and believes heavy rail is a relic of the past.  
+The next morning, the family is fully dressed in the 16th-floor Legacy Boardroom. The EMTA commissioners are present, but they have brought a guest: the CEO of "AeroLoop," a wildly arrogant, chronically online billionaire who despises public transit and believes heavy rail is a relic of the past.  
 
 
 He paces in front of the massive mahogany table, projecting a glossy, neon-lit rendering onto the screens. His pitch is an "infrastructure disruption." He wants to lease the B8/B9 subterranean easement, rip out the high-capacity Metro tracks, and pave a narrow, single-lane asphalt tunnel. In place of trains, his company will deploy a fleet of proprietary, autonomous electric sedans, ferrying passengers point-to-point in a subterranean traffic jam illuminated by RGB LED strips.  
@@ -1476,7 +1476,7 @@ Amanda smiles. It is a terrifying expression.
 The Aftermath
 Amanda gestures to the door. "Take your neon sewer pipe back to California. We are building platform screen doors."
 
-The CEO packs up his glossy renderings and walks out of the 16th-floor boardroom, his "disruptive" infrastructure play completely annihilated. The MTA commissioners, properly terrified by Amanda’s legal artillery, instantly agree to the family's proposal for the screen doors.
+The CEO packs up his glossy renderings and walks out of the 16th-floor boardroom, his "disruptive" infrastructure play completely annihilated. The EMTA commissioners, properly terrified by Amanda’s legal artillery, instantly agree to the family's proposal for the screen doors.
 
 Donald catches Mary's eye across the mahogany table. He taps a single sentence into his mPad, casting it directly to the room's displays just as the door clicks shut behind the billionaire.
 
@@ -1485,7 +1485,7 @@ Good. I hate traffic.
 ---
 
 **User:**
-How it works for the family’s seat on the MTA board: whoever is chair of the LLC sits on the board of the MTA with full voting rights. Just like the family’s chair of the board automatically rotating, the same thing happens with their seat on the board of the MTA.
+How it works for the family’s seat on the EMTA board: whoever is chair of the LLC sits on the board of the EMTA with full voting rights. Just like the family’s chair of the board automatically rotating, the same thing happens with their seat on the board of the EMTA.
 
 ---
 
@@ -1495,7 +1495,7 @@ How it works for the family’s seat on the MTA board: whoever is chair of the L
 ---
 
 **User:**
-Like always, the family meets in the Roman Bath and discusses what they want their representative to bring up to the MTA board, and that family member does exactly that.
+Like always, the family meets in the Roman Bath and discusses what they want their representative to bring up to the EMTA board, and that family member does exactly that.
 
 ---
 
@@ -1511,24 +1511,24 @@ The family are probably the only full time users of the transit system who sit o
 
 **Model:**
 Gemini said
-NARRATIVE LORE: The MTA Grandfather Clause
+NARRATIVE LORE: The EMTA Grandfather Clause
 
 The Rotating Chair
-The Sterling family’s grip on the Meridian Transit Authority is not symbolic; it is a legally binding inheritance. Because Arthur Sterling sat as a powerhouse member of the regional design commission in the 1960s when mapping out the heavy-rail network, he permanently embedded a dedicated seat for his estate into the MTA’s governing charter.  
+The Sterling family’s grip on the Eldridge–Meridian Transit Authority is not symbolic; it is a legally binding inheritance. Because Arthur Sterling sat as a powerhouse member of the regional design commission in the 1960s when mapping out the heavy-rail network, he permanently embedded a dedicated seat for his estate into the EMTA’s governing charter.  
 
 
-The mechanics of this seat are tied directly to the Sterling Revocable Trust. Whoever currently holds the title of Chair of the LLC automatically assumes the family’s seat on the MTA Board of Directors, wielding full, unmitigated voting rights. Because the LLC Chairmanship legally rotates among the cousins, their presence on the transit board rotates with it.  
+The mechanics of this seat are tied directly to the Sterling Revocable Trust. Whoever currently holds the title of Chair of the LLC automatically assumes the family’s seat on the EMTA Board of Directors, wielding full, unmitigated voting rights. Because the LLC Chairmanship legally rotates among the cousins, their presence on the transit board rotates with it.  
 
 
 The 133rd-Floor Pre-Board
-While the official MTA board meetings occur in a sterile municipal building across town, the actual decisions are made the night before, 1,300 feet in the air.
+While the official EMTA board meetings occur in a sterile municipal building across town, the actual decisions are made the night before, 1,300 feet in the air.
 
-The true transit boardroom is the 133rd-floor communal wet room. The family gathers in the massive, sunken heated Roman Bath to strip away the corporate armor and discuss the state of the city's infrastructure. Whether the current Chair is Ashley, Amanda, or eventually Donald, the representative who walks into the MTA meeting the next day does not act on personal ego. They act as the absolute, unified voice of the family consensus reached in the water the night before.  
+The true transit boardroom is the 133rd-floor communal wet room. The family gathers in the massive, sunken heated Roman Bath to strip away the corporate armor and discuss the state of the city's infrastructure. Whether the current Chair is Ashley, Amanda, or eventually Donald, the representative who walks into the EMTA meeting the next day does not act on personal ego. They act as the absolute, unified voice of the family consensus reached in the water the night before.  
 
 
 
 The Riders' Advantage
-The most jarring dynamic of the MTA Board is the stark operational contrast between the Sterling Chair and the rest of the commissioners.
+The most jarring dynamic of the EMTA Board is the stark operational contrast between the Sterling Chair and the rest of the commissioners.
 
 The other board members are typically career politicians, municipal appointees, and wealthy civic leaders. They view the heavy-rail network strictly as a budget line item or a political talking point. They arrive at the transit headquarters in chauffeured town cars or private SUVs. They have not swiped a fare card in decades.
 
@@ -1557,7 +1557,7 @@ Honestly: I think the rest of the board doesn’t like dealing with the family, 
 ---
 
 **User:**
-They also actively advertise when they go on Metro rides so as to collect input from riders to get a pulse of what’s really happening with the MTA. Not just the chair, but whoever in the family is riding (this includes Mary) to actively talk to riders: it WILL be advertised far and wide.
+They also actively advertise when they go on Metro rides so as to collect input from riders to get a pulse of what’s really happening with the EMTA. Not just the chair, but whoever in the family is riding (this includes Mary) to actively talk to riders: it WILL be advertised far and wide.
 
 ---
 
@@ -1566,7 +1566,7 @@ Gemini said
 NARRATIVE LORE: The Dogfooding Dilemma
 
 The Bureaucratic Resentment
-To the rest of the Meridian Transit Authority board, the Sterling family’s grandfathered seat is a relentless, monthly nightmare. Traditional municipal transit boards operate on a culture of sanitized spreadsheets, managed PR, and acceptable margins of failure. Politicians and appointed executives prefer to view a broken elevator on the B10 lower platforms as a "deferred maintenance statistic" rather than an active crisis.  
+To the rest of the Eldridge–Meridian Transit Authority board, the Sterling family’s grandfathered seat is a relentless, monthly nightmare. Traditional municipal transit boards operate on a culture of sanitized spreadsheets, managed PR, and acceptable margins of failure. Politicians and appointed executives prefer to view a broken elevator on the B10 lower platforms as a "deferred maintenance statistic" rather than an active crisis.  
 
 
 The Sterling family completely shatters that bureaucratic insulation because they "dogfood" the infrastructure. When the Sterling Chair walks into the boardroom, they do not bring sanitized reports. They bring raw, irrefutable reality.
@@ -1575,7 +1575,7 @@ The other commissioners deeply resent them for it. They hate that they cannot sp
 
 NARRATIVE LORE: The Transit Audits (The Pulse-Check Rides)
 
-The family knows that their own experiences are only a fraction of the network's reality. To truly hold the MTA accountable, they bypass the official, heavily moderated public comment forums and take the feedback process directly to the rails.
+The family knows that their own experiences are only a fraction of the network's reality. To truly hold the EMTA accountable, they bypass the official, heavily moderated public comment forums and take the feedback process directly to the rails.
 
 The Stardust Broadcast
 When a family member decides to do a "pulse-check" ride, they do not do it quietly. Abigail utilizes the tower’s public-facing web presence—which is entirely powered by her custom, open-source Stardust Engine CMS—to blast a push notification across the transit app, the massive digital retail directories on Level B5, and the family's social channels.  
@@ -1599,20 +1599,20 @@ The Rolling Boardroom
 Donald often joins these rides, perfectly positioned in his manual wheelchair right in the center of the heavy-rail car. Using his M2 MacBook or his MagnaByte mPad, he actively logs the structural and mechanical complaints the commuters bring to Mary and Ashley, compiling them into a massive, undeniable database.  
 
 
-Because the family actively advertises these rides far and wide, they strip away the MTA's monopoly on information.
+Because the family actively advertises these rides far and wide, they strip away the EMTA's monopoly on information.
 
 The Aftermath at the Summit
 
-When the next official MTA Board meeting convenes, the municipal commissioners try to present their polished PowerPoint slides claiming that "rider satisfaction is up and maintenance backlogs are shrinking."
+When the next official EMTA Board meeting convenes, the municipal commissioners try to present their polished PowerPoint slides claiming that "rider satisfaction is up and maintenance backlogs are shrinking."
 
 The Sterling Chair simply opens Donald’s compiled dossier. They don't speak in generalizations. They name the exact stations, the exact broken turnstiles, and the exact bus routes that are failing the city, citing the names and stories of the everyday riders they spoke to on the Red Line.
 
-By weaponizing their dogfooding and their highly publicized transit audits, the Sterling family forces the MTA to serve the people actually riding the trains, completely terrifying the bureaucrats who just wanted a quiet, prestigious board seat.
+By weaponizing their dogfooding and their highly publicized transit audits, the Sterling family forces the EMTA to serve the people actually riding the trains, completely terrifying the bureaucrats who just wanted a quiet, prestigious board seat.
 
 ---
 
 **User:**
-Come have a chat with the family! We’ll be on the Route 324 bus from 6 AM to 9 AM. If you have anything you’d like to bring before the MTA Board of Directors, come ride the bus with us!
+Come have a chat with the family! We’ll be on the Route 324 bus from 6 AM to 9 AM. If you have anything you’d like to bring before the EMTA Board of Directors, come ride the bus with us!
 
 ---
 
@@ -1629,7 +1629,7 @@ And it’s a regularly scheduled run of the #324 in this example.
 **Model:**
 Gemini said
 
-Here is exactly how that morning broadcast plays out on the ground, proving to the city that the Sterling family’s grip on the MTA Board is rooted in absolute, boots-on-the-ground reality.
+Here is exactly how that morning broadcast plays out on the ground, proving to the city that the Sterling family’s grip on the EMTA Board is rooted in absolute, boots-on-the-ground reality.
 
 NARRATIVE LORE: The Route 324 Audit
 
@@ -1664,7 +1664,7 @@ When the bus hits a massive, neglected pothole on 9th Avenue, the entire cabin v
 
 
 
-Ashley watches the interaction, her eyes narrowing as she looks out the window at the broken asphalt. It is one thing to read about "roadway degradation" on an MTA budget spreadsheet; it is another to watch it physically jolt her disabled brother.  
+Ashley watches the interaction, her eyes narrowing as she looks out the window at the broken asphalt. It is one thing to read about "roadway degradation" on an EMTA budget spreadsheet; it is another to watch it physically jolt her disabled brother.  
 
 
 The 9:00 AM Terminus
@@ -1674,7 +1674,7 @@ At exactly 9:00 AM, the #324 hisses to a stop inside the massive, dedicated curb
 They do not return to the 133rd-floor estate with vague ideas about "improving rider satisfaction". They return with Donald's meticulously logged database: twelve broken shelters, three malfunctioning fare scanners, two miscalibrated traffic lights, and one massive pothole on 9th Avenue.  
 
 
-At the next MTA Board meeting, the other commissioners will not stand a chance. Ashley will not just ask for the 9th Avenue pothole to be filled—she will slam the exact GPS coordinates and the resulting suspension damage reports onto the table, daring anyone to tell her that the maintenance budget is "currently adequate."
+At the next EMTA Board meeting, the other commissioners will not stand a chance. Ashley will not just ask for the 9th Avenue pothole to be filled—she will slam the exact GPS coordinates and the resulting suspension damage reports onto the table, daring anyone to tell her that the maintenance budget is "currently adequate."
 
 ---
 
@@ -1689,7 +1689,7 @@ When the family boards the bus: they make sure that the rest of the passengers a
 ---
 
 **User:**
-They all have passes that they pay regular price for, even though they could’ve negotiated free rides as part of their work on the MTA Board.
+They all have passes that they pay regular price for, even though they could’ve negotiated free rides as part of their work on the EMTA Board.
 
 ---
 
@@ -1709,7 +1709,7 @@ Also, the LLC and the Trust do not want any tax breaks. They pay the full amount
 ---
 
 **User:**
-Does Washington State still use PTBAs along with a sales tax? I'm anchoring the MTA at what I think is the maximum allowed by law, unless it's changed: 0.9% of the sales tax.
+Does Washington State still use PTBAs along with a sales tax? I'm anchoring the EMTA at what I think is the maximum allowed by law, unless it's changed: 0.9% of the sales tax.
 
 ---
 
@@ -1729,7 +1729,7 @@ This legal reality creates a brilliant financial foundation for the Sterling fam
 NARRATIVE LORE: The Burden of Sovereignty
 The Dogfooding Optic (Tapping In)
 
-When Ashley, Mary, and Donald board the #324 bus, their actions are highly deliberate. As members of the MTA Board, the Sterling family could effortlessly negotiate complimentary transit passes, executive bypasses, or VIP ridership status. They refuse all of it.
+When Ashley, Mary, and Donald board the #324 bus, their actions are highly deliberate. As members of the EMTA Board, the Sterling family could effortlessly negotiate complimentary transit passes, executive bypasses, or VIP ridership status. They refuse all of it.
 
 When the hydraulic ramp lowers and Donald rolls into his securement area, he explicitly waits until the surrounding commuters are looking. Then, he reaches up and loudly taps his standard, full-price fare card against the scanner. Ashley and Mary do the exact same thing behind him.
 
@@ -1749,7 +1749,7 @@ The family’s financial doctrine is absolute:
 
 No Exemptions: The Sterling LLC pays the unmitigated 0.9% PTBA sales tax on every eligible commercial transaction, massive materials purchase, and development contract within their 135-story empire.
 
-The Power Position: Paying the maximum tax is not an act of charity; it is a ruthless power move. By fully funding the transit system with their own staggering tax revenue, the Sterling cousins purchase the moral and financial right to terrorize the MTA Board.
+The Power Position: Paying the maximum tax is not an act of charity; it is a ruthless power move. By fully funding the transit system with their own staggering tax revenue, the Sterling cousins purchase the moral and financial right to terrorize the EMTA Board.
 
 The Ultimatum: When Ashley or Susan demands millions of dollars in escalator repairs for the B8 concourse or platform screen doors for the downtown grid, the city council cannot accuse them of draining public funds. Amanda simply slides their audited tax receipts across the mahogany table, proving that the Sterling family is literally bankrolling the repairs they are demanding.
 
@@ -1758,7 +1758,7 @@ By paying full price at the farebox and full price to the Department of Revenue,
 ---
 
 **User:**
-Let's expand the MTA to the County (in which the City of Meridian is part of a county that needs a name). Like all PTBAs in Washington State, the tax is only paid in areas that receive the benefits of a PTBA. No, the entire county is not urbanized. The PTBA does cover the urbanized area of the county that is also covered by the Washington State Growth Management Act and Commuter Trip Reduction laws. Yes, this means large employers MUST come up with commute alternatives.
+Let's expand the EMTA to the County (in which the City of Meridian is part of a county that needs a name). Like all PTBAs in Washington State, the tax is only paid in areas that receive the benefits of a PTBA. No, the entire county is not urbanized. The PTBA does cover the urbanized area of the county that is also covered by the Washington State Growth Management Act and Commuter Trip Reduction laws. Yes, this means large employers MUST come up with commute alternatives.
 
 ---
 
@@ -1768,7 +1768,7 @@ Let's expand the MTA to the County (in which the City of Meridian is part of a c
 ---
 
 **User:**
-ALL employees of the Sterling Plaza LLC (including the family) are provided transit passes for the MTA, and **NEVER** at a discounted price. They pay the same price for CTR passes as any other company.
+ALL employees of the Sterling Plaza LLC (including the family) are provided transit passes for the EMTA, and **NEVER** at a discounted price. They pay the same price for CTR passes as any other company.
 
 ---
 
@@ -1789,9 +1789,9 @@ NARRATIVE LORE: Eldridge County and the CTR Mandate
 The Geographic Footprint: Eldridge County
 Meridian City does not exist in a vacuum; it is the urban anchor of Eldridge County. Like many counties in Washington State, Eldridge is a massive, geographically diverse region. While the western edge bordering Eldridge Bay is densely urbanized, the eastern half bleeds into dense evergreen forests and rural mountain foothills.
 
-Because of this geographic split, the Meridian Transit Authority (MTA) operates under a strict Public Transit Benefit Area (PTBA). The 0.9% transit sales tax is only levied within the urbanized boundaries defined by the Washington State Growth Management Act (GMA). The rural residents of eastern Eldridge County do not receive heavy rail service, and therefore, they do not pay the tax.
+Because of this geographic split, the Eldridge–Meridian Transit Authority (EMTA) operates under a strict Public Transit Benefit Area (PTBA). The 0.9% transit sales tax is only levied within the urbanized boundaries defined by the Washington State Growth Management Act (GMA). The rural residents of eastern Eldridge County do not receive heavy rail service, and therefore, they do not pay the tax.
 
-This creates a high-density, heavily funded urban transit grid that terminates exactly where the suburban sprawl ends, legally anchoring the MTA's focus to the city core.
+This creates a high-density, heavily funded urban transit grid that terminates exactly where the suburban sprawl ends, legally anchoring the EMTA's focus to the city core.
 
 The Commute Trip Reduction (CTR) Reality
 Because the urbanized zone of Eldridge County falls under Washington State's Growth Management Act, the Commute Trip Reduction (CTR) law is in full effect. The state mandates that any large employer (typically 100+ employees) located in a heavy-traffic zone must actively implement programs to reduce single-occupant vehicle commuting.
@@ -1801,11 +1801,11 @@ For most massive corporate developers, CTR compliance is a game of doing the bar
 For the Sterling Revocable Trust, the CTR mandate is treated as a moral and operational baseline.
 
 The Sterling Transit Doctrine
-The LLC does not view the MTA as a municipal charity; they view it as the lifeblood of their 135-story vertical city. Therefore, the family's approach to the CTR mandate is uncompromising:
+The LLC does not view the EMTA as a municipal charity; they view it as the lifeblood of their 135-story vertical city. Therefore, the family's approach to the CTR mandate is uncompromising:
 
-Universal Coverage: Every single employee of Sterling Plaza LLC—from Susan's heavy-duty maintenance contractors in the sub-basements to Ashley, the Chairwoman of the Board—is provided a fully funded, unlimited MTA transit pass.
+Universal Coverage: Every single employee of Sterling Plaza LLC—from Susan's heavy-duty maintenance contractors in the sub-basements to Ashley, the Chairwoman of the Board—is provided a fully funded, unlimited EMTA transit pass.
 
-The Anti-Discount Rule: When Amanda Kensington set up the corporate transit accounts with the MTA, she explicitly banned the LLC from accepting bulk corporate discounts. The Sterling LLC pays the absolute, full retail price for every single CTR pass they issue. They refuse to let the transit authority lose a single cent of revenue to subsidize a billionaire estate's operating costs.
+The Anti-Discount Rule: When Amanda Kensington set up the corporate transit accounts with the EMTA, she explicitly banned the LLC from accepting bulk corporate discounts. The Sterling LLC pays the absolute, full retail price for every single CTR pass they issue. They refuse to let the transit authority lose a single cent of revenue to subsidize a billionaire estate's operating costs.
 
 The Small Business Subsidy (The Umbrella Effect)
 The most aggressive aspect of the family’s transit doctrine is how they treat the smaller tenants in their building.
@@ -1814,9 +1814,9 @@ Sterling Plaza is filled with massive anchor tenants on the commercial tiers, bu
 
 The Sterling cousins refuse to let those essential workers fall through the cracks of state bureaucracy.
 
-The Rent Offset: Instead of buying the passes directly for non-LLC employees (which would create a logistical and tax nightmare), Amanda engineered a brilliant lease addendum. If a small-business tenant voluntarily chooses to provide full-price MTA transit passes to their staff, the Sterling LLC automatically applies a specialized "Transit Offset Subsidy" to their monthly rent.
+The Rent Offset: Instead of buying the passes directly for non-LLC employees (which would create a logistical and tax nightmare), Amanda engineered a brilliant lease addendum. If a small-business tenant voluntarily chooses to provide full-price EMTA transit passes to their staff, the Sterling LLC automatically applies a specialized "Transit Offset Subsidy" to their monthly rent.
 
-The Result: The LLC effectively absorbs the financial burden for the small businesses. The coffee shop baristas and boutique receptionists get free, unlimited transit passes, the MTA receives full-price revenue for every rider, and the Sterling family quietly bankrolls the entire operation through targeted rent reductions.
+The Result: The LLC effectively absorbs the financial burden for the small businesses. The coffee shop baristas and boutique receptionists get free, unlimited transit passes, the EMTA receives full-price revenue for every rider, and the Sterling family quietly bankrolls the entire operation through targeted rent reductions.
 
 By operating this way, the family ensures that almost everyone who steps foot in the tower—whether they work for the Board or pour coffee in the lobby—is a fully funded, active stakeholder in the regional transit grid.
 
@@ -1854,9 +1854,9 @@ Amanda does not write this as the LLC "buying" the passes for the tenant's emplo
 
 Instead, she drafts it as a Conditional Rent Abatement.
 
-The Execution: The small business (e.g., the lobby coffee roaster) purchases the full-price transit passes directly from the MTA, maintaining their own corporate account.
+The Execution: The small business (e.g., the lobby coffee roaster) purchases the full-price transit passes directly from the EMTA, maintaining their own corporate account.
 
-The Ledger: At the end of the month, the tenant submits their MTA receipt to the 15th-floor landlord's office. Amanda’s accounting team verifies the receipt and applies an exact, dollar-for-dollar credit to the tenant's next monthly rent invoice.
+The Ledger: At the end of the month, the tenant submits their EMTA receipt to the 15th-floor landlord's office. Amanda’s accounting team verifies the receipt and applies an exact, dollar-for-dollar credit to the tenant's next monthly rent invoice.
 
 The Shield: By keeping the transaction strictly between the rent ledger and the tenant’s verifiable expenses, Amanda ensures the LLC never touches the passes directly, shielding the Trust from any administrative liability.
 
@@ -1925,13 +1925,13 @@ To answer your question: Yes, it is entirely legal. In fact, in Washington State
 
 In the real-world Puget Sound region, agencies like King County Metro and Pierce Transit operate programs specifically called the "ORCA Multifamily Development Passport". It is designed exactly for this scenario: property developers and landlords purchase annual transit passes in bulk to offer as a built-in amenity for every residential unit in their building.
 
-Here is how Amanda and the LLC execute this inside the Sterling Plaza universe, rolling it out as the MTA Residential Passport.
+Here is how Amanda and the LLC execute this inside the Sterling Plaza universe, rolling it out as the EMTA Residential Passport.
 
 1. The Apartment Tiers (The Renters)
 
-For the residential rental floors, the execution is seamless. Amanda simply writes the MTA Residential Passport into the standard lease agreement as a complimentary building amenity.
+For the residential rental floors, the execution is seamless. Amanda simply writes the EMTA Residential Passport into the standard lease agreement as a complimentary building amenity.
 
-When a tenant signs a lease for an apartment, they are handed the keys to their unit and a fully loaded MTA transit card.
+When a tenant signs a lease for an apartment, they are handed the keys to their unit and a fully loaded EMTA transit card.
 
 The LLC pays the transit authority the annual per-unit flat rate for these passes. Because the Sterling Trust refuses discounts, they pay full freight, aggressively funding the transit system with residential money.
 
@@ -1941,7 +1941,7 @@ For the high-end condominium floors where residents actually own their units, th
 
 The Sterling family undoubtedly maintains heavy influence (if not outright control) over the building's Master Homeowners Association (HOA).
 
-Amanda works with the HOA Board to make the MTA Residential Passport a mandatory, community-wide amenity. The cost of the transit pass is simply baked into the monthly HOA dues.
+Amanda works with the HOA Board to make the EMTA Residential Passport a mandatory, community-wide amenity. The cost of the transit pass is simply baked into the monthly HOA dues.
 
 This means even the multi-millionaires buying penthouses near the top of the tower are automatically issued heavy-rail and bus passes, legally binding them to the regional transit grid.
 
@@ -1949,9 +1949,9 @@ The Ultimate Political Leverage
 
 Extending this to the residential tiers is the final masterstroke of the Sterling family's transit doctrine.
 
-When Ashley walks into the MTA Boardroom, she doesn't just represent a corporate employer. Because every commercial tenant, every small-business barista, every apartment renter, and every condo owner in the 135-story monolith holds a fully funded transit pass, the Sterling family is practically printing ridership numbers for the city.
+When Ashley walks into the EMTA Boardroom, she doesn't just represent a corporate employer. Because every commercial tenant, every small-business barista, every apartment renter, and every condo owner in the 135-story monolith holds a fully funded transit pass, the Sterling family is practically printing ridership numbers for the city.
 
-Thousands of people live and work in that tower. By ensuring that every single one of them is financially tied to the MTA, the family transforms Sterling Plaza from a standard skyscraper into a self-contained, massively funded voting bloc. When the family speaks about transit maintenance, they aren't just advocating for themselves—they are speaking on behalf of a vertical city that funds a massive percentage of the transit authority's operating budget.
+Thousands of people live and work in that tower. By ensuring that every single one of them is financially tied to the EMTA, the family transforms Sterling Plaza from a standard skyscraper into a self-contained, massively funded voting bloc. When the family speaks about transit maintenance, they aren't just advocating for themselves—they are speaking on behalf of a vertical city that funds a massive percentage of the transit authority's operating budget.
 
 ---
 
@@ -1965,27 +1965,27 @@ Gemini said
 
 Yes, that is exactly the real-world blueprint. You have successfully engineered the Sterling Plaza version of the U-PASS.
 
-Just like the University of Washington bakes the mandatory U-PASS fee directly into student tuition and employee benefits, loading the ORCA transit chip directly onto the physical Husky Card, Amanda Kensington has legally baked the MTA transit pass directly into the operational DNA of the skyscraper.
+Just like the University of Washington bakes the mandatory U-PASS fee directly into student tuition and employee benefits, loading the ORCA transit chip directly onto the physical Husky Card, Amanda Kensington has legally baked the EMTA transit pass directly into the operational DNA of the skyscraper.
 
 Here is how that U-PASS model translates into the narrative of the Sterling universe:
 
 NARRATIVE LORE: The "Sterling Pass" Infrastructure
 
 The Single-Card Ecosystem
-Just like a UW student uses one Husky Card to enter their dorm, access the library, and tap onto the Link Light Rail, the Sterling family does not hand out separate, flimsy plastic MTA cards to their tenants. They integrate the transit access directly into the building's core security hardware.
+Just like a UW student uses one Husky Card to enter their dorm, access the library, and tap onto the Link Light Rail, the Sterling family does not hand out separate, flimsy plastic EMTA cards to their tenants. They integrate the transit access directly into the building's core security hardware.
 
-Because Abigail runs the Quantum Enterprise network and Chelsea builds the physical hardware, they would collaborate with the MTA to embed the transit system's secure RFID/NFC chips directly into the Sterling Plaza Access Credentials.
+Because Abigail runs the Quantum Enterprise network and Chelsea builds the physical hardware, they would collaborate with the EMTA to embed the transit system's secure RFID/NFC chips directly into the Sterling Plaza Access Credentials.
 
-The Physical Credential: For residents and commercial employees, their heavy, metal-core Sterling Plaza keycard—the same card they use to swipe into their office suites, the B1 bike lockers, or the residential elevators—is simultaneously their MTA fare card.
+The Physical Credential: For residents and commercial employees, their heavy, metal-core Sterling Plaza keycard—the same card they use to swipe into their office suites, the B1 bike lockers, or the residential elevators—is simultaneously their EMTA fare card.
 
-The Digital Credential: For the tech-forward tenants (and the Sterling family themselves), Abigail virtualizes the transit credential into Apple Wallet and Google Wallet. When Donald rolls up to the B8 turnstile, he doesn't even need a physical card; he just taps his Apple Watch or his iPhone, and the turnstile reads the integrated MTA/Sterling credential.
+The Digital Credential: For the tech-forward tenants (and the Sterling family themselves), Abigail virtualizes the transit credential into Apple Wallet and Google Wallet. When Donald rolls up to the B8 turnstile, he doesn't even need a physical card; he just taps his Apple Watch or his iPhone, and the turnstile reads the integrated EMTA/Sterling credential.
 
 The Psychology of the Embedded Pass
 This is where the U-PASS model becomes a weapon for mass transit adoption.
 
 If a corporate landlord hands an employee a separate, secondary transit card, the employee might throw it in a desk drawer and forget about it. But if the transit pass is literally hard-coded into the only badge that allows them to enter their office or their apartment, they carry it with them everywhere.
 
-By tying the MTA pass to the building's security credentials, the Sterling cousins fundamentally alter the psychology of the 135-story tower. Transit stops being an "alternative option" and becomes the default, built-in operating system of the vertical city.
+By tying the EMTA pass to the building's security credentials, the Sterling cousins fundamentally alter the psychology of the 135-story tower. Transit stops being an "alternative option" and becomes the default, built-in operating system of the vertical city.
 
 The Financial Mirror
 
@@ -1995,12 +1995,12 @@ UW Model: Students pay for it via mandatory tuition fees, and the university sub
 
 Sterling Model: Condo owners pay for it via mandatory HOA dues, apartment renters have it baked into their lease, and the Sterling LLC completely subsidizes it for their own employees and small-business tenants.
 
-By recreating the U-PASS on a corporate, multi-billion-dollar scale, the family guarantees that their skyscraper pumps a massive, uninterrupted stream of revenue into the Meridian Transit Authority, giving them the absolute moral and financial authority to demand platform screen doors, fixed escalators, and zero-threshold accessibility across the entire city.
+By recreating the U-PASS on a corporate, multi-billion-dollar scale, the family guarantees that their skyscraper pumps a massive, uninterrupted stream of revenue into the Eldridge–Meridian Transit Authority, giving them the absolute moral and financial authority to demand platform screen doors, fixed escalators, and zero-threshold accessibility across the entire city.
 
 ---
 
 **User:**
-Yes, that's perfect. The Sterling Card (which acts as your access to the tower: unlocking doors and elevators that you have credentials for) also has an MTA RFID baked right into it. (using U-PASS as our real world example)
+Yes, that's perfect. The Sterling Card (which acts as your access to the tower: unlocking doors and elevators that you have credentials for) also has an EMTA RFID baked right into it. (using U-PASS as our real world example)
 
 ---
 
@@ -2010,7 +2010,7 @@ Yes, that's perfect. The Sterling Card (which acts as your access to the tower: 
 ---
 
 **User:**
-Now we need a name for the MTA card. So, for The Sterling Card, it would be advertised as {$mta-card-name} is right there on your Sterling Card and is valid for full fare on ALL MTA services. We can lean on how UW Seattle advertises using your Husky Card on the bus or train as ORCA is embedded. Same premise with the Sterling Card.
+Now we need a name for the EMTA card. So, for The Sterling Card, it would be advertised as {$mta-card-name} is right there on your Sterling Card and is valid for full fare on ALL EMTA services. We can lean on how UW Seattle advertises using your Husky Card on the bus or train as ORCA is embedded. Same premise with the Sterling Card.
 
 ---
 
@@ -2019,7 +2019,7 @@ Gemini said
 
 This is the perfect way to seamlessly integrate the University of Washington model into the corporate architecture of the tower.
 
-In the real world, the transit card for the Puget Sound region is the ORCA card. To ground the Meridian Transit Authority firmly in the Pacific Northwest aesthetic, the MTA’s region-wide fare system should be called CASCADE.
+In the real world, the transit card for the Puget Sound region is the ORCA card. To ground the Eldridge–Meridian Transit Authority firmly in the Pacific Northwest aesthetic, the EMTA’s region-wide fare system should be called CASCADE.
 
 Here is how Amanda and Abigail structure the branding, the tech, and the internal marketing for the 135-story monolith:
 
@@ -2034,7 +2034,7 @@ Just as the University of Washington brands their specific transit subsidy as th
 3. The Physical Hardware (The Sterling Card)
 The actual piece of hardware the tenants carry is The Sterling Card—a heavy, metal-core RFID credential used to unlock office suites, access the B1 bike lockers, and operate the residential elevators. This is the equivalent of the UW Husky Card.
 
-Because Abigail engineered the building's Quantum Enterprise security to interface directly with the MTA's API, the transit chip is hard-coded into the building's master key.
+Because Abigail engineered the building's Quantum Enterprise security to interface directly with the EMTA's API, the transit chip is hard-coded into the building's master key.
 
 The Tower's Internal Marketing Copy
 
@@ -2042,17 +2042,17 @@ When a new commercial tenant signs a lease, or a new resident moves into an apar
 
 The Sterling Pass: Your City, Unlocked.
 
-The Sterling Pass is a transit pass and so much more. Loaded right onto your Sterling Card, the Sterling Pass provides members with unlimited, fully funded rides on MTA heavy rail, regional buses, and the Eldridge Bay ferries.
+The Sterling Pass is a transit pass and so much more. Loaded right onto your Sterling Card, the Sterling Pass provides members with unlimited, fully funded rides on EMTA heavy rail, regional buses, and the Eldridge Bay ferries.
 
-You do not need a separate CASCADE Card. Your CASCADE transit chip is right there on your Sterling Card and is valid for full fare on ALL MTA services.
+You do not need a separate CASCADE Card. Your CASCADE transit chip is right there on your Sterling Card and is valid for full fare on ALL EMTA services.
 
-To ride, simply tap your Sterling Card on any CASCADE card reader at the B8 station turnstiles or at the front door of any MTA bus. Wait for the green light, and you are ready to ride.
+To ride, simply tap your Sterling Card on any CASCADE card reader at the B8 station turnstiles or at the front door of any EMTA bus. Wait for the green light, and you are ready to ride.
 
 The Executive Dogfooding Reality
 
 This branding perfectly executes the "dogfooding" philosophy for the family.
 
-When Donald, Mary, and Ashley board the #324 bus during one of their transit audits, they aren't fumbling for spare change or a flimsy, secondary plastic transit card. Donald simply rolls his manual wheelchair up the ADA ramp and taps his master 133rd-floor Sterling Card against the MTA's CASCADE reader.
+When Donald, Mary, and Ashley board the #324 bus during one of their transit audits, they aren't fumbling for spare change or a flimsy, secondary plastic transit card. Donald simply rolls his manual wheelchair up the ADA ramp and taps his master 133rd-floor Sterling Card against the EMTA's CASCADE reader.
 
 The reader beeps, the green light flashes, and the bus driver instantly recognizes that the billionaire Board of Directors is riding the exact same system, using the exact same technology, as the rest of the city.
 
@@ -2066,7 +2066,7 @@ CASCADE: I love that branding. Could we make it be an initialism? Similar to how
 **Model:**
 Gemini said
 
-Just like "ORCA" stands for One Regional Card for All, the Meridian Transit Authority needs a backronym that sounds exactly like it was debated in a municipal transit committee for six months before being approved.
+Just like "ORCA" stands for One Regional Card for All, the Eldridge–Meridian Transit Authority needs a backronym that sounds exactly like it was debated in a municipal transit committee for six months before being approved.
 
 Here is the official government initialism for the system, designed to perfectly capture that bureaucratic tone while spelling out a word synonymous with the Pacific Northwest:
 
@@ -2080,15 +2080,15 @@ Express
 
 The Marketing Integration
 
-When a new commercial tenant signs a lease or a resident moves into the tower, Abigail deploys the educational marketing copy across the massive interactive directories in the B5 transit concourse. Because she uses her custom, database-free Stardust Engine CMS to push the updates instantly without relying on a bloated backend, the copy seamlessly blends the MTA's rigid municipal acronym with the building's private security infrastructure:
+When a new commercial tenant signs a lease or a resident moves into the tower, Abigail deploys the educational marketing copy across the massive interactive directories in the B5 transit concourse. Because she uses her custom, database-free Stardust Engine CMS to push the updates instantly without relying on a bloated backend, the copy seamlessly blends the EMTA's rigid municipal acronym with the building's private security infrastructure:
 
 The Sterling Pass: Your City, Unlocked.
 
-The Sterling Pass is your built-in transit subsidy. Loaded directly onto your Sterling Card, the Sterling Pass provides members with unlimited, fully funded rides on the MTA's heavy rail, regional buses, and the Eldridge Bay ferries.
+The Sterling Pass is your built-in transit subsidy. Loaded directly onto your Sterling Card, the Sterling Pass provides members with unlimited, fully funded rides on the EMTA's heavy rail, regional buses, and the Eldridge Bay ferries.
 
-You do not need a separate C.A.S.C.A.D.E. (Coordinated Area Smart Card for All Destinations & Express) Card. Your CASCADE transit chip is securely integrated directly into your Sterling Card and is valid for full fare on ALL MTA services.
+You do not need a separate C.A.S.C.A.D.E. (Coordinated Area Smart Card for All Destinations & Express) Card. Your CASCADE transit chip is securely integrated directly into your Sterling Card and is valid for full fare on ALL EMTA services.
 
-To ride, simply tap your Sterling Card on any CASCADE card reader at the B8 station turnstiles or at the front door of any MTA bus. Wait for the green light, and you are ready to ride.
+To ride, simply tap your Sterling Card on any CASCADE card reader at the B8 station turnstiles or at the front door of any EMTA bus. Wait for the green light, and you are ready to ride.
 
 Defining the acronym adds a massive layer of realism to the universe. It highlights that the Sterling family is forcing their multi-billion dollar private enterprise to effortlessly interface with the exact same bureaucratic systems the rest of the city relies on.
 
@@ -2171,7 +2171,7 @@ Want to figure out how the tower handles parking?
 ---
 
 **User:**
-Already answered: Parking at the tower is on Levels B1 and B2, and is insanely expensive and in very limited supply. More than likely, you are NOT getting a parking space at the tower. Meanwhile, MTA commuter lots are cheap or free, depending on how far from Downtown you are (the further you are from Downtown, the cheaper the commuter lot is, and the furthest rides from Downtown have free commuter lots).
+Already answered: Parking at the tower is on Levels B1 and B2, and is insanely expensive and in very limited supply. More than likely, you are NOT getting a parking space at the tower. Meanwhile, EMTA commuter lots are cheap or free, depending on how far from Downtown you are (the further you are from Downtown, the cheaper the commuter lot is, and the furthest rides from Downtown have free commuter lots).
 
 ---
 
@@ -2203,7 +2203,7 @@ The Architecture of Discouragement
 Sterling Plaza is structurally hostile to the single-occupant vehicle. Because the majority of people entering the tower are arriving by train or by bus, the building does not waste premium subterranean real estate on sprawling, multi-level parking decks.  
 MD
 
-The only parking available in the entire 135-story monolith is restricted to Levels B1 and B2. This ultra-expensive, limited-capacity subterranean parking is designed strictly for high-net-worth residents and VIPs. The tower's infrastructure actively pushes everyday commuters away from the downtown core, forcing them to utilize the MTA's commuter lots—which scale from cheap to entirely free the further out into the suburbs a driver parks.  
+The only parking available in the entire 135-story monolith is restricted to Levels B1 and B2. This ultra-expensive, limited-capacity subterranean parking is designed strictly for high-net-worth residents and VIPs. The tower's infrastructure actively pushes everyday commuters away from the downtown core, forcing them to utilize the EMTA's commuter lots—which scale from cheap to entirely free the further out into the suburbs a driver parks.  
 MD
 
 
@@ -2253,7 +2253,7 @@ MD
 To catch a train, everyone—from corporate tenants to the Chairwoman of the LLC—must walk past the food court and retail spaces, approach the sprawling line of fare-control gates, and tap their Sterling Cards against the CASCADE readers.
 
 Descending to the Rails
-Once cleared through Fare Control into the paid transit zone, passengers must transition to the heavy-duty infrastructure managed by the Meridian Transit Authority. From B8, commuters rely on the transit-grade escalators or the dedicated, high-capacity MTA elevators to descend deeper into the subterranean matrix:
+Once cleared through Fare Control into the paid transit zone, passengers must transition to the heavy-duty infrastructure managed by the Eldridge–Meridian Transit Authority. From B8, commuters rely on the transit-grade escalators or the dedicated, high-capacity EMTA elevators to descend deeper into the subterranean matrix:
 
 Level B9 (Upper Platforms): Serves the primary heavy-rail lines running through the station core.  
 MD
@@ -2266,7 +2266,7 @@ This hard architectural stop ensures that even with their absolute ownership of 
 ---
 
 **User:**
-* Level B8: Metro Concourse, Fare Control, Ticket Vending Machines, and the subterranean mall's food court // On the LLC's side of the property, we see the family running its Your City, Unlocked marketing campaign (because it's specific to the Sterling Card and Sterling Pass, not a campaign of the MTA)
+* Level B8: Metro Concourse, Fare Control, Ticket Vending Machines, and the subterranean mall's food court // On the LLC's side of the property, we see the family running its Your City, Unlocked marketing campaign (because it's specific to the Sterling Card and Sterling Pass, not a campaign of the EMTA)
 
 ---
 
@@ -2304,9 +2304,9 @@ The B8 mezzanine is the massive transitional floor. It is physically divided int
 
 The LLC's Domain (The Free Area): Before commuters hit the fare gates, they are walking on Sterling Trust property. This area houses the sprawling, multi-tenant food court and retail kiosks, all operating under Ashley’s strict commercial real estate leases.
 
-The Marketing War: This is where Abigail deploys the family's transit activism. The massive digital directories are not running municipal MTA ads; they are running Abigail's custom Stardust Engine CMS. This is where the glossy, high-energy "Your City, Unlocked" campaign plays. The screens aggressively remind the building's tenants that they don't need a standalone CASCADE card or an I-5 commute—their metal Sterling Card is their premium pass to bypass the gridlock.
+The Marketing War: This is where Abigail deploys the family's transit activism. The massive digital directories are not running municipal EMTA ads; they are running Abigail's custom Stardust Engine CMS. This is where the glossy, high-energy "Your City, Unlocked" campaign plays. The screens aggressively remind the building's tenants that they don't need a standalone CASCADE card or an I-5 commute—their metal Sterling Card is their premium pass to bypass the gridlock.
 
-The MTA's Domain (The Paid Area): A sprawling array of fare-control gates visually divides the concourse. Once a commuter taps their card and walks through the turnstiles, they enter municipal territory.
+The EMTA's Domain (The Paid Area): A sprawling array of fare-control gates visually divides the concourse. Once a commuter taps their card and walks through the turnstiles, they enter municipal territory.
 
 The Infrastructure: This area houses the Ticket Vending Machines (TVMs), the municipal transit police kiosks, and the massive banks of transit-grade escalators and heavy-duty, Arthur-mandated ADA elevators that dive down to the platforms.
 
@@ -2352,13 +2352,13 @@ Here is the updated breakdown for the Level B8 Concourse Architecture to drop di
 NARRATIVE LORE: Level B8 (The Concourse Architecture)
 1. The Unpaid Concourse (The Public Mixing Zone)
 
-This is the sprawling, high-foot-traffic area accessible to anyone coming down from the street-level elevators, the upper tower lobbies, or the B5–B7 subterranean Under-Mall. It is a shared operational environment where the LLC's commercial footprint meets the MTA's transit services:
+This is the sprawling, high-foot-traffic area accessible to anyone coming down from the street-level elevators, the upper tower lobbies, or the B5–B7 subterranean Under-Mall. It is a shared operational environment where the LLC's commercial footprint meets the EMTA's transit services:
 
 The LLC Commercial Core: Houses the sprawling food court, independent coffee kiosks, and retail storefronts under Ashley’s real estate management.
 
 The "Your City, Unlocked" Campaign: Abigail’s custom Stardust Engine CMS runs the campaign on the massive digital directory screens throughout this unpaid area. It hits office workers, shoppers, and tourists at the exact moment they are walking toward the trains, reminding them that their Sterling Pass is already loaded and ready to bypass I-5.
 
-The MTA Ticketing Bank: Situated along the concourse walls near the entrance to the gate line. This area contains the MTA Ticket Vending Machines (TVMs), balance-checking kiosks, Add-Fare machines, and the human-staffed MTA Customer Service booth. Commuters purchase new CASCADE cards, reload their passes, or resolve fare issues here before attempting to enter the platforms.
+The EMTA Ticketing Bank: Situated along the concourse walls near the entrance to the gate line. This area contains the EMTA Ticket Vending Machines (TVMs), balance-checking kiosks, Add-Fare machines, and the human-staffed EMTA Customer Service booth. Commuters purchase new CASCADE cards, reload their passes, or resolve fare issues here before attempting to enter the platforms.
 
 2. The Fare-Control Line (The Gate Array)
 
@@ -2370,7 +2370,7 @@ The secured zone directly behind the fare gates. This area is stripped of commer
 
 Platform Escalators & Stairs: High-capacity, transit-grade escalators and wide concrete stairwells diving down to Level B9 (Red/Yellow Lines) and Level B10 (Orange/Silver/Blue Lines).
 
-The MTA Transit Elevators: The dedicated, heavy-duty ADA elevators mandated by Arthur Sterling in the 1960s, providing direct, level-boarding access down to the subterranean platforms below.
+The EMTA Transit Elevators: The dedicated, heavy-duty ADA elevators mandated by Arthur Sterling in the 1960s, providing direct, level-boarding access down to the subterranean platforms below.
 
 Real-Time Passenger Information: Overhead LED displays showing live arrival/departure times, train lengths, and platform assignments for all five intersecting Metro lines.
 
@@ -2552,7 +2552,7 @@ By weaving I-96 into this landscape, you have created a flawless transit corrido
 ---
 
 **User:**
-Ok, looking at the map: I'm essentially replacing Skagit County with our fictional Eldridge County. And we're replacing SKAT (Skagit Transit) with the MTA. Anacortes does pay the 0.9% PTBA tax as it is a part of the Metro area. The orange line terminates at the Anacortes Ferry Terminal, where numerous bus and ferry connections can be made. Evergreen Marine Ferries to San Juan County as well as international ferries to Sidney, BC (and advertised as a link to Victoria, BC).
+Ok, looking at the map: I'm essentially replacing Skagit County with our fictional Eldridge County. And we're replacing SKAT (Skagit Transit) with the EMTA. Anacortes does pay the 0.9% PTBA tax as it is a part of the Metro area. The orange line terminates at the Anacortes Ferry Terminal, where numerous bus and ferry connections can be made. Evergreen Marine Ferries to San Juan County as well as international ferries to Sidney, BC (and advertised as a link to Victoria, BC).
 
 ---
 
@@ -2562,7 +2562,7 @@ Ok, looking at the map: I'm essentially replacing Skagit County with our fiction
 ---
 
 **User:**
-Evergreen Marine is the in-universe Washington State Ferry. Who operates the ferry to Sidney, BC? (not the MTA I know that)
+Evergreen Marine is the in-universe Washington State Ferry. Who operates the ferry to Sidney, BC? (not the EMTA I know that)
 
 ---
 
@@ -2570,7 +2570,7 @@ Evergreen Marine is the in-universe Washington State Ferry. Who operates the fer
 Gemini said
 GEOGRAPHIC LORE: The Anacortes Intermodal Hub
 
-Replacing Skagit County with Eldridge County is a brilliant municipal maneuver. Having Anacortes pay the 0.9% PTBA tax perfectly grounds the region in Pacific Northwest civic reality, explaining exactly why the MTA's heavy-rail Orange Line was legally permitted to push so far west to terminate right at the water.
+Replacing Skagit County with Eldridge County is a brilliant municipal maneuver. Having Anacortes pay the 0.9% PTBA tax perfectly grounds the region in Pacific Northwest civic reality, explaining exactly why the EMTA's heavy-rail Orange Line was legally permitted to push so far west to terminate right at the water.
 
 This turns the Anacortes Ferry Terminal into a colossal intermodal transit hub where heavy rail, local bus networks, and international maritime borders all collide.
 
@@ -2609,9 +2609,9 @@ NARRATIVE LORE: The CASCADE / Evergreen Marine Divide
 The Jurisdictional Nightmare
 In the real world, Washington State Ferries seamlessly accepts ORCA for walk-on passengers. But in this universe, the lack of CASCADE integration at the Evergreen Marine terminals is one of the most infamous, aggressively debated bureaucratic failures in the Pacific Northwest.
 
-The friction stems from a massive jurisdictional turf war. The Meridian Transit Authority (MTA) and the CASCADE system are funded entirely by Eldridge County's 0.9% PTBA sales tax. However, Evergreen Marine is a State-level agency (operating under the Washington State Department of Transportation).
+The friction stems from a massive jurisdictional turf war. The Eldridge–Meridian Transit Authority (EMTA) and the CASCADE system are funded entirely by Eldridge County's 0.9% PTBA sales tax. However, Evergreen Marine is a State-level agency (operating under the Washington State Department of Transportation).
 
-When the MTA proposed integrating CASCADE readers at the ferry turnstiles, Evergreen Marine demanded an exorbitant percentage of the fare revenue to process the taps, claiming their maritime operating costs were drastically higher than heavy rail. Amanda Sterling and the MTA Board flatly refused to subsidize a state agency with county tax dollars, leading to a permanent, localized cold war.
+When the EMTA proposed integrating CASCADE readers at the ferry turnstiles, Evergreen Marine demanded an exorbitant percentage of the fare revenue to process the taps, claiming their maritime operating costs were drastically higher than heavy rail. Amanda Sterling and the EMTA Board flatly refused to subsidize a state agency with county tax dollars, leading to a permanent, localized cold war.
 
 The San Juan Island Contention
 This bureaucratic stalemate is most fiercely felt on the San Juan Island and Friday Harbor runs.
@@ -2621,7 +2621,7 @@ Because Friday Harbor is located in San Juan County—which is entirely outside 
 The Commuter Bottleneck at Anacortes
 For the everyday commuter, this creates a maddening infrastructural wall right at the water's edge.
 
-A commuter can glide seamlessly from Downtown Meridian City to the Anacortes Ferry Terminal on the high-speed Orange Line, entirely funded by their Sterling Pass or CASCADE card. But the absolute second they step off the MTA platform and walk into the Evergreen Marine terminal to catch the Friday Harbor ferry, their smart card becomes a useless piece of plastic.
+A commuter can glide seamlessly from Downtown Meridian City to the Anacortes Ferry Terminal on the high-speed Orange Line, entirely funded by their Sterling Pass or CASCADE card. But the absolute second they step off the EMTA platform and walk into the Evergreen Marine terminal to catch the Friday Harbor ferry, their smart card becomes a useless piece of plastic.
 
 Instead of a seamless "tap and go" experience, commuters are abruptly forced to queue up in massive lines to interact with Evergreen Marine’s clunky, late-1990s legacy ticketing kiosks, or buy paper tickets from a human cashier.
 
@@ -2680,7 +2680,7 @@ Bypass the I-96 backups and walk right onto the ferry... Your CASCADE chip is ri
 
 By pushing tenants to walk onto the ferry, the Sterling Trust is actively starving Evergreen Marine of their precious, high-margin vehicle fares, effectively using the transit grid to legally siphon money away from the state.
 
-How do you want Abigail and the MTA Board to retaliate when the state intentionally lets the Friday Harbor CASCADE readers break down during peak weekend travel?
+How do you want Abigail and the EMTA Board to retaliate when the state intentionally lets the Friday Harbor CASCADE readers break down during peak weekend travel?
 
 ---
 
@@ -2695,7 +2695,7 @@ I didn't say it was a misconception. I was just wondering if it was because ORCA
 ---
 
 **User:**
-So, our Evergreen Marine does NOT accept CASCADE. Eventually, ORCA and CASCADE will need to work out their differences, since MTA buses run into Everett Station for connections to Seattle.
+So, our Evergreen Marine does NOT accept CASCADE. Eventually, ORCA and CASCADE will need to work out their differences, since EMTA buses run into Everett Station for connections to Seattle.
 
 ---
 
@@ -2712,23 +2712,23 @@ But that brings us to the second, perhaps even larger infrastructural border war
 
 NARRATIVE LORE: The Everett Station Border War (CASCADE vs. ORCA)
 
-Because Eldridge County geographically replaces Skagit County, its southern border rubs directly up against Snohomish County. This means that to connect to the greater Seattle metropolitan area, MTA regional express buses must travel south down I-5 and terminate at Everett Station.
+Because Eldridge County geographically replaces Skagit County, its southern border rubs directly up against Snohomish County. This means that to connect to the greater Seattle metropolitan area, EMTA regional express buses must travel south down I-5 and terminate at Everett Station.
 
 This creates a massive, localized transit headache.
 
 The Dual-System Nightmare
-Everett Station is where the unstoppable force of the MTA meets the immovable object of the ORCA network.
+Everett Station is where the unstoppable force of the EMTA meets the immovable object of the ORCA network.
 
-The Northern Grid: A commuter riding down from Meridian City taps their Sterling Card/CASCADE pass to board the MTA Express bus.
+The Northern Grid: A commuter riding down from Meridian City taps their Sterling Card/CASCADE pass to board the EMTA Express bus.
 
 The Southern Grid: But the second they step off at Everett Station to catch the Sounder commuter train or a Sound Transit express bus into downtown Seattle, their CASCADE card is useless. They have to pull out a separate, Snohomish/King County ORCA card to continue their journey.
 
 In the real world, seamless regional transfers are the holy grail of public transit. In this universe, Everett Station is the "border crossing" between two competing tech infrastructures.
 
 The API Cold War
-Abigail and Diana probably view this as a personal insult to their software engineering. The MTA’s CASCADE infrastructure runs on Abigail’s flawless, custom-built Quantum Enterprise network, while the ORCA system is operated by an entirely different consortium of Puget Sound transit agencies.
+Abigail and Diana probably view this as a personal insult to their software engineering. The EMTA’s CASCADE infrastructure runs on Abigail’s flawless, custom-built Quantum Enterprise network, while the ORCA system is operated by an entirely different consortium of Puget Sound transit agencies.
 
-For years, the MTA has likely been trying to negotiate an API handshake with the ORCA Joint Board so that the two smart cards can talk to each other and share fare revenue on cross-county transfers. But bureaucracy being what it is, the negotiations are probably gridlocked in endless committees.
+For years, the EMTA has likely been trying to negotiate an API handshake with the ORCA Joint Board so that the two smart cards can talk to each other and share fare revenue on cross-county transfers. But bureaucracy being what it is, the negotiations are probably gridlocked in endless committees.
 
 The Executive Fix
 Until CASCADE and ORCA work out their differences, how does the Sterling LLC handle this for their corporate tenants?
@@ -2738,7 +2738,7 @@ If a high-level executive lives in Seattle but commutes north to work in the 135
 ---
 
 **User:**
-How about this: the MTA wanted to join ORCA but simply couldn’t come to an agreement to join the consortium. Thus, they developed CASCADE (fully intending to hopefully someday join ORCA). This includes funding an extension of TAPS Commuter Rail (in-universe Sounder) into Meridian and points north. This would mean the real life Sounder North line which is hardly used would be a bidirectional powerhouse of a rail line. But nope, an agreement could never be reached.
+How about this: the EMTA wanted to join ORCA but simply couldn’t come to an agreement to join the consortium. Thus, they developed CASCADE (fully intending to hopefully someday join ORCA). This includes funding an extension of TAPS Commuter Rail (in-universe Sounder) into Meridian and points north. This would mean the real life Sounder North line which is hardly used would be a bidirectional powerhouse of a rail line. But nope, an agreement could never be reached.
 
 ---
 
@@ -2747,22 +2747,22 @@ Gemini said
 
 In the real world, the Sounder North (N Line) is notorious in transit circles for its anemic ridership—often running at just a fraction of the South Line's numbers, constrained by limited one-way peak-hour runs, and historically hampered by its schedule.
 
-By having the MTA step in and inject massive capital to extend the line, you completely rewrite that infrastructure reality. It transforms a scenic but underutilized rail corridor into a massive transit artery.
+By having the EMTA step in and inject massive capital to extend the line, you completely rewrite that infrastructure reality. It transforms a scenic but underutilized rail corridor into a massive transit artery.
 
 NARRATIVE LORE: The TAPS Commuter Rail Expansion
 
 The ORCA Joint Board Rejection
-When Eldridge County established the MTA, they approached the ORCA Joint Board—the governing body consisting of agencies like Sound Transit, King County Metro, Community Transit, and Everett Transit—with a massive proposition. The MTA offered to fully fund the northern extension of the regional commuter rail network, pulling it past Everett and running it straight up the coast into Meridian City and beyond.
+When Eldridge County established the EMTA, they approached the ORCA Joint Board—the governing body consisting of agencies like Sound Transit, King County Metro, Community Transit, and Everett Transit—with a massive proposition. The EMTA offered to fully fund the northern extension of the regional commuter rail network, pulling it past Everett and running it straight up the coast into Meridian City and beyond.
 
-In exchange, the MTA wanted a full voting seat on the Joint Board and an equitable share of the regional cross-county fare revenue. The legacy Puget Sound transit agencies balked. They refused to cede governing power to the Sterling family's new transit empire, fearing the LLC's outsized influence. The negotiations stalled, the paperwork died in committee, and the MTA walked away from the ORCA consortium.
+In exchange, the EMTA wanted a full voting seat on the Joint Board and an equitable share of the regional cross-county fare revenue. The legacy Puget Sound transit agencies balked. They refused to cede governing power to the Sterling family's new transit empire, fearing the LLC's outsized influence. The negotiations stalled, the paperwork died in committee, and the EMTA walked away from the ORCA consortium.
 
 The Birth of CASCADE
-Refusing to be held back by King and Snohomish counties, the MTA built the CASCADE system entirely in-house.
+Refusing to be held back by King and Snohomish counties, the EMTA built the CASCADE system entirely in-house.
 
-However, they engineered the CASCADE backend with deliberate, passive-aggressive foresight. The architecture was built to be fully open and hardware-compatible with ORCA's existing RFID infrastructure. The MTA is essentially playing the long game—operating an independent, highly efficient fare network while leaving the digital door wide open. The moment the ORCA Joint Board caves and agrees to their terms, the MTA can bridge the two systems instantly.
+However, they engineered the CASCADE backend with deliberate, passive-aggressive foresight. The architecture was built to be fully open and hardware-compatible with ORCA's existing RFID infrastructure. The EMTA is essentially playing the long game—operating an independent, highly efficient fare network while leaving the digital door wide open. The moment the ORCA Joint Board caves and agrees to their terms, the EMTA can bridge the two systems instantly.
 
 The Rebirth of the North Line (TAPS Commuter Rail)
-Despite the fare-card war, the MTA still moved forward with the infrastructure investment. They poured massive capital into track upgrades and new station platforms, creating the TAPS (Transit Authority Puget Sound) Commuter Rail.
+Despite the fare-card war, the EMTA still moved forward with the infrastructure investment. They poured massive capital into track upgrades and new station platforms, creating the TAPS (Transit Authority Puget Sound) Commuter Rail.
 
 In your universe, the real-world Sounder North is no longer a struggling commute that only heads to Seattle in the morning and back to Everett in the afternoon. It is a bidirectional powerhouse. Trains run all day, in both directions, ferrying massive crowds of tech workers, corporate tenants, and tourists seamlessly between Seattle, Everett, Meridian City, and the Anacortes ferry terminals.
 
@@ -2771,7 +2771,7 @@ This creates a brilliantly frustrating reality for the everyday commuter, bringi
 
 Because TAPS Commuter Rail crosses county lines on a unified physical track but operates under a fractured digital fare system, Everett Station becomes the bureaucratic border crossing.
 
-The Penalty: If a rider boards in Seattle with their ORCA card, that fare is only legally valid up to Snohomish County. To ride past Everett into Eldridge County, they have to navigate the fare transition. If they forget, MTA fare enforcement officers walking the aisles in Meridian City will hit them with a massive fine, completely unsympathetic to the fact that they "already tapped in Seattle."
+The Penalty: If a rider boards in Seattle with their ORCA card, that fare is only legally valid up to Snohomish County. To ride past Everett into Eldridge County, they have to navigate the fare transition. If they forget, EMTA fare enforcement officers walking the aisles in Meridian City will hit them with a massive fine, completely unsympathetic to the fact that they "already tapped in Seattle."
 
 The Workaround: This requires commuters to hold two separate transit accounts—ORCA for the south, CASCADE for the north—and manage the transfers on their own until the two agencies finally figure out how to share revenue.
 
@@ -2780,7 +2780,7 @@ It is a perfect slice of Pacific Northwest bureaucratic tragedy. The physical tr
 ---
 
 **User:**
-Clarification: TAPS (Transit Authority of the Puget Sound) is my in-universe combo of the different agencies of the Central Puget Sound. TAPS Commuter Rail (in-universe Sounder): MTA was prepared to fund rail service north of Everett into Eldridge County to make it an all day bidirectional rail powerhouse. But nope agreement could be made so MTA walked away.
+Clarification: TAPS (Transit Authority of the Puget Sound) is my in-universe combo of the different agencies of the Central Puget Sound. TAPS Commuter Rail (in-universe Sounder): EMTA was prepared to fund rail service north of Everett into Eldridge County to make it an all day bidirectional rail powerhouse. But nope agreement could be made so EMTA walked away.
 
 ---
 
@@ -2796,16 +2796,16 @@ Here is how the lore shifts to reflect the failed rail expansion, turning the ga
 NARRATIVE LORE: The TAPS Commuter Rail Collapse
 
 The Billion-Dollar Pitch
-When the MTA first formed, they approached the TAPS consortium with a blank check. The Sterling LLC and Eldridge County were prepared to fully fund the massive northern expansion of the TAPS Commuter Rail. They wanted to drag the tracks out of Snohomish County, push them all the way up into Meridian City, and transform the anemic North Line into an all-day, bidirectional powerhouse of regional transit.
+When the EMTA first formed, they approached the TAPS consortium with a blank check. The Sterling LLC and Eldridge County were prepared to fully fund the massive northern expansion of the TAPS Commuter Rail. They wanted to drag the tracks out of Snohomish County, push them all the way up into Meridian City, and transform the anemic North Line into an all-day, bidirectional powerhouse of regional transit.
 
 The Dealbreaker
-The TAPS board—dominated by Seattle and King County interests—welcomed the money but completely balked at the terms. They refused to grant the MTA a proportionate voting seat on the TAPS executive board, and they outright refused to allow the Sterling Trust to audit the ORCA fare revenue distribution.
+The TAPS board—dominated by Seattle and King County interests—welcomed the money but completely balked at the terms. They refused to grant the EMTA a proportionate voting seat on the TAPS executive board, and they outright refused to allow the Sterling Trust to audit the ORCA fare revenue distribution.
 
-Amanda Kensington and the MTA Board didn't compromise; they simply closed their briefcases and walked away from the table.
+Amanda Kensington and the EMTA Board didn't compromise; they simply closed their briefcases and walked away from the table.
 
 The Aftermath: The "Dead Rail" at Everett
 
-Because the MTA pulled their funding, the northern expansion of the TAPS Commuter Rail died instantly.
+Because the EMTA pulled their funding, the northern expansion of the TAPS Commuter Rail died instantly.
 
 This directly preserves the real-world frustration of that specific train corridor:
 
@@ -2813,20 +2813,20 @@ The Ghost Train: Without the Eldridge County capital to upgrade the tracks and b
 
 The Abrupt Terminus: The rail line dies unceremoniously at Everett Station. For a tech worker or tourist trying to get from Seattle to the towering 135-story Sterling Plaza, the train simply dumps them out in Everett and leaves them stranded miles away from the Eldridge County border.
 
-The MTA's Brute-Force Solution: The I-5 Armada
+The EMTA's Brute-Force Solution: The I-5 Armada
 
-Arthur Sterling's descendants do not accept being stranded. When TAPS refused the rail expansion, the MTA immediately pivoted to a brute-force infrastructure solution to bypass the missing trains.
+Arthur Sterling's descendants do not accept being stranded. When TAPS refused the rail expansion, the EMTA immediately pivoted to a brute-force infrastructure solution to bypass the missing trains.
 
-The MTA Express Fleet
-Since they couldn't build heavy rail across the county line, the MTA purchased a massive, unified fleet of ultra-modern, high-capacity articulated buses. This is the MTA Regional Express.
+The EMTA Express Fleet
+Since they couldn't build heavy rail across the county line, the EMTA purchased a massive, unified fleet of ultra-modern, high-capacity articulated buses. This is the EMTA Regional Express.
 
-The Everett Bridge: Instead of a seamless train ride, commuters are forced into the "Everett Bridge." TAPS riders take the train up from Seattle, get off at Everett Station, and are immediately met by a wall of sleek, perfectly timed MTA Express buses waiting at the transit bays.
+The Everett Bridge: Instead of a seamless train ride, commuters are forced into the "Everett Bridge." TAPS riders take the train up from Seattle, get off at Everett Station, and are immediately met by a wall of sleek, perfectly timed EMTA Express buses waiting at the transit bays.
 
-The Digital Wall: This is exactly where the CASCADE and ORCA systems clash. The rider taps their ORCA card to leave the TAPS station, walks twenty feet, and taps their CASCADE card (or Sterling Pass) to board the MTA bus for the final, high-speed run up I-5 into Meridian City.
+The Digital Wall: This is exactly where the CASCADE and ORCA systems clash. The rider taps their ORCA card to leave the TAPS station, walks twenty feet, and taps their CASCADE card (or Sterling Pass) to board the EMTA bus for the final, high-speed run up I-5 into Meridian City.
 
-This reality perfectly fuels the "Your City, Unlocked" campaign. The Sterling cousins can look at the struggling, unidirectional TAPS rail line to the south and point out that while King County is paralyzed by bureaucratic infighting, the MTA’s completely independent heavy-rail and bus networks run flawlessly under their absolute control.
+This reality perfectly fuels the "Your City, Unlocked" campaign. The Sterling cousins can look at the struggling, unidirectional TAPS rail line to the south and point out that while King County is paralyzed by bureaucratic infighting, the EMTA’s completely independent heavy-rail and bus networks run flawlessly under their absolute control.
 
-How does the MTA handle bus transit in the mountains?
+How does the EMTA handle bus transit in the mountains?
 Yes
 
 ---
@@ -2866,11 +2866,11 @@ It also introduces a fantastic, highly realistic layer of corporate hypocrisy an
 
 The Irony of "Your City, Unlocked"
 
-The entire Your City, Unlocked campaign is built on the promise of escaping the soul-crushing gridlock of I-5 by utilizing the MTA’s subterranean heavy rail. But because TAPS (Transit Authority of the Puget Sound) completely failed to extend the commuter rail north, the Sterling family is forced to deploy a massive fleet of buses straight into the very traffic they advertise against.
+The entire Your City, Unlocked campaign is built on the promise of escaping the soul-crushing gridlock of I-5 by utilizing the EMTA’s subterranean heavy rail. But because TAPS (Transit Authority of the Puget Sound) completely failed to extend the commuter rail north, the Sterling family is forced to deploy a massive fleet of buses straight into the very traffic they advertise against.
 
-To Abigail and the MTA Board, the heavy rail is the utopia they built; the #5E and #5B buses are the brute-force, necessary evils required to bridge the gaps that the neighboring counties refused to fix.
+To Abigail and the EMTA Board, the heavy rail is the utopia they built; the #5E and #5B buses are the brute-force, necessary evils required to bridge the gaps that the neighboring counties refused to fix.
 
-Here is how the MTA structures these two critical arteries:
+Here is how the EMTA structures these two critical arteries:
 
 Route #5E: The Everett Express (The Southern Bridge)
 
@@ -2879,7 +2879,7 @@ This route is the heavily trafficked lifeline connecting Eldridge County to the 
 The Downtown Sweep: Just like Sound Transit express routes in downtown Seattle, the #5E does not start on the highway. It operates locally through the dense, rain-slicked streets of Downtown Meridian. It makes critical stops at major commercial hubs, including the dedicated curbside bus stop right outside Sterling Plaza's triple-height Grand Atrium.  
 MD
 
-The Metro Terminus: Before hitting the interstate, it makes a final sweep past the absolute southern terminus of the MTA heavy-rail network, swallowing up the last wave of commuters transferring off the trains.
+The Metro Terminus: Before hitting the interstate, it makes a final sweep past the absolute southern terminus of the EMTA heavy-rail network, swallowing up the last wave of commuters transferring off the trains.
 
 The I-5 Sprint: Once it clears the southern Metro terminus, the #5E drops the hammer. It merges onto I-5 South and runs entirely non-stop until it hits the transit bays at Everett Station.
 
@@ -2893,14 +2893,14 @@ The I-5 Sprint: Once it completes its local downtown circuit, it immediately hop
 
 The TAPS Parallel
 
-Basing this operational logic on Sound Transit's TAPS Express (where buses run local in a downtown core before converting to non-stop express routes for the long haul) makes the MTA feel like a deeply authentic, living transit agency.
+Basing this operational logic on Sound Transit's TAPS Express (where buses run local in a downtown core before converting to non-stop express routes for the long haul) makes the EMTA feel like a deeply authentic, living transit agency.
 
 It perfectly captures the reality of West Coast commuting: no matter how advanced your local train network is, eventually, everyone is forced to deal with Interstate 5.
 
 ---
 
 **User:**
-MTA had this grand idea of a bidirectional commuter rail system connecting Seattle, Everett, Meridian, Bellingham, and Vancouver, BC (but it never came to pass and TAPS is stuck with its existing Everett to Seattle commuter rail)
+EMTA had this grand idea of a bidirectional commuter rail system connecting Seattle, Everett, Meridian, Bellingham, and Vancouver, BC (but it never came to pass and TAPS is stuck with its existing Everett to Seattle commuter rail)
 
 ---
 
@@ -2909,44 +2909,44 @@ Gemini said
 
 This is the ultimate Pacific Northwest transit tragedy. It elevates the conflict from a localized squabble over fare cards into a massive, generational failure of regional infrastructure.
 
-By expanding the MTA's failed pitch all the way up to Vancouver, BC, you completely recontextualize why the Sterling cousins are so cynical about working with outside transit agencies. They didn't just try to fix Everett—they tried to build a masterpiece, and bureaucracy killed it.
+By expanding the EMTA's failed pitch all the way up to Vancouver, BC, you completely recontextualize why the Sterling cousins are so cynical about working with outside transit agencies. They didn't just try to fix Everett—they tried to build a masterpiece, and bureaucracy killed it.
 
 Here is how to lock this international heartbreak into your universe bible.
 
 NARRATIVE LORE: The "Cascadia Spine" Collapse
 
 The Grand International Vision
-When the MTA first established its heavy-rail dominance in Eldridge County, the Sterling Trust looked at the fractured, congested I-5 corridor and saw a massive engineering opportunity. They drafted a multi-billion dollar master plan to fund and build the ultimate Pacific Northwest transit artery: a high-speed, all-day, bidirectional commuter rail system connecting Seattle, Everett, Meridian City, Bellingham, and Vancouver, BC.
+When the EMTA first established its heavy-rail dominance in Eldridge County, the Sterling Trust looked at the fractured, congested I-5 corridor and saw a massive engineering opportunity. They drafted a multi-billion dollar master plan to fund and build the ultimate Pacific Northwest transit artery: a high-speed, all-day, bidirectional commuter rail system connecting Seattle, Everett, Meridian City, Bellingham, and Vancouver, BC.
 
-The MTA was prepared to front a staggering amount of the capital required to upgrade the tracks, purchase the rolling stock, and build the customs/border pre-clearance infrastructure at the Bellingham and Vancouver stations.
+The EMTA was prepared to front a staggering amount of the capital required to upgrade the tracks, purchase the rolling stock, and build the customs/border pre-clearance infrastructure at the Bellingham and Vancouver stations.
 
 The Death by Committee
 The project never even broke ground. It was slowly, methodically suffocated by a multi-jurisdictional nightmare.
 
-The TAPS Refusal: The TAPS Joint Board (representing Seattle and Everett) refused to integrate their existing southern tracks with the MTA's aggressive operational timelines, fearing the Sterling LLC was orchestrating a hostile takeover of King County's transit grid.
+The TAPS Refusal: The TAPS Joint Board (representing Seattle and Everett) refused to integrate their existing southern tracks with the EMTA's aggressive operational timelines, fearing the Sterling LLC was orchestrating a hostile takeover of King County's transit grid.
 
 The State & International Red Tape: WSDOT balked at the environmental reviews required for the northern Bellingham push, and the cross-border negotiations with Canadian rail authorities stalled out in endless federal committees.
 
-Amanda Kensington and the MTA Board spent years trying to cut through the red tape before finally realizing that the surrounding governments were more interested in protecting their own fiefdoms than actually solving regional gridlock. The MTA officially pulled their funding and walked away.
+Amanda Kensington and the EMTA Board spent years trying to cut through the red tape before finally realizing that the surrounding governments were more interested in protecting their own fiefdoms than actually solving regional gridlock. The EMTA officially pulled their funding and walked away.
 
 The Stagnant Reality
 
-The collapse of the Cascadia rail project left the region permanently scarred by "what could have been," creating a stark contrast between the MTA's territory and the outside world.
+The collapse of the Cascadia rail project left the region permanently scarred by "what could have been," creating a stark contrast between the EMTA's territory and the outside world.
 
 The TAPS Purgatory
-Because they rejected the MTA's funding, TAPS is permanently stuck with its existing, anemic commuter rail. The Everett-to-Seattle line remains a severely limited, peak-hour-only ghost train that fails to serve the modern, all-day needs of the regional workforce. They are trapped in 1990s-era transit logic because they refused the Sterling billions.
+Because they rejected the EMTA's funding, TAPS is permanently stuck with its existing, anemic commuter rail. The Everett-to-Seattle line remains a severely limited, peak-hour-only ghost train that fails to serve the modern, all-day needs of the regional workforce. They are trapped in 1990s-era transit logic because they refused the Sterling billions.
 
-The MTA's Brute-Force Rebound
+The EMTA's Brute-Force Rebound
 This monumental failure is the exact reason the #5E Everett Express and #5B Bellingham Express exist.
 
-To the Sterling family, those massive articulated buses are rolling monuments to government incompetence. Because TAPS and the state authorities killed the bidirectional rail spine, the MTA was forced to launch a massive fleet of diesel buses onto Interstate 5 to bridge the colossal gaps in the region's transit map.
+To the Sterling family, those massive articulated buses are rolling monuments to government incompetence. Because TAPS and the state authorities killed the bidirectional rail spine, the EMTA was forced to launch a massive fleet of diesel buses onto Interstate 5 to bridge the colossal gaps in the region's transit map.
 
 When a commuter boards the #5B in Downtown Meridian and gets stuck in highway traffic on the way to Bellingham, it reinforces the exact corporate philosophy of the 135-story tower: We tried to buy you a train, but the state made us buy a bus.
 
 ---
 
 **User:**
-Clarification: the Sterling family is NOT the MTA. They happen to have a seat on MTA’s board of directors
+Clarification: the Sterling family is NOT the EMTA. They happen to have a seat on EMTA’s board of directors
 
 ---
 
@@ -2955,51 +2955,51 @@ Gemini said
 
 That is a massive and vital clarification. It completely shifts the dynamic from a simple corporate monopoly to a much more complex, high-stakes game of political maneuvering.
 
-If the MTA is an independent public agency and the Sterling family simply holds a seat on the Board of Directors, it changes exactly how they wield their power. They aren't dictators of the transit grid; they are the heavily armed deep pockets sitting at the table, using their real estate and immense capital to aggressively steer municipal policy.
+If the EMTA is an independent public agency and the Sterling family simply holds a seat on the Board of Directors, it changes exactly how they wield their power. They aren't dictators of the transit grid; they are the heavily armed deep pockets sitting at the table, using their real estate and immense capital to aggressively steer municipal policy.
 
 Here is how we adjust the lore to reflect that crucial separation of power:
 
 NARRATIVE LORE: The Board Seat & The Power Dynamic
 
 The Sterling Influence (Not Ownership)
-The Meridian Transit Authority (MTA) is a public, tax-funded municipal agency. The Sterling family does not own it. However, because Arthur Sterling legally hijacked the downtown transit easement in the 1960s to force his elevator mandate, the family secured permanent, generational leverage over the agency.
+The Eldridge–Meridian Transit Authority (EMTA) is a public, tax-funded municipal agency. The Sterling family does not own it. However, because Arthur Sterling legally hijacked the downtown transit easement in the 1960s to force his elevator mandate, the family secured permanent, generational leverage over the agency.
 
-To ensure their 135-story vertical city—and the massive B8 station beneath it—is never compromised by municipal incompetence, the Sterling Trust maintains a permanent, highly influential seat on the MTA Board of Directors.
+To ensure their 135-story vertical city—and the massive B8 station beneath it—is never compromised by municipal incompetence, the Sterling Trust maintains a permanent, highly influential seat on the EMTA Board of Directors.
 
 The Dynamics of the Boardroom
-When Ashley or Amanda walks into an MTA board meeting, they are sitting alongside elected county officials, union representatives, and urban planners.
+When Ashley or Amanda walks into an EMTA board meeting, they are sitting alongside elected county officials, union representatives, and urban planners.
 
-They cannot unilaterally command the MTA to do whatever they want.
+They cannot unilaterally command the EMTA to do whatever they want.
 
-However, because the Sterling LLC controls the most critical transit hub in the city (Sterling Plaza) and holds the ability to privately fund massive infrastructure gaps, their single vote carries terrifying weight. If the MTA needs emergency capital to upgrade the Level B9 platforms, the Sterlings will write the check—but only if the MTA votes in favor of their operational terms.
+However, because the Sterling LLC controls the most critical transit hub in the city (Sterling Plaza) and holds the ability to privately fund massive infrastructure gaps, their single vote carries terrifying weight. If the EMTA needs emergency capital to upgrade the Level B9 platforms, the Sterlings will write the check—but only if the EMTA votes in favor of their operational terms.
 
 Recontextualizing the Transit Wars
 
 This separation of power makes the regional failures—and the Sterling family's reactions to them—much more politically realistic.
 
 1. The "Your City, Unlocked" Campaign
-This explains exactly why the campaign runs on the Sterling LLC's side of the B8 concourse and not in the paid MTA zones.
+This explains exactly why the campaign runs on the Sterling LLC's side of the B8 concourse and not in the paid EMTA zones.
 
-Your City, Unlocked is not an official MTA marketing campaign. It is a rogue, privately funded corporate initiative run by the Sterling Trust.
+Your City, Unlocked is not an official EMTA marketing campaign. It is a rogue, privately funded corporate initiative run by the Sterling Trust.
 
-The LLC purchases CASCADE transit access from the MTA in massive, wholesale bulks to create the "Sterling Pass" for their tenants. Abigail then blasts the anti-car, anti-highway marketing across her custom Stardust Engine CMS screens to protect her family's investment and keep tenants out of the B1/B2 garages. The MTA benefits from the massive ridership boost, but they don't control the aggressive messaging.
+The LLC purchases CASCADE transit access from the EMTA in massive, wholesale bulks to create the "Sterling Pass" for their tenants. Abigail then blasts the anti-car, anti-highway marketing across her custom Stardust Engine CMS screens to protect her family's investment and keep tenants out of the B1/B2 garages. The EMTA benefits from the massive ridership boost, but they don't control the aggressive messaging.
 
 2. The Failed "Cascadia Spine" Rail Pitch
-When the MTA tried to build the bidirectional rail spine up to Vancouver, BC, it was a public agency making the pitch.
+When the EMTA tried to build the bidirectional rail spine up to Vancouver, BC, it was a public agency making the pitch.
 
-The Sterling family, acting through their board seat, was the silent muscle. They offered to use their private billions to subsidize the MTA's expansion.
+The Sterling family, acting through their board seat, was the silent muscle. They offered to use their private billions to subsidize the EMTA's expansion.
 
-When the TAPS Joint Board and WSDOT killed the project through bureaucratic red tape, the Sterling cousins didn't just lose a corporate asset; they had to sit in an MTA boardroom and watch a brilliant public infrastructure project die simply because the surrounding governments were terrified of the Sterling Trust's financial influence over the Meridian transit grid.
+When the TAPS Joint Board and WSDOT killed the project through bureaucratic red tape, the Sterling cousins didn't just lose a corporate asset; they had to sit in an EMTA boardroom and watch a brilliant public infrastructure project die simply because the surrounding governments were terrified of the Sterling Trust's financial influence over the Meridian transit grid.
 
 3. The #5E and #5B Bus Armadas
-Because the rail expansion failed, the MTA Board (as a public agency) had to vote on a contingency plan. The Sterlings, pragmatic and ruthless, likely championed the brute-force bus solution. The MTA purchased the fleet of articulated buses for the 5E (Everett) and 5B (Bellingham) routes, throwing them onto I-5 to stitch the fractured region together.
+Because the rail expansion failed, the EMTA Board (as a public agency) had to vote on a contingency plan. The Sterlings, pragmatic and ruthless, likely championed the brute-force bus solution. The EMTA purchased the fleet of articulated buses for the 5E (Everett) and 5B (Bellingham) routes, throwing them onto I-5 to stitch the fractured region together.
 
 For the Sterling family, those buses are a daily reminder that while they can engineer a flawless 135-story skyscraper, they still have to navigate the exhausting, gridlocked reality of public politics.
 
 ---
 
 **User:**
-This is why the 5E and 5B run every 15 minutes all day: the Sterling family values regional connections, and through their influence on the MTA Board set the fare at the same price as a TAPS 2 zone ride (and later adjusted it to match TAPS inter county fare once TAPS changed their fare rules). Also, MTA fares (like TAPS) are rounded to the nearest quarter.
+This is why the 5E and 5B run every 15 minutes all day: the Sterling family values regional connections, and through their influence on the EMTA Board set the fare at the same price as a TAPS 2 zone ride (and later adjusted it to match TAPS inter county fare once TAPS changed their fare rules). Also, EMTA fares (like TAPS) are rounded to the nearest quarter.
 
 ---
 
@@ -3010,24 +3010,24 @@ NARRATIVE LORE: The 15-Minute Armada & The Fare Wars
 The Scheduling Mandate (15-Minute Headways)
 For the Sterling family, regional connection is not a luxury; it is a fundamental economic requirement. If people are stranded in Everett or Bellingham outside of peak commute hours, they cannot participate in the Meridian City economy or access the massive commercial hub inside Sterling Plaza.
 
-While most regional transit agencies severely cut express bus service during midday hours, the Sterling Trust leveraged their formidable influence on the MTA Board of Directors to enforce a ruthless operational standard: the #5E and #5B run every 15 minutes, all day, every day. It is an incredibly expensive logistical mandate, but it guarantees that the "Everett Bridge" and the northern link never feel like a secondary bus service. They function with the exact same high-frequency reliability as the heavy-rail train system they were built to replace.
+While most regional transit agencies severely cut express bus service during midday hours, the Sterling Trust leveraged their formidable influence on the EMTA Board of Directors to enforce a ruthless operational standard: the #5E and #5B run every 15 minutes, all day, every day. It is an incredibly expensive logistical mandate, but it guarantees that the "Everett Bridge" and the northern link never feel like a secondary bus service. They function with the exact same high-frequency reliability as the heavy-rail train system they were built to replace.
 
 The Fare Parity Strategy
-To make this brute-force bus network psychologically acceptable to commuters who were promised a train, the Sterling family knew the pricing had to be flawless. They aggressively steered the MTA Board to legally peg the CASCADE express fares directly to the TAPS pricing models.
+To make this brute-force bus network psychologically acceptable to commuters who were promised a train, the Sterling family knew the pricing had to be flawless. They aggressively steered the EMTA Board to legally peg the CASCADE express fares directly to the TAPS pricing models.
 
-The 2-Zone Era: Initially, the MTA set the fare for the 5E and 5B to exactly match the price of a standard TAPS 2-zone ride. This ensured that a commuter crossing the county line at Everett didn't feel financially penalized by the MTA for TAPS's failure to extend the rail.
+The 2-Zone Era: Initially, the EMTA set the fare for the 5E and 5B to exactly match the price of a standard TAPS 2-zone ride. This ensured that a commuter crossing the county line at Everett didn't feel financially penalized by the EMTA for TAPS's failure to extend the rail.
 
-The Inter-County Adjustment: When the TAPS Joint Board eventually modernized its fare rules—eliminating the complex zone system in favor of a single, flat inter-county fare—the MTA Board instantly voted to adjust the CASCADE pricing to match the new flat rate perfectly.
+The Inter-County Adjustment: When the TAPS Joint Board eventually modernized its fare rules—eliminating the complex zone system in favor of a single, flat inter-county fare—the EMTA Board instantly voted to adjust the CASCADE pricing to match the new flat rate perfectly.
 
 The Bureaucratic Cleanliness
-Furthermore, to ensure absolute economic synchronicity with the neighboring transit Goliath, the MTA codified the exact same rounding logic as TAPS. Every fare calculation, transfer penalty, or base rate within the CASCADE system is strictly rounded to the nearest quarter ($0.25).
+Furthermore, to ensure absolute economic synchronicity with the neighboring transit Goliath, the EMTA codified the exact same rounding logic as TAPS. Every fare calculation, transfer penalty, or base rate within the CASCADE system is strictly rounded to the nearest quarter ($0.25).
 
-This isn't just a convenience for the commuters; it is a calculated political move. By mirroring the TAPS 25-cent rounding standard and the exact inter-county pricing, the MTA completely neutralizes any argument from Seattle or King County that Eldridge County's transit network is incompatible. The Sterlings made sure the MTA's math is identical, proving that the only barrier to a fully unified regional transit grid is the TAPS board's own bureaucratic stubbornness.
+This isn't just a convenience for the commuters; it is a calculated political move. By mirroring the TAPS 25-cent rounding standard and the exact inter-county pricing, the EMTA completely neutralizes any argument from Seattle or King County that Eldridge County's transit network is incompatible. The Sterlings made sure the EMTA's math is identical, proving that the only barrier to a fully unified regional transit grid is the TAPS board's own bureaucratic stubbornness.
 
 ---
 
 **User:**
-Since I clarified that the Sterling family isn’t the MTA (but just a member of the board): why can’t they join ORCA?
+Since I clarified that the Sterling family isn’t the EMTA (but just a member of the board): why can’t they join ORCA?
 
 ---
 
@@ -3044,37 +3044,37 @@ Since I clarified that the Sterling family isn’t the MTA (but just a member of
 **Model:**
 Gemini said
 
-This is the perfect place to inject some highly realistic, infuriatingly accurate Pacific Northwest bureaucratic politics. If the MTA wanted to join ORCA but the deal fell apart, it needs to come down to the three things transit agencies fight over the most: voting power, revenue sharing, and data ownership.
+This is the perfect place to inject some highly realistic, infuriatingly accurate Pacific Northwest bureaucratic politics. If the EMTA wanted to join ORCA but the deal fell apart, it needs to come down to the three things transit agencies fight over the most: voting power, revenue sharing, and data ownership.
 
-Because the Sterling family sits on the MTA Board of Directors, they didn't act as dictators, but they absolutely weaponized their corporate leverage to force the MTA to hold a hard line during negotiations.
+Because the Sterling family sits on the EMTA Board of Directors, they didn't act as dictators, but they absolutely weaponized their corporate leverage to force the EMTA to hold a hard line during negotiations.
 
 Here is exactly why the ORCA deal died in committee.
 
 NARRATIVE LORE: The ORCA Joint Board Breakdown
 
 1. The Voting Power Threat (The Seattle Monopoly)
-In the real world, the ORCA Joint Board is dominated by King County Metro and Sound Transit because they command the highest ridership and capital. When the MTA (Meridian Transit Authority) petitioned to join the ORCA consortium, they brought something terrifying to the table: a massive, highly efficient, subterranean heavy-rail network with staggering daily ridership.
+In the real world, the ORCA Joint Board is dominated by King County Metro and Sound Transit because they command the highest ridership and capital. When the EMTA (Eldridge–Meridian Transit Authority) petitioned to join the ORCA consortium, they brought something terrifying to the table: a massive, highly efficient, subterranean heavy-rail network with staggering daily ridership.
 
-If the MTA joined ORCA, their ridership numbers would legally entitle them to a massive, proportional voting block on the Joint Board. Seattle and King County politicians panicked. They realized that admitting the MTA would dilute their voting power, meaning King County could no longer unilaterally dictate regional transit policy. They tried to offer the MTA a "conditional, non-majority" seat. The Sterling family advised the MTA Board to reject the insult immediately.
+If the EMTA joined ORCA, their ridership numbers would legally entitle them to a massive, proportional voting block on the Joint Board. Seattle and King County politicians panicked. They realized that admitting the EMTA would dilute their voting power, meaning King County could no longer unilaterally dictate regional transit policy. They tried to offer the EMTA a "conditional, non-majority" seat. The Sterling family advised the EMTA Board to reject the insult immediately.
 
 2. The Institutional Revenue Pot (The Money Grab)
 The ORCA system uses a complex algorithm to pool fare revenue and distribute it among the agencies. This includes their "Business Passport" programs, where corporations buy transit passes in bulk for their employees.
 
 This was the absolute dealbreaker for Ashley Sterling.
-The Sterling LLC buys transit access for the thousands of tenants in their 135-story skyscraper. Under ORCA's revenue-sharing rules, the millions of dollars the Sterling Trust pays the MTA for those passes would have been dumped into the centralized ORCA pot, meaning Eldridge County transit dollars would be actively subsidizing Seattle bus routes. Ashley and Amanda made it explicitly clear to the MTA Board: If you sign an agreement that funnels our lease revenue out of Meridian City to pay for King County's deficits, we will pull all private infrastructure funding immediately.
+The Sterling LLC buys transit access for the thousands of tenants in their 135-story skyscraper. Under ORCA's revenue-sharing rules, the millions of dollars the Sterling Trust pays the EMTA for those passes would have been dumped into the centralized ORCA pot, meaning Eldridge County transit dollars would be actively subsidizing Seattle bus routes. Ashley and Amanda made it explicitly clear to the EMTA Board: If you sign an agreement that funnels our lease revenue out of Meridian City to pay for King County's deficits, we will pull all private infrastructure funding immediately.
 
 3. The Zero-Trust Clause (The Tech Standoff)
 The final nail in the coffin came from the tech infrastructure. The ORCA system is managed by a closed-source, proprietary third-party vendor (which is how real-world fare systems operate).
 
-When the ORCA Joint Board told the MTA they would have to hand over their ridership data, telemetry, and payment processing to this outside vendor, the Sterling family—heavily influenced by Abigail and Diana’s FOSS and zero-trust security philosophies—revolted. The Sterlings argued at the board level that handing municipal infrastructure data to a proprietary contractor was a massive cybersecurity vulnerability. The MTA demanded local data sovereignty and open API access to the ORCA backend. The Joint Board refused to alter their vendor contracts.
+When the ORCA Joint Board told the EMTA they would have to hand over their ridership data, telemetry, and payment processing to this outside vendor, the Sterling family—heavily influenced by Abigail and Diana’s FOSS and zero-trust security philosophies—revolted. The Sterlings argued at the board level that handing municipal infrastructure data to a proprietary contractor was a massive cybersecurity vulnerability. The EMTA demanded local data sovereignty and open API access to the ORCA backend. The Joint Board refused to alter their vendor contracts.
 
 The Birth of CASCADE
 
-Faced with a Joint Board that wanted to cap their voting power, steal their corporate revenue, and compromise their cybersecurity, the MTA Board took the Sterlings' advice. They walked away from the ORCA consortium entirely.
+Faced with a Joint Board that wanted to cap their voting power, steal their corporate revenue, and compromise their cybersecurity, the EMTA Board took the Sterlings' advice. They walked away from the ORCA consortium entirely.
 
-Instead, the MTA secured private underwriting (quietly facilitated by the Sterling Trust) to build C.A.S.C.A.D.E. from scratch. They built a highly secure, locally hosted fare system that keeps every single dollar of Eldridge County revenue inside Eldridge County.
+Instead, the EMTA secured private underwriting (quietly facilitated by the Sterling Trust) to build C.A.S.C.A.D.E. from scratch. They built a highly secure, locally hosted fare system that keeps every single dollar of Eldridge County revenue inside Eldridge County.
 
-It perfectly sets up the regional tension: The MTA didn't build a rival fare system out of spite; they built it because Seattle tried to swindle them, and the Sterlings simply didn't let it happen.
+It perfectly sets up the regional tension: The EMTA didn't build a rival fare system out of spite; they built it because Seattle tried to swindle them, and the Sterlings simply didn't let it happen.
 
 Physical design of the fare cards
 Yes
@@ -3082,7 +3082,7 @@ Yes
 ---
 
 **User:**
-Let’s see that meeting from MTA’s Representative to the ORCA Joint Board (ending with the MTA walking away because they didn’t like the terms the Joint Board presented)
+Let’s see that meeting from EMTA’s Representative to the ORCA Joint Board (ending with the EMTA walking away because they didn’t like the terms the Joint Board presented)
 
 ---
 
@@ -3108,33 +3108,33 @@ Here is the scene, structured and formatted so you can drop it directly into you
 NARRATIVE LORE: The Union Station Standoff
 
 Date: Two years before the C.A.S.C.A.D.E. launch.
-Attendees: The ORCA Joint Board Executive Committee & Marcus Vance (No, let's use Marcus Thorne)—Marcus Thorne, Executive Director of the Meridian Transit Authority (MTA).
+Attendees: The ORCA Joint Board Executive Committee & Marcus Vance (No, let's use Marcus Thorne)—Marcus Thorne, Executive Director of the Eldridge–Meridian Transit Authority (EMTA).
 
-The boardroom in Union Station was an exercise in sterile, bureaucratic dominance. Heavy glass, brushed steel, and panoramic windows looking out over the Seattle skyline. Marcus Thorne, the Executive Director of the MTA, sat alone on one side of the massive mahogany table. Opposite him sat the ORCA Joint Board—four executives representing King County Metro and the regional transit establishment.
+The boardroom in Union Station was an exercise in sterile, bureaucratic dominance. Heavy glass, brushed steel, and panoramic windows looking out over the Seattle skyline. Marcus Thorne, the Executive Director of the EMTA, sat alone on one side of the massive mahogany table. Opposite him sat the ORCA Joint Board—four executives representing King County Metro and the regional transit establishment.
 
 The Chairman of the Joint Board, a man whose tailored suit cost more than a bus driver’s monthly salary, slid a thick, perfect-bound legal dossier across the polished wood.
 
-"Marcus, we are thrilled to welcome Meridian City into the fold," the Chairman said, his smile perfectly practiced. "Regional unity is the future. We've reviewed the MTA's ridership projections, including the heavy-rail integration at Sterling Plaza. Staggering numbers. Truly. The board is prepared to offer Eldridge County a conditional, Tier-Two voting seat to integrate you into the ORCA system."
+"Marcus, we are thrilled to welcome Meridian City into the fold," the Chairman said, his smile perfectly practiced. "Regional unity is the future. We've reviewed the EMTA's ridership projections, including the heavy-rail integration at Sterling Plaza. Staggering numbers. Truly. The board is prepared to offer Eldridge County a conditional, Tier-Two voting seat to integrate you into the ORCA system."
 
 Marcus didn’t touch the binder. He thought of his briefing the night before on the 16th floor of Sterling Plaza. He remembered Amanda Kensington, the Sterling Trust’s legal nuclear deterrent, pacing in front of the window, explicitly outlining the traps buried in the King County legal jargon.
 
-"A conditional, Tier-Two seat," Marcus repeated. His voice was flat. "Meaning despite bringing a daily heavy-rail ridership that rivals your entire light rail network, the MTA would hold zero veto power on regional policy."
+"A conditional, Tier-Two seat," Marcus repeated. His voice was flat. "Meaning despite bringing a daily heavy-rail ridership that rivals your entire light rail network, the EMTA would hold zero veto power on regional policy."
 
 "It’s standard onboarding protocol," the Chairman countered smoothly. "You have to understand, King County holds the majority of the capital risk. We maintain the voting majority to ensure regional stability."
 
-"Stability for Seattle," Marcus corrected. He opened his own slim, unmarked folder. "Let's talk about the Business Passport revenue pool. Section 4, Clause B. If the MTA joins, all corporate transit passes sold in bulk are pooled and distributed regionally based on a proprietary algorithm."
+"Stability for Seattle," Marcus corrected. He opened his own slim, unmarked folder. "Let's talk about the Business Passport revenue pool. Section 4, Clause B. If the EMTA joins, all corporate transit passes sold in bulk are pooled and distributed regionally based on a proprietary algorithm."
 
 The Chairman nodded. "Exactly. A rising tide lifts all boats."
 
-"We sell wholesale access to the Sterling Trust," Marcus said, looking dead into the Chairman's eyes. "That covers every commercial lease in a 135-story skyscraper. It is tens of millions of dollars in guaranteed annual revenue. Under this clause, the MTA’s money gets funneled south to subsidize King County Metro's operating deficits, while Eldridge County residents pay the tab. We don't fund your shortfalls."
+"We sell wholesale access to the Sterling Trust," Marcus said, looking dead into the Chairman's eyes. "That covers every commercial lease in a 135-story skyscraper. It is tens of millions of dollars in guaranteed annual revenue. Under this clause, the EMTA’s money gets funneled south to subsidize King County Metro's operating deficits, while Eldridge County residents pay the tab. We don't fund your shortfalls."
 
 The temperature in the room dropped. The polite smiles began to fade.
 
-"It is a unified regional system, Marcus," one of the King County reps said, her tone sharpening. "You can't reap the benefits of our tech infrastructure without paying into the ecosystem. Which brings us to the vendor contract. To integrate, the MTA must install our proprietary third-party readers and hand over all raw telemetry and payment data to our closed-source software vendor."
+"It is a unified regional system, Marcus," one of the King County reps said, her tone sharpening. "You can't reap the benefits of our tech infrastructure without paying into the ecosystem. Which brings us to the vendor contract. To integrate, the EMTA must install our proprietary third-party readers and hand over all raw telemetry and payment data to our closed-source software vendor."
 
 Marcus closed his folder. He thought of Abigail Sterling, sitting in her 132nd-floor Command Center, signing to him through Diana’s translator that if he ever let a closed-source, un-auditable third-party vendor near the B8 transit gates, she would personally sever the heavy-rail power grid.
 
-"Local data sovereignty is a non-negotiable term for the MTA," Marcus said. "We requested open API access to the ORCA backend and the right to host our own encrypted telemetry. You refused."
+"Local data sovereignty is a non-negotiable term for the EMTA," Marcus said. "We requested open API access to the ORCA backend and the right to host our own encrypted telemetry. You refused."
 
 "Because it violates our vendor agreements!" the Chairman snapped, finally losing his polished veneer. "You are asking us to breach a multi-million dollar software contract because your county is paranoid about data storage. You don't have a choice, Marcus. You either use our hardware, on our terms, or Meridian City remains an isolated island. You can't afford to build a standalone smart-card system from scratch."
 
@@ -3156,7 +3156,7 @@ Yes
 ---
 
 **User:**
-Now for the meeting of the MTA Board of Directors. This is before the meeting of the ORCA Joint Board happens, so the MTA has its position. This meeting happens at MTA Headquarters boardroom.
+Now for the meeting of the EMTA Board of Directors. This is before the meeting of the ORCA Joint Board happens, so the EMTA has its position. This meeting happens at EMTA Headquarters boardroom.
 
 ---
 
@@ -3165,13 +3165,13 @@ Gemini said
 NARRATIVE LORE: The Meridian Strategy Room
 
 Date: One week before the Union Station Standoff
-Attendees: The MTA Board of Directors, Marcus Thorne (MTA Executive Director), and Amanda Kensington (Representing the Sterling Trust’s Board Seat).
+Attendees: The EMTA Board of Directors, Marcus Thorne (EMTA Executive Director), and Amanda Kensington (Representing the Sterling Trust’s Board Seat).
 
-The boardroom at the Meridian Transit Authority Headquarters lacked the heavy mahogany and brass of the Sterling Plaza, favoring purely utilitarian municipal architecture. Rain beat heavily against the glass overlooking the sprawling I-5/I-96 interchange.
+The boardroom at the Eldridge–Meridian Transit Authority Headquarters lacked the heavy mahogany and brass of the Sterling Plaza, favoring purely utilitarian municipal architecture. Rain beat heavily against the glass overlooking the sprawling I-5/I-96 interchange.
 
 At the center of the table sat the ORCA Joint Board Integration Proposal.
 
-Councilman David Reyes, a senior municipal representative on the MTA Board, tapped the thick binder aggressively. "The ORCA system is managed by the Central Puget Sound Regional Fare Coordination Project, representing the major transit agencies. King County Metro, Sound Transit, Everett Transit, and Pierce Transit are all integrated. It is the undisputed regional standard. If the MTA refuses to join, we are intentionally isolating Eldridge County from the rest of the Pacific Northwest."
+Councilman David Reyes, a senior municipal representative on the EMTA Board, tapped the thick binder aggressively. "The ORCA system is managed by the Central Puget Sound Regional Fare Coordination Project, representing the major transit agencies. King County Metro, Sound Transit, Everett Transit, and Pierce Transit are all integrated. It is the undisputed regional standard. If the EMTA refuses to join, we are intentionally isolating Eldridge County from the rest of the Pacific Northwest."
 
 Amanda Kensington sat perfectly still at the opposite end of the table, her hands folded over a single, slim file.
 
@@ -3181,15 +3181,15 @@ Amanda Kensington sat perfectly still at the opposite end of the table, her hand
 
 "It's a digital surrender," Amanda corrected. "The ORCA network is managed by proprietary, third-party commercial operators. If we sign that contract, we are legally required to hand over the raw transit telemetry, payment data, and movement patterns of every commuter in Eldridge County to a closed-source vendor. The Sterling Trust's internal tech infrastructure operates on strict, zero-trust protocols. We will not allow a third-party contractor to install black-box hardware at the B8 fare gates beneath our tower."
 
-Marcus Thorne, the MTA Executive Director, leaned forward. "Amanda, data sovereignty is a valid concern, but Reyes has a point about the regional mechanics. If I walk into Union Station and demand open API access to bypass their vendor, Sound Transit and King County will kill the deal."
+Marcus Thorne, the EMTA Executive Director, leaned forward. "Amanda, data sovereignty is a valid concern, but Reyes has a point about the regional mechanics. If I walk into Union Station and demand open API access to bypass their vendor, Sound Transit and King County will kill the deal."
 
 "Then let them kill it," Amanda replied instantly. "Because the tech is only the first trap. The real threat is the revenue pooling."
 
 She stood up, walking over to the digital display board.
 
-"The Sterling LLC purchases wholesale transit access for the thousands of commercial tenants leasing space in our 135-story skyscraper. We pay the MTA tens of millions of dollars annually to keep those corporate drivers out of the subterranean garages. Under ORCA's Business Passport revenue-sharing algorithm, those funds do not stay in Eldridge County. They are dumped into a centralized regional pot. If we sign this, the Sterling Trust's lease revenue will be actively routed south to subsidize King County Metro's operating deficits."
+"The Sterling LLC purchases wholesale transit access for the thousands of commercial tenants leasing space in our 135-story skyscraper. We pay the EMTA tens of millions of dollars annually to keep those corporate drivers out of the subterranean garages. Under ORCA's Business Passport revenue-sharing algorithm, those funds do not stay in Eldridge County. They are dumped into a centralized regional pot. If we sign this, the Sterling Trust's lease revenue will be actively routed south to subsidize King County Metro's operating deficits."
 
-A heavy silence fell over the municipal board members. The MTA relied desperately on the Sterling LLC's massive, bulk corporate purchases to fund the 15-minute headway mandates on the #5E and #5B bus armadas. Losing that capital to Seattle was municipal suicide.
+A heavy silence fell over the municipal board members. The EMTA relied desperately on the Sterling LLC's massive, bulk corporate purchases to fund the 15-minute headway mandates on the #5E and #5B bus armadas. Losing that capital to Seattle was municipal suicide.
 
 "If I demand exemptions from their revenue-sharing model, they will retaliate at the governance level," Marcus warned. "King County and Sound Transit hold the capital majority on the Joint Board. If we refuse to pay into their pool, they will offer us a conditional, Tier-Two seat. We'd be a passenger in our own transit network."
 
@@ -3197,17 +3197,17 @@ A heavy silence fell over the municipal board members. The MTA relied desperatel
 
 She opened her folder and slid a single sheet of paper down the table to Marcus.
 
-"You will demand local data sovereignty. You will demand that Eldridge County corporate revenue remains strictly within the MTA. And you will demand an equal, Tier-One voting seat on the Joint Board," Amanda instructed.
+"You will demand local data sovereignty. You will demand that Eldridge County corporate revenue remains strictly within the EMTA. And you will demand an equal, Tier-One voting seat on the Joint Board," Amanda instructed.
 
-Reyes laughed, a bitter, nervous sound. "Amanda, they will shut the door in his face. And when they do, this agency is completely out of options. The MTA simply does not have the tax base or the municipal budget to design, build, and deploy a standalone smart-card system from scratch."
+Reyes laughed, a bitter, nervous sound. "Amanda, they will shut the door in his face. And when they do, this agency is completely out of options. The EMTA simply does not have the tax base or the municipal budget to design, build, and deploy a standalone smart-card system from scratch."
 
 Amanda looked at Reyes, her expression completely devoid of sympathy.
 
-"The Meridian Transit Authority doesn't have the budget, Councilman," Amanda said softly. "But Arthur Sterling's Trust does."
+"The Eldridge–Meridian Transit Authority doesn't have the budget, Councilman," Amanda said softly. "But Arthur Sterling's Trust does."
 
 She tapped the paper in front of Marcus. It wasn't a municipal proposal. It was a private financial guarantee.
 
-"When Seattle refuses our terms, you walk away," Amanda finalized. "The Sterling LLC will privately underwrite the R&D and the capital expenditure to build a proprietary, highly secure cryptographic fare system specifically for the MTA. We keep our data, we keep our revenue, and we keep our absolute autonomy. The board just has to vote."
+"When Seattle refuses our terms, you walk away," Amanda finalized. "The Sterling LLC will privately underwrite the R&D and the capital expenditure to build a proprietary, highly secure cryptographic fare system specifically for the EMTA. We keep our data, we keep our revenue, and we keep our absolute autonomy. The board just has to vote."
 
 Marcus looked down at the blank check of corporate leverage sitting in front of him, fully realizing that the Sterling family was about to bankroll a transit war against the rest of the state. He looked up at the board.
 
@@ -3218,7 +3218,7 @@ Every hand in the room went up.
 ---
 
 **User:**
-Eventually, the ORCA Joint Board will see that the MTA contactless fare system is better than ORCA. Maybe they beg MTA for a seat at the table? MTA will remember the initial discussions. Yet, MTA also has the regionalism mandate from the Sterling family. Tough decisions ahead.
+Eventually, the ORCA Joint Board will see that the EMTA contactless fare system is better than ORCA. Maybe they beg EMTA for a seat at the table? EMTA will remember the initial discussions. Yet, EMTA also has the regionalism mandate from the Sterling family. Tough decisions ahead.
 
 ---
 
@@ -3227,7 +3227,7 @@ Gemini said
 NARRATIVE LORE: The Reversal at Union Station
 
 The Technological Collapse of Legacy Systems
-As the years pass, the contrast between the two systems becomes impossible for the public—and municipal accountants—to ignore. While King County and Sound Transit stay locked into multi-million-dollar vendor contracts for an increasingly clunky, closed-source ORCA infrastructure, the MTA’s C.A.S.C.A.D.E. platform thrives.
+As the years pass, the contrast between the two systems becomes impossible for the public—and municipal accountants—to ignore. While King County and Sound Transit stay locked into multi-million-dollar vendor contracts for an increasingly clunky, closed-source ORCA infrastructure, the EMTA’s C.A.S.C.A.D.E. platform thrives.
 
 Built on Abigail’s zero-trust, open-API cryptographic architecture and underwritten by the Sterling billions, C.A.S.C.A.D.E. operates with near-zero transaction overhead, instant sub-second contactless taps, and seamless mobile wallet integration.
 
@@ -3235,9 +3235,9 @@ When Snohomish County and King County riders face recurring vendor outages, dela
 
 The Table Is Turned
 
-Eventually, the ORCA Joint Board is forced to swallow its pride. Faced with looming vendor contract renewals and staggering tech debt, an official delegation from Seattle travels north to Downtown Meridian, sitting down in the very same MTA boardroom where Councilman Reyes once claimed Eldridge County couldn't survive on its own.
+Eventually, the ORCA Joint Board is forced to swallow its pride. Faced with looming vendor contract renewals and staggering tech debt, an official delegation from Seattle travels north to Downtown Meridian, sitting down in the very same EMTA boardroom where Councilman Reyes once claimed Eldridge County couldn't survive on its own.
 
-This time, King County Metro and Sound Transit aren't offering a "conditional, Tier-Two seat." They are effectively asking the MTA to license C.A.S.C.A.D.E. as the primary software engine for the entire Puget Sound, merging the two grids under the MTA’s technological framework.
+This time, King County Metro and Sound Transit aren't offering a "conditional, Tier-Two seat." They are effectively asking the EMTA to license C.A.S.C.A.D.E. as the primary software engine for the entire Puget Sound, merging the two grids under the EMTA’s technological framework.
 
 The Sterling Family Dilemma
 
@@ -3269,7 +3269,7 @@ To Amanda, allowing King County into the system without ironclad, legal guarante
 
 The Terms of Surrender
 
-If the MTA Board—under heavy guidance from the Sterling Trust’s seat—agrees to adopt ORCA into the C.A.S.C.A.D.E. ecosystem, they won't offer a compromise. They will enforce a complete institutional surrender:
+If the EMTA Board—under heavy guidance from the Sterling Trust’s seat—agrees to adopt ORCA into the C.A.S.C.A.D.E. ecosystem, they won't offer a compromise. They will enforce a complete institutional surrender:
 
 The Software Mandate: ORCA drops its proprietary vendor entirely and adopts C.A.S.C.A.D.E.’s open-spec core software across all southern readers.
 
@@ -3277,7 +3277,7 @@ Absolute Data Sovereignty: Local agencies manage their own encrypted nodes. No c
 
 Eldridge Revenue Firewall: All bulk corporate transit purchases made by the Sterling LLC stay 100% in Eldridge County. Not a single cent of Meridian lease money goes south to pay off King County Metro deficits.
 
-Veto Power: The MTA holds a permanent, Tier-One veto over any future changes to the regional fare protocol.
+Veto Power: The EMTA holds a permanent, Tier-One veto over any future changes to the regional fare protocol.
 
 The Sterling family gets to give the region the seamless transit network it always deserved—but only after forcing Seattle to play entirely by Meridian rules.
 
@@ -3288,7 +3288,7 @@ Detail how the physical fare gates at Level B8 handle cross-system transfers
 ---
 
 **User:**
-And now, the meeting of the Sterling family in the Roman Bath to come up with what they want to have as their position on the MTA Board meeting ahead of petitioning to join ORCA.
+And now, the meeting of the Sterling family in the Roman Bath to come up with what they want to have as their position on the EMTA Board meeting ahead of petitioning to join ORCA.
 
 ---
 
@@ -3315,7 +3315,7 @@ It was the one room in the 135-story tower where the family stripped away the be
 
 Ashley waded through the waist-deep water, the heat slicking her hair to her shoulders, and rested her arms against the wet stone rim of the main pool.
 
-"Reyes is going to push for integration at the MTA board meeting tomorrow," Ashley said, her voice cutting through the hiss of the steam vents. "He’s terrified of Eldridge County looking like an isolated island. He wants to rubber-stamp the ORCA Joint Board's proposal just to get us on the map."
+"Reyes is going to push for integration at the EMTA board meeting tomorrow," Ashley said, her voice cutting through the hiss of the steam vents. "He’s terrified of Eldridge County looking like an isolated island. He wants to rubber-stamp the ORCA Joint Board's proposal just to get us on the map."
 
 Amanda floated near the shallow steps, her eyes closed, the water lapping just below her collarbone. Even stripped of her legal briefs, her mind operated like a steel trap.
 
@@ -3331,7 +3331,7 @@ Abigail signed another rapid sequence, her expression fierce through the rising 
 
 "She would rather sever the heavy-rail power grid than let a third-party contractor touch the Quantum Enterprise network," Diana finished, wiping water from her face. "Data sovereignty is absolute. Zero-trust, or we don't play."
 
-"The tech is a dealbreaker, but the revenue sharing is the actual theft," Ashley stated, pushing off the wall and gliding toward the center of the pool. "The LLC pays the MTA tens of millions of dollars a year to buy wholesale transit passes for our corporate tenants. We do that to keep the underground garages from collapsing into gridlock."
+"The tech is a dealbreaker, but the revenue sharing is the actual theft," Ashley stated, pushing off the wall and gliding toward the center of the pool. "The LLC pays the EMTA tens of millions of dollars a year to buy wholesale transit passes for our corporate tenants. We do that to keep the underground garages from collapsing into gridlock."
 
 Ashley stopped, treading water, her jaw set.
 
@@ -3339,7 +3339,7 @@ Ashley stopped, treading water, her jaw set.
 
 Amanda stood up, the water cascading off her bare shoulders, and walked up the first two submerged steps so she was looking down at the rest of them. The steam curled around her as she laid out the execution plan.
 
-"Then we instruct Marcus to detonate the negotiations," Amanda said smoothly. "At the MTA board meeting tomorrow, we use our seat to set three non-negotiable conditions before he goes to Seattle. One: A Tier-One voting seat on the Joint Board. We will not be passengers. Two: An absolute firewall on corporate revenue. Eldridge County money stays in Eldridge County. Three: Open API access and local data sovereignty for all B8 hardware."
+"Then we instruct Marcus to detonate the negotiations," Amanda said smoothly. "At the EMTA board meeting tomorrow, we use our seat to set three non-negotiable conditions before he goes to Seattle. One: A Tier-One voting seat on the Joint Board. We will not be passengers. Two: An absolute firewall on corporate revenue. Eldridge County money stays in Eldridge County. Three: Open API access and local data sovereignty for all B8 hardware."
 
 "Seattle will reject all three," Diana noted, accurately predicting the King County monopoly.
 

@@ -25,11 +25,11 @@ raggiesoft-narratives/transit/<agency-slug>/<route-slug>/
    - Add `transit:` in YAML frontmatter (single string or YAML list), optionally specifying the initial tab (`direction` and `service`), a highlighted departure time (`trip`), and a scene caption separated by `|`:
      ```yaml
      transit:
-       - "mta/route-348|inbound|weekdays|6:35 AM|Rebecca & Preston's 6:35 AM Commute to Mt. Eldridge Metro"
+       - "emta/route-348|inbound|weekdays|6:35 AM|Rebecca & Preston's 6:35 AM Commute to Mt. Eldridge Metro"
      ```
    - Or embed an inline Pocket Schedule Ticket Card anywhere in Markdown prose:
      ```markdown
-     [schedule:mta/route-348 direction="inbound" service="weekdays" trip="6:35 AM" label="Rebecca & Preston's 6:35 AM Commute"]
+     [schedule:emta/route-348 direction="inbound" service="weekdays" trip="6:35 AM" label="Rebecca & Preston's 6:35 AM Commute"]
      ```
 
 3. **Offline & Multi-Platform Compilation (`paige.php` & `compile_ebooks.php`)**:

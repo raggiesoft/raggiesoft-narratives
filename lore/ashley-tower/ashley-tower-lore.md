@@ -199,7 +199,7 @@ Because of this agreement, the excavation and construction of the 135-story skys
 Then, on December 16th, the Crown Point disaster happened in San Francisco.
 
 
-When Arthur watched the Crown Point developers' architectural hubris burn, he immediately ordered a total halt on Sterling Plaza's grand opening to run uncompromising fire drills for his wheelchair-using children. However, this didn't just delay the commercial and residential floors; it completely paralyzed the Meridian Transit Authority.
+When Arthur watched the Crown Point developers' architectural hubris burn, he immediately ordered a total halt on Sterling Plaza's grand opening to run uncompromising fire drills for his wheelchair-using children. However, this didn't just delay the commercial and residential floors; it completely paralyzed the Eldridge–Meridian Transit Authority.
 
 To maximize architectural efficiency, the transit hub and the skyscraper shared a massive, unified life-safety grid:
 
@@ -307,7 +307,7 @@ MDN is a sprawling, multi-terminal behemoth. It features 12,000-foot runways des
 Eldridge Field (EBF) serves as the primary general aviation and private corporate hub for Meridian City. Situated far down the coast along the outer contours of Eldridge Bay, EBF sits roughly 25 miles northwest of Downtown Meridian. Because of its remote, shoreline positioning, the airport is deeply isolated from the dense urban core, surrounded by miles of low-density residential zoning, wetlands, and industrial marine commerce.
 
 
-Despite its distance, EBF is directly connected to the regional heavy-rail network via the **MTA Red Line**. Rather than being a custom-built airport express station, the EBF Metro Station is a massive, sprawling transit infrastructure built as the northern terminal anchor of a major commuter spine.
+Despite its distance, EBF is directly connected to the regional heavy-rail network via the **EMTA Red Line**. Rather than being a custom-built airport express station, the EBF Metro Station is a massive, sprawling transit infrastructure built as the northern terminal anchor of a major commuter spine.
 
 - **The Transfer Gateway:** As the definitive terminus of the Red Line, the station functions as a major suburban transit gateway. Here, thousands of outer-tier commuters transfer daily from the heavy-rail trains to a sprawling network of regional and local buses that handle the "last mile" transit to the surrounding distant communities.
 
@@ -370,7 +370,7 @@ Ashley simply smiled. She guided them off the train a few miles short of their a
 
 The bus lurched into the dense urban core. The smooth glide of the train was replaced by the rumble of the diesel engine and the chaotic, claustrophobic canyons of downtown Meridian City.
 
-Finally, the bus pulled out of traffic and hissed to a stop inside a massive, dedicated curbside transit easement. The hydraulic ramp deployed, and Donald rolled out onto the sprawling concrete plaza.
+Finally, the bus glided straight down the dedicated *BUS & TAXI ONLY* right-hand transit lane—where general traffic was forced to turn right at the corner and freight trucks vanished underground into the subterranean loading docks so multiple articulated coaches could line up nose-to-tail along the unbroken straight granite curb—and hissed to a stop outside the plaza. The hydraulic ramp deployed, and Donald rolled out onto the sprawling concrete plaza.
 
 He expected a cramped apartment complex. Instead, he rolled out into the blinding afternoon sun. Without the usual Pacific Northwest fog to obscure the skyline, the sheer, staggering scale of the 135-story monolith was fully exposed against the brilliant blue sky.
 

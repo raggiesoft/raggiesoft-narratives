@@ -258,7 +258,7 @@ Martin looked across at Evelyn, then exhaled a long, fond breath, reaching over 
 
 #### 3:30 PM — Ten Miles West of the Gate
 
-Ten minutes past Birdsview, four lanes of Interstate 96 East vanished into two narrow ribbons of wet blacktop, and the green-and-silver Meridian Transit Authority bus shelters disappeared completely from the road shoulders.
+Ten minutes past Birdsview, four lanes of Interstate 96 East vanished into two narrow ribbons of wet blacktop, and the green-and-silver Eldridge-Meridian Transit Authority bus shelters disappeared completely from the road shoulders.
 
 Preston rested his forearm against the passenger door of Kendra's sedan, watching sheer walls of grey North Cascades granite climb higher and higher into low autumn mist as they wound forty miles deeper up State Route 20 through the gorge. Around Milepost 124—ten miles short of the heavy steel WSDOT winter avalanche gate up by Diablo—Kendra signaled left onto a steep private switchback paved straight up the non-volcanic granite flank, climbing past four thousand feet, then five thousand, until the roadside ferns gave way to subalpine mountain hemlocks and the car's dashboard thermometer dropped to thirty-nine degrees.
 
@@ -590,7 +590,7 @@ Eager to give him a real future that belonged to him rather than a basement lie,
 
 ![Inside the warm white-beadboard cottage, shivering Preston sits with arms crossed in his folding chrome hospital wheelchair while Rebecca smiles warmly and gestures toward the Meridian Community College admissions page open on the black laptop on her small white desk.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-laptop-mcc-offer.jpg#fullwidth)
 
-"Now, let's talk about your future," Rebecca said, tapping the trackpad until the Meridian Community College supported-studies admissions portal filled the screen. "Yes, Kendra hurt you. Yes, that place stole a whole year after graduation and kept you away from school. I want you to get your education—and if you'd like to go to Meridian Community College this winter, I will pay your application fee. Even though I already earned my bachelor's degree down at Northwest Pacific University, I'll even enroll in classes right alongside you so you never have to walk onto campus alone. Best part? My cottage sits right near the end of an hourly Meridian Transit Authority bus route that connects straight to the Metro into downtown—and our college student IDs count as free bus and train fare all the way underneath Sterling Plaza."
+"Now, let's talk about your future," Rebecca said, tapping the trackpad until the Meridian Community College supported-studies admissions portal filled the screen. "Yes, Kendra hurt you. Yes, that place stole a whole year after graduation and kept you away from school. I want you to get your education—and if you'd like to go to Meridian Community College this winter, I will pay your application fee. Even though I already earned my bachelor's degree down at Northwest Pacific University, I'll even enroll in classes right alongside you so you never have to walk onto campus alone. Best part? My cottage sits right near the end of an hourly Eldridge-Meridian Transit Authority bus route that connects straight to the Metro into downtown—and our college student IDs count as free bus and train fare all the way underneath Sterling Plaza."
 
 Preston shivered hard against the damp vinyl sling of his chair, his calf muscles drawing tight under his wet cuffs as water dripped off his elbow onto the walnut floorboards. "All I want to do right now is get out of these wet clothes," he grumbled.
 
@@ -646,11 +646,11 @@ Preston stiffened on the edge of the mattress, head snapping upward toward the c
 
 * * *
 
-#### Pocket Transit Schedule — MTA Route 348: Cedarhurst – Forest Point – Eldridge Cove (Saturdays • Outbound to Eldridge Cove)
+#### Pocket Transit Schedule — EMTA Route 348: Cedarhurst – Forest Point – Eldridge Cove (Saturdays • Outbound to Eldridge Cove)
 
 *Scene Connection: Hourly Route 348 Service Past Forest Point Dr NE & 264th Ave NE*
 
-> Standard MTA fare & contactless mPhone Wallet • Active Meridian Community College student IDs ride fare-free on all MTA buses and Metro lines.
+> Standard EMTA fare & contactless mPhone Wallet • Active Meridian Community College student IDs ride fare-free on all EMTA buses and Metro lines.
 
 | Route | (T1) Mt. Eldridge Transit Center | (T4) Eldridge Valley Mall | (T6) East Point Park & Ride | 8 Forest Point Dr NE & 264th Ave NE | 9 Eldridge Cove National Park |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -772,7 +772,7 @@ When the front door clicked open again, Ms. Vega smiled warmly and waved Rebecca
 
 Preston glanced up at Rebecca, a flicker of residual vulnerability tightening his fingers briefly on his push-rims. "I told her I kept having bad dreams that Elder Hollis or Matt's security guys might wait outside a building downtown and try to put me back in a car if nobody's with me," Preston said quietly. "Even with the court paper."
 
-Rebecca crossed the room in three steps and rested a steady, grounding hand on his shoulder. "Which is exactly why you aren't setting one wheel on that campus by yourself, Pres," she said softly, looking back at Ms. Vega. "I already graduated with my bachelor's degree from Northwest Pacific University down in Seattle, so I don't need college credits for a career—I enrolled in Preston's exact Monday-Wednesday classes at Meridian Community College strictly so I can sit right beside him and keep him company until that fear fades for good. Plus, even though my wheelchair van is parked right down at the base of the hollow, we're half a mile from the end of an hourly Meridian Transit Authority bus line that links straight to the Metro into Sterling Plaza, and active MCC student IDs count as unlimited free MTA bus and train fare. Enrolling with him saves us downtown garage headaches and buys both of us free transit straight into the tower."
+Rebecca crossed the room in three steps and rested a steady, grounding hand on his shoulder. "Which is exactly why you aren't setting one wheel on that campus by yourself, Pres," she said softly, looking back at Ms. Vega. "I already graduated with my bachelor's degree from Northwest Pacific University down in Seattle, so I don't need college credits for a career—I enrolled in Preston's exact Monday-Wednesday classes at Meridian Community College strictly so I can sit right beside him and keep him company until that fear fades for good. Plus, even though my wheelchair van is parked right down at the base of the hollow, we're half a mile from the end of an hourly Eldridge-Meridian Transit Authority bus line that links straight to the Metro into Sterling Plaza, and active MCC student IDs count as unlimited free EMTA bus and train fare. Enrolling with him saves us downtown garage headaches and buys both of us free transit straight into the tower."
 
 Ms. Vega's eyes crinkled warmly at the corners as she tucked her pen into her coat pocket. "I am recommending permanent plenary appointment with full joint-and-several authority for all three of you, zero hesitation," she said. "Enjoy your winter classes together—Judge Takahashi will see you all on November eighteenth to make it permanent."
 
@@ -884,7 +884,7 @@ Rebecca slapped both of his palms warmly, laughing out loud for the first whole 
 
 Three minutes after rolling out through the timber arbor gate at 26218 Forest Point Drive Northeast and turning left onto the continuous five-foot concrete sidewalk along the north side of the road, Preston and Rebecca glided eight hundred level feet due east—without having to cross a single lane of asphalt—straight beneath the glowing dark-green glass canopy of the westbound shelter on the northwest corner of Forest Point Drive Northeast and 264th Avenue Northeast.
 
-Air brakes hissed cleanly on wet January pavement right on cue. Having looped clockwise off 264th Avenue Northeast onto Northeast 144th Street and south down 265th Avenue Northeast to line itself straight up heading west, the forty-foot green-and-silver Meridian Transit Authority low-floor bus crossed 264th Avenue Northeast and pulled flush alongside their curb pad, a folded stainless-steel three-bike rack gleaming wet across its front bumper. Across its crisp amber front matrix display, two lines alternated steadily above the windshield: *348 MT ELDRIDGE TC* and *ORANGE LINE METRO*.
+Air brakes hissed cleanly on wet January pavement right on cue. Having looped clockwise off 264th Avenue Northeast onto Northeast 144th Street and south down 265th Avenue Northeast to line itself straight up heading west, the forty-foot green-and-silver Eldridge-Meridian Transit Authority low-floor bus crossed 264th Avenue Northeast and pulled flush alongside their curb pad, a folded stainless-steel three-bike rack gleaming wet across its front bumper. Across its crisp amber front matrix display, two lines alternated steadily above the windshield: *348 MT ELDRIDGE TC* and *ORANGE LINE METRO*.
 
 Because the visitor center gates one stop deeper into Eldridge Cove National Park didn't open to daytime bus runs until eight o'clock, Timepoint Eight right outside their hollow road served as the early-morning starting point—departing at thirty-five minutes past every single hour, seven days a week.
 
@@ -892,7 +892,7 @@ With a crisp hydraulic whir, the bus knelt its right-front corner smoothly to th
 
 Sitting dry beneath the shelter canopy in his warm charcoal winter parka with a waterproof navy college daypack clipped neatly behind his folding chrome backrest, nineteen-year-old Preston gripped both dry push-rims and rolled straight up the gentle slope into the heated bus aisle all by himself. Behind him—having left her all-wheel-drive wheelchair van parked dry under the cedar carport back at the hollow gate rather than fighting downtown gridlock and thirty-dollar garage ramps—twenty-three-year-old Rebecca stepped aboard carrying her own olive canvas backpack, tapping her college student pass right after Preston tapped his against the glowing green reader.
 
-![At the mist-wrapped Douglas-fir bus shelter at Forest Point Drive Northeast and 264th Avenue Northeast, a forty-foot green-and-silver Meridian Transit Authority low-floor bus equipped with a front-mounted stainless-steel three-bike rack and displaying 348 MT ELDRIDGE TC kneels at the right-hand curb with its flat aluminum wheelchair ramp deployed onto the yellow tactile boarding pad as nineteen-year-old Preston rolls his folding wheelchair independently aboard while twenty-three-year-old Rebecca stands smiling behind him with her college backpack.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg#fullwidth)
+![At the mist-wrapped Douglas-fir bus shelter at Forest Point Drive Northeast and 264th Avenue Northeast, a forty-foot green-and-silver Eldridge-Meridian Transit Authority low-floor bus equipped with a front-mounted stainless-steel three-bike rack and displaying 348 MT ELDRIDGE TC kneels at the right-hand curb with its flat aluminum wheelchair ramp deployed onto the yellow tactile boarding pad as nineteen-year-old Preston rolls his folding wheelchair independently aboard while twenty-three-year-old Rebecca stands smiling behind him with her college backpack.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg#fullwidth)
 
 *Beep-chime. MCC Student Transit Pass — Zero Fare.*
 
@@ -906,7 +906,7 @@ At six-forty, the bus turned west onto a short stretch of State Route 20, pullin
 
 "Forty-five past the hour, *FOREST POINT* or *VIA FOREST POINT*," Preston repeated happily, filing the rule into memory right away. Up inside Mount Horeb Tabernacle, forty miles of narrow gorge blacktop with zero bus shelters had been a wall keeping him trapped. Out here below Becky's two-thousand-eight-hundred-fifty-foot beanstalk, one clean hourly timetable connected their front gate to the entire county.
 
-Right on schedule at seven-forty-two, Route 348 glided into Bay C at Mt. Eldridge Transit Center—the end-of-the-line suburban terminal of the heavy-rail Metro. Rolling off under a continuous glass awning with eight unhurried minutes to spare, they rode a wide stainless station elevator straight up to the end-of-line rail platform and glided smoothly across the flush threshold into Car Three of the seven-fifty inbound MTA Orange Line train.
+Right on schedule at seven-forty-two, Route 348 glided into Bay C at Mt. Eldridge Transit Center—the end-of-the-line suburban terminal of the heavy-rail Metro. Rolling off under a continuous glass awning with eight unhurried minutes to spare, they rode a wide stainless station elevator straight up to the end-of-line rail platform and glided smoothly across the flush threshold into Car Three of the seven-fifty inbound EMTA Orange Line train.
 
 For forty-five minutes the heavy-rail train hummed swiftly past rain-misted coastal pines, suburban neighborhoods, and industrial marine yards before dipping underground beneath the dense downtown canyons of Meridian City.
 
@@ -966,7 +966,7 @@ Preston picked up both cards and grinned ear to ear, reading the bold printed na
 
 "Still sure you wanted to take real classes all winter just to keep me company, Becky?" Preston asked softly as Rebecca slipped her green lanyard over her glasses and helped settle his lanyard smoothly around his winter collar so the strap wouldn't twist. "You already have your whole four-year college degree from Northwest Pacific University."
 
-"Are you kidding?" Rebecca laughed, tapping her shiny new student badge affectionately against his. "First off, after everything those people up on Route 20 put you through, you aren't sitting in a public building wondering who's walking down the hall while your big sister's right here to sit beside you. Second, have you seen what downtown garages charge to park a full-size wheelchair van for six hours? These two green lanyards count as unlimited free Meridian Transit Authority bus and Metro train fare all quarter long—taking fun plant-science classes with my kid brother practically pays for itself before midterms!"
+"Are you kidding?" Rebecca laughed, tapping her shiny new student badge affectionately against his. "First off, after everything those people up on Route 20 put you through, you aren't sitting in a public building wondering who's walking down the hall while your big sister's right here to sit beside you. Second, have you seen what downtown garages charge to park a full-size wheelchair van for six hours? These two green lanyards count as unlimited free Eldridge-Meridian Transit Authority bus and Metro train fare all quarter long—taking fun plant-science classes with my kid brother practically pays for itself before midterms!"
 
 Preston's chest swelled warm and steady, the quiet knot of fear that somebody from Mount Horeb Tabernacle might somehow corner him in the city loosening another notch with all five feet ten inches of his sister right at his elbow and Evelyn, Martin, and Becky's certified Superior Court Letters of Office saved right on both of their phones. Having his big sister enrolled as a real classmate beside him made the whole sixth floor feel like an unbreakable fortress.
 
@@ -1000,11 +1000,11 @@ Reaching for his pencil with steady fingers, Preston opened page one of his coll
 
 * * *
 
-#### Pocket Transit Schedule — MTA Route 348: Cedarhurst – Forest Point – Eldridge Cove (Weekdays • Inbound to Mt. Eldridge Metro)
+#### Pocket Transit Schedule — EMTA Route 348: Cedarhurst – Forest Point – Eldridge Cove (Weekdays • Inbound to Mt. Eldridge Metro)
 
 *Scene Connection: Preston & Rebecca's 6:35 AM Winter-Quarter Commute to Mt. Eldridge Metro*
 
-> Standard MTA fare & contactless mPhone Wallet • Active Meridian Community College student IDs ride fare-free on all MTA buses and Metro lines.
+> Standard EMTA fare & contactless mPhone Wallet • Active Meridian Community College student IDs ride fare-free on all EMTA buses and Metro lines.
 
 | Route | 9 Eldridge Cove National Park | 8 Forest Point Dr NE & 264th Ave NE | (T6) East Point Park & Ride | (T4) Eldridge Valley Mall | (T1) Mt. Eldridge Transit Center |
 | :---: | :---: | :---: | :---: | :---: | :---: |
