@@ -15,7 +15,7 @@
 
 ## 2. Named Roads & Camera Orientation at `Timepoint 8` (`Forest Point Drive NE & 264th Avenue NE`)
 
-In canonical baseline **`set-rebecca-20-forest-point-ne-emta-bus-stop-shelter.jpg`** and Chapter 8's boarding plate **`e001-c008-p001-route-348-forest-point-ramp-boarding.jpg`**, the camera stands on `Forest Point Drive NE` just **west** of `264th Avenue NE` **looking due EAST**:
+In canonical baseline **`set-rebecca-20-forest-point-ne-emta-bus-stop-shelter.jpg`** and Chapter 8's boarding plate **`e001-c009-p001-route-348-forest-point-ramp-boarding.jpg`**, the camera stands on `Forest Point Drive NE` just **west** of `264th Avenue NE` **looking due EAST**:
 
 *   **`Forest Point Drive NE` (Main East–West Road Straight Ahead, `~NE 142nd Street` Alignment):**
     *   **Viewer's LEFT Lane (`North Side`):** **Westbound / Inbound** lane (`moving TOWARD the camera`, heading **West** toward `State Route 20`, `East Point Park & Ride`, `Eldridge Valley Mall`, and `(T1) Mt. Eldridge Transit Center`).

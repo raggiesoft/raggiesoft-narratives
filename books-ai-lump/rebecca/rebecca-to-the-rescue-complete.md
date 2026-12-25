@@ -4,7 +4,7 @@ title: "Rebecca to the Rescue"
 
 # Book 1: Sanctuary in the Clouds
 
-## Raised Beds and Thunder
+## Chapter 1: Raised Beds and Thunder
 
 ### Raised Beds and Thunder
 
@@ -124,7 +124,7 @@ Another low rumble of thunder rolled out across the wet valley, much softer agai
 
 "Night, Becky," Preston whispered, eyes already drifting shut behind his glasses before Rebecca gently slipped the thin wire frames off his nose, folded them neatly beside her beekeeping book under the golden lamp, and kept him anchored safe until morning.
 
-## Chapter 1: Lab Partners
+## Chapter 2: Lab Partners
 
 ### Front Table by the Aisle
 
@@ -204,7 +204,7 @@ In the wide archway between the dining room and the kitchen, Rebecca caught her 
 
 ![Under the warm amber Mission stained-glass pendant in the Fletchers' craftsman dining room—with the brushed-steel family lockbox resting on the oak sideboard and the backyard garden visible beyond the patio glass—fifteen-year-old Preston sits in his chrome folding wheelchair holding up a hand-drawn green plant-cell biology card beside polite classmate Kendra Sloane while nineteen-year-old Rebecca and their parents Evelyn and Martin smile warmly with mugs of hot chocolate.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c002-p001-dining-table-hot-chocolate-flashcards.jpg#fullwidth)
 
-## Chapter 2: Affordable Apartments
+## Chapter 3: Affordable Apartments
 
 ### Part 1: Eighteen and Moving Out
 
@@ -330,13 +330,291 @@ Kendra spun away from the lighted mirror and walked back toward the white bathro
 
 Preston stared up at her through his wire-rimmed glasses, the cold underground fluorescent light buzzing steadily overhead while forty miles of mountain highway sat between his manual wheelchair and the nearest bus stop home.
 
-## Chapter 3: Star Recall
+## Chapter 4: Plastic Daisies and Brass Keys
+
+### Part 1: Zero Dollars and Checkerboard Tile
+
+**Date:** 2023-10-30 at 10:15 America/Los_Angeles
+
+![Alone during the late-evening prep shift inside the 1960s grey-and-white checkerboard tiled Main Commercial Kitchen on Level B1 of Mount Horeb Tabernacle, eighteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair wearing a white canvas kitchen apron beside a stainless-steel prep island, a burlap sack of russet potatoes on a rolling dolly, and a deep metal pan of peeled potatoes while gazing wistfully across the tiles toward the warm amber-lit enclosed wooden service staircase he cannot climb.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-b1-checkerboard-kitchen-potato-prep.jpg)
+
+#### 10:15 AM — Zero Active Benefits Found
+
+The white hollow-core door of Room B4-14 slammed inward hard enough to rattle its brass latch plate against the cinderblock frame without a single knock first.
+
+Preston flinched in his chrome folding wheelchair beside the foot of the imitation-gold plastic bed, nearly dropping the folded grey sweatshirt resting across his knees. Standing squarely across the bare concrete threshold in a dark vest and rolled white shirtsleeves was Brother Gable—the balding clerk from the basement filing office—his face flushed an angry mottled plum beneath the cold overhead fluorescent tube while two stapled federal notice sheets shook in his right fist.
+
+"Forty-three days!" Gable barked, striding three paces onto the hairline-cracked slab and shaking the top page angled straight in front of Preston's wire-rimmed glasses so the bold red administrative stamp across the bottom margin jumped off the white paper. "Forty-three days of hot meals, electric heat, and laundry water down here while our accounting office waited on treasury direct deposit—and both Social Security and the state assistance bureau send back *no active record of benefits*! Zero dollars and zero cents!"
+
+Over by the pink Hollywood vanity mirror, Kendra froze with a hairbrush halfway to her half-up blonde-brown hair. Spinning around in her pastel-pink cardigan and stiff ankle-length charcoal skirt, she stared at the red stamp in Gable's hand as the color drained out of her cheeks before rushing back twice as hot.
+
+"What do you mean zero?" Kendra demanded sharply. "He's been in a hospital wheelchair his whole life—every disabled kid from Eldridge High gets a monthly check!"
+
+"I told you both at the desk on the very first day!" Preston said earnestly, holding both palms open above his armrests while his pulse hammered in his throat. "I didn't trick anybody, mister, I swear! My dad's a hull welder down at the marine yard—his union health plan pays all my doctors, and Mom and Dad never took SSI or food stamps or Medicaid for me. I told you it was zero before you made me write my Social Security number in those little boxes!"
+
+"Watch your tone with an accounting steward, boy," Gable snapped, snatching the crimson-stamped packet back against his vest clipboards. "Either your father has a private disability trust locked up down in Meridian City that didn't show on the public-assistance wire, or we just wasted a prime double dormitory room on an un-elevated mouth that brings nothing into the storehouse."
+
+"Wait—please, can we just go upstairs right now and ask Matt?" Preston pleaded, leaning forward against his lap frame as hope flared briefly behind his oval lenses. "My sister Becky's husband, Matt Caldwell! He works right upstairs in the church administrative offices Monday through Friday—he sat at my parents' dining table the day before we drove up here and told my dad he's under this exact same roof every weekday! If you let me ride the elevator up to his desk, Matt'll tell you I'm telling the truth and he'll let me call Becky—"
+
+A calm, unhurried knuckle rapped twice against the open white doorframe.
+
+Silver-haired Elder Hollis stepped smoothly onto the concrete threshold in his pressed dark-charcoal suit and maroon necktie, resting a measured hand on Brother Gable's sleeve until the clerk lowered the stapled notices an inch. When Hollis looked down at Preston, his expression carried none of Gable's red-faced bluster—only a cool, practiced pastoral smoothness that shut doors much more permanently than shouting ever could.
+
+"Brother Caldwell isn't upstairs, Brother Preston," Elder Hollis said evenly.
+
+Preston blinked, his fingers tightening around the black vinyl pads of his armrests. "Did he call out sick today? Because he told my dad he works Monday through Friday—"
+
+"Brother Caldwell rotated down to our Meridian City accounting annex on First Avenue three weeks ago after the autumn ledger audit," Hollis replied without a flicker of hesitation. "He doesn't work up on the mountain campus anymore. And while you remain in pre-Elevation preparation preparing your heart for fruitfulness at nineteen, direct outside telephone privileges belong solely to Elevated stewards. When your sister or your parents check in with our front switchboard, Sister Miriam lets them know you're settled, healthy, and focusing on your vocational training."
+
+Preston stared up at the older man's polished tie clip, the air going thin in his chest. Forty miles down State Route 20 might as well have been the dark side of the moon if Matt wasn't upstairs either.
+
+"What vocational training?" Brother Gable muttered acidly beside Hollis, tapping the red-stamped zero-dollar rejection sheet. "We can't put an un-elevated probationer behind the upstairs coffee register where highway tourists wander in off Route 20 asking questions, and he isn't bringing a dime toward his keep."
+
+"Every pair of hands serves the Tabernacle according to schedule, Brother Gable," Elder Hollis answered calmly, drawing a small ring holding a tubular brass elevator key from his suit pocket and glancing once at Preston's twenty-four-inch spoked wheels. "At five-thirty every evening—once Horeb Day Academy dismisses for the afternoon and our daytime office clerks clear the upper corridors—Brother Josiah brings the gold lift down to Level B4 for supper prep. Brother Preston's arms and hands work well enough. Until his nineteenth-year Elevation next autumn, he can earn his bread quietly on the evening scullery and vegetable line up in the Level B1 kitchen."
+
+Hollis nodded once, stepped back into the concrete corridor with Gable, and pulled the white hollow-core door shut with a flat metallic click.
+
+Silence hung thick inside the windowless cinderblock box for four seconds—broken only by the low sixty-cycle hum of the ceiling fixture and the faint plastic flicker of the three battery-powered candles sitting atop their stacked suitcases.
+
+Then Kendra hurled her hairbrush down onto the lavender laminate vanity desk hard enough to bounce off the mirror frame.
+
+"Zero dollars!" she hissed, whirling on Preston with her face twisted in ugly, bitter fury. "Do you have any idea how stupid you just made me look in front of Elder Hollis? Half the girls from my youth cohort moved straight onto Level B3 with thick carpet, real wardrobes, and husbands who bring honor stipends into the treasury—and I got stuck babysitting dead weight on bare concrete because I believed a kid in a hospital chair had a monthly check coming!"
+
+"Kendra, I never once told you I got a check," Preston whispered, shrinking back an inch against his sling backrest while his throat burned. "Back at school you said you didn't care about my chair. You told my mom and dad our apartment had grab bars and a gift-shop job—"
+
+"Grow up, Preston!" Kendra snapped, yanking angrily with both hands at where the pastel-pink knit cardigan pulled tight across her heavy waist before glaring back at her own reflection in the round vanity bulbs and then twice as viciously down at him. "Look at where we are! Nobody gets out of painted cinderblock down here until they're Elevated and start producing children for Father Horeb—and because you're only eighteen, I have to sit in this concrete hole another ten months waiting on your birthday while my own sister-cohort laughs behind my back at choir!"
+
+Stepping across the cracked concrete slab—stopping short of touching him, yet seizing both black rubber push-handles behind his shoulders before Preston could catch his rims—she spun his wheelchair sharply ninety degrees, rolled him backwards flush against the cold painted mortar beside the narrow wardrobe, and reached down to slap both manual toggle brakes locked against his tires.
+
+"Stay out of my space until Josiah comes to take you to the kitchen," she spat, snatching her dark church hymnal off the faux-gold bedspread and slamming the hallway door behind her on her way out to midday women's study.
+
+Left alone under the buzzing tube, Preston stared at the cold grey mortar blocks six inches from his knees. His left calf drew tight in a familiar cerebral palsy cramp from the draft leaking along the raw slab floor. Back home in Eldridge County, all he ever had to do when his legs locked up was call down the hall—or knock twice on the shared bedroom wall—and Becky would appear in thirty seconds with a warm washcloth, steady hands, and zero annoyance in her voice. Down here, forty feet below solid granite with no brass key and no phone, nobody answered at all.
+
+***
+
+#### 6:35 PM — The Stairs Inside the Checkerboard Wall
+
+Every weekday at five-forty-five sharp—more than an hour after the last daytime office sedans had rolled down the mountain switchbacks onto State Route 20 and the elementary school hallways on Level B1 had gone dark—a taciturn sixty-year-old kitchen steward named Brother Josiah turned his brass key in the Level B4 elevator call switch and rode up three floors with Preston.
+
+They never once stopped at Star Ground.
+
+At Level B1, Josiah steered Preston quickly across thirty feet of deserted crimson carpet in Founders Commons, pushed open a heavy swinging aluminum door with a circular porthole window, and left him inside the echoing glare of the Main Commercial Kitchen until nine o'clock at night.
+
+Everything inside the subterranean kitchen looked frozen in the same mid-1960s concrete time capsule as the rest of the building. Square grey-and-white checkerboard ceramic tiles covered every inch of the floor and climbed straight up every wall to a low acoustic drop ceiling studded with harsh white fluorescent panels. Twin six-burner stainless gas ranges hissed beneath a massive sheet-metal exhaust hood along the back wall beside a battered white household refrigerator and dark walnut upper cabinets, while a long stainless prep and griddle island divided the right half of the room.
+
+Dead center in the kitchen—wrapped inside its own rectangular column of grey-and-white checkerboard tile—stood an open doorway framing an enclosed wooden service staircase lit by warm amber glass wall sconces.
+
+Setting both wheel locks beside the cold stainless edge of the prep island with a stiff white canvas apron tied around his navy V-neck shirt and grey chinos, Preston lifted another dirt-dusted russet potato off the fifty-pound burlap sack resting on the low wooden dolly beside his right footrest. His fingers ached around the thin metal swivel peeler after forty-five straight minutes of scraping brown skins into curls on the steel counter and dropping bare white potatoes into a deep commercial pan of cold water.
+
+Every ten or twelve potatoes, when his right wrist cramped and his spastic fingers needed five seconds to uncurl, Preston's eyes drifted across the checkerboard floor toward that warm-lit wooden stairwell.
+
+Those stairs led down one tall flight directly into Covenant Banquet Hall—and just outside the kitchen's swinging aluminum door sat the wide cream-enamel escalators rising straight up to the open-air ground-floor coffee counter and the front walnut exit door. If Preston had working legs like the two silent older men scrubbing stockpots behind the walk-in cooler twenty minutes ago, he could have slipped out through the swinging door the second Josiah stepped into the dry-storage pantry, run up one flight of motionless evening escalators into the freezing pine wind of the breeze-block lobby, and walked straight down the paved switchbacks to flag a logging truck or state highway patrol cruiser on Route 20.
+
+On four wheels, thirty rubber-grooved escalator steps might as well have been a sheer granite cliff.
+
+Around eight-forty, after Josiah returned to haul the brimming stainless hotel pans into the walk-in cooler for Tuesday's school lunch stew, Preston untied his damp apron, scrubbed potato starch off his hands at the low prep sink, and asked quietly if he could use the restroom before going back down to B4.
+
+"Five minutes," Josiah grunted, stacking soup ladles on the drying rack. "Don't wander past the lobby couches."
+
+Rolling out through the swinging aluminum door onto the quiet crimson carpet of Founders Commons, Preston paused for ten seconds in the empty yellow-paneled lobby. Overhead, two boxy 1960s beige steel wall blowers clattered steadily on metal brackets beside wrought-iron filigree sconces and a woven peacock tapestry. Straight ahead stood the closed double doors of Horeb Day Academy. Through their twin rectangular panes of wired safety glass, Preston could see a dimly lit sage-green elementary corridor decorated with cheerful paper cutouts of green grass blades and big white daisies taped at second-grade eye height—an ordinary school hallway where little kids hung backpacks on hooks every morning and rode yellow vans home to their parents every afternoon without having any idea that grown adults were locked behind brass keys two floors beneath their sneakers.
+
+Turning right through the open doorway marked with both male and female silhouettes into the beige-tiled vestibule alcove, Preston pushed through the left-hand door into the Level B1 Men's Restroom.
+
+Cold light buzzed off pale powder-blue 1960s wall tiles, four porcelain wall sinks with exposed chrome drain traps, three dark-blue partitioned wall urinals, and a row of narrow navy-blue metal toilet stalls along the left wall—followed at the back by four dark-blue-and-cream paneled doors leading to cramped individual shower cubicles.
+
+Preston stopped six feet inside the blue-tiled floor and let out a quiet, defeated breath.
+
+Not a single stall door on the entire left wall was wide enough to clear twenty-four-inch rear wheelchair tires, and there wasn't one stainless grab bar bolted anywhere in sight. Back home in his parents' green craftsman ranch house, Mom and Dad had knocked out the dividing wall next to his childhood bedroom years ago so Preston and Becky shared one big, warm honey-oak bathroom with a five-foot turning circle, a roll-under vanity sink, sturdy grab bars right where his hands naturally reached, and a slatted teak shower bench where Becky helped him transfer without ever making him feel clumsy or small.
+
+Backing carefully out of the powder-blue tile room before Josiah came looking for him, Preston rolled back onto the red carpet beside the silent gold-plated elevator doors and waited with his hands folded in his lap for the brass key to take him back underground.
+
+### Part 2: Plastic Daisies Under Fluorescent Cans
+
+**Date:** 2024-02-18 at 11:10 America/Los_Angeles
+
+![At the base of the soaring Level B2 Tall Escalators of Mount Horeb Tabernacle—framed by ochre-yellow gold-trimmed walls, ornate filigree metal sconces, and the glass partition wall looking into Covenant Banquet Hall—eighteen-year-old Preston Fletcher pauses in his chrome hospital folding wheelchair gazing steeply up the twin 1960s cream-enamel moving stairways while silver-haired Elder Hollis stands watch on the right holding his tubular brass elevator key.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-b2-tall-escalator-hall-wheelchair-barrier.jpg)
+
+#### 11:10 AM — Two Floors Below Winter
+
+By the third Sunday of February, Preston had not felt outdoor wind on his face or seen a real cloud in one hundred fifty-four days.
+
+Ten minutes after the eleven o'clock pipe-organ prelude began reverberating faintly through the concrete structural columns—timed strictly to the minute by corridor monitors so upstairs highway visitors and school families were already seated in the front and middle pews facing the raised chancel before any un-elevated basement residents were brought up—the gold-plated elevator doors slid apart onto Level B2.
+
+Preston rolled out onto deep crimson carpet in his freshly pressed light-blue button-down Sunday shirt and grey slacks, and the sudden ceiling height after five months of eight-foot cinderblock corridors nearly made him dizzy.
+
+Level B2 had been excavated almost twice as tall as the lobby floor above it. Directly ahead of his front casters, framed between bright ochre-yellow paneled walls trimmed in gilded picture molding and warm filigree metal wall sconces, rose the twin Tall Escalators from Level B1—two steep, continuous rivers of dark grooved aluminum steps flanked by thick vintage 1960s cream-enamel balustrades and moving black rubber handrails climbing all the way up into the bright yellow mezzanine atrium of Founders Commons. Through a floor-to-ceiling glass partition wall immediately to his left, crystal-amber petal chandeliers glowed softly above empty cream-striped banquet chairs.
+
+Preston's hands slowed to a stop on his metal push-rims three feet short of the brushed-steel floor comb plates. Tilting his chin back behind his wire-rimmed glasses, he stared all the way up the moving steps toward that bright rectangular opening at the top—one flight below the open-air breeze blocks and the front walnut door.
+
+Six feet to his right, standing poised on the dark metal approach plate in his charcoal Sunday suit and maroon tie, Elder Hollis twirled the small steel ring holding his tubular brass elevator key once around his index finger.
+
+"Right this way into the rear nave before the opening hymn concludes, Brother Preston," Hollis murmured pleasantly—his quiet voice and the dull brass glint between his fingers saying everything that needed saying without raising an eyebrow.
+
+Dropping his gaze from the unreachable steps, Preston pushed left around the yellow wainscot corner behind Kendra's dark pleated skirt and rolled through the rear double doors of Cleft Rock Sanctuary.
+
+Even knowing they were buried deep inside solid North Cascades granite, the subterranean sanctuary carried an eerie, disorienting grandeur. Weathered vertical grey-brown wood planks lined both long walls like an old mountain chapel sealed inside a concrete tomb. Down the center of the wide crimson carpet aisle hung a row of massive, ornate 1960s chandeliers shaped like blooming golden-amber glass flower petals, while suspended alongside them over the left and right oak pews hung retrofitted modern white cylindrical drum lights rimmed in warm orange—two completely different decades wired onto the same flat plaster ceiling. Along both wood-paneled side walls, dark timber alcoves framed diamond-leaded casement bay windows that glowed from behind not with winter daylight, yet with a strange, even, shadowless white indoor illumination.
+
+Following the usher's pointed finger, Preston parked his wheelchair quietly in the open rear corner space beside the very last dark-oak pew—thirty yards behind the main congregation—and clicked both wheel locks set as Kendra sat stiffly on the polished oak end bench beside his left armrest.
+
+Up behind the wrought-iron chancel rail, flanked by brass organ pipes on the left and a white grand piano on the right, white-haired Father Horeb Dougan gripped both sides of the carved wooden lectern in a tailored dark three-piece suit.
+
+"A barren branch gathers no crown in the storehouse of the Mount!" the seventy-six-year-old patriarch's amplified baritone rolled out of the ceiling speakers across two hundred bowed heads. "Outside these granite walls, a fallen valley squanders its youth on vanity and barrenness—yet down within the shelter of the Cleft Rock, every elevated son and every fruitful daughter multiplies the lineage of the Tabernacle! With every child cradled beneath this roof, another rung of honor is added unto your household!"
+
+Beside Preston's left elbow, Kendra leaned half an inch forward on the oak bench, her hands clasped tight in her lap and her eyes shining fixedly toward the distant chancel rail as if every word were a personal promise of velvet carpet and gold trim.
+
+Preston stared straight down at his grey slacks, keeping his face completely still while a cold knot tightened behind his ribs. Sitting thirty rows behind strangers whose backs never turned—barred from going upstairs when the closing benediction ended and everyone else rode the tall escalators up to Founders Commons for coffee cake—he knew nobody from his family was anywhere in those front pews. Back in autumn, Becky had mentioned visiting this exact sanctuary once or twice with Matt and thinking it was just a dated mountain church; from a middle pew on a Sunday morning, with the gold elevator around the corner and no hint that Levels B3 and B4 even existed beneath the crimson carpet, nobody visiting for an hour could ever have guessed who was locked below the floor.
+
+***
+
+#### 12:40 PM — The Lighted Circle Under the Portrait
+
+Fifteen minutes after the last Sunday visitors rode the tall escalators upstairs to fellowship hour, Elder Hollis kept Preston and Kendra back on Level B2 and led them through the glass-partition doors into Covenant Banquet Hall.
+
+The empty ceremonial room smelled faintly of lemon furniture polish and warm electrical ballast. Cream picture-frame wainscoting trimmed in dark walnut wrapped all four walls around round banquet tables draped in crisp white linens and ringed with tall, cream-and-tan striped slipcovered chairs. Dominating the main wall between two crimson velvet banners embroidered with sixteen-point golden sunbursts hung a colossal, museum-sized 1960s oil painting in a heavy carved-gold frame—depicting a younger, square-jawed Horeb Dougan in a dark suit standing beside Mrs. Dougan in a shimmering gold brocade dress and double strand of pearls, their painted eyes looking calmly down upon an illuminated circular stone-and-brass medallion inlaid completely flush with the beige carpet directly beneath them.
+
+Kendra stepped briskly behind Preston's wheelchair without asking, gripped his push-handles, and rolled him right up to the outer brass rim of the glowing floor circle before resting one hand possessively on his left handle and tilting her chin eagerly upward toward the gilded founders' portrait.
+
+Stepping onto the left arc of the lit medallion in his dark suit, Elder Hollis extended an open palm downward toward the warm backlit stone segments beneath their feet.
+
+"Six months from Wednesday, Brother Preston, you turn nineteen years of age," Elder Hollis said in a low, resonant cadence meant to sound like a sacred privilege. "Once September arrives and the elders confirm your readiness, you and Sister Kendra will stand right here upon the Covenant Medallion before the assembled Elevated stewards to be publicly declared. From this circle you will process next door before the chancel of Cleft Rock Sanctuary to be christened into Elevated adulthood—and from the sanctuary doors you will enter The Garden of Eden to seal your mandate."
+
+![Inside Covenant Banquet Hall beneath the colossal gilded 1960s oil portrait of patriarch Horeb Dougan and Mrs. Dougan flanked by crimson sunburst tapestries, silver-haired Elder Hollis gestures with an open palm toward the illuminated circular stone-and-brass Elevation Medallion inlaid flush into the beige carpet while eighteen-year-old Preston sits tense and downcast in his chrome folding wheelchair gripping his armrests in quiet dread and Kendra Sloane stands beside his push-handle gazing ambitiously up at the founders' portrait.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-covenant-banquet-hall-elevation-medallion.jpg#fullwidth)
+
+Preston gripped both black armrests hard enough to whiten his knuckles, staring down at the glowing translucent wedges in the floor as if the brass ring were a trapdoor about to drop out from under his front casters.
+
+"Remember the covenant order, Brother Preston," Hollis continued smoothly, looking straight down at him. "Sister Kendra has walked beside you as your first assigned companion to guide you to the threshold, yet fruitfulness in the Tabernacle is never hoarded by one pair alone. Beginning the very evening of your Elevation, you will be expected to begin fathering children immediately—with Sister Kendra, and with whichever devoted Elevated sisters in the lower residences seek lineage through you. As children are born to your ledger, cinderblock gives way to carpet, honors, and stewardship."
+
+"We'll be ready the very week after his birthday, Elder Hollis," Kendra said breathlessly above Preston's shoulder, smiling brighter than Preston had seen her smile once since September. "Won't we, Pres?"
+
+Preston couldn't force a single syllable past the dry lump wedged in his throat. If he blurted out Dr. Halvorsen's medical word right here under that giant gold picture frame—if he told Elder Hollis and Kendra that his body made zero sperm cells and could never father a single baby no matter how many ceremonies they held—he had no idea what they would do to an eighteen-year-old prisoner four floors underground who couldn't bring them government checks *or* children. So he simply lowered his eyes toward his knees and gave the tiniest, stiffest nod he could manage.
+
+"Come," Hollis said approvingly, walking toward a pair of heavy walnut doors set into the far stone-veneer wall. "Take five quiet minutes inside Eden so you understand the reward prepared for the faithful."
+
+***
+
+#### 1:05 PM — Nothing That Grew
+
+When the walnut doors parted, a wash of flat, clinical white brightness hit Preston's glasses—brighter than the sanctuary, yet completely cold.
+
+Preston rolled forward onto a smooth, poured-resin tan walkway while Hollis stepped aside into the corridor to speak privately with Kendra about choir schedules, leaving Preston alone inside the room they called The Garden of Eden.
+
+Preston looked straight up first, his heart sinking like a stone dropped down a well.
+
+There was no glass conservatory roof. There was no winter sky, no snowfall, and not one ray of real sun—only an unbroken, windowless flat ceiling of matte-white commercial drywall gridded from wall to wall with dozens of round, recessed 4000K LED downlights casting an eerie, shadowless department-store glare across four enclosed walls of faux stacked-stone masonry. Set into the right-hand stone walls projected the back sides of the three wooden diamond-leaded bay windows from Cleft Rock Sanctuary, glowing faintly amber from the empty church pews on the other side of the glass.
+
+Between the poured-resin walkways lay rectangular slabs of bright-green synthetic astroturf edged in white plastic curbing and dotted at mathematically identical intervals with hundreds of flat white daisies. Dark stained-wood and black cast-iron park benches sat bolted to concrete pads beside rectangular wooden planter troughs stuffed with stiff boxwood hedges, glossy dark-green ficus trees, and bright yellow and pink spring tulips standing side by side out of any real season.
+
+Preston rolled three slow pushes forward along the tan resin path and stopped beside the nearest cast-iron park bench.
+
+Nothing smelled like damp soil. Nothing smelled like crushed lavender, cedar bark, or wet Pacific moss. There wasn't a single mason bee hovering near a petal, no ladybug climbing a stem, no earthworm seam anywhere along the crisp white edging, and zero breeze moving a single leaf under the flat drywall ceiling.
+
+Leaning slightly over his right twenty-four-inch spoked wheel, Preston reached down toward the edge of the green turf, felt stiff injection-molded polyethylene needles scrape dryly against his knuckles, and lifted one loose white daisy head that had popped free of its little green plastic peg.
+
+![Inside the windowless underground Garden of Eden atrium sealed beneath a flat matte-white drywall ceiling gridded with round 4000K recessed LED downlights and stone-veneer walls whose three leaded-glass bay windows look back into the dimly lit wooden sanctuary, eighteen-year-old Preston sits alone in his chrome folding wheelchair on the tan resin walkway holding a stiff white plastic daisy beside his spoked wheel as he stares down in quiet, aching homesickness.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-synthetic-garden-of-eden-plastic-daisies.jpg#fullwidth)
+
+Turning the fake flower slowly between his thumb and forefinger beside his wheel spokes, Preston felt a tiny ridge of factory mold seam along the underside of its stiff white plastic petals, coated in a fine grey film of basement HVAC dust.
+
+A single hot tear slipped down behind his right lens before he could blink it back, and he scrubbed it quickly off his cheek with the heel of his left palm before Kendra or Elder Hollis could turn around in the doorway.
+
+All he could see in his head was the stone walkway wrapping around his parents' green ranch house on a sunny Saturday morning—Becky kneeling in garden dirt in her faded jeans with smudge marks on her knees, sliding a laminated pollinator card onto his lap tray so he could spot a fuzzy yellow-banded bumblebee landing on real purple English lavender, then rolling beside him out to the thirty-inch raised cedar beds in the back yard to pick sun-warmed red strawberries that stained both their fingers sweet juice-red before they washed up side by side at the honey-oak sink.
+
+Everything Becky planted was alive, messy, fragrant, and free under real rain and real sky.
+
+Everything Father Horeb Dougan built underground was painted concrete, hollow plastic gold, and dead plastic flowers nailed under ceiling cans. Setting the dusty plastic daisy carefully back onto its green turf peg beside the resin curb, Preston straightened up in his chair before footsteps returned to the walnut doors and locked that memory of Becky's real gardens behind his ribs where nobody in Mount Horeb Tabernacle could touch it.
+
+### Part 3: The Door With the Hazard Stripes
+
+**Date:** 2024-08-24 at 14:45 America/Los_Angeles
+
+![Inside the enclosed 1960s board-formed concrete Shipping and Receiving Bay of Mount Horeb Tabernacle beside the open Peelle-style vertical bi-parting steel Freight Elevator, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair checking off dry-goods cartons on an angled wooden clipboard while an older grey-bearded warehouse steward in grey coveralls loads cardboard boxes onto a flatbed dolly beside a vintage round dial platform scale and the distant SERVICE ONLY double doors remain closed.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-shipping-receiving-freight-elevator-chores.jpg)
+
+#### 2:45 PM — Forty Feet Behind the Service Doors
+
+Preston turned nineteen years old on a Wednesday in late August without a birthday card, a slice of chocolate sheet cake, or a three-minute phone call from home.
+
+When he asked Elder Hollis quietly outside the basement linen room that evening whether his mom, his dad, or Becky had called the front office for his birthday, Hollis had patted his shoulder benignly and told him a summer wildfire fiber outage down in the Skagit gorge had knocked out non-emergency trunk lines all week, promising Sister Miriam would mail a printed greeting card down to the valley on Monday. Back inside Room B4-14, Kendra hadn't remembered the date at all. Across July and August, a strange, brittle smugness had replaced half her usual sulking around the pink vanity bulbs. Three afternoons every week—Tuesday, Thursday, and Saturday right around two-thirty—she sprayed three heavy clouds of sweet vanilla-orchid perfume onto her neck, smoothed her pastel-pink cardigan in the mirror, announced crisply that she had been chosen for *"Elevated women's linen inventory up on Level B3,"* and vanished out the door for ninety minutes, returning flushed and irritable to tell Preston how close she already was to moving out of bare cinderblock.
+
+That Saturday afternoon, fifteen minutes after Kendra hurried out in a cloud of vanilla perfume, grey-bearded Brother Amos from the dry-goods storeroom unlocked the heavy industrial shaft at the back of the Level B4 service hall and waved Preston aboard the freight lift to count canned-goods cartons.
+
+Unlike the gleaming gold-plated horizontal passenger elevator up front, the back-of-house shaft housed a massive 1960s industrial Peelle freight car enclosed behind heavy olive-and-slate steel doors that split horizontally across the middle—the upper steel half rising into the concrete lintel on greased chains while the lower half dropped flush into the floor sill to form a zero-step steel bridge plate.
+
+Riding all the way up until the brass semi-circular needle above the shaft frame clicked onto *★ G*, Preston felt his pulse jump when the heavy steel blades parted at ground level.
+
+Even up on Star Ground, there were no open-air concrete breeze blocks here—no glimpse of mountain hemlocks, no coffee counter, and no clear path out. They were sealed inside the back-of-house Shipping and Receiving Bay: a long, cavernous 1960s board-formed concrete loading corridor lit by suspended industrial fluorescent strips. Along the right concrete block wall, two sectional galvanized-steel roll-up truck doors stood padlocked shut from the inside behind yellow painted floor lanes, a vintage round-faced mechanical dial platform scale, and wooden pallets stacked chest-high with sealed brown cardboard cartons of number-ten tin cans and bulk flour. Forty feet down the dim concrete corridor straight ahead stood a pair of solid grey steel fire doors stamped *SERVICE ONLY* with two narrow vertical slits of wire-reinforced safety glass—separating this enclosed receiving bay from the extended front hallway that led around the corner to the gold passenger elevator and the gift shop lobby.
+
+Parking his wheelchair just clear of the open vertical freight doors with a scuffed wooden clipboard angled across his forearm and a stubby yellow pencil in his right hand, Preston checked box stencil numbers steadily against the mimeographed shipping manifest while Brother Amos hefted forty-pound cartons off the pallet onto a four-wheeled wooden platform dolly beside the dial scale.
+
+"Six cases crushed tomatoes, twelve cases rolled oats," Amos muttered gruffly, dropping the sixth box onto the wooden slats with a hollow thump. "Mark line fourteen complete, son, then roll back inside the cage before the three-o'clock corridor bell."
+
+Preston drew a neat check mark beside line fourteen—then glanced instinctively forty feet down the concrete aisle toward those closed grey *SERVICE ONLY* double doors when a muffled metal wall drop-box clanged once on the far lobby side of the partition.
+
+For barely two seconds through one narrow six-inch ribbon of chicken-wire glass at the far end of the dim forty-foot bay, a broad, blurry dark-shirted silhouette paused out in the front corridor solely as an unrecognizable shadow dropping a signed pink facilities invoice slip into the exterior wall slot—followed by two sharp, dry, metallic-sounding coughs muffled behind thick fire-rated steel before brisk footsteps turned immediately back around the distant concrete corner toward the front passenger elevator core and disappeared.
+
+Preston squinted down the long concrete tunnel past the stacked cardboard pallets, seeing nothing through the small wire-meshed glass panes except empty hallway light. He never saw a face, never heard a speaking voice, and never imagined for half a heartbeat that the man who had just coughed twenty yards away on the far side of those closed grey service doors—riding the gold passenger lift down one single level to the B3 East Lounge while believing his disabled brother-in-law was safely tucked away on B4—was his own sister's estranged husband.
+
+"Back in the cab, Preston," Brother Amos called, tugging the heavy woven canvas pull-strap hanging from the upper Peelle door blade as soon as Preston rolled backward over the diamond-plate steel threshold into the freight car.
+
+Heavy counterweighted steel clanged together straight across Preston's sightline, swallowing the ground floor behind solid olive metal as the freight car rumbled four stories back down into the dark.
+
+***
+
+#### 8:15 PM — Barefoot Behind the Wire Grate
+
+Supper linen count ran late that evening while Kendra and the rest of the young dormitory women were upstairs on Level B2 for Saturday choir practice.
+
+At quarter past eight, pushing a small stainless-steel utility cart piled with neatly folded white canvas kitchen aprons in front of his knees with one hand while propelling his right push-rim steadily down the quiet far-east utility spur of Level B4 toward the laundry chute, Preston rolled past a door unlike every hollow-core white dormitory door on the floor.
+
+Set deep into raw white-painted cinderblock stood a heavy, reinforced industrial steel detention door painted weathered rust-orange, bordered across its bottom threshold in diagonal yellow-and-black hazard stripes and fitted at chest height with a square, heavy-gauge wire-mesh observation grate above a bolted exterior steel latch box. Elderly stewards never let un-elevated residents linger down this spur; Brother Josiah had once snapped that Father Horeb's *"wayward household wards"* were housed under private family discipline at the end of the corridor and nobody was permitted to speak to them.
+
+Right as Preston's front casters rolled even with the yellow-and-black hazard stripes, a soft, urgent tap sounded against the inside of the steel plate—two light fingernails clicking quietly against wire mesh.
+
+"Hey—kid in the chair. Hold up two seconds," a low female voice whispered quickly through the grate. "Amos and Hollis are both up on B2 until hymn four. Nobody's on the east camera."
+
+Preston braked both rear wheels gently behind the apron cart, glancing back over his shoulder down the empty concrete corridor before easing half a turn left toward the square wire mesh.
+
+Peering through the criss-crossed steel grid into the harsh, clinical 4500K glare of six round ceiling cans, Preston froze in quiet shock.
+
+The room inside made even his and Kendra's tacky plastic-gold cinderblock dorm look like a hotel room. Glossy white-painted cinderblock walls enclosed a bare, hairline-cracked raw concrete slab with zero interior partitions at all: an exposed white porcelain institutional toilet and a bare chrome showerhead bolted straight into the concrete block wall sat completely out in the open ten feet from two green inflatable vinyl air mattresses covered in thin green plaid blankets. On the right wall sat a battered brown leather steamer trunk holding a tiny old black rabbit-ear CRT television and VCR.
+
+Standing completely barefoot on the cold raw concrete just inside the locked steel door were two young adults in their early twenties—a young woman with bright auburn-red hair twisted into a messy top-knot bun wearing a faded blue-and-black plaid flannel shirt and worn jeans, crouching slightly so her green eyes met Preston's levelly through the wire mesh, while a tall, thin young man with dark brown hair, rectangular eyeglasses, and a faded olive henley stood barefoot right behind her shoulder watching the corridor angle through the top corner of the grate. Across the slab on the edge of the back green air mattress sat two more barefoot siblings—a blonde young man and a younger sister in a royal-blue knit beanie—keeping dead silent so no noise carried down the vent shaft.
+
+"You're Preston, right?" the red-haired young woman whispered fast and clear through the wire squares, her breath warm with genuine urgency. "The eighteen-year-old kid Kendra Sloane brought down here last fall?"
+
+"I turned nineteen on Wednesday," Preston whispered back, rolling six inches closer to the steel frame with wide eyes behind his oval lenses. "Wait—who are you guys? Why do they have you locked behind a steel door with blow-up beds?"
+
+A bitter, humorless ghost of a smile flickered across the bespectacled brother's face behind her shoulder.
+
+"Because the old man in the gold painting upstairs on B2 is our father," the red-haired sister whispered steadily. "All four of us are Horeb and Mother Dougan's actual kids. One floor right above our heads on B3, the two of them sleep in a black-marble palace carpeted in fake tiger fur and chandeliers—and down here on B4 is where they threw their own four children the day we told them their whole procreation church is a disgusting scam and refused to recruit or breed for them."
+
+Preston's mouth parted slightly, staring past the wire mesh at her bare feet on the cracked grey concrete and the open prison toilet ten paces behind her. Every shiny promise Elder Hollis had made six months ago under that gilded banquet-hall portrait—*treasures, carpets, honors for the faithful family of the Mount*—rotted into ash right in front of his eyes. If Father Horeb treated his own four sons and daughters like barefoot prisoners on vinyl air mattresses, nobody down on Level B4 was ever anything more than fuel for the founders' palace upstairs.
+
+"Listen to me real close before choir lets out, Preston," the red-haired Dougan sister whispered, pressing two fingers lightly against the inside of the wire screen so he wouldn't miss a word. "My brother heard Josiah talking by the dumbwaiter shaft today. Now that you're nineteen, Hollis put your name on the September Elevation docket—five weeks out. And right before an Elevation weekend, Hollis always runs one twenty-four-hour loyalty test on new nineteen-year-olds: he hands you an activated basement Wi-Fi handset for an afternoon to see if you stay obedient or try calling outside."
+
+Preston's heart slammed hard against his sternum. "A working phone?"
+
+"It links through their basement phone server, so the second you dial nine for an outside number, you'll only get about forty-five or sixty seconds before the front security desk hears the trunk click and kills the extension," her bespectacled brother whispered swiftly over her shoulder. "Do *not* waste ten seconds packing a suitcase, and don't tell Kendra a single word. Do you have somebody on the outside with a car or a wheelchair van who loves you enough to burn rubber up Route 20 the second they hear your voice?"
+
+"My big sister Becky," Preston whispered immediately, his voice trembling with fierce certainty. "She has an all-wheel-drive wheelchair van. She'd come through a blizzard if she knew they had me locked down here."
+
+"Memorize her ten digits every night before you fall asleep so your thumbs don't shake," the red-haired sister told him fiercely through the grate. "The instant that call cuts off, don't wait in your room for security to walk down the hall. Hide around the concrete bend by the janitor's linen alcove near the gold passenger shaft. Around four-forty-five every afternoon, a kitchen steward keys that gold elevator up from B3 with banquet linens and steps off at B1—and from *inside* that gold cab, the top Star Ground button doesn't need a brass key at all. Slam that star button, roll straight left past the escalators under the red exit sign, and don't look back."
+
+"What about the four of you?" Preston asked softly, gripping the push-rail of his apron cart. "When my sister gets me out, we'll call the sheriff and tell them where you're—"
+
+"Don't worry about us for five more minutes than it takes to save yourself, kid," the red-haired sister whispered with grim, quiet iron behind her green eyes. "Our parents are seventy-six and failing fast—and the greedy old fools put the mountain land deed inside our family property company instead of the church charity. The day the two of them drop, all four of us inherit the concrete out from under every elder in this building, and we're shutting this whole nightmare down to bare rock ourselves."
+
+Far down the western concrete main hall, the distant mechanical chime of the gold elevator echoed once as early choir stewards began descending from Level B2.
+
+"Go—drop the aprons at the chute and act sleepy," her brother warned softly, stepping back from the grate into the shadow beside the wall fan as the red-haired sister gave Preston one quick, steady nod before crouching silently back onto the edge of the green air mattress.
+
+Preston eased his brakes off without a squeak, pushed the apron cart ten yards down to the stainless laundry chute, and rolled quietly back into Room B4-14 before Kendra even returned down the hall. Lying awake on the narrow edge of the hollow plastic-gold bed in the dark twenty minutes later while Kendra snored heavily beside him, Preston traced ten invisible phone buttons silently against his own palm over and over in the pitch black—counting the days until Elder Hollis put a telephone in his hand.
+
+## Chapter 5: Star Recall
 
 ### Part 1: The First of the High Honors
 
 **Date:** 2024-09-28 at 15:10 America/Los_Angeles
 
-![Alone on the cracked raw concrete floor of the windowless painted cinderblock room in front of Kendra's glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair in a navy V-neck shirt and grey chinos pressing a scuffed plastic clamshell flip phone urgently to his ear while glancing nervously toward the closed hallway door.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-honeypot-flip-phone-distress-call.jpg)
+![Alone on the cracked raw concrete floor of the windowless painted cinderblock room in front of Kendra's glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair in a navy V-neck shirt and grey chinos pressing a scuffed plastic clamshell flip phone urgently to his ear while glancing nervously toward the closed hallway door.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-honeypot-flip-phone-distress-call.jpg)
 
 #### 3:10 PM — Two Pink Lines and a Note on the Mirror
 
@@ -344,9 +622,9 @@ Four stories beneath the mountain hemlocks, every afternoon looked identical to 
 
 Nineteen-year-old Preston sat with his wheel locks set on the hairline-cracked concrete floor between the imitation-gold plastic footboard and Kendra's lavender vanity desk, staring down at the scuffed black clamshell flip phone Elder Hollis had placed in his palm twenty minutes earlier.
 
-Across the past twelve months inside Mount Horeb Tabernacle, Preston had never worked a single five-minute shift behind the coffee counter or gift cases upstairs. Six weeks after he arrived, the balding clerk from the basement filing office had stormed down the corridor waving a crimson rejection notice from the Social Security Administration and state public assistance—furious that the Tabernacle's organizational representative-payee filings under Preston's Social Security number had returned zero active benefits and zero dollars. When Kendra learned there truly were no monthly government checks coming in, the cold resentment she had shown on day one curdled into daily cruelty. Every evening she stood in front of those round Hollywood vanity bulbs pinching angrily at her cardigan waist, cursing how heavy she looked in the church skirts, and then turned around to unload every ounce of her misery onto Preston—calling him dead weight whenever his legs locked up and he needed a hand getting dressed or transferring into the cramped cinderblock shower without Becky's steady arms, shoving his folding chair into the concrete corner beside the wardrobe, and forbidding him from touching a telephone.
+Across the past twelve months inside Mount Horeb Tabernacle—from the October morning Brother Gable stormed in waving his red-stamped zero-dollar benefit rejection notice and Elder Hollis claimed Matt Caldwell had rotated down to a downtown Meridian City office, through winter nights peeling fifty-pound sacks of russets in the checkerboard kitchen and February afternoon briefings beside the plastic daisies of The Garden of Eden—Preston had never worked a single five-minute shift behind the coffee counter upstairs, and he had never been permitted to touch a telephone.
 
-Until twenty minutes ago.
+Until twenty minutes ago—just as the red-haired Dougan sister behind the hazard-striped steel door at the end of the east corridor had whispered he would five weeks earlier.
 
 At ten minutes before three, Elder Hollis had knocked briskly, handed Preston the church-issued Wi-Fi clamshell handset, and beamed as though delivering a lottery ticket. Tomorrow afternoon at two o'clock, Hollis announced, Preston and Kendra were scheduled to stand together upon the illuminated brass-and-glass floor medallion beneath Father Horeb and Mother Dougan's gilded oil portrait in Covenant Banquet Hall to be publicly declared before the congregation—then walk next door into Cleft Rock Sanctuary and out onto the plastic daisies of The Garden of Eden for their Elevation Ceremony.
 
@@ -374,9 +652,9 @@ Preston rolled closer and lifted the cream card with trembling fingers. Written 
 
 Beneath it, on the mimeographed dormitory clinic sheet, Kendra's name was penciled onto a handwritten roster of four pregnant young women from Levels B3 and B4—all four bracketed beside the exact same father's name: *M. Caldwell*.
 
-Preston stared at the name for three full seconds. Matt Caldwell wasn't just some church employee—that was Becky's husband's name. And tomorrow afternoon, the elders were going to stand Preston up in front of two hundred people under the chandeliers and order him to start sleeping with women he didn't want to touch, waiting for pregnancies his body could never make.
+Preston stared at the name for three full seconds, the cold room tilting around his wheels. Elder Hollis had lied straight to his face ten months ago—Matt Caldwell hadn't rotated down to any downtown Meridian City annex at all. Becky's own husband had been working right inside this building one floor above Preston's head the entire year, keeping out of sight while sleeping with Kendra and three other dormitory girls. And tomorrow afternoon, the elders were going to stand Preston up in front of two hundred people under the chandeliers and order him to start sleeping with women he didn't want to touch, waiting for pregnancies his body could never make.
 
-![Inside the windowless light-grey painted cinderblock basement room between the imitation-gold plastic bed and the glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston sits in his chrome folding wheelchair holding Matt Caldwell's cream staff memo card angled toward his eyes in stunned realization while the church dormitory clinic sheet and closed black clamshell flip phone rest on the lavender laminate desk beside him.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-vanity-mirror-caldwell-note-discovery.jpg#fullwidth)
+![Inside the windowless light-grey painted cinderblock basement room between the imitation-gold plastic bed and the glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston sits in his chrome folding wheelchair holding Matt Caldwell's cream staff memo card angled toward his eyes in stunned realization while the church dormitory clinic sheet and closed black clamshell flip phone rest on the lavender laminate desk beside him.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-vanity-mirror-caldwell-note-discovery.jpg#fullwidth)
 
 His hands shook as he dropped the card back onto the lavender laminate, snatched up the scuffed black clamshell flip phone from his lap, and snapped it open.
 
@@ -412,13 +690,13 @@ A sharp electronic *pop* cut across the earpiece. On the tiny monochrome display
 
 Down the underground concrete hallway, still safely tucked inside the B3 East Lounge one level above with his personal phone face-down on silent and his tight dress shirt tossed over a chair arm while his steroid-flushed pulse hammered behind his ears, Matt Caldwell didn't hear the security desk's automated alert chime at all.
 
-Preston snapped the dead clamshell shut, shoved it into the zippered pouch beneath his right armrest, clicked both manual wheel locks loose, and eased his door open a crack toward the concrete corridor leading to the single gold-plated elevator shaft.
+Remembering every word the red-haired Dougan sister had whispered through the wire grate behind the hazard-striped door—*don't waste ten seconds packing a suitcase; hide by the janitor's linen alcove and hit the unkeyed star button when the afternoon steward steps off at B1*—Preston snapped the dead clamshell shut without touching a single bag, shoved the handset into the zippered pouch beneath his right armrest, clicked both manual wheel locks loose, and eased his door open a crack toward the concrete corridor leading to the single gold-plated elevator shaft.
 
 ### Part 2: Star Recall
 
 **Date:** 2024-09-28 at 16:50 America/Los_Angeles
 
-![Inside the open-air 1960s concrete breeze-block ground lobby of Mount Horeb Tabernacle, the single gleaming gold-plated passenger elevator stands open at the Star Ground landing as nineteen-year-old Preston Fletcher propels his chrome hospital folding wheelchair urgently across the crimson carpet beneath the glowing red left-pointing American EXIT sign.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-gold-elevator-ground-lobby-escape.jpg)
+![Inside the open-air 1960s concrete breeze-block ground lobby of Mount Horeb Tabernacle, the single gleaming gold-plated passenger elevator stands open at the Star Ground landing as nineteen-year-old Preston Fletcher propels his chrome hospital folding wheelchair urgently across the crimson carpet beneath the glowing red left-pointing American EXIT sign.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-gold-elevator-ground-lobby-escape.jpg)
 
 #### 4:50 PM — Five Thousand Two Hundred Feet in September
 
@@ -446,7 +724,7 @@ The gold-plated doors glided apart—and nineteen-year-old Preston rocketed stra
 
 "Right here, Pres—don't brake, keep rolling!" Rebecca stepped smoothly behind his chair in mid-motion, planted both hands securely onto his black rubber rear push-handles, and used her full stride to accelerate his chair cleanly left around the curved-glass gift display case toward the carved-walnut front door.
 
-![At the zero-step carved-walnut main entrance of Mount Horeb Tabernacle with early-season September snow dusting the pines beyond the open 1960s concrete breeze-block walls, five-foot-ten Rebecca Fletcher in her maroon-and-black plaid flannel braces the heavy door wide and guides Preston's folding chrome wheelchair swiftly out to safety.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-september-snow-breeze-block-extraction.jpg#fullwidth)
+![At the zero-step carved-walnut main entrance of Mount Horeb Tabernacle with early-season September snow dusting the pines beyond the open 1960s concrete breeze-block walls, five-foot-ten Rebecca Fletcher in her maroon-and-black plaid flannel braces the heavy door wide and guides Preston's folding chrome wheelchair swiftly out to safety.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-september-snow-breeze-block-extraction.jpg#fullwidth)
 
 "Hey! Hold that elevator—Brother Preston, stop right there!" a breathless man in a dark charcoal blazer barked as he cleared the top marble step of the grand stairwell thirty feet behind them.
 
@@ -476,19 +754,19 @@ Turning cleanly off Whitney Way into the quiet, rain-slicked parking lot of a ne
 
 "Not anymore it isn't," Rebecca said calmly. Hooking her thumbnail under the bottom notch of the cheap plastic clamshell, she popped the rear cover clean off, pulled the rectangular lithium battery out of its brass contacts so the screen died instantly to black glass, and tucked all three separated pieces back into his dry pouch before zipping it shut so her attorney could hand the hardware to investigators on Monday.
 
-![Safely parked nose-in between the white lines of a quiet neighborhood pharmacy parking stall off Whitney Way with the transmission in Park and warm storefront lights glowing beyond the rain-beaded windshield, twenty-three-year-old Rebecca turns toward the center console in her maroon-and-black plaid flannel to pull the lithium battery out of the church clamshell flip phone while nineteen-year-old Preston watches from his belted folding wheelchair in the front-right ADA passenger bay.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-whitney-pharmacy-lot-flip-phone-battery-pull.jpg#fullwidth)
+![Safely parked nose-in between the white lines of a quiet neighborhood pharmacy parking stall off Whitney Way with the transmission in Park and warm storefront lights glowing beyond the rain-beaded windshield, twenty-three-year-old Rebecca turns toward the center console in her maroon-and-black plaid flannel to pull the lithium battery out of the church clamshell flip phone while nineteen-year-old Preston watches from his belted folding wheelchair in the front-right ADA passenger bay.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-whitney-pharmacy-lot-flip-phone-battery-pull.jpg#fullwidth)
 
 Checking both mirrors with both hands back on the wheel, Rebecca backed smoothly out of the pharmacy parking stall, took the Whitney Way on-ramp back onto Interstate 296 as the rain drummed across the hood, and glanced warmly over at her nineteen-year-old brother once they were settled into the right-hand lane.
 
 "Thirty minutes to my gate, Pres," Rebecca said softly. "Wait until you see where we're going."
 
-## Chapter 4: Two Thousand Eight Hundred Fifty Feet
+## Chapter 6: Two Thousand Eight Hundred Fifty Feet
 
 ### Rebecca to the Rescue
 
 **Date:** 2024-09-28 at 18:45 America/Los_Angeles
 
-![In pouring Pacific Northwest twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-rainy-arrival-tree-elevator.jpg)
+![In pouring Pacific Northwest twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-rainy-arrival-tree-elevator.jpg)
 
 #### 6:45 PM — The Gate in the Hollow
 
@@ -548,7 +826,7 @@ Rebecca's heart skipped a beat. She didn't need a word of medical explanation; s
 
 "His name's Matt Caldwell," Preston wept into her shoulder. "One of the employees who works at the church—he got Kendra pregnant and a bunch of the other girls down there too."
 
-![Halfway up the 6.5-minute elevator climb at 1,420 feet, Rebecca kneels on the rain-puddled slate floor hugging Preston tightly in his folding hospital wheelchair while her eyes widen in stunned realization.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-elevator-embrace-1420ft.jpg#fullwidth)
+![Halfway up the 6.5-minute elevator climb at 1,420 feet, Rebecca kneels on the rain-puddled slate floor hugging Preston tightly in his folding hospital wheelchair while her eyes widen in stunned realization.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-elevator-embrace-1420ft.jpg#fullwidth)
 
 Above the brushed-steel doors, the amber altitude display ticked steadily past *1,420 FT*.
 
@@ -578,7 +856,7 @@ The altitude readout settled on *2,850 FT*. A soft bell chimed, and the upper st
 
 Cool mist and slanting rain blew horizontally across a level ribbon of wet grey flagstones outside the compact stone elevator headhouse. Ahead of them rose Rebecca's sky-cottage—a two-story octagonal grey-fieldstone castle turret crowned with a steep conical slate roof and copper weathervane anchoring the left corner, white board-and-batten siding and glowing carriage lanterns framing the front porch, and the warm glass sunroom wing gleaming on the right. To their left, a forty-two-inch guardrail of mortised fieldstone piers and tensioned steel safety cables traced the sheer rocky cliff brink above an endless, churning sea of grey-white storm clouds. To their right, delicate curls of warm steam drifted off the emerald surface of Rebecca's natural geothermal spring pond, brushing past the smooth eighteen-inch slate transfer bench before vanishing into the rain.
 
-![At 2,850 feet inside the swirling mountain cloud deck, Rebecca pushes Preston's folding wheelchair along the zero-step wet flagstone walk past the steaming geothermal spring pond and cliff-rim safety guardrail toward the warm glowing stone cottage and its two-story stone turret.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-sky-cottage-rainy-threshold.jpg#fullwidth)
+![At 2,850 feet inside the swirling mountain cloud deck, Rebecca pushes Preston's folding wheelchair along the zero-step wet flagstone walk past the steaming geothermal spring pond and cliff-rim safety guardrail toward the warm glowing stone cottage and its two-story stone turret.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-sky-cottage-rainy-threshold.jpg#fullwidth)
 
 Rebecca clicked Preston's wheel locks loose and pushed briskly down the zero-step flagstone walk toward the warm amber carriage lanterns flanking her arched timber front door.
 
@@ -588,7 +866,7 @@ Rebecca clicked Preston's wheel locks loose and pushed briskly down the zero-ste
 
 Eager to give him a real future that belonged to him rather than a basement lie, Rebecca wheeled Preston five paces left over to her small white writing desk beside the turret loft ladder and flipped open her matte-black Pinnacle Vanguard Pro laptop.
 
-![Inside the warm white-beadboard cottage, shivering Preston sits with arms crossed in his folding chrome hospital wheelchair while Rebecca smiles warmly and gestures toward the Meridian Community College admissions page open on the black laptop on her small white desk.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-laptop-mcc-offer.jpg#fullwidth)
+![Inside the warm white-beadboard cottage, shivering Preston sits with arms crossed in his folding chrome hospital wheelchair while Rebecca smiles warmly and gestures toward the Meridian Community College admissions page open on the black laptop on her small white desk.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-laptop-mcc-offer.jpg#fullwidth)
 
 "Now, let's talk about your future," Rebecca said, tapping the trackpad until the Meridian Community College supported-studies admissions portal filled the screen. "Yes, Kendra hurt you. Yes, that place stole a whole year after graduation and kept you away from school. I want you to get your education—and if you'd like to go to Meridian Community College this winter, I will pay your application fee. Even though I already earned my bachelor's degree down at Northwest Pacific University, I'll even enroll in classes right alongside you so you never have to walk onto campus alone. Best part? My cottage sits right near the end of an hourly Eldridge-Meridian Transit Authority bus route that connects straight to the Metro into downtown—and our college student IDs count as free bus and train fare all the way underneath Sterling Plaza."
 
@@ -638,7 +916,7 @@ Right as Rebecca stepped barefoot back toward the open white-beadboard bedroom d
 
 Preston stiffened on the edge of the mattress, head snapping upward toward the ceiling lights after a jumpy year underground.
 
-![Inside Rebecca's cozy botanical-wallpapered sky-cottage bedroom beneath exposed oak ceiling beams as cloud-level rain streaks the diamond-leaded casement windows, nineteen-year-old Preston sits in dry heather-grey sweats on the edge of the white-framed queen bed beside his parked folding wheelchair looking up startled at the recessed ceiling lights while barefoot Rebecca in a modest forest-green tee and grey sweatpants stands smiling reassuringly by the open doorway explaining the synchronized smart-washer light pulse.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-botanical-bedroom-smart-washer-pulse.jpg#fullwidth)
+![Inside Rebecca's cozy botanical-wallpapered sky-cottage bedroom beneath exposed oak ceiling beams as cloud-level rain streaks the diamond-leaded casement windows, nineteen-year-old Preston sits in dry heather-grey sweats on the edge of the white-framed queen bed beside his parked folding wheelchair looking up startled at the recessed ceiling lights while barefoot Rebecca in a modest forest-green tee and grey sweatpants stands smiling reassuringly by the open doorway explaining the synchronized smart-washer light pulse.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-botanical-bedroom-smart-washer-pulse.jpg#fullwidth)
 
 "Whoa—hey, don't worry!" Rebecca laughed softly from the doorway, lifting a reassuring hand without crowding him. "That's not lightning or an alarm. Remember that little amber LED strip I wired up between our computer desks in the old playroom? I scaled it up to the whole cottage—that two-pulse blink is just the washer letting me know the wash cycle's finished. Every big appliance flashes its own pattern across the ceiling lights so I can tell whether it's the washer, the dryer, or the dishwasher wrapping up even when rain's drumming on the roof. Give me sixty seconds to toss our load into the dryer, and tomorrow morning, once the sun breaks through these clouds, wait until you feel what that warm mineral spring pond out front does for sore legs."
 
@@ -686,13 +964,13 @@ Preston stiffened on the edge of the mattress, head snapping upward toward the c
 | 348 | **8:45 PM** | **9:15 PM** | **9:45 PM** | **9:55 PM** | — |
 | 348 | **9:45 PM** | **10:15 PM** | **10:45 PM** | **10:55 PM** | — |
 
-## Warm Springs and Joint Authority
+## Chapter 7: Warm Springs and Joint Authority
 
 ### Warm Springs and Joint Authority
 
 **Date:** 2024-09-29 at 09:15 America/Los_Angeles
 
-![On a crisp sunny Sunday morning at 2,850 feet above a dazzling white sea of valley clouds, twenty-three-year-old Rebecca Fletcher and nineteen-year-old Preston Fletcher soak in modest swimwear inside the steaming emerald geothermal mineral spring pond beside the stone sky-cottage while Preston's chrome folding manual wheelchair rests parked beside the smooth eighteen-inch slate transfer bench.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-geothermal-spring-pond-hydrotherapy.jpg)
+![On a crisp sunny Sunday morning at 2,850 feet above a dazzling white sea of valley clouds, twenty-three-year-old Rebecca Fletcher and nineteen-year-old Preston Fletcher soak in modest swimwear inside the steaming emerald geothermal mineral spring pond beside the stone sky-cottage while Preston's chrome folding manual wheelchair rests parked beside the smooth eighteen-inch slate transfer bench.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-geothermal-spring-pond-hydrotherapy.jpg)
 
 #### 9:15 AM — Ninety-Eight Degrees Above the Cloud Deck
 
@@ -732,7 +1010,7 @@ Preston nodded firmly behind his freshly cleaned wire-rimmed glasses, his left h
 
 Judge Takahashi smiled warmly and signed the emergency decree on the bench. "Sixty-day emergency co-guardianship and co-conservatorship granted, with express authority for Evelyn Fletcher, Martin Fletcher, and Rebecca Caldwell—pending restoration to Fletcher—to act jointly and severally under RCW 11.130.050. The Clerk of the Superior Court will issue immediate emergency Letters of Office this morning, and Ms. Marisol Vega is appointed Court Visitor to file her residential and interview report prior to our permanent confirmation hearing on November eighteenth."
 
-![Inside the walnut-paneled fifth-floor probate courtroom of Eldridge County Superior Court overlooking rainy Downtown Meridian City, Judge Elaine Takahashi signs the sixty-day emergency decree on the bench while nineteen-year-old Preston sits proudly at the open wheelchair end of the oak counsel table flanked by his parents Martin and Evelyn, twenty-three-year-old Rebecca in a forest-green blazer, and family attorney Henrik Lindqvist.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-superior-court-emergency-joint-guardianship.jpg#fullwidth)
+![Inside the walnut-paneled fifth-floor probate courtroom of Eldridge County Superior Court overlooking rainy Downtown Meridian City, Judge Elaine Takahashi signs the sixty-day emergency decree on the bench while nineteen-year-old Preston sits proudly at the open wheelchair end of the oak counsel table flanked by his parents Martin and Evelyn, twenty-three-year-old Rebecca in a forest-green blazer, and family attorney Henrik Lindqvist.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-superior-court-emergency-joint-guardianship.jpg#fullwidth)
 
 Twenty minutes later, inside Henrik Lindqvist's walnut-paneled conference suite two blocks north, Evelyn hugged Preston for two straight minutes while Mr. Lindqvist logged into the federal representative-payee verification portal using the clerk-certified emergency Letters of Office and Preston's nine-digit Social Security number.
 
@@ -776,15 +1054,15 @@ Rebecca crossed the room in three steps and rested a steady, grounding hand on h
 
 Ms. Vega's eyes crinkled warmly at the corners as she tucked her pen into her coat pocket. "I am recommending permanent plenary appointment with full joint-and-several authority for all three of you, zero hesitation," she said. "Enjoy your winter classes together—Judge Takahashi will see you all on November eighteenth to make it permanent."
 
-![Inside the warm fairy-lit glass sunroom conservatory of Rebecca's 2,850-foot sky-cottage wrapped in soft October mountain mist, nineteen-year-old Preston sits in his chrome folding wheelchair beside the round rattan table with his Meridian Community College admission letter and new mPhone while Rebecca rests both hands reassuringly on his shoulders across from smiling Superior Court Visitor Marisol Vega.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-sunroom-court-visitor-marisol-vega.jpg#fullwidth)
+![Inside the warm fairy-lit glass sunroom conservatory of Rebecca's 2,850-foot sky-cottage wrapped in soft October mountain mist, nineteen-year-old Preston sits in his chrome folding wheelchair beside the round rattan table with his Meridian Community College admission letter and new mPhone while Rebecca rests both hands reassuringly on his shoulders across from smiling Superior Court Visitor Marisol Vega.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-sunroom-court-visitor-marisol-vega.jpg#fullwidth)
 
-## The Subpoenaed Ledger and the Maiden Name
+## Chapter 8: The Subpoenaed Ledger and the Maiden Name
 
 ### The Subpoenaed Ledger and the Maiden Name
 
 **Date:** 2024-11-12 at 10:30 America/Los_Angeles
 
-![Inside a walnut-paneled Downtown Meridian City law conference room with the colossal 135-story concrete-and-bronze monolith of Sterling Plaza towering outside the rain-misted autumn window, twenty-three-year-old Rebecca Fletcher sits poised beside attorney Henrik Lindqvist and subpoenaed Mount Horeb Tabernacle evidence binders while across the table a ruddy, shaken Matt Caldwell—with a white hospital discharge wristband peeking from his dress-shirt cuff beside his lawyer—stares down in defeat.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-divorce-discovery-matt-truth-revealed.jpg)
+![Inside a walnut-paneled Downtown Meridian City law conference room with the colossal 135-story concrete-and-bronze monolith of Sterling Plaza towering outside the rain-misted autumn window, twenty-three-year-old Rebecca Fletcher sits poised beside attorney Henrik Lindqvist and subpoenaed Mount Horeb Tabernacle evidence binders while across the table a ruddy, shaken Matt Caldwell—with a white hospital discharge wristband peeking from his dress-shirt cuff beside his lawyer—stares down in defeat.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-divorce-discovery-matt-truth-revealed.jpg)
 
 #### 10:30 AM — Seven Names Below Level B2
 
@@ -868,17 +1146,17 @@ Rebecca stopped his chair beside a stone planter of winter heather with the soar
 
 Rebecca slapped both of his palms warmly, laughing out loud for the first whole unguarded laugh she had let out all autumn. Reaching into her coat pocket, she pulled out two printed confirmation slips bearing the emerald crest of Meridian Community College—one stamped *Preston M. Fletcher — Winter Quarter Admitted Student*, and a second slip right behind it stamped *Rebecca E. Fletcher — Winter Quarter Returning Student*.
 
-![Outside on the sunlit grey granite plaza of Eldridge County Superior Court with the soaring 135-story stepped bundled-tube granite-and-bronze tower of Sterling Plaza rising three blocks behind them against crisp November clouds, nineteen-year-old Preston sits beaming in his chrome folding wheelchair with his court decree envelope across his lap slapping a joyful double high-five with twenty-three-year-old Rebecca Evelyn Fletcher in her forest-green blazer while their proud parents Martin and Evelyn smile beside them.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-courthouse-plaza-fletcher-name-restored.jpg#fullwidth)
+![Outside on the sunlit grey granite plaza of Eldridge County Superior Court with the soaring 135-story stepped bundled-tube granite-and-bronze tower of Sterling Plaza rising three blocks behind them against crisp November clouds, nineteen-year-old Preston sits beaming in his chrome folding wheelchair with his court decree envelope across his lap slapping a joyful double high-five with twenty-three-year-old Rebecca Evelyn Fletcher in her forest-green blazer while their proud parents Martin and Evelyn smile beside them.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-courthouse-plaza-fletcher-name-restored.jpg#fullwidth)
 
 "We match on the courthouse rolls, and come January sixth we're gonna match on the college roster right up inside that big tower behind us," Rebecca smiled, nodding up toward the lower campus tiers of Sterling Plaza gleaming above downtown. "No way my Northwest Pacific diploma sits on a shelf while my little brother goes anywhere near a downtown crowd alone—and those student badges mean free bus and Metro rides straight from our road into the city."
 
-## Bank A to Floor Eight
+## Chapter 9: Bank A to Floor Eight
 
 ### Bank A to Floor Eight
 
 **Date:** 2025-01-06 at 06:35 America/Los_Angeles
 
-![Inside the monumental 1974 board-formed brutalist concrete and warm brushed-brass Level B8 Metro Transit Concourse beneath 135-story Sterling Plaza, nineteen-year-old Preston Fletcher in a warm winter jacket rolls his chrome folding manual wheelchair cleanly past the glass ADA fare gates checking his new mPhone while twenty-three-year-old Rebecca Fletcher—wearing her own college backpack right beside him—smiles and gestures toward the four gleaming brushed-brass Bank A Meridian Community College elevators.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b8-concourse-bank-a-mcc-elevators.jpg)
+![Inside the monumental 1974 board-formed brutalist concrete and warm brushed-brass Level B8 Metro Transit Concourse beneath 135-story Sterling Plaza, nineteen-year-old Preston Fletcher in a warm winter jacket rolls his chrome folding manual wheelchair cleanly past the glass ADA fare gates checking his new mPhone while twenty-three-year-old Rebecca Fletcher—wearing her own college backpack right beside him—smiles and gestures toward the four gleaming brushed-brass Bank A Meridian Community College elevators.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b8-concourse-bank-a-mcc-elevators.jpg)
 
 #### 6:35 AM — Route 348 at Forest Point Drive Northeast
 
@@ -892,7 +1170,7 @@ With a crisp hydraulic whir, the bus knelt its right-front corner smoothly to th
 
 Sitting dry beneath the shelter canopy in his warm charcoal winter parka with a waterproof navy college daypack clipped neatly behind his folding chrome backrest, nineteen-year-old Preston gripped both dry push-rims and rolled straight up the gentle slope into the heated bus aisle all by himself. Behind him—having left her all-wheel-drive wheelchair van parked dry under the cedar carport back at the hollow gate rather than fighting downtown gridlock and thirty-dollar garage ramps—twenty-three-year-old Rebecca stepped aboard carrying her own olive canvas backpack, tapping her college student pass right after Preston tapped his against the glowing green reader.
 
-![At the mist-wrapped Douglas-fir bus shelter at Forest Point Drive Northeast and 264th Avenue Northeast, a forty-foot green-and-silver Eldridge-Meridian Transit Authority low-floor bus equipped with a front-mounted stainless-steel three-bike rack and displaying 348 MT ELDRIDGE TC kneels at the right-hand curb with its flat aluminum wheelchair ramp deployed onto the yellow tactile boarding pad as nineteen-year-old Preston rolls his folding wheelchair independently aboard while twenty-three-year-old Rebecca stands smiling behind him with her college backpack.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg#fullwidth)
+![At the mist-wrapped Douglas-fir bus shelter at Forest Point Drive Northeast and 264th Avenue Northeast, a forty-foot green-and-silver Eldridge-Meridian Transit Authority low-floor bus equipped with a front-mounted stainless-steel three-bike rack and displaying 348 MT ELDRIDGE TC kneels at the right-hand curb with its flat aluminum wheelchair ramp deployed onto the yellow tactile boarding pad as nineteen-year-old Preston rolls his folding wheelchair independently aboard while twenty-three-year-old Rebecca stands smiling behind him with her college backpack.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-route-348-forest-point-ramp-boarding.jpg#fullwidth)
 
 *Beep-chime. MCC Student Transit Pass — Zero Fare.*
 
@@ -924,7 +1202,7 @@ Towering overhead stretched a colossal vaulted cavern of 1974 board-formed concr
 
 "Arthur Sterling made the city put heavy-duty elevators in every single station back in the seventies before he'd let them dig under his building," Rebecca told him warmly as they rolled inside without waiting behind a single step. "He had two kids in wheelchairs himself. He refused to let anybody build a concrete vault that left wheelchair riders behind."
 
-![Deep beneath Downtown Meridian City on the vaulted 1974 board-formed brutalist concrete Level B9 heavy-rail platform of Sterling Plaza Station beside the full-height glass platform screen doors, nineteen-year-old Preston rolls his folding chrome wheelchair across the smooth granite platform gazing upward in awe as Rebecca points toward the open stainless-and-brass center-platform ADA Transit Elevator to the B8 Concourse.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b9-metro-platform-center-elevator-arrival.jpg#fullwidth)
+![Deep beneath Downtown Meridian City on the vaulted 1974 board-formed brutalist concrete Level B9 heavy-rail platform of Sterling Plaza Station beside the full-height glass platform screen doors, nineteen-year-old Preston rolls his folding chrome wheelchair across the smooth granite platform gazing upward in awe as Rebecca points toward the open stainless-and-brass center-platform ADA Transit Elevator to the B8 Concourse.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b9-metro-platform-center-elevator-arrival.jpg#fullwidth)
 
 Ten seconds later, the doors parted onto Level B8.
 
@@ -940,7 +1218,7 @@ Rebecca grinned and pressed *1* as well as *6*. "Thirty-second tour coming right
 
 When the brass doors glided open at street level for half a minute, Preston rolled his front casters six inches across the flush brass sill while Rebecca held the door-open button beside him, staring out into the triple-height 1974 Grand Atrium of Sterling Plaza. Massive bush-hammered concrete columns soared three stories straight up to coffered ceilings hung with giant vintage amber-crystal chandeliers; across the gleaming floor stood the curved dark-marble security desk and biometric turnstiles guarding the upper corporate and residential express shafts, while rain-slicked downtown traffic shimmered beyond three-story bronze glass walls. It felt like sitting inside an unshakable steel-and-granite castle.
 
-![At the open brushed-brass threshold of the Bank A Meridian Community College elevator on Floor 1, nineteen-year-old Preston pauses in his chrome folding wheelchair gazing out in awe across the soaring triple-height 1974 Grand Atrium of Sterling Plaza—with its massive round concrete columns, coffered ceilings, glowing amber-glass chandeliers, dark-marble concierge desk, and three-story bronze-and-glass plaza walls—while twenty-three-year-old Rebecca smiles and points out the lobby landmarks.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-floor1-grand-atrium-thirty-second-peek.jpg#fullwidth)
+![At the open brushed-brass threshold of the Bank A Meridian Community College elevator on Floor 1, nineteen-year-old Preston pauses in his chrome folding wheelchair gazing out in awe across the soaring triple-height 1974 Grand Atrium of Sterling Plaza—with its massive round concrete columns, coffered ceilings, glowing amber-glass chandeliers, dark-marble concierge desk, and three-story bronze-and-glass plaza walls—while twenty-three-year-old Rebecca smiles and points out the lobby landmarks.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-floor1-grand-atrium-thirty-second-peek.jpg#fullwidth)
 
 Backing smoothly behind the threshold as the thirty seconds wrapped up, Preston smiled while the Bank A doors whispered shut, heavy vibration-damped traction cables lifted them upward without the faintest rattle, and five seconds later a warm chime announced *Floor 6*.
 
@@ -952,7 +1230,7 @@ The brass doors opened directly onto the sixth-floor Student Commons and Admissi
 
 Natural coastal daylight poured through towering bronze-framed skyscraper windows overlooking downtown towers and the silver-grey chop of Eldridge Bay six floors below. Warm oak acoustic slats hung beneath the concrete structural arches, potted sword ferns bordered wide terrazzo walkways, and every single study table around the perimeter had an open, chair-free wheelchair bay built cleanly into its design.
 
-![Up on Floor 6 of Sterling Plaza inside the Meridian Community College Student Commons and Admissions Atrium overlooking Downtown Meridian City and Eldridge Bay, nineteen-year-old Preston Fletcher sits beaming in his chrome folding wheelchair beside the lowered accessible wooden advising counter while twenty-three-year-old Rebecca Fletcher stands proudly beside him as both siblings hold up their matching new Meridian Community College student ID badges.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-mcc-floor6-joint-student-ids.jpg#fullwidth)
+![Up on Floor 6 of Sterling Plaza inside the Meridian Community College Student Commons and Admissions Atrium overlooking Downtown Meridian City and Eldridge Bay, nineteen-year-old Preston Fletcher sits beaming in his chrome folding wheelchair beside the lowered accessible wooden advising counter while twenty-three-year-old Rebecca Fletcher stands proudly beside him as both siblings hold up their matching new Meridian Community College student ID badges.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-mcc-floor6-joint-student-ids.jpg#fullwidth)
 
 Rolling right up to the thirty-inch lowered accessible section of the wooden advising counter beneath the brushed-brass-and-emerald *MERIDIAN COMMUNITY COLLEGE* wall crest, Preston gave his name clearly to the smiling student-services coordinator—no clerk smirking over his head, no tricks, just his own voice.
 
@@ -984,7 +1262,7 @@ Along the left counter glowed glass botanical terrariums filled with native Paci
 
 And right in the front-center row—not wedged awkwardly onto an exposed aisle corner where passing backpacks could clip his wheels—sat a wide two-person warm-oak and matte-slate lab workstation featuring a gleaming little brushed-brass wheelchair emblem mounted beside thirty inches of completely open, chair-free roll-under knee space, paired directly next to a single ergonomic student chair.
 
-![Inside Room 804 on Floor 8 of Sterling Plaza's Meridian Community College campus overlooking Meridian City and Eldridge Bay, nineteen-year-old Preston Fletcher sits rolled comfortably underneath the front-center ADA wheelchair lab bay with his notebook open while twenty-three-year-old Rebecca Fletcher sits right beside him in the companion student chair unpacking her botany binder and smiling warmly at her brother.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-mcc-floor8-companion-lab-bench.jpg#fullwidth)
+![Inside Room 804 on Floor 8 of Sterling Plaza's Meridian Community College campus overlooking Meridian City and Eldridge Bay, nineteen-year-old Preston Fletcher sits rolled comfortably underneath the front-center ADA wheelchair lab bay with his notebook open while twenty-three-year-old Rebecca Fletcher sits right beside him in the companion student chair unpacking her botany binder and smiling warmly at her brother.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-mcc-floor8-companion-lab-bench.jpg#fullwidth)
 
 Preston rolled smoothly straight under the front-center tabletop. His knees cleared the oak apron with four inches to spare, his elbows rested level with the slate surface, and nobody in the room stared or had to squeeze around his tires.
 
