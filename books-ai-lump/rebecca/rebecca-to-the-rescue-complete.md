@@ -26,6 +26,8 @@ Preston tapped the third laminated card on his lap with a pleased hum, matching 
 
 Whenever Rebecca tended either garden—the colorful perennial flower beds wrapping across the front of the house or the fruit-and-vegetable beds out back—Preston was always right beside her. On cool mornings when cerebral palsy spasticity made his fingers too tight for fine trowel work, he parked in the sun at her elbow, flipping through plant guides, tracking hummingbirds and swallowtails, and soaking up every botanical name she taught him. Today the mid-June sunshine had warmed his hands nicely. Rebecca scooped a neat pocket into the dark compost of the raised cedar front border, lifted a rooted marigold plug out of the nursery tray, and placed the damp root ball gently into Preston's right palm, steadying his wrist from underneath only as much as he needed while he pressed the seedling upright into the soil.
 
+![On the wide zero-step flagstone walkway in front of the Fletchers' sage-green craftsman ranch house, thirteen-year-old Preston sits in his chrome folding wheelchair with a ring of laminated Pacific Northwest pollinator cards on his lap watching a golden bumblebee hover between purple English lavender and bright orange French marigolds while seventeen-year-old Rebecca crouches beside him guiding a fresh marigold seedling into the raised cedar flower border.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-front-garden-bumblebee-marigolds.jpg#fullwidth)
+
 "Right there—pat the dirt firm around the stem so the roots don't hit an air pocket," Rebecca coached warmly. When the little orange bloom stood straight on its own, she held up a soil-smudged palm for a gentle high-five. "Perfect planting, kiddo. Come on—let's take the watering can around the side path and check how many strawberries turned red overnight."
 
 Rebecca didn't even have to grab his rear push-handles. Preston wiped his palm on an old garden towel draped across his thigh, gripped both twenty-four-inch metal push-rims, and rolled smoothly down the wide flagstone walk curving around the left perimeter of the house. Years earlier, right after Preston outgrew his first pediatric walker, their dad had dug out every individual grass stepping stone along the west fence line and poured a continuous, flush forty-eight-inch ribbon of fitted flagstone all the way from the front porch walk to the backyard terrace so Preston's front casters would never snag in turf.
@@ -63,6 +65,8 @@ Preston stopped chewing the berry he had just popped in his mouth, turning his h
 Rolling straight through the flush recessed track of the dining room glass doors and right down the east bedroom hallway, they turned into the wide thirty-six-inch pocket doorway of their shared bathroom. Unlike old ranch houses that chopped the hall bath and water closet into cramped little boxes, Mom and Dad had knocked out the interior dividing wall years ago to build one roomy, sun-bright bathroom right next to Preston's bedroom—complete with a full sixty-inch tiled turning circle in the middle, a curbless roll-in glass shower with stainless grab bars and a fold-down slatted teak bench, a soaking tub, and a wide honey-oak vanity Preston could roll his knees straight underneath.
 
 Ever since both of their parents' backs had gotten too bad to safely bear a growing teenager's weight, Rebecca had quietly taken over all of Preston's physical daily care—lifting and pivoting him onto the teak shower bench to bathe him, helping him with toileting transfers and clean clothes whenever spasticity locked his hips, and knowing every cue of his routine so well that he never once had to feel awkward or rushed. Standing beside the roll-under oak vanity while Preston scrubbed strawberry juice and potting compost off his fingers under warm running water, Rebecca handed him a soft sage towel before grabbing one for herself.
+
+![Inside the Fletchers' spacious single-room wheelchair-accessible sibling bathroom featuring a curbless roll-in glass shower with stainless grab bars and a fold-down teak bench alongside a soaking tub, thirteen-year-old Preston rolls his chrome manual wheelchair cleanly underneath the open honey-oak sink counter to wash garden soil off his hands while seventeen-year-old Rebecca stands smiling beside him holding a soft sage hand towel.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-shared-ada-bathroom-washing-hands.jpg#fullwidth)
 
 ***
 
@@ -198,6 +202,8 @@ Rebecca walked over to open the front door, blinking in pleasant surprise at the
 
 In the wide archway between the dining room and the kitchen, Rebecca caught her mother's eye over her mug, and all three adults shared a quiet, grateful smile as fifteen-year-old Preston laughed over his flash cards at the family table.
 
+![Under the warm amber Mission stained-glass pendant in the Fletchers' craftsman dining room—with the brushed-steel family lockbox resting on the oak sideboard and the backyard garden visible beyond the patio glass—fifteen-year-old Preston sits in his chrome folding wheelchair holding up a hand-drawn green plant-cell biology card beside polite classmate Kendra Sloane while nineteen-year-old Rebecca and their parents Evelyn and Martin smile warmly with mugs of hot chocolate.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c002-p001-dining-table-hot-chocolate-flashcards.jpg#fullwidth)
+
 ## Chapter 2: Affordable Apartments
 
 ### Part 1: Eighteen and Moving Out
@@ -266,6 +272,8 @@ Kendra didn't slow down by the counter. Guiding him past the escalators—where 
 
 "Don't worry about that little counter right now, Pres," Kendra murmured, leaning down beside his ear with a breathless, conspiratorial smile before pressing the single downward-pointing call button on the right gold jamb. "Once you and I go through Elevation down below, Father Horeb bestows treasures and gifts beyond measure on faithful couples. You won't believe what waits for people who earn honors here."
 
+![Inside the unheated 1960s concrete breeze-block ground lobby of Mount Horeb Tabernacle beside the twin cream-and-black escalators, circular wooden HVAC blower, red left-pointing EXIT sign, and backlit B1/B2 directory, eighteen-year-old Preston sits in his chrome folding wheelchair beside three stacked hard-shell suitcases as Kendra Sloane presses the single downward call button of the gleaming gold-plated passenger elevator.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c003-p002-gold-elevator-brass-key-descent.jpg#fullwidth)
+
 The gold-plated doors slid open. Inside the cab, below the public buttons for *G*, *B1*, and *B2*, sat two unlabeled chrome cylinders with round keyholes. Reaching into her purse, Kendra pulled out a small tubular brass key on a plain steel ring, twisted it clockwise in the bottom cylinder, and let the heavy gold doors seal out the mountain daylight as the elevator sank deep into solid granite.
 
 ***
@@ -291,6 +299,8 @@ Across Preston's head, the clerk exchanged a knowing, patronizing smirk with Ken
 Preston hesitated, glancing up toward Kendra—the girl who had read every confusing science worksheet out loud to him for three straight years without ever steering him wrong.
 
 "Go ahead and sign it, Pres," Kendra said sweetly, tapping the pen into his right hand. "It's just standard apartment paperwork so we don't have to worry about rent bills."
+
+![Inside a windowless painted-cinderblock Level B4 administrative office lined with grey metal filing cabinets, eighteen-year-old Preston leans forward from his chrome folding wheelchair holding a pen over a federal Form SSA-11 representative-payee packet while a balding church clerk in a dark vest taps the signature line and exchanges a knowing smirk with Kendra Sloane behind Preston's chair.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c003-p002-b4-ssa11-rep-payee-fraud-signing.jpg#fullwidth)
 
 Trusting her completely, Preston carefully wrote his nine digits into the little squares and signed his name across all four federal and state representative-payee forms—signing over government benefits that did not exist.
 
@@ -365,6 +375,8 @@ Preston rolled closer and lifted the cream card with trembling fingers. Written 
 Beneath it, on the mimeographed dormitory clinic sheet, Kendra's name was penciled onto a handwritten roster of four pregnant young women from Levels B3 and B4—all four bracketed beside the exact same father's name: *M. Caldwell*.
 
 Preston stared at the name for three full seconds. Matt Caldwell wasn't just some church employee—that was Becky's husband's name. And tomorrow afternoon, the elders were going to stand Preston up in front of two hundred people under the chandeliers and order him to start sleeping with women he didn't want to touch, waiting for pregnancies his body could never make.
+
+![Inside the windowless light-grey painted cinderblock basement room between the imitation-gold plastic bed and the glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston sits in his chrome folding wheelchair holding Matt Caldwell's cream staff memo card angled toward his eyes in stunned realization while the church dormitory clinic sheet and closed black clamshell flip phone rest on the lavender laminate desk beside him.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-vanity-mirror-caldwell-note-discovery.jpg#fullwidth)
 
 His hands shook as he dropped the card back onto the lavender laminate, snatched up the scuffed black clamshell flip phone from his lap, and snapped it open.
 
@@ -446,25 +458,27 @@ By the time the breathless security monitor pushed out through the walnut entran
 
 ***
 
-#### 6:12 PM — Under the Whitney Overpass
+#### 6:12 PM — Parked Off Whitney Way
 
 Snow turned back to cold sleet halfway down the gorge, then to driving autumn rain as two-lane State Route 20 widened into the four concrete lanes of Interstate 96 West rolling into the towering high-rise shadow of Meridian City.
 
-Even through the rain-streaked windshield, the distant illuminated upper tiers of hundred-thirty-five-story Sterling Plaza glowed like a lighthouse beacon above the downtown interchange before Rebecca signaled right at Whitney onto the sweeping concrete curve of the Interstate 296 Southwest Spur.
+Even through the rain-streaked windshield, the distant illuminated stepped setbacks and steel X-braced mechanical tiers of hundred-thirty-five-story Sterling Plaza glowed like a lighthouse beacon above the downtown interchange before Rebecca kept both hands steady on the wheel and signaled right at Whitney onto the sweeping concrete curve of the Interstate 296 Southwest Spur.
 
-Beside her—locked securely into the front passenger wheelchair bay where the dashboard vents blasted warm air straight across his soaked sleeves—Preston hadn't spoken three words since the mountain switchbacks, both hands tucked tight between his shivering knees. Every two minutes Rebecca reached across the center console to squeeze his shoulder without pushing him to talk before he was ready—still completely unaware of whose name was written on the cream memo card he had left behind under Kendra's mirror.
+Beside her—locked securely into the front passenger wheelchair bay where the dashboard vents blasted warm air straight across his soaked sleeves—Preston hadn't spoken three words since the mountain switchbacks, both hands tucked tight between his shivering knees. At steady intervals on the straightaways Rebecca glanced across to check on him without pushing him to talk before he was ready—still completely unaware of whose name was written on the cream memo card he had left behind under Kendra's mirror.
 
-Half a mile past the Whitney ramp, a faint electronic chirp sounded from the zippered pouch clipped under Preston's right armrest—the church flip phone's operating system rebooting into cellular search mode now that they were out of the granite gorge and back inside coastal tower coverage.
+Half a mile past the spur merge, a faint electronic chirp sounded from the zippered pouch clipped under Preston's right armrest—the church flip phone's operating system rebooting into cellular search mode now that they were out of the granite gorge and back inside coastal tower coverage.
 
-Rebecca's eyes narrowed instantly in the rearview mirror. When she walked out on Matt Caldwell six weeks ago—no kids between them, just a cold marriage to a self-obsessed gym rat she thought worked an ordinary church office job—she had bought her wooded acreage out near the end of the hourly suburban bus route in her own separate name and routed every single court filing through Mr. Lindqvist's downtown post office box. Nobody connected to Mount Horeb Tabernacle was getting a GPS or cell-tower bread-crumb anywhere near her hollow road.
+Rebecca didn't take either hand off the steering wheel or touch the pouch while the van was moving. Her eyes narrowed once in the rearview mirror, and she immediately flicked her right turn signal on for the Exit 14 off-ramp to Whitney Way. When she walked out on Matt Caldwell six weeks ago—no kids between them, just a cold marriage to a self-obsessed gym rat she thought worked an ordinary church office job—she had bought her wooded acreage out near the end of the hourly suburban bus route in her own separate name and routed every single court filing through Mr. Lindqvist's downtown post office box. Nobody connected to Mount Horeb Tabernacle was getting a GPS or cell-tower bread-crumb anywhere near her hollow road—and she wasn't messing with a phone on a wet highway.
 
-Flicking her right blinker on, Rebecca eased the van onto the dry concrete apron beneath the next highway overpass, shifted into park, and reached across to unzip Preston's armrest pouch.
+Turning cleanly off Whitney Way into the quiet, rain-slicked parking lot of a neighborhood pharmacy plaza, Rebecca pulled nose-in between the white lines of an end stall facing a landscaped cedar planter island, came to a complete stop, shifted the transmission firmly into park, and only then took her hands off the wheel to reach across and unzip Preston's armrest pouch.
 
-"Is that the phone they gave me?" Preston asked hoarsely, looking down at her hand.
+"Is that the phone they gave me?" Preston asked hoarsely, looking down at her hand while warm storefront awning lights glowed through the rain-beaded windshield ahead of the parked hood.
 
-"Not anymore it isn't," Rebecca said calmly. Hooking her thumbnail under the bottom notch of the cheap plastic clamshell, she popped the rear cover clean off, pulled the rectangular lithium battery out of its brass contacts so the screen died instantly to black glass, and tucked all three separated pieces back into his dry pouch so her attorney could hand the hardware to investigators on Monday.
+"Not anymore it isn't," Rebecca said calmly. Hooking her thumbnail under the bottom notch of the cheap plastic clamshell, she popped the rear cover clean off, pulled the rectangular lithium battery out of its brass contacts so the screen died instantly to black glass, and tucked all three separated pieces back into his dry pouch before zipping it shut so her attorney could hand the hardware to investigators on Monday.
 
-Pulling smoothly back out into the right-hand lane of Interstate 296 as the rain drummed harder across the hood, Rebecca glanced over at her nineteen-year-old brother with a fierce, quiet smile.
+![Safely parked nose-in between the white lines of a quiet neighborhood pharmacy parking stall off Whitney Way with the transmission in Park and warm storefront lights glowing beyond the rain-beaded windshield, twenty-three-year-old Rebecca turns toward the center console in her maroon-and-black plaid flannel to pull the lithium battery out of the church clamshell flip phone while nineteen-year-old Preston watches from his belted folding wheelchair in the front-right ADA passenger bay.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-whitney-pharmacy-lot-flip-phone-battery-pull.jpg#fullwidth)
+
+Checking both mirrors with both hands back on the wheel, Rebecca backed smoothly out of the pharmacy parking stall, took the Whitney Way on-ramp back onto Interstate 296 as the rain drummed across the hood, and glanced warmly over at her nineteen-year-old brother once they were settled into the right-hand lane.
 
 "Thirty minutes to my gate, Pres," Rebecca said softly. "Wait until you see where we're going."
 
@@ -598,7 +612,7 @@ Ten minutes later, with warm air humming gently from the compact white stove at 
 
 "Wait until Monday morning when my divorce attorney amends our court filings and hands Social Security fraud investigators what that church tried to pull with your name," Rebecca said, her voice calm and razor-steady. "With Mom, Dad, and me empowered jointly and severally on your guardianship and conservatorship, any one of us can shut them down on the spot, and here in this cottage it's going to be just you and me. Neither Matt nor Kendra knows my combination, and neither of them knows where on Earth to look. Of course, I'm giving you the code tonight—and that smart-card reader on the jamb takes either a pocket fob or a digital ID loaded straight into an mPhone digital wallet. Hand me that phone pouch for a second?"
 
-Preston let out a low, embarrassed groan. Reaching into the small dry pouch clipped under his armrest, he pulled out the scuffed plastic clamshell flip phone—along with its detached lithium battery and snap-off back cover from where Rebecca had pulled over before the Whitney interchange on Interstate 296 to kill its radio.
+Preston let out a low, embarrassed groan. Reaching into the small dry pouch clipped under his armrest, he pulled out the scuffed plastic clamshell flip phone—along with its detached lithium battery and snap-off back cover from where Rebecca had pulled off Interstate 296 into a pharmacy parking lot on Whitney Way to kill its radio.
 
 "Even if we put the battery back in, I don't think an mPhone digital wallet is gonna load onto this," he whispered, staring down at the dead monochrome outer screen. "And I don't think the church phone server is gonna keep it active anyway after Security heard me call you."
 
@@ -614,17 +628,19 @@ Silence settled over the white-beadboard room save for the rush of cloud-level r
 
 "Would you like to join me tonight?" Rebecca asked softly, nodding toward the open doorway of her botanical-green bedroom behind the kitchen wall, where her single white-framed queen bed sat under warm oak ceiling beams—just like the queen bed back in her childhood bedroom where he had always climbed in beside her whenever thunderstorms rattled the cedars. Seeing his uncertain hesitation after twelve months of Kendra making him feel ashamed of needing anyone, she sighed gently and kept her voice warm and matter-of-fact. "We're both shook up, Pres, and I don't think either of us should be sitting in the dark alone tonight. I'm offering to share my bed. You're my kid brother, and I hate seeing you hurting."
 
-Before Preston could answer, every recessed ceiling fixture across the kitchen, foyer, and bedroom pulsed twice in crisp, synchronized unison—bright warm white, pause, bright warm white.
+Catching the raw, hurt look lingering behind Preston's glasses—where a bruised, gentle streak of faithfulness toward his first real crush was still struggling to let go even after everything Kendra Sloane had done—Rebecca smiled softly and tucked her dry cardigan closed over her bath wrap.
 
-Preston jumped hard in his chair, hands grabbing his push-rims after a jumpy year underground.
+"Pres, I'm just so sorry," she said gently. "Let me pull my spare oversized sweats and a dry tee out of my bedroom dresser right now so you don't have to sit in a towel another minute—I'll keep myself completely covered too and give you all the breathing room you need until your head and your heart are ready to rest."
 
-"Whoa—hey, don't worry!" Rebecca laughed softly, reaching out a reassuring hand without crowding him. "That's not lightning or an alarm. Remember that little amber LED strip I wired up between our computer desks in the old playroom? I scaled it up to the whole cottage—that two-pulse blink is just the washer letting me know the wash cycle's finished. Every big appliance flashes its own pattern across the ceiling lights so I can tell whether it's the washer, the dryer, or the dishwasher wrapping up even when rain's drumming on the roof."
+Five minutes later, dressed comfortably in Rebecca's spare heather-grey crewneck sweatshirt, soft charcoal sweatpants, and dry wool socks while Rebecca changed into a loose forest-green cotton tee and grey sweatpants of her own, Preston rolled into her botanical-wallpapered bedroom and let her steady his transfer onto the left edge of the white-framed queen mattress with his wheelchair parked right beside the nightstand.
 
-As she turned toward the cobalt bathroom door to swap their load up into the dryer, she caught the raw, hurt look lingering behind Preston's glasses. Even after everything Kendra Sloane had put him through—even knowing she had used him since high school—there was still a bruised, gentle streak of faithfulness in her nineteen-year-old brother's heart, and letting go of his first real crush wasn't going to happen in one evening.
+Right as Rebecca stepped barefoot back toward the open white-beadboard bedroom doorway to swap their washed clothes up into the dryer, every recessed ceiling fixture above the exposed oak beams pulsed twice in crisp, synchronized unison—bright warm white, pause, bright warm white.
 
-Rebecca paused, tucked her dry oversized cardigan more securely closed over her bath wrap, and offered him a quiet, understanding smile.
+Preston stiffened on the edge of the mattress, head snapping upward toward the ceiling lights after a jumpy year underground.
 
-"Pres, I'm just so sorry," she said softly. "Let me toss our clothes into the dryer and grab an extra pair of dry sweats and a spare tee out of my dresser before we turn in—I'll keep myself completely covered and give you all the breathing room you need until your head and your heart are ready to rest. And tomorrow morning, once the sun breaks through these clouds, wait until you feel what that warm mineral spring pond out front does for sore legs."
+![Inside Rebecca's cozy botanical-wallpapered sky-cottage bedroom beneath exposed oak ceiling beams as cloud-level rain streaks the diamond-leaded casement windows, nineteen-year-old Preston sits in dry heather-grey sweats on the edge of the white-framed queen bed beside his parked folding wheelchair looking up startled at the recessed ceiling lights while barefoot Rebecca in a modest forest-green tee and grey sweatpants stands smiling reassuringly by the open doorway explaining the synchronized smart-washer light pulse.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-botanical-bedroom-smart-washer-pulse.jpg#fullwidth)
+
+"Whoa—hey, don't worry!" Rebecca laughed softly from the doorway, lifting a reassuring hand without crowding him. "That's not lightning or an alarm. Remember that little amber LED strip I wired up between our computer desks in the old playroom? I scaled it up to the whole cottage—that two-pulse blink is just the washer letting me know the wash cycle's finished. Every big appliance flashes its own pattern across the ceiling lights so I can tell whether it's the washer, the dryer, or the dishwasher wrapping up even when rain's drumming on the roof. Give me sixty seconds to toss our load into the dryer, and tomorrow morning, once the sun breaks through these clouds, wait until you feel what that warm mineral spring pond out front does for sore legs."
 
 
 
@@ -716,6 +732,8 @@ Preston nodded firmly behind his freshly cleaned wire-rimmed glasses, his left h
 
 Judge Takahashi smiled warmly and signed the emergency decree on the bench. "Sixty-day emergency co-guardianship and co-conservatorship granted, with express authority for Evelyn Fletcher, Martin Fletcher, and Rebecca Caldwell—pending restoration to Fletcher—to act jointly and severally under RCW 11.130.050. The Clerk of the Superior Court will issue immediate emergency Letters of Office this morning, and Ms. Marisol Vega is appointed Court Visitor to file her residential and interview report prior to our permanent confirmation hearing on November eighteenth."
 
+![Inside the walnut-paneled fifth-floor probate courtroom of Eldridge County Superior Court overlooking rainy Downtown Meridian City, Judge Elaine Takahashi signs the sixty-day emergency decree on the bench while nineteen-year-old Preston sits proudly at the open wheelchair end of the oak counsel table flanked by his parents Martin and Evelyn, twenty-three-year-old Rebecca in a forest-green blazer, and family attorney Henrik Lindqvist.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-superior-court-emergency-joint-guardianship.jpg#fullwidth)
+
 Twenty minutes later, inside Henrik Lindqvist's walnut-paneled conference suite two blocks north, Evelyn hugged Preston for two straight minutes while Mr. Lindqvist logged into the federal representative-payee verification portal using the clerk-certified emergency Letters of Office and Preston's nine-digit Social Security number.
 
 Sitting beside her brother with her notebook open and the metal tea tin holding the disassembled Mount Horeb Tabernacle clamshell flip phone resting squarely in the center of the polished walnut table, Rebecca watched Mr. Lindqvist's eyebrows climb half an inch above his reading glasses.
@@ -757,6 +775,8 @@ Preston glanced up at Rebecca, a flicker of residual vulnerability tightening hi
 Rebecca crossed the room in three steps and rested a steady, grounding hand on his shoulder. "Which is exactly why you aren't setting one wheel on that campus by yourself, Pres," she said softly, looking back at Ms. Vega. "I already graduated with my bachelor's degree from Northwest Pacific University down in Seattle, so I don't need college credits for a career—I enrolled in Preston's exact Monday-Wednesday classes at Meridian Community College strictly so I can sit right beside him and keep him company until that fear fades for good. Plus, even though my wheelchair van is parked right down at the base of the hollow, we're half a mile from the end of an hourly Meridian Transit Authority bus line that links straight to the Metro into Sterling Plaza, and active MCC student IDs count as unlimited free MTA bus and train fare. Enrolling with him saves us downtown garage headaches and buys both of us free transit straight into the tower."
 
 Ms. Vega's eyes crinkled warmly at the corners as she tucked her pen into her coat pocket. "I am recommending permanent plenary appointment with full joint-and-several authority for all three of you, zero hesitation," she said. "Enjoy your winter classes together—Judge Takahashi will see you all on November eighteenth to make it permanent."
+
+![Inside the warm fairy-lit glass sunroom conservatory of Rebecca's 2,850-foot sky-cottage wrapped in soft October mountain mist, nineteen-year-old Preston sits in his chrome folding wheelchair beside the round rattan table with his Meridian Community College admission letter and new mPhone while Rebecca rests both hands reassuringly on his shoulders across from smiling Superior Court Visitor Marisol Vega.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-sunroom-court-visitor-marisol-vega.jpg#fullwidth)
 
 ## The Subpoenaed Ledger and the Maiden Name
 
@@ -848,6 +868,8 @@ Rebecca stopped his chair beside a stone planter of winter heather with the soar
 
 Rebecca slapped both of his palms warmly, laughing out loud for the first whole unguarded laugh she had let out all autumn. Reaching into her coat pocket, she pulled out two printed confirmation slips bearing the emerald crest of Meridian Community College—one stamped *Preston M. Fletcher — Winter Quarter Admitted Student*, and a second slip right behind it stamped *Rebecca E. Fletcher — Winter Quarter Returning Student*.
 
+![Outside on the sunlit grey granite plaza of Eldridge County Superior Court with the colossal 135-story stepped brutalist concrete-and-steel X-braced monolith of Sterling Plaza towering three blocks behind them against crisp November clouds, nineteen-year-old Preston sits beaming in his chrome folding wheelchair with his court decree envelope across his lap slapping a joyful double high-five with twenty-three-year-old Rebecca Evelyn Fletcher in her forest-green blazer while their proud parents Martin and Evelyn smile beside them.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-courthouse-plaza-fletcher-name-restored.jpg#fullwidth)
+
 "We match on the courthouse rolls, and come January sixth we're gonna match on the college roster right up inside that big tower behind us," Rebecca smiled, nodding up toward the lower campus tiers of Sterling Plaza gleaming above downtown. "No way my Northwest Pacific diploma sits on a shelf while my little brother goes anywhere near a downtown crowd alone—and those student badges mean free bus and Metro rides straight from our road into the city."
 
 ## Bank A to Floor Eight
@@ -867,6 +889,8 @@ Because the visitor center gates one stop deeper into Eldridge Cove National Par
 With a crisp hydraulic whir, the bus knelt its right-front corner smoothly to the curb and flipped its aluminum ramp flat against the concrete without a quarter-inch of gap.
 
 Sitting dry beneath the shelter canopy in his warm charcoal winter parka with a waterproof navy college daypack clipped neatly behind his folding chrome backrest, nineteen-year-old Preston gripped both dry push-rims and rolled straight up the gentle slope into the heated bus aisle all by himself. Behind him—having left her all-wheel-drive wheelchair van parked dry under the cedar carport back at the hollow gate rather than fighting downtown gridlock and thirty-dollar garage ramps—twenty-three-year-old Rebecca stepped aboard carrying her own olive canvas backpack, tapping her college student pass right after Preston tapped his against the glowing green reader.
+
+![At the mist-wrapped Douglas-fir bus shelter at Forest Point Drive Northeast and 264th Avenue Northeast, a green-and-silver Meridian Transit Authority city bus displaying 348 MT ELDRIDGE TC kneels at the right-hand curb with its flat aluminum wheelchair ramp deployed onto the yellow tactile boarding pad as nineteen-year-old Preston rolls his folding wheelchair independently aboard while twenty-three-year-old Rebecca stands smiling behind him with her college backpack.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg#fullwidth)
 
 *Beep-chime. MCC Student Transit Pass — Zero Fare.*
 
@@ -898,6 +922,8 @@ Towering overhead stretched a colossal vaulted cavern of 1974 board-formed concr
 
 "Arthur Sterling made the city put heavy-duty elevators in every single station back in the seventies before he'd let them dig under his building," Rebecca told him warmly as they rolled inside without waiting behind a single step. "He had two kids in wheelchairs himself. He refused to let anybody build a concrete vault that left wheelchair riders behind."
 
+![Deep beneath Downtown Meridian City on the vaulted 1974 board-formed brutalist concrete Level B9 heavy-rail platform of Sterling Plaza Station beside the full-height glass platform screen doors, nineteen-year-old Preston rolls his folding chrome wheelchair across the smooth granite platform gazing upward in awe as Rebecca points toward the open stainless-and-brass center-platform ADA Transit Elevator to the B8 Concourse.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b9-metro-platform-center-elevator-arrival.jpg#fullwidth)
+
 Ten seconds later, the doors parted onto Level B8.
 
 Preston let out a low whistle. Even eight stories underground, the B8 Metro Transit Concourse felt bigger than his entire old high school. Soaring brutalist concrete ribs met warm glowing 1970s brass collars above polished terrazzo floors; to their left, a wide ramped gallery marked *↑ B5–B7 UNDER-MALL* led up toward three sprawling underground floors of shops, restaurants, and even a warm indoor water park Becky had promised they would visit after midterms. Straight ahead stood the modernized glass fare-control gates—featuring an extra-wide forty-two-inch wheelchair lane whose clear glass paddles glided open the instant Preston held his new mPhone over the lowered blue contactless reader.
@@ -910,9 +936,11 @@ Twenty paces past the fare gate, without ever stepping out into the forty-one-de
 
 Rebecca grinned and pressed *1* as well as *6*. "Thirty-second tour coming right up."
 
-When the brass doors glided open at street level for half a minute, Preston leaned forward an inch in his seat and stared out into the triple-height 1974 Grand Atrium of Sterling Plaza. Massive bush-hammered concrete columns soared three stories straight up to coffered ceilings hung with giant vintage amber-crystal chandeliers; across the gleaming floor stood the curved dark-marble security desk and biometric turnstiles guarding the upper corporate and residential express shafts, while rain-slicked downtown traffic shimmered beyond three-story bronze glass walls. It felt like sitting inside an unshakable steel-and-granite castle.
+When the brass doors glided open at street level for half a minute, Preston rolled his front casters six inches across the flush brass sill while Rebecca held the door-open button beside him, staring out into the triple-height 1974 Grand Atrium of Sterling Plaza. Massive bush-hammered concrete columns soared three stories straight up to coffered ceilings hung with giant vintage amber-crystal chandeliers; across the gleaming floor stood the curved dark-marble security desk and biometric turnstiles guarding the upper corporate and residential express shafts, while rain-slicked downtown traffic shimmered beyond three-story bronze glass walls. It felt like sitting inside an unshakable steel-and-granite castle.
 
-Then the smooth Bank A doors whispered shut, heavy vibration-damped traction cables lifted them upward without the faintest rattle, and five seconds later a warm chime announced *Floor 6*.
+![At the open brushed-brass threshold of the Bank A Meridian Community College elevator on Floor 1, nineteen-year-old Preston pauses in his chrome folding wheelchair gazing out in awe across the soaring triple-height 1974 Grand Atrium of Sterling Plaza—with its massive round concrete columns, coffered ceilings, glowing amber-glass chandeliers, dark-marble concierge desk, and three-story bronze-and-glass plaza walls—while twenty-three-year-old Rebecca smiles and points out the lobby landmarks.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-floor1-grand-atrium-thirty-second-peek.jpg#fullwidth)
+
+Backing smoothly behind the threshold as the thirty seconds wrapped up, Preston smiled while the Bank A doors whispered shut, heavy vibration-damped traction cables lifted them upward without the faintest rattle, and five seconds later a warm chime announced *Floor 6*.
 
 ***
 
