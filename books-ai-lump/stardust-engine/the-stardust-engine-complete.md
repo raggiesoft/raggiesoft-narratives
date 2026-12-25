@@ -2447,7 +2447,7 @@ Holly had fed every single glossy brokerage brochure straight into the cross-cut
 
 Tyler grinned, shading his eyes as he looked across the wide, quiet industrial parcel backed up against the oak-covered mountain stone. "Which means every penny of Cass's lump sum stays home."
 
-"Every single penny," Holly confirmed, her dark eyes steady and determined behind her round glasses. "I wired the full cash purchase price for this entire quarry-backed Industrial Park Road parcel twenty minutes ago—zero mortgage, zero bank covenants, zero landlords forever. The acoustic contractor breaks ground Monday on our permanent warehouse, Studio A—with seventy-degree climate control, zero fluorescent lighting ballasts anywhere in the building, and plenty of room on the hardwood tracking floor to bring Aunt Martha's walnut upright piano over onto the Persian rug—plus a heated indoor coach bay and a barrier-free crash-pad apartment with two King beds side by side whenever a mixing session runs late."
+"Every single penny," Holly confirmed, her dark eyes steady and determined behind her round glasses. "I wired the full cash purchase price for this entire quarry-backed Industrial Park Road parcel twenty minutes ago—zero mortgage, zero bank covenants, zero landlords forever. Officially on the Montgomery County deed and architectural blueprints, the building is titled Stardust Studios—though the four of you have already been calling it The Fortress all week, and the nickname fits. The acoustic contractor breaks ground Monday on Studio A—with seventy-degree climate control, zero fluorescent lighting ballasts anywhere in the building, and plenty of room on the hardwood tracking floor to bring Aunt Martha's walnut upright piano over onto the Persian rug—plus a heated indoor coach bay, a barrier-free crash-pad apartment with two King beds side by side whenever a mixing session runs late, and a separate zero-step public rotunda wing up front where our copper-domed Engine Room Records Planetarium will welcome townspeople and school astronomy classes without anybody wandering back into our private studios."
 
 Ryan looked down at the three thick graduate-school and licensing catalogs tucked underneath the deed binder in Holly's arm: IRS Enrolled Agent and tax-law LL.M. packets, trust and fiduciary manuals, and a Chartered Financial Analyst syllabus.
 
@@ -2832,13 +2832,131 @@ All Ryan knew on that rainy June afternoon in 2004 was that if even one brother 
 
 # Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)
 
-## Chapter 1: Our Own Frequency, The Blue Ridge Regional Aquatic Center & Virginia Transit Legislative Day (2008–2016)
+## Chapter 1: Cutting the Bridges: Unbundling the Catalog, The Ironwood Collective & Buying Century City (2005–2009)
 
-### Part 1: The Blue Ridge Regional Aquatic Center, The $150M Refusal & The Birth of Neon on the Huckleberry Trail
+### Part 1: Forty-Five Thousand Pounds of Steel: Unbundling Engine Room Records & The Ironwood Collective (2005–2007)
+
+**Date:** 2005-03-14 at 10:45 America/New_York
+
+#### March 14, 2005 (10:45 EST) — Forty-Five Thousand Pounds of Steel in the Coach Bay
+
+"Put one hand against that rear drive axle, Ry, and tell me how much she weighs fully loaded," thirty-six-year-old Holly O'Connell said, setting three thick color-tabbed stacks of Virginia corporate transfer deeds down on the folding worktable inside the heated coach hangar of Stardust Studios.
+
+Forty-year-old Ryan O'Connell locked the wheel brakes of his titanium manual wheelchair beside the gleaming Obsidian Midnight flank of *The Iron Horse*—their forty-five-foot, tri-axle 2002 Sainte-Claire 45H3 interstate motorcoach, parked nose-to-tail behind *Unit 02*, their thirty-foot 2004 Prairie Coachworks RLFD30 low-floor shuttle. Both coaches had been washed, waxed, and plugged into shore power four months earlier after the final hometown curtain call of the *Progress Street* tour, marking the start of an open-ended hiatus from the road.
+
+Out across the brick-and-Ironstone courtyard at the front of the Industrial Park Road property—where understated bronze letters beside the main gate read *STARDUST STUDIOS*, even though everybody in the family still affectionately called the complex *The Fortress*—two yellow Montgomery County elementary-school buses had just pulled up to the zero-step rotunda plaza of the copper-domed Engine Room Records Planetarium. Because the Planetarium wing was open to the public while heavy double-walled acoustic fire doors sealed off Studio A, the subterranean master-tape Vault, and the private rear coach hangar, sixty fourth-graders were filing happily under the copper dome for their morning astronomy field trip without having the faintest idea that all five members of The Stardust Engine were drinking stovetop hot chocolate eighty yards behind the partition wall.
+
+"Forty-six thousand, two hundred pounds wet," Tyler answered from the top step of the coach's mid-ship hydraulic wheelchair lift, wiping a clean chamois rag across the chrome stanchion while Evan leaned against the tool chest beside Cassidy. "Why? Her DOT inspection tags are good through November."
+
+"I'm not checking her airbrakes, Ty—I'm fixing the biggest structural vulnerability left on our books," Holly said, adjusting her round glasses as she tapped the three stacks of linen bond paper: crimson tabs on the left, charcoal tabs in the center, and forest-green tabs on the right. "Back on September nineteenth, nineteen ninety-two, when I formed Engine Room Records, LLC over breakfast before walking into David Gideon's conference room, we needed one fast Virginia bucket to catch our master tapes from Apex. We didn't own land, we didn't own tour coaches, and we didn't have two nickels to rub together, so putting everything under one roof didn't matter."
+
+Ryan took a slow sip from his ceramic mug, watching his little sister's sharp eyes. Even after passing the New York Bar following the ninety-seven retail price war, passing the California Bar in two thousand and two so she would never need local West Coast counsel if a conglomerate based in Los Angeles came sniffing around, and adding her Certified Trust and Fiduciary Advisor credential in two thousand and three, Holly never printed fifty pages of linen paper unless she had spotted a live fault line.
+
+"And even after Cass won the Daleville jackpot in ninety-six," Holly continued, "while the four of you were writing and touring nonstop from *Hard Reset* through *Progress Street*, I kept our core capital parked safely in Treasury ladders and let Engine Room Records act as our single all-purpose operating company. Look at what is sitting inside that one LLC this morning: every two-inch analog master tape we have ever recorded, the contracts for *Fractured Prisms* and *The Paper Wall*, the deed to this entire Industrial Park Road studio and public Planetarium complex, the deed to Aunt Martha's farmhouse over on Progress Street, and the titles to forty-six thousand pounds of interstate motorcoach."
+
+Evan's eyebrows lifted slowly. "Wait a second."
+
+"Think back to Mile Marker 98," Holly said quietly, resting her palm against the cold steel wheel arch of *The Iron Horse* without a trace of melodrama—just clean Montgomery County engineering truth. "Tyler, Evan, and I are the most careful Class A drivers on Interstate 81. Doesn't matter. If a patch of black ice or a drunk driver causes a multi-car pileup involving a forty-six-thousand-pound motorcoach titled to Engine Room Records, LLC—or if an out-of-state arena rigger drops a lighting truss during an opening-act soundcheck signed by Engine Room Records, LLC—any plaintiff's trial lawyer in America can freeze the operating company's assets and try to attach Ryan and Cassidy's master recordings. Worse still, if a corporate predator pulls one discovery thread on our tour contracts in Richmond, they start mapping the real estate."
+
+Cassidy stepped two paces closer across the smooth epoxy hangar floor, resting her right hand lightly on Ryan's left push-handle while looking down at the three color-tabbed stacks. "So we put walls between them?"
+
+"Watertight bulkheads, Cass—while the buses are parked and nobody in the music press is watching us," Holly said, uncapping her fountain pen and setting her heavy brass 1994 Commonwealth of Virginia Notary Public embosser beside the ink blotter so zero outside witnesses would ever see the filings.
+
+She slid the crimson-tabbed stack forward first.
+
+"Stack One spins every live performance contract, stage rider, crew payroll, and roster management agreement—for us, *Fractured Prisms*, and *The Paper Wall*—into a brand-new operational firewall called *Artists First Management, LLC*," Holly explained. "When we eventually play live again, *Artists First* signs the venue contract. It owns zero buildings, zero buses, and zero master copyrights."
+
+She tapped the charcoal-tabbed stack in the center.
+
+"Stack Two transfers the physical deeds to Stardust Studios and the Planetarium wing here on Industrial Park Road, the subterranean master Vault, our private residence over on Progress Street NE, and the titles to both *The Iron Horse* and *Unit 02* into *Stardust Strategic Assets, LLC*," Holly said. "And once both spin-offs clear Richmond at four o'clock this afternoon, Stack Three strips *Engine Room Records, LLC* down to a pure, silent intellectual-property vault. Zero employees on the road, zero diesel vehicles on the highway, zero public premises liability. Nothing inside *Engine Room Records* except untouchable songs."
+
+Ryan uncapped his own pen, pulled Stack One onto the clipboard across his knees, and signed *Ryan D. O'Connell* across the five-member manager block with a quiet, appreciative grin.
+
+"Twelve years ago we just wanted our tapes out of Sunset Boulevard alive," Ryan said, passing the pen up to Cassidy beside his shoulder. "Look at you now, counselor. Building compartments inside compartments."
+
+"We're off the road for as long as the four of you want to rest," Holly said simply, pressing her brass Notary seal down onto the first linen page with a crisp metallic crunch. "Might as well make the hull unsinkable while we're home."
+
+***
+
+#### September 8, 2007 (14:20 EDT) — Zero Steps, Solid Oak & Fifteen Percent Below Market
+
+Two and a half years into their break from touring—with the tour coaches still resting in the hangar except for local valley runs and thirty-eight-year-old Holly having freshly earned her Chartered Financial Analyst charter the previous autumn—late-summer sunlight warmed a quiet, tree-lined brick courtyard three blocks off the Blue Ridge Transit main line on the north side of Blacksburg.
+
+Ryan propelled his matte-black manual wheelchair effortlessly across a freshly poured exposed-aggregate concrete plaza with zero steps and zero abrupt lip thresholds, Cassidy walking smoothly at his pace with one hand resting lightly on his rear push-handle while Evan, Tyler, and Holly walked alongside them.
+
+Mounted beside the wide automatic glass vestibule doors sat a modest brushed-bronze plaque no bigger than a hymnbook: *THE IRONWOOD COLLECTIVE — MANAGED BY STARDUST BLACKSBURG, LLC.*
+
+Nowhere on the brick facade, the lease paperwork, or the resident welcome packet did the words *The Stardust Engine*, *Engine Room Records*, or *O'Connell* appear. The year before, Holly had quietly formed a parent real-estate holding company—*Stardust Properties, LLC*—above *Stardust Strategic Assets*, and spent the past fourteen months channeling tax-free municipal-bond coupon interest into renovating three aging 1970s walk-up apartment blocks near campus from the studs out.
+
+Inside Apartment 204—just arrived off the oversize commercial hydraulic passenger elevator Holly had punched straight through the center core of a formerly inaccessible three-story brick building—Evan rapped his knuckles twice against the thick, honey-stained top of a built-in study desk.
+
+"Solid quarter-sawn Appalachian white oak," Evan said with an engineer's satisfaction, testing the dovetailed drawer glides. "Not one scrap of laminated particleboard in the whole building. You could park a bass amp on this desk for forty years and it wouldn't sag a millimeter."
+
+"Check the lighting and the bathroom turn radius, Ry," Holly said, leaning against the thirty-six-inch solid-core oak bedroom doorway with her leather binder tucked under one arm.
+
+Ryan rolled straight into the tiled bathroom, spun a full three-hundred-and-sixty-degree circle between the roll-under oak vanity and the curbless zero-threshold shower without his titanium footplate touching a baseboard, checked the recessed blocking behind the stainless-steel grab bars, and paused beneath the warm, flicker-free incandescent and high-frequency residential fixtures overhead. Zero sixty-hertz fluorescent ballast hum anywhere in the ceiling.
+
+Rolling back out into the living room, where broad double-paned casement windows looked out into green oak branches and the corner Blue Ridge Transit bus shelter half a block down the sidewalk, Ryan looked up at his sisters.
+
+"When those out-of-state developer syndicates started buying up student complexes off Patrick Henry and Progress two summers ago," Ryan said quietly, "they slapped cheap vinyl plank over rotten subfloors, raised two-bedroom rents four hundred dollars a semester, and told kids in wheelchairs that nineteen-seventies brick walk-ups were grandfathered out of adding elevators."
+
+"Which is why *Stardust Blacksburg, LLC* prices every single apartment in this complex fifteen percent below the Blacksburg market average for full-time CPI undergraduates and graduate students," Holly said calmly. "Every floor has commercial elevator redundancy, every doorway is thirty-six inches clear, every wall has acoustic rockwool insulation so autistic and studying kids don't hear their neighbor's television through thin drywall, and every stick of furniture was milled by Southwest Virginia cabinetmakers out of real oak."
+
+Tyler folded his arms, grinning out the window as a student moving van backed into the wide loading bay downstairs. "And the Wall Street spreadsheet guys would call fifteen percent below market a loss."
+
+"My CFA textbook calls it suboptimal short-term yield extraction," Holly replied with a dry smile, clicking her pen shut. "Aunt Martha's kitchen table calls it making sure no Forger ever has to choose between safe wheelchair access and paying tuition—while parking thirty million dollars of family capital inside debt-free hometown brick that appreciates every decade and never answers to a bank."
+
+Beside Ryan's chair, Cassidy ran her fingers gently along the smooth, warm grain of the white-oak study desk and smiled out toward the campus trees. Nobody moving their boxes off that van downstairs knew five rock musicians owned the roof over their heads—and that was the exact way all five of them wanted it.
+
+### Part 2: Our Own Frequency, The 2009 Crash & Forty Stories on Avenue of the Stars
+
+**Date:** 2009-05-19 at 11:15 America/New_York
+
+#### May 19, 2009 (11:15 EDT) — Living-Room Microphones & Forty Stories in Century City
+
+"Hols," forty-four-year-old Ryan O'Connell said very carefully, setting his warm ceramic mug of hot chocolate down beside his unbolted right wheelchair armrest on the low oak coffee table on Progress Street NE, "none of the five of us has set foot in Los Angeles in fifteen years. None of us even *likes* Los Angeles. Why on God's green earth did we just buy a forty-story skyscraper on Avenue of the Stars?"
+
+Across the faded red-and-navy Persian rug of their first-floor living room, two matched stereo condenser microphones still stood on boom stands beside Aunt Martha's honey-walnut upright piano—left right where Evan had wired them six months earlier when the four musicians had spent three unhurried autumn weeks recording [*Our Own Frequency*](https://music.raggiesoft.com/the-stardust-engine/2008-our-own-frequency) in their socks with zero electric amplifiers, zero tour dates, and zero press interviews.
+
+Seated cross-legged on the sofa arm in a faded maroon CPI Graduate School sweatshirt—having defended her Master of Science in Quantitative Finance thesis just ten days earlier while half the investment banks on Wall Street were still smoldering from the autumn of two thousand and eight—forty-year-old Holly tapped the navy-blue leather closing binder resting open across the coffee table.
+
+Embossed in understated silver block type across the cover were four plain words: *PACIFIC RIM PROPERTIES, LLC.*
+
+Inside the top acetate sleeve sat an architectural elevation photograph of a sleek, forty-story glass-and-granite Class-A commercial high-rise towering above the palm-lined median of Century City at *1999 Avenue of the Stars*—less than three blocks south of the office suite where David Gideon had once poured them paper cups of vending-machine cocoa on the morning after *Shot 12*.
+
+Tyler leaned over the back of Ryan's titanium backrest alongside Evan, squinting down at the forty stories of mirrored California glass as if his baby cousin had accidentally brought home an aircraft carrier.
+
+"Forty floors, Holl?" Tyler asked, scratching behind his ear. "Do you know how many toilets that is to plunge when somebody backs up the plumbing?"
+
+"Neither you nor I will ever plunge a single one of them, Ty," Holly answered serenely, lifting her mug of hot chocolate. "Because eighteen months ago, when Wall Street packaged subprime mortgages and ninety-percent-leveraged commercial office debt into collateralized paper and blew up the global credit market, every over-leveraged private-equity real-estate syndicate in Southern California hit a brick wall at the exact same time. The Manhattan hedge fund that bought *1999 Avenue of the Stars* at the top of the bubble in two thousand and six financed eighty-five percent of the purchase on a short-term floating bridge note. When their note matured in March and zero banks in New York would roll their debt over, their bankruptcy receiver had thirty days to liquidate for unleveraged cash."
+
+Evan let out a low, appreciative whistle, his engineering brain catching the math before Holly even finished the sentence. "How many cents on the dollar?"
+
+"Forty-one cents on replacement construction cost—one hundred percent debt-free, zero mortgage, title insured clear in cash out of matured Treasury principal," Holly said crisply. "Through *Pacific Rim Properties, LLC*, a newly formed California subsidiary of *Stardust Properties, LLC*, we closed escrow at five o'clock Pacific yesterday afternoon. Even at depressed two-thousand-and-nine Los Angeles occupancy, thirty-seven leased floors of entertainment law firms, accounting partnerships, and media agencies throw off an unleveraged net rental yield nearly double current ten-year Treasury notes—with built-in inflation escalators for the next fifty years."
+
+Behind her wire-frame glasses on the walnut piano bench, forty-two-year-old Cassidy tilted her head at the photograph of the gleaming glass monolith, wrinkling her nose just a fraction.
+
+"It has way too much glass, Holly," Cassidy observed honestly. "I like our oaks on Progress Street much better. Do we ever have to go out there?"
+
+"Not once if you never want to, Cass," Holly promised warmly, softening immediately as she looked across the rug at her sister. "That's the best part of institutional commercial management. David Gideon vetted a brilliant, no-nonsense Los Angeles commercial property director for me named Elena. Elena and her building-engineering crew run the entire tower every day out of *Suite 300*—a dedicated third-floor mezzanine office with a curved glass balcony looking straight down over the ground-floor lobby turnstiles so nobody walks into that building without the Landlord's eyes on the door. Every rent invoice goes out under *Pacific Rim Properties, LLC*, signed simply *H. O'Connell, Managing Member*. To every silk-suit partner riding those express elevators, their landlord is just a faceless, ultra-conservative property firm that pays its contractors on the first of the month and never tolerates a late rent check."
+
+Cassidy's brow smoothed, though she asked one more practical question: "Did Elena check whether wheelchairs fit through the lobby gates?"
+
+"First work order I signed yesterday afternoon," Holly said, reaching into the zippered side pocket of her canvas portfolio and sliding five heavy matte-black RFID access cards—each embossed with a clean silver architectural column and zero band logos—out across the oak coffee table like a royal flush. "Elena already had technicians widen the primary optical turnstile lane to forty-two-inch ADA zero-step clearance, audit every high-rise elevator cab, and program these five cards into the base-building hardware VLAN as *Tier 1: Authorized Agent — Owner* credentials. They outrank every tenant badge in the skyscraper from the subterranean garage up to the fortieth-floor penthouse."
+
+Ryan picked up one of the cool matte-black cards between two calloused guitar fingers, turning the silver holographic column toward the May window light with an amused shake of his head.
+
+"Well," Ryan chuckled, sliding all five black keycards back across the oak grain toward Holly's fireproof safe folder, "lock mine in the vault over at Stardust Studios so I don't lose it in a guitar case, counselor. Something tells me if I never see Century City again for the rest of my natural life, it'll still be twenty years too soon."
+
+"Into the safe they go," Holly smiled, tucking all five black Owner cards neatly into a labeled envelope inside her portfolio. "Hopefully Elena collects the rent for the next thirty years and none of us ever has to swipe a single one of them."
+
+## Chapter 2: The Aquatic Center, The $150M Warning Shot & Submerging the Iceberg in Delaware (2014–2015)
+
+### Part 1: The Blue Ridge Regional Aquatic Center, The $150M Warning Shot & The Birth of Neon on the Huckleberry Trail
 
 **Date:** 2014-10-21 at 15:30 America/New_York
 
-![Inside the warm wood-slat live room of Studio A at The Fortress in Blacksburg during the hiatus years, middle-aged Ryan O'Connell sits in his manual wheelchair with the right armrest removed cradling his cedar-top acoustic guitar beside Cassidy O'Connell at Aunt Martha's honey-walnut family upright piano.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper/bk08-00-middle-aged-studio-intro.jpg)
+![Inside the warm wood-slat live room of Studio A at Stardust Studios ('The Fortress') in Blacksburg during the hiatus years, middle-aged Ryan O'Connell sits in his manual wheelchair with the right armrest removed cradling his cedar-top acoustic guitar beside Cassidy O'Connell at Aunt Martha's honey-walnut family upright piano.]({{CDN}}/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper/bk08-00-middle-aged-studio-intro.jpg)
 
 #### 3:30 PM — Thirty Dollars a Month at the Blue Ridge Regional Aquatic Center
 
@@ -2866,7 +2984,7 @@ Inside the spacious changing room—equipped with a zero-threshold roll-in showe
 
 For the first forty-five minutes, all five of them took over two lanes in the 50-Meter Olympic Competition Pool beneath the towering ten-meter concrete diving platforms and the maroon-and-orange *CPI FORGERS SWIMMING & DIVING* banners hanging from the rafters.
 
-To Ryan, hitting the water was the closest thing on earth to zero gravity. On land, every inch of forward motion required pushing twenty-four-inch aluminum handrims with his shoulders and triceps while managing T10 paraplegic spasticity and three-hour Protocol T-10 pressure-relief intervals. In the fifty-meter pool, the chair vanished. With thirty years of manual-chair upper-body conditioning powering his freestyle stroke, Ryan cut through the turquoise water alongside Evan and Tyler while Cassidy and Holly raced flip-turns in the adjacent lane.
+To Ryan, hitting the water was the closest thing on earth to zero gravity. On land, every inch of forward motion required pushing twenty-four-inch aluminum handrims with his shoulders and triceps while managing T10 paraplegic spasticity and three-hour Protocol T-10 pressure-relief intervals. In the fifty-meter pool, the chair vanished. With twenty-four years of manual-chair upper-body conditioning powering his freestyle stroke, Ryan cut through the turquoise water alongside Evan and Tyler while Cassidy and Holly raced flip-turns in the adjacent lane.
 
 And at 16:15, after forty-five minutes of laps, came Ryan’s favorite part of the building: The Cove.
 
@@ -2874,13 +2992,13 @@ Tucked beside the zero-depth beach-entry Leisure Pool (where kids were shrieking
 
 Rolling the waterproof deck chair straight down the gentle, non-slip zero-depth ramp into the steaming 95.5°F water, Ryan floated off the seat and backed up against the underwater hydrotherapy jets with Cassidy, Evan, Tyler, and Holly forming a circle around him. Within three minutes, the 95.5°F thermal buoyancy melted every knot of road-and-trail tension out of his latissimus muscles, his shoulders, and his lower back.
 
-"I'm telling you, Holl," Ryan sighed, resting his head back against the warm tiled coping while the hydrotherapy jets bubbled against his shoulder blades, "OmniCorp offered us a hundred and fifty million dollars last week, and this thirty-dollar-a-month non-resident pass is still a better deal."
+"I'm telling you, Holl," Ryan sighed, resting his head back against the warm tiled coping while the hydrotherapy jets bubbled against his shoulder blades, "Omni-Global offered us a hundred and fifty million dollars last week, and this thirty-dollar-a-month non-resident pass is still a better deal."
 
-Six days earlier, a senior vice president from OmniCorp Media Group—the conglomerate that had swallowed their old nemesis, Apex Records—had sent a formal courier packet to Holly’s office offering $150,000,000 cash for a 100% buyout of the Engine Room Records, LLC master catalog, conditioned on a five-year mandatory stadium world tour and full commercial re-licensing rights.
+Six days earlier, an acquisitions vice president from Omni-Global Media—the sprawling West Coast conglomerate that had swallowed their old nemesis, Apex Records—had sent an unsolicited courier packet to Blacksburg offering $150,000,000 for a 100% buyout of the Engine Room Records, LLC master catalog, conditioned on a five-year mandatory stadium world tour and full commercial re-licensing rights.
 
-Holly had read the offer aloud at the Progress Street dining table, laughed until tears ran down her cheeks, stamped *REJECTED — NOT FOR SALE AT ANY PRICE* across the cover sheet in red ink, and mailed it back via certified mail—inspiring the fiery studio track they had just cut in the basement forty-eight hours ago, ["No Strings on the Master"](https://music.raggiesoft.com/the-stardust-engine/2015-reignition?track=1-09-no-strings-on-the-master).
+Holly had read the offer aloud at the Progress Street dining table, laughed until tears ran down her cheeks, stamped *REJECTED — NOT FOR SALE AT ANY PRICE* across the cover sheet in red ink, and mailed it back via certified mail—inspiring the fiery studio track they had just cut over at Stardust Studios forty-eight hours ago, ["No Strings on the Master"](https://music.raggiesoft.com/the-stardust-engine/2015-reignition?track=1-09-no-strings-on-the-master). Even while laughing at the letter, however, forty-five-year-old Holly hadn't missed the warning flare: having consolidated their holdings under *The O'Connell Family Revocable Trust* two years earlier and moved her commercial war room out of the farmhouse into the expanded *Bridge* wing at Stardust Studios, she had just completed her Certified Forensic Accountant credential and quietly incorporated a new enforcement subsidiary—*Aethelgard Holdings, LLC*—because conglomerates bold enough to mail nine-figure catalog demands rarely stopped after one polite rejection.
 
-"Best hundred and fifty bucks a month in the budget," Holly grinned from across the 95.5°F pool, floating on her back. "Zero corporate strings attached."
+"Best hundred and fifty bucks a month in the budget," Holly grinned from across the 95.5°F pool, floating on her back. "Zero corporate strings attached—and before we put a new album out next year, I'm dropping one more curtain in front of our corporate filings so those clowns in Los Angeles can't see two inches past our front porch."
 
 ***
 
@@ -2892,11 +3010,11 @@ Rather than taking a bus or driving up Route 460, all five of them took their fa
 
 Built over the historic roadbed of the old nineteenth-century Huckleberry Train—the slow branch-line railroad that had carried CPI cadets and local families between Christiansburg’s Cambria Depot and Blacksburg until its final run in 1958—the six-mile paved multi-use rail-trail connected the North Franklin Street corridor in Christiansburg directly to the Pendleton Library lawn on the CPI campus.
 
-None of the five of them owned a bicycle; a bike moved far too fast for a family that went everywhere at the pace of Ryan’s chair. Instead, as they stepped onto the ten-foot-wide black asphalt path, Cassidy took the push-handles behind Ryan’s manual wheelchair while Holly, Evan, and Tyler walked side by side right alongside them.
+None of the five of them owned a bicycle; a bike moved far too fast for a family that went everywhere at the pace of Ryan’s chair. Instead, as they stepped onto the ten-foot-wide black asphalt path, Cassidy took hold of the rear push-handles behind Ryan’s manual wheelchair like a rolling walker to steady her stride while Ryan propelled his handrims and Holly, Evan, and Tyler walked side by side right alongside them.
 
 It was 5:30 PM on the dot, and the valley was dressed in its autumn dress.
 
-The late-October air had turned crisp (48°F), carrying the sweet, unmistakable scent of chimney woodsmoke curling in silver wisps from the farmhouses along the ridge. Overhead, the towering sugar maples and red oaks bordering the old railroad cut had turned a blazing canopy of crimson, amber, and burnt orange, showering golden leaves across the narrow paved path as Cassidy pushed Ryan’s wheelchair and Ryan alternated pushing on his handrims at an easy, conversational pace with Holly, Evan, and Tyler walking shoulder to shoulder beside them.
+The late-October air had turned crisp (48°F), carrying the sweet, unmistakable scent of chimney woodsmoke curling in silver wisps from the farmhouses along the ridge. Overhead, the towering sugar maples and red oaks bordering the old railroad cut had turned a blazing canopy of crimson, amber, and burnt orange, showering golden leaves across the narrow paved path as Ryan drove his handrims forward at an easy, conversational pace matched to Cassidy's steadying grip on his push-handles with Holly, Evan, and Tyler walking shoulder to shoulder beside them.
 
 Two miles north of the Christiansburg ridge, where the trail leveled out between weathered wooden split-rail fences and rolling green pastures dotted with grazing cattle, a group of ten CPI undergrads in maroon and orange hoodies came walking and rolling southbound from the direction of campus.
 
@@ -2974,7 +3092,7 @@ Ryan laughed out loud, leaned forward in his chair, and gripped both titanium ha
 
 *"You're on, Cass!"*
 
-That night in the basement studio on Progress Street NE, Ryan, Cassidy, Evan, and Tyler recorded ["Neon on the Huckleberry Trail"](https://music.raggiesoft.com/the-stardust-engine/2015-reignition?track=1-08-neon-on-the-huckleberry-trail) in two takes—keeping Cassidy’s playful challenge and Ryan’s answer right at the very end of the master tape as a warm thank-you card to their neighbors for ten years of peace on the six-mile path between Christiansburg and home.
+That night in the first-floor living-room studio on Progress Street NE, Ryan, Cassidy, Evan, and Tyler recorded ["Neon on the Huckleberry Trail"](https://music.raggiesoft.com/the-stardust-engine/2015-reignition?track=1-08-neon-on-the-huckleberry-trail) in two takes—keeping Cassidy’s playful challenge and Ryan’s answer right at the very end of the master tape as a warm thank-you card to their neighbors for ten years of peace on the six-mile path between Christiansburg and home.
 
 ### Part 2: Forty-One Degrees in the Rain, The RLFD30 Kneeling Ramp & Ninety-Five Point Five in The Cove
 
@@ -3012,7 +3130,7 @@ Holding his Class A CDL with Passenger and Airbrake endorsements, Tyler brought 
 
 With a soft *hiss* of compressed air, the front axle of the coach kneeled four inches down to meet the dry concrete apron, the wide front transit doors folded open under the carport roof, and the five-second front flip-out aluminum ADA wheelchair ramp deployed straight onto the dry porch at a gentle, almost flat incline.
 
-Without a single drop of forty-one-degree rain touching his cushion or his legs, Ryan pushed smoothly up the non-slip ramp into the warm, carpeted seventy-two-degree acoustic lounge of the coach, backing into his integrated four-point Q'Straint securement bay behind the front wheel well while Evan locked the floor retractors in ten seconds flat and Cassidy and Holly climbed aboard behind him.
+Without a single drop of forty-one-degree rain touching his cushion or his legs, Ryan pushed smoothly up the non-slip ramp into the warm, carpeted seventy-two-degree acoustic lounge of the coach, backing into his integrated four-point SafeLock securement bay behind the front wheel well while Evan locked the floor retractors in ten seconds flat and Cassidy and Holly climbed aboard behind him.
 
 ***
 
@@ -3038,7 +3156,84 @@ Down here in The Cove, wrapped in ninety-five-point-five-degree water with his s
 
 "Eat your heart out, Mother Nature," Ryan laughed, splashing a gentle wave of warm water toward his sisters and cousins as the November rain drummed a steady rhythm on the roof high above them.
 
-### Part 3: Virginia Transit Legislative Day, Protocol T-10 vs. House Bill 663, & Seven Wheelchairs in Room 518
+### Part 3: The Bridge at Stardust Studios, Aethelgard Holdings & The Delaware Migration
+
+**Date:** 2015-08-12 at 21:00 America/New_York
+
+#### August 12, 2015 (21:00 EDT) — "We Aren't Hiding the Money. We're Hiding the Targets."
+
+The heavy acoustic security door to The Bridge clicked shut behind Tyler's shoulder, sealing off the last faint summer chatter of families walking back to their cars across the outer plaza after the Tuesday-evening public sky show at the Engine Room Records Planetarium.
+
+Inside the private rear command suite of Stardust Studios—the expanded second-wing nerve center Holly had added to *The Fortress* on Industrial Park Road two summers earlier so every commercial ledger and server rack could move permanently out of Aunt Martha's Progress Street farmhouse—warm amber desk lamps glowed over a twelve-foot walnut conference table.
+
+At the head of the walnut table stood forty-six-year-old Holly O'Connell in a crisp charcoal blazer over a maroon CPI blouse, her newly framed State Bar of Delaware admission certificate resting against the credenza behind her alongside Virginia, New York, and California. Spread symmetrically across the polished wood in front of her sat five identical stacks of heavy cotton-linen legal paper, flagged with color-coded Mylar signature tabs, beside a steaming insulated carafe of stovetop hot chocolate and her scarred brass 1994 Commonwealth Notary embosser.
+
+Fifty-one-year-old Ryan rolled his matte-black manual wheelchair up to the right flank of the table, eyeing the five stacks while Evan and Tyler settled into the leather chairs across from him and forty-eight-year-old Cassidy stood by the interior studio observation window looking down onto the warm hardwood floor of Studio A below—where their finished two-inch master reels for [*Reignition*](https://music.raggiesoft.com/the-stardust-engine/2015-reignition) and the keys to *Unit 03*, their brand-new 2015 Prairie Coachworks RLFD30 low-floor shuttle waiting in the hangar next door, were ready to end their ten-year hiatus from the road.
+
+"Eighteen years of chess on one table, Holl?" Ryan asked quietly, wrapping his fingers around a warm mug.
+
+"Nineteen since Daleville—and twenty-three since we walked out of that warehouse in Los Angeles with *Engine Room Records, LLC* scribbled on a yellow pad," Holly said, resting both palms flat on the back of her chair. She looked tired from three months of Wilmington statutory-conversion filings and bar exams, yet her dark eyes behind her glasses held the razor-clean focus of an architect snapping the final keystone into an arch. "In six weeks, *Reignition* hits every digital storefront and record counter in the country, and we roll back onto twenty-thousand-seat arena stages for the first time since two thousand and four. The minute those stage lights come up, every conglomerate lawyer—starting with Omni-Global Media after we laughed their hundred-and-fifty-million-dollar courier packet out of Montgomery County last October—is going to pull our corporate registries trying to figure out how much leverage they can bring against us."
+
+Evan leaned forward on his elbows. "We already split the buses, the real estate, and the touring contracts away from the master tapes back in two thousand and five."
+
+"In Virginia," Holly emphasized evenly. "Right now, if a sharp forensic researcher in New York or Los Angeles pulls the Virginia State Corporation Commission thread on the independent rock band living in Blacksburg, and pulls hard enough across nineteen years of county cross-filings, that thread eventually points toward a two-point-four-billion-dollar real-estate and bond portfolio. It points toward *Stardust Blacksburg* student housing, it points toward *Pacific Rim Properties* and forty stories on Avenue of the Stars in Century City, and it points straight back to Cassidy's nineteen-ninety-six *American Dream* lump sum. Before we step back under a single spotlight, I am cutting every visible surface wire."
+
+Holly tapped the master organizational chart printed on heavy cream vellum in the center of the table.
+
+"As of five o'clock this afternoon in Wilmington, every operating company we own has been re-domiciled into the State of Delaware beneath *The O'Connell Family Revocable Trust*," Holly explained clearly. "Right underneath the Trust sits one brand-new governing entity: *The O'Connell Family, LLC*. Read page two carefully—*The O'Connell Family, LLC* holds zero cash, zero buildings, zero vehicles, and zero copyrights. All it holds is the five of us and one hundred percent of the voting management authority over every subsidiary below the waterline."
+
+Tyler traced his thumb down the six vertical branches beneath that zero-asset voting lock. "Walk us across the hull one last time before we sign, boss."
+
+"Branch One: *Engine Room Records, LLC*—pure intellectual property and master archives, zero debt, zero UCC liens," Holly ticked off without glancing down at a single note. "Branch Two: *Artists First Management, LLC*—our live touring firewall and roster home for us, *Fractured Prisms*, *The Paper Wall*, *The Arctic Symphony Project*, *Crimson Node*, and *Mana Canvas*. Branch Three: *Stardust Properties, LLC*—parent over *Stardust Blacksburg, LLC*, *Stardust Strategic Assets, LLC* holding this studio and Planetarium complex, the Progress Street house, the Vault, and all three coaches, plus *Pacific Rim Properties, LLC* running *1999 Avenue of the Stars* out in Century City through Elena on the third floor. And Branch Four: *Aethelgard Holdings, LLC*—our distressed-asset and forensic-litigation hammer."
+
+Ryan glanced up at that fourth branch with a slight quirk of his eyebrow. "You've been awfully quiet about *Aethelgard* since you formed it after Omni-Global's October letter—and I noticed a Certified Insolvency and Restructuring Advisor study guide sitting beside the hot-chocolate kettle this morning."
+
+A cool, surgical half-smile crossed Holly's mouth.
+
+"When Omni-Global mailed us a hundred-and-fifty-million-dollar buyout ultimatum last fall, I ran a Certified Forensic Accountant audit on their public SEC 10-K and 10-Q footnotes just to see who was knocking on our door," Holly said softly. "On television they look like an invincible Hollywood media empire. Underneath the hood, they are rolling hundreds of millions in revolving credit and hiding off-balance-sheet debt vehicles like those commercial towers that imploded in two thousand and eight. Maybe they leave us alone after last autumn's rejection, and *Aethelgard* never has to bare its teeth. If they ever get desperate enough to try bullying this family again, I intend to hold every federal bankruptcy and distressed-liquidation license required to buy their furniture at auction."
+
+By the interior studio window, Cassidy turned back toward the table, her eyes calm and bright behind her round lenses as she walked smoothly over to Ryan's side and picked up one of the five fountain pens.
+
+"If a stranger looks us up on a computer tomorrow morning, Holly," Cassidy asked gently, "what do they see?"
+
+"Anonymous Delaware registered agents, statutory charging-order walls, and zero cross-collateralized filings," Holly answered, uncapping her own pen and sliding the brass 1994 Notary seal into reach so not a single outsider on earth would witness the execution of a two-point-four-billion-dollar empire. "On paper, Cass, all anyone from coast to coast can see above the water is five middle-aged cousins from a mountain town in Virginia who ride public transit buses and put out records on a tiny debt-free indie label."
+
+Ryan pulled his stack across his lap, signed his name in smooth, practiced strokes across every flagged tab alongside Cassidy, Evan, Tyler, and Holly, and watched his youngest sister stamp and crimp her embossed Virginia Notary seal onto the final Delaware certificate.
+
+Gathering all five executed binders into her arms, Holly walked across the carpet to the floor-to-ceiling fireproof vault safe built into the stone quarry wall of The Bridge—resting the Delaware charters right beside the envelope holding five untouched black *Pacific Rim Properties* Owner keycards from two thousand and nine—swung the three-inch steel door flush, and spun the combination dial.
+
+*CLACK.*
+
+"Let them think they're dealing with five aging musicians," Holly said quietly, turning back toward her brothers and sister and cousins. "The iceberg is officially submerged."
+
+***
+
+#### 21:45 EDT — F-Sharp Minor Downstairs in Studio A
+
+Forty-five minutes later, instead of heading straight out to *Unit 03* for the two-mile ride home to Progress Street, Cassidy paused at the top of the wide interior zero-step ramp leading down into Studio A's warm wood-slat tracking room.
+
+"Give me twenty minutes before we lock up, Ry?" Cassidy asked softly, her right hand already tapping a driving, sleek 126-beat-per-minute eighth-note pulse against Ryan's left push-handle. "There's one more song that belongs at Track Three on *Reignition*."
+
+Ryan didn't have to be asked twice. Rolling across the Persian rug in the center of Studio A while Evan flipped on the warm amber incandescent sconces—zero fluorescent ballasts anywhere under their roof—and picked up his four-string bass, Ryan lifted his cherry-sunburst electric guitar out of its waist-high stand, left his right wheelchair armrest unbolted on the bench, and clicked on his chorus rack unit.
+
+Behind her eight-voice analog synthesizer stack, Cassidy dialed in a deep, pulsing F-sharp-minor sequenced bassline that sounded like dark ocean water moving effortlessly beneath ten feet of polar ice, layered shimmering polyphonic eighties brass chords across the top, and smiled straight across the tracking room at Holly standing in the open control-room doorway with two fresh mugs of cocoa in her hands:
+
+> *"Like an iceberg—nine-tenths underneath the sea!*
+> *Submerged in the deep where the world can't see!*
+> *On paper we're just five kids from a mountain town*
+> *While the fortress underneath can never be torn down!*
+> *You can't buy the master and you can't find the key*
+> *The Iceberg is submerged and the family is free!"*
+
+When Tyler's gated-reverb snare cracked in behind Evan's bass and Ryan locked a bright, chorused arpeggio duel straight into Cassidy's synthesizer lead on ["The Iceberg Submerged"](https://music.raggiesoft.com/the-stardust-engine/2015-reignition?track=1-03-the-iceberg-submerged), Holly leaned her shoulder against the Studio A oak doorframe and didn't even try to hide the moisture shining behind her round glasses.
+
+On the final fading pulse of the analog sequencer, with the red two-inch tape reels still spinning quietly in the machine room, Cassidy leaned two inches closer to her vocal microphone, kept her eyes on her little sister across the rug, and spoke two quiet lines straight onto the master tape:
+
+*"Submerged and untouchable. Thank you, Holly."*
+
+## Chapter 3: Virginia Transit Legislative Day, Protocol T-10 vs. House Bill 663 & Seven Wheelchairs in Room 518 (February 4, 2016)
+
+### Virginia Transit Legislative Day, Protocol T-10 vs. House Bill 663 & Seven Wheelchairs in Room 518
 
 **Date:** 2016-02-04 at 12:10 America/New_York
 
