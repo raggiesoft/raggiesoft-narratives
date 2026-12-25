@@ -1,6 +1,6 @@
 ---
 title: "Regional Public Transit Networks & Multi-Agency Pass Corridors"
-subtitle: "From Cassandra & Casey Vance's Multi-State Smart-Card Wallet and Pierce County's Route 212A Rule to Rhode Island's Three-Pass Grid & Coastal Virginia's CVTA"
+subtitle: "From Eldridge County's EMTA & Cassandra Vance's Multi-State Smart-Card Wallet to Pierce County's Route 212A Rule, Rhode Island's Three-Pass Grid & Coastal Virginia's CVTA"
 category: "Universal World-Building — Transit & Accessibility"
 property: "universal"
 date: "2014-03-15"
@@ -10,7 +10,7 @@ relatedBookLabel: "Read The Quantum Directive: The Caretakers"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/katie/b005/sep_2008_cvta_route_15_bus_mayoral_loop_interview_scott_tanner.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/casey-collection-og.jpg"
 imageAlt: "Inside an accessible low-floor Coastal Virginia Transit Authority coach, wheelchair riders sit securely in forward bays as sunlit city boulevards roll past wide transit windows."
-summary: "Complete cross-series guide to public transit agencies, accessible vehicles, and multi-agency pass combinations across the RaggieSoft universe—from Cassandra and Casey Vance's multi-state card wallet and Lakewood's Route 212A vs. 214 rule to Rhode Island's three separate agency passes (BTA, OSTA, BSTA), CVTA & ShoreLine Transit in Northampton and Accomack Counties, and CPI's Poly Pass."
+summary: "Complete cross-series guide to public transit agencies, accessible vehicles, and multi-agency pass combinations across the RaggieSoft universe—from Eldridge County's EMTA (C.A.S.C.A.D.E. cards, Routes 5E/5B, and Forward Thrust subways), Cassandra Vance's multi-state card wallet, and Lakewood's Route 212A rule to Rhode Island's three separate agency passes (BTA, OSTA, BSTA), CVTA & ShoreLine Transit, and CPI's Poly Pass."
 ---
 
 Across almost every RaggieSoft novel, **public transit is freedom, independence, and sanctuary**. For manual and power wheelchair users like **Cassandra Vance**, **Jessica Ragsdale**, **Katie & Nathaniel Prairie**, and **Nolan & Gwen Lennox**—as well as neurodivergent riders like **Michael**, **Rachel**, and **Casey Vance**—hydraulic lifts, low-floor kneelers, commuter trains, harbor ferries, and cross-honored fare cards turn sprawling metropolitan regions into frictionless, steering-wheel-free corridors.
@@ -50,6 +50,12 @@ Even after ascending to **Chief Executive Officer** of **Quantum Corporation** i
    * **Portland Metro (`CTS` / Columbia Transit Service):** Reloadable **`RosePass`** cards (including Cassandra's accessible **Honored Citizen `RosePass`**).
    * **San Francisco Bay Area & Silicon Valley (`SVTA`, `SFMA`, `CalRail` / `BATS`, `EBT`, & `NBT`):** Reloadable blue **`BayPass`** smart cards (`launched region-wide in 2010`, famously held up by Cassandra stepping off an `SVTA` Light Rail train at Diridon before her Silicon Valley keynote).
    * **Washington, D.C., Maryland, & Northern Virginia (`Capital Transit` & DMV Partners):** Auto-reloading **`CapitalPass`** smart cards (`interoperable with Maryland STA's ChesapeakeCard and accepted across Capital Loop, ARC, BOLT, Fairfax Link, KEY Bus, Loudoun Transit, NovaRide, Glide, PG Coach, DRE, & MAC`), which carry Cassandra's family from `DCA` across the **Charles R. Fenwick Bridge** faster than a K Street motorcade.
+
+### D. Northern Puget Sound & North Cascades Foothills: `EMTA` (*Eldridge–Meridian Transit Authority*) & The `Everett Station` Border
+Directly north of Snohomish County in **Meridian City and urbanized Eldridge County** ([***Rebecca to the Rescue***](https://books.raggiesoft.com/rebecca), ***Bare Rock***, and [***Fortress in the Clouds***](https://books.raggiesoft.com/ashley-tower)), public transit is operated independently by **`EMTA` (*Eldridge–Meridian Transit Authority*)**—wearing **Deep Cascade Evergreen, Salish Silver-White, and Signal Amber** with an angular **Twin-Peak North Cascades mountain crest** (and front-mounted stainless 3-position **`TrailWorks Apex-3`** bicycle racks across `100%` of its `40-foot XD40LF` and `60-foot articulated XD60LF` bus fleet):
+
+* **Why `EMTA` Uses `C.A.S.C.A.D.E.` Instead of `TAPS` (`And Why Evergreen Marine Requires Separate Ferry Tickets`):** After southern regional board politics denied Eldridge County proportional seats and tried to siphon **Sterling Plaza** corporate pass subsidies south, `EMTA` built its own open-architecture **`C.A.S.C.A.D.E.`** contactless smart-card system (`rounded strictly to $0.25 quarters`, with **Meridian Community College** student IDs providing `100%` free bus and heavy-rail fare—while state-operated **Evergreen Marine** ferries at **Anacortes** still require separate ferry tickets outside Eldridge County's `0.9%` tax district; rural eastern `SR-20` past Cedarhurst into `Milepost 124` pays zero transit tax and has zero bus service).
+* **Three-Era *Forward Thrust* Heavy-Rail Metro & `Routes 5E / 5B` (`North–South I-5` vs. `East–West Orange Line`):** Having passed the `1968` rapid-transit bond under **Arthur Sterling's** Day-One center-platform elevator mandate, `EMTA` operates five third-rail heavy-rail lines intersecting `Levels B9–B10` beneath 135-story **Sterling Plaza**—evolving from `1974` brutalist concrete vaults (`Sterling Plaza`) to `2019` curved steel, glass, and cedar terminals ([**`Mt. Eldridge Station`**](/locations/eldridge-county-emta-and-sterling-plaza), fed hourly by **`Route 348`** from `26218 Forest Point Drive NE` alongside articulated **`Route 310`**). To bridge the North–South `I-5` rail gap every 15 minutes, **`Route 5E` (*Everett Express*, southbound)** runs `Bellingham Station → Northridge EMTA Metro → Downtown Meridian (Sterling Plaza straight BUS & TAXI ONLY lane) → Southgate EMTA Metro → Everett Station`, while **`Route 5B` (*Bellingham Express*, northbound)** runs the exact inverse back to Bellingham.
 
 ---
 

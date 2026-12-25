@@ -23,7 +23,7 @@ Three weeks later—on **December 5–6, 2024**, the opening night of our compan
 > [!NOTE] Story-World Legal Filings & Fictitious Entities Notice
 > *Dougan Mountain Properties, LLC*, *Milepost 124 Outpost, LLC*, *Mount Horeb Tabernacle*, and all named individuals below are 100% fictitious creations of the RaggieSoft story universe; Michael P. Ragsdale is an individual author and personal brand creator, not a corporate entity.
 
-![Inside the windowless painted-cinderblock Level B4 administrative filing office of Mount Horeb Tabernacle, rows of grey steel four-drawer filing cabinets and cardboard archive boxes surround Brother Gable's walnut-laminate desk and rotary-style desk phone under cold fluorescent ceiling panels.](https://assets.raggiesoft-com-placeholder-filing)
+![Inside the windowless painted-cinderblock Level B4 administrative filing office of Mount Horeb Tabernacle, rows of grey steel four-drawer filing cabinets and cardboard archive boxes surround Brother Gable's walnut-laminate desk and rotary-style desk phone under cold fluorescent ceiling panels.](https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/milepost-124-b4-filing-cabinets-office.jpg)
 
 ---
 
