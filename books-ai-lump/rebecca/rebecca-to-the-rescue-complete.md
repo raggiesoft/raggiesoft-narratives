@@ -530,6 +530,8 @@ Inside a real hug, there was zero choreography to memorize and zero social scrip
 
 Kendra didn't look disappointed for half a heartbeat; if anything, her smile turned twice as tender as she melted right back into his embrace and hugged him back with all her strength, tucking her chin comfortably against his collarbone.
 
+![Inside the Fletchers' warm craftsman living room beside his parked chrome folding wheelchair, sixteen-year-old Preston Fletcher and sixteen-year-old Kendra Sloane sit curled together under the sage-green knit throw blanket in a pure, peaceful, eyes-closed two-arm bear hug—zero kissing, Preston resting his cheek contentedly against Kendra's sweater shoulder with complete unscripted calm while Evelyn and Martin work quietly at the distant kitchen island.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c002-p007b-eleventh-grade-living-room-authentic-bear-hug.jpg#fullwidth)
+
 "Hugs win ten times out of ten with me too, Pres," Kendra murmured warmly into his henley, holding him snug without trying to script a single thing. "All the hugs you ever want."
 
 Twenty-five feet back across the open dining room behind the granite kitchen island, Evelyn paused with an apple peeler in her hand, caught sight of her sixteen-year-old son resting his cheek contentedly against Kendra's hair in a tight, peaceful bear hug on the sofa, and nudged Martin's elbow softly with a quiet, misty-eyed smile before turning tactfully back to the cinnamon bowl.
@@ -592,7 +594,63 @@ Overhead, above the dark silhouettes of the Douglas firs beyond the fruit garden
 
 Preston clinked his glass softly back against hers, tapping two warm fingers over his heart as he looked up at the quiet stars beside the one person outside his family who never asked him to be anyone other than exactly who he was.
 
-### Part 9: Winter Vows and Sparkling Cider
+### Part 9: Two Sofas and Adult Supervision
+
+**Date:** 2022-12-03 at 17:30 America/Los_Angeles
+
+#### 5:30 PM — The Official Supervising Adult
+
+Cold December mist curled under the covered porch lantern as twenty-two-year-old Rebecca turned her house key in her parents' front oak door and stepped inside alongside her twenty-six-year-old boyfriend Matt Caldwell.
+
+Before Rebecca even got her winter scarf unwrapped from her collar, rubber tires hummed briskly across the smooth honey-oak floorboards from the living room.
+
+Seventeen-year-old Preston rolled straight into the wide front foyer with a bright, welcoming vocal hum and threw both arms open wide—the exact way he and Becky had greeted each other after every single school day, college trip, and grocery run for as long as either of them had been alive.
+
+Rebecca dropped her canvas tote bag right onto the console bench, leaned down without half a second's pause, and wrapped both arms tightly around her little brother's shoulders while Preston hugged her back around the ribs with all his strength, resting his cheek happily against her wool coat sleeve for five steady breaths.
+
+Standing three paces back beside the living-room archway in wool socks and an oversized Eldridge High sweatshirt, seventeen-year-old Kendra Sloane didn't look impatient or left out for an instant—she beamed from ear to ear watching them.
+
+"He's been watching out the flower-garden window for your headlights since five-fifteen," Kendra laughed fondly as Rebecca gave Preston's back one last affectionate rub and straightened up. "Never rush a Fletcher hello hug."
+
+"All right, our official adult supervision has arrived!" Martin Fletcher chuckled, stepping out of the bedroom hallway in his good navy wool coat while helping Evelyn button her dress wrap for their twenty-fifth wedding anniversary dinner downtown. Ever since Rebecca turned twenty-one—and especially now that she had graduated from Northwest Pacific University—Evelyn and Martin happily trusted their daughter to cover the house's *supervising-adult* rule whenever Kendra came over on a weekend evening, giving their sore backs a rare Saturday night out without rushing home by eight. "Lasagna's warm in the oven on low, emergency numbers are by the kettle, and we'll be back around nine-thirty."
+
+"Take your time and order dessert, Mom," Rebecca smiled, kissing her mother's cheek while Matt shook Martin's hand politely at the threshold and wished them both a happy anniversary.
+
+***
+
+#### 7:15 PM — Two Pairs Under Throw Blankets
+
+Once the dinner dishes were stacked cleanly in the dishwasher and wind rattled December rain softly across the front window glass, the living room settled into warm amber lamp light.
+
+On the plush cream sofa facing the patterned light-blue rug—with his braked chrome wheelchair parked six inches off the left armrest—seventeen-year-old Preston transferred smoothly onto the left cushion, opened both arms immediately, and drew Kendra snug against his chest beneath the sage-green knit throw blanket. Kendra tucked her legs cozily under the throw, wrapped both arms around Preston's waist, and rested her head over his heart while Preston closed his eyes for three peaceful seconds just enjoying the steady, unscripted warmth of holding her close.
+
+Across the corner of the oak coffee table on the matching front-window sofa, Rebecca kicked off her boots, pulled her parents' navy wool throw across her jeans, and curled warmly into Matt's left side as an old holiday comedy started on the television.
+
+Matt looped his broad arm easily around Rebecca's shoulders, letting her rest her dark chestnut curls and the edge of her black frames comfortably against his chest while he reached for the bowl of salted cashews with his free hand. Curled up there in her childhood living room—warm cinnamon hot chocolate steaming in four mugs on the oak coffee table, her fiancé's steady heartbeat under her ear two months before their February wedding, and her little brother smiling peacefully across the rug with his arms wrapped around a girl who treated him like gold—Rebecca let out a long, contented sigh, thinking she had never felt luckier in her whole life.
+
+![Inside the Fletchers' warm lamp-lit craftsman living room on a chilly December Saturday evening, two couples sit curled up cozily on the twin cream L-shaped sofas around the oak coffee table: twenty-two-year-old Rebecca Fletcher in her maroon sweater and glasses cuddles happily with her twenty-six-year-old boyfriend Matt Caldwell on one sofa while across the patterned rug seventeen-year-old Preston Fletcher—with his chrome folding wheelchair parked beside the sofa arm—and seventeen-year-old Kendra Sloane cuddle together under the sage knit throw.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c002-p009-two-couples-boyfriend-girlfriend-living-room-cuddle.jpg#fullwidth)
+
+Halfway through the movie, when Preston shifted his stiff left leg to stretch a winter calf cramp and tapped two playful fingers against Rebecca's boot toe across the corner of the rug to point out a continuity goof on the television screen, Kendra glanced over at the two siblings trading identical silent grins and shook her head with warm admiration.
+
+"I love how you two talk across a whole room without needing one word," Kendra murmured happily from under Preston's arm. "My cousins barely wave at each other at Thanksgiving. What you and Preston have is really special, Rebecca."
+
+"He's my favorite human on Earth—present company tied," Rebecca teased affectionately, squeezing Matt's hand on her knee while Matt chuckled politely and took a sip from his mug.
+
+At nine-forty, after Evelyn and Martin returned rosy-cheeked from downtown and Kendra's mom picked Kendra up at the curb, Rebecca and Matt pulled their winter coats back on in the front foyer to drive back into Meridian City.
+
+Right on cue—because no visit in their entire lives had ever ended without it—Preston rolled straight up to the front welcome mat and lifted both arms wide for his goodbye hug.
+
+Rebecca knelt halfway down without caring one bit about her good wool coat brushing his caster tires, wrapping both arms tight around Preston's shoulders while Preston hugged her fiercely back, tapping two loving beats against her shoulder blade before letting her go.
+
+Three minutes later, sitting buckled inside Matt's idling sedan at the dark curb while the windshield defroster cleared the December mist before pulling into traffic, Matt Drummed his thumb once against the leather steering wheel.
+
+"Your parents raised a sweet kid, Bec," Matt said casually, keeping his tone light enough that it almost sounded like passing conversation as he checked his side mirror. "Just—once February gets here and the two of us are husband and wife, you might want to start thinking about a few grown-up boundaries, you know? He's seventeen, not seven. Hanging on his sister's neck every single time we walk through the door and every time we walk back out is a lot."
+
+Rebecca blinked behind her glasses in the warm dashboard glow, surprised for half a second before brushing it gently aside with an easy, patient smile—assuming an only child from the city simply hadn't grown up around non-verbal autism yet.
+
+"Hugs aren't hanging on me, Matt—that's literally how Preston says hello and goodbye without a script," Rebecca replied warmly, resting a reassuring hand briefly on his forearm as he shifted into drive. "Give it a few more Sunday dinners. Once you know him like Kendra does, you'll see."
+
+### Part 10: Winter Vows and Sparkling Cider
 
 **Date:** 2023-02-18 at 14:45 America/Los_Angeles
 
@@ -636,21 +694,97 @@ Out on the smooth corner of the oak floor, seventeen-year-old Preston was rollin
 
 "It's a good season, sweetheart," Evelyn smiled warmly, squeezing Rebecca's fingers as Preston spun a joyful full circle beside Kendra under the evergreen garlands—every person around that sunlit table looking forward to summer without a single cloud anywhere on their horizon.
 
-### Part 10: Orange Line Downtown and Sunset by the Lavender
+### Part 11: Hello Hugs, Goodbye Hugs, and Married Boundaries
+
+**Date:** 2023-03-25 at 15:15 America/Los_Angeles
+
+#### 3:15 PM — Always Hello, Always Goodbye
+
+Five weeks into married life in their third-floor downtown Meridian City apartment, the very best part of Rebecca's Sunday afternoon was still turning onto her parents' quiet cedar-lined street and rolling up the zero-step flagstone front walk.
+
+The front oak door swung open before Rebecca even reached for the brass handle.
+
+Right inside the wide honey-oak foyer—with spring rain misting the lavender beds behind her and Evelyn calling a cheerful welcome from the kitchen—sat seventeen-year-old Preston in his chrome wheelchair, his eyes shining behind his wire-rimmed oval glasses and both arms already stretched wide open for his sister.
+
+Setting her umbrella cleanly into the ceramic stand while Matt stepped across the threshold behind her carrying a white bakery box of sourdough rolls, Rebecca dropped straight into a warm lean and wrapped both arms tightly around Preston's shoulders. Preston locked both arms snug around her waist and buried his cheek happily against her olive knit sweater in a long, deep, grounding hello hug—letting out the contented, resonant hum he always made when his favorite person came home.
+
+Leaning happily against the living-room doorframe in blue jeans and a soft mustard cardigan, seventeen-year-old Kendra Sloane watched the two siblings with a warm, melting smile.
+
+![Inside the wide, zero-step honey-oak craftsman front foyer of the Fletcher ranch house on a rainy March afternoon, seventeen-year-old Preston Fletcher in his chrome folding wheelchair and newlywed twenty-two-year-old Rebecca in her olive sweater and black rectangular glasses share a deep, joyful full-arm sibling greeting hug right inside the front door while seventeen-year-old Kendra Sloane beams warmly in genuine admiration and Matt Caldwell stands half a step behind holding a bakery box with a stiff, polite half-smile.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c002-p011-fletcher-foyer-sibling-greeting-hug.jpg#fullwidth)
+
+"Best greeting in Eldridge County, hands down," Kendra said warmly when Rebecca finally kissed the top of Preston's dark hair and stood up smiling. "Seriously, Rebecca, I hope Preston and I never outgrow watching the two of you say hello like that. A brother-and-sister bond that close is something to be cherished."
+
+"Try stopping either one of us and see how far you get," Rebecca laughed, tapping two affectionate beats against Preston's armrest while behind her shoulder Matt shifted the bakery box from one hand to the other with a brief, tight-lipped polite nod before carrying the rolls toward the kitchen island.
+
+***
+
+#### 5:20 PM — Husband and Wife Across the Rug
+
+After an early Sunday roast supper—while Evelyn and Martin drove ten minutes down Cedarhurst Way together to pick up Martin's pharmacy refill before six—the four young people settled back into the warm craftsman living room with adult newlyweds Rebecca and Matt covering the house supervision rule.
+
+Curled together on the window sofa with her new gold wedding band glinting softly against Matt's knee while his matching gold band rested around her shoulder, Rebecca leaned back into the crook of her husband's arm under a soft plaid throw as rain pattered steadily outside. Across the oak coffee table on the main sofa beside his parked wheelchair, Preston sat cuddled peacefully with both arms wrapped around Kendra under the sage knit blanket—zero performance, zero rush, just four people under one warm roof listening to rain and a quiet nature documentary about Olympic Peninsula elk.
+
+![Inside the Fletchers' warm craftsman living room after Sunday dinner, newlywed husband and wife Matt and twenty-two-year-old Rebecca sit curled up together wearing their gold wedding bands under a plaid throw on the front-window sofa while across the coffee table seventeen-year-old Preston—his chrome folding wheelchair parked beside the armrest—and seventeen-year-old Kendra cuddle warmly together in a peaceful two-arm embrace.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c002-p011b-two-couples-husband-wife-sunday-cuddle.jpg#fullwidth)
+
+Twenty minutes later, a sudden low roll of March coastal thunder rumbled across the Douglas-fir treetops, rattling the front window panes once.
+
+Preston didn't panic the way he used to at thirteen, though his shoulders tensed half an inch out of old reflex and his eyes flicked instinctively across the coffee table toward Becky.
+
+Before Matt even noticed the thunder, Kendra read Preston's glance immediately. Smiling with zero trace of territorial pride, Kendra squeezed Preston's hand affectionately and nodded straight across the rug toward Rebecca.
+
+"Go get a sixty-second Becky thunder-hug if your shoulders want one, Pres—I'll keep your warm spot right here," Kendra encouraged gently.
+
+Smiling gratefully, Rebecca slipped easily out from under Matt's arm, crossed two steps over to the main sofa cushion on Preston's open left side, and wrapped her brother in a firm, steady thirty-second side-cuddle—rubbing two calm circles between his shoulder blades until the thunder rolled harmlessly east and Preston tapped her knee twice with a relaxed grin while Kendra beamed at both of them from his right side.
+
+At six-thirty, after Evelyn and Martin pulled back into the driveway and Kendra headed out to her mom's car, Rebecca paused inside the open front foyer for the ritual neither sibling ever skipped.
+
+Preston rolled right up to the coir welcome mat and opened both arms wide.
+
+Ignoring Matt already standing out under the porch roof jingling his car keys in his coat pocket, Rebecca stepped straight in and gave her seventeen-year-old brother a long, unhurried, full-arm goodbye hug—holding him tight until Preston patted her back twice and signed a warm <sgn>Drive safe—love you, Becky!</sgn>
+
+***
+
+#### 7:15 PM — Back on the Third Floor
+
+Thirty-five minutes later, the heavy fire door of their sleek third-floor downtown Meridian City apartment clicked shut behind them, sealing out the sound of elevated Interstate 96 traffic four blocks north.
+
+Rebecca hung her damp raincoat in the narrow entry closet, smiling softly to herself over Evelyn's leftover roast packed in her tote—until Matt dropped his car keys hard onto the white quartz kitchen counter instead of hanging up his jacket.
+
+"Rebecca, can we talk honestly for two minutes without you getting defensive?" Matt said, leaning both palms against the quartz edge with a tight crease between his eyebrows.
+
+Rebecca paused by the closet door, turning around behind her black frames. "Sure. What's wrong?"
+
+"We're husband and wife now, Bec—not college sophomores crashing at your parents' house," Matt said, keeping his voice measured yet edged with the exact private irritation he had swallowed back in front of Evelyn and Kendra. "Preston's going to be eighteen years old in five months. Watching him demand a full bear hug the second you step through the front door, watching you jump off the couch away from your own husband to cuddle him over one clap of spring thunder, and then standing out on the porch waiting while he clings onto you all over again just to say goodbye... it isn't healthy. You're a married woman now. You really need to start setting some normal adult boundaries with your brother."
+
+For three full seconds the sterile white apartment kitchen felt ten degrees colder than her parents' honey-oak foyer.
+
+Rebecca didn't yell, though every inch of her five-foot-ten posture straightened quietly behind her glasses.
+
+"Preston doesn't *cling* to anybody, Matt, and he didn't demand a thing," Rebecca said, her voice calm, clear, and completely immovable. "My brother is non-verbal and autistic. He doesn't have small talk at the front door like you and I do. Greeting me with a hug when I walk in and hugging me goodbye when I leave has been how Preston and I say *I'm glad you're here* and *I love you* his entire life. Even a seventeen-year-old girl from his high school understands that's something worth cherishing, not fixing."
+
+Matt exhaled sharply through his nose, lifting both palms half an inch off the quartz in quick strategic retreat when he saw that iron Fletcher set in her jaw.
+
+"Fine—forget I brought it up," Matt muttered, picking his gym shaker off the drying mat and walking toward the bedroom hallway. "I'm just saying one of these days he's going to move out like a grown adult, and you aren't going to be wrapping him in cotton wool forever."
+
+Standing alone beside the quartz island for ten quiet seconds listening to the refrigerator hum, Rebecca tucked her leftover container into the fridge—telling herself every newlywed couple hit clumsy misunderstandings in month two while knowing deep in her bones that no marriage certificate on Earth would ever make her ration one single hello or goodbye hug from her brother.
+
+### Part 12: Orange Line Downtown and Sunset by the Lavender
 
 **Date:** 2023-04-22 at 17:45 America/Los_Angeles
 
 #### 5:45 PM — Cuddled in Car Three
 
-Smooth third-rail electric traction hummed beneath the polished floor of Car Three as the eastbound stainless-steel Eldridge-Meridian Transit Authority Orange Line train climbed out of the downtown subway portal into golden April late-afternoon sunshine toward Mt. Eldridge Station.
+Smooth third-rail electric traction hummed beneath the polished floor of Car Three as the eastbound stainless-steel Eldridge-Meridian Transit Authority Orange Line train left the long Downtown Meridian underground tunnel behind at the Eastgate portal and glided out into the tree-lined median of Interstate Ninety-Six in golden April late-afternoon sunshine.
 
 Locked securely inside the wide forward wheelchair bay beside the automatic double doors—with two paper aquarium ticket stubs and a white bakery bag of waterfront salt-water taffy tucked into his lap pouch—seventeen-year-old Preston Fletcher rode with his left fingers laced snugly through Kendra Sloane's right hand.
 
 By the spring of senior year, Evelyn, Martin, and newlywed Rebecca trusted Kendra so completely that an entire Saturday afternoon date riding the local bus and the heavy-rail Metro all the way into Downtown Meridian and back felt as natural as walking out to the backyard mailbox. Across four unhurried hours along the barrier-free Harborfront boardwalk and inside the downtown aquarium tunnel, Kendra had matched every ramp, elevator, and quiet bench pause seamlessly to Preston's rhythm—never rushing him past the sea-otter tank and holding his hand proudly down every crowded concourse.
 
-Sitting on the flip-down transit priority seat right beside his right armrest as suburban Douglas firs blurred past the tinted train window, seventeen-year-old Kendra leaned sideways, looped her free arm cozily around Preston's bicep, and rested her honey-blonde head comfortably against his shoulder for the final twelve minutes to the terminal.
+Sitting on the flip-down transit priority seat right beside his right armrest as Interstate Ninety-Six traffic and suburban Douglas firs blurred past the tinted train windows, seventeen-year-old Kendra leaned sideways, looped her free arm cozily around Preston's bicep, and rested her honey-blonde head comfortably against his shoulder.
 
-Preston turned his head gently to press a warm, affectionate kiss into the crown of her hair, letting out a contented hum as Kendra smiled with her eyes closed and squeezed his fingers three soft times—*I love you too*—before the digital chime overhead announced *NEXT STATION: MT. ELDRIDGE TERMINAL* and they rolled smoothly downstairs together to catch their six-fifteen bus connection home.
+![Inside the bright barrier-free stainless-steel interior of an EMTA Series 7000 Orange Line Metro car gliding along the tree-lined Interstate 96 freeway median—with a center ceiling-hung digital sign reading NEXT STATION: ELDRIDGE CREEK beside an illuminated ← DOORS arrow and the left over-door LCD displaying DOORS THIS SIDE—seventeen-year-old Preston Fletcher sits in his braked chrome hospital folding wheelchair in the accessible bay as seventeen-year-old Kendra Sloane cuddles close against his right shoulder with both arms wrapped cozily around his arm in pure, unscripted peace.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c002-p012b-twelfth-grade-orange-line-metro-cuddle.jpg#fullwidth)
+
+Preston turned his head gently to press a warm, affectionate kiss into the crown of her hair, letting out a contented hum as Kendra smiled with her eyes closed and squeezed his fingers three soft times—*I love you too*—while the center ceiling sign lit up *← Doors*, the screen above their left door flashed *Doors This Side*, and the automated voice chimed overhead, *Next station: Eldridge Creek. Doors to my left,* leaving two unhurried suburban stops to Mt. Eldridge Station and their six-fifteen bus connection home.
 
 ***
 
@@ -682,7 +816,7 @@ Smiling knowingly because after nearly three years together she knew a deep bear
 
 Watching her taillights turn smoothly down the tree-lined street while the steady, grounding warmth of that final hug still lingered across his shoulders and chest, Preston let out the brightest, happiest sigh in the world, unlocked his wheels, and rolled smoothly across the zero-step porch threshold into the warm light of home.
 
-### Part 11: Caps on the Backyard Terrace
+### Part 13: Caps on the Backyard Terrace
 
 **Date:** 2023-06-10 at 15:30 America/Los_Angeles
 
@@ -728,7 +862,7 @@ Out over the raised cedar beds, an orange swallowtail butterfly drifted lazily t
 
 #### 2:00 PM — Eighteen and Moving Out
 
-Steam drifted up from six ceramic mugs beneath the amber Mission stained-glass lamp while late-summer rain pattered softly across the backyard stone terrace and the raised cedar vegetable beds outside her parents' flush glass patio doors. Seated beside her husband Matt at the right side of the oak dining table, twenty-two-year-old Rebecca adjusted her black rectangular glasses and glanced briefly toward the crisp blue legal folder resting atop the craftsman buffet sideboard beside the doorway to their old sibling computer office.
+Steam drifted up from six ceramic mugs beneath the amber Mission stained-glass lamp while late-summer rain pattered softly across the backyard stone terrace and the raised cedar vegetable beds outside her parents' flush glass patio doors. Ten minutes earlier in the front foyer—the exact second twenty-two-year-old Rebecca and her husband Matt had stepped out of the rain from their downtown Meridian apartment—eighteen-year-old Preston had rolled straight up with both arms thrown wide for their unbreakable greeting hug, holding his big sister tight while Kendra stood smiling fondly by the coat rack. Now, seated beside Matt at the right side of the oak dining table, Rebecca adjusted her black rectangular glasses and glanced briefly toward the crisp blue legal folder resting atop the craftsman buffet sideboard beside the doorway to their old sibling computer office.
 
 Three weeks earlier, Preston had blown out eighteen candles on a chocolate sheet cake at this very table. Alongside his cerebral palsy and autism, her little brother processed multi-step paperwork and money concepts at a much gentler, trusting pace, and since both Mom's and Dad's backs had given out years ago, Rebecca had been the one handling Preston's physical lifts, bathing transfers, toileting, and dressing routines ever since her mid-teens. Even after marrying Matt seven months ago, Rebecca had driven back across Eldridge County nearly every morning and evening to help her brother before and after work while Mom, Dad, and Rebecca met with their family elder-and-disability attorney in Meridian City to set up a joint adult guardianship and conservatorship—empowering all three of them to protect Preston's finances and contracts now that the calendar called him a legal adult. The signed petition was already filed downtown at Eldridge County Superior Court, waiting only on the routine October docket date four weeks away.
 
@@ -764,7 +898,7 @@ Martin looked across at Evelyn, then exhaled a long, fond breath, reaching over 
 
 "Just promise you'll video-call us so we can see his face the second you two get settled tomorrow afternoon," Evelyn said, blinking back proud, misty eyes as she stood to hug Preston around the shoulders while Preston tapped two affectionate beats against her sleeve.
 
-"Every single weekend!" Kendra beamed warmly across the oak table, squeezing Preston's forearm affectionately as he tapped two joyful beats against her wrist. Rebecca raised her ceramic mug in a proud big-sister toast—already promising to bake two loaves of warm cinnamon-apple bread to bring up for their very first Saturday morning in their own place.
+"Every single weekend!" Kendra beamed warmly across the oak table, squeezing Preston's forearm affectionately as he tapped two joyful beats against her wrist. Before Rebecca and Matt put their raincoats back on in the foyer twenty minutes later, Preston rolled right up to the front door with both arms open wide for their mandatory sibling goodbye hug—holding Becky extra tight for six slow counts while Rebecca kissed the side of his dark hair and promised to bake two loaves of warm cinnamon-apple bread for their very first Saturday morning in their own place.
 
 ### Part 2: Behind the Brass Key
 
@@ -898,9 +1032,11 @@ Then Kendra hurled her hairbrush down onto the lavender laminate vanity desk har
 
 "Zero dollars!" she hissed, whirling on Preston with her face twisted in ugly, bitter fury. "Do you have any idea how stupid you just made me look in front of Elder Hollis? Half the girls from my youth cohort moved straight onto Level B3 with thick carpet, real wardrobes, and husbands who bring honor stipends into the treasury—and I got stuck babysitting dead weight on bare concrete because I believed a kid in a hospital chair had a monthly check coming!"
 
-Preston shrank back an inch against his sling backrest with a hurt, quiet whimper, shaking his head and patting his wheelchair armrest softly while gesturing zero across his lap: <sgn>I never told you I got a check—you promised my mom and dad.</sgn>
+Preston shrank back an inch against his sling backrest with a hurt, quiet whimper. Swallowing hard against the lump rising in his throat—remembering three whole years at Eldridge High when one quiet reach of his arms meant Kendra would wrap him immediately in a steady, warm hug and tell him everything was okay—Preston lifted both trembling arms partway open toward her hoping for just five seconds of the comfort she used to give him so freely, then tapped two pleading fingers over his heart for his big sister Becky.
 
-"Grow up, Preston!" Kendra snapped, yanking angrily with both hands at where the pastel-pink knit cardigan pulled tight across her heavy waist before glaring back at her own reflection in the round vanity bulbs and then twice as viciously down at him. "Look at where we are! Nobody gets out of painted cinderblock down here until they're Elevated and start producing children for Father Horeb—and because you're only eighteen, I have to sit in this concrete hole another ten months waiting on your birthday while my own sister-cohort laughs behind my back at choir!"
+Kendra didn't step into his arms. She recoiled a full pace backward across the concrete as if a simple hug were an insult.
+
+"Put your arms down and grow up, Preston!" Kendra snapped, yanking angrily with both hands at where the pastel-pink knit cardigan pulled tight across her heavy waist before glaring back at her own reflection in the round vanity bulbs and then twice as viciously down at him. "Stop reaching out to hang all over people like a six-year-old, and quit asking for your sister every five minutes! Even Matt told me before we moved up here that Rebecca never learned how to set normal adult boundaries with you! Look at where we are—nobody gets out of painted cinderblock down here until they're Elevated and start producing children for Father Horeb, and because you're only eighteen, I have to sit in this concrete hole another ten months waiting on your birthday while my own sister-cohort laughs behind my back at choir!"
 
 Stepping across the cracked concrete slab—stopping short of touching him, yet seizing both black rubber push-handles behind his shoulders before Preston could catch his rims—she spun his wheelchair sharply ninety degrees, rolled him backwards flush against the cold painted mortar beside the narrow wardrobe, and reached down to slap both manual toggle brakes locked against his tires.
 
@@ -1976,9 +2112,9 @@ Preston nodded eagerly, tapping the three-quarter mark on his wristwatch face tw
 
 Right on schedule at seven-forty-two, Route 348 glided beneath the sweeping steel, glass, and cedar-slat canopy of Bay C at Mt. Eldridge Station—pulling up one island over from a sixty-foot articulated Route 310 coach while commuters streamed across the enclosed glass skybridge from the free four-story Park and Ride garage and the west passenger drop-off loop. Unlike the fifty-year-old concrete subway vaults buried beneath Downtown Meridian, this newer eastern terminal gleamed with open daylight and warm timber soffits. Rolling off under continuous glass without a single street to cross and eight unhurried minutes to spare, Preston and Rebecca tapped their college badges at the wide forty-two-inch glass fare gate inside the ground headhouse, rode the modern four-sided glass elevator straight up between the twin escalators and wide granite stairs onto the elevated center island platform—where heavy yellow hydraulic buffer stops capped the eastern dead end of both tracks—and glided smoothly across the flush threshold into Car Three of the seven-fifty westbound EMTA train signed *ORANGE LINE — ANACORTES FERRY*.
 
-For forty-five minutes the heavy-rail train hummed swiftly past rain-misted coastal pines, suburban neighborhoods, and industrial marine yards before dipping underground beneath the dense downtown canyons of Meridian City.
+For forty-five minutes the heavy-rail train hummed swiftly down the tree-lined median of Interstate Ninety-Six past Cedarview and Eldridge Creek before diving through the Eastgate subway portal and gliding past Midtown and Civic Center deep beneath the downtown canyons of Meridian City.
 
-*Next station: Sterling Plaza,* the clear overhead chime announced at eight-thirty-four as amber tunnel lights gave way to vaulted concrete. *Transfer here for Downtown lines, the Under-Mall, and Meridian Community College.*
+*Next station: Sterling Plaza. Doors to my left,* the clear automated voice chimed overhead at eight-thirty-four as the center ceiling display flashed *← Doors*, the screen above their left doorway lit up *Doors This Side*, and amber tunnel lights gave way to vaulted concrete. *Transfer here for Downtown lines, the Under-Mall, and Meridian Community College.*
 
 ***
 

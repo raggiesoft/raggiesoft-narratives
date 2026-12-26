@@ -3727,17 +3727,17 @@ Katie's hands flew to her cheeks as her blue eyes lit up. "You wrote *Electric C
 
 ![At 6:00 PM golden hour inside The Crucible stadium, fans fill the Section 104, Row A accessible terrace behind the front railing looking across the green turf toward the massive concert stage on the front-left.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p001/section-104-row-a-arrival.jpg)
 
-#### 3:00 PM — Protocol T-10 & The Four-Hour Clock
+#### 4:00 PM — Protocol T-10, The Sunset Halftime Plan & The $15M Lockout
 
-At 15:00 on Saturday, May 21, 2016, the digital aviation chronometer mounted to the corner of Ryan O'Connell's guitar tech bench inside the South End Zone visiting locker room of The Crucible chimed twice.
+At 16:00 on Saturday, May 21, 2016, the digital aviation chronometer mounted to the corner of Ryan O'Connell's guitar tech bench inside the South End Zone visiting locker room of The Crucible chimed twice—right as the outer gates of the Forger Nation Tailgate Plaza swung open across the East Lot.
 
 Ryan didn't need to look up from the fretboard of his 1986 cherry-sunburst solid-body electric guitar to know what the chime meant. Twenty-five years and five months after the black ice on Interstate 81 at Mile Marker 98 near Newbern, Virginia had severed his spinal cord at the tenth thoracic vertebra, his body didn't run on rock-and-roll time anymore. It ran on Protocol T-10.
 
-"Three o'clock, Ry," Cassidy said softly from the corner of the concrete locker room, setting down her thermos of warm lemon-and-honey tea beside her vintage eight-voice analog polysynth flight case. Even at forty-nine—dressed in her vintage maroon CPI Class of 1989 alumni T-shirt with her black leather stage jacket draped over the back of her chair—his younger sister still had that quiet, watchful radar that never turned off around him. "Four hours to the seven-o'clock pre-launch check. Have you finished the electrolyte bottle?"
+"Four o'clock, Ry," Cassidy said softly from the corner of the concrete locker room, setting down her thermos of warm lemon-and-honey tea beside her vintage eight-voice analog polysynth flight case. Even at forty-nine—dressed in her vintage maroon CPI Class of 1989 alumni T-shirt with her black leather stage jacket draped over the back of her chair—his younger sister still had that quiet, watchful radar that never turned off around him. "One hour to our five-o'clock pre-launch check, two hours to downbeat. Have you finished the electrolyte bottle?"
 
 "Last ounce right here," Ryan said, smiling as he set his polishing cloth across the guitar strings, drained the measured sixteen-ounce bottle of water, and pressed his palms down against the anodized push-rims of his titanium manual wheelchair to lift his hips clear of the cushion for fifteen seconds.
 
-On the road, that four-hour hydration and intermittent catheterization clock was the unseen metronome behind every show The Stardust Engine played. In a three-hour stadium concert with no intermission, there was no ducking behind an amplifier stack if he misjudged his fluid intake, and there was no forgiving a missed pressure-relief shift when he was locked under hot stage lights with a ten-pound mahogany guitar strapped across his chest. At 15:00, he hydrated and stretched; at 19:00—sixty minutes before stage call—he and Cassidy would lock the green-room door for his final pre-show catheterization and leg-spasm stretches so he could roll onto the stage deck at 20:00 with a clear four-hour window through the final chord of the night.
+On the road, that four-hour hydration and intermittent catheterization clock was the unseen metronome behind every show The Stardust Engine played. When the four of them had realized in April that tonight's career-spanning Blacksburg homecoming needed nearly four and a half hours and fifty-nine songs across ten acts—from the Without the Leash rock restorations and all five chapters of John and Erin to the complete twelve-song Twin Moons Planetarium Suite—Holly had refused to let her fifty-two-year-old brother gamble against a four-hour marathon without a break. Instead, she had moved stage call up to 18:00 in warm late-afternoon daylight and built a scheduled thirty-five-minute Sunset Halftime Intermission right at 20:05—giving Ryan an unhurried Protocol T-10 check and leg-spasm stretch at the two-hour mark, giving Cassidy twenty-five minutes of dim sensory quiet in their seventy-degree green room while the 20:28 sun dropped behind the Blue Ridge, and letting Half 2 launch into orbit under pitch-black mountain stars.
 
 The locker-room door swung open, and identical twins Evan and Tyler Wright walked in carrying two foil-wrapped trays that filled the concrete room with the unmistakable, mouthwatering aroma of hickory-smoked pulled pork and vinegar slaw.
 
@@ -3761,9 +3761,9 @@ Holly hadn't even let them finish the slide deck. Citing Addendum No. 3 to the f
 
 ***
 
-#### 5:30 PM — Operation Anvil ("Exercise 87-B")
+#### 5:20 PM — Operation Anvil ("Exercise 87-B")
 
-At 17:30, after the five-piece Orbital Crew touring section—rhythm guitarist Marcus Vance, auxiliary drummer Darius "Doc" Holloway, synth player Claire Lindqvist, and CPI Music Department faculty soloists Prof. Julian Vance and Elena Rostova—wrapped up line check out on the main stage, Ryan unlocked his brakes and rolled down the wide concrete service tunnel behind Cassidy and Holly toward the Indoor Practice Facility.
+At 17:20, right after Ryan and Cassidy wrapped up his 17:00 pre-show Protocol T-10 check while the stadium bowl gates opened overhead and the five-piece Orbital Crew touring section—rhythm guitarist Marcus Vance, auxiliary drummer Darius "Doc" Holloway, synth player Claire Lindqvist, and CPI Music Department faculty soloists Prof. Julian Vance and Elena Rostova—finished line check out on the main stage, Ryan unlocked his brakes and rolled down the wide concrete service tunnel behind Cassidy and Holly toward the Indoor Practice Facility.
 
 Inside, all three hundred uniformed members of the CPI Marching Forgers stood in formation in their maroon-and-orange wool uniforms and plumed shakos, their brass instruments gleaming under the high-bay lights while "The Engine Room"—the high-tension Kevlar snare and tenors battery—adjusted their harnesses.
 
@@ -3779,7 +3779,7 @@ A fierce murmur of *"Go Forgers!"* rippled through the horn line.
 
 Holly stepped forward, holding up a single sheet of legal parchment bearing the crimson wax seal of the Commonwealth Polytechnic Institute Bursar's Office.
 
-"For the last eight weeks," Holly said, her voice brisk and deadpan, "you've all been rehearsing a piece of music labeled *'Exercise 87-B: The Anvil Finale'* under Addendum No. 4 to the 1986 Cross-License. And as of 17:30 today, the CPI Office of Legal Counsel and Engine Room Records have verified that across three hundred student musicians, zero cell-phone recordings, zero social-media videos, and zero setlist leaks have appeared anywhere on the internet."
+"For the last eight weeks," Holly said, her voice brisk and deadpan, "you've all been rehearsing a piece of music labeled *'Exercise 87-B: The Anvil Finale'* under Addendum No. 4 to the 1986 Cross-License. And as of 17:20 today, the CPI Office of Legal Counsel and Engine Room Records have verified that across three hundred student musicians, zero cell-phone recordings, zero social-media videos, and zero setlist leaks have appeared anywhere on the internet."
 
 The snare line exchanged wide grins.
 
@@ -3787,33 +3787,33 @@ The snare line exchanged wide grins.
 
 Three hundred brass and percussion players erupted into a deafening cheer, lifting their horns and drumsticks toward the ceiling until Cassidy raised both hands with a laugh.
 
-"Now, there's one reason none of you recognized *'Exercise 87-B'* while you were learning it," Cassidy said, her hazel eyes sparkling. "When I arranged the brass charts in February, I left the lead vocal melody completely off the page, and I wrote a brand-new seventy-seven-second stadium rock overture for the front of it. Out there tonight, at the end of Act VI, we're going to play ['Last Bus Home: Lights Out on Progress Street'](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-12-last-bus-home-lights-out-on-progress-street) and turn every light in the stadium off. Sixty-five thousand people are going to think the concert is over."
+"Now, there's one reason none of you recognized *'Exercise 87-B'* while you were learning it," Cassidy said, her hazel eyes sparkling. "When I arranged the brass charts in February, I left the lead vocal melody completely off the page, and I wrote a brand-new seventy-seven-second stadium rock overture for the front of it. Out there tonight, at the end of Act IX around eleven o'clock, we're going to play ['Last Bus Home: Lights Out on Progress Street'](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-09-last-bus-home-lights-out-on-progress-street) and turn every light in the stadium off. Sixty-five thousand people are going to think the concert is over."
 
 Ryan tapped the cherry-sunburst body of his electric guitar resting across his knees.
 
 "That's when all three hundred of you are going to march right back up the stage ramps in the pitch dark," Ryan said. "And for the first minute and forty seconds of that overture, nobody in the stands—not even the alumni down in the front row—is going to have any idea what song we're playing. Until 1:40, when the horns drop out, Tyler hits the kick drum, and Cassidy sings the very first line we ever released in 1987—the way it was *supposed* to sound before a record label in Los Angeles tried to turn us into a synth-pop band."
 
-In the front row of the trumpet section, a senior squad leader grinned from ear to ear. "Wait—*'Exercise 87-B'* is ['Electric Color'](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-13-electric-color)?!"
+In the front row of the trumpet section, a senior squad leader grinned from ear to ear. "Wait—*'Exercise 87-B'* is ['Electric Color'](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-10-electric-color)?!"
 
 "In 1980s Stadium Rock," Cassidy smiled. "Let's go blow the roof off the valley."
 
 ***
 
-> **Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV):** Read this exact `15:00–19:30` pre-show window from the Crucible Shuttle, the Forger Nation Tailgate Plaza, and `Section 104, Row A, Seat 1` in [**The Eleventh Child — Spring Semester 2016, Part 1: *The Crucible Shuttle & The Forger Nation Tailgate***](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-1-the-crucible-shuttle-the-forger-nation-tailgate) • Explore the band's full cosmic archive at [**`stardust.raggiesoft.com`**](https://stardust.raggiesoft.com).
+> Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV): Read this exact 15:00–17:55 pre-show window from the Crucible Shuttle, the Forger Nation Tailgate Plaza, and Section 104, Row A, Seat 1 in [The Eleventh Child — Spring Semester 2016, Part 1: *The Crucible Shuttle & The Forger Nation Tailgate*](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-1-the-crucible-shuttle-the-forger-nation-tailgate) • Explore the full 5-disc concert dossier at [stardust.raggiesoft.com/live-at-the-crucible](https://stardust.raggiesoft.com/live-at-the-crucible).
 
 ### Part 2: Act I: The Anvil Strike & The Marching Forgers
 
-**Date:** 2016-05-21 at 19:55 America/New_York
+**Date:** 2016-05-21 at 17:55 America/New_York
 
 ![From the Section 104, Row A accessible terrace inside The Crucible at night, fans cheer up at a sweeping cinema camera jib overhead while on the main stage all 300 members of the CPI Marching Forgers perform alongside Ryan and Cassidy O'Connell under molten-orange and foundry-maroon spotlights.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p002/act-i-ignition-marching-forgers.jpg)
 
 ![On stage inside The Crucible during 'The Stardust Engine', Ryan O'Connell plays a soaring lead on his sunburst electric guitar from his manual wheelchair on stage-left while Cassidy O'Connell sings and plays her wraparound analog synthesizer rig at center-right, backed by Evan Wright, Tyler Wright, and the 300 uniformed brass and percussionists of the CPI Marching Forgers under deep cosmic-violet nebula projections.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p002/stardust-engine-300-marching-forgers.jpg)
 
-#### 7:55 PM — Five Minutes to Ignition
+#### 5:55 PM — Five Minutes to Ignition
 
-At 19:55, parked in the dark wing at the top of the stage-left hydraulic ramp with his 1986 sunburst electric guitar strapped across his chest, Ryan O'Connell looked out past the black stage curtains into a sight that took the breath right out of his lungs.
+At 17:55, parked in the shaded wing at the top of the stage-left hydraulic ramp with his 1986 sunburst electric guitar strapped across his chest, Ryan O'Connell looked out past the black stage curtains into a sight that took the breath right out of his lungs.
 
-Sixty-five thousand people filled the towering Gothic Ironstone bowl of The Crucible from the turf all the way up to the highest floodlight catwalks against the indigo Appalachian twilight. There was no opening band tonight. There were no corporate sponsor banners hanging from the balconies—only a sea of Foundry Maroon and Molten Orange, and the low, electric hum of sixty-five thousand Forgers waiting for four alumni from the Class of 1989 to come home.
+Sixty-five thousand people filled the towering Gothic Ironstone bowl of The Crucible from the turf all the way up to the highest floodlight catwalks under the golden late-afternoon May sun over the Blue Ridge. There was no opening band tonight. There were no corporate sponsor banners hanging from the balconies—only a sea of Foundry Maroon and Molten Orange, and the low, electric hum of sixty-five thousand Forgers waiting for four alumni from the Class of 1989 to come home.
 
 Beside Ryan in the wing, Holly stood next to the Engine Room Films mobile director's monitor bank, watching the live feeds from the twenty-four-foot counterweighted camera cranes sweeping along the fifty-yard line.
 
@@ -3829,19 +3829,19 @@ Ryan had never gotten the young man's name that afternoon on the trail, and beca
 
 "Put a flag on that timecode for the Blu-ray edit," Ryan told the video director softly, making a mental note to keep his eye on Section 104, Row A, Seat 1 all night. "That kid in Section 104, Seat 1 goes in the opening montage."
 
-At 19:59, Evan bumped his fist against Ryan's shoulder, Tyler twirled his hickory drumsticks before climbing onto the center drum riser, and Cassidy kissed Ryan's temple before stepping out into the dark toward her wraparound analog synthesizer rig.
+At 17:59, Evan bumped his fist against Ryan's shoulder, Tyler twirled his hickory drumsticks before climbing onto the center drum riser, and Cassidy kissed Ryan's temple before stepping out toward her wraparound analog synthesizer rig.
 
 "Have fun out there, big brother," she whispered.
 
 ***
 
-#### 8:00 PM — Act I, Track 1: *"Ignition: The Forger's Call"*
+#### 6:00 PM — Act I, Track 1: *"Ignition: The Forger's Call"*
 
-At 20:00 on the dot, every floodlight tower inside The Crucible cut to pitch black.
+At 18:00 on the dot, the house music cut to silence beneath the shadowed canopy of the North End-Stage roof.
 
-The roar that rose from sixty-five thousand throats in the sudden darkness didn't just hit Ryan's ears; it vibrated straight up through the caster forks of his wheelchair and into his ribs. Through the darkness of the stadium bowl, the massive field-level gates at the North and South tunnels swung wide, and all three hundred uniformed members of the CPI Marching Forgers—thirty gleaming brass sousaphones, rows of trumpets, mellophones, and trombones, and "The Engine Room" Kevlar snare and bass drum battery—filed up the flanking stage ramps in locked six-to-five military precision to fill the upper tiers of the stadium stage.
+The roar that rose from sixty-five thousand throats across the sunlit bowl didn't just hit Ryan's ears; it vibrated straight up through the caster forks of his wheelchair and into his ribs. Across the stadium floor, the massive field-level gates at the North and South tunnels swung wide, and all three hundred uniformed members of the CPI Marching Forgers—thirty gleaming brass sousaphones, rows of trumpets, mellophones, and trombones, and "The Engine Room" Kevlar snare and bass drum battery—filed up the flanking stage ramps in locked six-to-five military precision to fill the upper tiers of the stadium stage.
 
-Over a faint, warm analog synthesizer pad humming from Cassidy's center-stage riser, a solitary crisp white spotlight cut through the dark onto the front-left lip of the stage.
+Over a faint, warm analog synthesizer pad humming from Cassidy's center-stage riser, a crisp white follow-spot locked onto the front-left lip of the stage.
 
 Ryan released his wheel locks, gave two strong, smooth pushes on his titanium handrims, and rolled out to his lowered boom microphone at the edge of the stage deck. Resting his right palm over the strings of his electric guitar as he looked up at the steepest stands in college football, Ryan leaned into the microphone, his gravelly voice echoing intimately across the sixty-five-thousand-seat valley:
 
@@ -3883,25 +3883,25 @@ Leaning into his center microphone, Ryan shouted a ferocious live ad-lib straigh
 
 > *"We're taking the Anchor BACK to the Mountains!"*
 
-And all sixty-five thousand Forgers thundered the chorus back across the night sky:
+And all sixty-five thousand Forgers thundered the chorus back across the early-evening sky:
 
-> **RYAN & CASSIDY:** *"IGNITION!"*
-> **65,000 FORGERS:** *"IGNITION!"*
-> **RYAN & CASSIDY:** *"This is the Forger's Call! IGNITION!"*
-> **65,000 FORGERS:** *"IGNITION!"*
-> **RYAN & CASSIDY:** *"We're standing ten feet tall!*
+> *"IGNITION!"*
+> *"IGNITION!"*
+> *"This is the Forger's Call! IGNITION!"*
+> *"IGNITION!"*
+> *"We're standing ten feet tall!*
 > *We are the hammer, we're the flame—*
 > *This is our house, this is our game!"*
 
 ***
 
-#### 8:05 PM — Act I, Tracks 2 & 3: *"CPI Tech Triumph"* & *"The Stardust Engine"*
+#### 6:05 PM — Act I, Tracks 2 & 3: *"CPI Tech Triumph"* & *"The Stardust Engine"*
 
 The instant the final pyrotechnic burst of *"Ignition"* echoed off the upper deck, Tyler snapped four crisp snare rimshots as Drum Major Sarah Jenkins blew four piercing blasts on her silver whistle (Tweet-Tweet-Tweet-Tweet!), and "The Engine Room"—the high-tension Kevlar marching snare line—ripped straight into the 138 BPM roll-off of ["CPI Tech Triumph: The Marching Forgers"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-02-cpi-tech-triumph-the-marching-forgers).
 
-Grinning over at Evan as his cousin locked his four-string bass into the thirty-sousaphone bassline, Ryan doubled the century-old 1912 fight song melody on overdriven electric guitar while sixty-five thousand students and alumni clapped in unbroken time and spelled out the call-and-response across the night sky:
+Grinning over at Evan as his cousin locked his four-string bass into the thirty-sousaphone bassline, Ryan doubled the century-old 1912 fight song melody on overdriven electric guitar while sixty-five thousand students and alumni clapped in unbroken time and spelled out the call-and-response across the valley:
 
-> **65,000 FORGERS:** *"C! — P! — I! FORGERS! FIGHT! FORGERS! WIN! CPI!"*
+> *"C! — P! — I! FORGERS! FIGHT! FORGERS! WIN! CPI!"*
 
 And instead of marching off the field when the fight song ended, all three hundred Marching Forgers held their formation across the wide stage wings.
 
@@ -3925,21 +3925,21 @@ As the final chord echoed across the Blue Ridge foothills, Cassidy saluted the t
 
 Across the stage deck, Ryan caught Cassidy's eye and winked.
 
-*Just wait until 10:45,* he thought.
+*Just wait until eleven o'clock,* he thought.
 
 ***
 
-> **Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV):** Read Act I (`19:55–20:25`) from the front railing of `Section 104, Row A, Seat 1` as the camera crane sweeps overhead and the 300 CPI Marching Forgers take the stage in [**The Eleventh Child — Spring Semester 2016, Part 2: *The Anvil Strike & The Marching Forgers***](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-2-the-anvil-strike-the-marching-forgers) • Explore the band's full cosmic archive at [**`stardust.raggiesoft.com`**](https://stardust.raggiesoft.com).
+> Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV): Read Act I (17:55–18:15) from the front railing of Section 104, Row A, Seat 1 as the camera crane sweeps overhead and the 300 CPI Marching Forgers take the stage in [The Eleventh Child — Spring Semester 2016, Part 2: *The Anvil Strike & The Marching Forgers*](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-2-the-anvil-strike-the-marching-forgers) • Explore the full 5-disc concert dossier at [stardust.raggiesoft.com/live-at-the-crucible](https://stardust.raggiesoft.com/live-at-the-crucible).
 
 ### Part 3: Act II: The Orbital Crew, Not Your Doll & Fifty-Two to Nothing
 
-**Date:** 2016-05-21 at 20:25 America/New_York
+**Date:** 2016-05-21 at 18:15 America/New_York
 
 ![Inside The Crucible at night during 'Fifty-Two to Nothing: The Norfolk Reckoning', massive glowing Foundry Maroon and Molten Orange numerals on the North End Zone scoreboard display 'CPI 52 — VDU 0' while down on the Section 104, Row A accessible terrace, fans cheer wildly.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p003/fifty-two-to-nothing-scoreboard.jpg)
 
 ![Cassidy O'Connell stands fiercely at the front edge of The Crucible stadium stage in a black leather jacket over a maroon CPI Alumni shirt, gripping a tilted microphone stand and belting 'Not Your Doll' while Ryan O'Connell shreds on his sunburst electric guitar from his manual wheelchair beside her and crimson pyrotechnics erupt behind them.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p003/not-your-doll-cassidy-front-and-center.jpg)
 
-#### 8:25 PM — Zero Backing Tracks & *"Not Your Doll"*
+#### 6:15 PM — Without the Leash, *"Not Your Doll"* & The Holly Trilogy
 
 As the main body of the CPI Marching Forgers filed into the South End Zone tunnel, a sharp twenty-piece brass and drumline honor guard remained at attention along the upper back tier of the stage, standing beside the five musicians stationed on the stage-left riser.
 
@@ -3951,17 +3951,13 @@ The student section roared for their own faculty professors as a rocket-launch c
 
 "There's no opening act tonight, Blacksburg, and we aren't pacing ourselves!" Ryan called out, grinning into his center mic. "Hold onto your seats! *Guidance is internal. T-minus ten... nine... eight... Seven... six... Main Engine Start! Four... three... two... one... Zero! Liftoff!*"
 
-Tyler and Doc locked their double drum kits into the explosive 142 BPM pulse of ["Main Engine Start"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-04-main-engine-start), with all sixty-five thousand fans counting down from ten to liftoff before the band tore straight into the heavy, grinding industrial-rock thunder of 1997's ["Hard Reset"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-05-hard-reset).
+Tyler and Doc locked their double drum kits into the explosive 142 BPM pulse of ["Main Engine Start"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-04-main-engine-start), with all sixty-five thousand fans counting down from ten to liftoff—and then Ryan grinned over at Cassidy and kicked his hundred-watt tube stacks wide open to bring the uncensored [*Without the Leash*](https://music.raggiesoft.com/the-stardust-engine/2012-without-the-leash) rock restorations home to Blacksburg, tearing straight through ["Same Old Song"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-05-same-old-song) (*"Turn on the keyboard, keep the guitar low... I'm dreaming of a feedback wail!"*) as sixty-five thousand Forgers laughed and cheered every word.
 
-As the final chord of *"Hard Reset"* rang out, Ryan watched Cassidy do something she always savored on this tour.
-
-Stepping out from behind her wraparound synthesizer fortress—leaving Claire Lindqvist to carry the main keyboard patch—Cassidy shrugged on her studded black leather biker jacket over her maroon CPI Class of 1989 shirt, strode all the way out to the front-center lip of the stadium stage directly beside Ryan's wheelchair, and gripped the chrome stand microphone with both hands.
-
-Above the stage, the 120-foot curved LED wall flickered with a giant, glossy 1980s neon-pink porcelain doll mask bound in golden chains.
+Stepping out from behind her wraparound synthesizer fortress—leaving Claire Lindqvist to carry the main keyboard patch—Cassidy shrugged on her studded black leather biker jacket over her maroon CPI Class of 1989 shirt, strode all the way out to the front-center lip of the stadium stage directly beside Ryan's wheelchair, and unleashed a ferocious sister-fronted one-two rock blitz: first reclaiming her fiery uncut garage-punk vocal on ["Out of Time"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-06-out-of-time) (*"This ain't your product, this life is mine!"*) that had terrified Sunset Boulevard in 1987, and then gripping the chrome stand microphone with both hands as the 120-foot curved LED wall flickered with a giant, glossy 1980s neon-pink porcelain doll mask bound in golden chains.
 
 "Back in nineteen eighty-seven," Cassidy's voice rang out across the stadium—raw, fierce, and razor-sharp, "a record executive in a three-thousand-dollar suit looked at my brother and me and decided that a girl from Blacksburg wasn't allowed to play heavy rock and roll! They pointed at Ryan and called him the *Engine*... and they pointed at me, handed me a pink plastic script, and told me to smile, stay quiet behind the keyboards, and be their little *Stardust*! Well, tonight I'm standing front and center in our house—and nobody puts a cage around this voice ever again!"
 
-On a thunderous dual-kit drum detonation from Tyler and Doc Holloway, twin fountains of white-hot gold and crimson pyrotechnic sparks erupted thirty feet into the night air along the stage edge—Ryan feeling the wave of heat across his forearms—while the porcelain doll mask on the 120-foot screen shattered into roaring flames behind bold rock lettering reading *NOT YOUR DOLL*, and Ryan and Marcus Vance locked into the crunching, palm-muted twin-guitar riff of ["Not Your Doll"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-06-not-your-doll):
+On a thunderous dual-kit drum detonation from Tyler and Doc Holloway, twin fountains of white-hot gold and crimson pyrotechnic sparks erupted thirty feet into the evening air along the stage edge—Ryan feeling the wave of heat across his forearms—while the porcelain doll mask on the 120-foot screen shattered into roaring flames behind bold rock lettering reading *NOT YOUR DOLL*, and Ryan and Marcus Vance locked into the crunching, palm-muted twin-guitar riff of ["Not Your Doll"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-07-not-your-doll):
 
 > *"You painted on a smile and you locked the door*
 > *Said a girl shouldn't roar on the stadium floor*
@@ -3980,13 +3976,19 @@ On a thunderous dual-kit drum detonation from Tyler and Doc Holloway, twin fount
 
 Sitting two feet to her left, watching his younger sister command sixty-five thousand people at the front edge of the stage without a keyboard rack to hide behind, Ryan grinned so wide his cheeks hurt. When they dropped the guitars out to pounding dual stadium drums on the breakdown and Cassidy yelled, *"Let me hear every voice in The Crucible tonight—if nobody owns you, scream it back to me!"*, sixty-five thousand voices thundered back as one:
 
-> **`"NOT YOUR DOLL!"`**
+> *"NOT YOUR DOLL!"*
+
+Without losing a beat of momentum, Cassidy and Ryan poured straight into their beloved restored-guitar power ballad ["Another Night"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-08-another-night)—Cassidy belting *"FOR GOODNESS SAKE!"* three times to the upper Ironstone catwalks over Ryan's weeping twenty-two-second guitar solo—followed by 1986's Progress Street darkwave synth-rocker ["Radio Silence"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-09-radio-silence), the restored nocturnal solo of ["Shadow Dancing"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-10-shadow-dancing), and the Twin Cities liberation arrangement of ["Break the Walls"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-11-break-the-walls). Then Cassidy walked toward the stage-left wing, pointed squarely at Holly blushing behind her operations console, and led the entire stadium through a three-song tribute to the sister who had recorded every take of their childhood songs and guarded their lives since age sixteen: 1992's ["The Contract"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-12-the-contract), 2004's ["Fifth Gear: The Architect's Shield"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-13-fifth-gear-the-architects-shield), and 2015's ["The Iceberg: Submerged"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-14-the-iceberg-submerged), where Evan's sixteenth-note bassline and Tyler's kick drum and octobans locked into the razor-sharp one-instrument rhythmic unison they had discovered at the end of the 2015 studio reel.
 
 ***
 
-#### 8:40 PM — *"Fifty-Two to Nothing: The Norfolk Reckoning"*
+#### 7:00 PM — *Chain Reaction*, *The Story of John & Erin*, *Twin Frequency*, *52–0* & *Empty Arenas*
 
-After tearing straight into the gritty garage-rock pulse of 1995's ["Static"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-07-static) and saluting Evan and Tyler's decades behind the wheel on Interstate 81 with 2001's ["Midnight Drivers"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-08-midnight-drivers)—Ryan spinning effortlessly on his rear wheels during his guitar solo—Ryan rolled forward to the center microphone as twilight settled into deep Appalachian night.
+Across a massive two-minute stadium drum-and-sequencer intro vamp that had all sixty-five thousand fans clapping in unbroken unison, the band ignited Act III with ["Chain Reaction"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-01-chain-reaction)—before Ryan rolled to the front edge of the deck and pointed north beyond the stadium rim toward Kincaid Hall, Keystone Bridge, Commonwealth Mall, and Progress Street NE.
+
+For the first time in the band's thirty-year history—because Parts Four and Five had sat locked inside Holly's vault until [*Lost Sounds*](https://music.raggiesoft.com/the-stardust-engine/2007-lost-sounds)—they performed all five chapters of *Before the Distance: The Story of John & Erin* in unbroken chronological order two blocks from where the story unfolded, while newly filmed scenes starring two college-age actors who could have passed for a nineteen-eighty-six Ryan and Cassidy played across the 120-foot screen: the Kincaid Hall speed-dating ballad ["Seconds Into Forever"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-02-seconds-into-forever), the skipped track exploding into ["Thunder in the Rain"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-03-thunder-in-the-rain), Cassidy's rafters-shaking centerpiece ["Before the Distance"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-04-before-the-distance) as Erin rolled her wheelchair up the bus ramp under Keystone Bridge in the November rain, and the first-ever live performances of ["Sanctuary in the Storm"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-05-sanctuary-in-the-storm) and ["Not Her"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-06-not-her) (*"Not her! Not today! Not ever again!"*).
+
+Charging into Act IV with 1997's ["Hard Reset"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-07-hard-reset) and 1995's ["Static"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-08-static), Ryan and Cassidy muted their guitar and keyboards midway through ["Twin Frequency: The Rhythm Section"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-09-twin-frequency-the-rhythm-section) and rolled back from center stage so identical twins Evan and Tyler could unleash a thunderous bass-and-drums-only clinic—fusing four-string slap-and-fingerstyle bass and double-kick octobans into the signature one-instrument rhythmic unison and stop-time ensemble punches they had discovered on *"The Iceberg: Submerged"*. After scorching through ["No Strings on the Master"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-10-no-strings-on-the-master) and saluting Evan and Tyler's decades behind the wheel on Interstate 81 with 2001's ["Midnight Drivers"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-11-midnight-drivers)—Ryan spinning effortlessly on his rear wheels during his guitar solo—Ryan rolled forward to the center microphone as golden-hour light slanted low over the West Stands.
 
 He pointed the neck of his sunburst electric guitar straight across the stadium bowl toward the towering North End Zone LED Scoreboard above The Anvil.
 
@@ -3998,48 +4000,52 @@ Sixty-five thousand CPI fans booed in gleeful, unified indignation.
 
 High above the Gothic limestone arches of the North End Zone, the giant stadium scoreboard flickered to life, displaying the ghostly, hated numerals from September 2014 (HOME: 0 — VISITOR: 38)—and then, on a thunderous marching snare roll from Tyler, digital flames of Foundry Maroon and Molten Orange shattered the old numbers off the screen, locking in thirty-foot-tall blazing gold digits:
 
-> **`CPI FORGERS: 52 — VDU ADMIRALS: 0`**
+> *CPI FORGERS: 52 — VDU ADMIRALS: 0*
 
-"How'd those T-shirts look by the fourth quarter, Forger Nation?!" Cassidy roared into her mic as the stadium erupted into one of the loudest ovations of the night. "This is ['Fifty-Two to Nothing: The Norfolk Reckoning'](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-09-fifty-two-to-nothing-the-norfolk-reckoning)!"
+"How'd those T-shirts look by the fourth quarter, Forger Nation?!" Cassidy roared into her mic as the stadium erupted into one of the loudest ovations of the night. "This is ['Fifty-Two to Nothing: The Norfolk Reckoning'](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-12-fifty-two-to-nothing-the-norfolk-reckoning)!"
 
 The roar inside The Crucible was so loud it nearly clipped Ryan's custom in-ear monitors. As he wheeled over toward the stage-right ramp during the second chorus, his eyes swept across the accessible terrace at Section 104, Row A, Seat 1.
 
 There, backlit by the molten-orange glow of the field LEDs, the young man in the manual wheelchair with the rectangular glasses had his right fist raised high in the air toward the 52–0 scoreboard, shouting every word of the chorus at the top of his lungs while his friends clapped his shoulders and cheered around him:
 
-> **65,000 FORGERS:** *"FIFTY-TWO TO NOTHING! PUT IT ON THE BOARD!*
+> *"FIFTY-TWO TO NOTHING! PUT IT ON THE BOARD!*
 > *HEAR THE MIGHTY THUNDER OF THE FORGER CHORD!*
 > *YOU WORE THE OLD NUMBERS ON YOUR HOMECOMING CHEST—*
 > *TILL THE MOUNTAINS CAME DOWN AND PUT THE TALK TO REST!"*
 
 Ryan didn't know the kid's name, and he didn't know what that 38–0 afternoon in 2014 had cost him—but seeing the look of pure, weightless liberation on that young man's face as he stared up at 52–0, Ryan lifted his right hand off his guitar strings for two beats and pointed a salute straight across the turf toward Section 104, Row A, Seat 1.
 
-When the stadium finally finished roaring the 52–0 chorus, Cassidy walked over toward the stage-right wing and pointed down into the monitor bunker, where Holly stood in her tailored maroon blazer beside the recording engineers.
-
-"This next one is from the *Lost Sounds* vault—for our little sister Holly, who took a one-dollar bill in nineteen eighty-six and saved our lives!" Cassidy called out, launching the band into two blistering rarities from their 2007 archival compilation [*Lost Sounds*](https://music.raggiesoft.com/the-stardust-engine/2007-lost-sounds): ["The Contract"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-10-the-contract)—while Holly shook her head and laughed behind her clipboard—followed by the high-voltage synth-and-guitar duel of ["Steel and Synthetics"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=1-11-steel-and-synthetics).
-
-And on the final crashing downbeat of *"Steel and Synthetics"*, the master lighting relay inside the stadium press box threw its main breaker switch.
-
-All four towering stadium floodlight banks went completely dark.
+After tearing through the high-voltage synth-and-guitar duel of ["Steel and Synthetics"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-13-steel-and-synthetics), the sky above the Blue Ridge turned a burning crimson-and-amber gold at 19:58, and Cassidy sat down at her grand piano while Ryan rolled beside her to close Half 1 with ["Empty Arenas"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-14-empty-arenas). Twenty-five and a half years earlier, in December 1990 right after Mile Marker 98, Holly had taped their fragile, frightened demo of this song on Progress Street when Ryan and Cassidy truly believed the arenas had gone dark on them forever. Tonight, Ryan and Cassidy weren't afraid anymore—because the instant Tyler's gated stadium drums kicked in on the first chorus, all sixty-five thousand Forgers took the chorus away from the stage and roared it back across the valley like an unbreakable family vow, promising the five cousins from Progress Street that Forger Nation would have their back for the rest of their lives.
 
 ***
 
-> **Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV):** Read Act II (`20:25–20:55`) from `Section 104, Row A, Seat 1` as Jordan watches the `0–38` September 2014 scoreboard trauma permanently overwritten by **`CPI 52 — VDU 0`** in [**The Eleventh Child — Spring Semester 2016, Part 3: *Not Your Doll & Fifty-Two to Nothing***](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-3-not-your-doll-fifty-two-to-nothing) • Explore the band's full cosmic archive at [**`stardust.raggiesoft.com`**](https://stardust.raggiesoft.com).
+#### 8:05 PM — The 35-Minute Sunset Halftime Intermission
+
+At 20:05, as the final triumphant chord of *"Empty Arenas"* echoed off the upper decks and the scoreboard flashed *HALFTIME INTERMISSION — BACK IN 35 MINUTES AT NIGHTFALL*, Ryan rolled down the stage-left ramp with Cassidy's left hand resting lightly on his rear push-handle straight into Holly's climate-controlled seventy-degree green room fifty feet off the wing.
+
+For the next thirty-five minutes—while the real 20:28 sunset melted behind Brush Mountain outside and sixty-five thousand fans stretched their legs along the accessible concourses with zero rush—nobody knocked on their door. Ryan completed his two-hour Protocol T-10 catheterization check, stretched his legs with Cassidy, changed into a fresh maroon CPI tee, and sat quietly shoulder-to-shoulder with his sister under a single dim amber lamp sipping warm lemon-and-honey tea until her ears stopped ringing and both of their nervous systems settled back to baseline.
+
+At 20:39, rested and recharged, they rolled back up the ramp into true Appalachian astronomical darkness—and all four stadium floodlight banks cut to pitch black.
+
+***
+
+> Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV): Read Acts II–IV and the 20:05 Sunset Halftime Intermission from Section 104, Row A, Seat 1 as Jordan watches the 0–38 September 2014 scoreboard trauma permanently overwritten by CPI 52 — VDU 0 in [The Eleventh Child — Spring Semester 2016, Part 3: *Not Your Doll & Fifty-Two to Nothing*](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-3-not-your-doll-fifty-two-to-nothing) • Explore the full 5-disc concert dossier at [stardust.raggiesoft.com/live-at-the-crucible](https://stardust.raggiesoft.com/live-at-the-crucible).
 
 ### Part 4: Acts III & IV: Ad Astra, Cosmic Tidal Lock & Mile Marker 98
 
-**Date:** 2016-05-21 at 20:55 America/New_York
+**Date:** 2016-05-21 at 20:40 America/New_York
 
 ![Cassidy O'Connell stands front and center at the edge of The Crucible stadium stage singing 'Escape Velocity (Ad Astra)' with soaring emotion while Ryan O'Connell plays a zero-gravity solo on his sunburst electric guitar from his manual wheelchair to her left, backed by a 120-foot curved LED screen and 65,000 synchronized LED wristbands glowing in the crimson reds, sapphire blues, ultraviolet purples, and solar gold of a deep-space nebula.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p004/escape-velocity-ad-astra-cassidy-nebula.jpg)
 
 ![During 'Moon 2: Roche Limit' inside The Crucible, Ryan O'Connell sits front and center in his manual wheelchair playing an aggressive riff on his sunburst electric guitar while Cassidy O'Connell plays her synthesizer rig behind him and the 120-foot curved LED screen displays a fracturing moon glowing with molten-gold and crimson fissures under emergency crimson planetarium lasers.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p004/roche-limit-twin-moons-touchdown.jpg)
 
-#### 8:55 PM — Act III: *"Escape Velocity (Ad Astra)"*
+#### 8:40 PM — Act V: *"Escape Velocity (Ad Astra)"*
 
-In the sudden, breathless blackness after *"Steel and Synthetics"*, the open-air bowl of The Crucible vanished beneath the real May stars of the Blue Ridge Mountains.
+In the sudden, breathless blackness as Half 2 opened at 20:40 after the Sunset Halftime Intermission, the open-air bowl of The Crucible vanished beneath the real May stars of the Blue Ridge Mountains.
 
-On the darkened stage deck, under dim blue work lights while his guitar tech swapped his standard sunburst electric guitar for his sustain-modified 1987 custom dual-humbucker guitar tuned for Act III: *Cosmic Tidal Lock*, Ryan looked across the stage at Cassidy.
+On the darkened stage deck, under dim blue work lights while his guitar tech swapped his standard sunburst electric guitar for his sustain-modified 1987 custom dual-humbucker guitar tuned for Act V: *Cosmic Tidal Lock*, Ryan looked across the stage at Cassidy.
 
-In twenty-one years since Cassidy had written her fifteen-minute-and-thirty-three-second (15:33), four-movement progressive rock autobiography in that unheated Blacksburg warehouse in 1995, ["Escape Velocity (Ad Astra)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-01-escape-velocity-ad-astra)—commonly known to Stardust Engine fans simply as *"Ad Astra"* when referring to it informally—had never been performed at a live concert. It hadn't existed yet when they recorded 1990's *Live in Chicago*, and they had omitted it from the tighter two-hour waterfront amphitheater setlist of 2005's *Live in Norfolk*. Tonight, sequenced in true astrophysical launch order to open the ten-song Twin Moons live suite, was the definitive live concert debut of the most important piece of music his sister had ever created.
+In twenty-one years since Cassidy had written her fifteen-minute-and-thirty-three-second (15:33), four-movement progressive rock autobiography in that unheated Blacksburg warehouse in 1995, ["Escape Velocity (Ad Astra)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-01-escape-velocity-ad-astra)—commonly known to Stardust Engine fans simply as *"Ad Astra"* when referring to it informally—had never been performed at a live concert. It hadn't existed yet when they recorded 1990's *Live in Chicago*, and they had omitted it from the tighter two-hour waterfront amphitheater setlist of 2005's *Live in Norfolk*. Tonight, sequenced in true astrophysical launch order to open the twelve-song Twin Moons live suite, was the definitive live concert debut of the most important piece of music his sister had ever created.
 
 Nobody said a word into the microphones.
 
@@ -4126,7 +4132,7 @@ Looking at Cassidy's shining eyes as she turned briefly toward the giant screen,
 
 Stepping right up to the front edge of the stage, Cassidy held her microphone out with both hands toward the stands—and all sixty-five thousand Forgers raised their glowing wrists toward the stage and roared the four words back in a single, earth-shaking voice:
 
-> **65,000 FORGERS:** *"HELD BY THE SUN!"*
+> *"HELD BY THE SUN!"*
 
 Riding a joyous, full-band stadium-rock outro (*"I'm held by the void! My orbit has begun! / A life is not destroyed! / Ad astra! Ad astra! Ad astra!"*), the entire nine-piece band slammed down together on a massive final chord.
 
@@ -4136,11 +4142,11 @@ As the final golden chord faded into the Appalachian night and the stadium shook
 
 Nearly twenty-seven years ago at Midwest Horizon on *Live in Chicago*, she had whispered those exact four words at the end of *"If You Walked Away"* when she was twenty-two years old, exhausted to the point of collapse, and terrified of being abandoned. Tonight, at forty-nine, surrounded by sixty-five thousand people who loved her for exactly who she was, those same four words sounded like pure victory.
 
-Without breaking the deep-space atmosphere, a canopy of cool indigo planetarium lasers fanned out overhead as the band glided upward through the two interlocking instrumental movements of The Apoapsis Suite—["Apoapsis"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-02-apoapsis) and ["Second Apoapsis"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-03-second-apoapsis)—into the sweeping vocal horizon of ["The Spectrum (True Color)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-04-the-spectrum-true-color) (*"And we are seeing the true spectrum! / A billion stars burning ultraviolet and blue"*) and the indigo planetarium calm of ["Moon 1: Tidal Lock"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-05-moon-1-tidal-lock) (*"No matter how I turn, no matter where I fly / You are the only anchor in my sky / Yeah, I'm in a tidal lock with you!"*).
+Without breaking the deep-space atmosphere, a canopy of cool indigo planetarium lasers fanned out overhead as the band glided upward through the two interlocking instrumental movements of The Apoapsis Suite—["Apoapsis"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-02-apoapsis) and ["Second Apoapsis"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-03-second-apoapsis)—into the sweeping vocal horizon of ["The Spectrum (True Color)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-04-the-spectrum-true-color) (*"And we are seeing the true spectrum! / A billion stars burning ultraviolet and blue"*), Cassidy's luminous [*Starfield Calibration*](https://music.raggiesoft.com/the-stardust-engine/2011-starfield-calibration) arrangement of ["Plastic Sky"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-05-plastic-sky), and the indigo planetarium calm of ["Moon 1: Tidal Lock"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-06-moon-1-tidal-lock) (*"No matter how I turn, no matter where I fly / You are the only anchor in my sky / Yeah, I'm in a tidal lock with you!"*).
 
 ***
 
-#### 9:25 PM — Act IV: *Roche Limit & Mile Marker 98*
+#### 9:18 PM — Act VI: *Roche Limit, Mile Marker 98 & Atmosphere*
 
 And then, as the last tranquil indigo synthesizer pad of Cassidy's *"Moon 1: Tidal Lock"* faded into the starfield, every indigo planetarium laser overhead flashed emergency crimson.
 
@@ -4148,11 +4154,11 @@ A low, urgent klaxon warning tone echoed across the stadium bowl as the Engine R
 
 > *"Warning: Gravitational anomaly detected. Secondary satellite has crossed the Roche limit. Structural failure imminent. Brace for impact."*
 
-Ryan unlocked his brakes, rolled all the way out to the front-center edge of the stage deck, and kicked in the heaviest, most aggressive distortion channel on his rig for Act IV: *Roche Limit & Mile Marker 98 (Moon 2 — Ryan's Heavy-Friction Orbit)*.
+Ryan unlocked his brakes, rolled all the way out to the front-center edge of the stage deck, and kicked in the heaviest, most aggressive distortion channel on his rig for Act VI: *Roche Limit & Mile Marker 98 (Moon 2 — Ryan's Heavy-Friction Orbit)*.
 
-For the next twenty-five minutes, it was Ryan's turn to steer the ship.
+For the next thirty-two minutes, it was Ryan's turn to steer the ship.
 
-Where Cassidy's *Moon 1* used the astrophysics of a tidal lock to celebrate unbreakable stability, Ryan used the Roche limit—the gravitational distance at which a moon is torn apart by tidal forces—to confront the night of December 10, 1990 head-on. Tearing through ["Moon 2: Roche Limit"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-06-moon-2-roche-limit) (*"We crossed the Roche Limit! / Tearing me apart, tearing me apart!"*) and straight into the visceral title cut of his 2003 concept album, ["Impact (Mile Marker 98)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-07-impact-mile-marker-98), Ryan leaned into his center microphone while the 120-foot screen behind him dissolved from a blinding Interstate 81 snowstorm into a high-velocity asteroid debris field:
+Where Cassidy's *Moon 1* used the astrophysics of a tidal lock to celebrate unbreakable stability, Ryan used the Roche limit—the gravitational distance at which a moon is torn apart by tidal forces—to confront the night of December 10, 1990 head-on. Tearing through ["Moon 2: Roche Limit"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-07-moon-2-roche-limit) (*"We crossed the Roche Limit! / Tearing me apart, tearing me apart!"*) and straight into the visceral title cut of his 2003 concept album, ["Impact (Mile Marker 98)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-08-impact-mile-marker-98), Ryan leaned into his center microphone while the 120-foot screen behind him dissolved from a blinding Interstate 81 snowstorm into a high-velocity asteroid debris field:
 
 > *"I was holding the controls, trying to beat the storm*
 > *Trying to keep the Freighter steady, trying to keep it warm*
@@ -4161,15 +4167,15 @@ Where Cassidy's *Moon 1* used the astrophysics of a tidal lock to celebrate unbr
 > *At Mile Marker 98, I lost the throne!*
 > *We're barely alive, but we survived the night!"*
 
-There was no self-pity in the way Ryan played it—only fifty-two-year-old muscle, calloused fingertips, and the roar of twin drum kits as Cassidy, Evan, and Tyler answered his distress beacon on ["Mayday: The Intercept"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-08-mayday-the-intercept). Then, over a rhythmic hospital heartbeat monitor and the calm voice of the Planetarium Narrator (*"Welcome back to the Engine Room Records Planetarium. Following the fragmentation event, the central engine has been salvaged and transported to the Star City: Orbital Ward. Diagnostics indicate a complete and permanent severing of the T-10 power conduit. In the aftermath of a catastrophic impact, survival is no longer a matter of velocity, but of protocol..."*), Ryan tore into the heavy, stomping hard-rock groove of ["Star City: Orbital Ward"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-09-star-city-orbital-ward), translating his recovery at Star City General Hospital, his strict four-hour Protocol T-10 clock, and Evan and Tyler's synchronized *"Freight Dog"* twin-lifts into an orbital rescue mission.
+There was no self-pity in the way Ryan played it—only fifty-two-year-old muscle, calloused fingertips, and the roar of twin drum kits as Cassidy, Evan, and Tyler answered his distress beacon on ["Mayday: The Intercept"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-09-mayday-the-intercept). Then, over a rhythmic hospital heartbeat monitor and the calm voice of the Planetarium Narrator (*"Welcome back to the Engine Room Records Planetarium. Following the fragmentation event, the central engine has been salvaged and transported to the Star City: Orbital Ward. Diagnostics indicate a complete and permanent severing of the T-10 power conduit. In the aftermath of a catastrophic impact, survival is no longer a matter of velocity, but of protocol..."*), Ryan tore into the heavy, stomping hard-rock groove of ["Star City: Orbital Ward"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-10-star-city-orbital-ward), translating his recovery at Star City General Hospital, his strict four-hour Protocol T-10 clock, and Evan and Tyler's synchronized *"Freight Dog"* twin-lifts into an orbital rescue mission—before igniting the finalized [*Starfield Calibration*](https://music.raggiesoft.com/the-stardust-engine/2011-starfield-calibration) arrangement of ["Atmosphere"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-11-atmosphere) as their literal glowing heat-shield re-entry burn back toward Earth.
 
-Finally, as the red warning lasers melted into warm golden sunlight and Cassidy stepped up beside his wheelchair for the closing sibling duet of ["Twin Moons: Touchdown"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-10-twin-moons-touchdown), Ryan locked his distorted electric guitar into unison with her analog synth brass (*"The Engine and the Anchor locking into the groove / We finally found the gravity, we're ready to move! / Touchdown!"*), bringing both Twin Moons down out of the freezing vacuum of space and landing them safely on solid ground in Blacksburg as the Planetarium Narrator concluded:
+Finally, as the red warning lasers melted into warm golden sunlight and Cassidy stepped up beside his wheelchair for the closing sibling duet of ["Twin Moons: Touchdown"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-12-twin-moons-touchdown), Ryan locked his distorted electric guitar into unison with her analog synth brass (*"The Engine and the Anchor locking into the groove / We finally found the gravity, we're ready to move! / Touchdown!"*), bringing both Twin Moons down out of the freezing vacuum of space and landing them safely on solid ground in Blacksburg as the Planetarium Narrator concluded:
 
 > *"Atmospheric entry complete. Gravity is stable... The simulation is now concluded. Please exit safely, and welcome home."*
 
 ***
 
-> **Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV):** Read Acts III & IV (`20:55–21:50`) from `Section 104, Row A, Seat 1` as 65,000 wristbands turn the stadium bowl into a living deep-space nebula for *"Escape Velocity (Ad Astra)"* and *"Mile Marker 98"* in [**The Eleventh Child — Spring Semester 2016, Part 4: *Escape Velocity (Ad Astra), Tidal Lock & Mile Marker 98***](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-4-escape-velocity-ad-astra-tidal-lock-mile-marker-98) • Explore the band's full cosmic archive at [**`stardust.raggiesoft.com`**](https://stardust.raggiesoft.com).
+> Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV): Read Acts V & VI (20:40–21:50) from Section 104, Row A, Seat 1 as 65,000 wristbands turn the stadium bowl into a living deep-space nebula for *"Escape Velocity (Ad Astra)"* and *"Mile Marker 98"* in [The Eleventh Child — Spring Semester 2016, Part 4: *Escape Velocity (Ad Astra), Tidal Lock & Mile Marker 98*](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-4-escape-velocity-ad-astra-tidal-lock-mile-marker-98) • Explore the full 5-disc concert dossier at [stardust.raggiesoft.com/live-at-the-crucible](https://stardust.raggiesoft.com/live-at-the-crucible).
 
 ### Part 5: Act V: Our Own Frequency, Brother's Keeper & The Summer Festival
 
@@ -4177,7 +4183,7 @@ Finally, as the red warning lasers melted into warm golden sunlight and Cassidy 
 
 ![Under two solitary warm golden spotlights at center stage inside the darkened 65,000-seat bowl of The Crucible, Ryan O'Connell sits in his manual wheelchair fingerpicking an acoustic guitar beside his sister Cassidy O'Connell at a gleaming black grand piano during 'Brother's Keeper', while the curved stage screen behind them displays 'THE FORGER NATION SUMMER FESTIVAL • AUGUST 2017' and thousands of fans hold up quiet white lights across the stands.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p005/brothers-keeper-acoustic-spotlight.jpg)
 
-#### 9:50 PM — Act V: *Our Own Frequency* & *"Brother's Keeper"*
+#### 9:50 PM — Act VII: *Our Own Frequency* & *"Brother's Keeper"*
 
 As the final chord of *"Twin Moons: Touchdown"* faded out and the Planetarium Narrator welcomed the stadium back to Earth's gravity, Evan unstrapped his bass, Tyler stepped down from the drum riser, and the twins—followed by all five members of the Orbital Crew—walked over to center stage, wrapped Ryan and Cassidy in a long, tight hug, and walked off into the stage-left wings.
 
@@ -4191,7 +4197,7 @@ For the first time all night, there were no drum kits, no synthesizer stacks, an
 
 "We just uploaded it on a Tuesday morning with one sentence: *'We're still here, and we're okay,'*" Ryan added into his boom mic, smiling out at the quiet dark. "We never thought we'd play these songs in a stadium... but tonight, sixty-five thousand of you feel just like our living room."
 
-Sitting shoulder-to-shoulder with his sister, Ryan fingerpicked the warm, intimate acoustic intro of ["Our Own Frequency"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-01-our-own-frequency) (*"Just the piano and the six-string strum / Before the noise and the kingdom come / No one to tell us how the story ends / Just a brother and a sister and the time we spend / On our own frequency / Just you and me"*), their voices blending in the effortless sibling harmony they had shared since they were children.
+Sitting shoulder-to-shoulder with his sister, Ryan fingerpicked the warm, intimate acoustic intro of ["Our Own Frequency"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=4-01-our-own-frequency) (*"Just the piano and the six-string strum / Before the noise and the kingdom come / No one to tell us how the story ends / Just a brother and a sister and the time we spend / On our own frequency / Just you and me"*), their voices blending in the effortless sibling harmony they had shared since they were children—before gliding straight into two more bare piano-and-six-string reflections on their childhood songwriting roots and ten-year hiatus: ["Upright & Amplifier"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=4-02-upright-and-amplifier) and stripped-down acoustic ["Ten Years in the Quiet"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=4-03-ten-years-in-the-quiet).
 
 When the final acoustic harmonic faded into pin-drop silence, Ryan rested his forearm along the curve of his acoustic guitar and looked up at the sixty-five thousand people sitting in the dark around them. His heart beat a steady, honest 76 BPM against his ribs.
 
@@ -4219,7 +4225,7 @@ For ten full seconds, a thunderous roar of relief and joy erupted across the sta
 > *CPI OPEN HOUSE • DOWNTOWN BLACKSBURG BLOCK PARTY • THE CRUCIBLE RESIDENCY*<br>
 > *INAUGURAL WEEKEND: AUGUST 2017*
 
-As the cheers gently hushed back to pin-drop silence, Ryan whispered into his microphone, *"This is 'Brother's Keeper,'"* and Cassidy's fingers began the delicate, melancholy grand-piano intro of ["Brother's Keeper"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-02-brothers-keeper), joined seconds later by Ryan's steady, comforting fingerpicked acoustic guitar:
+As the cheers gently hushed back to pin-drop silence, Ryan whispered into his microphone, *"This is 'Brother's Keeper,'"* and Cassidy's fingers began the delicate, melancholy grand-piano intro of ["Brother's Keeper"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=4-04-brothers-keeper), joined seconds later by Ryan's steady, comforting fingerpicked acoustic guitar:
 
 > *"They look at the chair and they think it's weak*
 > *They whisper their pity whenever we speak*
@@ -4228,13 +4234,13 @@ As the cheers gently hushed back to pin-drop silence, Ryan whispered into his mi
 > *Sleeping on the edge, a human bed rail*
 > *Catching the other whenever we fail..."*
 
-One by one across the darkened stadium, sixty-five thousand fans raised quiet white phone lights into the air—not the programmed computer wristbands, just sixty-five thousand human hands holding up a warm sea of candlelight while Ryan and Cassidy harmonized on the chorus (*"We trade all the armor, we trade all the scars / We built our own world underneath all the stars / When the body won't work, we become our own feet / When the pressure is heavy, we make it retreat"*), flowing directly into 2008's ["Safe Person"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-03-safe-person).
+One by one across the darkened stadium, sixty-five thousand fans raised quiet white phone lights into the air—not the programmed computer wristbands, just sixty-five thousand human hands holding up a warm sea of candlelight while Ryan and Cassidy harmonized on the chorus (*"We trade all the armor, we trade all the scars / We built our own world underneath all the stars / When the body won't work, we become our own feet / When the pressure is heavy, we make it retreat"*), flowing directly into 2008's ["Safe Person"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=4-05-safe-person).
 
 As the final chord of *"Safe Person"* lingered in the quiet night air, Cassidy smiled across the piano at Ryan.
 
 "On *Reignition*, we recorded the sequel to *'Safe Person'* with the full stadium band," Cassidy told the crowd softly, "but since we're still sitting here in our living room with you guys, Ryan and I wanted to strip this one all the way down to just the piano and the six-string."
 
-Without a single drum or electric amplifier, brother and sister sang the stripped-down acoustic grand-piano and fingerpicked guitar rendition of 2015's ["Still Your Safe Person"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-04-still-your-safe-person):
+Without a single drum or electric amplifier, brother and sister sang the stripped-down acoustic grand-piano and fingerpicked guitar rendition of 2015's ["Still Your Safe Person"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=4-06-still-your-safe-person):
 
 > *"When the static hits a hundred and the room begins to spin*
 > *I am still your safe person—let the quiet in!*
@@ -4243,37 +4249,35 @@ Without a single drum or electric amplifier, brother and sister sang the strippe
 
 ***
 
-> **Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV):** Read Act V (`21:50–22:15`) from `Section 104, Row A, Seat 1` as Jordan listens to Ryan's speech before *"Brother's Keeper"* and taps `<aac>"That song is us."</aac>` in [**The Eleventh Child — Spring Semester 2016, Part 5: *Our Own Frequency, Brother's Keeper & The Summer Festival Announcement***](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-5-our-own-frequency-brother-s-keeper-the-summer-festival-announcement) • Explore the band's full cosmic archive at [**`stardust.raggiesoft.com`**](https://stardust.raggiesoft.com).
+> Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV): Read Act VII (21:50–22:20) from Section 104, Row A, Seat 1 as Jordan listens to Ryan's speech before *"Brother's Keeper"* and taps *"That song is us."* in [The Eleventh Child — Spring Semester 2016, Part 5: *Our Own Frequency, Brother's Keeper & The Summer Festival Announcement*](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-5-our-own-frequency-brother-s-keeper-the-summer-festival-announcement) • Explore the full 5-disc concert dossier at [stardust.raggiesoft.com/live-at-the-crucible](https://stardust.raggiesoft.com/live-at-the-crucible).
 
 ### Part 6: Act VI: Neon on the Huckleberry Trail & Saturday Night Lights
 
-**Date:** 2016-05-21 at 22:15 America/New_York
+**Date:** 2016-05-21 at 22:20 America/New_York
 
 ![During the romantic 1987 piano ballad 'My Anchor Holds' inside The Crucible bathed in warm candlelight gold and starlight white, fans in Section 104, Row A hold each other close along the terrace railing.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p006/my-anchor-holds-section-104.jpg)
 
-#### 10:15 PM — Act VI: *Saturday Night Lights* & *Progress Street*
+#### 10:20 PM — Acts VIII & IX: *"After the Show"*, *Saturday Night Lights* & *Progress Street*
 
-When Evan, Tyler, and the Orbital Crew walked back out onto the stage deck at 22:15 to open Act VI: *The Homecoming Sprint*, Ryan swapped his acoustic guitar back for his sunburst electric guitar.
+Instead of breaking the living-room spell with stage lights, Ryan and Cassidy stayed seated together in the two amber spotlights right "after the show" of their six-song acoustic sanctuary set and began the first forty-four seconds of 1989's ["After the Show"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=4-07-after-the-show) on bare grand piano and acoustic guitar—until 0:44, when Tyler Wright's thunderous gated drum fill crashed out of the dark, Marcus Vance handed Ryan his sunburst electric guitar on the downbeat, and the full nine-piece band roared back into its [*Without the Leash*](https://music.raggiesoft.com/the-stardust-engine/2012-without-the-leash) slower stadium-rocker glory! Because 1989's *"If You Walked Away"* had been permanently banned from every Stardust Engine setlist after the 1990 crash to protect Cassidy from autistic sensory and abandonment overload, they followed *"After the Show"* straight into 1997's ["Echoes in the Wire"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=4-08-echoes-in-the-wire) and 1987's cosmic longing anthem ["Worlds Apart"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=4-09-worlds-apart).
 
-Because 1989's *"If You Walked Away"* had been permanently banned from every Stardust Engine setlist after the 1990 crash to protect Cassidy from autistic sensory and abandonment overload, they opened the full-band electric return with 1997's ["Echoes in the Wire"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-05-echoes-in-the-wire).
-
-And the instant *"Echoes in the Wire"* ended, all four massive Ironstone stadium floodlight towers high above the east and west rims blazed back on at one hundred percent power—bathing the turf and the stands in the unmistakable, electric daylight of a fourth-quarter Saturday night in Blacksburg as Ryan wheeled to the front of the stage and struck a ringing stadium guitar chord.
+And the instant *"Worlds Apart"* ended, all four massive Ironstone stadium floodlight towers high above the east and west rims blazed back on at one hundred percent power—bathing the turf and the stands in the unmistakable, electric daylight of a fourth-quarter Saturday night in Blacksburg as Ryan wheeled to the front of the stage and struck a ringing stadium guitar chord.
 
 "Back in two thousand and four," Ryan shouted into his microphone as sixty-five thousand fans leaped to their feet and roared at the sudden stadium floodlights, "we gave this next track to the university to play over the stadium speakers between the third and fourth quarters! We made a promise twelve years ago that we would *never* play this song live at a concert unless we were standing right here inside The Crucible! Blacksburg—welcome to the fourth quarter!"
 
 "Hold those four fingers up, Forger Nation!" Cassidy shouted, raising four fingers toward the night sky. "Let's light up the mountains!"
 
-The entire stadium turned into a fourth-quarter pep rally for the live concert debut of ["Saturday Night Lights: The Crucible"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-06-saturday-night-lights-the-crucible) as sixty-five thousand people jumped in unison ("GO FORGERS! GO CPI!"), rolling straight into ["Progress Street: Where the Fire Began"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-07-progress-street-where-the-fire-began).
+The entire stadium turned into a fourth-quarter pep rally for the live concert debut of ["Saturday Night Lights: The Crucible"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-01-saturday-night-lights-the-crucible) as sixty-five thousand people jumped in unison ("GO FORGERS! GO CPI!"), rolling straight into ["Progress Street: Where the Fire Began"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-02-progress-street-where-the-fire-began) and 2001's highway pulse ["Route 1: Midnight Headlights"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-03-route-1-midnight-headlights).
 
 ***
 
-#### 10:24 PM — *"Neon on the Huckleberry Trail"* (*"Huckleberry Trail"*)
+#### 10:38 PM — *"Neon on the Huckleberry Trail"* (*"Huckleberry Trail"*)
 
-As the final chord of *"Progress Street"* rang out, Marcus Vance handed Ryan his shimmering twelve-string electric guitar.
+As the final chord of *"Route 1: Midnight Headlights"* rang out, Marcus Vance handed Ryan his shimmering twelve-string electric guitar.
 
 Ryan looked over at Cassidy at center stage and gave her a quiet nod. Neither of them said a word into their microphones. They didn't introduce the song, and they didn't explain it.
 
-Instead, Ryan simply struck the opening chorused twelve-string arpeggio of ["Neon on the Huckleberry Trail"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-08-neon-on-the-huckleberry-trail)—known to locals and Forgers simply as *"Huckleberry Trail"*—and Cassidy's warm analog synth bells chimed in at 124 BPM.
+Instead, Ryan simply struck the opening chorused twelve-string arpeggio of ["Neon on the Huckleberry Trail"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-04-neon-on-the-huckleberry-trail)—known to locals and Forgers simply as *"Huckleberry Trail"*—and Cassidy's warm analog synth bells chimed in at 124 BPM.
 
 From center stage, Ryan watched an unforgettable reaction ripple across The Crucible.
 
@@ -4301,7 +4305,7 @@ Both of them stepped back from their microphones completely—Ryan just chiming 
 
 ![Inside The Crucible during 'Neon on the Huckleberry Trail', a 120-foot curved LED screen projects an autumn sunset over the narrow paved Huckleberry rail-trail between wooden split-rail pasture fences while Ryan O'Connell plays his sunburst electric guitar from his manual wheelchair and Cassidy O'Connell steps back from her microphone with her hand over her heart; at the Section 104, Row A railing in the foreground, Walter 'Santa Walt' Pendleton (the locally famous real-bearded New River Valley Mall Santa and 1956 CPI alumnus in a maroon flat cap) wipes joyful tears, Jordan Fuller smiles in his wheelchair in his Foundry Maroon CPI shirt holding Aubrie Jean Kelly's hand alongside Madison Scott, Zoë Wren Brooks, and Mark Anderson, and a bewildered out-of-towner in a blue polo looks around in amazement.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p006/neon-on-the-huckleberry-trail-crucible.jpg#fullwidth)
 
-> **65,000 FORGERS:** *"CHASING THE NEON ON THE HUCKLEBERRY TRAIL!*
+> *"CHASING THE NEON ON THE HUCKLEBERRY TRAIL!*
 > *WHERE THE TWILIGHT GLOWS AND THE SHADOWS SAIL!*
 > *SPINNING OUR WHEELS THROUGH THE GOLDEN LEAVES*
 > *UNDERNEATH A SKY THAT STILL BELIEVES!*
@@ -4312,13 +4316,13 @@ Both of them stepped back from their microphones completely—Ryan just chiming 
 
 ***
 
-#### 10:29 PM — *Neon Hearts*, *My Anchor Holds* & The False Ending
+#### 10:44 PM — *Neon Hearts*, *My Anchor Holds*, *Where the Stars Still Burn* & The False Ending
 
-Trading their grinning sign-off (*"Race you back to Progress Street!"* / *"You're on, Cass!"*) to a deafening hometown ovation, the band sprinted straight into the 1980s arena-rock punch of 1989's ["Neon Hearts"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-09-neon-hearts).
+Trading their grinning sign-off (*"Race you back to Progress Street!"* / *"You're on, Cass!"*) to a deafening hometown ovation, the band sprinted straight into the 1980s arena-rock punch of 1989's ["Neon Hearts"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-05-neon-hearts).
 
-When Cassidy's warm grand piano intro opened 1987's ["My Anchor Holds"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-10-my-anchor-holds) under candlelight-gold and starlight-white beams, Ryan glanced out toward Section 104, Row A, Seat 1 while playing the soaring guitar melody. There at the terrace railing, the blonde young woman stood directly behind the young man's wheelchair in his Foundry Maroon CPI shirt with her arms wrapped warmly around his chest and her chin resting on his shoulder, swaying with their friends as sixty-five thousand voices sang the chorus back to the stage.
+When Cassidy's warm grand piano intro opened 1987's ["My Anchor Holds"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-06-my-anchor-holds) under candlelight-gold and starlight-white beams, Ryan glanced out toward Section 104, Row A, Seat 1 while playing the soaring guitar melody. There at the terrace railing, the blonde young woman stood directly behind the young man's wheelchair in his Foundry Maroon CPI shirt with her arms wrapped warmly around his chest and her chin resting on his shoulder, swaying with their friends as sixty-five thousand voices sang the chorus back to the stage.
 
-Then, with Ryan's spoken grin (*"Good morning, Forger Nation"*) and Cassidy's shout (*"The switches are back on! Let's go!"*), the band unleashed one more explosive burst of fireworks on the comeback anthem ["Reignition: Lights Up on Progress Street"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-11-reignition-lights-up-on-progress-street) before slowing the tempo down at 22:35 for what everyone in the stadium believed was the final song of the night: 2004's ["Last Bus Home: Lights Out on Progress Street"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-12-last-bus-home-lights-out-on-progress-street).
+Then, with Ryan's spoken grin (*"Good morning, Forger Nation"*) and Cassidy's shout (*"The switches are back on! Let's go!"*), the band unleashed back-to-back fireworks on ["Reignition: Lights Up on Progress Street"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-07-reignition-lights-up-on-progress-street) and the horizon-bound *Reignition* closer ["Where the Stars Still Burn"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-08-where-the-stars-still-burn) before slowing the tempo down at 22:58 for what everyone in the stadium believed was the final song of the night: 2004's ["Last Bus Home: Lights Out on Progress Street"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-09-last-bus-home-lights-out-on-progress-street).
 
 One by one, the stage lights dimmed until only a single porch-light amber spot remained over Cassidy's piano and Ryan's chair. As the drums and bass faded to a lone upright piano chord, Cassidy leaned into her mic:
 
@@ -4332,17 +4336,17 @@ He flipped the switch down with an audible *CLICK*, and every stage light, flood
 
 ***
 
-> **Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV):** Read Act VI (`22:15–22:40`) from `Section 104, Row A, Seat 1` as the unannounced opening chords of *"Neon on the Huckleberry Trail"* send sixty-five thousand Forgers from stunned disbelief into roaring hometown pride and Jordan sways in Aubrie Jean's arms during their wedding processional song *"My Anchor Holds"* in [**The Eleventh Child — Spring Semester 2016, Part 6: *Neon on the Huckleberry Trail, Saturday Night Lights & My Anchor Holds***](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-6-neon-on-the-huckleberry-trail-saturday-night-lights-my-anchor-holds) • Explore the band's full cosmic archive at [**`stardust.raggiesoft.com`**](https://stardust.raggiesoft.com).
+> Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV): Read Acts VIII & IX (22:20–23:02) from Section 104, Row A, Seat 1 as the unannounced opening chords of *"Neon on the Huckleberry Trail"* send sixty-five thousand Forgers from stunned disbelief into roaring hometown pride and Jordan sways in Aubrie Jean's arms during their wedding processional song *"My Anchor Holds"* in [The Eleventh Child — Spring Semester 2016, Part 6: *Neon on the Huckleberry Trail, Saturday Night Lights & My Anchor Holds*](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-6-neon-on-the-huckleberry-trail-saturday-night-lights-my-anchor-holds) • Explore the full 5-disc concert dossier at [stardust.raggiesoft.com/live-at-the-crucible](https://stardust.raggiesoft.com/live-at-the-crucible).
 
 ### Part 7: Act VII: Electric Color & Lights Out on Progress Street
 
-**Date:** 2016-05-21 at 22:40 America/New_York
+**Date:** 2016-05-21 at 23:02 America/New_York
 
 ![During the grand finale of 'Electric Color (Live at the Crucible)' inside The Crucible at night, all 65,000 synchronized LED wristbands across the Gothic limestone stadium bowl erupt into a sweeping rainbow wave of cyan, magenta, solar gold, emerald, and violet while the 300-piece CPI Marching Forgers and The Stardust Engine perform on stage.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p007/electric-color-rainbow-reclamation.jpg)
 
 ![At 10:50 PM outside the illuminated Gothic limestone arches of The Crucible at the Crucible Bus Loop, white-and-maroon Blue Ridge Transit articulated shuttles displaying 'CBURG TRANS CTR' / 'GO FORGERS!' on their amber LED destination signs board students and alumni for the ride home.]({{CDN}}/raggiesoft-books/images/scenes/aubrie/e008/c004/p007/crucible-bus-loop-forgers-shuttle.jpg)
 
-#### 10:40 PM — Operation Anvil & The 1:40 Reveal of *"Electric Color"*
+#### 11:02 PM — Operation Anvil & The 1:40 Reveal of *"Electric Color"*
 
 Sitting in the pitch dark at center-left stage while sixty-five thousand people cheered into the blackness—and while a few thousand fans in the upper decks began reaching under their seats for their jackets, convinced that *"Lights Out on Progress Street"* was the literal end of the concert—Ryan O'Connell kept his right palm resting silently over the strings of his cherry-sunburst electric guitar and listened.
 
@@ -4378,7 +4382,7 @@ Stepping up to her microphone at the front edge of the stage, Cassidy smiled out
 > *Been living in a room with the curtains drawn tight*
 > *Then you flipped a switch and turned on the light"*
 
-The sound of sixty-five thousand people realizing at the exact same second that they were listening to ["Electric Color"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-13-electric-color)—reclaimed at last as a full-throttle 1980s Stadium Rock anthem—was the single loudest human sound Ryan O'Connell had ever heard on Planet Earth.
+The sound of sixty-five thousand people realizing at the exact same second that they were listening to ["Electric Color"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-10-electric-color)—reclaimed at last as a full-throttle 1980s Stadium Rock anthem—was the single loudest human sound Ryan O'Connell had ever heard on Planet Earth.
 
 Suddenly, even Tyler's kick drum dropped out completely, leaving Cassidy's soaring voice completely unaccompanied against the roar of sixty-five thousand people across the dark valley:
 
@@ -4411,15 +4415,15 @@ Rolling right up to the front edge of the stage at 3:07, Ryan unleashed a massiv
 When the band stripped the instrumentation back down to Tyler's isolated kick drum at 4:05, Cassidy held her microphone out toward the stands:
 
 > *"Just you! Let me hear you sing it!"*
-> **65,000 FORGERS:** *"Oh-oh-oh! Electric Color!"*
+> *"Oh-oh-oh! Electric Color!"*
 > *"I can't hear you! For the end of the tour!"*
-> **65,000 FORGERS:** *"Oh-oh-oh! Electric Color!"*
+> *"Oh-oh-oh! Electric Color!"*
 
 Looking out across the fifty-yard line toward Section 104, Row A, Seat 1, Ryan saw the young man in the manual wheelchair with both hands raised high into the glowing rainbow air, laughing through happy tears behind his rectangular glasses while his blonde partner and his friends linked arms around his chair.
 
 Cassidy roared "COME ON!"—and the full rock band fused with all three hundred members of the CPI Marching Forgers in a colossal brass-section swell, drumline explosion, rainbow confetti cannons, and fifty-foot golden Roman candles as sixty-five thousand voices belted the final chorus into the Appalachian night:
 
-> **65,000 FORGERS:** *"OH, I'M SEEING IN ELECTRIC COLOR*
+> *"OH, I'M SEEING IN ELECTRIC COLOR*
 > *FINDING A RHYTHM I NEVER KNEW*
 > *DANCING IN A BRAND NEW SUMMER*
 > *MY WHOLE WORLD FEELS BRIGHT AND NEW*
@@ -4441,7 +4445,7 @@ When the final five-minute-and-twenty-six-second chord of *"Electric Color"* cra
 
 Rolling down the stage-left hydraulic ramp into the South End Zone tunnel two minutes later, Ryan barely had time to set his brake before Holly threw both arms around his neck—her immaculate maroon blazer covered in rainbow mylar confetti and her eyes shining with tears.
 
-"Zero leaks, three hundred thousand dollars wired to the student escrow at midnight, and the best three hours of music you four have ever played in your lives," Holly whispered fiercely against his cheek before hugging Cassidy, Evan, and Tyler. "Welcome home, Class of '89."
+"Zero leaks, three hundred thousand dollars wired to the student escrow at midnight, and the best four and a half hours of music you four have ever played in your lives," Holly whispered fiercely against his cheek before hugging Cassidy, Evan, and Tyler. "Welcome home, Class of '89."
 
 Thirty minutes later, after Ryan had changed into a dry maroon CPI hoodie and Evan had secured their guitars in the rear acoustic lounge of the family's 2015 Prairie Coachworks RLFD30—the thirty-foot Restyled Low-Floor executive shuttle coach they had purchased in 2015 to succeed their beloved 2004 Launch Customer #001 shuttle immortalized on the album cover of [Progress Street](https://music.raggiesoft.com/the-stardust-engine/2004-progress-street)—Tyler took the CDL driver's seat, released the air brakes, and eased the coach quietly out of the South End Zone service gate onto Beamer Way.
 
@@ -4471,7 +4475,7 @@ Listening to the crickets outside the open bedroom window on Progress Street, Ry
 
 ***
 
-> **Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV):** Read Act VII (`22:40–23:30`) from `Section 104, Row A, Seat 1` as Jordan and his friends try to guess the 77-second overture before the `1:40` reveal of *"Electric Color"* and board the Blue Ridge Transit articulated shuttle at the Crucible Bus Loop in [**The Eleventh Child — Spring Semester 2016, Part 7: *Electric Color (Live at the Crucible) & The Ride Home***](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-7-electric-color-live-at-the-crucible-the-ride-home) • Explore the band's full cosmic archive at [**`stardust.raggiesoft.com`**](https://stardust.raggiesoft.com).
+> Companion Perspective (*The Eleventh Child* — Jordan Fuller's POV): Read Act X (23:02–23:40) from Section 104, Row A, Seat 1 as Jordan and his friends try to guess the 77-second overture before the 1:40 reveal of *"Electric Color"* and board the Blue Ridge Transit articulated shuttle at the Crucible Bus Loop in [The Eleventh Child — Spring Semester 2016, Part 7: *Electric Color (Live at the Crucible) & The Ride Home*](https://books.raggiesoft.com/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-7-electric-color-live-at-the-crucible-the-ride-home) • Explore the full 5-disc concert dossier at [stardust.raggiesoft.com/live-at-the-crucible](https://stardust.raggiesoft.com/live-at-the-crucible).
 
 ### Part 8: The Morning After: 95.5°F at the Blue Ridge Regional Aquatic Center
 

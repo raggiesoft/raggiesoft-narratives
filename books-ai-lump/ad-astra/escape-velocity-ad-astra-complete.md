@@ -1949,13 +1949,13 @@ As Tyler greased the main landing gear down onto the runway threshold without so
 
 ### Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve
 
-**Date:** 2016-05-21 at 20:45 America/New_York
+**Date:** 2016-05-21 at 20:40 America/New_York
 
 ![Exterior deep-space ascent photograph of the 65,000-passenger glass-domed stadium star-cruiser U.S.S. Aethelgard (ERR-2016) rising vertically into the starry night sky with sixty-five thousand warm stadium lights glowing inside its three-tier geodesic crystal dome.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-07-part-ii-ignition-aethelgard-liftoff.jpg)
 
 ![At the front thirty-four-inch glass-and-steel railing of Front-Row Accessible Field-Level Section 104, Row A aboard the ascending U.S.S. Aethelgard, clean-shaven CPI sophomore Jordan Fuller in his manual wheelchair and maroon CPI shirt holds his angled MagnaPad alongside Aubrie Jean, Madison, Zoë, and Mark as Earth's blue curvature drops away outside the crystal stadium dome.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-09-jordan-family-watching-ascent.jpg)
 
-#### May 21, 2016 (20:45 EDT) — Four Ships Beneath Industrial Park Road
+#### May 21, 2016 (20:40 EDT) — Four Ships Beneath Industrial Park Road
 
 Two hundred feet beneath the brick-and-steel warehouse of The Fortress on Industrial Park Road, the hollowed karst dolomite cavern had grown into a subterranean starport big enough to swallow an entire college football stadium whole.
 
@@ -1979,7 +1979,7 @@ Above the vaulted cavern ceiling—tucked out of sight behind the steep wooded r
 
 "Quarry roof doors are full open," Holly called across the stage comms, flipping the master harmonic bus switch on her Stage-Left console. "Bow deflector and vertical acoustic thrusters are yours, Cass."
 
-Cassidy stepped behind her dual-tier synthesizer rig on Stage-Left, buckled her waist tether, looked across the deck at Ryan's smiling eyes, and struck the opening chord of ["Escape Velocity (Ad Astra)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=2-01-escape-velocity-ad-astra).
+Cassidy stepped behind her dual-tier synthesizer rig on Stage-Left, buckled her waist tether, looked across the deck at Ryan's smiling eyes, and struck the opening chord of ["Escape Velocity (Ad Astra)"](https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=3-01-escape-velocity-ad-astra).
 
 ![Inside the packed 65,000-seat horseshoe bowl of the U.S.S. Aethelgard looking toward the Permanent North End-Stage beneath soaring geodesic crystal ribs, middle-aged Cassidy O'Connell sings the opening vocalise of Escape Velocity (Ad Astra) at her Stage-Left synthesizers beside Ryan O'Connell in his four-point deck-anchored manual wheelchair while Holly monitors Stage-Left Mission Control.]({{CDN}}/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-02-cassidy-vocalise-dark-starship-stage.jpg#fullwidth)
 *May 21, 2016 — The Permanent North End-Stage Aboard U.S.S. Aethelgard (ERR-2016): Cassidy opens "Escape Velocity (Ad Astra)" beneath the soaring geodesic crystal ribs with sixty-five thousand neighbors aboard.*
