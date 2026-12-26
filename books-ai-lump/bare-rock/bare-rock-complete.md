@@ -40,7 +40,7 @@ On the back green air mattress nearest the unpartitioned porcelain pedestal sink
 
 Beside Taylor on the front vinyl mattress, Cassie tugged her royal-blue knit beanie snug over her golden-blonde bangs, pushing herself slowly up off the squeaking PVC rim in her soft grey prism-graphic tee and faded jeans. "Josiah never skips locking the kitchen range on, not even when pipes freeze. You think those federal agents Amos was whispering about came back with a warrant?"
 
-Taylor stood up onto her bare soles—still towering two inches above everyone else in the room at five feet eleven—and walked four quiet steps to the bare rust-orange steel door above the diagonal yellow-and-black hazard stripes. "Ever since that nineteen-year-old kid in the wheelchair hit the star button and [rolled out through the front lobby in September](https://books.raggiesoft.com/rebecca/e001/c005/p002), Dad and Gable have been burning shredded ledger strips after midnight. Something finally cracked upstairs."
+Taylor stood up onto her bare soles—still towering two inches above everyone else in the room at five feet eleven—and walked four quiet steps to the bare rust-orange steel door above the diagonal yellow-and-black hazard stripes. "Ever since that nineteen-year-old kid in the wheelchair held the freight lift's deadman button and [burst out through the front lobby in September](https://books.raggiesoft.com/rebecca/e001/c005/p002), Dad and Gable have been burning shredded ledger strips after midnight. Something finally cracked upstairs."
 
 Behind her, Andy suddenly lifted his chin two inches toward the ceiling return duct. His eyes widened slightly behind his rectangular lenses, a quick, urgent three-tone vocal murmur sounded softly in his throat, and he tapped two rapid warning beats against his armrest—pointing straight down the unseen western main corridor.
 
@@ -182,7 +182,7 @@ Cindy let out a sharp, triumphant laugh as she read the cover summary from [Rebe
 
 Andy broke into a wide grin, let out an exuberant, rhythmic three-note hum that made Cassie laugh out loud, and gave two crisp celebratory taps against the edge of the walnut desk, pointing proudly back toward the east hallway where Preston had rolled past their wire grate in August.
 
-"We helped him reach the star button," Cassie beamed under her blue beanie, hugging an empty white archive box against her green fleece, "and his big sister's lawyers knocked the whole cult off its foundations."
+"We pointed him to the freight lift," Cassie beamed under her blue beanie, hugging an empty white archive box against her green fleece, "and his big sister's lawyers knocked the whole cult off its foundations."
 
 "Pack every single binder and voucher book into that box, Cass," Taylor said decisively. "Mr. Sato, ten minutes from now we're calling Special Agent Chen in Seattle and Henrik Lindqvist's office from Star Ground to turn over every original page voluntarily. First, let's ride upstairs and tell Elder Hollis his church closes before dark."
 
@@ -248,7 +248,7 @@ Kendra stared down at the green state enforcement notice for a long quiet breath
 
 Cassie glanced once at the blank cream wainscot rectangle behind them, then back at Kendra.
 
-"Nothing they painted gold down here was ever real, Kendra," Cassie said softly. "The county transit van down to Mount Eldridge pulls out from the front walnut door in fifteen minutes, and your mom already told the caseworker your bedroom in Meridian is waiting. Go home and take good care of your baby."
+"Nothing they painted gold down here was ever real, Kendra," Cassie said softly. "The county transit van down to Mount Eldridge pulls out from the front glass entrance door in fifteen minutes, and your mom already told the caseworker your bedroom in Meridian is waiting. Go home and take good care of your baby."
 
 ***
 
@@ -366,7 +366,7 @@ Outside on the five-thousand-two-hundred-foot granite bench, a fierce January sn
 
 Standing behind the refurbished walnut counter in her blue-and-black plaid flannel shirt, jeans, thick wool socks, and dark-brown leather mountain boots, twenty-four-year-old Taylor Dougan rested her bare palm flat against one of the square precast concrete openings behind the bakery display case and smiled.
 
-Flush across the exterior face of all four ground-floor breeze-block walls, Taylor and a three-person valley glazing crew had anchored continuous floor-to-ceiling panels of triple-pane low-E insulated architectural glass inside slim dark-bronze thermal channels, paired with a zero-step glass vestibule airlock just inside the carved-walnut front entrance door. Every single mid-century geometric concrete square and snowy pine view remained one hundred percent intact, while the thirty-year mountain wind stayed sealed completely outdoors.
+Flush across the exterior face of all four ground-floor breeze-block walls, Taylor and a three-person valley glazing crew had anchored continuous floor-to-ceiling panels of triple-pane low-E insulated architectural glass inside slim dark-bronze thermal channels, paired with a zero-step glass vestibule airlock just inside the 1960s aluminum-and-glass commercial front entrance door. Every single mid-century geometric concrete square and snowy pine view remained one hundred percent intact, while the thirty-year mountain wind stayed sealed completely outdoors.
 
 Even better, the roaring circular 1960s wall blowers were silent—and ten feet to Taylor's right, all four 1964 cream-enamel escalators stood motionless behind waist-high western-red-cedar planter boxes brimming with living Cascadian sword ferns. Down in the basement electrical room ten days earlier, Cindy and a state inspector from Washington Labor and Industries had locked out all four thirty-five-kilowatt induction escalator drives under official dormant non-operating tags, while right beside them the single 1964 gold-plated passenger elevator gleamed freshly recertified—its interior panel sporting four clean, unkeyed illuminated pushbuttons all the way down to Level B4 beneath the new backlit walnut directory:
 
@@ -438,9 +438,9 @@ Over at the lowered accessible end of the counter, Andy sat comfortably in his c
 
 At eleven-twenty, Andy suddenly paused with his pencil poised above the clipboard—tilting his head slightly toward the triple-pane glazed entrance wall and letting out a bright, rising two-tone alert hum ten seconds before Cassie heard tires crunch onto the plowed concrete drop-off apron outside.
 
-Andy pointed happily toward the blue-striped accessible parking bay outside the zero-step carved-walnut front door and tapped two rapid, excited beats on his chrome wheel rim.
+Andy pointed happily toward the blue-striped accessible parking bay outside the zero-step 1960s aluminum-and-glass front entrance door and tapped two rapid, excited beats on his chrome wheel rim.
 
-Cassie looked out through the glass-sealed concrete squares—and grinned ear to ear as a dark silver all-wheel-drive wheelchair van deployed its power aluminum side ramp cleanly onto the sunlit pavement.
+Cassie looked out through the glass-sealed concrete squares—and grinned ear to ear as a dark silver all-wheel-drive van pulled smoothly onto the sunlit pavement and Rebecca Fletcher lifted Preston's manual wheelchair out of the rear cargo hatch.
 
 ***
 
@@ -456,21 +456,15 @@ Then Andy rolled smoothly around the end of the walnut counter across the level 
 
 Andy let out a warm, happy cadenced hum in his chest, tapped his own laced brown leather boot on the metal footplate proudly, and then pointed an enthusiastic thumb toward Preston's green college lanyard before miming slamming the round elevator star button—a gesture so unmistakable Preston laughed out loud while Cindy grinned beside them.
 
-"Andy says welcome back to Milepost 124, and you hit that star button pretty fast in September," Taylor translated warmly, crouching slightly to shake Preston's hand before straightening up eye-to-eye with five-foot-ten Rebecca Fletcher. "Only because your big sister burned rubber up Route 20 in early snow."
+"Andy says welcome back to Milepost 124, and you held that freight deadman button pretty steady in September," Taylor translated warmly, crouching slightly to shake Preston's hand before straightening up eye-to-eye with five-foot-ten Rebecca Fletcher. "Only because your big sister burned rubber twelve minutes up Route 20 from Marblemount in early snow."
 
 "Taylor, Andy, Cindy, Cassie—this is my big sister, Rebecca Fletcher, and Professor Elena Morales from our [Environmental Horticulture and Smart Growing Systems lab at Meridian Community College](https://books.raggiesoft.com/rebecca/e001/c009/p001)," Preston introduced proudly.
 
 Rebecca shook Taylor's, Cindy's, and Cassie's hands with a warm, rock-steady grip, then smiled straight down at Andy. "Thank you—all four of you. If Andy hadn't heard Preston coming down that basement hall in August, if Taylor and Cindy hadn't mapped that elevator window, and if Cindy hadn't sent those unredacted files down to Special Agent Chen and our attorney in December, my little brother wouldn't be finishing winter quarter with straight A's."
 
-"If your family's lawyer hadn't hit their office with federal subpoenas in November, the four of us would still be barefoot eating stale cake crusts behind a padlocked slot," Cindy answered warmly behind her matching black rectangular frames, gesturing toward the gleaming single 1964 gold-plated passenger elevator beside the fern-capped dormant escalators. "Come downstairs and see what we did with the room they used to call Eden."
+"If your family's lawyer hadn't hit their office with federal subpoenas in November, the four of us would still be barefoot eating stale cake crusts behind a padlocked slot," Cindy answered warmly behind her matching black rectangular frames, gesturing first toward the gleaming 1964 gold-plated passenger elevator beside the fern-capped dormant escalators—where both unlabeled brass keyholes below *★ G*, *B1*, and *B2* had been stripped out and replaced with smooth illuminated cream pushbuttons stamped *B3* and *B4* so Andy could ride freely to every floor—and then grinning down the unlocked eastern corridor toward the open *SERVICE ONLY* doors. "We pulled the brass keylocks off the gold passenger cab on day one for Andy, though a cramped 1964 cab still only takes one wheelchair at a time—so whenever two chairs roll downstairs together, we take your old September express route in the big Peelle freight cab legally now. Come see what we did with the room they used to call Eden."
 
-When Taylor tapped the call button and the wide gold-plated doors glided apart, Andy and Preston rolled side by side straight across the flush brass sill into the spacious cab—two chrome hospital folding wheelchairs fitting cleanly together with room for their sisters and Professor Morales around them.
-
-Preston stared straight at the brushed-brass interior control panel. Below *★ G*, *B1*, and *B2*, both unlabeled brass keyholes were gone—replaced by two smooth, illuminated cream pushbuttons stamped *B3* and *B4*.
-
-Andy nudged Preston's elbow gently and pointed at *B2*, inviting Preston to press it himself.
-
-"Zero brass keys," Preston whispered happily, pressing *B2* with his own thumb as the warm halo lit up and carried them two stories down without a single lock cylinder in the circuit.
+Rolling side by side down the sunny eastern hallway and straight onto the spacious diamond-plate floor of the Peelle freight car—with its yellow *NOT A PASSENGER ELEVATOR* plaque replaced by a fresh state combination-lift inspection certificate—Andy nudged Preston's elbow gently and pointed up at the cast-aluminum button box, inviting Preston to hold *DOOR CLOSE* and tap *B2* himself with zero security footsteps chasing them down the hall.
 
 Pushing open the heavy walnut double doors at the far stone-veneer wall of Level B2, Cassie held them wide as Andy and Preston rolled side by side into Underground Greens.
 

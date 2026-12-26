@@ -30,3 +30,12 @@ Through the dense skyscraper and warehouse districts of **Downtown Meridian City
   1. *The Northern Coastal Extension:* Planned to continue north from the `I-96` Whitney interchange along the coast before swinging east to meet `I-5` at `Exit 236` (Bow Hill). **Never built.**
   2. *The Eastern Foothills Arc:* Planned to sweep northeast from `I-5` at Conway around eastern Meridian toward Sedro-Woolley, crossing `I-96` near the `SR-20` gateway and reconnecting to `I-5` at `Exit 236`. **Never built.**
 * **Operational Consequence for `Anacortes ↔ North Cascades (`SR-20`)` Drivers:** Because `I-296` at Whitney only heads *south* toward Conway—and the Eastern Arc to `SR-20` was cancelled—**vehicles driving between the Anacortes Ferry Terminal and `State Route 20` (such as the Vance-Whitaker `Holt Workmaster` in `/books/ruby-mountain`) cannot use `I-296` to bypass Meridian**. They must stay on **`I-96`** straight across Downtown Meridian's elevated green steel viaduct and push right through the elevated **`I-96 / I-5` interchange** traffic before reaching the eastern end of `I-96` where it merges onto `SR-20`.
+
+---
+
+## 5. `Interstate 5` Express Toll Lanes & **`CascadePass`** Electronic Tolling (*Copyright-Safe Replacement for WSDOT's "Good To Go!"*)
+* **Corridor:** North–South **`Interstate 5`** across **Meridian City** and **Eldridge County** (linking south into the Snohomish/King County `I-5` / `I-405` corridor) operates barrier-separated and buffer-separated **Express Toll Lanes** equipped with overhead optical + RFID toll gantries.
+* **Official Toll Transponder (`CascadePass` / `CascadePass Flex` — NEVER Use `"Good To Go!"`):**
+  * **Copyright Guardrail:** Never write or display WSDOT's trademarked *"Good To Go!"* brand name or green-oval logo anywhere in prose or visual renders.
+  * **In-Universe Hardware:** Eldridge County and Washington drivers mount a compact, matte-white rectangular **`CascadePass`** (`or switchable` **`CascadePass Flex`**) electronic toll transponder on the upper interior front windshield glass just beside (never hidden behind) the rearview mirror.
+  * **Solo Dynamic Tolling vs. Free `HOV` Mode:** Solo commuters slide the physical switch to `TOLL` to pay dynamic electronic express-lane and regional bridge tolls automatically; vehicles carrying two or more occupants (such as **Rebecca and Preston Fletcher** riding together, alongside `EMTA Routes 5E & 5B` regional express coaches) slide the physical switch to green **`HOV`** mode to travel the `I-5` Express Lanes at **`$0.00` free**.
