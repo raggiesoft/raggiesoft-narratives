@@ -567,20 +567,20 @@ Even legitimate Service Animals are bound by the physics and rules of the mounta
 **Summary:** The Vanguard’s animal policy is a perfect reflection of their sovereignty. They extend absolute respect to federal law and legitimate medical needs, but they have zero tolerance for lowland entitlement attempting to bypass their rules.
 
 
-**Subject:** Ground Transit Logistics & Unsanctioned Incursions **Location:** Anacortes Ferry Terminal to The North Cascades Corridor (SR-20)
+**Subject:** Ground Transit Logistics & Unsanctioned Incursions **Location:** Anacortes Ferry Terminal via `Interstate 96` (Meridian City Elevated Viaduct) to The North Cascades Corridor (`SR-20`)
 
 To understand exactly how impenetrable the Vance-Whitaker pack's sovereignty is, one must look at the sheer geographical and financial mathematics of reaching them. If Vanessa Vance, freshly arrived at the Anacortes Ferry Terminal from Friday Harbor, formed the delusional idea of taking a commercial taxi to "rescue" Johnny or confront Victoria, she would instantly hit a massive, insurmountable wall of lowland economics and high-altitude security.
 
 Here is the exact breakdown of that doomed excursion in the year 2003.
 
 
-The Anacortes Ferry Terminal sits on the far western edge of Skagit County. The Prospector’s Keep is deep in the North Cascades. The route follows State Route 20 East for virtually the entire journey.
+The Anacortes Ferry Terminal sits on the western edge of **Eldridge County** (`milepost zero` of **`Interstate 96`**). Because **`Interstate 296`** was never completed beyond its Southwest Spur (`Conway ↔ Whitney`), vehicles heading east to the North Cascades must follow **`Interstate 96 East`** directly across **Downtown Meridian City's** aging elevated dark-green steel viaduct (and through its notorious elevated **`I-96 / I-5` interchange**—Meridian's own unburied Central Artery, whose planned tunnel replacement was cancelled after Boston's Big Dig costs spiraled out of control) all the way to **`Birdsview, WA`**, where the built segment of `I-96` ends (short of its original federal plan to continue east to `Duluth, MN` at `I-35`) and forces traffic to merge onto two-lane **`State Route 20 East`** into Concrete and the North Cascades.
 
-- **The Distance:** It is approximately 94 miles one-way from the ferry docks to the hidden entrance at Milepost 138.
+- **The Distance:** It is approximately 94 miles one-way from the ferry docks across `I-96` and up `SR-20` to the hidden entrance at Milepost 138.
 
-- **The Taxi Rate (2003 Skagit County Average):** A standard meter rate is roughly $2.00 per mile.
+- **The Taxi Rate (2003 Eldridge County / Meridian Average):** A standard meter rate is roughly $2.00 per mile (plus live meter wait ticks while crawling across Downtown Meridian's elevated `I-96 / I-5` viaduct).
 
-- **The Deadhead Surcharge:** A taxi company in Anacortes or Mount Vernon operates on local volume. Driving 94 miles into a desolate national park means the driver is guaranteed to return completely empty. No dispatch company will authorize this trip without a mandatory "deadhead" fee—effectively charging the passenger for the round-trip mileage to compensate for the driver's two hours of lost, un-fare-able transit time on the way back.
+- **The Deadhead Surcharge:** A taxi company in Anacortes or Meridian City operates on urban volume. Driving 94 miles into a desolate national park means the driver is guaranteed to return completely empty. No dispatch company will authorize this trip without a mandatory "deadhead" fee—effectively charging the passenger for the round-trip mileage to compensate for the driver's two hours of lost, un-fare-able transit time on the way back.
 
 
 **Target:** The Lower Motorpool (Milepost 138) **The Cost:** \* 94 miles x $2.00 = $188 (One-way)
@@ -610,7 +610,7 @@ If Vanessa's taxi pulled into the Motorpool, Emma would simply cross her arms, s
 
 - **Total Estimated Fare: $460+ (If a driver even accepts the dispatch).**
 
-**The Physical Intercept:** In the dead of winter, this trip is virtually impossible to commission. Standard lowland taxis in 2003 are rear-wheel-drive Holt Sentinels or Summit Gazelles. A Skagit County cab driver is not going to risk his vehicle, his livelihood, or his life driving a rear-wheel sedan up a freezing, black-ice-covered mountain pass.
+**The Physical Intercept:** In the dead of winter, this trip is virtually impossible to commission. Standard lowland taxis in 2003 are rear-wheel-drive Holt Sentinels or Summit Gazelles. An Eldridge County cab driver is not going to risk his vehicle, his livelihood, or his life driving a rear-wheel sedan off the eastern end of `I-96` and up a freezing, black-ice-covered mountain pass on `SR-20`.
 
 If Vanessa miraculously bribed a driver to make the run, the journey violently terminates four miles short of the Keep's driveway.
 
@@ -683,7 +683,7 @@ Morgan does not ask for permission to protect her mountain, but federal law dict
 • NAS Whidbey Island & US Coast Guard: Morgan calls military flight operations directly. The Cascades are prime training grounds for Navy MH-60S Seahawk helicopters and Coast Guard SAR teams. She ensures no low-flying military assets are doing canyon runs near the Skagit gorge before she fills the sky with pulverized ice and explosive shockwaves.
 
 
-• Whatcom & Skagit County 911 Dispatch: Sound travels incredibly far in the thin alpine air. A two-pound cast booster sounds exactly like a bomb. Morgan warns the county sheriffs so that when lowland residents call 911 in a panic, dispatchers know to stand down and ignore the noise.
+• Whatcom & Eldridge County 911 Dispatch: Sound travels incredibly far in the thin alpine air. A two-pound cast booster sounds exactly like a bomb. Morgan warns the county sheriffs so that when lowland residents call 911 in a panic, dispatchers know to stand down and ignore the noise.
 
 • North Cascades Interagency Dispatch (NPS / USFS): Morgan contacts the National Park Service. If rogue backcountry skiers have illegally bypassed the trail closures, the Rangers need to clear them out of the runout zones before Morgan turns the slopes into a geological meat grinder.
 

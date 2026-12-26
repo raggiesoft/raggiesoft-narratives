@@ -998,13 +998,13 @@ But it was the document on the right side of her screen that was truly terrifyin
 
 Victoria was actively compiling a Prosecutorial Evidentiary Dossier to hand-deliver to the Whatcom County District Attorney. She didn't want to sue Vanessa; she wanted to annihilate her.
 
-Victoria was meticulously deconstructing the fake Guardian ad Litem order Vanessa had used to coerce them. She attached Morgan’s server telecom logs, proving definitively that the ping originated from San Juan County, not the "assessment clinic" in <say as="Skaj-it">Skagit</say> County. She formally cited the RCW statutes for Criminal Mistreatment in the First Degree, Unlawful Imprisonment, and Forgery of a Superior Court Seal. She was gift-wrapping a ten-year mandatory minimum prison sentence for the state prosecutors.
+Victoria was meticulously deconstructing the fake Guardian ad Litem order Vanessa had used to coerce them. She attached Morgan’s server telecom logs, proving definitively that the ping originated from San Juan County, not the "assessment clinic" in Eldridge County. She formally cited the RCW statutes for Criminal Mistreatment in the First Degree, Unlawful Imprisonment, and Forgery of a Superior Court Seal. She was gift-wrapping a ten-year mandatory minimum prison sentence for the state prosecutors.
 
-Victoria knew she needed the documents completely flawless so she could fax them to the Superior Court clerk the exact second they hit the mainland cell towers in the Skagit Valley.
+Victoria knew she needed the documents completely flawless so she could fax them to the Superior Court clerk the exact second they hit the reliable lowland cell towers where State Route 20 met the eastern end of Interstate 96 at Birdsview.
 
-Ashleigh downshifted as they cleared the foothills, the dark, towering timber of the mountains finally giving way to the flat, open expanse of the farmlands.
+Ashleigh eased off the throttle as they cleared Concrete and reached Birdsview, two-lane State Route 20 widening smoothly onto the four divided concrete lanes of Interstate 96 West past Sedro-Woolley toward the distant high-rise skyline and elevated steel viaducts of Meridian City.
 
-"Eighty-five miles to the terminal," Ashleigh called out from the front, checking her mirrors. "We're going to make it, Victoria."
+"Eighty-five miles to the terminal," Ashleigh called out from the front, checking her mirrors as she settled into the westbound fast lane. "Even if the downtown viaduct is backed up at the I-5 interchange, we're going to make it, Victoria."
 
 "Keep it steady, Ashleigh," Victoria replied, her voice cold and absolute, never taking her eyes off the glowing screen. "I am going to have the Whatcom County Sheriff's Department waiting for her before his wheels even touch the mainland."
 
@@ -1275,7 +1275,7 @@ Johnny reached up and pulled the RespiraCore Compressor cannula out of his nose,
 
 He didn't want to sit upright anymore. He shifted sideways on the bench seat, leaning his entire body weight against Amanda. She immediately wrapped both of her arms around his chest, pulling his back flush against her side and resting her cheek firmly against his temple. She wasn't letting him go for the entire ride, and Johnny leaned into the hold, letting her physical presence completely anchor his overstimulated nervous system.
 
-The massive van pulled out of the <say as="An-uh-kor-tez">Anacortes</say> terminal, leaving the Evergreen Marine ferry and the island behind them.
+The massive van pulled out of the <say as="An-uh-kor-tez">Anacortes</say> terminal, leaving the Evergreen Marine ferry and the island behind them as Ashleigh accelerated directly onto the milepost-zero entrance ramp of Interstate 96 East.
 
 Johnny woke up his laptop screen. He highlighted the entire three-page document he had written on the boat, copied it, and pasted it into his text-to-speech engine. He reached up and plugged a 3.5mm auxiliary cable into the headphone jack, bridging his laptop directly into the van's internal intercom system so Ashleigh could hear it through the bulkhead speakers.
 
@@ -1295,19 +1295,21 @@ Then came the hammer drop.
 
 Amanda’s grip on his chest tightened like a vise. Through the Poly-Shield partition, Ashleigh’s knuckles went bone-white on the steering wheel. Victoria’s eyes darkened into a terrifying, icy rage. The sheer, audacious scale of the lie was staggering.
 
-By the time the laptop finished reading the manifesto, they were crossing the flat, agricultural expanse of the <say as="Skaj-it">Skagit</say> Valley, approaching the town of Burlington where State Route 20 intersected with Interstate 5.
+By the time the laptop finished reading the manifesto, they had already blown past the Whitney interchange—where the lone completed southwest spur of Interstate 296 peeled away toward Conway, its cancelled northern and eastern beltway arcs leaving eastbound drivers zero way around the dense skyscraper core of Meridian City. Ahead of the windshield, Interstate 96 pitched upward onto the aging, oxidized dark-green steel deck of the downtown viaduct.
 
-Johnny tapped Amanda’s arm and gestured to his laptop. "I need to use the restroom."
+Ashleigh eased onto the brakes as midday port trucks and commuter sedans compressed into a sluggish, bumper-to-bumper crawl sixty feet above the city streets, the heavy tires thumping rhythmically across the open steel expansion grates. Built in the late fifties like Boston's old elevated Central Artery, the double-decked green steel structure—and its towering, bottlenecked elevated interchange with Interstate 5 dead ahead—was a permanent monument to municipal cold feet; Meridian planners had spent the nineties drafting grand blueprints to bury both elevated interstates in downtown tunnels, only to get scared away for good once they watched Boston's tunnel costs balloon billions of dollars out of control.
 
-"Ashleigh, pull off in Burlington," Victoria commanded over the intercom. "Find the public library."
+For twenty-five slow minutes, Ashleigh calmly worked the heavy van through the creeping elevated merge above the I-5 deck until the lanes finally broke free down the eastern ramp, sweeping past the outer Eldridge County suburbs. As they approached the Sedro-Woolley exit twelve miles west of the freeway's end, Johnny tapped Amanda’s arm and gestured to his laptop. "I need to use the restroom."
 
-A few minutes later, the Holt Workmaster pulled into the quiet parking lot of the Burlington Public Library. Ashleigh killed the pressure seal. Amanda quickly slipped the RespiraCore Compressor cannula back over Johnny's ears, protecting his lungs from the heavy valley air before the doors even opened.
+"Ashleigh, take the Sedro-Woolley exit," Victoria commanded over the intercom. "Find the public library."
+
+A few minutes later, the Holt Workmaster pulled off Interstate 96 into the quiet parking lot of the Sedro-Woolley Public Library. Ashleigh killed the pressure seal. Amanda quickly slipped the RespiraCore Compressor cannula back over Johnny's ears, protecting his lungs from the heavy valley air before the doors even opened.
 
 With the effortless, practiced routine of a twin sister who had done this a million times, Amanda helped him transfer to his chair, escorted him into the building, navigated the accessible stall, and got him safely back out to the van. It was dignified, fast, and entirely built on mutual trust—the exact opposite of how Vanessa had handled his care.
 
-Once he was out of the chair, his RespiraCore Compressor packed away, and safely tucked back into Amanda's arms inside the depressurized airlock, Ashleigh put the van back in gear.
+Once he was out of the chair, his RespiraCore Compressor packed away, and safely tucked back into Amanda's arms inside the depressurized airlock, Ashleigh put the van back in gear and accelerated onto Interstate 96 East for its final twelve miles of divided concrete.
 
-They passed through Sedro-Woolley, the official gateway to the North Cascades, and the road finally began to pitch upward. The flat agricultural valley disappeared, replaced by the towering, jagged walls of the mountain range.
+At Birdsview, the federal freeway abruptly ran out. In the original nineteen-fifties interstate master plan, Interstate 96 had been drawn to punch straight through the North Cascades and run across the northern tier all the way east to Duluth, Minnesota, to terminate at Interstate 35—an ambition that died against sheer Cascade granite and winter avalanche chutes before a single mountain tunnel was bored. Ashleigh eased off the throttle at the Birdsview merge as four divided freeway lanes funneled cleanly down onto two-lane State Route 20 East, and the valley floor finally began to pitch upward toward the towering, jagged walls of the mountain range.
 
 Vanessa had used his physiological need for high-altitude air as a weapon, gaslighting him into believing his own biology was a weakness. But as Johnny watched the massive, snow-capped peaks rise outside the reinforced glass of the van, safely breathing the custom atmosphere his family had built just for him, he knew the truth.
 
@@ -1355,7 +1357,7 @@ She had absolutely no idea that Victoria was already in the back of a speeding v
 
 #### The Gateway
 
-The Holt Workmaster van hummed steadily along the two-lane asphalt of State Route 20. The flat, sprawling farmland of the Skagit Valley had slowly given way to towering evergreens, the road winding parallel to the cold, rushing waters of the Skagit River.
+The Holt Workmaster van hummed steadily along the two-lane asphalt of State Route 20. Behind them, the rattling green steel viaducts of Meridian City and the outer Eldridge County suburbs had long since given way to towering evergreens, the road winding parallel to the cold, rushing waters of the Skagit River.
 
 Ashleigh kept the speedometer locked at exactly sixty miles per hour. The tension that had choked the van for the last four hours was finally beginning to bleed out into the background hum of the heavy tires.
 
@@ -2081,7 +2083,7 @@ The desk was completely buried under stacks of paper: seating charts, WSDOT high
 
 She leaned forward, resting her elbows on the desk, treating him not as a dependent, but as her brilliant, analytical Second-in-Command.
 
-"I have the civilian logistics locked down," Victoria continued, her eyes sharp. "But I need your eyes on the internal timeline. WSDOT is predicting a late November closure. Based on Morgan's telemetry today, do we trust their timeline? Or do I need to order Emma's perimeter crew to start moving the heavy, non-perishable equipment down to the Mount Vernon storage units next week just in case the weather turns?"
+"I have the civilian logistics locked down," Victoria continued, her eyes sharp. "But I need your eyes on the internal timeline. WSDOT is predicting a late November closure. Based on Morgan's telemetry today, do we trust their timeline? Or do I need to order Emma's perimeter crew to start moving the heavy, non-perishable equipment down to the Meridian City storage units next week just in case the weather turns?"
 
 Johnny’s fingers hovered over his mechanical keyboard, a profound sense of purpose settling into his chest. This was his domain. He wasn't just surviving the mountain; he was helping to command it. He looked at the WSDOT timeline, cross-referenced it with the flawless 1018 millibar reading Morgan had just shown him, and began to type.
 
@@ -2109,7 +2111,7 @@ Victoria leaned forward, folding her hands over her own paperwork. "Walk us thro
 
 Diana opened the ledger, the pages dense with handwritten columns and vendor manifests. "Phase one: The Centennial Gala. Four hundred VIPs. I have the venison sourced, the chanterelles are foraging on schedule, and the Seattle distributors are driving up three pallets of Château St. Claire and Highland Crest 18 on October 28th."
 
-"Let them drink as much as they can physically stomach on Halloween night," Victoria said, her voice dropping into its cold, administrative register. "But at 08:00 hours on November 1st, I want Emma’s perimeter crew loading every single remaining bottle back onto the outbound box trucks. I want it transported down to the secure storage units in Mount Vernon."
+"Let them drink as much as they can physically stomach on Halloween night," Victoria said, her voice dropping into its cold, administrative register. "But at 08:00 hours on November 1st, I want Emma’s perimeter crew loading every single remaining bottle back onto the outbound box trucks. I want it transported down to the secure storage units in Meridian City."
 
 "Agreed," Diana nodded, marking a red line through the distributor manifest.
 
@@ -3221,17 +3223,17 @@ Amanda shifted in her seat, her protective instinct flaring up again, but before
 
 Emma was the oldest of the younger Whitaker cousins, and her mind was an absolute steel trap for logistics. She reached into her canvas jacket pocket and pulled out a neatly folded, multi-colored grid of papers. She smoothed them out flat on the oak wood.
 
-"We use the maritime barrier against her," Emma said, tapping the center of the paper. "She's trapped in Friday Harbor, Johnny. She doesn't have a car, which means she is entirely a slave to the Evergreen Marine ferries and <say as="Skaj-it">Skagit</say> Transit."
+"We use the maritime barrier against her," Emma said, tapping the center of the paper. "She's trapped in Friday Harbor, Johnny. She doesn't have a car, which means she is entirely a slave to the Evergreen Marine ferries, EMTA, and NSTA."
 
 Emma looked down the table, meeting Johnny's eyes.
 
-"I ran her route," Emma explained, her finger tracing a line across the printed schedules. "The absolute earliest boat she can catch off the island is the 5:40 AM Evergreen sailing. If she makes all three of her bus transfers perfectly without a single delay, she doesn't pull into the Bellingham Transit Station until 11:30 AM. From there, she has to catch the local WTA bus. The absolute earliest she can physically walk through the doors of the Cascade Center is 12:35 PM. That is her geographical limit."
+"I ran her route," Emma explained, her finger tracing a line across the printed schedules. "The absolute earliest boat she can catch off the island is the 5:40 AM Evergreen sailing. If she makes all three of her bus transfers perfectly without a single delay, she doesn't pull into the Bellingham Transit Station until 11:30 AM. From there, she has to catch the local NSTA bus. The absolute earliest she can physically walk through the doors of the Cascade Center is 12:35 PM. That is her geographical limit."
 
 A collective murmur of realization swept across the table. Morgan and Clara exchanged an impressed look.
 
 "So we shift our timeline," Amanda said, catching on immediately, her posture relaxing. "We leave the mountain early. We book your appointments for 9:00 AM."
 
-"Exactly," Emma nodded, folding the schedules back up. "We establish a massive, four-hour buffer. By the time her first bus even crosses the Skagit county line, you are already in the doctor's office. By the time she steps off the bus at the clinic for her afternoon appointment, we are already back in the Holt Workmaster and halfway up the Skagit Gorge."
+"Exactly," Emma nodded, folding the schedules back up. "We establish a massive, four-hour buffer. By the time her express bus even clears the elevated I-5 viaduct in Downtown Meridian and crosses the Whatcom County line, you are already in the doctor's office. By the time she steps off the bus at the clinic for her afternoon appointment, we are already back in the Holt Workmaster and halfway up the Skagit Gorge."
 
 Emma offered a fierce, reassuring smile. "She’ll never even see our taillights, Johnny. The math makes it impossible."
 
@@ -3880,7 +3882,7 @@ The second course—a delicate, savory tartlet of local Dungeness crab topped wi
 
 Victoria Vance took a sip of her sparkling water. She was perfectly aware that ruling a mountain required more than just iron gates and offshore bank accounts; it required a deep, cynical understanding of Washington State politics.
 
-<say as="Wot-kum">Whatcom</say> and <say as="Skaj-it">Skagit</say> Counties were not populated by fools. The local governments knew exactly how much wealth was sitting at the top of Prospector Road. If Victoria simply walled herself off and acted like a hostile tyrant, the county commissioners would eventually find a way to bleed her—through aggressive property tax reassessments, zoning warfare, or environmental inspections.
+<say as="Wot-kum">Whatcom</say> and Eldridge Counties were not populated by fools. The local governments knew exactly how much wealth was sitting at the top of Prospector Road. If Victoria simply walled herself off and acted like a hostile tyrant, the county commissioners would eventually find a way to bleed her—through aggressive property tax reassessments, zoning warfare, or environmental inspections.
 
 So, Victoria didn't fight the local government. She quietly subsidized it.
 
@@ -4116,7 +4118,7 @@ Sarah nodded sharply from the other bed. "Diana’s right. Vanessa isolated him 
 
 Victoria turned away from the monitor. She walked over to the bed, kneeling down so she was at eye level with Johnny. She reached out, placing a firm, warm hand over his trembling fingers on the keyboard.
 
-"Listen to me, Johnny," Victoria said, her voice dropping into a register of absolute, unbreakable conviction. "Vanessa Hayes is currently sitting in a concrete cell in <say as="Skaj-it">Skagit</say> County. Saturday, when the WSDOT gate drops, she will be officially cut off from our world entirely. She is never going to touch you again. She is never going to speak to you again. I am going to build a legal wall around her so high she will spend the rest of her life suffocating behind it."
+"Listen to me, Johnny," Victoria said, her voice dropping into a register of absolute, unbreakable conviction. "Vanessa Hayes is currently sitting in a concrete cell in Eldridge County. Saturday, when the WSDOT gate drops, she will be officially cut off from our world entirely. She is never going to touch you again. She is never going to speak to you again. I am going to build a legal wall around her so high she will spend the rest of her life suffocating behind it."
 
 Victoria gently squeezed his hand.
 
@@ -5648,7 +5650,7 @@ Victoria sighed, rubbing her temples. "The vintage Bordeaux and the summer champ
 
 "Fifty cases of it," Diana confirmed. "And it’s sitting right against the outer bedrock wall. If the ambient temperature down there drops below freezing because Morgan has to reroute the boiler heat to the primary living quarters, those bottles will freeze, pop their corks, and we lose forty thousand dollars in liquid assets."
 
-"It has to go down the mountain," Victoria decided instantly. "We cannot afford to heat a cellar just to babysit wine, and I won't let it freeze. We need to extract it to the secure climate-controlled storage facility in Mount Vernon."
+"It has to go down the mountain," Victoria decided instantly. "We cannot afford to heat a cellar just to babysit wine, and I won't let it freeze. We need to extract it to the secure climate-controlled storage facility in Meridian City."
 
 Before Victoria could even outline the extraction plan, the heavy iron front doors of the Keep opened.
 
@@ -5668,7 +5670,7 @@ Victoria didn't flinch. She simply processed the data. The mountain had spoken, 
 
 She turned to Diana. "We load your bulk survival rations into the vans at the Ross Dam Trailhead."
 
-She looked at Morgan. "We load the fifty cases of vintage wine into the empty vans and send them straight down to the Mount Vernon storage facility."
+She looked at Morgan. "We load the fifty cases of vintage wine into the empty vans and send them straight down to the Meridian City storage facility."
 
 Finally, Victoria looked at Johnny. "I need you to coordinate the exact timing of the lowland delivery trucks. They cannot be waiting in that freezing trailhead parking lot for more than ten minutes. You time their arrival with Emma’s Kodiak down to the absolute minute."
 
@@ -5706,7 +5708,7 @@ As Emma rounded the final, sweeping curve toward Milepost 134, the expansive, sn
 
 The first Mountain Summit of the season had officially convened.
 
-Waiting on the paved, frozen ice rink of the civilian side were three idling commercial vehicles: an Aero-Transit step-van, a heavy Pro-Serve Foodways flatbed, and an armored, climate-controlled transport from the Mount Vernon secure storage facility. The lowland drivers were huddled in their cabs, terrified of the wind shear.
+Waiting on the paved, frozen ice rink of the civilian side were three idling commercial vehicles: an Aero-Transit step-van, a heavy Pro-Serve Foodways flatbed, and an armored, climate-controlled transport from the Meridian City secure storage facility. The lowland drivers were huddled in their cabs, terrified of the wind shear.
 
 But on the mountain side of the steel, the Brotherhood was already gathered.
 
@@ -5730,11 +5732,11 @@ Maya popped the heavy vacuum seals. The freezing air was instantly filled with t
 
 The NCI watchmen, who had been surviving on canned beans in a freezing construction trailer for three days, looked like they were ready to drop to their knees and worship the Poly-Store Bin. The food wasn't just lunch; it was the Vanguard's currency, their way of cementing the psychological anchor of the Air-Gap.
 
-While the mountain men tore into the sourdough, Ashleigh and Megan marched across the icy parking lot to the armored Mount Vernon transport truck.
+While the mountain men tore into the sourdough, Ashleigh and Megan marched across the icy parking lot to the armored Meridian City transport truck.
 
 The driver rolled down his window, shivering uncontrollably.
 
-"Manifest transfer," Ashleigh yelled over the howling wind, pulling a clipboard from her jacket. "Fifty cases of commercial vintage. You need to keep the cargo bay at exactly fifty-five degrees all the way to <say as="Skaj-it">Skagit</say> County, or the corks will pop."
+"Manifest transfer," Ashleigh yelled over the howling wind, pulling a clipboard from her jacket. "Fifty cases of commercial vintage. You need to keep the cargo bay at exactly fifty-five degrees all the way down into Eldridge County, or the corks will pop."
 
 The driver looked at the twenty-three-year-old girl, then at the towering, terrifying avalanche chutes above them. He signed the manifest with a shaking hand.
 
