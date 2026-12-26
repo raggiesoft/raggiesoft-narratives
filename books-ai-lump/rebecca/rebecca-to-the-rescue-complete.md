@@ -126,7 +126,7 @@ Preston let out a soft, sleepy hum of contentment and tapped two gentle fingers 
 
 ## Chapter 2: Lab Partners
 
-### Front Table by the Aisle
+### Part 1: Front Table by the Aisle
 
 **Date:** 2020-10-15 at 10:15 America/Los_Angeles
 
@@ -206,13 +206,115 @@ In the wide archway between the dining room and the kitchen, Rebecca caught her 
 
 ![Under the warm amber Mission stained-glass pendant in the Fletchers' craftsman dining room—with the brushed-steel family lockbox resting on the oak sideboard and the backyard garden visible beyond the patio glass—fifteen-year-old Preston sits in his chrome folding wheelchair holding up a hand-drawn green plant-cell biology card beside polite classmate Kendra Sloane while nineteen-year-old Rebecca and their parents Evelyn and Martin smile warmly with mugs of hot chocolate.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c002-p001-dining-table-hot-chocolate-flashcards.jpg#fullwidth)
 
+### Part 2: Tomato Stakes and Two Taps
+
+**Date:** 2022-05-13 at 13:20 America/Los_Angeles
+
+#### 1:20 PM — Step Four on His Graph
+
+By the spring of eleventh grade, Kendra Sloane knew almost as many of Preston's hand signs and armrest rhythms as his big sister Rebecca did.
+
+Nobody had assigned her to learn them, and she had never treated it like charity work. Across eighteen months of eating lunch together by the courtyard windows at Eldridge High, riding beside his wheels down crowded rainy corridors between bells, and trading flash cards around the Fletchers' honey-oak dining table on Sunday afternoons, Kendra had simply paid attention because Preston was her favorite person in their class. She knew one crisp fingernail tap against his black vinyl armrest meant *yes*, two quick taps meant *no* or *hold on*, two gentle fingers against her sleeve meant *I'm right here*, and a bright rising hum meant he had spotted the answer on a lab sheet ten seconds before everybody else.
+
+On the second Friday of May, regular chemistry instructor Mrs. Alvarez was out with laryngitis, leaving a brisk, silver-haired district substitute named Mr. Harmon pacing down the center terrazzo aisle with an attendance clipboard tucked under his elbow.
+
+Stopping beside the blue wheelchair emblem on the front black-epoxy lab station—where sixteen-year-old Preston had just finished plotting twelve clean acid-base titration points in sharp blue pencil while Kendra rinsed their glass burette at the table sink—Mr. Harmon glanced once at Preston's chrome spokes and silent focus, then looked straight across the tabletop at Kendra as though Preston weren't sitting two feet in front of him.
+
+"Miss Sloane," the substitute said in the loud, over-enunciated voice unfamiliar adults sometimes used around a wheelchair. "Since your partner is non-speaking, does an instructional aide come down from the resource room to sign off his lab calculations, or am I just marking his name down for observation credit on yours?"
+
+Heat pricked instantly behind Preston's ears, his pencil pausing above the seventh grid square. Every disabled kid in public school knew that stinging sensation of watching a grown-up talk across the top of his head like he was furniture.
+
+Before Preston could even set his pencil down, Kendra clicked the burette clamp shut, dried both hands calmly on a paper towel, and stood straight beside his right wheel. She didn't shout, didn't roll her eyes, and didn't make a dramatic scene that would turn twenty-eight juniors around in their stools to stare at Preston. Her voice stayed steady, polite, and immovable.
+
+"Preston doesn't get observation credit, Mr. Harmon—he runs all the molarity math for our bench," Kendra said clearly, turning slightly so her posture invited the teacher to look directly at Preston rather than at her. "Being non-verbal just means he doesn't speak words out loud. He hears every single thing you say, and if you check step four on his sheet right there, he caught the equivalence curve before half the room finished measuring."
+
+![Inside the bright Eldridge High School science classroom on a sunny May afternoon, sixteen-year-old Kendra Sloane in a soft teal cardigan over a plum tee stands calmly and loyally beside sixteen-year-old Preston Fletcher's chrome folding wheelchair at the accessible front black-epoxy lab table, gesturing toward Preston's hand-plotted titration graph as an older male substitute teacher with a clipboard looks down in respectful realization.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c002-p002-eleventh-grade-dignity-and-nonverbal-fluency.jpg#fullwidth)
+
+Mr. Harmon blinked, looking down past Preston's wire-rimmed glasses at the crisp, ruler-straight logarithmic S-curve plotted neatly across Preston's graph paper, complete with three balanced neutralization equations penciled cleanly along the bottom margin in Preston's own careful block handwriting.
+
+Preston sat straighter against his backrest, tapped two calm fingers beside the red equivalence dot at *pH 7.00*, and offered the substitute a polite, composed nod.
+
+"Oh—well. That is exceptionally clean work, Mr. Fletcher," Mr. Harmon said, clearing his throat slightly as genuine respect replaced his assumptions and he initialed Preston's top corner directly. "Carry on, both of you."
+
+As soon as the substitute walked back toward the whiteboard, Kendra sat back down on her metal lab stool and bumped her sneaker gently against the bottom rubber tip of Preston's right footplate with a quiet, shared grin. Preston smiled back so wide his cheeks ached, tapping two grateful beats against his armrest.
+
+Twenty minutes later, when the final dismissal bell rang and they walked out together along the covered concrete walkway toward the afternoon bus loop, three loud junior varsity cheerleaders cutting ahead toward the parking lot giggled behind cupped palms—one of them muttering a careless, mean remark loud enough to carry over the rain gutters about how Kendra's teal cardigan pulled snug around her waist.
+
+Kendra didn't snap back. Her smile simply dimmed half a shade, her shoulders drawing subtly inward as her free hand tugged the hem of her cardigan an inch lower over her jeans.
+
+Rolling right beside her at the exact pace of her sneakers, Preston saw the hurt flicker across her face immediately.
+
+Braking smoothly under the dry overhang clear of the crowd, Preston reached sideways from his right armrest and gave the back of Kendra's wrist two soft, steady taps—the exact comforting two-tap signal Rebecca had always given him during summer thunderstorms since they were little kids. When Kendra looked down at him in surprise, Preston unzipped the front insulated pocket of his school pouch, pulled out the big homemade chocolate-chip oatmeal cookie his mom had wrapped in wax paper for his afternoon snack, broke it cleanly in half, and held the bigger half straight up toward her with a warm, encouraging hum.
+
+The tight hurt around Kendra's mouth melted completely away. Taking the half cookie gently from his fingers, she let out a soft, genuine laugh and wiped one damp corner of her eye quickly with her thumb.
+
+"You're the best friend in this whole school, Pres, you know that?" Kendra said softly, eating her half beside him while the rain drizzled harmlessly beyond the concrete eaves. "Nobody around you ever makes anybody feel small."
+
+Preston hummed warmly in agreement, tapping his chest and pointing right back at her—because with Kendra, he felt the exact same way.
+
+***
+
+#### 10:45 AM, Saturday, May 14 — Twine on the Raised Cedar Beds
+
+The next morning broke clear and sixty-four degrees across western Eldridge County, filling the Fletchers' backyard stone terrace with the smell of damp cedar bark, blooming apple espalier, and crushed sweet basil.
+
+Home from her junior engineering finals down in Seattle for the weekend, twenty-year-old Rebecca knelt in faded jeans beside the second thirty-inch-high raised vegetable bed with a spool of soft jute garden twine while sixteen-year-old Preston parked his chrome wheelchair squarely along the smooth flagstone aisle and sixteen-year-old Kendra stood happily across the cedar corner in old sneakers and a faded Eldridge High spirit tee, holding a five-foot bamboo stake plumb upright in the dark compost.
+
+"Hold that stake right on that mark, Kendra—Preston's got the figure-eight loop," Rebecca coached cheerfully, pushing her black rectangular glasses up her nose with the back of a soil-dusted wrist.
+
+Working together in easy, unhurried rhythm while wild bumblebees hummed lazily through the blueberry blossoms behind them, Kendra steadied the green Sungold tomato stem gently between two fingers so Preston's stiff morning grip could pass the soft jute loop around the bamboo cane without bruising a single leaf.
+
+"Figure-eight loose on the stem, tight on the stake—got it!" Kendra grinned when Preston tugged the knot home and gave a triumphant little chirp, holding up her dirt-smudged palm for a high-five that Preston slapped cleanly.
+
+Out through the flush glass patio doors stepped Evelyn carrying a frosted glass pitcher of fresh lemonade alongside Martin, who rested comfortably with his canvas lumbar brace hidden beneath an untucked flannel shirt. Watching Kendra laugh naturally at Preston's jokingly exaggerated brow-wipe gesture—reading his playful <sgn>Hard labor out here!</sgn> mime without needing a single word translated—Evelyn set the tray on the wooden patio table and rested a warm hand on Rebecca's shoulder.
+
+"Look at the two of them," Evelyn murmured affectionately to her daughter while Kendra poured Preston's lemonade glass first and handed it carefully into his right hand before pouring her own. "When Preston started high school without spoken words, I used to lie awake worrying he'd spend four years eating lunch all by himself."
+
+"Not a chance with Kendra around," Rebecca smiled warmly, watching her little brother beam across the tomato leaves at the girl who always matched his pace. "She treats him like an equal every minute of the day. Honestly, Mom, she's pure gold."
+
+### Part 3: Caps on the Backyard Terrace
+
+**Date:** 2023-06-10 at 15:30 America/Los_Angeles
+
+#### 3:30 PM — Class of Twenty-Three
+
+June sunshine poured warm gold across the flagstones of the backyard terrace, glinting off the silver *2023* tassels hanging from two matching navy-blue graduation mortarboards.
+
+Two hours earlier inside the packed gymnasium at Eldridge High School, when the senior processional march started moving faster down the center floor runner than manual push-rims could comfortably turn around the folding-chair corners, seventeen-year-old Kendra Sloane hadn't let the gap open by six inches. Even though *Sloane* sat eleven rows behind *Fletcher* in the alphabet, Kendra had arranged weeks ago with the senior class vice principal to serve as peer stage marshal for row six—walking calmly in her flowing navy gown at the exact unhurried rolling cadence of Preston's wheels all the way up the portable aluminum stage ramp so he crossed under the rafters with a friend right beside him while Martin, Evelyn, Rebecca, and Rebecca's new husband Matt cheered from the front accessible bleacher cutout.
+
+Now, back home out behind the flush glass dining-room doors where cedar smoke and sizzled garlic butter drifted off Martin's stainless grill, the whole back yard felt bright enough to burst.
+
+At the open left end of the outdoor wooden dining table—right next to the thriving thirty-inch raised cedar strawberry and snap-pea beds he had helped plant since childhood—Preston sat beaming in his chrome folding wheelchair with his shiny embossed Eldridge High diploma folder propped proudly against a platter of fresh backyard strawberry shortcake. Standing right beside his right armrest with her navy graduation gown unzipped over a sunny floral summer top and one arm looped affectionately around Preston's shoulders, seventeen-year-old Kendra laughed as a sudden backyard breeze flipped Preston's silver *2023* tassel straight across the bridge of his wire-rimmed glasses.
+
+Without a trace of fuss, Kendra reached over gently, smoothed the silver cord back onto the right side of his cap—the graduate side—and held up two fingers toward twenty-two-year-old Rebecca's mPhone camera lens.
+
+"Hold right there, graduates—chin up half an inch, Pres!" Rebecca called happily, crouching slightly by the corner of the raised strawberry bed in a light summer linen blouse and her black rectangular glasses to frame the cedar garden, the sunny ranch eaves, and both beaming seniors in one wide shot.
+
+![Out on the sunny zero-step flagstone backyard terrace of the Fletchers' sage-green craftsman ranch house beside the stainless barbecue grill and lush raised cedar vegetable beds, seventeen-year-old Preston Fletcher in his chrome folding wheelchair and seventeen-year-old Kendra Sloane wear matching navy-and-silver Eldridge High School graduation caps and gowns, beaming arm-in-arm behind a strawberry graduation cake on the wooden patio table while twenty-two-year-old Rebecca snaps their photo and proud parents Evelyn and Martin Fletcher applaud.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c002-p003-senior-graduation-backyard-terrace-bbq.jpg#fullwidth)
+
+*Click.*
+
+Preston let out a bright, triumphant cheer from deep in his chest, tapping his diploma case twice before turning immediately to give Kendra a big one-armed hug around the waist. Kendra hugged him straight back, resting her cheek fondly against the side of his mortarboard for a second while Evelyn clapped misty-eyed beside the patio table and Martin lifted his spatula in salute from the grill.
+
+"Three years of biology flash cards, titration graphs, and soggy bus loops—we officially survived high school, Pres!" Kendra laughed warmly, pulling out the wooden patio chair beside his wheel so they could sit side by side as Evelyn sliced thick squares of white graduation cake topped with red berries picked off the raised beds that very morning.
+
+Sitting down across the cedar tabletop beside Matt—whom Rebecca had married four months earlier after graduating from Northwest Pacific University, already dreaming of saving her systems-consulting checks for a quiet wooded acre with room for beehives and raised beds of her own someday—Rebecca slid her mPhone across the table so Preston and Kendra could swipe through the graduation photos together.
+
+Preston zoomed happily in on the third frame, tapping Kendra's smiling face and then his own cap tassel before flashing Rebecca two emphatic thumbs-up and signing a quick, joyful <sgn>Best day ever!</sgn>
+
+"Wait until August when you both turn eighteen," Kendra smiled over her slice of strawberry cake, looking warmly around the table from Preston to Evelyn, Martin, and Rebecca. "I start my summer receptionist hours next week, and once fall gets here, Preston and I are going to show everybody how awesome the Class of Twenty-Three does out in the real world."
+
+"One milestone at a time, you two," Martin chuckled fondly, setting a platter of grilled salmon onto the center trivet without twisting his back and resting a proud fatherly hand on Preston's shoulder. "Today belongs to enjoying those diplomas."
+
+Out over the raised cedar beds, an orange swallowtail butterfly drifted lazily through the June sunshine across the strawberry leaves while Preston clinked his lemonade glass gently against Kendra's—surrounded by family, safe in his own back yard, with the whole wide summer stretching bright and open ahead of them.
+
 ## Chapter 3: Affordable Apartments
 
 ### Part 1: Eighteen and Moving Out
 
 **Date:** 2023-09-16 at 14:00 America/Los_Angeles
 
-![Around the warm honey-oak craftsman dining table in front of the wide flush glass patio doors overlooking the backyard stone terrace, BBQ grill, and raised cedar vegetable garden in Eldridge County, eighteen-year-old Kendra Sloane in her plum t-shirt and jeans leans forward with a warm, respectful smile beside Preston Fletcher in his folding chrome wheelchair while pitching affordable church apartments to Evelyn and Martin Fletcher, twenty-two-year-old Rebecca, and Matt Caldwell in his tight light-blue dress shirt.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c003-p001-kendra-affordable-apartment-pitch.jpg)
+![Around the warm honey-oak craftsman dining table in front of the wide flush glass patio doors overlooking the backyard stone terrace, BBQ grill, and raised cedar vegetable garden in Eldridge County, eighteen-year-old Kendra Sloane in her plum t-shirt and jeans leans forward with a warm, respectful smile beside Preston Fletcher in his folding chrome wheelchair while sharing plans for their first apartment together with Evelyn and Martin Fletcher, twenty-two-year-old Rebecca, and Matt Caldwell.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c003-p001-kendra-affordable-apartment-pitch.jpg)
 
 #### 2:00 PM — Eighteen and Moving Out
 
@@ -220,7 +322,7 @@ Steam drifted up from six ceramic mugs beneath the amber Mission stained-glass l
 
 Three weeks earlier, Preston had blown out eighteen candles on a chocolate sheet cake at this very table. Alongside his cerebral palsy and autism, her little brother processed multi-step paperwork and money concepts at a much gentler, trusting pace, and since both Mom's and Dad's backs had given out years ago, Rebecca had been the one handling Preston's physical lifts, bathing transfers, toileting, and dressing routines ever since her mid-teens. Even after marrying Matt seven months ago, Rebecca had driven back across Eldridge County nearly every morning and evening to help her brother before and after work while Mom, Dad, and Rebecca met with their family elder-and-disability attorney in Meridian City to set up a joint adult guardianship and conservatorship—empowering all three of them to protect Preston's finances and contracts now that the calendar called him a legal adult. The signed petition was already filed downtown at Eldridge County Superior Court, waiting only on the routine October docket date four weeks away.
 
-At the open left end of the table, eighteen-year-old Preston sat straight and proud in his chrome folding wheelchair in a freshly ironed blue button-collar shirt, beaming beside Kendra Sloane. Across three years at Eldridge High School—from sophomore biology flash cards through senior graduation in June—Kendra had been a fixture at Sunday dinners, always wiping her sneakers at the door, always matching Preston's rolling pace, and patiently learning his main non-verbal gestures, head nods, and armrest taps so she never looked impatient around his silence.
+At the open left end of the table, eighteen-year-old Preston sat straight and proud in his chrome folding wheelchair in a freshly ironed blue button-collar shirt, beaming beside Kendra Sloane. Across three years at Eldridge High School—from sophomore biology flash cards and junior chemistry labs right up to walking across the June graduation ramp side by side—Kendra had become family in everything except last name, always wiping her sneakers at the door, always matching Preston's rolling pace, and reading his non-verbal gestures, vocal hums, and armrest taps as naturally as his own sister.
 
 Today, wearing neat blue jeans and her familiar heather-plum t-shirt, Kendra folded both hands politely in front of her coffee mug and looked steadily across the table at Evelyn, Martin, and Rebecca.
 
@@ -236,7 +338,7 @@ Rebecca blinked, looking intuitively from Kendra over to Matt beside her.
 
 Rebecca had visited Mount Horeb Tabernacle three times since marrying Matt seven months ago. Whenever she drove up Interstate 96 East past the Birdsview merge onto the year-round plowed stretch of State Route 20 to meet Matt for lunch or attend an occasional Sunday service, the 1960s concrete building tucked into the five-thousand-two-hundred-foot granite bench ten miles west of the Ross Dam winter gate had struck her as quirkily dated yet completely ordinary. Open-air geometric concrete breeze blocks let pine-scented mountain air blow straight across the red carpet around the gift cases and coffee carafes on the ground floor; vintage cream-enamel escalators carried smiling families in Sunday sweaters down one level into Founders Commons beside the state-licensed elementary and middle school doors; and a second tall escalator dropped down into the wood-paneled pews and amber floral chandeliers of Cleft Rock Sanctuary. To Rebecca, it was simply a slightly old-fashioned Protestant mountain church that happened to be built downward into granite bedrock instead of upward with a steeple.
 
-Beside her, Matt shifted his broad, gym-thickened shoulders inside a light-blue dress shirt whose collar button strained tight against his ruddy neck. Taking a slow sip of black coffee, he set his mug down and offered Martin and Evelyn an easy, reassuring nod.
+Beside her, Matt set his coffee mug onto its saucer in his pressed light-blue Oxford shirt and offered Martin and Evelyn an easy, reassuring nod.
 
 "Honestly, Martin, it's a solid setup," Matt said smoothly. "The gold passenger elevator right next to the gift shop is completely flush with the lobby carpet—no steps anywhere—and WSDOT keeps our side of Route 20 open twelve months a year while the church plow clears our switchbacks. Plus I'm right there in the administrative offices Monday through Friday. If Pres ever needs a ride down into Meridian City or forgets a jacket, I'm under the exact same roof."
 
@@ -252,7 +354,7 @@ Martin looked across at Evelyn, then exhaled a long, fond breath, reaching over 
 
 "Just promise you'll video-call us so we can see his face the second you two get settled tomorrow afternoon," Evelyn said, blinking back proud, misty eyes as she stood to hug Preston around the shoulders while Preston tapped two affectionate beats against her sleeve.
 
-"Every weekend!" Kendra beamed warmly across the oak table, saying every right word in every right cadence while Rebecca raised her mug with a genuine big-sister smile—not a single person around the craftsman lamp imagining that the place they had just agreed to was anything other than an affordable church apartment.
+"Every single weekend!" Kendra beamed warmly across the oak table, squeezing Preston's forearm affectionately as he tapped two joyful beats against her wrist. Rebecca raised her ceramic mug in a proud big-sister toast—already promising to bake two loaves of warm cinnamon-apple bread to bring up for their very first Saturday morning in their own place.
 
 ### Part 2: Behind the Brass Key
 
@@ -328,7 +430,7 @@ The blue jeans, sneakers, and soft plum t-shirt she had worn to his parents' din
 
 Rolling half a turn toward her on the bare concrete, Preston let out a small, anxious vocalization, pointed upward toward the ceiling where the gift shop and administrative offices sat four floors overhead, and tapped his ring finger where a wedding band sat—his gesture for his brother-in-law Matt: <sgn>Upstairs to Matt and the gift shop?</sgn>
 
-Kendra spun away from the lighted mirror and walked back toward the white bathroom door, crossing both arms tight across her chest. Every trace of the patient tenth-grade lab partner—every warm *"Mr. and Mrs. Fletcher"* from his mother's oak dining room—had vanished off her face as cleanly as chalk wiped off a board, leaving only a sour, hard-eyed sneer.
+Kendra spun away from the lighted mirror and walked back toward the white bathroom door, crossing both arms tight across her chest. Every trace of the loyal high-school best friend who had stood up to substitute teachers for his titration graph and walked beside his wheels at June graduation had vanished behind ten summer weeks of Mount Horeb indoctrination, leaving a hard, unfamiliar stranger glaring back at him under the buzzing basement bulb.
 
 "Stop waving your hands at me—you aren't working in the gift shop, Preston," Kendra snapped, her voice echoing cold off the cinderblock mortar. "Nobody un-elevated gets carpet or nice quarters down here until you start fathering children for the Tabernacle and earn honors—and you aren't riding that gold elevator back upstairs without a key. So lock your wheels out of my way by the wall and keep quiet."
 
@@ -904,7 +1006,7 @@ Rolling him past the vertical wooden ladder that climbed to her second-story tur
 
 Supporting him with the same calm, practiced lift she had handled every morning and night since her mid-teens after Mom's and Dad's backs gave out—helping him safely onto the transfer bench to peel off his freezing shirt, chinos, and soggy socks straight into the open washer drum before drying him off and wrapping thick dry terrycloth securely around his shoulders and legs—Rebecca settled him gently back onto the towel-lined wheelchair cushion. Then she quickly swapped out of her own rain-heavy flannel and jeans, wrapping up in a heavy bath sheet and a dry oversized sleep cardigan from the back hook before tossing her wet clothes into the drum on top of his, adding detergent, and tapping the illuminated start pad.
 
-Ten minutes later, with warm air humming gently from the compact white stove at the threshold of the fairy-lit glass sunroom and dry bath wraps keeping the chill off, Preston sat in his towel-lined wheelchair turning a mug of warm spiced cider between his hands, finally able to breathe easily as the spasms in his calves began to ease. Looking over at the folded cream memo card drying beside the stove, he shook his head slowly with a quiet, hurt sigh—still reeling that the girl who had wiped her sneakers at Mom's door for three years had betrayed him with Becky's own husband.
+Ten minutes later, with warm air humming gently from the compact white stove at the threshold of the fairy-lit glass sunroom and dry bath wraps keeping the chill off, Preston sat in his towel-lined wheelchair turning a mug of warm spiced cider between his hands, finally able to breathe easily as the spasms in his calves began to ease. Looking over at the folded cream memo card drying beside the stove, he shook his head slowly with a quiet, aching sigh—still struggling to comprehend how the genuinely kind girl who had defended his dignity all through high school and hugged him in their graduation gowns on his dad's patio had let ten summer weeks inside that mountain church and Matt Caldwell's flattery twist her into someone so cruel.
 
 "Wait until Monday morning when my divorce attorney amends our court filings and hands Social Security fraud investigators what that church tried to pull with your name," Rebecca said, reading his look immediately in a calm, razor-steady voice. "With Mom, Dad, and me empowered jointly and severally on your guardianship and conservatorship, any one of us can shut them down on the spot, and here in this cottage it's going to be just you and me. Neither Matt nor Kendra knows my combination, and neither of them knows where on Earth to look. Of course, I'm giving you the code tonight—and that smart-card reader on the jamb takes either a pocket fob or a digital ID loaded straight into an mPhone digital wallet. Hand me that phone pouch for a second?"
 
@@ -920,7 +1022,7 @@ Silence settled over the white-beadboard room save for the rush of cloud-level r
 
 "Would you like to join me tonight?" Rebecca asked softly, nodding toward the open doorway of her botanical-green bedroom behind the kitchen wall, where her single white-framed queen bed sat under warm oak ceiling beams—just like the queen bed back in her childhood bedroom where he had always climbed in beside her whenever thunderstorms rattled the cedars. Seeing his uncertain hesitation after twelve months of Kendra making him feel ashamed of needing anyone, she sighed gently and kept her voice warm and matter-of-fact. "We're both shook up, Pres, and I don't think either of us should be sitting in the dark alone tonight. I'm offering to share my bed. You're my kid brother, and I hate seeing you hurting."
 
-Catching the raw, hurt look lingering behind Preston's glasses—where a bruised, gentle streak of faithfulness toward his first real crush was still struggling to let go even after everything Kendra Sloane had done—Rebecca smiled softly and tucked her dry cardigan closed over her bath wrap.
+Catching the raw, hurt look lingering behind Preston's glasses—where a bruised, gentle streak of faithfulness toward the girl who had genuinely been his safest friend all through tenth, eleventh, and twelfth grade was still struggling to let go even after what Mount Horeb had turned her into—Rebecca smiled softly and tucked her dry cardigan closed over her bath wrap.
 
 "Pres, I'm just so sorry," she said gently. "Let me pull my spare oversized sweats and a dry tee out of my bedroom dresser right now so you don't have to sit in a towel another minute—I'll keep myself completely covered too and give you all the breathing room you need until your head and your heart are ready to rest."
 
