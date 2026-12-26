@@ -51,12 +51,12 @@ Disc 4 gathers the promotional twelve-inch vinyl stampers and seven-inch broadca
 
 ---
 
-## 3. Disc 5 (`18 Tracks`): *Draper Road & Progress Street Blueprints* — Holly on the Cassette Button & The Seven-Take Birth of *The Stardust Engine*
+## 3. Disc 5 (`18 Tracks`): *Draper Road & Progress Street Blueprints* — Holly Recording Every Early Take & The Seven-Take Birth of *The Stardust Engine*
 
-Disc 5 unveils the private two-stage songwriting ritual behind **every single Stardust Engine composition**:
+Disc 5 unveils the private two-stage songwriting ritual and home-recording chain of command behind **every single Stardust Engine composition** throughout their early years:
 
-* **Stage 1 (Brother & Sister Alone + Holly Pressing `Record`):** Every song starts quietly at home with **Cassidy** at the upright piano, **Ryan** on steel-string acoustic guitar, and youngest sister **Holly** pressing `Record` and `Stop` on the cassette deck and logging every J-card by hand—a job Holly held continuously from age ten in the Draper Road parlor (1979) through the Progress Street NE basement (1985–1989).
-* **Stage 2 (Waving in the Twins):** Only once Ryan and Cassidy love the frame they have built do twin cousins **Evan** (bass) and **Tyler** (drums) plug in to turn the sibling blueprint into a four-piece rock engine.
+* **Holly O'Connell in Charge of Every Take (`1979–1990`):** Long before she ever drafted the `$1.00` Cross-License or managed the band, youngest sister **Holly O'Connell** was officially in charge of recording **every take of every song** throughout the early years on **Draper Road (`1979–1985` shoebox cassette recorder)** and **Progress Street NE (`1985–1990` four-track cassette deck)**—setting microphone placement and input levels, pressing `Record` and `Stop` on both intimate sibling sketches and full-band garage/basement sessions, and hand-cataloguing every cassette J-card from age ten onward.
+* **Stage 1 (Brother & Sister Alone) $\rightarrow$ Stage 2 (Waving in the Twins):** Every song starts quietly at home with **Cassidy** at the upright piano and **Ryan** on steel-string acoustic guitar while Holly rolls the tape; only once Ryan and Cassidy love the frame they have built do twin cousins **Evan** (bass) and **Tyler** (drums) plug in while Holly records the Stage-2 band takes.
 
 Because ***"The Stardust Engine"*** was the very first song Ryan and Cassidy ever created—and carried the longest six-year span in band history before Evan and Tyler joined in—Tracks `5-01` through `5-08` trace its complete transformation up to Los Angeles's botched glam-rock test:
 
