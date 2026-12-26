@@ -1372,11 +1372,11 @@ Six crisp, rising musical tones punched straight out onto the line, and the inst
 
 "Mm-hm!"
 
-"Listen to me, kiddo—I'm pulling out onto State Route 20 East right this second!" Rebecca said, her voice locking into fierce, unbreakable big-sister steel as gravel crunched beneath her all-wheel-drive tires. "Twelve minutes flat puts me right outside that front walnut gift-shop entrance at three-forty-seven! Can you get your wheelchair up to the ground floor on your own without a key?!"
+"Listen to me, kiddo—I'm pulling out onto State Route 20 East right this second!" Rebecca said, her voice locking into fierce, unbreakable big-sister steel as gravel crunched beneath her all-wheel-drive tires. "Twelve minutes flat puts me right outside that front gift-shop glass entrance at three-forty-seven! Can you get your wheelchair up to the ground floor on your own without a key?!"
 
 "Mm-hm!"
 
-"Don't pack a single thing—head up right now and meet me by the front walnut door in twelve minutes, Pres, I'm already calling Mom, Dad, and our lawyer on—"
+"Don't pack a single thing—head up right now and meet me by the front glass entrance door in twelve minutes, Pres, I'm already calling Mom, Dad, and our lawyer on—"
 
 A sharp electronic *pop* severed the earpiece in dead silence.
 
@@ -1474,9 +1474,19 @@ Eight seconds later, the hydraulic pump throttled smoothly down, the brass needl
 
 Preston didn't wait for the top chain to stop vibrating. Flipping both wheel locks loose in a single simultaneous snap, he leaned forward over his knees and drove both twenty-four-inch push-rims with every ounce of upper-body strength he had—flying past the padlocked roll-up truck doors, past the vintage round-dial platform scale, and straight down the forty-foot concrete bay toward the grey steel double fire doors stamped *SERVICE ONLY*.
 
-![Inside the unheated 1960s concrete breeze-block ground lobby of Mount Horeb Tabernacle—where the single gold-plated passenger elevator stands completely closed with its brass floor needle held down on Level B1—nineteen-year-old Preston Fletcher bursts out of the open grey SERVICE ONLY double doors down the extended right-hand corridor and propels his chrome hospital folding wheelchair at full speed across the crimson carpet beneath the glowing red left-pointing American EXIT sign while a startled security monitor turns by the escalators.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-gold-elevator-ground-lobby-escape.jpg#fullwidth)
+![Inside the unheated 1960s concrete breeze-block ground lobby of Mount Horeb Tabernacle—where a church security guard in a dark charcoal blazer had been standing beside the closed gold-plated passenger elevator waiting to intercept Preston at the passenger doors—nineteen-year-old Preston Fletcher rockets out from the outward-opening grey SERVICE ONLY corridor on the right at full speed across the crimson carpet beneath the red left-pointing American EXIT sign while the caught-off-guard security guard lunges and reaches out an arm just short of Preston's speeding wheelchair.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-gold-elevator-ground-lobby-escape.jpg#fullwidth)
 
-By Washington fire code, nobody could lock an egress crash bar from the inside. Driving his left forearm squarely across the horizontal steel panic bar at chest height, Preston blew the left *SERVICE ONLY* fire door wide open onto the crimson carpet of the extended east hallway, whipped his casters hard left past the completely closed, motionless gold-plated passenger elevator—whose brass needle still pointed down at *B1* where security had held the passenger cab while a bewildered lobby monitor over by the escalators spun around twenty-five feet too late—and rocketed beneath the red *← EXIT* sign straight toward the open carved-walnut front door and the swirling September snow outside.
+By Washington fire code, nobody could lock an egress crash bar from the inside. Driving his left forearm squarely across the horizontal steel panic bar at chest height, Preston shoved the left *SERVICE ONLY* fire door outward onto the crimson carpet of the extended east hallway and whipped his casters hard left around the concrete corner at full sprint.
+
+Standing flat-footed on the solid red carpet right beside the closed gold-plated passenger elevator—poised with both hands ready to grab Preston the second those gold passenger doors parted—stood a burly church security guard in a dark charcoal blazer. Caught completely off guard by wheelchair tires tearing out of the back freight corridor behind his right shoulder instead, the guard whirled and lunged sideways, thrusting one hand out toward Preston's right push-handle—and snagging nothing but freezing mountain air by four inches as Preston blasted past out of reach beneath the red *← EXIT* sign!
+
+*"Hey! Stop right there!"* the guard shouted, breaking into a flat-out run across the crimson carpet behind Preston's flying spokes.
+
+Preston didn't touch his brakes. Pitching his chest low over his knees as he shot past the unattended curved-glass gift counter and the winter coat hooks, he reached out with his left palm at full speed and slapped the blue square wheelchair push-button mounted on the concrete column beside the 1960s aluminum-and-glass business entrance door—retrofitted mainly so elderly Sunday worshippers didn't have to wrestle the heavy commercial door against mountain wind.
+
+Overhead, the stainless automatic door operator whined immediately to life, swinging the aluminum-and-glass entrance door wide outward toward the swirling September snow—right as running footsteps closed the final yard behind Preston's back and two heavy hands clamped hard onto his black rubber rear push-handles, jerking his wheelchair to a dead halt across the open threshold!
+
+Five feet ahead on the snow-dusted concrete apron, stepping straight out from beside her idling dark-silver van into the open doorway, stood all five feet ten inches of Rebecca Fletcher.
 
 ### Part 3: Twelve Minutes From Marblemount
 
@@ -1520,11 +1530,11 @@ Rebecca hit the power rear-hatch close button as she sprinted two strides back t
 
 *"Mm-hm!"*
 
-"Listen to me, kiddo—I'm pulling out onto State Route 20 East right this second!" Rebecca said, checking left and right across the two-lane blacktop before accelerating smoothly east out of Marblemount into the gorge. "Twelve minutes flat puts me right outside that front walnut gift-shop entrance at three-forty-seven! Can you get your wheelchair up to the ground floor on your own without a key?!"
+"Listen to me, kiddo—I'm pulling out onto State Route 20 East right this second!" Rebecca said, checking left and right across the two-lane blacktop before accelerating smoothly east out of Marblemount into the gorge. "Twelve minutes flat puts me right outside that front gift-shop glass entrance at three-forty-seven! Can you get your wheelchair up to the ground floor on your own without a key?!"
 
 *"Mm-hm!"*
 
-"Don't pack a single thing—head up right now and meet me by the front walnut door in twelve minutes, Pres, I'm already calling Mom, Dad, and our lawyer on—"
+"Don't pack a single thing—head up right now and meet me by the front glass entrance door in twelve minutes, Pres, I'm already calling Mom, Dad, and our lawyer on—"
 
 *Click.*
 
@@ -1538,49 +1548,63 @@ Rebecca's jaw set like granite. Keeping both hands locked at nine and three on t
 
 Rain turned to wind-whipped sleet at four thousand feet on the granite switchbacks above State Route 20, and by the time Rebecca's van crested the five-thousand-two-hundred-foot bench ten miles west of the Ross Dam winter gate at three-forty-seven sharp, thick early-season September snow was swirling sideways through the subalpine hemlocks.
 
-Rebecca swung her tires straight onto the zero-step concrete drop-off apron outside the brutalist entrance pavilion of Mount Horeb Tabernacle, slapped her hazard flashers on, left the engine idling with the cabin heat cranked high, and hit the snow-dusted pavement.
+Rebecca swung her tires straight onto the zero-step concrete drop-off apron outside the brutalist entrance pavilion of Mount Horeb Tabernacle, slapped her hazard flashers on, left the engine idling with the cabin heat cranked high, and stepped out onto the snow-dusted pavement two paces from the 1960s anodized-aluminum and plate-glass commercial entrance door.
 
-Pushing open the heavy carved-walnut main entrance door, she strode onto the crimson carpet of the unheated ground-floor lobby. Freezing thirty-four-degree mountain wind blew straight through the hollow geometric squares of the 1960s concrete breeze-block perimeter walls, carrying stray snowflakes past the winter coat hooks and boot racks while the two circular wooden HVAC blowers beside the escalators roared futilely against the open air. Behind the escalators, the curved-glass display cases of Mount Horeb Gift and Coffee stood dark and unattended.
+Through the clear tempered glass—beyond the hollow geometric squares of the unheated 1960s concrete breeze-block walls where stray snowflakes drifted past the winter coat hooks—Rebecca saw a burly church security guard in a dark charcoal blazer standing right beside the closed gold-plated passenger elevator, poised to grab whoever came out of the passenger shaft.
 
-Over by the marble-and-wrought-iron grand stairwell on the far left, a breathless church security monitor in a dark charcoal blazer had just cleared the top step with a walkie-talkie pressed to his mouth—staring straight across the lobby at the single, mirror-polished gold-plated passenger elevator, whose doors sat completely shut with its brass clock-hand needle held motionless on *B1*.
+Suddenly, forty feet down the extended corridor to the right of that closed gold elevator, the outward-opening *SERVICE ONLY* door swung forward onto the red carpet—and nineteen-year-old Preston came rocketing around the concrete corner in his folding chrome wheelchair, shoulders pitched low over his knees as he drove both twenty-four-inch push-rims at top speed! Caught flat-footed by the wrong corridor, the guard lunged wildly with one outstretched hand, missed Preston's speeding chair by four inches, and bolted into a dead sprint behind him.
 
-At that exact split second, forty feet down the extended concrete corridor to the right of the closed gold elevator, the steel panic crash bar of the *SERVICE ONLY* fire doors banged wide open.
+Moving fast across the crimson carpet, Preston slapped the blue square wheelchair automatic door button on the left concrete column—retrofitted mainly for Sunday seniors—and the overhead power operator swung the 1960s aluminum-and-glass entrance door wide outward right toward Rebecca!
 
-Out around the concrete corner rocketed nineteen-year-old Preston in his folding chrome wheelchair—shoulders pitched low over his knees in his thin navy V-neck shirt and cuffed grey chinos, both palms driving furiously on his twenty-four-inch push-rims as he cut straight left past the closed gold passenger lift beneath the glowing red *← EXIT* sign!
+Half a second before Preston's front casters cleared the aluminum sill onto the snowy apron, the sprinting guard caught up from behind and clamped both hands hard onto Preston's black rubber rear wheelchair handles, yanking his brother's chair to a dead stop in the open doorway.
 
-A raw, joyous vocal cry broke from Preston's throat, eyes wide and wet behind his glasses when he spotted all five feet ten inches of his big sister standing ten feet ahead of the escalators waiting for him.
+Preston let out a sharp, frightened cry, gripping his wheel rims to keep from lurching forward.
 
-"Right here, Pres—don't brake, keep rolling!" Rebecca stepped smoothly behind his chair in mid-motion, planted both hands securely onto his black rubber rear push-handles, and used her full stride to accelerate his chair cleanly left around the curved-glass gift display case toward the carved-walnut front door.
+Rebecca didn't flinch, and she didn't lay a finger on the man. Stepping two steady paces forward onto the threshold so she stood five feet ten inches tall and eye-to-eye in front of him, she locked her gaze straight onto his face with a voice cold enough to cut steel.
 
-![At the zero-step carved-walnut main entrance of Mount Horeb Tabernacle with early-season September snow dusting the pines beyond the open 1960s concrete breeze-block walls, five-foot-ten Rebecca Fletcher in her maroon-and-black plaid flannel braces the heavy door wide and guides Preston's folding chrome wheelchair swiftly out to safety.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-september-snow-breeze-block-extraction.jpg#fullwidth)
+"Take your hands off my brother's wheelchair right now."
 
-"Hey! Out of the freight hall—Brother Preston, stop right there!" the stunned monitor barked, sprinting belatedly across the crimson carpet thirty feet behind them.
+![At the outward-opened 1960s aluminum-and-glass commercial front entrance of Mount Horeb Tabernacle—fitted with an overhead automatic door operator and a square blue ADA wheelchair push-button plate on the left concrete column while early-season September snow swirls past the open concrete breeze-block walls—a church security guard in a dark charcoal blazer stands inside the threshold gripping nineteen-year-old Preston Fletcher's rear wheelchair handles as five-foot-ten plus-size Rebecca Fletcher stands squarely outside on the snowy apron confronting him verbally and demanding he release her brother.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-september-snow-breeze-block-extraction.jpg#fullwidth)
 
-Rebecca didn't dignify him with a glance. Pressing the remote button on her keyfob as she threw her hip against the heavy dark-walnut entrance door beneath the vintage round fire gong, she watched the sliding side door and power fold-out ramp of her idling wheelchair van deploy onto the snow-dusted concrete apron right as she rolled Preston smoothly across the zero-step threshold.
+"Step back off church concrete, lady," the breathless guard barked, locking both fists tighter around Preston's rubber push-handles and pulling the rear tires an inch back onto the red carpet. "He signed covenant intake into Father Horeb's household a year ago! Twelve months of Tabernacle roof, Tabernacle food, and Tabernacle heat went into keeping him, and he's docketed on tomorrow's Elevation roster. Until Elder Hollis signs a release, he belongs to Mount Horeb Tabernacle—you don't walk up here and help yourself to church property!"
 
-"Straight up the ramp into the front lock, kiddo—hold tight!" Guiding his wheels cleanly up the textured aluminum incline into the heated cabin where his frame clicked straight into the automatic floor tie-downs beside the driver's seat, Rebecca hit the power ramp retract toggle, vaulted through her driver's door, and snapped his lap-and-shoulder belt across his chest in one fluid motion.
+Every drop of blood behind Rebecca's glasses turned to white-hot ice.
 
-By the time the breathless monitor pushed out through the walnut entrance door onto the snowy apron, the side door had already latched flush, Rebecca had dropped the transmission into drive, and her headlights were sweeping down the first granite hairpin toward State Route 20.
+"*Church property?*" Rebecca didn't raise a hand, and she didn't back up half a millimeter—she stepped straight up to the aluminum threshold until her boots stood twelve inches from Preston's footrests, her voice ringing clear and cold across the concrete breeze-block lobby. "My brother is a *human being*—not storehouse inventory, not livestock, and *never* your church's property! Nobody on this Earth owns Preston Fletcher, and no piece of paper you tricked a disabled teenager into signing down in a windowless basement buys a human being in the United States of America!"
+
+"You're trespassing on consecrated private grounds, ma'am," the guard blustered, reaching one thumb toward the radio clipped to his lapel while keeping his other hand clamped on Preston's left handle. "You can wait outside by your van while I call Elder Hollis up from Level B3 to decide what happens with him—"
+
+"Elder Hollis doesn't get a vote!" Rebecca cut straight across him, iron in every syllable. "Preston just dialed out for emergency help, and holding a disabled adult's wheelchair against his will is felony unlawful imprisonment under Washington law. My father and our downtown attorney Henrik Lindqvist are already on an open line drafting Superior Court protection orders and giving the county sheriff this milepost right now. Take your hands off his chair—or stay right there and explain to Washington State Patrol troopers in twenty minutes why you think your church owns people. Whether you, Elder Hollis, or anybody downstairs likes it or not, I am taking my brother home, and *that is final*."
+
+Color drained visibly out of the guard's face at the words *Washington State Patrol*. Terrified of being the man standing at the front door trying to explain to armed state troopers why a nineteen-year-old disabled man in a wheelchair wasn't allowed to leave a church—and knowing every locked sub-basement corridor downstairs would end up inside a patrol report if cruisers climbed Milepost 124—he dropped his hand off his radio, uncurled his fingers abruptly from Preston's black rubber grips, and backed a full pace away onto the red carpet.
+
+"Keep your hands clear," Rebecca told him evenly. Seizing Preston's push-handles herself, she pulled her brother swiftly out across the zero-step threshold into the swirling September snow.
+
+All that mattered now was getting Preston off church concrete before Elder Hollis or three more stewards came up from downstairs—and transferring him straight into the regular front seat was far faster than waiting half a minute on any ramp or floor tie-down straps. Rolling Preston ten quick feet alongside the open front-right door of her idling van, Rebecca clicked both of his manual wheel locks firm, slid her strong arms securely beneath her slender brother's upper back and knees, and pivot-transferred him straight onto the heated dark-charcoal upholstered front passenger bucket seat in three seconds flat.
+
+Snapping his three-point shoulder and lap seatbelt snug across his navy shirt, Rebecca shut the passenger door, yanked upward once on the center vinyl seat sling of Preston's empty hospital wheelchair so the chrome frame collapsed flat on the spot, slid the folded chair straight into the rear cargo hatch beside her cedar beehive boards and burlap rolls, slammed the hatch shut, and vaulted behind the steering wheel.
+
+By the time a second dark-suited steward hurried up behind the guard inside the glass entrance door, Rebecca had already dropped the transmission into drive and her headlights were sweeping down the first granite hairpin toward State Route 20.
 
 ***
 
 #### 5:08 PM — Parked Off Whitney Way
 
-Snow turned back to cold sleet halfway down the gorge, then to driving autumn rain as two-lane State Route 20 widened into the four concrete lanes of Interstate 96 West rolling past the towering high-rise skyline of Meridian City.
+Snow turned back to cold sleet halfway down the gorge, then to driving autumn rain as two-lane State Route 20 widened into the four concrete lanes of Interstate 96 West rolling toward the towering high-rise skyline of Meridian City—where the matte-white rectangular CascadePass electronic toll transponder mounted cleanly on the upper interior front windshield beside Rebecca's rearview mirror stayed switched to green high-occupancy mode whenever the two siblings rode the Interstate 5 Express Lanes across Eldridge County.
 
 Even through the rain-streaked windshield, the distant illuminated stepped setbacks and bronze-lit upper tiers of hundred-thirty-five-story Sterling Plaza glowed like a lighthouse beacon above the downtown viaduct before Rebecca kept both hands steady on the wheel and signaled right at Whitney onto the sweeping concrete curve of the Interstate 296 Southwest Spur.
 
-Beside her—locked securely into the front passenger wheelchair bay where the dashboard vents blasted warm air straight across his cold sleeves—Preston sat curled in exhausted relief, letting out a long, shaky exhale while his fingers brushed the folded cream memo card in his right pocket and Rebecca glanced warmly across on the straightaways without pushing him to explain a single thing until he felt safe.
+Buckled securely beside her in the regular upholstered front passenger seat—with his folded chrome wheelchair stowed dry behind them in the cargo bay and the dashboard vents pouring warm air straight across his cold sleeves—Preston sat leaning back against the headrest in exhausted relief, letting out a long, shaky exhale while his fingers brushed both Matt Caldwell's folded cream memo card and the zippered pouch resting in his lap.
 
-Half a mile past the spur merge, a faint electronic chirp sounded from the zippered pouch clipped under Preston's right armrest—the church flip phone's operating system rebooting into cellular search mode now that they were out of the granite gorge and back inside coastal tower coverage.
+Half a mile past the spur merge, a faint electronic chirp sounded from that zippered pouch—the church flip phone's operating system rebooting into cellular search mode now that they were out of the granite gorge and back inside coastal tower coverage.
 
-Rebecca didn't take either hand off the steering wheel or touch the pouch while the van was moving. Flicking her right turn signal on for the Exit 14 off-ramp to Whitney Way, she turned cleanly into the quiet, rain-slicked parking lot of a neighborhood pharmacy plaza, pulled nose-in between the white lines of an end stall facing a landscaped cedar planter island, came to a complete stop, shifted the transmission firmly into park, and only then reached across to unzip Preston's armrest pouch.
+Rebecca didn't take either hand off the steering wheel or touch the pouch while the van was moving. Flicking her right turn signal on for the Exit 14 off-ramp to Whitney Way, she turned cleanly into the quiet, rain-slicked parking lot of a neighborhood pharmacy plaza, pulled nose-in between the white lines of an end stall, came to a complete stop, shifted the transmission firmly into park, and only then reached across to take the pouch gently from Preston's lap.
 
-Preston flinched at the sudden chirp, tapping his right armrest pouch twice with an anxious warning hum while warm storefront awning lights glowed through the rain-beaded windshield ahead of the parked hood.
+Preston flinched at the sudden chirp, tapping his knee twice with an anxious warning hum under the warm cabin dome light.
 
-"Don't worry—it's done chirping for good," Rebecca said calmly. Hooking her thumbnail under the bottom notch of the cheap plastic clamshell, she popped the rear cover clean off, pulled the rectangular lithium battery out of its brass contacts so the screen died instantly to black glass, and tucked all three separated pieces back into his dry pouch before zipping it shut so Mr. Lindqvist could hand the hardware straight to investigators on Monday.
+"Don't worry—it's done chirping for good," Rebecca said calmly from the driver's seat. Hooking her thumbnail under the bottom notch of the cheap plastic clamshell, she popped the rear cover clean off, pulled the rectangular lithium battery out of its brass contacts so the screen died instantly to black glass, and tucked all three separated pieces back into his dry pouch before zipping it shut so Mr. Lindqvist could hand the hardware straight to investigators on Monday.
 
-![Safely parked nose-in between the white lines of a quiet neighborhood pharmacy parking stall off Whitney Way with the transmission in Park and warm storefront lights glowing beyond the rain-beaded windshield, twenty-three-year-old Rebecca turns toward the center console in her maroon-and-black plaid flannel to pull the lithium battery out of the church clamshell flip phone while nineteen-year-old Preston watches from his belted folding wheelchair in the front-right ADA passenger bay.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-whitney-pharmacy-lot-flip-phone-battery-pull.jpg#fullwidth)
+![Seen looking straight in through the rain-beaded front windshield of Rebecca's parked dark-silver all-wheel-drive van inside a quiet evening pharmacy parking lot—with the matte-white rectangular CascadePass electronic toll transponder mounted cleanly on the upper interior windshield glass next to the rearview mirror and Preston's folded chrome manual wheelchair stowed behind the front seats—twenty-three-year-old Rebecca sits forward-facing in the left-hand driver's seat pulling the lithium battery out of the church clamshell flip phone while nineteen-year-old Preston watches in relief buckled securely into the regular upholstered front-right passenger seat.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-whitney-pharmacy-lot-flip-phone-battery-pull.jpg#fullwidth)
 
 Checking both mirrors with both hands back on the wheel, Rebecca backed smoothly out of the pharmacy parking stall, took the Whitney Way on-ramp back onto Interstate 296 as the rain drummed across the hood, and glanced warmly over at her nineteen-year-old brother once they were settled into the right-hand lane.
 
@@ -1596,7 +1620,7 @@ Checking both mirrors with both hands back on the wheel, Rebecca backed smoothly
 
 #### 6:45 PM — The Gate in the Hollow
 
-Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and coastal sword ferns as Rebecca pushed her brother's wheelchair beneath the timber arbor gate at 26218 Forest Point Drive Northeast. Up at five thousand two hundred feet above State Route 20 an hour and a half earlier, early-season mountain snow had been blowing sideways through concrete screen blocks; down here in her sheltered Cedarhurst rainforest hollow—eight hundred feet west of the 264th Avenue Northeast bus stop near the timbered border of Eldridge Cove National Park—the same Pacific cold front poured straight down in a drenching forty-six-degree curtain. Twin amber lanterns swung gently in the downdraft, casting warm pools of gold across wet grey flagstones that curved cleanly past the stone wishing well and the lilypad pond.
+Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and coastal sword ferns after Rebecca unfolded Preston's manual wheelchair out of the rear cargo hatch, transferred him smoothly out of the warm front passenger seat, and pushed his chair beneath the timber arbor gate at 26218 Forest Point Drive Northeast. Up at five thousand two hundred feet above State Route 20 an hour and a half earlier, early-season mountain snow had been blowing sideways through concrete screen blocks; down here in her sheltered Cedarhurst rainforest hollow—eight hundred feet west of the 264th Avenue Northeast bus stop near the timbered border of Eldridge Cove National Park—the same Pacific cold front poured straight down in a drenching forty-six-degree curtain. Twin amber lanterns swung gently in the downdraft, casting warm pools of gold across wet grey flagstones that curved cleanly past the stone wishing well and the lilypad pond.
 
 Preston hunched slightly inside his drenched navy V-neck shirt, rainwater beading on his thin wire-rimmed glasses and soaking the knees of his cuffed grey chinos. With the cold mountain extraction stiffening the cerebral palsy tightness in his legs—and the shock of the silent drive west through Meridian City still sitting heavy in his chest—his fingers stayed curled around the padded black armrests of the standard chrome hospital folding wheelchair while Rebecca's five-foot-ten stride carried them smoothly along the level stone path by the rear rubber push-handles.
 
