@@ -4,7 +4,87 @@ title: "Bare Rock"
 
 # Book 1: Down to Bare Rock
 
-## Chapter 1: Milepost One Hundred Eight
+## Chapter 1: The Welcome Table and the Wire Grate
+
+### The Welcome Table and the Wire Grate
+
+**Date:** 2023-06-04 at 09:20 America/Los_Angeles
+
+![Viewed right from the bottom steps of the descending 1964 cream-enamel escalators arriving on Level B1 Founders Commons of Mount Horeb Tabernacle, petite eighteen-year-old Hannah Peterson sits and leans forward from the wooden ladder-back chair behind the centered gold-and-cream-skirted Welcome Table in her wholesome slate-blue wool jumper, crisp white long-sleeve blouse, and narrow dark-blue rectangular glasses handing folded Sunday worship bulletins to seventeen-year-old Kendra Sloane, her unsuspecting parents, and her younger brother Danny stepping off the escalator across the crimson carpet—framed by the long tufted gold banquette on the left, the woven peacock tapestry on the right partition, the floral rattan settee and olive sofa under twin rows of warm cube pendants in back, and Taylor and Andy Dougan watching quietly near the rear seating.]({{CDN}}/raggiesoft-books/images/scenes/bare-rock/e001-c001-p001-sunday-welcome-table-hannah-and-pre18-kendra.jpg)
+
+#### 9:20 AM — One Hundred Percent Sunday Wholesome
+
+Anyone riding down the twin cream-enamel escalators from the mountain coffee counter into Founders Commons at nine-twenty on a June Sunday morning would have sworn on a stack of hymnals that Mount Horeb Tabernacle was the most ordinary, warm-hearted family church in the North Cascades.
+
+Warm cinnamon coffee-cake steam drifted out through the round porthole doors of the Level B1 checkerboard kitchen across freshly vacuumed crimson carpet. Straight ahead behind twin wired-glass double doors gleamed the state-licensed kindergarten-through-eighth-grade classrooms of Horeb Day Academy, their sage-green walls lined with construction-paper daisies and gold-star spelling charts where forty valley children were filing cheerfully into nine-thirty Sunday School before the eleven o'clock traditional worship service downstairs.
+
+Right out in the center of the crimson carpet directly ahead of the descending escalator—positioned dead-center where every arriving valley family stepped off the brushed-steel comb plates between the long tufted gold banquette along the left ochre wall and the bright woven peacock tapestry hanging on the right partition—stood a rectangular Welcome Table draped in a warm gold top cloth over a floor-length cream skirt, with a high-backed wooden ladder-back chair tucked centered behind it.
+
+Seated on that wooden chair behind the layered gold-and-cream tablecloth so nobody gliding down from the parking lot ever noticed her severe right-leg limp was eighteen-year-old Hannah Peterson. Dressed in a modest ankle-length slate-blue wool jumper over a crisp, buttoned white long-sleeve blouse, her straight shoulder-length light-brown hair brushed neat behind both ears and her narrow dark-blue rectangular eyeglasses gleaming beneath the twin rows of glowing amber-white ceiling light cubes stretching back toward the olive-green sofa and floral rattan settee, petite five-foot-one Hannah held a fan of folded cream worship bulletins in both small hands—looking one hundred percent Sunday-church wholesome.
+
+"G-good morning," Hannah greeted a family stepping off the moving steps, forming each slow consonant earnestly in her thick, slurred voice with a shy, genuine smile that made grandmothers pat her hand every single week. "W-welcome to Sunday service."
+
+Stepping off the right-hand down escalator onto the crimson carpet right behind an older couple came Mr. and Mrs. Sloane from down in the valley, dressed in pressed Sunday slacks and a floral spring cardigan alongside their twelve-year-old son Danny and their seventeen-year-old daughter Kendra—six days away from her high-school graduation down at Eldridge High.
+
+Seventeen-year-old Kendra wasn't wearing stiff ankle-length basement wool or heavy floral perfume, and she had zero clue that two stories below her Sunday flats sat brass-keyed concrete corridors. Smiling warmly across the gold-and-cream Welcome Table at Hannah without a trace of impatience for Hannah's slow speech, Kendra accepted four folded bulletins for her family.
+
+![Seen at warm human eye-level from the exact point of view of a Sunday worshipper stepping off the right-hand down escalator onto the crimson carpet of Level B1 Founders Commons—with the continuous wall-length tufted golden banquette along the left wall, the olive sofa, floral rattan settee, and wired-glass Horeb Day Academy doors behind her, and the right-hand corridor pathway leading past the 1964 glass vestibule doors of the Level B2 sanctuary escalators toward the out-of-sight passenger elevator—petite eighteen-year-old Hannah Peterson sits on her wooden chair behind the centered gold-and-cream-skirted Welcome Table in her wholesome slate-blue wool jumper, crisp white long-sleeve blouse, and narrow dark-blue rectangular glasses smiling earnestly as she hands a folded cream Sunday bulletin across the tablecloth to seventeen-year-old Kendra Sloane and her family.]({{CDN}}/raggiesoft-books/images/scenes/bare-rock/e001-c001-p001-sunday-welcome-table-eye-level-pov.jpg#fullwidth)
+
+"Thank you, Hannah—I love your blue glasses!" seventeen-year-old Kendra said kindly, waiting two extra beats while Danny grabbed a Sunday-school pencil off the tray before walking happily beside her mom and dad toward the adult Bible-history classroom with the relaxed, open laugh of a regular high-school senior who spent her weekday afternoons talking about lavender beds and graduation cake with her boyfriend down in the valley.
+
+Twenty-five feet across the red carpet—having just rolled out from the recessed hallway tucked behind the peacock-tapestry partition next to the glass vestibule doors for the Level B2 sanctuary escalators, where the single gold-plated passenger elevator sat facing the kitchen corridor intentionally out of sight of the main escalator landing—twenty-two-year-old Taylor Dougan stood in laced brown mountain boots with her hands resting quietly atop the black rubber push-handles of her twenty-year-old brother Andy's chrome hospital folding wheelchair, flanked by nineteen-year-old Cindy and eighteen-year-old Cassie.
+
+Andy watched the Sloane family disappear innocently into the nine-thirty classroom, then shifted his gaze behind his black rectangular glasses back toward petite Hannah shifting painfully from foot to foot behind the white tablecloth—letting out a low, troubled two-note hum in his chest and tapping two quiet beats against his left armrest.
+
+"I saw Gable's clipboard on Dad's desk too, Andy," Cindy murmured under her breath so none of the passing Sunday deacons could hear, pushing her matching rectangular glasses up her nose. "Hannah's grandmother died last month right after Hannah turned eighteen. No parents, no aunts, no guardian. One of Grandmother Bernice's ladies showed up at the funeral home offering 'safe Christian boarding'—and Friday afternoon Brother Gable had Hannah put her signature on a Social Security representative-payee form signing her SSI check, her Apple Health Medicaid, and her state food-and-cash card straight over to the church bank account."
+
+Beside Taylor's elbow, eighteen-year-old Cassie swallowed hard, glancing down toward the carpeted stairs leading to Level B2 where the booming thirty-two-foot pedal pipes of the 1964 custom pipe organ were already warming up alongside the nine-foot concert ebony grand piano for eleven o'clock sanctuary rehearsal.
+
+"They moved her into Room B3-09 down the novice cinderblock hall without even letting her bring a walker for her bad leg," Cassie whispered softly. "And Tuesday I turn nineteen."
+
+Taylor tightened her hands once on Andy's wheelchair push-handles, feeling her brother tap one firm, resolute beat against his steel frame—*not happening*.
+
+An hour and forty minutes later down inside Cleft Rock Sanctuary, two hundred unsuspecting valley worshippers filled the continuous sculpted dark-oak pews beneath soaring Douglas-fir ceiling trusses and brass cathedral lanterns—singing *Holy, Holy, Holy* as sunlight-warmed amber glow shone through the three tall arched stained-glass windows along the left wall from the hidden 4000K lamps of the room next door. Sitting up in the third oak pew beside her parents, seventeen-year-old Kendra sang off the same red hymnal as her mother, believing every benevolent word booming from white-haired Grandfather Horeb Dougan's carved oak pulpit—while back in the rear accessible pew cutout, Taylor, Andy, Cindy, and Cassie watched Elder Hollis eye the graduating high-school seniors in the congregation like a livestock broker counting autumn calves.
+
+***
+
+#### 2:10 PM, Sunday, June 18 — Down to Bare Concrete
+
+Two Sundays later—forty-eight hours after Cassie's nineteenth birthday—the last valley sedan rolled down the Milepost 124 switchbacks after fellowship coffee, and Crown Elder Lawrence Dougan locked the walnut doors of Grandfather Horeb's black-marble parlor on Level B3.
+
+Seated in velvet wingback chairs in front of two glowing backlit LED wall posters of fake Swiss alpine meadows while synthetic leopard carpet cushioned their dress shoes, seventy-six-year-old Harold "Horeb" Dougan and fifty-year-old Lawrence didn't offer any of Lawrence's four children a chair.
+
+"September's covenant docket closes tonight, Cassandra," Grandfather Horeb announced calmly, opening a leather-bound parish roster across his knee while Grandmother Bernice and their mother Judith sat silent by the gilded tea cart. "You turned nineteen on Friday. Elder Hollis has matched your autumn Elevation date for the fourth Sunday of September—and Taylor and Cynthia have exhausted every excuse for delaying theirs."
+
+Taylor stepped half a pace forward in front of Cassie and Cindy, planting her boots squarely beside Andy's front wheelchair casters at five feet eleven inches tall.
+
+"None of the three of us is ever stepping onto that floor circle, Granddad—and nobody in this building is touching Cassie," Taylor said, her voice steady and loud enough to ring off the black-and-gold marble veneer.
+
+Lawrence's jaw went tight. "Watch your tongue under your grandfather's roof, Taylor—"
+
+"It isn't a church roof, Dad, it's a breeding mill dressed up behind a K-through-8 elementary school and a pipe organ!" nineteen-year-old Cindy fired right back, holding up two folded photocopies she had pulled off Brother Gable's basement tray an hour earlier. "Look at Room B3-09 fifty feet down that cinderblock hall right now! You put an orphaned eighteen-year-old autistic girl with a severe speech impediment behind the upstairs Welcome Table every Sunday morning in a slate-blue jumper so valley families like the Sloanes think you're saints—while Gable pockets her dead grandmother's Social Security check every month, refuses to order her a wheelchair on her own Medicaid card, and pencils her onto next year's Elevation calendar!"
+
+Seated right between his sisters, twenty-year-old Andy didn't shrink an inch from his grandfather's glare. Lifting his right fist, Andy brought his palm down once—hard and flat—against his metal armrest in an unmistakable non-verbal *finished*, then pointed straight up toward Star Ground and mimed flashing patrol-car lights down State Route 20.
+
+"Andy said it plain," Cassie spoke up fiercely behind him, holding Taylor's wrist even though her voice trembled slightly. "We already packed daypacks in my closet. All four of us are taking the truck down to Mount Eldridge tonight, walking into the county sheriff's office and the Social Security office tomorrow morning, and telling every family in those oak pews what Levels B3 and B4 are actually used for."
+
+Silence dropped dead across the fake-marble parlor for three seconds.
+
+Grandfather Horeb didn't shout. He simply looked over his gold reading spectacles at Lawrence and Elder Hollis standing by the hallway door and gave one slow, cold nod.
+
+"A rebellious household fasts upon bare rock until pride breaks," the old man said quietly. "Confiscate their boots, their telephones, and their vehicle keys, Brother Hollis. Clear the storage trunks out of East Utility Room B4-07 behind the steel fire door."
+
+Before Taylor could spin Andy's chair back through the parlor doorway, three broad-shouldered deacons stepped out of the corridor, blocked the gold passenger elevator, wrenched Cindy's folders and all four cell phones out of their pockets, and marched them one floor deeper down into the cold raw-concrete east utility spur of Level B4—making Taylor, Cindy, and Cassie unlace their mountain boots in the corridor and pulling Andy's leather shoes and socks right off his metal footplates so bare soles couldn't run down freezing gravel switchbacks even if a latch ever slipped.
+
+*CLANG.*
+
+Two hundred ten pounds of weathered rust-orange industrial steel—fitted on the outside corridor face with a heavy bolted padlock box, a latched waist-high meal-tray pass-through slot, and diagonal yellow-and-black hazard stripes across the bottom sill—slammed shut in front of Andy's knees.
+
+Left standing barefoot on fifty-degree hairline-cracked raw concrete under six glaring ceiling cans—with nothing inside the windowless twenty-by-twenty-four-foot white cinderblock box except two green vinyl blow-up air mattresses, an unpartitioned prison toilet and bare wall showerhead, and a tiny thirteen-inch rabbit-ear CRT television wired strictly to Grandfather Horeb's closed-circuit sermon repeater—Taylor dropped immediately to one knee beside Andy's chair, wrapping one warm flannel arm around Cassie and the other over Cindy's and Andy's hands.
+
+"Listen to me—all three of you," Taylor whispered fiercely while external padlocks clicked home outside the square wire-mesh grate. "They think locking us down here on stale banquet scraps is going to break us into signing their papers. Not one of us signs a word. Not tomorrow, not next winter, not ever. We keep each other warm, Andy listens to every shaft and footstep in this rock, we warn every kid we can reach through that wire grate—and one day we are tearing that rust-orange door off its hinges ourselves."
+
+## Chapter 2: Milepost One Hundred Eight
 
 ### Milepost One Hundred Eight
 
@@ -114,7 +194,7 @@ Trooper Lindstrom allowed herself a brief, warm corner of a smile.
 
 "Roll your brother right up to Level B1 by the heated carpet vents while she makes the run, ladies," the trooper said kindly. "My cruiser trunk has two sealed wool emergency blanket kits to wrap your feet in right now—and nobody in this building is ever locking a steel door in front of that wheelchair again."
 
-## Chapter 2: Notice to Quit
+## Chapter 3: Notice to Quit
 
 ### Notice to Quit
 
@@ -176,11 +256,11 @@ Taylor ran her thumb down seven blocky black-marker initials recurring across tw
 
 "M. Caldwell. Badge zero-one-four," Taylor read aloud in cold disgust, stopping at entry seven on the August page: *Sloane, Kendra — Confirmed*. "Seven girls in less than two years. Wait—isn't Matthew Caldwell the twenty-seven-year-old Meridian clerk who signed Preston Fletcher's intake witness line?"
 
-Cindy slipped the red rubber band off the white folder Andy had pulled up and spread its papers across the walnut desk, angled toward her and Taylor's glasses. On the left sat nineteen-year-old Preston Fletcher's original wet-ink *Form SSA-11 — Request to Be Selected as Payee*, countersigned by *Matthew R. Caldwell*, stapled beneath the crimson federal notice rejecting the filing for zero active benefits. On the right sat a November discovery subpoena from attorney Henrik Lindqvist in Downtown Meridian City alongside a certified December grand-jury enforcement demand from the Social Security Office of Inspector General ordering Mount Horeb Tabernacle to surrender every unredacted payee packet and lineage ledger by December sixteenth.
+Cindy slipped the red rubber band off the white folder Andy had pulled up and spread its papers across the walnut desk, angled toward her and Taylor's glasses. On the left sat nineteen-year-old Preston Fletcher's original wet-ink *Form SSA-11 — Request to Be Selected as Payee*, countersigned by *Matthew R. Caldwell*, stapled beneath the crimson federal notice rejecting the filing for zero active benefits—clipped right beside orphaned nineteen-year-old Hannah Peterson's hijacked Supplemental Security Income and Medicaid representative-payee ledger sheets showing four months of stolen federal checks deposited straight into Mount Horeb's commercial account before Hannah escaped on the Peelle freight lift alongside Preston! On the right sat a November discovery subpoena from attorney Henrik Lindqvist and Eldridge Valley Legal Aid disability-rights attorney Claire Navarro in Downtown Meridian City alongside a certified December grand-jury enforcement demand from the Social Security Office of Inspector General ordering Mount Horeb Tabernacle to surrender every unredacted payee packet and lineage ledger by December sixteenth.
 
 Cindy let out a sharp, triumphant laugh as she read the cover summary from [Rebecca Fletcher's November Superior Court filings](https://books.raggiesoft.com/rebecca/e001/c008/p001).
 
-"Andy, Taylor, listen to this!" Cindy grinned, looking down at her brother's bright eyes behind his glasses. "Matt Caldwell was married to Preston Fletcher's big sister! That five-foot-ten sister in the wheelchair van didn't just pull Preston off this mountain—her family got joint Superior Court guardianship, nailed Gable's zero-dollar Social Security fraud to the wall, subpoenaed Caldwell's seven basement pregnancies into divorce court, and brought Seattle federal agents straight down on this office! That December sixteenth federal deadline right there is why Granddad, Grandma, Mom, and Dad loaded their SUV in freezing fog at one in the morning!"
+"Andy, Taylor, listen to this!" Cindy grinned, looking down at her brother's bright eyes behind his glasses. "Remember little Hannah Peterson from the Sunday Welcome Table—and Preston Fletcher from our wire grate? Hannah hopped onto Preston's freight elevator at Level B3 and held onto his wheelchair handles like a walker all the way out the front door into his big sister's van! Matt Caldwell was married to Preston's big sister! Rebecca Fletcher didn't just pull both teenagers off this mountain—her family got joint Superior Court guardianship, connected Hannah with Legal Aid to claw back every dime Gable stole from her grandmother's checks, nailed Gable's zero-dollar Social Security fraud on Preston to the wall, subpoenaed Caldwell's seven basement pregnancies into divorce court, and brought Seattle federal agents straight down on this office! That December sixteenth federal deadline right there is why Granddad, Grandma, Mom, and Dad loaded their SUV in freezing fog at one in the morning!"
 
 Andy broke into a wide grin, let out an exuberant, rhythmic three-note hum that made Cassie laugh out loud, and gave two crisp celebratory taps against the edge of the walnut desk, pointing proudly back toward the east hallway where Preston had rolled past their wire grate in August.
 
@@ -214,7 +294,7 @@ Andy lifted his right hand off his wheelchair rim and pointed calmly, unmistakab
 
 Not one of the twelve elders spoke another line. Turning silently across the crimson carpet under Trooper Lindstrom's watchful gaze, the leadership of Mount Horeb Tabernacle climbed the marble stairs into the freezing breeze-block wind of Star Ground and walked out of the mountain forever.
 
-## Chapter 3: Certified Copies and Child Support
+## Chapter 4: Certified Copies and Child Support
 
 ### Certified Copies and Child Support
 
@@ -300,7 +380,7 @@ Cindy ran the subtraction behind her glasses in three seconds flat and looked up
 
 "Then call the commercial glass supplier in Mount Vernon before five o'clock, Cin—and book Inspector Okafor for mid-January!" Taylor grinned, resting one warm hand on Andy's push-handle. "Because Saturday morning a thirty-yard scrap container backs up to the Peelle freight bay—and the second we haul Granddad's fake tiger fur off Level B3, we're building our cedar loft and putting in a real family gym right next door."
 
-## Chapter 4: Tiger Fur in the Freight Shaft
+## Chapter 5: Tiger Fur in the Freight Shaft
 
 ### Tiger Fur in the Freight Shaft
 
@@ -332,7 +412,7 @@ Taylor wiped her forehead on her flannel sleeve, grinning as she pulled two fres
 
 Andy reached up, tapped his knuckles once against Taylor's gloved fist in a firm sibling fist-bump, and pointed eagerly up toward Level B3.
 
-"You read my mind," Taylor laughed. "Thirty-yard roll-off scrap container from Sedro-Woolley just backed up to the loading bay. Let's go evict Granddad's tiger fur."
+"You read my mind," Taylor laughed, tipping the unhinged two-hundred-ten-pound rust-orange cell door straight onto their heaviest four-wheel furniture dolly so it would never sit inside her clean new workshop for another five minutes. "Thirty-yard roll-off scrap container from Sedro-Woolley just backed up to the loading bay. This steel prison door and that disgusting portable sunburst table we smashed out of the Garden of Eden storage closet are hitting the bottom of the dumpster first—and then we're dropping Granddad's tiger fur right on top of both of them."
 
 ***
 
@@ -372,7 +452,7 @@ Cassie's eyes lit up bright under her royal-blue beanie, slapping both dusty pal
 
 "Classic rock and open floor," Taylor laughed, snapping a crisp blue chalk line straight across the clean subfloor. "Monday morning the triple-pane glass truck comes up Route 20 for the upstairs breeze blocks, and by mid-January we're moving into our real home."
 
-## Chapter 5: Glazed Concrete and Nine Feet by Nine
+## Chapter 6: Glazed Concrete and Nine Feet by Nine
 
 ### Glazed Concrete and Nine Feet by Nine
 
@@ -438,7 +518,7 @@ Andy rested his palm flat against the solid white-oak headboard for three quiet 
 
 "Our quiet," Taylor whispered back, reaching left across the soft quilt to squeeze Cassie's hand while Cindy reached over to pat Andy's forearm and Taylor clicked off the bedside lamp—leaving three sisters and their brother fast asleep side by side across nine warm square feet of solid oak in the heart of their own mountain.
 
-## Chapter 6: Real Strawberries Under Level B2
+## Chapter 7: Real Strawberries Under Level B2
 
 ### Real Strawberries Under Level B2
 
@@ -468,9 +548,9 @@ Cassie looked out through the glass-sealed concrete squares—and grinned ear to
 
 #### 11:30 AM — Two Wheelchairs, Zero Brass Keys
 
-In through the glass weather-vestibule doors rolled nineteen-year-old Preston Fletcher in his sleek matte-charcoal everyday manual wheelchair—his space-silver fourteen-inch MagnaBook Pro resting open on an articulated brushed-aluminum scissor-arm tray table beside a wooden nursery tray of live green plants—wearing a charcoal spring windbreaker with an emerald Meridian Community College lanyard around his neck. Right beside him walked a tall, five-foot-ten plus-size young woman with wavy dark chestnut hair and black rectangular eyeglasses carrying a clear electronics project box, followed by a smiling horticulture professor in a quilted vest holding a college clipboard.
+In through the glass weather-vestibule doors rolled nineteen-year-old Preston Fletcher in his sleek matte-charcoal everyday manual wheelchair—his space-silver fourteen-inch MagnaBook Pro resting open on an articulated brushed-aluminum scissor-arm tray table beside a wooden nursery tray of live green plants—with petite five-foot-one Hannah Peterson walking happily right behind him across the level crimson carpet holding onto his black rubber rear push-handles like her familiar rolling walker! Right beside them walked tall, five-foot-ten plus-size Rebecca Fletcher carrying a clear electronics project box while guiding Hannah's own folded slate-teal Apple Health manual wheelchair alongside a smiling horticulture professor in a quilted vest holding a college clipboard.
 
-Preston braked three feet inside the sunlit lobby and looked around in quiet awe—feeling warm sixty-eight-degree air smelling of toasted sourdough and living sword ferns where freezing September sleet had once blown straight across the carpet during his escape.
+Preston braked three feet inside the sunlit lobby and looked around in quiet awe while Hannah peered wide-eyed past his shoulder behind her narrow dark-blue rectangular glasses—*"N-no cold snow inside, C-Cassie!"*—feeling warm sixty-eight-degree air smelling of toasted sourdough and living sword ferns where freezing September sleet had once blown straight across the carpet during their double escape.
 
 Then Andy rolled smoothly around the end of the walnut counter across the level crimson carpet to meet him—wheel to wheel out in open daylight, with zero rust-orange steel and zero welded wire mesh between their chairs.
 
@@ -504,7 +584,51 @@ Beside him, Rebecca mounted their winter-quarter capstone soil-moisture sensor p
 
 Andy leaned slightly over his right armrest, gave a warm, approving low hum as he patted the fragrant cedar rail twice, and then glanced thoughtfully from Preston's folded scissor-arm laptop tray over to Professor Morales—pausing for half a second with a bright, curious crinkle behind his rectangular glasses as he watched his sisters translate a quick question for the visiting professor while Preston answered directly in his own synthesized voice, realizing for the first time in his life that now that their doors stood open to friendly faces who hadn't grown up learning twenty-two years of sibling vocal shorthand, one of these days he might actually want a direct communication setup of his own to tell new friends his thoughts directly.
 
-<aac>Watch the status post when the roots are happy and watered, Cassie and Andy,</aac> Preston queued from his tray before swinging the brushed-aluminum scissor arm neatly back alongside his left wheel so he could lean straight in over the cedar bed—scooping a hollow into the cool dark compost with a stainless trowel, settling the living strawberry roots gently home, and pressing real earth around the crown with both hands. Across the stainless corner post, two soft amber-green LED pulses blinked once in calm synchronization before settling into a warm steady glow.
+<aac>Watch the status post when the roots are happy and watered, Cassie and Andy,</aac> Preston queued from his tray before swinging the brushed-aluminum scissor arm neatly back alongside his wheel so he could lean straight in over the cedar bed—scooping a hollow into the cool dark compost with a stainless trowel, settling the living strawberry roots gently home, and pressing real earth around the crown with both hands. Across the stainless corner post, two soft amber-green LED pulses blinked once in calm synchronization before settling into a warm steady glow.
 
-Standing together around real living soil four stories inside clean North Cascades granite—Cassie in her baker's apron and royal-blue beanie beside tall Taylor and Cindy, Rebecca smiling beside Professor Morales, and Andy and Preston sitting wheel to wheel brushing honest garden dirt off their hands—Cassie looked at the living white strawberry blossom opening under the warm lights and knew every floor of the mountain finally belonged to life.
+Two minutes later—while Cassie walked twenty feet down the cedar aisle to let delighted Hannah sit comfortably in her slate-teal wheelchair and crush a sweet basil leaf with Professor Morales—Preston innocently typed a curious side question asking Taylor and Cindy whatever had happened to the big white-and-gold altar table Hollis had rolled out for certificates and communion bread in September. When Taylor and Cindy gently explained why they had taken a sledgehammer to that table first—telling clueless nineteen-year-old Preston what the final behind-closed-doors step of an Elevation Ceremony on top of that table actually was—poor Preston went green as wet mortar, whipped his chair ten feet over to the lined stainless utility pail beside the potting sink, and his stomach gave the old heave-ho purely out of bone-deep revulsion while Rebecca rubbed his back and Hannah immediately rolled back over to wrap both arms around her Safe Person like a human teddy bear until cold spring water brought his color right back.
+
+Standing together five minutes later around real living soil four stories inside clean North Cascades granite—Cassie in her baker's apron and royal-blue beanie beside tall Taylor and Cindy, Rebecca smiling beside Professor Morales, Hannah hugging Preston's arm fondly from her slate-teal chair, and Andy and Preston sitting wheel to wheel brushing honest garden dirt off their hands—Cassie looked at the living white strawberry blossom opening under the warm lights and knew every floor of the mountain finally belonged to life.
+
+## Chapter 8: Organs, Grand Pianos, and Salish Sea Soil
+
+### Organs, Grand Pianos, and Salish Sea Soil
+
+**Date:** 2025-10-14 at 09:50 America/Los_Angeles
+
+#### 9:50 AM — Stripped for Parts, Built for Music and Soil
+
+Selling Grandfather Horeb's carved oak pulpit to a theatrical architectural-salvage warehouse in Seattle had paid for every last roll-in shower tile in the Level B1 trail hostel—and unbolting forty rows of heavy dark-oak church pews, the wrought-iron chancel rail, and the stone ceremonial arch had funded six months of operating reserve with twelve thousand dollars left over.
+
+Standing with her hands resting comfortably on her hips near the slatted-walnut double doors of Level B2 in her favorite blue-and-black plaid flannel shirt and laced mountain boots—breathing deep and easy after ten months of daily morning workouts beside Andy, Cindy, and Cassie down in their Level B3 rubber-floored home gym—twenty-five-year-old Taylor Dougan looked out across the wide, sunlit-clean maple floor of Cleft Rock Hall and smiled.
+
+Two things up on the open front acoustic stage hadn't gone anywhere near a salvage truck.
+
+Rising along the left stage wall in gleaming walnut casework stood the monumental 1964 custom architectural pipe organ—its burnished tin, spotted-metal, and copper sixteen-foot principal pipes tuned back to concert pitch by a retired Bellingham organ builder in July—balanced across the stage right by the high-gloss black curve of the nine-foot concert ebony grand piano. Without forty rows of bolted oak benches chopping the floor into narrow traps, twenty-three-year-old Andy could spin his wheelchair anywhere across three thousand square feet of smooth hardwood without brushing an elbow, and along the left stone wall the three tall arched stained-glass windows glowed warm gold beside the propped-open dark-oak doorway into Underground Greens.
+
+"Check the fall lease ledger right here, Tay," twenty-two-year-old Cindy grinned behind her black rectangular glasses, holding her tablet angled toward Taylor and Andy beside the open doorway. "Between Meridian Community College's botany labs on Mondays and Salish Sea University's College of the Environment and music-acoustics department booking Tuesdays and Saturdays out of Bellingham, Cleft Rock Hall is leased solid through June."
+
+Beside Cindy, Andy tapped two upbeat, rhythmic beats on his chrome wheel rim and pointed happily toward the wide freight hallway as eighteen Salish Sea University environmental-science students rolled in carrying soil-core cases behind Professor Linnea Vestergaard—led right down the center floor by twenty-year-old Preston Fletcher in his matte-charcoal manual wheelchair, twenty-four-year-old Rebecca Fletcher wearing her new Salish Sea University graduate engineering badge, and twenty-year-old Hannah Peterson rolling smoothly beside Preston in her lightweight slate-teal wheelchair.
+
+Taylor watched Preston pause for just three quiet seconds near the back-left corner where he used to sit trapped behind Elder Hollis's pocket key—watched petite Hannah reach immediately over to hug Preston's forearm like her steady human teddy bear and murmur something reassuring behind her dark-blue glasses—and then watched Preston straighten his shoulders, unlock his brakes, and roll straight out onto the exact square yard of clean maple flooring where Grandfather Horeb's pulpit had once loomed over two hundred heads.
+
+***
+
+#### 10:40 AM — Zero Ghosts Left in the Timber
+
+Up front between the towering pipe organ and the concert ebony grand piano, Preston swung his brushed-aluminum scissor-arm laptop tray smoothly across his knees, plugged the projector receiver into his space-silver MagnaBook Pro, and threw live root-zone temperature and moisture curves from Cassie's eight western-red-cedar strawberry and alpine-kale beds straight onto the wide portable screen.
+
+<aac>Good morning, everyone, and welcome to Milepost 124,</aac> Preston's clear synthesized tenor rang across the laminated Douglas-fir ceiling trusses—filling the exact acoustic vault that had once echoed with sermons designed to keep disabled kids small and obedient. <aac>Fifty-five-degree North Cascades bedrock holds steady thermal mass twelve months a year—so by timing our full-spectrum LED grow banks and pulsed twelve-second drip valves to match natural mountain root respiration, living plants thrive right where somebody once thought only plastic daisies could sit.</aac>
+
+![Inside the stripped and reclaimed Level B2 Cleft Rock Hall of Milepost 124 Outpost—where all church pews, pulpit, and chancel railings have been sold for architectural salvage to create an open accessible university hall while keeping the monumental 1964 Custom Pipe Organ on the left, the gleaming nine-foot Concert Ebony Grand Piano on the right, the three stained-glass windows, and the propped-open oak door into real-soil Underground Greens—Taylor, Andy, Cindy, and Cassie Dougan watch proudly alongside Rebecca Fletcher and Hannah Peterson as twenty-year-old Preston Fletcher leads a Salish Sea University mountain horticulture seminar right where Grandfather Horeb's pulpit once stood.]({{CDN}}/raggiesoft-books/images/scenes/bare-rock/e001-c008-p001-cleft-rock-hall-ssu-organ-piano-horticulture.jpg#fullwidth)
+
+Over by the propped-open oak doorway into Underground Greens, twenty-year-old Cassie adjusted her royal-blue knit beanie and wiped a happy corner of her eye with her baker's apron sleeve as three Salish Sea University seniors raised their hands to ask Preston about his Python moisture-relay thresholds—speaking directly to Preston as a peer while Rebecca beamed from the front cedar table and Hannah clapped softly beside Preston's wheel.
+
+Right next to Taylor, Andy leaned forward on his armrests, watching Preston toggle smoothly between a live sensor chart and a quick spoken answer on his scissor-arm tray—and then Andy tapped Taylor's wrist twice, pointed cleanly from Preston's laptop tray to one of the visiting Salish Sea University computer-engineering grad students sitting beside Rebecca, and tapped his own chest with a warm, thoughtful nod.
+
+Taylor looked down at her brother and smiled straight from her toes. For twenty-three years inside their family, Andy had never needed a screen to tell Taylor, Cindy, or Cassie a single thought—and at home down on Level B3 across their nine-foot Alaskan King bed, their sibling vocal shorthand would always be home base. Out here in a busy mountain outpost welcoming university classes, cross-country skiers, and highway travelers every day of the week, Andy was ready to start exploring what direct tools of his own might look like when *he* wanted to talk straight across a room too.
+
+"After class wraps up for sourdough and tomato soup upstairs, buddy," Taylor told him warmly, resting her hand lightly on his shoulder as fresh applause echoed off the clean Douglas-fir beams, "let's ask Becky and Preston to show us how his setup works."
+
+Andy grinned behind his rectangular glasses, tapped one firm *deal* beat against his chrome rim, and looked back across their sunlit mountain hall—stripped clean of every lie, rich with living soil next door, and wide open to every set of wheels that rolled off State Route 20.
 
