@@ -12,7 +12,7 @@ relatedBookUrl: "https://books.raggiesoft.com/rebecca/e001/c008/p001"
 relatedBookLabel: "Book 1, Chapter 8: The Subpoenaed Ledger and the Maiden Name"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-superior-court-emergency-joint-guardianship.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/rebecca-ssa-oig-guardianship-og.jpg"
-imageAlt: "Inside the warm wood-paneled probate courtroom of Eldridge County Superior Court, Judge Elaine Takahashi signs the emergency joint-and-several guardianship and conservatorship order across the bench from nineteen-year-old Preston Fletcher in his wheelchair, flanked by Rebecca, Evelyn, and Martin Fletcher and attorney Henrik Lindqvist."
+imageAlt: "Inside the warm wood-paneled probate courtroom of Eldridge County Superior Court, Judge Elaine Takahashi signs the emergency joint-and-several guardianship, conservatorship, and protection order across the bench from nineteen-year-old Preston Fletcher in his wheelchair and petite eighteen-year-old Hannah Peterson seated right beside his wheel, flanked by Rebecca, Evelyn, and Martin Fletcher and attorney Henrik Lindqvist."
 summary: "Read the three interlocking legal and medical records behind Chapters 7 and 8 of Rebecca to the Rescue: why filing Organizational Representative Payee forms over $0.00 in benefits is still a federal felony, how Washington's RCW 11.130.050 'jointly and severally' override works in Superior Court, and how veterinary Trenbolone toxicology shattered Matt Caldwell's continuance."
 ---
 
@@ -21,7 +21,7 @@ One of the sharpest ironies in [***Rebecca to the Rescue***](https://books.raggi
 > [!NOTE] Fictional Legal & Medical Exhibits Notice
 > All court captions (*Eldridge County Superior Court*), attorneys (*Lindqvist & Associates, P.S.*), judges (*Hon. Elaine M. Takahashi*), medical facilities (*Meridian General Hospital*), and institutional respondents (*Mount Horeb Tabernacle*) below are fictional narrative documents illustrating real Washington State statutory mechanics (`RCW Chapter 11.130` and `RCW 26.09.150`) and federal Representative Payee law.
 
-![Inside the warm wood-paneled probate courtroom of Eldridge County Superior Court, Judge Elaine Takahashi signs the emergency joint-and-several guardianship and conservatorship order across the bench from nineteen-year-old Preston Fletcher in his wheelchair, flanked by Rebecca, Evelyn, and Martin Fletcher and attorney Henrik Lindqvist.](https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-superior-court-emergency-joint-guardianship.jpg)
+![Inside the warm wood-paneled probate courtroom of Eldridge County Superior Court, Judge Elaine Takahashi signs the emergency joint-and-several guardianship, conservatorship, and protection order across the bench from nineteen-year-old Preston Fletcher in his wheelchair and petite eighteen-year-old Hannah Peterson seated right beside his wheel, flanked by Rebecca, Evelyn, and Martin Fletcher and attorney Henrik Lindqvist.](https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-superior-court-emergency-joint-guardianship.jpg)
 
 ---
 
