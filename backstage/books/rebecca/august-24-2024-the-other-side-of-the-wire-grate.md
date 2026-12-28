@@ -6,15 +6,15 @@ property: "books"
 date: "2024-08-24"
 time: "7:55 PM PDT"
 location: "Level B4 East Detention Room, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington"
-relatedBookUrl: "https://books.raggiesoft.com/rebecca/e001/c004/p003"
-relatedBookLabel: "Book 1, Chapter 4, Part 3: The Door With the Hazard Stripes"
+relatedBookUrl: "https://books.raggiesoft.com/rebecca/e001/c004/p004"
+relatedBookLabel: "Book 1, Chapter 4, Part 4: The Door With the Hazard Stripes"
 image: "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/milepost-124-b4-hazard-door-detention-cell.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/dougan-wire-grate-pov-og.jpg"
 imageAlt: "Inside the stark white-painted cinderblock Level B4 detention room of Mount Horeb Tabernacle, two green inflatable vinyl air mattresses sit on hairline-cracked raw concrete beside a rust-orange steel security door striped in yellow-and-black hazard paint, an unpartitioned open porcelain toilet and bare wall showerhead, and a vintage rabbit-ear CRT television resting atop an old leather steamer trunk."
-summary: "Experience the pivotal August 24, 2024 hallway encounter from Chapter 4, Part 3 of Rebecca to the Rescue from the other side of the locked rust-orange hazard door—introducing sisters Taylor (24), Cindy (21), and Cassie (19) Dougan and their non-verbal autistic wheelchair-using brother Andy (22) three months before their takeover of Milepost 124 in Bare Rock."
+summary: "Experience the pivotal August 24, 2024 hallway encounter from Chapter 4, Part 4 of Rebecca to the Rescue from the other side of the locked rust-orange hazard door—introducing sisters Taylor (24), Cindy (21), and Cassie (19) Dougan and their non-verbal autistic wheelchair-using brother Andy (22) three months before their takeover of Milepost 124 in Bare Rock."
 ---
 
-In [***Rebecca to the Rescue* — Chapter 4, Part 3 (*"The Door With the Hazard Stripes"*)**](https://books.raggiesoft.com/rebecca/e001/c004/p003), nineteen-year-old **Preston Fletcher** rolls an apron cart down the far-east utility spur of `Level B4` and hears two fingernails tap urgently against the wire mesh of a heavy rust-orange steel security door.
+In [***Rebecca to the Rescue* — Chapter 4, Part 4 (*"The Door With the Hazard Stripes"*)**](https://books.raggiesoft.com/rebecca/e001/c004/p004), nineteen-year-old **Preston Fletcher** rolls an apron cart down the far-east utility spur of `Level B4` and hears two fingernails tap urgently against the wire mesh of a heavy rust-orange steel security door.
 
 On the inside of that locked door live **Taylor (`24`)**, **Andy (`22`)**, **Cindy (`21`)**, and **Cassie (`19`) Dougan**—the three granddaughters and non-verbal, autistic wheelchair-using grandson of seventy-six-year-old cult patriarch **"Horeb" (Harold) Dougan**, and protagonists of the companion novel ***Bare Rock***. Here is what happened inside that stark white-cinderblock cell twenty minutes *before* Preston's wheelchair casters rolled past the yellow-and-black hazard stripes.
 
@@ -40,7 +40,7 @@ Across the room on the back air mattress, short-haired Cindy looked up immediate
 
 Taylor uncurled her legs at once, stepping barefoot onto the chill grey slab inside her blue-and-black buffalo-plaid flannel shirt. "Preston Fletcher—the nineteen-year-old kid Kendra Sloane trapped last autumn?"
 
-"Same one," Cindy said grimly, joining Taylor two paces inside the rust-orange steel detention door with its diagonal yellow-and-black hazard stripes painted across the threshold. "When Andy and I were listening by the dumbwaiter shaft at five-thirty, Josiah was griping to Gable that the kid's Social Security number returned zero government dollars, so Hollis bumped his nineteen-year Elevation up to the last Sunday of September. Which means on Saturday afternoon right before the ceremony, Hollis is going to hand him an activated basement Wi-Fi clamshell phone to test whether he tries calling outside."
+"Same one," Cindy said grimly, joining Taylor two paces inside the rust-orange steel detention door with its diagonal yellow-and-black hazard stripes painted across the threshold. "Ever since Hollis marched Sister Brenda down to the west-spur solitary cells ten days ago for leaving forearm bruises on him and breaking Elevation protocol, the kid's been alone in B4-14 while his wrists heal. When Andy and I were listening by the dumbwaiter shaft at five-thirty, Josiah was griping to Gable that the kid's Social Security number returned zero government dollars, so Hollis bumped his nineteen-year Elevation up to the last Sunday of September. Which means on Saturday afternoon right before the ceremony, Hollis is going to hand him an activated basement Wi-Fi clamshell phone to test whether he tries calling outside."
 
 Over on the front green air mattress, Cassie shoved the cardboard box of stale pastry crusts aside in disgust, her warm eyes fierce beneath the cuff of her blue knit beanie. "He doesn't have a brass elevator key any more than Andy does. Even if he gets an outside call through their switchboard, how's he supposed to get a folding hospital chair up four floors before monitors watch the front passenger dial?"
 
