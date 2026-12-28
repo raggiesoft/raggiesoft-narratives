@@ -408,4 +408,5 @@
 | Sydney Opera House & Sydney Harbour Bridge | Bennelong Point Performing Arts Centre (*"The White Sails of Sydney Cove"*) & The Sydney Harbour Arch Bridge | Iconic Sydney Cove landmarks at Circular Quay, NSW, Australia. |
 | Taronga Zoo & Scenic World (Blue Mountains, Katoomba) | Mosman Headland Wildlife Sanctuary & Katoomba Three Sisters Lookout / Jamison Valley Skyway | Sydney Harbour native wildlife sanctuary and glass-floored aerial cable car in the Blue Mountains, NSW. |
 | Ayers Rock Airport (Connellan Airport) & Royal Flying Doctor Service | Red Centre Desert Airport (`AYQ`) & Outback Royal Flying Doctor Service (`ORFD`) | Northern Territory, Australia desert aviation and remote flying ICU medical network serving **Uluṟu** and **Gallagher's Roadhouse (Petermann)**. |
+| The Peelle Company / Peelle (Vertical Bi-Parting Freight Elevator Doors) | `Tolliver Hoist & Door` (`"Tolliver"` / `Tolliver Hoist & Door Co., Milwaukee, WI`) | Industrial vertical bi-parting counterbalanced steel freight elevator doors and deadman hoistway controls (featured in `/books/rebecca` and `/books/bare-rock`); never use the registered trademark `"Peelle"`. |
 
