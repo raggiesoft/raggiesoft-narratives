@@ -304,6 +304,56 @@ On Friday afternoon, Derek Monroe slapped a green-ink *94%* quiz down on the cor
 
 From that Friday in March 1997 onward, nobody in Northwood High's crowded passing corridors ever bumped Matt Miller's rear wheels or cut across his Stairway A lane—because six-foot-three number seventy-four, usually flanked by his six-foot-two right-guard buddy Tyler Grant from Matt's freshman Earth Science lab, walked ten feet ahead down the first-floor tile clearing traffic like a pair of human snowplows.
 
+***
+
+#### Saturday, November 15, 1997 (6:35 AM) — Two Pairs of Chalked Hands & Going Full Gear
+
+White magnesium carbonate dust drifted up in a clean vertical plume from the cast-iron chalk bowl bolted beside the Kempsville garage workbench as two very large pairs of hands clapped once over three-quarter-inch black rubber matting.
+
+Across the right bay of the two-car garage—opposite David's drill press, socket drawers, and vise—stood an eight-foot-six heavy-gauge steel power cage six-foot-eleven David Miller had welded himself at a Tidewater machine shop twelve years earlier because commercial sporting-goods racks topped out five inches below his forehead. At forty-six, David carried two hundred and eighty-five pounds of dense, lifelong drug-free muscle across shoulders wide enough to block out a bay window—earned one dawn rep and one weighed chicken breast at a time since 1974 without ever putting an anabolic steroid or synthetic shortcut into his bloodstream.
+
+For the last two years, eighteen-year-old Sarah had trained out here beside him three mornings a week—first as a six-foot-two Northwood junior tired of ducking her shoulders in hallway mirrors, learning how barbell rows, overhead presses, and stiff-legged deadlifts turned gangly teenage height into balanced athletic armor.
+
+This Saturday morning, however, recreational fitness officially ended at the garage threshold.
+
+Yesterday afternoon at Dr. Halvorsen's neurology clinic, sixteen-year-old Matt had rolled onto the platform scale at his full five-foot-seven adult length and clocked one hundred and forty-eight pounds. Last night after Matt fell asleep, David, Linda, and first-semester Community College of Hampton Roads practical-nursing student Sarah had sat around the oak dining table until ten-thirty finalizing the fifty-year blueprint of their lives: when Matt turned eighteen in eighteen months, Sarah wasn't disappearing into some distant corporate hospital career and leaving aging parents to wrestle adult transfers alone. She was going straight from her Licensed Practical Nurse boards through pre-med into medical school as Matt's court-appointed co-guardian and lifelong primary caretaker.
+
+Sarah tightened the steel double-prong buckle of her four-inch brown leather lifting belt one notch snugger over her navy cotton crew-neck sweatshirt, tied her long dark wavy hair high off her collarbones, and looked up seven inches into her father's calm eyes.
+
+"No more maintenance sets, Dad," Sarah said plainly in the cool November garage air. "A hundred and forty-eight pounds of adult brother with extensor tone isn't getting any lighter, and I am never putting Matty in a mechanical hospital sling as long as my legs work. Teach me how you build real mass clean."
+
+Pride—quiet, deep, and unmistakable—warmed David's face. Instead of loading the bar on the upper back-squat hooks, he dropped both steel J-cups down to solar-plexus height, wrapped a thick folded canvas pad around the center knurl of the forty-five-pound Olympic bar, slid two heavy forty-five-pound iron plates onto each sleeve, and locked the spring collars home.
+
+"Back squats build show quads," David said, stepping into the rack first to demonstrate, sliding both thick forearms cleanly underneath the bar until the padded steel nestled tight inside the crooks of his elbows right against his sternum. "A human brother doesn't ride across your shoulder blades. He rides right here against your ribs. Zercher cradle squats, trap-bar deadlifts off the floor, weighted pull-ups, and heavy farmer's carries down the driveway—every rep locked through your lats, biceps, upper back, and hips together so your lumbar discs never take shear."
+
+David sank smoothly below parallel with two hundred and twenty-five pounds cradled tight to his chest, paused two rock-solid seconds in the hole without his spine rounding a millimeter, and drove straight up through his heels like a hydraulic shipyard gantry. Racking the steel with a clean metallic *clink*, he stripped the outer plates down to a hundred and fifty-five pounds for Sarah's working progression and stepped half a pace back to spot.
+
+Parked six feet clear on the swept concrete apron beside the workbench—bundled comfortably in a fleece zip pullover with his early Vanguard LogicPad open across his lap tray—sixteen-year-old Matt watched intently as his big sister chalked the crooks of her sleeves and stepped under the steel.
+
+![At 6:40 AM on Saturday, November 15, 1997 inside the half-workshop, half-power-rack Kempsville two-car garage in Virginia Beach, towering six-foot-eleven natural bodybuilder father David Miller in a fitted charcoal crew-neck gym shirt spots eighteen-year-old six-foot-four Sarah Miller in a modest royal-navy crew-neck sweatshirt and dark athletic pants as she executes a textbook front-cradled Zercher squat inside an extra-tall welded steel power cage over thick black rubber mats, while sixteen-year-old Matt Miller watches proudly from his manual wheelchair logging her sets on his inward-facing matte-black laptop]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e001-c003-p001-kempsville-garage-david-sarah-zercher-1997.jpg#fullwidth)
+
+"Elbows high, deep belly breath into the leather belt, drive the floor away," David coached evenly.
+
+Sarah hooked both muscular forearms under the canvas wrap, pulled the iron tight against her sternum the exact way she pulled her little brother close during a thunderstorm, sank smoothly to full depth, and stood straight up with explosive, unhurried control for five clean reps.
+
+When the bar settled back into the J-cups, Matt nudged his red rubber pointing stick, typed a crisp seventy-two-point entry into his new flat-file training table, and angled the glowing screen toward the power cage.
+
+<aac>"Set 4 complete. 155 x 5. Spine angle zero drift."</aac>
+
+Sarah grinned, breathing deep and clean as she high-fived her father's massive calloused palm—only for David to point one thick index finger straight toward the interior kitchen door.
+
+"Good iron," David told her. "Now comes the seventy percent nobody in commercial gyms wants to hear about."
+
+Inside the warm Kempsville kitchen ten minutes later, the difference between lifting weights and living as a hundred-percent steroid-free natural bodybuilder sat spread across two digital postal-and-kitchen gram scales on Linda's counter.
+
+"Guys at city gyms who stick needles in their hip can eat pizza and still hold water-bloated muscle while they wreck their left ventricles, blow out their tendons, and fry their livers by forty," David said quietly, cracking ten whole pasture eggs and whites into his seasoned twelve-inch cast-iron skillet while handing Sarah a second twelve-inch skillet and an eighteen-count carton of her own. "When you build muscle clean—especially at six-foot-four—your endocrine system only lays down new contractile tissue if you feed it on clockwork. You drop into a calorie deficit during nursing clinicals, your body eats that deadlift strength right off your back."
+
+At the oak dining table, Linda set down her own small blue ceramic plate—one slice of wheat toast, half a grapefruit, and one poached egg—right beside Matt's carefully measured, warm, easy-to-swallow morning scramble, then turned back toward the stove laughing helplessly at the sheer industrial tonnage sizzling across all four burners.
+
+"Eighteen eggs before seven-thirty in the morning," Linda teased fondly, passing two deep stainless-steel mixing bowls down the counter as David measured a hundred and twenty grams of dry rolled oats, two heavy tablespoons of natural peanut butter, sliced bananas, and plain unflavored whey isolate into his bowl and ninety-five grams into Sarah's. "Between the two of you, I'm going to need an institutional restaurant account at the Kempsville butcher before Christmas."
+
+"Three thousand eight hundred calories and two hundred and ten grams of protein every single day, rain, exam week, or hospital shift," Sarah repeated, writing the exact gram targets neatly inside the front cover of her clinical notebook beside a five-gram scoop of plain pharmaceutical-grade creatine monohydrate and a rack of newly washed blue-lid glass meal containers waiting for Sunday's six-pound bake of lemon-herb chicken breast and lean top-round sirloin. Glancing across the table at Matt—who was already adding a dedicated macro-tracking column beside his tonnage table in Quantum WritePad—eighteen-year-old Sarah smiled and tapped her fork lightly against her mixing bowl. "Deal, Dad. Fifty years on the clock. Not one shortcut."
+
 ## Chapter 4: Voltage City & The Cow-Spotted Box – August 1998
 
 ### Corporate Surplus, The Virginia Store Anthem & Deleting the Paperclip
@@ -3028,6 +3078,40 @@ Three feet below in the shadows on the air mattress, Shiloh turned her head on h
 
 Sarah lowered herself slowly back onto her pillow, letting out a completely silent breath as a fierce, peaceful smile settled across her face. There wasn't a single question mark left in Virginia Beach. The test drive was passed, Player Two and Courtney were dialed in on the exact same frequency, and when that moving van pointed west up Interstate 64 toward Albemarle County, her brother wasn't losing a single thing—he was taking his whole world home with him.
 
+***
+
+#### Monday, June 14 (6:05 AM) — Eighteen Eggs & The Two-Menu Kitchen
+
+A muted, rhythmic *thud—pause—thud* vibrated faintly up through the hallway floorboards at five minutes past six, way too steady for thunder and way too heavy for footsteps.
+
+Slipping quietly out from beneath her corner of the summer sheet without disturbing Matt—who was sleeping deeply on his left side with his knee relaxed over the foam bolster and eighteen-year-old Shiloh dozing peacefully on the floor air mattress three feet away—Courtney pulled an oversized cotton cardigan over her sleep tee and padded barefoot down the wood-paneled hallway toward the aroma of sizzling garlic, toasted oats, and fresh coffee.
+
+She stopped dead in the kitchen archway with her eyes wide.
+
+Through the propped-open interior garage door, early-June sunlight spilled across black rubber matting where six-foot-eleven David Miller and six-foot-four Sarah Miller were just racking the last heavy iron forty-five-pound plates off an Olympic trap bar and wiping white lifting chalk off thick, corded forearms with shop towels. Stepping straight from the washroom sink into the kitchen like a synchronized two-person galley crew, father and daughter didn't reach for cereal boxes.
+
+David set two twelve-inch cast-iron skillets across the front gas burners while Sarah pulled two stainless-steel mixing bowls, a digital gram scale, an entire carton and a half of large eggs, fresh baby spinach, two jars of natural peanut butter, and a two-pound tub of unflavored whey isolate onto the counter.
+
+"Morning, Court!" Linda smiled cheerfully from the calm side of the butcher-block island, where a perfectly ordinary four-slice toaster held wheat bread beside sliced cantaloupe and a small nonstick pan built for normal human beings. "Sleep alright in there?"
+
+"Like a rock after two-thirty," Courtney said softly, unable to stop staring as Sarah cracked eight eggs into the left skillet while her six-foot-eleven father cracked *ten* into the right skillet, followed by two mountain-sized bowls of rolled oats and twin thirty-two-ounce water jugs stirred with five-gram scoops of white creatine monohydrate powder. "Um... is the whole Charlottesville family driving back down for breakfast?"
+
+David let out a deep, rumbling chuckle over the sizzle of eighteen eggs while Sarah grinned behind her spatula.
+
+"Nope," twenty-year-old Sarah said, zero self-consciousness in her voice as she weighed four ounces of sliced banana onto the gram scale atop her peanut-butter oats. "Just Monday fuel for the two natural lifters under the roof. Dad's holding two-ninety at six-eleven, I'm holding two-oh-eight at six-four, and neither one of us touches steroids or stimulant junk—which means if I try eating your toast-and-melon breakfast before a twelve-hour shift and deadlift day, my body starts cannibalizing back muscle by Wednesday."
+
+"Five thousand calories for me, four thousand for your Charge Nurse," David added warmly, sliding two rows of freshly portioned glass snap-lid containers—charcoal lids stacked five high for his industrial plant lunchbox, royal-blue lids stacked five high with weighed lemon-herb chicken breast, lean top-round sirloin, jasmine rice, and broccoli for Sarah's cooler bag—into the extra refrigerator humming just inside the garage doorway. "Rule number two of Albemarle County, Courtney, right behind Matt's double-tap: anything in the regular kitchen fridge is fair game for all eight of you kids, and anything wearing a blue or charcoal lid in the garage fridge is Forklift Diesel."
+
+Courtney looked from the stacks of weighed chicken-and-sirloin glass boxes to Sarah's calm, dense shoulders—remembering how effortlessly Sarah had scooped all hundred and fifty pounds of Matt straight up into her chest yesterday afternoon without her breathing even changing pitch—and felt a fresh wave of awe at the sheer unglamorous, twenty-four-hour discipline sustaining this house behind the scenes.
+
+"Blue and charcoal lids are sacred," Courtney promised solemnly, accepting a normal human mug of orange juice and two slices of buttered toast from Linda with a grin. "Cross my heart, I won't even look at them sideways."
+
+Ten minutes later, when Shiloh rolled a freshly washed, wide-awake Matt down the hallway in a soft green crew-neck tee—his Vanguard LogicPad already booted on its steel swing-arm—Matt took one look at the twin empty cast-iron skillets soaking by the sink and his sister finishing the last spoonful of her giant peanut-butter oat bowl, nudged his red pointing stick, and flashed a bold seventy-two-point status line across the breakfast table.
+
+<aac>"Morning diagnostic: Gantry and Heavy Crane fueled to 100%. Ready for test-drive graduation."</aac>
+
+David barked a delighted laugh over his coffee mug while Sarah set her empty steel bowl in the sink, walked straight around the oak table to her little brother's chair, waited for Matt's beaming *tap, tap* against her chalk-scrubbed forearm, and scooped him effortlessly up into a warm morning hug that lifted him clean out of his cushion before settling him right into his place at the table beside Courtney.
+
 # Book 3: The Albemarle Sanctuary
 
 ## Chapter 1: Two Houses Off Route 29 – Saturday, July 17, 1999
@@ -3115,6 +3199,68 @@ Matt squeezed her fingers back, turning a full, effortless three-sixty circle on
 Five hours later, when twilight settled purple and cool across the Blue Ridge foothills and the backyard porch lights clicked off between the two houses, all eight residents of the Kids House converged on the living room in soft cotton sleep tees and plaid pajama pants. Following a quick wrist double-tap and a textbook two-person lift down onto the thick navy gymnastic mat, Matt stretched out comfortably amid a ring of floor bolsters—Courtney curling warmly into place along his right side with her hand resting in his, Sarah and Shiloh flanking his left within instant clinical reach, Rachel, Emily, Jessica, and Chloe claimed across the quilts with Kodiak draped like a seventy-five-pound weighted blanket over Matt's shins and Maverick wedged happily behind Courtney's knees.
 
 Even Echo and Admiral declared a truce through the hallway drywall. Listening to seven steady rhythms of breathing and three sleeping Huskies in the amber glow of the nightlight, Matt closed his eyes inside a home built to fit every wire of who he was.
+
+***
+
+#### Sunday, July 18 (8:30 AM) — Eight-Foot-Six of Welded Steel
+
+Two forty-five-pound cast-iron plates settled onto three-quarter-inch black horse-stall rubber next door without sending so much as a tremor across the clover lawn.
+
+Just as Uncle Casper had banished automobiles from the Kids House two-car garage so Matt's wooden kitchen ramp stayed permanently clear, the attached two-car garage of the Adults House fifty feet east had never been intended to shelter sedans either. Before the moving van even reached Charlottesville, six-foot-eleven David Miller, retired Master Chief Uncle Peter, and Uncle Casper had bolted eight hundred square feet of commercial horse-stall rubber flooring flush from cinderblock to cinderblock, built a matching gentle-slope wooden wheelchair ramp down from Linda and Aunt Susan's pantry threshold, and re-anchored the towering eight-foot-six custom-welded steel power cage David had hauled west from Kempsville—flanked now by a dual-stack seated cable pulley tower, an Olympic hex trap bar, a heavy canvas Husafell carry sandbag, and a thirty-pair rack of knurled iron dumbbells built for the entire two-house compound to share.
+
+At eight-thirty on their very first Sunday morning in <say as="Al-buh-marl">Albemarle</say> County, the roll-up insulated doors stood open to the crisp Blue Ridge breeze and the Iron Bay was running at full family capacity.
+
+Inside the eight-foot-six cage—the only residential pull-up crossbar in the county where neither six-foot-eleven David nor six-foot-four Sarah ever had to bend their knees—David had just finished a controlled three-hundred-and-sixty-five-pound Zercher squat triple and was sliding plates down to two hundred and forty-five pounds for twenty-year-old incoming first-year medical student Sarah.
+
+Six feet to their left at the pulley tower, eighteen-year-old Shiloh sat tall on the padded seat with her lower back braced squarely against the foam support rollers, drawing smooth, rhythmic wide-grip lat pulldowns straight toward her upper chest to keep her lats rock-solid and counterbalance the spastic diplegia in her legs. Over by the wall-mounted chin-up bar and incline bench, Navy veterans Rachel and Emily traded crisp ten-rep pull-up ladders and dumbbell shoulder presses to keep Rachel's drumming rotator cuffs bulletproof, while right in front of the mirror panel Sarah coached five-foot-three Courtney through a slow, flat-backed forty-pound goblet squat.
+
+"Hips back like you're shutting a car door with your pockets, Court—chest proud, knees tracking right over your laces," Sarah called smoothly while chalking the crooks of her own elbows for her working Zercher set. "You keep your hamstrings and lumbar erectors strong on goblet squats and Romanian deadlifts three days a week, you'll pivot-transfer Matty cleanly when we're sixty without ever tweaking a disc."
+
+"Felt that right in the glutes instead of my lower back!" Courtney grinned, racking the forty-pound iron dumbbell cleanly onto the middle saddle with zero ego as Uncle Peter gave her form an approving Master Chief nod from the stationary bike.
+
+Parked squarely in the wide center telemetry lane on his manual wheelchair—with Kodiak lying stretched out like a furry speed bump safely outside the yellow tape line along the driveway apron—eighteen-year-old Matt monitored the whole bay like flight control. Across his docked Vanguard LogicPad ran a fresh Quantum Basic executable he had compiled after breakfast—crane_log.exe—tracking rest intervals, bar tonnage, and weekly progressive-overload curves for every lifter in the family.
+
+![At 8:35 AM on Sunday, July 18, 1999 inside the converted two-car garage shared home gym of the Adults House in Northern Albemarle County—floored wall-to-wall with thick black horse-stall rubber mats and accessible via an unobstructed wide wooden wheelchair ramp into the main house—six-foot-eleven natural bodybuilder David Miller spots six-foot-four incoming medical student Sarah Miller on a heavy front-cradled Zercher squat inside their extra-tall eight-foot-six welded steel power cage while Shiloh Brooks works seated lat pulldowns facing the left pulley stack, Courtney Evans practices a textbook goblet squat beside Rachel and Emily at the right dumbbell rack, and eighteen-year-old Matt Miller logs their sets on his inward-facing matte-black laptop]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e003-c001-p002-adults-house-garage-home-gym-1999.jpg#fullwidth)
+
+Matt watched his sister cradle two hundred and forty-five pounds of knurled steel tight against her sternum inside her elbows, sink smoothly below parallel with her leather belt locked, and drive five effortless reps straight to lockout alongside their father. As the bar clanged solidly home into the J-cups, Matt tapped Enter on his keyboard and angled his seventy-two-point readout toward the rack.
+
+<aac>"Heavy Crane PR confirmed: 245 x 5. Gantry + Heavy Crane combined morning volume: 14,820 lbs."</aac>
+
+"Fourteen thousand pounds," Emily whistled, wiping sweat off her brow with her towel as she glanced toward the gleaming brand-new eighteen-cubic-foot upright refrigerator humming beside the interior ramp. "Which brings us to why Aunt Katrina and Uncle Casper had to drive two vehicles back from the wholesale warehouse yesterday."
+
+***
+
+#### Sunday, July 18 (3:45 PM) — Forklift Diesel & The Three-Way Meat Ledger
+
+By a quarter to four that afternoon, the sunlit Adults House kitchen smelled like an Olympic training table collided head-on with a Blue Ridge steakhouse.
+
+Because storing twenty pounds of raw poultry and beef anywhere near the Kids House would have invited Maverick and Echo to learn lockpicking before Tuesday, all Sunday bulk macro preparation lived permanently under the parents' roof next door. Across the wide butcher-block center island, six-foot-eleven David and six-foot-four Sarah worked side by side in matching navy aprons in front of two digital gram scales, two commercial ten-cup rice cookers steaming with fragrant jasmine rice, four cooling racks of herb-roasted chicken breast and lean sliced top-round sirloin, two sheet pans of roasted sweet potatoes and bright green broccoli florets, and a wire colander holding thirty-six peeled hard-boiled eggs.
+
+Without synthetic hormones artificially forcing protein synthesis, neither natural bodybuilder left Monday through Friday to hospital cafeteria chance. Starting next month when Sarah began first-year gross anatomy and physiology across *The* University of the Piedmont medical complex—walking twelve thousand campus steps a day while shuttling between lectures and checking on Matt—missing two meals meant burning hard-earned back and trap muscle for fuel.
+
+"Two hundred and twenty grams cooked chicken, two hundred and fifty grams jasmine rice, hundred and fifty grams broccoli, ten milliliters extra-virgin olive oil," Sarah counted off quietly, snapping a royal-blue lid onto her fourteenth glass container and sliding it straight into her insulated six-pack clinical cooler tote to test the fit beside her stethoscope pouch, while David snapped matching charcoal lids onto his oversized containers calibrated to his own five-thousand-calorie daily maintenance baseline.
+
+Over at the oak breakfast nook—where Linda and Aunt Susan were peacefully slicing a single normal lemon pound cake for the rest of the family's Sunday supper while Matt and Courtney played two-player chess across Quantum WritePad—Uncle Casper sat with his reading glasses perched near the tip of his nose, a yellow accounting ledger open beside a three-foot-long wholesale butcher tape.
+
+Casper ran his mechanical pencil eraser down the itemized column once, checked the subtotal twice, and looked slowly up over his frames at Katrina, Peter, David, and Sarah.
+
+"Alright, I've completed the inaugural monthly audit of the Northern <say as="Al-buh-marl">Albemarle</say> Consolidated Grocery Account," Uncle Casper announced in bone-dry professorial deadpan. "Normal human groceries for ten non-bodybuilding adults across two five-bedroom houses are running right on projections. The Meat Department Budget, however, splits cleanly down the middle into three mathematically identical thirds."
+
+Rachel and Jessica leaned through the back screen porch doorway, grinning already. "Let's hear the breakdown, Dad."
+
+Casper held up three fingers one by one. "One-third: three seventy-five-pound Siberian Huskies. One-third: one six-foot-four incoming medical student. And one-third: six-foot-eleven David."
+
+![On a sunny Sunday afternoon on July 18, 1999 inside the spacious sunlit Adults House kitchen in Northern Albemarle County, six-foot-eleven natural bodybuilder David Miller and six-foot-four incoming medical student Sarah Miller stand side by side at the wide butcher-block island weighing out massive trays of roasted chicken breast, sliced top-round steak, jasmine rice, and broccoli across two digital gram scales into neat stacks of royal-blue-lid and charcoal-lid glass meal containers, while Uncle Casper holds up a long wholesale butcher receipt with a dry grin at the oak breakfast nook beside Aunt Katrina, Linda, seated eighteen-year-old Matt Miller behind his inward-facing matte-black laptop, and smiling Courtney Evans]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e003-c001-p002-three-way-meat-budget-sunday-meal-prep.jpg#fullwidth)
+
+Laughter exploded from the breakfast nook all the way out to the back deck. David held both huge hands up in unapologetic surrender behind his cutting board while Sarah laughed so hard she had to set her tongs down on the butcher block.
+
+"Cheaper than orthopedic back surgery and zero pharmacy co-pays, Cas!" David shot back warmly, stacking six charcoal-lid boxes and six royal-blue-lid boxes onto one forearm tray to carry down the wooden ramp into the garage gym's dedicated upright refrigerator.
+
+"And hear ye, hear ye across both roofs," Rachel declared to Courtney, Chloe, and Jessica, pointing dramatically toward the blue-lid stack disappearing down the garage ramp. "If you get hungry at midnight after a LAN match, raid the leftover lasagna, raid Aunt Susan's pound cake, raid the peanut-butter Pretzel tub—do *not* open a blue lid or a charcoal lid unless you want two natural giants bench-pressing your car onto the cul-de-sac grass."
+
+Matt didn't even look up from his chess window before typing a rapid seventy-two-point addendum across Quantum WritePad and swiveling the screen toward his uncle's ledger.
+
+<aac>"Line item approved. Forklift Diesel pays for itself."</aac>
 
 ## Chapter 2: Automated Security – Friday, October 22, 1999
 
@@ -4395,6 +4541,42 @@ From the hallway doorway where she had stepped in for ice cubes, Sarah stopped s
 
 ***
 
+#### Thursday, November 6, 2003 (12:15 PM) — Four Plates on North Grounds & The Six-Pack Cooler
+
+Iron plates kissed the oak-and-rubber inlaid lifting platform inside *The* University of the Piedmont's North Grounds Weight Room with a controlled, dead-flat thump that made two varsity tight ends in the neighboring squat rack pause mid-conversation.
+
+Fifteen minutes off her morning third-year internal-medicine ward rounds across the hospital footbridge—white coat folded neatly inside her locker, hospital pager clipped to the strap of her navy insulated six-pack meal cooler, and laminated renal-pharmacology flashcards propped against a gallon water jug at the front post—twenty-four-year-old Sarah Miller stood six-foot-four inside the heavy hex trap bar in a plain faded-gray cotton crew-neck tee, full-length dark track pants, and flat canvas lifting shoes.
+
+Four forty-five-pound cast-iron plates gleamed on each sleeve: four hundred and five pounds of raw, unassisted steel.
+
+Three feet clear on the accessible rubber walkway, twenty-two-year-old Matt sat parked in his manual wheelchair between co-enrolled senior Shiloh—who had just wrapped three sets of seated dumbbell overhead presses on the adjacent utility bench—and twenty-two-year-old policy analyst Courtney, who had hopped northbound CTS Route 7 off East Market Street on her lunch break in gym sneakers to knock out thirty minutes of Romanian deadlifts and eat lunch with Matt and Sarah before riding back downtown.
+
+Sarah dusted dry chalk lightly across her calluses, cinched her four-inch brown leather prong belt snug around her ribs, hinged down to the knurled high handles with a textbook flat thoracic spine, drew one deep diaphragmatic breath into the belt, and drove the earth straight down through her heels.
+
+No theatrical screaming. No bouncing rubber off the deck. Just four hundred and five pounds of cold Virginia iron rising smoothly to locked-knee attention for four unhurried, piston-clean repetitions before lowering back onto the platform quiet enough to hear the HVAC vents overhead.
+
+![At 12:20 PM on Thursday, November 6, 2003 inside the sunlit red-brick and arched-window North Grounds Weight Room at The University of the Piedmont, six-foot-four third-year medical student Sarah Miller in a modest heather-gray crew-neck gym t-shirt, full-length dark athletic pants, and brown leather lifting belt pulls a heavy four-plate hex-bar deadlift with flawless form beside her blue insulated meal cooler and gallon water jug, spotted proudly by twenty-two-year-old Matt Miller in his manual wheelchair behind his inward-facing matte-black laptop alongside Shiloh Brooks and Courtney Evans while two collegiate athletes in the adjacent power rack watch in stunned admiration]({{CDN}}/raggiesoft-books/images/scenes/crimson-node/e004-c004-p001-up-weight-room-natural-four-plates-2003.jpg#fullwidth)
+
+In the rack eight feet to her right, a broad-shouldered junior defensive end pulled one wired earbud loose, staring first at the four forty-fives per side and then up at Sarah unbuckling her leather belt without even breathing through her mouth.
+
+"Excuse me—sorry, are you a grad transfer on women's crew or track throws?" the player asked, half amazed and half skeptical as his lifting partner squinted at her forearms. "Because nobody in our strength pod pulls four plates clean for reps unless somebody's running a serious off-season supplement cycle."
+
+Shiloh hid an immediate grin behind her water bottle while Courtney bit her lip beside Matt's right wheel.
+
+Sarah didn't bristle, flex, or get defensive. Wiping chalk off her palms with her hand towel, the future hospital chief looked down two inches at the varsity lineman with calm, friendly third-year Charge-Doctor clarity.
+
+"Third-year medicine across the street, zero varsity rosters, and one hundred percent natural since my dad taught me how to grip a bar in Virginia Beach," Sarah answered pleasantly, unzipping the top lid of her navy insulated six-pack cooler right on the end of the bench and lifting out two royal-blue-lid glass containers packed tight with eight ounces of cold diced top-round sirloin, jasmine rice, steamed spinach, and measured olive oil alongside a stainless shaker of plain whey isolate and five grams of creatine monohydrate. "You ever spend four weeks reading echocardiograms on thirty-five-year-old guys with steroid-thickened left ventricles, blown patellar tendons, and wrecked liver panels, you couldn't pay me ten million dollars to put exogenous androgens in my body. I've got a brother right here I plan on lifting clean when I'm seventy. The secret isn't a needle—it's four thousand calories a day on a gram scale and showing up when you're tired."
+
+The defensive end blinked down at the two dense glass containers of steak and rice, looked over at Matt grinning behind his Vanguard LogicPad, and offered a genuine, humbled nod of respect. "Fair enough, Doc. Heck of a pull."
+
+The second the two players turned back to load their incline bench, Matt nudged his red pointing stick and angled a crisp seventy-two-point alert up toward his sister's stainless fork.
+
+<aac>"Warning: Internal Medicine afternoon rounds in 34 minutes. Heavy Crane fuel currently 42%. Less cardiology lecture, faster chewing."</aac>
+
+Sarah laughed out loud, tapped two knuckles affectionately against the edge of Matt's metal swing-arm, and went straight to work on Blue Lid Number Three of the day while Courtney unwrapped her normal turkey-and-apple sandwich beside Matt's elbow—three wildly different lunchboxes sharing one sunlit corner bench in effortless harmony.
+
+***
+
 #### Saturday, May 8, 2004 (8:45 PM) — Five Years on the Mat
 
 Another full year of ordinary, unglamorous adult seasons turned over northern <say as="Al-buh-marl">Albemarle</say> County.
@@ -4877,7 +5059,7 @@ Six-foot-eleven David Miller ducked automatically out of lifelong habit beneath 
 
 "Jeremiah Vance's ninety-five acoustic covenant," Daniel nodded happily, pointing past the fifty-yard line toward the black-railed FOH island directly below them. "Zero cantilevered glass luxury boxes dampening the lower deck, vertical stone walls reflecting hundred-and-ten-decibel crowd energy straight back onto the turf—and look right down there on the left half of the mixing platform. You all have a dead-center sightline straight onto Matt's wheelchair bay."
 
-Beside the hospitality counter—where Holly's advance crew had stocked chilled spring water, hot foil trays of pulled-pork sliders, apple cider, and a dedicated wall-mounted studio monitor pair fed directly off Gordy's board at a comfortable, crystal-clear seventy-four decibels so anyone who wanted ten minutes out of the stadium roar could slide the acoustic glass shut without missing a note—Elise and Elodie Pelletier immediately spotted the framed placard Holly had set beside the fruit platter:
+Beside the hospitality counter—where Holly's advance crew had stocked chilled spring water, hot foil trays of pulled-pork sliders, apple cider, a dedicated under-counter mini-fridge holding six-foot-eleven David's charcoal-lid top-round-and-rice road containers alongside Dr. Sarah's spare blue-lid Forklift Diesel boxes so neither of the family's two lifelong drug-free bodybuilders missed a macro window on a twelve-hour concert trip down Interstate 81, and a dedicated wall-mounted studio monitor pair fed directly off Gordy's board at a comfortable, crystal-clear seventy-four decibels so anyone who wanted ten minutes out of the stadium roar could slide the acoustic glass shut without missing a note—Elise and Elodie Pelletier immediately spotted the framed placard Holly had set beside the fruit platter:
 
 *PRESS SUITE 4B — RESERVED FOR THE MILLER, BROOKS, EVANS, MERCER & PELLETIER FAMILY.*
 *COURTESY OF THE STARDUST ENGINE & ENGINE ROOM RECORDS.*
