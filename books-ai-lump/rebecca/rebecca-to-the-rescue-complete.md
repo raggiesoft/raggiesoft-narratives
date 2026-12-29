@@ -2236,7 +2236,7 @@ Keeping her left hand steady on Preston's push-handle, Rebecca brushed her thumb
 
 #### 6:52 PM — Six and a Half Minutes Up
 
-Rebecca guided Preston and Hannah straight across the flush steel sill into the dry warmth of the windowless cab, turned Preston's chair slightly so he faced the brushed-steel doors, and reached down on both sides to snap the manual toggle wheel locks firmly against his wet twenty-four-inch rear tires while Hannah braced her left hip gratefully against the cab's warm stainless-and-walnut handrail right behind Preston's locked push-handles. Warm recessed perimeter lighting glowed off vertical walnut acoustic panels while rainwater dripped from Rebecca's maroon-and-black plaid flannel sleeves onto the dark slate floor.
+Rebecca guided Preston and Hannah straight across the flush steel sill into the dry warmth of the windowless cab, turned Preston's chair around inside the four solid vertical-slat walnut walls—past the flush fifty-five-inch rear touchscreen and its wide wheelchair-level backlit toggle pads glowing quietly with the six-fifty-two rain forecast and Route 348's evening pass—so he faced the brushed-steel doors, and reached down on both sides to snap the manual toggle wheel locks firmly against his wet twenty-four-inch rear tires while Hannah braced her left hip gratefully against the cab's warm stainless handrail right behind Preston's locked push-handles. Warm recessed perimeter lighting glowed off vertical walnut acoustic panels while rainwater dripped from Rebecca's maroon-and-black plaid flannel sleeves onto the dark slate floor.
 
 On the flush stainless operating panel to the right of the doors—sized and mounted like a commercial high-rise lift with compact one-inch halo-lit buttons and raised black Braille plaques—Rebecca pressed the top button marked *SKY*.
 
@@ -2966,9 +2966,31 @@ Preston nodded happily, pointing straight up through the uncurtained glass roof 
 
 ### Bank A to Floor Eight
 
-**Date:** 2025-01-06 at 06:35 America/Los_Angeles
+**Date:** 2025-01-06 at 06:25 America/Los_Angeles
 
 ![On Level B8 beneath 135-story Sterling Plaza, nineteen-year-old Preston Fletcher in his chrome folding manual wheelchair and petite nineteen-year-old Hannah Peterson rolling right beside him in her lightweight slate-teal manual wheelchair pause together outside the wide glass ADA fare-control gates beside twenty-three-year-old Rebecca Fletcher—standing right at the architectural threshold where raw 1974 board-formed brutalist concrete and the brushed-brass EMTA Express Elevator to the Ground Floor Lobby meet the bright teal-tile, white space-frame, neon-cove, and indoor-ficus 1990s Mall Food Court.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b8-concourse-bank-a-mcc-elevators.jpg)
+
+#### 6:25 AM — Six and a Half Minutes Through the Cloud Deck
+
+The brushed-stainless doors of the stone headhouse whispered shut behind them at two thousand eight hundred fifty feet, sealing out the crisp thirty-four-degree starlight of the floating sky-island as the traction cables engaged inside the living heartwood.
+
+Because the hoistway ran straight down the solid timber core of the ancient beanstalk trunk, turning away from the doors meant facing a solid rear wall of vertical walnut slats and brushed-stainless handrails matching the other three sides of the cab. Centered flush in that rear walnut wall hung a fifty-five-inch matte-glass touchscreen wired down to Rebecca's subterranean server rack—paired right above the rear stainless grab bar at effortless seated wheelchair height with a wide brushed-stainless toggle collar housing two large, beveled push-button pads whose backlit legends, *Outside View* on the left and *Transit & Weather* on the right, shone straight through the dark smoked button faces themselves.
+
+Braking his folding manual wheelchair beside Hannah's new lightweight slate-teal chair facing the rear wall so neither of them had to twist their necks for the six-and-a-half-minute ride down, Preston reached out with two steady fingers and pressed the wide left *Outside View* pad.
+
+Its smoked face clicked smoothly inward and lit up emerald green as the left tab atop the big touchscreen highlighted in lockstep, filling the fifty-five-inch glass with the live feed from the weatherproof camera mounted out on the trunk bark. One hundred feet below the cottage guardrail, silver pre-dawn cloud tops swirled upward around mossy ridges of bark like ocean surf until the descending cab sank straight through the mist ceiling and the dark emerald crowns of the Douglas-fir rainforest came drifting into view a thousand feet below, tagged in the upper corner with *41°F Mist Below* and a compact green pill in the lower corner counting down *348 Mt. Eldridge TC • 9 Min*.
+
+"No heavy rain down on the hollow floor this morning—just forty-one-degree mist," Rebecca smiled, standing beside Hannah's left wheel with her olive canvas college backpack slung over her shoulder while Preston pressed the right *Transit & Weather* pad at his elbow.
+
+Its beveled smoked cap clicked inward and lit up glowing emerald as the touchscreen's top *Transit & Weather* tab highlighted in instant sync. Across the screen's split dark-slate cards, the dual-elevation forecast stacked thirty-four-degree clear sky above the clouds over forty-one-degree hollow mist and forty-three-degree overcast skies downtown, while the live Eldridge-Meridian Transit Authority tracker—pinned by default to Route 348 at Stop Eight, Forest Point Drive and 264th Avenue Northeast—tracked their green inbound icon gliding west from the park gate on time for six thirty-five with both wheelchair securement bays open. Beneath both cards stretched a clean green accessibility banner reading *Orange Line: Mt. Eldridge & Sterling Plaza ADA Elevators in Service*, paired with a single amber advisory noting an east escalator outage over at Civic Center Station and weekend trackwork out on the Harborfront branch.
+
+![Descending past 1,420 feet inside the windowless solid-walnut Beanstalk Tree Elevator cab on the first morning of Winter Quarter, twenty-three-year-old Rebecca Fletcher stands in her olive winter parka beside nineteen-year-old Hannah Peterson's lightweight slate-teal manual wheelchair and taps the green Orange Line ADA Elevators status bar on the flush 55-inch rear-wall capacitive touchscreen while nineteen-year-old Preston Fletcher in his chrome folding wheelchair reaches effortlessly at seated armrest height to press the glowing emerald-green Transit and Weather push-button cap on the wheelchair-level toggle station below.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-elevator-descent-emta-touchscreen.jpg#fullwidth)
+
+"I love checking that bottom bar before we even hit the forest floor," Rebecca told Preston and Hannah warmly, tapping the green checkmark on the glass right above the *Civic Center* advisory. "If an Orange Line station elevator ever breaks down or emergency trackwork ever shuts down a platform downtown, we find out right here at fourteen hundred feet instead of getting stranded underground—and just roll twenty feet over to the van carport at the bottom of the trunk."
+
+Preston grinned behind his wire-rimmed glasses, resting his fingertips against the glowing green *Transit & Weather* push-pad frame in approval while Hannah beamed right across at him from her slate-teal chair: *"A-all green elevators!"*
+
+***
 
 #### 6:35 AM — Route 348 at Forest Point Drive Northeast
 
