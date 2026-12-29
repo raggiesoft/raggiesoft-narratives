@@ -3724,7 +3724,11 @@ At five-twenty, with everybody's fingers sore and soup waiting upstairs, Matt cl
 
 Four measures of dark D-minor analog synth swelled against the blankets. Rachel cracked a steady, unhurried tom fill into 128 beats per minute; Shiloh dug hard into sixteen bars of heavy, high-gain palm-muted crunch locked onto Jessica's thick bassline; and behind the pop filter, Courtney didn't sing pretty or polite—she bit into four rough first-draft lines—*You liked the surface when the hall was bright...*—with a fierce, raw, furiously gritty rock snarl nobody in the room had ever heard come out of her throat before running out of written words, growling a rising wordless melody contour where a chorus might live someday, and breaking off with a breathless laugh into the mic: *"Okay, that's as far as page one goes!"*
 
-Across the garage, Jessica's jaw literally dropped over her top synthesizer before she grinned from ear to ear. Five-foot-three straight-A Courtney Evans had an honest-to-God angry rock voice with real teeth in it.
+Across the garage, Jessica's jaw literally dropped over her top synthesizer, Rachel froze with both hickory sticks poised in midair, and Sarah stepped all the way out onto the top landing of the wooden kitchen ramp staring down at the microphone stand as if checking whether someone had hidden a veteran eighties hard-rock frontwoman behind the water heater. Five-foot-three, soft-spoken, straight-A Courtney Evans—who apologized when her history binder clicked too loud at the dining table—had just unleashed an honest-to-God leather-lunged rock snarl with real steel teeth in it.
+
+"Courtney!" Emily blurted out, her hands flying to her cheeks before a delighted laugh broke across the whole room. "Where on earth have you been hiding *that* voice all along?!"
+
+Courtney blushed crimson behind the nylon pop filter, slipping one headphone cup shyly off her ear with a sheepish grin. "I didn't know it did that until Shiloh turned the distortion up!"
 
 Matt tapped the spacebar and clicked *SAVE WAV*, dropping a single fifty-four-second file—*illusion_seed_dec20_scratch01.wav*—into *01_SCRATCH_SEEDS*.
 
@@ -3894,7 +3898,11 @@ Slipping her headphones down around her collarbone with her chest still rising a
 
 Not one red clip indicator lit. Not one tempo seam dragged.
 
-When the playback counter clicked cleanly to 4:42 and stopped, Rachel let out a whoop loud enough to rattle her snare wires, sweeping a laughing, breathless Courtney off her sneakers while Jessica pumped both fists in the air. At the oak table, Matt beamed ear to ear, steered the red pointing stick to drag *illusion_syntax_error_2000-01-08_take04_CANDIDATE_A.wav* straight into *04_CANDIDATE_TAKES*—its very first occupant—and slid a blank silver reference CD-R into his external burner drive so they could test how their rough mix translated on normal living-room speakers upstairs.
+When the playback counter clicked cleanly to 4:42 and stopped, nobody even whooped for the first two seconds—Shiloh, Sarah, Rachel, Emily, and Jessica all slowly turned from the roaring studio monitors to stare at soft-spoken Courtney standing quietly in her sneakers beside Matt's wheel. Hearing all four minutes and forty-two seconds together—from that gravel-edged chest-voice bite on Verse One and the soaring hard-rock belt of *"We see the truth right through the alibi!"* straight into the chilling half-time firewall whisper and throat-shredding, roof-lifting scream on *"GROWING COLDER—ACCESS DENIED!"*—still scrambled everyone's brain in the best possible way.
+
+"I swear to God, Court," Shiloh shook her head, laughing in pure awe from behind the oak desk before Rachel let out a whoop loud enough to rattle her snare wires and swept a laughing, breathless Courtney off her sneakers while Jessica pumped both fists in the air, "every time you step away from that mic and go right back to your quiet indoor library voice, my brain refuses to believe that's the same girl who just tore the drywall off the studs. Seriously—where were you hiding *that* voice all these years?"
+
+At the oak table, Matt beamed ear to ear—clearly wondering the exact same magnificent thing about his girlfriend—steered the red pointing stick to drag *illusion_syntax_error_2000-01-08_take04_CANDIDATE_A.wav* straight into *04_CANDIDATE_TAKES*—its very first occupant—and slid a blank silver reference CD-R into his external burner drive so they could test how their rough mix translated on normal living-room speakers upstairs.
 
 <aac>"Take Four passes the gate,"</aac> Matt's rig declared proudly as Courtney knelt beside his armrest to lace her warm fingers into his. <aac>"Candidate A logged. One song in Folder Four. Lots more Saturdays ahead of us."</aac>
 
@@ -4246,7 +4254,7 @@ Matt glanced shyly around at Courtney, Shiloh, Emily, Rachel, and Jessica before
 
 <aac>"Both. Pointing stick on my keyboard. We stapled moving blankets up in our garage off Route 29 in Albemarle County over Winter Break. Not an album—just six house candidate takes we finished before May."</aac>
 
-"Off Route 29?" thirty-two-year-old drummer Evan Wright echoed, strolling over with a bottle of spring water alongside his identical twin brother Tyler as both cousins caught the tail end of Matt's screen. "Wait—you guys are making garage records right up in Rahoo country?"
+"Off Route 29?" thirty-two-year-old bassist Evan Wright echoed, strolling over with a bottle of spring water alongside his identical twin brother Tyler as both cousins caught the tail end of Matt's screen. "Wait—you guys are making garage records right up in Rahoo country?"
 
 "With four of us enrolled at *The* University of the Piedmont come Wednesday, zero blazers owned," Chloe noted dryly, drawing an instant bark of laughter from Tyler.
 
@@ -4262,9 +4270,13 @@ Eight seconds into Jessica's driving synth pulse and Rachel's thunderous artille
 
 Without hitting Stop, Ryan skipped forward to Track Three—*Shiloh's Song*—listened forty seconds into Shiloh's heartfelt vocal and half-speed-honed melodic solo, then tapped forward to Track Four: *The Illusion: Syntax Error*.
 
-Twelve seconds after Courtney's fierce, hard, unapologetically angry rock snarl detonated over the D-minor bassline—*You only wanted the illusion!*—Ryan pulled the headphones clean off his ears, looked straight up at polite, soft-spoken Courtney standing beside Matt's right wheel in a faded cotton tee, and then turned around in his chair to wave emphatically toward the back tent flap.
+Twelve seconds after Courtney's fierce, gravel-edged hard-rock snarl detonated over the D-minor bassline—*You only wanted the illusion!*—Ryan pulled the headphones clean off his ears, looked straight up in disbelief at polite, soft-spoken Courtney standing beside Matt's right wheel in a faded cotton tee, and then turned around in his chair to wave emphatically toward the back tent flap.
 
 "Cass! Ev! Ty! Get over here and put these cans on right now!"
+
+When Cassidy O'Connell slipped the closed-back headphones over her round wire-frame glasses right as Track Four hit the half-time firewall bridge and tore upward into Courtney's full-throated *"GROWING COLDER—ACCESS DENIED!"* rock scream, Cassidy's eyebrows shot clear above her frames. Pulling one earcup back, the woman who had fought Sunset Boulevard to sing *Not Your Doll* eleven years earlier stared straight across Matt's wheelchair at quiet five-foot-three Courtney with a huge, kindred grin.
+
+"Wait a second—*that's* you?!" Cassidy asked, laughing in sheer delight as Courtney blushed furiously and nodded beside Matt's elbow. "Sweetheart, where on earth were you hiding a rock voice like *that*?!"
 
 For the next fourteen minutes under the Ironstone shade behind Commonwealth Green, four arena-touring veterans passed one pair of closed-back headphones around a circle in stunned, grinning silence—listening straight through *Quality of Service*, the bright, soaring synth-prog triumph of *Terminal State*, and the sweeping *sarah.ini* power-ballad arc of *Matt's Safetynet*.
 
@@ -4505,7 +4517,11 @@ No record-company stock models posed on the booklet. No airbrushed corporate log
 
 "Happy birthday, Rach," Courtney smiled warmly from beside Matt's right hip as Uncle Peter handed his oldest daughter a slice of chocolate cake and Emily slid Disc Number One into the bookshelf stereo tray.
 
-As the opening synth pulse of *The Flight Path* filled the exact living room whose daily double-tap transfers had inspired every syllable two years and nine months ago, Matt looked down at the printed jewel case resting beside his red pointing stick, felt Courtney's fingers lace automatically into his right hand while Shiloh and Sarah leaned against his left bolster, and let out a long, deeply content hum. Fifteen tracks, two sets of twins, zero rushed takes, and every single note earned under their own roof.
+As the opening synth pulse of *The Flight Path* filled the exact living room whose daily double-tap transfers had inspired every syllable two years and nine months ago, Matt looked down at the printed jewel case resting beside his red pointing stick, felt Courtney's fingers lace automatically into his right hand while Shiloh and Sarah leaned against his left bolster, and let out a long, deeply content hum. And twelve minutes later—when Track Four slammed into the heavy D-minor crunch of *The Illusion: Syntax Error* and Courtney's ferocious hard-rock belt and roof-rattling *"ACCESS DENIED!"* scream shook the living-room lampshades—all six parents on the bolsters slowly lowered their cake forks at the exact same instant to stare across Kodiak at quiet, polite Courtney sitting cross-legged in her socks beside Matt's hip.
+
+"Courtney, honey," Uncle Peter blinked over his plate while six-foot-eleven David and Linda stared in stunned, grinning disbelief, "where in the world have you been hiding *that* voice all along?!"
+
+Courtney burst out laughing, hiding half her blush against Matt's shoulder while Rachel, Emily, Shiloh, and Jessica howled with delight across the navy mat. Fifteen tracks, two sets of twins, zero rushed takes, and every single note earned under their own roof.
 
 ## Chapter 4: With Distinction – May 2003 to September 2004
 
