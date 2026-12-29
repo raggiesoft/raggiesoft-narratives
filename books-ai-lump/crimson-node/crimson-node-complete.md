@@ -5051,11 +5051,11 @@ Up at downstage right-center, fifty-two-year-old Ryan O'Connell threw his head b
 
 "Snapshot sixty locked, write-protected, and backed up to dual thumb drives," forty-seven-year-old Holly O'Connell confirmed briskly, stepping up the flush midfield FOH ramp in her olive multi-pocket Mission Commander vest with her round glasses catching the afternoon sun and a laminated stadium security ledger tucked under her arm. "Campus police just swept the upper concourses. Outer perimeter gates are sealed until four o'clock, the Marching Forgers' three-hundred-thousand-dollar student escrow NDA is holding at zero social-media leaks, and in exactly eight minutes Rachel's red kit, Shiloh's stool, and Jessica's upper synth tier vanish behind the South End Zone tunnel curtain until eleven-oh-nine tonight."
 
-Gordy reached across the master console section, saved *SCENE 60 — THE FLIGHT PATH (FINAL ENCORE)* to the hardware flash bank, and rested both palms briefly on the cool fader caps. Tonight wasn't merely the closing stop of The Stardust Engine's 2015–2016 *Reignition World Tour*—it was the final touring night of the O'Connell and Wright family's thirty-year road career, and the final live mix Gordy would ever ride before retiring to his woodshop up in Roanoke Valley.
+Gordy reached across the master console section, saved *SCENE 69 — THE FLIGHT PATH (FINAL ENCORE)* to the hardware flash bank, and rested both palms briefly on the cool fader caps. Tonight wasn't merely the closing stop of The Stardust Engine's 2015–2016 *Reignition World Tour*—it was the final touring night of the O'Connell and Wright family's thirty-year road career, and the final live mix Gordy would ever ride before retiring to his woodshop up in Roanoke Valley.
 
 Looking sideways at Matt's wheelchair parked flush in the left console bay, the veteran engineer nodded once, man to man.
 
-"Back in eighty-nine when Uncle Ray Dalton handed me their faders, corporate suits in Los Angeles tried telling this family a rock band had to fit inside a glossy radio box," Gordy told Matt quietly while the road crew rolled quilted black covers over Rachel's toms up on stage. "Tonight we close down sixty-five thousand seats with your garage anthem on Track Sixty, and then I hang up my cans for good. Glad I get to share the island with you tonight, kid."
+"Back in eighty-nine when Uncle Ray Dalton handed me their faders, corporate suits in Los Angeles tried telling this family a rock band had to fit inside a glossy radio box," Gordy told Matt quietly while the road crew rolled quilted black covers over Rachel's toms up on stage. "Tonight we close down sixty-five thousand seats with your garage anthem on Track Sixty-Nine, and then I hang up my cans for good. Glad I get to share the island with you tonight, kid."
 
 Matt looked at Gordy's calloused hands, lifted his left forearm three inches, and offered two warm, deliberate taps in the air toward the edge of the console armrest. Gordy smiled, held out his own wrist without hesitation, and received Matt's firm two-finger *tap, tap* with quiet pride.
 
@@ -5084,7 +5084,7 @@ Beside the hospitality counter—where Holly's advance crew had stocked chilled 
 
 Down on the ground level before heading back down the private elevator to the quiet backstage corridor, Courtney paused in the suite doorway to hug her mom and both brothers one more time while Sarah checked her watch against the six-o'clock downbeat clock.
 
-"Don't peak too early up here during Act Three, Jase," Courtney teased her younger brother warmly, tapping the edge of Jason's folded program card. "You've got fifty-nine Stardust Engine songs to survive before anybody tells this stadium why there's a spare drum dolly parked under the South End Zone."
+"Don't peak too early up here during Act Three, Jase," Courtney teased her younger brother warmly, tapping the edge of Jason's folded program card. "You've got sixty-eight Stardust Engine songs to survive before anybody tells this stadium why there's a spare drum dolly parked under the South End Zone."
 
 "Are you kidding?" Ryan Evans grinned back, nodding toward the sea of maroon shirts flooding the five floor blocks below. "Watching sixty-five thousand Forgers lose their minds when my sister walks out of that tunnel is worth waiting till midnight."
 
@@ -5108,7 +5108,7 @@ Emily picked up the top shirt, held it wide against her shoulders, and barked a 
 
 Across the carpet beside Matt's right armrest, thirty-five-year-old Courtney Evans Miller looked from the stack of deep maroon cotton tees to the brushed-titanium commitment band gleaming softly on her left ring finger—and burst out laughing with pure, unguarded joy.
 
-Sixteen autumns ago, walking beneath the historic brick colonnades and white rotunda columns of *The* University of the Piedmont on a four-year academic merit scholarship while popped-collar fraternity kids sneered at Blacksburg's land-grant engineering campus, twenty-year-old Courtney would never in a million years have bet five dollars she would willingly pull CPI Maroon and Burnt Orange over her head in front of sixty-five thousand roaring Ironheads—and recorded forever on five live concert discs.
+Sixteen autumns ago, walking beneath the historic brick colonnades and white rotunda columns of *The* University of the Piedmont on a four-year academic merit scholarship while popped-collar fraternity kids sneered at Blacksburg's land-grant engineering campus, twenty-year-old Courtney would never in a million years have bet five dollars she would willingly pull CPI Maroon and Burnt Orange over her head in front of sixty-five thousand roaring Ironheads—and recorded forever on six live concert discs.
 
 Yet Courtney didn't hesitate for half a heartbeat.
 
@@ -5154,11 +5154,11 @@ Dressed in identical soft CPI Maroon cotton tees with Burnt Orange sleeve emblem
 
 Rachel tapped the butt ends of her hickory drumsticks lightly together once, rolling her shoulders loose before leaning down at eye level in front of Matt's lap mount. Shiloh stood steady at Matt's left rear push-handle with her crimson electric guitar already strapped comfortably across her shoulder, resting her right palm lightly on his frame for balance. Jessica flexed all ten fingers after running one final patch-memory check on her synth module. Beside Emily, Courtney stepped close to Matt's right armrest, her blonde hair tucked neatly behind one ear and her brushed-titanium ring catching a warm ribbon of magenta stadium spill around the curtain hem.
 
-"Thirty seconds to the final gong on Track Fifty-Nine," Holly O'Connell's calm voice came across their low-volume in-ear cue pack from the field-level barricade tunnel leading out to Gordy's board. "Perimeter lane to midfield is clear and dark, Dr. Sarah. Bring the producer out whenever he gives you the green light."
+"Thirty seconds to the final gong on Track Sixty-Eight," Holly O'Connell's calm voice came across their low-volume in-ear cue pack from the field-level barricade tunnel leading out to Gordy's board. "Perimeter lane to midfield is clear and dark, Dr. Sarah. Bring the producer out whenever he gives you the green light."
 
 Emily smiled down at her cousin in the amber headlamp glow, zero nerves in her naval-operator posture and fire already bright behind her dark eyes.
 
-"Alright, Boss-man," Emily murmured softly under the thunder of three hundred sousaphones and trumpets shaking the night sky outside. "Fourteen years after *The Chancellery*, we're putting the garage on Track Sixty. Clear the deck for us?"
+"Alright, Boss-man," Emily murmured softly under the thunder of three hundred sousaphones and trumpets shaking the night sky outside. "Fourteen years after *The Chancellery*, we're putting the garage on Track Sixty-Nine. Clear the deck for us?"
 
 Matt looked around the circle of five faces—his birthday twin, his cousins, and his partner—all five of them wearing rival Blacksburg maroon without a trace of ego simply because this night belonged to two families who had never left a single person behind.
 
