@@ -1,203 +1,55 @@
 ---
-title: "The Fourth Floorboard and One Queen Bed: Leaving Meridian, Dr. Solberg's Sky-Rock & The Post-Office-Box Firewall"
-subtitle: "August 15–23, 2024 (Rebecca POV) — Matt's Roid-Rage Ultimatum Over Preston's Hugs, Evelyn & Martin's Six-Year Bed-Sharing Blessing, Flux-Pinned Titan Cedar Physics & Moving Into a One-Bedroom Sky-Cottage"
-category: "Rebecca to the Rescue — Rebecca POV Companion Novella (Part 1)"
+title: "The Three Firewalls Behind 'The Year Above the Clouds': Unit B-114's USPS Barcodes, Cedarhurst Hollow Trust & Flux-Pinned Titan Cedar Mechanics"
+subtitle: "Behind-the-Scenes Legal, Federal Postal Inspection & Structural Engineering Companion to Rebecca Fletcher's 6-Part Parallel Perspectives Mini-Novel (October 2023 – September 28, 2024)"
+category: "Rebecca to the Rescue — Parallel Perspectives Field Guide"
 property: "books"
-date: "2024-08-15"
-time: "5:45 PM PDT"
-location: "Downtown Meridian Apartment, Fletcher Family Ranch & Beanstalk Sky-Cottage, Eldridge County, Washington"
-relatedBookUrl: "https://books.raggiesoft.com/rebecca/e001/c004/p003"
-relatedBookLabel: "Rebecca to the Rescue — Chapter 4, Part 3 & Chapter 6"
+date: "2024-08-19"
+time: "2:15 PM PDT"
+location: "Downtown Meridian City, Fletcher Family Ranch & 26218 Forest Point Drive NE, Eldridge County, Washington"
+relatedBookUrl: "https://books.raggiesoft.com/rebecca"
+relatedBookLabel: "Read 'The Year Above the Clouds' Attached to Rebecca to the Rescue"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/rebecca-august-walkout-pobox-og.jpg"
 imageAlt: "Inside the cozy white-beadboard and green-leaf-wallpapered Botanical Queen Bedroom of Rebecca's newly financed 2,850-foot sky-cottage on move-in afternoon, twenty-three-year-old Rebecca Fletcher in her maroon plaid flannel and bare left ring finger and her mother Evelyn Fletcher in a soft cream cardigan happily smooth the botanical-leaf duvet across the cottage's single wide white-wood Queen bed while her father Martin Fletcher stands smiling fondly beside the headboard holding a small pocket carpenter's level."
-summary: "While Chapter 4 of Rebecca to the Rescue stays locked inside Preston's trapped underground perspective at Mount Horeb Tabernacle, this full illustrated Rebecca-POV Backstage chapter dramatizes August 15–23, 2024 on the outside: Matt Caldwell's steroid-rage explosion demanding Rebecca stop letting Preston hug her, Evelyn and Martin's warm hallway-floorboard blessing at the ranch, retiring NPU professor Dr. Magnus Solberg's showing of the flux-pinned Titan Cedar sky-rock, Henrik Lindqvist's P.O. Box 4190 firewall, and moving into a single Queen bedroom."
+summary: "Now that Rebecca Fletcher's full six-part illustrated story ('The Year Above the Clouds') lives directly inside RaggieSoft Book Reader attached to Rebecca to the Rescue via RaggieSoft Parallel Perspectives, this trimmed Backstage engineering and legal field guide breaks down the three real-world and story-world firewalls behind her August 2024 walkout: Henrik Lindqvist's P.O. Box 4190 trust shield, U.S. Postal Inspector Garrett Boone's 21 U.S.C. §§ 952/843(b) controlled-delivery case on Unit B-114, and Dr. Magnus Solberg's flux-pinned Titan Cedar sky-rock."
 ---
 
-While **Chapters 3 through 5** of [***Rebecca to the Rescue***](https://books.raggiesoft.com/rebecca) stay locked strictly inside nineteen-year-old **Preston Fletcher's** trapped underground perspective beneath Mount Horeb Tabernacle, life on the outside across `2023–2024` unfolded through twenty-three-year-old **Rebecca's** eyes—culminating six weeks before Preston's escape when her eighteen-month marriage to **Matt Caldwell** shattered permanently over her brother's hugs.
+> [!TIP] Read the Full 6-Part Illustrated Mini-Novel Inside RaggieSoft Book Reader
+> Twenty-three-year-old **Rebecca Fletcher's** complete, dramatized twelve-month storyline outside Mount Horeb Tabernacle—***The Year Above the Clouds*** (`Parts 1–6`, spanning `October 17, 2023` through `3:33 PM` on `September 28, 2024`)—is now attached directly to [***Rebecca to the Rescue***](https://books.raggiesoft.com/rebecca) as our inaugural **RaggieSoft Parallel Perspectives** mini-novel! You can jump into it right after **Chapter 3, Part 3**, loop back to it from the **September 28, 2024 Reunion Card**, or open it anytime from the novel's Overview and Table of Contents.
 
-Here is the full illustrated **Rebecca-POV Backstage Chapter** spanning **August 15–23, 2024**.
+While the dramatized story prose now lives canonically inside **RaggieSoft Book Reader**, this concise **RaggieSoft Backstage** field guide examines the legal, federal-investigative, and structural-engineering mechanics underneath Rebecca's August 2024 exit from Downtown Meridian.
 
 ---
 
-## 5:45 PM, Thursday, August 15 — The Wrapped Box on the Quartz
+## 1. The Legal & Financial Firewall (`Cedarhurst Hollow Trust` & `P.O. Box 4190`)
 
-Four hours after Mount Horeb Tabernacle's afternoon switchboard clerk had telephoned to cancel Sunday's third-week Founders Commons visit—blaming drift smoke up the State Route 20 canyon with a bright, practiced apology that left zero room for questions—the kraft-paper birthday parcel Rebecca had tied in twine still sat unopened beside the fruit bowl on their third-floor apartment's white quartz island.
+When twenty-three-year-old Rebecca snapped across the quartz island of `Apartment 304` on **Thursday, August 15, 2024**—refusing Matt Caldwell's `Trenbolone`-fueled demand that she stop letting nineteen-year-old Preston hug her—three pre-existing financial habits allowed veteran Meridian family-law attorney **Henrik Lindqvist** to sever her cleanly inside forty-eight hours:
 
-Inside the brown paper sat a soft navy brushed-flannel overshirt Rebecca had special-ordered with hidden magnetic wrist cuffs so nineteen-year-old Preston could fasten his own sleeves on cold mountain mornings without fighting stiff buttonholes.
+| Layer | Pre-Walkout Posture (`2023–Aug 2024`) | Post-Filing Shield (`Aug 16–23, 2024`) |
+| :--- | :--- | :--- |
+| **Income & Down Payment** | 100% of Rebecca's remote systems-engineering income stayed segregated in her sole pre-marital **Puget Marine Credit Union** account (`zero commingled joint savings`). | Qualified solo for a `20%`-down, `30-year` fixed residential mortgage without needing Matt's signature or buy-out cash. |
+| **Vehicles & Debt** | Rebecca's dark-silver AWD wheelchair van remained titled solely in her maiden name (`Rebecca Evelyn Fletcher`). | Mutual separate-property quitclaim disclaimer let Matt keep his `Unit 304` lease deposit and sedan untouched so he signed inside `48 hours` without demanding address discovery. |
+| **Residential Address Privacy** | County recorder parcel indexes normally publish a homebuyer's full legal name beside the street address. | Closed `26218 Forest Point Drive NE` inside revocable ***Cedarhurst Hollow Trust*** (`Lindqvist & Associates, P.S., P.O. Box 4190, Meridian City, WA 98201`), paired with a statutory `RCW 26.09.150` maiden-name restoration clause. |
 
-Standing by the island in dark jeans and an olive cotton tee, twenty-three-year-old Rebecca rested two fingers lightly against the twine bow. Six days from Wednesday, her little brother was turning nineteen years old, and she wasn't even going to get to wrap her arms around him for a birthday hug. Across the past four months—ever since April, May, and June's Sunday visits had been canceled one right after another—something quiet and nameless had been nagging behind her ribs. Eighteen days ago on July twenty-eighth, during the single hurried fifteen-minute Founders Commons visit Elder Hollis had granted all summer, Preston hadn't reached for his hot chocolate first. The second Rebecca knelt beside his chrome wheels on the red carpet, her eighteen-year-old brother had locked both arms around her neck and held onto her so fiercely she felt his knuckles trembling against her shoulder blades, breathing her in for six long counts as though nobody inside that granite building had held him gently in ninety days.
+And thanks to Evelyn and Martin's warm revelation beside Rebecca's childhood honey-oak Queen bed (`that the squeaking fourth oak floorboard outside the ranch hall linen closet had told them since Preston was thirteen that he rolled down the hall to sleep calmly in his big sister's wide Queen bed, with their wholehearted blessing`), Rebecca never had to over-extend her single-income mortgage shopping for a multi-bedroom suburban house—setting up strictly **one enclosed Botanical Queen bedroom** on Move-In Day (`August 23, 2024`).
 
-The apartment deadbolt clicked sharply, and the heavy hallway fire door swung inward.
+---
 
-Matt Caldwell stepped across the tile dropping his black nylon barbell duffel by the coat rack, his broad neck and jawline flushed an angry brick-red above a sweat-darkened charcoal gym tank. Across the summer, a harsh, metallic chemical odor had started clinging permanently to his gym laundry, his jaw had grown puffy around the hinges, and his temper flashed hot over things as small as a coffee mug left by the sink. Unscrewing his stainless shaker bottle, he set it down hard on the quartz counter six inches from Preston's wrapped birthday box.
+## 2. Why `Unit B-114` Put Matt on a `USPIS` Track Toward Federal Prison (`0.00%` Exposure for Rebecca)
 
-"Don't bother holding supper on Sunday," Matt said, opening the refrigerator door to grab a cold recovery bottle. "Hollis emailed staff before lunch—Founders Commons is closed to outside family trays through the end of the month for smoke filtration."
+Because Matt Caldwell kept **zero** contraband inside `Apartment 304`—storing his entire underground chemistry stash two blocks behind his 24-hour barbell club inside climate-controlled **Cascade Self-Storage `Unit B-114`**, rented strictly in his own name and on his own credit card two years *before* he met Rebecca—his attempt to hide his habit from his wife created an airtight federal paper trail against himself:
 
-Rebecca adjusted her black rectangular glasses, keeping her voice steady and earnest instead of rising to his tone. "The switchboard called me at noon, Matt. That's four out of five monthly visits canceled since March—and Wednesday is Preston's nineteenth birthday. Can't you at least walk his birthday present down to his apartment hallway tomorrow morning and let me FaceTime or talk to him for two minutes while he opens it?"
+1. **Lawful Entry, Zero Possession:** Matt had handed Rebecca the gate code and spare brass padlock key eighteen months earlier with express permission to store her two western-red-cedar beekeeping crates just inside `Unit B-114`'s door. On `August 15` at `6:25 PM`, Rebecca loaded *only* her two cedar crates, touched zero contraband on Matt's rear folding table, shot `18` timestamped macro photographs from outside the concrete threshold, re-locked Matt's padlock undisturbed, and dropped the spare key through `Unit 304`'s locked lobby tenant mail slot.
+2. **Jurisdiction of the United States Postal Inspection Service (`USPIS`):** Unlike street-level possession tips, Matt's folding table held six torn-open **`U.S. Postal Service Priority Mail International / EMS`** boxes bearing fraudulent green-and-white `CN-22` customs declarations (*"Botanical Massage Carrier Oils — Glassware"*) and crisp **`13-character USPS tracking barcodes`** addressed exclusively to `Matthew R. Caldwell` at a commercial mail drop next door to his gym, alongside shrink-wrapped 10-vial bricks of veterinary **`Trenbolone Acetate 100 mg/mL`** (`Schedule III`, zero legal U.S. human prescription), black-market **`Methandrostenolone (Dbol)`** blisters, and an open gym cash-split notebook (`Marcus` + four regulars).
+3. **Quiet Customs Mail Watch (`Aug 16 – Nov 6, 2024`):** Handing those `13-character` tracking origins to **U.S. Postal Inspector Garrett Boone** (`USPIS Seattle Division`) at `10:30 AM` on `August 16` let federal inspectors flag Matt's next inbound international shipment at `SEA-TAC` ISC without naming Rebecca in any warrant affidavit—culminating in the `November 6, 2024` federal search-warrant seizure of `Unit B-114` under `21 U.S.C. §§ 952, 841(a)(1), & 843(b)` (`unlawful importation, distribution, and use of a communication facility / U.S. Mail in commission of a Controlled Substances Act felony`, where federal sentences carry **zero parole**).
 
-"No video phones in the school fire wing—you already know the liability rule, Bec," Matt muttered, tilting his chin back to drain half the bottle.
+---
 
-"Then we need to start looking ahead to September," Rebecca said quietly, stepping half a pace closer to the counter. "His twelve-month housing commitment up there ends next month anyway. Do you remember how tight Pres held onto me on July twenty-eighth? His hands were shaking against my back like he was starving just to be hugged. Once September gets here, I want us to look at leasing a ground-floor townhouse with zero steps and a spare room so if Pres misses home—or wants to move back down out of the mountains and live with us—he has a place right here."
-
-The plastic bottle hit the white quartz hard enough to jump an inch.
-
-Matt spun squarely toward her, the veins along his flushed neck standing out thick beneath his collar.
-
-"Are you even listening to yourself right now, Rebecca?" Matt snapped, every ounce of the polite Sunday brother-in-law mask he wore around Martin and Evelyn vanishing off his face. "Thank God Hollis canceled Sunday. Preston turns nineteen years old next week—a grown adult man—and the way you still let him throw both arms around your neck, bury his face in your sweater, and cuddle up against your side like a three-year-old toddler every single time he sees you is pathetic."
-
-Every sound in the sterile white kitchen seemed to stop at once. Four blocks north beyond the balcony glass, rush-hour tires hummed across the green steel expansion joints of Interstate 96, faint and miles away.
-
-Rebecca didn't flinch, and she didn't back down half an inch behind her frames. "Preston isn't a toddler, Matt—he's non-verbal and autistic. Hugging me hello and goodbye is literally how my brother talks without a script, and I am never shutting my arms on him for you or anybody else."
-
-Matt's face turned dark purple-crimson from his collarbones to his hairline—every ounce of chemical fury boiling inside his blood detonating at once.
-
-With a guttural roar, Matt swung his arm sideways and hurled his heavy stainless-steel shaker bottle full-force into the stainless kitchen sink basin. The metal cylinder smashed against the drain steel like a gunshot, blowing the plastic flip-cap clean off its threads and splattering chalky pink pre-workout foam across the white backsplash tile and upper cabinets while Matt planted both thick fists on the quartz island, veins bulging like cords along his swollen temples and sour metallic sweat pouring down his jaw.
-
-"I AM YOUR HUSBAND, REBECCA, NOT YOUR BROTHER'S THIRD WHEEL!" Matt bellowed at the top of his lungs, chest heaving violently across the counter as spit flew past the twine-wrapped birthday box. "I am sick to death of playing second place to a nineteen-year-old kid in a wheelchair who hangs on your neck every time a door opens! You are going to put a permanent stop to Preston hugging you all the time—no more hanging on you in hallways, no more curling up against you on couches, and zero chance he ever sets one wheel inside our home—or you and I are going to have a real problem! Do you hear me?!"
-
-Across eighteen months of marriage, Rebecca had bitten her tongue through every selfish gym schedule, every sneer at her soldering boards, and every eye-roll at her garden books.
-
-Watching this purple-faced stranger scream across a kitchen counter demanding she strip away the one unscripted language of safety and love her gentle little brother possessed—knowing with her dad's herniated lumbar discs and her mom's sciatica that she *was* Preston's future home—something inside five-foot-ten Rebecca snapped clean through like high-tension steel.
-
-"Oh, I hear you loud and clear!" Rebecca fired straight back, her voice ringing clear, fierce, and dead-steady off the white walls without a tremor of fear in her posture. "Take one real good look across this counter, Matt, because you will never give me an order about my brother again as long as you live!"
-
-Matt blinked through his bloodshot glare, his chest still heaving over his locked knuckles—stunned that she hadn't shrunk back an inch.
-
-Reaching across her left hand right in front of his face, Rebecca yanked the gold wedding band clean off her fourth finger and slapped it flat onto the white quartz beside her plastic apartment key fob with a sharp metallic *clink*.
-
-"Any man who blows his stack trying to make an autistic kid feel ashamed of hugging his own sister isn't fit to stand in the same room with my family," Rebecca snapped, locking eyes straight with him while she picked Preston's wrapped nineteenth-birthday parcel cleanly off the splashed counter. "Preston isn't ever setting a wheel under your roof because *I'm* not staying under it another ten minutes. Stay right on your side of that island while I pack my bags—I'm going home to Mom and Dad's tonight, and first thing tomorrow morning my lawyer is serving you divorce papers!"
-
-For four seconds Matt stood breathing like an engine redlining in neutral, his jaw clenching and unclenching as narcissistic shock collided with her five-foot-ten Fletcher glare—before he kicked away from the counter with a bitter, barking scoff.
-
-"Go run crying to your parents' ranch then!" Matt snarled over his shoulder, snatching a gym towel off the oven bar and yanking the hallway fire door wide so he wouldn't have to watch her walk out on him first. "See how many men line up to marry a twenty-three-year-old package deal!"
-
-The fire door slammed behind him hard enough to rattle the wall frames.
-
-Hands steady as bedrock, Rebecca marched straight down the hall into the bedroom, pulled two heavy canvas gear duffels out of the closet, packed every stitch of her clothing, her microcontroller soldering station, her folded white canvas beekeeper veil, her Northwest Pacific University engineering diploma tube, and her separate Puget Marine Credit Union folder—where every dime of her remote systems-consulting income had stayed segregated in her own pre-marital account—then lifted the spare brass padlock key off the hallway coat hook so she could pick up her two stored cedar beekeeping crates on her way out of town. Leaving zero possessions behind in the apartment—and relieved there wasn't a single supplement bottle of Matt's anywhere in her bags because Matt never kept gym gear beyond protein powder inside the apartment—she carried both loads and Preston's birthday box down the parking-garage elevator to the all-wheel-drive wheelchair van titled in her maiden name.
-
-***
-
-## 6:25 PM, Thursday, August 15 — `Unit B-114` Behind the Barbell Club & Turning In the `USPS` Barcodes
-
-Two blocks south of Matt's twenty-four-hour barbell club sat the gated brick courtyard of *Cascade Self-Storage*, where Matt had rented climate-controlled **Unit B-114** strictly in his own name and on his own credit card two years before he ever met Rebecca. When Rebecca had moved into his porchless third-floor apartment after their wedding, Matt had handed her the gate code and spare brass padlock key and told her to stack her two cedar honey-extractor and hive-frame crates right inside the front left corner of `Unit B-114` so they wouldn't clutter the balcony.
-
-Backing her wheelchair van up to the loading curb in the muggy August evening, Rebecca unlocked the brass padlock, rolled the corrugated steel door chest-high, and bent to slide her two clean cedar beekeeping crates straight into her van's rear cargo bay.
-
-As the second crate cleared the floor, the motion-sensor LED strip overhead clicked on—illuminating a six-foot folding metal utility table Matt had set up deeper inside the unit behind a row of gym plate cartons.
-
-Rebecca froze on the concrete threshold, adjusting her black rectangular glasses.
-
-Spread across the metal tabletop sat the exact chemical refinery behind Matt's purple-flushed neck, metallic night sweats, and explosive kitchen rage—kept carefully out of their apartment where her name sat on the lease:
-* Six torn-open **`U.S. Postal Service Priority Mail International / EMS`** padded parcels and corrugated boxes bearing green-and-white `CN-22` customs stickers fraudulently declared as *"Botanical Massage Carrier Oils — Glassware,"* every single shipping label addressed exclusively to **`Matthew R. Caldwell`** at a commercial storefront mail drop next door to his gym and stamped with a crisp **`13-character USPS tracking barcode`**;
-* Dozens of shrink-wrapped ten-vial bricks of dark rust-amber **`UGL Trenbolone Acetate 100 mg/mL`** (`stamped VETERINARY / RESEARCH USE ONLY — NOT FOR HUMAN CONSUMPTION`—a Schedule Three cattle-feedlot steroid with zero legal human medical prescription anywhere in the United States);
-* Foil blister cartons of black-market pink **`Methandrostenolone (Dbol)`** oral tablets (`withdrawn from U.S. human pharmacy approval decades ago`) alongside bulk underground-lab **`Testosterone Enanthate`** vials and `23-gauge` intramuscular syringe boxes; and
-* An open spiral notebook tallying multi-vial cash splits with **`Marcus`** and four other downtown barbell-club regulars.
-
-Rebecca's systems-engineering mind didn't miss a beat. Her name wasn't on `Unit B-114`'s pre-marital lease, Matt himself had given her express permission and the key to retrieve her beekeeping crates, and she wasn't putting one milligram of Schedule Three contraband inside her van.
-
-Standing cleanly in the open doorway without touching a single vial, wrapper, or notebook page, Rebecca pulled out her mPhone and shot eighteen razor-sharp, timestamped macro photographs capturing every `13-character USPS International EMS tracking barcode`, every fraudulent customs label, every `Trenbolone` and `Dbol` lot stamp, and the open distribution ledger. Rolling the steel door smoothly back down, she snapped Matt's brass padlock shut undisturbed, drove two blocks back past their apartment garage entrance to drop Matt's spare brass storage key into the building's locked `Unit 304` tenant mail slot so she no longer held access, and turned west out of Downtown Meridian toward her parents' ranch—and straight toward handing Matt Caldwell over to the **United States Postal Inspection Service** the very next morning.
-
-***
-
-## 8:10 PM, Thursday, August 15 — The Fourth Floorboard by the Linen Closet
-
-Warm porch amber glowed through misty August drizzle across the blooming purple English lavender and orange marigolds as Rebecca braked her wheelchair van in the driveway of her parents' sage-green craftsman ranch house.
-
-The front oak door opened before her boots reached the zero-step flagstone porch.
-
-Evelyn Fletcher took one look at the two packed canvas duffels slung over her five-foot-ten daughter's shoulders and the bare fourth finger on Rebecca's left hand, stepped straight forward without asking a single clumsy question first, and wrapped both arms fiercely around Rebecca's waist while Martin—wearing his canvas lumbar brace beneath a flannel work shirt—stepped quietly outside to carry in her lighter soldering case and Preston's twine-wrapped birthday box.
-
-Twenty minutes later, seated at the honey-oak dining table beneath the warm Mission stained-glass pendant—right beside the open left table end where no wooden chair ever blocked Preston's pull-up spot—Rebecca wrapped both hands around a steaming mug of Evelyn's cinnamon hot chocolate and told her parents word for word what Matt had said across the quartz counter.
-
-She didn't exaggerate a syllable, and she didn't leave out one word about Preston's hugs.
-
-When she finished, Martin didn't curse or pound the oak table; twenty-four years of marine-yard hull welding had given him a much quieter kind of steel. Reaching deliberately across the wood grain, her father covered Rebecca's bare left hand with his calloused palm.
-
-"Any man who tries to make your brother ashamed of hugging his own sister doesn't deserve five more minutes under the same roof with a Fletcher, kiddo," Martin said quietly, his jaw rock-steady. "Your room down the hall hasn't changed an inch. Stay right here as long as you want."
-
-"I already left a message on Henrik Lindqvist's night line on the drive out, Dad," Rebecca said, grateful warmth steadying her chest behind her glasses. "He texted right back—he's squeezing me in at nine-fifteen tomorrow morning downtown to file the divorce petition, put my name restoration back to *Rebecca Evelyn Fletcher* right into paragraph nine, and set up a post-office-box firewall at his firm so Matt never gets my next address. His face has been beet-red and jumpy all summer, Mom, and once he gets served and realizes I actually left him, I don't want him showing up on your front porch or mine."
-
-"Smart girl," Evelyn nodded firmly, squeezing Rebecca's shoulder before standing carefully to ease her sciatica. "Come on down the hall and let's put fresh flannel sheets on your bed so you get a real night's sleep."
-
-Ten minutes later, warm golden lamplight filled Rebecca's childhood honey-oak bedroom overlooking the east Douglas firs. Everything sat right where she had loved it at seventeen—white board-and-batten wainscoting below soft sage plaster walls, framed pressed botanical fern prints above her oak tinkering desk, and her roomy honey-oak Queen bed centered beneath the side casement windows.
-
-Helping her mother tuck the crisp white bottom sheet around the corner of the mattress before pulling her familiar green-and-cream botanical patchwork quilt smooth across the pillows, Rebecca paused by the nightstand—glancing wistfully toward the interior wall shared directly with Preston's quiet front bedroom next door.
-
-"Once Matt signs off a clean community-property waiver to keep his downtown lease deposit and his car, Mom, I'm going to start looking for a quiet little wooded place out near a bus line," Rebecca murmured, rubbing the back of her bare left ring finger absently as practical math turned behind her glasses. "I've got enough saved in my separate marine-credit-union account for a solid twenty-percent down payment and moving costs, though I definitely can't buy a place outright—I'll be qualifying for the mortgage strictly on my single consulting income. I just need to make sure whatever I finance has two real accessible bedrooms on the ground floor so when September gets here and Pres wants to come live with me, he has his own bedroom ready."
-
-Across the foot of the honey-oak mattress, Evelyn stopped smoothing the patchwork quilt—and lifted her eyes toward where Martin stood leaning gently against the open oak doorway frame, trading a slow, fond, twenty-eight-year married smile with her husband.
-
-"Sweetheart," Evelyn said gently, walking around the corner post of the bed to take both of Rebecca's hands, "don't you dare stretch a single-income mortgage trying to buy extra bedrooms on Preston's account."
-
-Rebecca blinked down at her mom in confusion behind her black rectangular frames. "Mom, if Pres moves in with me—or even stays over on weekends—he's nineteen, he needs a bed to sleep in—"
-
-From the open honey-oak doorway, Martin let out a low, affectionate chuckle that crinkled the corners of his eyes.
-
-"Becky," her dad said fondly, nodding three feet left into the bare oak hallway outside the bathroom, "that fourth oak floorboard right in front of the hall linen closet has squeaked like a barn hinge since nineteen ninety-eight. Your mom and I have heard rubber wheelchair casters rolling thirty feet from Preston's doorway straight into yours around ten-thirty at night since your brother was thirteen years old—thunderstorms, clear July skies, and every ordinary Tuesday in between."
-
-![Inside Rebecca's warm lamp-lit honey-oak childhood bedroom at her parents' craftsman ranch house—with white board-and-batten wainscoting below sage-green walls, pressed fern prints, her oak electronics desk on the right, and the green-and-cream botanical patchwork quilt spread across her honey-oak Queen bed—twenty-three-year-old Rebecca Fletcher stands blushing with touched, relieved warmth behind her black rectangular glasses with a bare left ring finger as her mother Evelyn squeezes both of her hands affectionately beside the mattress and her father Martin smiles fondly from the open oak hallway doorframe.](https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-ranch-bedroom-parents-bedsharing-blessing.jpg)
-
-Heat rushed instantly all the way up Rebecca's neck to the tips of her ears behind her glasses. For five whole years before she went off to college, she had carefully rolled Preston back next door at six-thirty before the coffee maker clicked on, convinced she had been completely stealthy.
-
-"You—you guys knew the whole time?" Rebecca stammered softly, half blushing and half bracing out of sheer reflex after eighteen months of Matt Caldwell treating one sixty-second sofa hug like a crime.
-
-Evelyn's eyes turned shiny and fiercely gentle at once. Stepping close, her mother reached up to brush a dark chestnut wave softly behind Rebecca's ear.
-
-"Of course we knew, honey—and we never once saw a single problem with it," Evelyn said warmly, every syllable ringing with quiet, unconditional certainty. "The only reason your father and I never teased you about the floorboard at breakfast was because we never wanted either one of you feeling self-conscious about something completely pure and good. Preston's autistic, Becky. Lying alone in a dark room listening to wind in the gutters made his mind race for hours, whereas climbing into his big sister's wide Queen bed where he knew nobody would ever rush him or hurt him let him fall asleep in three minutes flat and sleep straight till sunrise. Your dad and I have always approved of it with our whole hearts."
-
-"Every single night of it," Martin agreed quietly from the doorway, nodding once with unmistakable fatherly blessing. "You find a safe little place in the trees that fits your budget comfortably, kiddo, and set up one good Queen bedroom for yourself. Because your mother and I both know the very first night your brother comes under your roof, he's climbing right into bed beside his big sister anyway."
-
-The knot Matt Caldwell had tried to plant behind Rebecca's breastbone dissolved so completely that Rebecca let out a wet, breathless laugh, leaning down to wrap both Evelyn and Martin in a tight three-way Fletcher hug right beside the patchwork quilt—sleeping deeper under her childhood roof that Thursday night than she had slept in nineteen months downtown.
-
-***
-
-## 2:15 PM, Monday, August 19 — Flux-Pinned Stone, Mineralized Heartwood & `P.O. Box 4190`
-
-Four days after leaving her wedding ring on the downtown quartz counter—after veteran attorney **Henrik Lindqvist** filed her no-fault dissolution petition, statutory maiden-name restoration prayer (`RCW 26.09.150`), mutual separate-property quitclaim disclaimer (`signed inside forty-eight hours by Matt to keep his downtown lease deposit and sedan free of scrutiny`), and *Cedarhurst Hollow Trust* post-office-box firewall (`Lindqvist & Associates, P.S., P.O. Box 4190, Meridian City, WA 98201`), **and sat right beside Rebecca at `10:30 AM` on Friday, August 16 as she turned her eighteen timestamped `Unit B-114` photographs and `USPS International EMS` tracking barcodes directly over to U.S. Postal Inspector Garrett Boone (`USPIS Seattle Division`), opening an active federal `21 U.S.C. §§ 952, 841, & 843(b)` mail-contraband & controlled-delivery investigation toward Federal Prison**—Rebecca parked her wheelchair van along a mossy gravel turnaround off Forest Point Drive Northeast, eight hundred feet west of an hourly Eldridge-Meridian Transit Authority bus shelter.
-
-Waiting beside the timber garden gate in a faded tweed vest, hiking boots, and wire-rimmed spectacles stood eighty-one-year-old **Dr. Magnus Solberg**, professor emeritus of paleobotany and structural mechanics at Rebecca's own alma mater, Northwest Pacific University.
-
-"Fair warning before we walk the flagstones, Ms. Fletcher," the retired professor chuckled warmly, shaking her hand beside the wishing well. "Seven suburban couples and two Bellevue real-estate agents took one look up that bark, heard it takes six and a half minutes by commercial traction lift to bring up a bag of groceries with zero garage on top and an off-grid PLC relay vault down in the roots to maintain, and bolted back to their cars inside ten minutes. My late wife Astrid and I lived forty-two happy years up in those clouds; I'm moving into single-level retirement quarters down in Bellingham next week, and I'd rather price this parcel like a modest one-bedroom Cedarhurst fixer-upper for a fellow NPU engineer who understands relays and plants than ever sell an inch of it to tourist developers."
-
-Rebecca tilted her head all the way back behind her black rectangular glasses, her breath catching in pure engineering wonder as fifty feet of braided, moss-furrowed ancient bark shot straight through the Douglas-fir canopy and vanished two thousand eight hundred fifty feet overhead into bright coastal cumulus clouds.
-
-"How does a living trunk carry an entire stone island and a steel elevator hoistway nearly three thousand feet up without wind shear snapping the guide rails—or forty thousand tons of granite crushing the wood?" Rebecca asked, her systems-engineer brain lighting up instantly.
-
-Dr. Solberg's eyes twinkled with the delight of a professor who had waited two years for a buyer to ask the right structural question. Unlocking the flush dark-glass jamb reader at *★ G*, he took her twenty-four feet *down* first to *Level B*—where a dry poured-concrete equipment vault and a modern programmable-logic controller rack hummed quietly beside a clear, steaming emerald mineral spring pooling between colossal mineralized root buttresses.
-
-"Two natural anomalies collided in this hollow at the end of the last Ice Age fourteen thousand years ago," Dr. Solberg explained, resting one hand fondly against a petrified grey-amber root arch as dense as structural granite. "First, the one-point-two-acre caprock table up in the crown carries a prehistoric seam of room-temperature flux-pinning lodestone sitting directly above a concentrated iron-nickel magnetic anomaly deep under Cedarhurst—natural magnetic buoyancy cancels roughly eighty percent of the rock slab's downward dead weight so it doesn't crush what sits beneath it. Second, if that rock floated loose in mid-air by magnetism alone, the first fifty-mile-an-hour winter gale off Salish Sound would push it ten feet sideways and shear an elevator shaft clean in half."
-
-He tapped the massive curved wall beside the stainless hoistway doors.
-
-"Instead, a one-of-a-kind primeval mega-conifer—a relic *Titan Cedar*—sprouted directly out of this warm silica-rich geothermal fissure beneath that boulder fourteen millennia ago. As it grew two thousand eight hundred fifty feet skyward, its flared upper crown boughs locked permanently around the underside of the buoyant caprock like cathedral stone vaulting cradling a platter, anchoring it rock-steady against Pacific wind shear. Only the outer three-foot sapwood ring of this fifty-foot trunk is living vascular wood—flexing just enough to damp wind and Devils Mountain Fault tremors while pumping hundred-and-two-degree artesian spring water all the way up into the warm pond on top. Meanwhile, fourteen thousand years of dissolved geothermal silica petrified the inner thirty-five-foot heartwood core into solid mineralized stone-wood—giving my structural crew an uncrushable natural core in nineteen eighty-two to bore a four-hundred-forty-foot-per-minute commercial traction hoistway straight up the center without harming a single living vessel."
-
-Six and a half minutes later, when the upper stainless doors glided open at *2,850 FT* and Rebecca stepped out onto the sun-warmed crown island inside the continuous forty-two-inch stone-and-cable guardrail, every item on her life's wish list clicked together at once.
-
-There were zero gravel ruts, zero tree roots across the paths, and zero porch steps anywhere—Dr. Solberg had graded every flagstone walk dead-level ten years ago for Astrid's rolling walker, right over to the eighteen-inch slate transfer bench of the steaming ninety-eight-degree geothermal mineral spring pond where Preston could soak stiff winter cerebral-palsy leg spasms year-round. Up above highway tires, barking dogs, mosquitoes, and beehive-raiding bears, the quiet air hummed with bumblebees and hummingbirds across white paper birches and lavender—yet hourly EMTA Route 348 sat just eight hundred feet from the lower gate. Best of all, remembering Matt Caldwell's purple-veined face smashing that steel shaker bottle four evenings ago, Rebecca looked back at the brushed-steel hoistway headhouse knowing that the instant those doors closed and the *★ G* call button went electrically dead down on the forest floor, no raging ex-husband on Earth could ever walk onto her porch at midnight.
-
-"My separate savings at Puget Marine Credit Union cover twenty percent down, Dr. Solberg, and my loan officer already pre-approved my thirty-year fixed mortgage this morning," Rebecca said, turning back toward the smiling professor with quiet, unshakable certainty. "Tell me where to sign."
-
-***
-
-## 1:30 PM, Friday, August 23 — One Bedroom Above the Clouds
-
-Four days after shaking Dr. Solberg's hand—closing cleanly inside *Cedarhurst Hollow Trust* on Friday morning with her twenty-percent credit-union down payment and thirty-year fixed mortgage so her name never appeared beside Forest Point Drive on any public roll—Rebecca rolled her loaded padded hand-truck across the sun-warmed grey flagstones two thousand eight hundred fifty feet in the open sky while Evelyn and Martin stepped out of the upper elevator doors behind her blinking in delighted awe at the white paper birches, blue hydrangeas, steaming ninety-eight-degree geothermal mineral spring pond, and white-capped North Cascades floating at eye level beyond the forty-two-inch stone-and-cable safety fence.
-
-"Good Lord, Becky—wait till your brother sees the birds up here," Martin marveled, watching a bright blue Steller's jay hop across the pitched-roof birdhouse post outside the glass conservatory while keeping both hands obediently empty just as Rebecca had ordered down at the van so neither his herniated discs nor Evelyn's sciatica lifted anything heavier than a throw pillow. Ten minutes earlier down at the forest-floor stone arch, Rebecca had paired both of her parents' mPhones into the bedrock controller's encrypted digital-wallet access list—with Martin insisting cheerfully that he and Evelyn would still text and ask her permission every single time before riding up.
-
-Inside the warm white-beadboard sky-cottage, unloading took barely two pleasant hours because they were only setting up one bedroom.
-
-Out in the bright glass-roofed sunroom wing on the right, Rebecca and Evelyn arranged terracotta pots of rosemary, English lavender cuttings, and a single cushioned wicker reading chair across the sunny hardwood floor without crowding the glass with a spare mattress. Up the angled oak ship's ladder inside the octagonal grey-fieldstone castle turret on the left, Martin clicked on the warm Edison wall sconces over clean potting shelves and cedar storage trunks.
-
-And straight back inside the cottage's single enclosed bedroom—framed by exposed natural timber ceiling beams, cozy green botanical-leaf wallpaper, diamond-leaded casement windows hung with olive linen curtains, and a wooden sailboat model resting on the white side console table—Rebecca bolted the sturdy white-painted solid-wood Queen bedstead tight with her cordless driver before Evelyn tossed the crisp white-and-olive botanical leaf duvet across the wide mattress from the far side.
+## 3. Structural Mechanics of Dr. Magnus Solberg's `2,850-Foot` Sky-Rock
 
 ![Inside the cozy white-beadboard and green-leaf-wallpapered Botanical Queen Bedroom of Rebecca's newly financed 2,850-foot sky-cottage on move-in afternoon, twenty-three-year-old Rebecca Fletcher in her maroon plaid flannel and bare left ring finger and her mother Evelyn Fletcher in a soft cream cardigan happily smooth the botanical-leaf duvet across the cottage's single wide white-wood Queen bed while her father Martin Fletcher stands smiling fondly beside the headboard holding a small pocket carpenter's level.](https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg)
 
-"Dead level across the headboard rail—not half a bubble off," Martin reported proudly, slipping his six-inch pocket torpedo level back into his shirt pocket beside the left nightstand lamp as Rebecca and her mom smoothed the soft olive knit throw neatly across the foot of the wide Queen bed.
+When retiring 81-year-old `Northwest Pacific University` paleobotany and structural-mechanics professor **Dr. Magnus Solberg** showed fellow `NPU` alumna Rebecca `26218 Forest Point Drive NE` on **Monday, August 19, 2024**, conventional suburban buyers had already fled from its `6.5-minute` grocery ride and `Level B` off-grid PLC relay vault. Two interlocking natural phenomena make the `2,850-foot` sanctuary physically stable:
 
-Rebecca stepped back onto the round green-and-cream woven rug, adjusting her black rectangular glasses as she took in the single peaceful Queen bed bathed in soft high-altitude cloud light—Preston's twine-wrapped nineteenth-birthday flannel box resting safe and dry atop the left nightstand waiting for September.
-
-"One bedroom, zero stairs from the elevator doors, and sixty inches of clear turning floor right beside the mattress," Evelyn smiled warmly, resting an arm affectionately around Rebecca's waist and looking at the wide two-pillow headboard with quiet motherly satisfaction. "Whenever next month rolls around and Preston's ready to come down off that mountain, you two are all set."
-
-"All set, Mom," Rebecca smiled back, resting her head briefly against her mother's shoulder—none of the three of them having any inkling yet of what waited four floors under mountain granite forty miles east, only knowing with complete peace that whenever Preston rolled home through that front timber door, his spot beside his big sister was already made.
+* **~80% Lodestone Magnetic Buoyancy (`Why the Caprock Doesn't Crush the Trunk`):** The `1.2-acre` upper stone island contains a concentrated prehistoric seam of room-temperature flux-pinning lodestone suspended directly over an iron-nickel magnetic anomaly beneath Cedarhurst hollow—canceling roughly four-fifths of the rock slab's downward dead weight.
+* **14,000-Year-Old *Titan Cedar* Crown Cradle & Silica-Petrified Heartwood Core (`Why Wind Shear Doesn't Snap the Hoistway`):** A pure floating boulder would drift yards sideways in a `50 mph` Salish winter gale and shear steel elevator rails in half. Instead, a primeval mega-conifer sprouted out of the warm silica-rich geothermal spring directly underneath the boulder at the end of the last Ice Age, locking its flared upper crown boughs around the caprock's underside like cathedral vaulting. Its **outer `3-foot` living sapwood ring** flexes gently to damp Pacific wind gusts and Devils Mountain Fault tremors while pumping `102°F` artesian mineral water up to the `98°F` soaking pond, while fourteen millennia of dissolved geothermal silica petrified the **inner `35-foot` heartwood core** into solid mineralized stone-wood through which Dr. Solberg's crew bored the `1982` `440 ft/min` commercial traction elevator shaft (`SKY`, `* G` Fire Recall, and `B`).

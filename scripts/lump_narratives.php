@@ -990,8 +990,125 @@ foreach ($narrativeDirs as $narrativeDir) {
 
         $masterContent .= $renderContainerRecursive($narrativeDir, '', null);
     } else {
-        /* Standard linear novel (no `crossroads.json`): emit every Era, Chapter, and Part sequentially. */
-        $masterContent .= renderEraDirectoryRange($narrativeDir, $baseDir, null, null);
+        /* Check if this linear novel has attached Parallel Perspectives mini-novels (`perspectives.json`).
+         * Plain-English 100-Level eBookTypesetting Lesson:
+         *   In an offline `.epub` or `.pdf` eBook, readers don't have browser `localStorage`!
+         *   So at `separation_part` (e.g., Chapter 3, Part 3), we inject a clickable Pandoc
+         *   internal jump menu letting eBook readers EITHER continue straight into the recommended
+         *   first perspective OR jump ahead to the attached mini-novel (`#perspectives-track-...`).
+         *   Then, right BEFORE `reunion_part` (Chapter 5, Part 3), we emit the full attached
+         *   mini-novel in place—so someone reading straight through experiences Preston's twelve
+         *   months underground, then Rebecca's six-part mini-novel *The Year Above the Clouds*,
+         *   and then their September 28, 2024 reunion with zero spoilers and 100% of the story! */
+        $perspectivesFile = $narrativeDir . '/perspectives.json';
+        $rawPerspGroups = [];
+        if (is_file($perspectivesFile)) {
+            $ppDoc = json_decode((string)file_get_contents($perspectivesFile), true);
+            if (!empty($ppDoc['perspectives']) && is_array($ppDoc['perspectives'])) {
+                $rawPerspGroups = $ppDoc['perspectives'];
+            }
+        }
+
+        $validPerspGroups = [];
+        foreach ($rawPerspGroups as $pgEntry) {
+            $sepRel = ltrim(str_replace('\\', '/', trim((string)($pgEntry['separation_part'] ?? ''))), '/');
+            $reuRel = ltrim(str_replace('\\', '/', trim((string)($pgEntry['reunion_part'] ?? ''))), '/');
+            if (preg_match('#^e(\d+)/c(\d+)/p(\d+)\.md$#', $sepRel, $sm) &&
+                preg_match('#^e(\d+)/c(\d+)/p(\d+)\.md$#', $reuRel, $rm)) {
+                $pgEntry['_sep_bounds'] = [(int)$sm[1], (int)$sm[2], (int)$sm[3]];
+                $pgEntry['_reu_bounds'] = [(int)$rm[1], (int)$rm[2], (int)$rm[3]];
+                $validPerspGroups[] = $pgEntry;
+            }
+        }
+
+        if (!empty($validPerspGroups)) {
+            usort($validPerspGroups, static fn($a, $b) => $a['_sep_bounds'] <=> $b['_sep_bounds']);
+            $cursorAfter = null;
+
+            foreach ($validPerspGroups as $pg) {
+                $sepBounds = $pg['_sep_bounds'];
+                $reuBounds = $pg['_reu_bounds'];
+                $pgSlug    = slugify((string)($pg['id'] ?? 'parallel-perspectives'));
+                $sepAnchor = "perspectives-split-{$pgSlug}";
+                $reuAnchor = "perspectives-reunion-{$pgSlug}";
+                $pgTitle   = trim((string)($pg['title'] ?? 'Parallel Perspectives'));
+                $pgPrompt  = trim((string)($pg['prompt'] ?? ''));
+                $tracks    = is_array($pg['tracks'] ?? null) ? $pg['tracks'] : [];
+
+                /* 1. Render mainline chapters up through `separation_part`. */
+                $masterContent .= renderEraDirectoryRange($narrativeDir, $baseDir, $sepBounds, $cursorAfter);
+
+                /* 2. Emit clickable Parallel Perspectives signpost menu at the separation point. */
+                $masterContent .= "***\n\n";
+                $masterContent .= "#### RaggieSoft Parallel Perspectives — {$pgTitle} {#{$sepAnchor}}\n\n";
+                if ($pgPrompt !== '') {
+                    $masterContent .= "*" . $pgPrompt . "*\n\n";
+                }
+                foreach ($tracks as $tIdx => $tr) {
+                    $trIdSlug = slugify((string)($tr['id'] ?? ('track-' . ($tIdx + 1))));
+                    $trLabel  = trim((string)($tr['label'] ?? ('Perspective ' . ($tIdx + 1))));
+                    $trSub    = trim((string)($tr['subtitle'] ?? ''));
+                    $isRec    = (($pg['recommended_first'] ?? '') !== '' && ($pg['recommended_first'] ?? '') === ($tr['id'] ?? ''));
+                    $recNote  = $isRec ? ' *(Recommended First)*' : '';
+                    $num      = $tIdx + 1;
+                    $masterContent .= "{$num}. [**{$trLabel}**](#perspectives-track-{$trIdSlug}){$recNote}" . ($trSub !== '' ? " — {$trSub}" : '') . "\n";
+                }
+                $masterContent .= "\n***\n\n";
+
+                /* 3. Emit the inline mainline track chapters (`after separation_part` right up to `before reunion_part`). */
+                $preReuStop = $reuBounds[2] > 1
+                    ? [$reuBounds[0], $reuBounds[1], $reuBounds[2] - 1]
+                    : ($reuBounds[1] > 1 ? [$reuBounds[0], $reuBounds[1] - 1, 999999] : [$reuBounds[0] - 1, 999999, 999999]);
+
+                foreach ($tracks as $tr) {
+                    if (($tr['source_type'] ?? '') === 'inline_mainline') {
+                        $inlSlug  = slugify((string)($tr['id'] ?? 'mainline'));
+                        $inlLabel = trim((string)($tr['label'] ?? 'Mainline Perspective'));
+                        $masterContent .= "#### {$inlLabel} {#perspectives-track-{$inlSlug}}\n\n";
+                        break;
+                    }
+                }
+                $masterContent .= renderEraDirectoryRange($narrativeDir, $baseDir, $preReuStop, $sepBounds);
+
+                /* 4. Emit every attached `"perspectives_dir"` mini-novel right before the Reunion chapter! */
+                foreach ($tracks as $tIdx => $tr) {
+                    if (($tr['source_type'] ?? 'perspectives_dir') !== 'perspectives_dir') {
+                        continue;
+                    }
+                    $trIdRaw  = trim((string)($tr['id'] ?? ('track-' . ($tIdx + 1))));
+                    $trIdSlug = slugify($trIdRaw);
+                    $trLabel  = trim((string)($tr['label'] ?? ('Perspective ' . ($tIdx + 1))));
+                    $trSub    = trim((string)($tr['subtitle'] ?? ''));
+                    $relDir   = trim(str_replace('\\', '/', trim((string)($tr['source_dir'] ?? "perspectives/{$trIdRaw}"))), '/');
+                    $absDir   = $narrativeDir . '/' . $relDir;
+
+                    $masterContent .= "***\n\n";
+                    $masterContent .= "# {$trLabel} {#perspectives-track-{$trIdSlug}}\n\n";
+                    if ($trSub !== '') {
+                        $masterContent .= "*" . $trSub . "*\n\n";
+                    }
+                    $masterContent .= "*[← Return to Separation Signpost](#{$sepAnchor}) • [Skip Ahead to the Reunion →](#{$reuAnchor})*\n\n";
+                    if (is_dir($absDir)) {
+                        $masterContent .= renderEraDirectoryRange($absDir, $baseDir, null, null);
+                    }
+                    $masterContent .= "***\n\n";
+                    $masterContent .= "*End of {$trLabel} — [Continue to the Reunion →](#{$reuAnchor}) • [← Return to Separation Signpost](#{$sepAnchor})*\n\n";
+                }
+
+                /* 5. Mark the Reunion Convergence header and advance `$cursorAfter` to `$preReuStop`. */
+                $reuHeading = trim((string)($pg['reunion_title'] ?? 'Perspectives Reunite Here'));
+                $masterContent .= "***\n\n";
+                $masterContent .= "#### {$reuHeading} {#{$reuAnchor}}\n\n";
+                $masterContent .= "***\n\n";
+                $cursorAfter = $preReuStop;
+            }
+
+            /* 6. Render all remaining mainline chapters from `reunion_part` to the end of the novel! */
+            $masterContent .= renderEraDirectoryRange($narrativeDir, $baseDir, null, $cursorAfter);
+        } else {
+            /* Standard linear novel (no `crossroads.json` or `perspectives.json`): emit every Era, Chapter, and Part sequentially. */
+            $masterContent .= renderEraDirectoryRange($narrativeDir, $baseDir, null, null);
+        }
     }
 
     /* ========================================================================
