@@ -1446,149 +1446,7 @@ Standing over Preston's wheels while tucking the bruise photographs into his inn
 
 When the white door clicked shut, leaving Preston completely alone inside Room B4-14 for the very first night since September, his forearms throbbed hot beneath the cotton sleeves—and even so, exhaling one long, shaky breath into the empty concrete room with Brenda Vane locked behind solid steel a hundred yards away felt like surviving a landslide.
 
-### Part 4: The Fourth Floorboard and One Queen Bed
-
-**Date:** 2024-08-15 at 17:45 America/Los_Angeles
-
-#### 5:45 PM, Thursday, August 15 — The Wrapped Box on the Quartz
-
-Four hours after Mount Horeb Tabernacle's afternoon switchboard clerk had telephoned to cancel Sunday's third-week Founders Commons visit—blaming drift smoke up the State Route 20 canyon with a bright, practiced apology that left zero room for questions—the kraft-paper birthday parcel Rebecca had tied in twine still sat unopened beside the fruit bowl on their third-floor apartment's white quartz island.
-
-Inside the brown paper sat a soft navy brushed-flannel overshirt Rebecca had special-ordered with hidden magnetic wrist cuffs so nineteen-year-old Preston could fasten his own sleeves on cold mountain mornings without fighting stiff buttonholes.
-
-Standing by the island in dark jeans and an olive cotton tee, twenty-three-year-old Rebecca rested two fingers lightly against the twine bow. Six days from Wednesday, her little brother was turning nineteen years old, and she wasn't even going to get to wrap her arms around him for a birthday hug. Across the past four months—ever since April, May, and June's Sunday visits had been canceled one right after another—something quiet and nameless had been nagging behind her ribs. Eighteen days ago on July twenty-eighth, during the single hurried fifteen-minute Founders Commons visit Elder Hollis had granted all summer, Preston hadn't reached for his hot chocolate first. The second Rebecca knelt beside his chrome wheels on the red carpet, her eighteen-year-old brother had locked both arms around her neck and held onto her so fiercely she felt his knuckles trembling against her shoulder blades, breathing her in for six long counts as though nobody inside that granite building had held him gently in ninety days.
-
-The apartment deadbolt clicked sharply, and the heavy hallway fire door swung inward.
-
-Matt Caldwell stepped across the tile dropping his black nylon barbell duffel by the coat rack, his broad neck and jawline flushed an angry brick-red above a sweat-darkened charcoal gym tank. Across the summer, a harsh, metallic chemical odor had started clinging permanently to his gym laundry, his jaw had grown puffy around the hinges, and his temper flashed hot over things as small as a coffee mug left by the sink. Unscrewing his stainless shaker bottle, he set it down hard on the quartz counter six inches from Preston's wrapped birthday box.
-
-"Don't bother holding supper on Sunday," Matt said, opening the refrigerator door to grab a cold recovery bottle. "Hollis emailed staff before lunch—Founders Commons is closed to outside family trays through the end of the month for smoke filtration."
-
-Rebecca adjusted her black rectangular glasses, keeping her voice steady and earnest instead of rising to his tone. "The switchboard called me at noon, Matt. That's four out of five monthly visits canceled since March—and Wednesday is Preston's nineteenth birthday. Can't you at least walk his birthday present down to his apartment hallway tomorrow morning and let me FaceTime or talk to him for two minutes while he opens it?"
-
-"No video phones in the school fire wing—you already know the liability rule, Bec," Matt muttered, tilting his chin back to drain half the bottle.
-
-"Then we need to start looking ahead to September," Rebecca said quietly, stepping half a pace closer to the counter. "His twelve-month housing commitment up there ends next month anyway. Do you remember how tight Pres held onto me on July twenty-eighth? His hands were shaking against my back like he was starving just to be hugged. Once September gets here, I want us to look at leasing a ground-floor townhouse with zero steps and a spare room so if Pres misses home—or wants to move back down out of the mountains and live with us—he has a place right here."
-
-The plastic bottle hit the white quartz hard enough to jump an inch.
-
-Matt spun squarely toward her, the veins along his flushed neck standing out thick beneath his collar.
-
-"Are you even listening to yourself right now, Rebecca?" Matt snapped, every ounce of the polite Sunday brother-in-law mask he wore around Martin and Evelyn vanishing off his face. "Thank God Hollis canceled Sunday. Preston turns nineteen years old next week—a grown adult man—and the way you still let him throw both arms around your neck, bury his face in your sweater, and cuddle up against your side like a three-year-old toddler every single time he sees you is pathetic."
-
-Every sound in the sterile white kitchen seemed to stop at once. Four blocks north beyond the balcony glass, rush-hour tires hummed across the green steel expansion joints of Interstate 96, faint and miles away.
-
-Rebecca didn't flinch, and she didn't back down half an inch behind her frames. "Preston isn't a toddler, Matt—he's non-verbal and autistic. Hugging me hello and goodbye is literally how my brother talks without a script, and I am never shutting my arms on him for you or anybody else."
-
-Matt's face turned dark purple-crimson from his collarbones to his hairline—every ounce of chemical fury boiling inside his blood detonating at once.
-
-With a guttural roar, Matt swung his arm sideways and hurled his heavy stainless-steel shaker bottle full-force into the stainless kitchen sink basin. The metal cylinder smashed against the drain steel like a gunshot, blowing the plastic flip-cap clean off its threads and splattering chalky pink pre-workout foam across the white backsplash tile and upper cabinets while Matt planted both thick fists on the quartz island, veins bulging like cords along his swollen temples and sour metallic sweat pouring down his jaw.
-
-"I AM YOUR HUSBAND, REBECCA, NOT YOUR BROTHER'S THIRD WHEEL!" Matt bellowed at the top of his lungs, chest heaving violently across the counter as spit flew past the twine-wrapped birthday box. "I am sick to death of playing second place to a nineteen-year-old kid in a wheelchair who hangs on your neck every time a door opens! You are going to put a permanent stop to Preston hugging you all the time—no more hanging on you in hallways, no more curling up against you on couches, and zero chance he ever sets one wheel inside our home—or you and I are going to have a real problem! Do you hear me?!"
-
-Across eighteen months of marriage, Rebecca had bitten her tongue through every selfish gym schedule, every sneer at her soldering boards, and every eye-roll at her garden books.
-
-Watching this purple-faced stranger scream across a kitchen counter demanding she strip away the one unscripted language of safety and love her gentle little brother possessed—knowing with her dad's herniated lumbar discs and her mom's sciatica that she *was* Preston's future home—something inside five-foot-ten Rebecca snapped clean through like high-tension steel.
-
-"Oh, I hear you loud and clear!" Rebecca fired straight back, her voice ringing clear, fierce, and dead-steady off the white walls without a tremor of fear in her posture. "Take one real good look across this counter, Matt, because you will never give me an order about my brother again as long as you live!"
-
-Matt blinked through his bloodshot glare, his chest still heaving over his locked knuckles—stunned that she hadn't shrunk back an inch.
-
-Reaching across her left hand right in front of his face, Rebecca yanked the gold wedding band clean off her fourth finger and slapped it flat onto the white quartz beside her plastic apartment key fob with a sharp metallic *clink*.
-
-"Any man who blows his stack trying to make an autistic kid feel ashamed of hugging his own sister isn't fit to stand in the same room with my family," Rebecca snapped, locking eyes straight with him while she picked Preston's wrapped nineteenth-birthday parcel cleanly off the splashed counter. "Preston isn't ever setting a wheel under your roof because *I'm* not staying under it another ten minutes. Stay right on your side of that island while I pack my bags—I'm going home to Mom and Dad's tonight, and first thing tomorrow morning my lawyer is serving you divorce papers!"
-
-For four seconds Matt stood breathing like an engine redlining in neutral, his jaw clenching and unclenching as narcissistic shock collided with her five-foot-ten Fletcher glare—before he kicked away from the counter with a bitter, barking scoff.
-
-"Go run crying to your parents' ranch then!" Matt snarled over his shoulder, snatching a gym towel off the oven bar and yanking the hallway fire door wide so he wouldn't have to watch her walk out on him first. "See how many men line up to marry a twenty-three-year-old package deal!"
-
-The fire door slammed behind him hard enough to rattle the wall frames.
-
-Hands steady as bedrock, Rebecca marched straight down the hall into the bedroom, pulled two heavy canvas gear duffels out of the closet, packed every stitch of her clothing, her microcontroller soldering station, her folded white canvas beekeeper veil, her Northwest Pacific University engineering diploma tube, and her separate Puget Marine Credit Union folder—where every dime of her remote systems-consulting income had stayed segregated in her own pre-marital account—carried both loads and Preston's birthday box straight down the parking-garage elevator to the all-wheel-drive wheelchair van titled in her maiden name, and turned west out of Downtown Meridian toward the only roof that had ever felt like home.
-
-***
-
-#### 8:10 PM, Thursday, August 15 — The Fourth Floorboard by the Linen Closet
-
-Warm porch amber glowed through misty August drizzle across the blooming purple English lavender and orange marigolds as Rebecca braked her wheelchair van in the driveway of her parents' sage-green craftsman ranch house.
-
-The front oak door opened before her boots reached the zero-step flagstone porch.
-
-Evelyn Fletcher took one look at the two packed canvas duffels slung over her five-foot-ten daughter's shoulders and the bare fourth finger on Rebecca's left hand, stepped straight forward without asking a single clumsy question first, and wrapped both arms fiercely around Rebecca's waist while Martin—wearing his canvas lumbar brace beneath a flannel work shirt—stepped quietly outside to carry in her lighter soldering case and Preston's twine-wrapped birthday box.
-
-Twenty minutes later, seated at the honey-oak dining table beneath the warm Mission stained-glass pendant—right beside the open left table end where no wooden chair ever blocked Preston's pull-up spot—Rebecca wrapped both hands around a steaming mug of Evelyn's cinnamon hot chocolate and told her parents word for word what Matt had said across the quartz counter.
-
-She didn't exaggerate a syllable, and she didn't leave out one word about Preston's hugs.
-
-When she finished, Martin didn't curse or pound the oak table; twenty-four years of marine-yard hull welding had given him a much quieter kind of steel. Reaching deliberately across the wood grain, her father covered Rebecca's bare left hand with his calloused palm.
-
-"Any man who tries to make your brother ashamed of hugging his own sister doesn't deserve five more minutes under the same roof with a Fletcher, kiddo," Martin said quietly, his jaw rock-steady. "Your room down the hall hasn't changed an inch. Stay right here as long as you want."
-
-"I already left a message on Henrik Lindqvist's night line on the drive out, Dad," Rebecca said, grateful warmth steadying her chest behind her glasses. "He texted right back—he's squeezing me in at nine-fifteen tomorrow morning downtown to file the divorce petition, put my name restoration back to *Rebecca Evelyn Fletcher* right into paragraph nine, and set up a post-office-box firewall at his firm so Matt never gets my next address. His face has been beet-red and jumpy all summer, Mom, and once he gets served and realizes I actually left him, I don't want him showing up on your front porch or mine."
-
-"Smart girl," Evelyn nodded firmly, squeezing Rebecca's shoulder before standing carefully to ease her sciatica. "Come on down the hall and let's put fresh flannel sheets on your bed so you get a real night's sleep."
-
-Ten minutes later, warm golden lamplight filled Rebecca's childhood honey-oak bedroom overlooking the east Douglas firs. Everything sat right where she had loved it at seventeen—white board-and-batten wainscoting below soft sage plaster walls, framed pressed botanical fern prints above her oak tinkering desk, and her roomy honey-oak Queen bed centered beneath the side casement windows.
-
-Helping her mother tuck the crisp white bottom sheet around the corner of the mattress before pulling her familiar green-and-cream botanical patchwork quilt smooth across the pillows, Rebecca paused by the nightstand—glancing wistfully toward the interior wall shared directly with Preston's quiet front bedroom next door.
-
-"Once Matt signs off a clean community-property waiver to keep his downtown lease deposit and his car, Mom, I'm going to start looking for a quiet little wooded place out near a bus line," Rebecca murmured, rubbing the back of her bare left ring finger absently as practical math turned behind her glasses. "I've got enough saved in my separate marine-credit-union account for a solid twenty-percent down payment and moving costs, though I definitely can't buy a place outright—I'll be qualifying for the mortgage strictly on my single consulting income. I just need to make sure whatever I finance has two real accessible bedrooms on the ground floor so when September gets here and Pres wants to come live with me, he has his own bedroom ready."
-
-Across the foot of the honey-oak mattress, Evelyn stopped smoothing the patchwork quilt—and lifted her eyes toward where Martin stood leaning gently against the open oak doorway frame, trading a slow, fond, twenty-eight-year married smile with her husband.
-
-"Sweetheart," Evelyn said gently, walking around the corner post of the bed to take both of Rebecca's hands, "don't you dare stretch a single-income mortgage trying to buy extra bedrooms on Preston's account."
-
-Rebecca blinked down at her mom in confusion behind her black rectangular frames. "Mom, if Pres moves in with me—or even stays over on weekends—he's nineteen, he needs a bed to sleep in—"
-
-From the open honey-oak doorway, Martin let out a low, affectionate chuckle that crinkled the corners of his eyes.
-
-"Becky," her dad said fondly, nodding three feet left into the bare oak hallway outside the bathroom, "that fourth oak floorboard right in front of the hall linen closet has squeaked like a barn hinge since nineteen ninety-eight. Your mom and I have heard rubber wheelchair casters rolling thirty feet from Preston's doorway straight into yours around ten-thirty at night since your brother was thirteen years old—thunderstorms, clear July skies, and every ordinary Tuesday in between."
-
-![Inside Rebecca's warm lamp-lit honey-oak childhood bedroom at her parents' craftsman ranch house—with white board-and-batten wainscoting below sage-green walls, pressed fern prints, her oak electronics desk on the right, and the green-and-cream botanical patchwork quilt spread across her honey-oak Queen bed—twenty-three-year-old Rebecca Fletcher stands blushing with touched, relieved warmth behind her black rectangular glasses with a bare left ring finger as her mother Evelyn squeezes both of her hands affectionately beside the mattress and her father Martin smiles fondly from the open oak hallway doorframe.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-ranch-bedroom-parents-bedsharing-blessing.jpg#fullwidth)
-
-Heat rushed instantly all the way up Rebecca's neck to the tips of her ears behind her glasses. For five whole years before she went off to college, she had carefully rolled Preston back next door at six-thirty before the coffee maker clicked on, convinced she had been completely stealthy.
-
-"You—you guys knew the whole time?" Rebecca stammered softly, half blushing and half bracing out of sheer reflex after eighteen months of Matt Caldwell treating one sixty-second sofa hug like a crime.
-
-Evelyn's eyes turned shiny and fiercely gentle at once. Stepping close, her mother reached up to brush a dark chestnut wave softly behind Rebecca's ear.
-
-"Of course we knew, honey—and we never once saw a single problem with it," Evelyn said warmly, every syllable ringing with quiet, unconditional certainty. "The only reason your father and I never teased you about the floorboard at breakfast was because we never wanted either one of you feeling self-conscious about something completely pure and good. Preston's autistic, Becky. Lying alone in a dark room listening to wind in the gutters made his mind race for hours, whereas climbing into his big sister's wide Queen bed where he knew nobody would ever rush him or hurt him let him fall asleep in three minutes flat and sleep straight till sunrise. Your dad and I have always approved of it with our whole hearts."
-
-"Every single night of it," Martin agreed quietly from the doorway, nodding once with unmistakable fatherly blessing. "You find a safe little place in the trees that fits your budget comfortably, kiddo, and set up one good Queen bedroom for yourself. Because your mother and I both know the very first night your brother comes under your roof, he's climbing right into bed beside his big sister anyway."
-
-The knot Matt Caldwell had tried to plant behind Rebecca's breastbone dissolved so completely that Rebecca let out a wet, breathless laugh, leaning down to wrap both Evelyn and Martin in a tight three-way Fletcher hug right beside the patchwork quilt—sleeping deeper under her childhood roof that Thursday night than she had slept in nineteen months downtown.
-
-***
-
-#### 1:30 PM, Friday, August 23 — One Bedroom Above the Clouds
-
-Eight days later, bright late-August sunshine filtered through towering old-growth western red cedars along a quiet dead-end gravel lane off Forest Point Drive Northeast—eight hundred feet west of an hourly Eldridge-Meridian Transit Authority bus shelter near the timbered edge of Eldridge Cove National Park.
-
-Everything downtown had moved cleanly and without drama while Rebecca lived back home out of her childhood bedroom at the ranch. At nine-fifteen the previous Friday morning inside Suite 1420 overlooking hundred-thirty-five-story Sterling Plaza, veteran family-and-disability attorney Henrik Lindqvist had filed her no-fault dissolution petition—complete with her statutory maiden-name restoration back to *Rebecca Evelyn Fletcher*—secured Matt's immediate signed Washington community-property quitclaim disclaimer after Matt eagerly traded any claim on her separate consulting savings to keep his downtown apartment deposit and sedan free and clear, and formed *Cedarhurst Hollow Trust* using `Lindqvist & Associates, P.S., P.O. Box 4190, Meridian City, WA 98201` as sole public mailing firewall so Rebecca's future home would never appear beside her name on any county ledger.
-
-Three afternoons after that, through a retiring botanical-institute caretaker who only showed the off-market Cedarhurst parcel to buyers who knew plants and quiet timber, Rebecca had stepped off the wet mossy flagstones at `26218 Forest Point Drive Northeast`, looked straight up two thousand eight hundred fifty feet of living beanstalk bark vanishing into Pacific cumulus clouds, rode the walnut-paneled commercial traction elevator to the floating rocky sky-island above, and knew within ten heartbeats she was standing on her lifeboat. Putting twenty percent down out of her segregated Puget Marine Credit Union savings and financing the balance on a clean thirty-year fixed credit-union mortgage inside *Cedarhurst Hollow Trust*, she had picked up the brass keys and digital hoistway master code at eleven o'clock this morning.
-
-Now, at one-thirty on Friday afternoon, the upper stainless-steel hoistway doors chimed softly open onto sun-warmed grey flagstones two thousand eight hundred fifty feet in the open sky—and Rebecca rolled her loaded padded hand-truck effortlessly across the flush sill while Evelyn and Martin stepped out behind her blinking in delighted awe at the white paper birches, blue hydrangeas, steaming ninety-eight-degree geothermal mineral spring pond, and white-capped North Cascades floating at eye level beyond the forty-two-inch stone-and-cable safety fence.
-
-"Good Lord, Becky—wait till your brother sees the birds up here," Martin marveled, watching a bright blue Steller's jay hop across the pitched-roof birdhouse post outside the glass conservatory while keeping both hands obediently empty just as Rebecca had ordered down at the van so neither his herniated discs nor Evelyn's sciatica lifted anything heavier than a throw pillow. Ten minutes earlier down at the forest-floor stone arch, Rebecca had paired both of her parents' mPhones into the bedrock controller's encrypted digital-wallet access list—with Martin insisting cheerfully that he and Evelyn would still text and ask her permission every single time before riding up.
-
-Inside the warm white-beadboard sky-cottage, unloading took barely two pleasant hours because they were only setting up one bedroom.
-
-Out in the bright glass-roofed sunroom wing on the right, Rebecca and Evelyn arranged terracotta pots of rosemary, English lavender cuttings, and a single cushioned wicker reading chair across the sunny hardwood floor without crowding the glass with a spare mattress. Up the angled oak ship's ladder inside the octagonal grey-fieldstone castle turret on the left, Martin clicked on the warm Edison wall sconces over clean potting shelves and cedar storage trunks.
-
-And straight back inside the cottage's single enclosed bedroom—framed by exposed natural timber ceiling beams, cozy green botanical-leaf wallpaper, diamond-leaded casement windows hung with olive linen curtains, and a wooden sailboat model resting on the white side console table—Rebecca bolted the sturdy white-painted solid-wood Queen bedstead tight with her cordless driver before Evelyn tossed the crisp white-and-olive botanical leaf duvet across the wide mattress from the far side.
-
-![Inside the cozy white-beadboard and green-leaf-wallpapered Botanical Queen Bedroom of Rebecca's newly financed 2,850-foot sky-cottage on move-in afternoon, twenty-three-year-old Rebecca Fletcher in her maroon plaid flannel and bare left ring finger and her mother Evelyn Fletcher in a soft cream cardigan happily smooth the botanical-leaf duvet across the cottage's single wide white-wood Queen bed while her father Martin Fletcher stands smiling fondly beside the headboard holding a small pocket carpenter's level.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg#fullwidth)
-
-"Dead level across the headboard rail—not half a bubble off," Martin reported proudly, slipping his six-inch pocket torpedo level back into his shirt pocket beside the left nightstand lamp as Rebecca and her mom smoothed the soft olive knit throw neatly across the foot of the wide Queen bed.
-
-Rebecca stepped back onto the round green-and-cream woven rug, adjusting her black rectangular glasses as she took in the single peaceful Queen bed bathed in soft high-altitude cloud light—Preston's twine-wrapped nineteenth-birthday flannel box resting safe and dry atop the left nightstand waiting for September.
-
-"One bedroom, zero stairs from the elevator doors, and sixty inches of clear turning floor right beside the mattress," Evelyn smiled warmly, resting an arm affectionately around Rebecca's waist and looking at the wide two-pillow headboard with quiet motherly satisfaction. "Whenever next month rolls around and Preston's ready to come down off that mountain, you two are all set."
-
-"All set, Mom," Rebecca smiled back, resting her head briefly against her mother's shoulder—none of the three of them having any inkling yet of what waited four floors under mountain granite forty miles east, only knowing with complete peace that whenever Preston rolled home through that front timber door, his spot beside his big sister was already made.
-
-### Part 5: The Door With the Hazard Stripes
+### Part 4: The Door With the Hazard Stripes
 
 **Date:** 2024-08-24 at 14:45 America/Los_Angeles
 
@@ -1702,7 +1560,7 @@ Inside the cell, Andy's head tilted sharply two degrees toward the ceiling retur
 
 Preston eased his brakes off without a squeak, pushed the apron cart ten yards down to the stainless laundry chute, and rolled quietly back into his empty Room B4-14 before the corridor bell chimed. Lying awake alone on the hollow plastic-gold bed in the dark twenty minutes later while his fading forearm bruises no longer throbbed beneath his sleeves, Preston traced ten invisible phone buttons silently against his own palm over and over in the pitch black—counting the days until Elder Hollis put a telephone in his hand.
 
-### Part 6: Simply Keep Each Other Warm
+### Part 5: Simply Keep Each Other Warm
 
 **Date:** 2024-08-31 at 15:15 America/Los_Angeles
 
@@ -1824,7 +1682,7 @@ Wrapping both small hands around his sturdy rubber grips, Hannah discovered on t
 
 When Brother Josiah finally keyed them back down to Level B4 at nine o'clock that Tuesday night and pulled their white door shut, Hannah didn't retreat nervously to the far corner of the mattress the way she had on Saturday. Even down the thirty-foot kitchen corridor earlier, whenever Josiah had tried motioning Hannah ten paces away toward the pantry shelves without Preston's wheelchair beside her, sharp separation anxiety had made Hannah's breathing hitch until she could get both hands safely back onto Preston's push-handles. Now, the instant the latch clicked, she limped straight over to Preston's locked wheelchair, climbed gratefully sideways onto his lap to lift her freezing bare feet off the concrete, and curled both arms around his chest because being held close kept the basement fear away—and Preston gladly wrapped both arms around her back, grateful from the bottom of his heart to have real, warm human contact in his life again as he silently promised himself that the afternoon Elder Hollis finally put a working telephone into his hand, he wasn't leaving this mountain without bringing Hannah out into the sunlight too.
 
-### Part 7: Ninety-Eight Pounds and Warm Water
+### Part 6: Ninety-Eight Pounds and Warm Water
 
 **Date:** 2024-09-14 at 18:45 America/Los_Angeles
 
@@ -2480,9 +2338,27 @@ Rolling him past the vertical wooden ladder that climbed to her second-story tur
 
 Supporting him with the same calm, practiced lift she had handled every morning and night since her mid-teens after Mom's and Dad's backs gave out—helping him safely onto the transfer bench to peel off his freezing shirt, chinos, and soggy socks straight into the open washer drum before drying him off and wrapping thick dry terrycloth securely around his shoulders and legs—Rebecca settled him gently back onto the towel-lined wheelchair cushion. Then she quickly swapped out of her own rain-heavy flannel and jeans, wrapping up in a heavy bath sheet and a dry oversized sleep cardigan from the back hook before tossing her and Hannah's wet mountain clothes into the drum on top of his, adding detergent, and tapping the illuminated start pad.
 
-Ten minutes later, with warm air humming gently from the compact white stove at the threshold of the fairy-lit glass sunroom, Preston sat in his towel-lined wheelchair turning a mug of warm spiced cider between his hands—and right beside his left wheel on a pulled-up wooden Windsor chair sat tiny five-foot-one Hannah, both arms wrapped tightly around Preston's upper arm and her cheek resting flat against his shoulder as if Preston were a life-sized human teddy bear. Every time a gust of cloud-level wind rattled rain across the sunroom panes, Hannah flinched and hugged Preston tighter—*"Ch-church men can't climb tree, r-right, P-Preston?"*—and instead of feeling crowded, autistic Preston visibly relaxed deeper into her unscripted, full-arm hug, patting her wrist twice with warm, reassuring hums as the spasms in his calves began to ease. Looking over at Matt's folded cream memo card drying beside the stove, Preston shook his head slowly and let out a quiet, aching sigh—and watching his hurt expression, Rebecca felt her own stomach twist all over again remembering how smoothly Matt had looked her straight in the eye over Tuesday pasta back in December to claim he had just admired her potted lavender cutting sitting on Preston's sunny kitchen windowsill.
+Ten minutes later, with warm air humming gently from the compact white stove at the threshold of the fairy-lit glass sunroom, Preston sat in his towel-lined wheelchair turning a mug of warm spiced cider between his hands—and right beside his left wheel on a pulled-up wooden Windsor chair sat tiny five-foot-one Hannah, both arms wrapped tightly around Preston's upper arm and her cheek resting flat against his shoulder as if Preston were a life-sized human teddy bear. Every time a gust of cloud-level wind rattled rain across the sunroom panes, Hannah flinched and hugged Preston tighter—*"Ch-church men can't climb tree, r-right, P-Preston?"*—and instead of feeling crowded, autistic Preston visibly relaxed deeper into her unscripted, full-arm hug, patting her wrist twice with warm, reassuring hums as the spasms in his calves began to ease.
 
-"Wait until Monday morning when my divorce attorney amends our court filings, connects Hannah with Legal Aid to fight for every stolen penny of her late grandmother's Social Security and Medicaid checks, and hands federal fraud investigators what that church pulled with both of your names," Rebecca said, reading his look immediately in a calm, razor-steady voice before glancing gently down at Hannah huddled against Preston's arm. "Hannah—before I email Mr. Lindqvist tonight so he's ready first thing Monday morning, do you know if a judge ever appointed a legal guardian or conservator for you when you turned eighteen last fall, or after your grandmother passed away in May?"
+Then Preston's eyes drifted over to Matt Caldwell's folded cream memo card drying beside the stove, and up to the bare fourth finger on Rebecca's left hand. Setting his cider mug carefully onto the side table, Preston tapped his own chest once with a small, worried murmur, pointed from Matt's card to Rebecca's bare ring finger, and lowered his chin guiltily half an inch: <sgn>Did what happened with me break up your marriage?</sgn>
+
+"Oh, Pres—no, honey, look right here at me," Rebecca said immediately, pulling a wooden chair right up in front of his footrests and resting both warm hands gently over his knees so he wouldn't carry that thought for one more heartbeat. "You didn't break up a single thing. Walking out on Matt Caldwell six weeks ago was the smartest, easiest decision I ever made in my life—and I walked out because of how much I treasure your hugs."
+
+Preston blinked up behind his wire-rimmed glasses in surprise, while beside his arm Hannah lifted her chin half an inch from his shoulder to listen.
+
+"Remember July twenty-eighth—that one quick fifteen-minute Sunday visit they let us have in Founders Commons all summer, when you wrapped both arms around my neck and held onto me like you never wanted to let go?" Rebecca asked softly, keeping her voice warm and unhurried so neither teenager felt startled. "Two and a half weeks after that, on August fifteenth, the church switchboard called at lunch to cancel your nineteenth-birthday Sunday visit too. When Matt came home from his gym that evening, I told him how tight you had held onto me in July and said once September got here, I wanted us to find a ground-floor place so you could visit or come live with us whenever you wanted. Matt flew into a full purple-faced steroid rage right across the kitchen counter—smashed his metal shaker bottle into the sink and screamed at me that I had to put a permanent stop to my nineteen-year-old brother hugging me all the time."
+
+Preston's eyes went wide behind his lenses, a protective flash stiffening his shoulders, while Hannah gasped softly—*"M-mean man! H-hugs good!"*—and squeezed Preston's arm twice as tight in indignant solidarity.
+
+"Exactly right, Hannah—hugs *are* good," Rebecca smiled warmly at both of them. "I looked straight across that counter, took my wedding ring off right in front of his face, and told him anybody who tries to make my autistic little brother feel ashamed of hugging his own sister doesn't get ten more minutes as my husband. I packed my van and drove straight home to Mom and Dad's ranch that very night. Mom and Dad cheered me on the whole way—and when I started worrying about how to afford a two-bedroom mortgage on one income in case you ever moved in with me, Mom and Dad started laughing beside my old Queen bed. Turns out that fourth oak floorboard outside the hall linen closet has squeaked since ninety-eight, Pres. Mom and Dad have heard your wheelchair rolling down the hall into my Queen bed at ten-thirty at night since you were thirteen years old, and they told me they loved and approved of every single night of it! That's why when Mom and Dad helped me move up here five weeks ago after I financed this cottage, the three of us only set up the one big Queen bedroom."
+
+A slow, glowing blush of pure relief warmed Preston's ears behind his glasses, melting every trace of guilt out of his shoulders as he let out a soft, touched laugh—and then tilted his head curiously at the word she had used earlier, miming a flexed bicep with a questioning hum: <sgn>Steroid rage?</sgn>
+
+"Real illegal ones—and zero of them were inside our apartment, thank goodness," Rebecca nodded, a crisp flash of engineer satisfaction lighting her eyes behind her black frames. "Matt had rented a little self-storage unit two blocks behind his downtown barbell club strictly in his own name back before we ever met, and he'd given me the spare padlock key when we got married so I could store my two cedar beekeeping boxes inside the front door. On my way out of town that night, I stopped by his storage unit one last time just to grab my bee boxes so he couldn't trash them—and right behind my crates on a folding table sat his whole stash. Torn-open international U.S. Mail boxes falsely marked as massage oils, stacked bricks of illegal underground cattle steroids and black-market pills you can't even get a human prescription for in America, syringes, and a notebook splitting bulk orders with guys at his gym. I didn't touch a single bottle. I loaded my two bee boxes, snapped timestamped close-up photos of every U.S. Mail tracking barcode and steroid brick on that table, locked his padlock right back up so he never knew I saw a thing, and walked straight into the U.S. Postal Inspection Service with Mr. Lindqvist the very next morning."
+
+Preston's jaw dropped half an inch before breaking into an astonished, approving grin—tapping two silent applause beats against his armrest—while Rebecca's stomach gave one last wry twist remembering how smoothly Matt had lied to her across Tuesday pasta dinners all year long.
+
+"Messing with the United States Mail is a federal prison ticket, kiddo, and Postal Inspectors already have a quiet mail watch sitting on his next overseas shipment right now," Rebecca said in a calm, razor-steady voice, "right alongside what my divorce attorney is handing federal Social Security fraud investigators Monday morning once we connect Hannah with Legal Aid to fight for every stolen penny of her late grandmother's disability checks. Hannah—before I email Mr. Lindqvist tonight so he's ready first thing Monday morning, do you know if a judge ever appointed a legal guardian or conservator for you when you turned eighteen last fall, or after your grandmother passed away in May?"
 
 Hannah blinked anxiously behind her narrow dark-blue rectangular glasses, tightening both small hands around Preston's upper arm as her shoulders drew inward half an inch. "I... I d-don't know, B-Becky," she whispered honestly, her severe speech impediment catching on the consonant as she stared down at her warm mug. "G-Grandma Marjorie signed all my doctor p-papers and got my checks. Then after G-Grandma died in May, B-Brother Gable made me sign thick c-clipboards in the basement office... and E-Elder Hollis told me the ch-church was legally in charge of me now."
 
@@ -2924,9 +2800,11 @@ Rebecca flipped open both folders.
 
 Exhibit H was a two-page prepaid telecommunications subpoena return showing the convenience-store burner handset used to report her cottage to DSHS Adult Protective Services on October sixteenth—purchased with a debit card tied directly to Matt's supplement account two blocks south of his downtown gym, thirty-six hours after her process server handed him the subpoena. Because she and her parents had already converted the sunroom into Preston's curtained, locking second bedroom eleven days earlier, Matt's cheap ambush had blown up straight into an official DSHS *Unfounded — Litigation Retaliation* finding attached to the Superior Court file.
 
-And Exhibit G showed what happened when reality finally caught up with his bloodstream.
+And Exhibit G showed what happened when both the United States Postal Inspection Service and his own bloodstream finally caught up with him in the exact same week.
 
-Four evenings earlier—twenty-four hours after federal agents from the Social Security Office of Inspector General served grand-jury document subpoenas on Mount Horeb Tabernacle's business office—paramedics had been summoned to Matt's downtown barbell club after he collapsed flat onto the rubber deadlift platform, rushing him into Meridian General's cardiac resuscitation bay with resting blood pressure at two hundred ten over one hundred twenty-six, crushing substernal chest pressure, and a hot, swollen deep-vein clot in his left calf.
+Back on August fifteenth—the evening Rebecca walked out on Matt after his steroid-fueled kitchen rage demanding she stop letting Preston hug her—Rebecca had stopped with her spare padlock key at Matt's pre-marital self-storage unit behind his downtown barbell club, Cascade Self-Storage Unit B-114, leased solely under Matthew R. Caldwell's name with zero steroids ever kept inside their apartment, solely to retrieve her two cedar beekeeping crates. Photographing the torn-open international U.S. Mail boxes, ten-vial bricks of black-market veterinary *trenbolone acetate* and oral *methandrostenolone*, and barbell-club split ledger sitting on Matt's folding table without disturbing a single wrapper, Rebecca and Henrik Lindqvist had turned those timestamped postal tracking barcodes straight over to the United States Postal Inspection Service on August sixteenth.
+
+For eleven quiet weeks federal Postal Inspectors had watched Matt's international mail stream—until last Wednesday afternoon, November sixth, when Matt carried a freshly delivered overseas Priority Mail International parcel marked *Botanical Carrier Oils* straight inside Unit B-114, unlocked the corrugated door, and turned around to find four badged U.S. Postal Inspectors executing a federal magistrate's anticipatory search warrant. Stripped of every last underground vial into federal evidence bags and booked into U.S. District Court for the Western District of Washington on three multi-count federal felonies—unlawful mail importation of Schedule Three controlled substances, possession with intent to distribute, and unlawful use of the U.S. Mail to facilitate a drug felony, carrying years in a parole-free federal prison—Matt had tried forty-eight hours later on Friday night, right after Social Security Office of Inspector General grand-jury subpoenas hit Mount Horeb Tabernacle's business office, to rage-lift through acute hormone crash and panic at his downtown barbell club. Paramedics had scraped him off the rubber deadlift platform and rushed him into Meridian General's cardiac resuscitation bay with resting blood pressure at two hundred ten over one hundred twenty-six, crushing substernal chest pressure, and a hot, swollen deep-vein clot in his left calf.
 
 Because Matt's lawyer had filed an emergency Friday declaration claiming an *"unforeseen congenital cardiac crisis"* to stall court discovery sanctions, Judge Takahashi had signed an immediate verification subpoena for the emergency-room toxicology records.
 
@@ -2958,7 +2836,7 @@ Across the table, Matt stared down at the photocopied basement clinic ledger—e
 
 Matt's lawyer didn't even ask for a five-minute hallway caucus. Pulling a blue settlement pen out of his breast pocket, he turned the final stipulation packet squarely in front of Matt and pointed grimly at the bottom signature line.
 
-"Sign every page right now, Matt," his own lawyer muttered under his breath, "before we walk out of this building referred to the prosecuting attorney before lunch."
+"Sign every page right now, Matt," his own lawyer muttered under his breath, glancing grimly toward the federal pretrial electronic monitoring cuff bulking beneath Matt's right trouser sock, "before we walk out of this building with state prosecutors stacking county charges on top of the U.S. Postal Inspection Service indictment."
 
 Breathing hard through his nose, hands trembling noticeably from hormone crash and blood-pressure medication, Matt signed all six signature lines without lifting his eyes once from the walnut grain.
 
