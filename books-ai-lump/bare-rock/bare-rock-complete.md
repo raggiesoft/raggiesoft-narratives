@@ -276,6 +276,28 @@ Taylor's jaw set like solid granite. "Pack every single binder and voucher book 
 
 ***
 
+#### 10:48 AM — Cell Two on the West Disciplinary Spur
+
+Eight minutes later, Washington State Patrol Trooper Mara Lindstrom stepped out of the brass-keyed gold elevator onto Level B4's bare concrete wearing her dark-navy uniform and brimmed campaign hat, resting one gloved hand beside the steel handcuffs on her duty belt as Cindy held up the black steel West-Spur key ring and the crimson disciplinary binder.
+
+Rolling side by side behind Trooper Lindstrom down the cold western concrete spur, Taylor, Cindy, and Andy paused first at the heavy oak door of the women's communal humble-work detention dorm—unlocking the deadbolt to send two shivering, tearfully grateful eighteen-year-old novices hurrying up toward Cassie's warm blankets and Honeycrisp apples on Level B1—before continuing twenty yards deeper to the windowless dead end where three solid-steel solitary doors faced the bare cinderblocks.
+
+Trooper Lindstrom reviewed Sister Martha's signed August fourteenth witness sheet and Sister Miriam's two dated clinic photographs of Preston Fletcher's purple forearm bruises, slid the heavy iron key into Solitary Cell B4-W2, and swung the solid steel slab wide.
+
+Sitting ramrod-straight on the narrow steel bunk in her austere, high-collared slate-grey wool dress and tightly pinned dark-blonde crown braid, twenty-six-year-old Brenda Vane didn't flinch at the corridor light or look the least bit remorseful after nearly sixteen weeks behind iron. Even as Trooper Lindstrom ordered her smoothly onto her feet, turned her toward the painted cinderblock wall, and clicked steel handcuffs crisply around both wrists behind her back, Brenda lifted her chin in cold, unblinking defiance.
+
+"You have no right putting state cuffs on an Elevated mother of three covenant crowns!" Brenda snapped coldly over her shoulder, glaring daggers past Trooper Lindstrom's campaign hat straight at Andy's chrome wheelchair and Cindy's glasses. "An un-elevated boy who whines over a firm hand and hides behind matrons doesn't outrank seven years of faithful service—wait until Father Horeb hears you brought state police onto Level B4!"
+
+"Granddad died in a single-car black-ice crash sixteen miles down Route 20 yesterday afternoon, Brenda," Cindy replied flatly, tucking the crimson disciplinary binder firmly under her arm without giving an inch, "and in three whole minutes of yelling about your church rank, you haven't asked one single word about how your three little toddlers up in the Level B3 nursery are doing."
+
+Brenda's jaw went rigid—offering zero answer, zero flicker of maternal concern, and zero apology as Trooper Lindstrom took a firm uniformed grip on her upper arm and marched her straight down the painted-cinderblock spur toward the waiting elevator and her patrol cruiser upstairs.
+
+![Along the windowless painted-cinderblock corridor of the Level B4 West Disciplinary Spur outside open solid-steel Solitary Cell B4-W2, uniformed female Washington State Patrol Trooper Mara Lindstrom in her dark-navy uniform and campaign hat firmly escorts behind-the-back handcuffed twenty-six-year-old Sister Brenda Vane—fully clothed in her austere high-collared floor-length slate-grey wool dress and dark-blonde crown braid with an unrepentant, coldly defiant glare—toward the elevator while tall red-haired Taylor Dougan in blue plaid flannel, bespectacled Cindy Dougan holding the crimson disciplinary evidence binder, and dark-haired Andy Dougan in his chrome hospital wheelchair watch calmly.]({{CDN}}/raggiesoft-books/images/scenes/bare-rock/e001-c003-p001-trooper-arrests-brenda-west-solitary.jpg#fullwidth)
+
+Andy watched the gold elevator doors close behind Trooper Lindstrom and Brenda Vane, let out one quiet, steady breath through his nose, and tapped two firm fingers against Cindy's crimson binder before pointing straight up toward Level B1: *Done. Now the elders.*
+
+***
+
 #### 11:10 AM — Twelve Suits on Red Carpet
 
 Up on Level B1, warm yellow Venetian plaster walls and black filigree sconces framed twelve suited elders clustered anxiously between the cognac leather sofa and the motionless 1964 escalators.
