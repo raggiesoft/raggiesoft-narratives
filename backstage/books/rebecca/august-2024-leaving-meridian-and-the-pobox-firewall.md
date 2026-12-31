@@ -1,63 +1,42 @@
 ---
-title: "Leaving Meridian & The Post-Office-Box Firewall"
-subtitle: "August 14, 2024 — Six Weeks Before Preston's Escape: Why Rebecca Walked Out on Matt Caldwell Before Knowing About Level B3, and How She Kept 26218 Forest Point Drive NE Off Every Ledger"
-category: "Rebecca to the Rescue — Bonus Scene"
+title: "Leaving Meridian, Cedarhurst Hollow Trust & The Post-Office-Box Firewall"
+subtitle: "August 16–23, 2024 — How Henrik Lindqvist Structured Rebecca's Divorce Filing, Quitclaim Waiver, Credit-Union Mortgage & P.O. Box 4190 Firewall After Matt's Roid-Rage Ultimatum Over Preston's Hugs"
+category: "Rebecca to the Rescue — Legal & Property Dossier"
 property: "books"
-date: "2024-08-14"
-time: "5:40 PM PDT"
-location: "Downtown Meridian City & Lindqvist & Associates, P.S., Eldridge County, Washington"
-relatedBookUrl: "https://books.raggiesoft.com/rebecca/e001/c006/p001"
-relatedBookLabel: "Book 1, Chapter 6: Two Thousand Eight Hundred Fifty Feet"
-image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-courthouse-plaza-fletcher-name-restored.jpg"
+date: "2024-08-16"
+time: "9:15 AM PDT"
+location: "Lindqvist & Associates, P.S., Downtown Meridian City, Eldridge County, Washington"
+relatedBookUrl: "https://books.raggiesoft.com/rebecca/e001/c004/p004"
+relatedBookLabel: "Rebecca to the Rescue — Chapter 4, Part 4: The Fourth Floorboard and One Queen Bed"
+image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/rebecca-august-walkout-pobox-og.jpg"
-imageAlt: "Out on the sunlit grey-granite steps of Eldridge County Superior Court with the 135-story concrete-and-bronze bundled-tube tower of Sterling Plaza rising behind her, twenty-three-year-old Rebecca Fletcher smiles with quiet relief holding her certified Superior Court folder."
-summary: "An off-camera mid-August 2024 bonus scene showing the exact evening twenty-three-year-old Rebecca walked out of Matt Caldwell's downtown Meridian apartment—believing theirs was simply a cold, mismatched marriage to a vain gym addict—and built the legal post-office-box firewall that kept her 2,850-foot Cedarhurst sanctuary completely invisible six weeks later."
+imageAlt: "Inside the cozy white-beadboard and green-leaf-wallpapered Botanical Queen Bedroom of Rebecca's newly financed 2,850-foot sky-cottage on move-in afternoon, twenty-three-year-old Rebecca Fletcher in her maroon plaid flannel and bare left ring finger and her mother Evelyn Fletcher happily smooth the botanical-leaf duvet across the cottage's single wide Queen bed while her father Martin Fletcher stands smiling fondly beside the headboard holding a small pocket carpenter's level."
+summary: "Legal and property companion dossier to Chapter 4, Part 4—detailing how Rebecca went home to Evelyn and Martin's ranch after Matt Caldwell's August 15 steroid-rage explosion demanding she stop letting Preston hug her, financed her 2,850-foot sky-cottage through Puget Marine Credit Union behind Henrik Lindqvist's P.O. Box 4190 trust firewall, and set up only one Queen bedroom with her parents' warm blessing."
 ---
 
-In [***Rebecca to the Rescue***](https://books.raggiesoft.com/rebecca), readers learn halfway up the beanstalk elevator (`Chapter 6`) that Rebecca walked out on **Matt Caldwell** and filed for divorce *six weeks before* she had any inkling that Mount Horeb Tabernacle housed an underground procreation cult—and that she bought her Cedarhurst hollow the exact week she left him without leaving a single forwarding address Matt could trace.
+In [***Rebecca to the Rescue* — Chapter 4, Part 4 (*"The Fourth Floorboard and One Queen Bed"*)**](https://books.raggiesoft.com/rebecca/e001/c004/p004), readers witness the exact breaking point of Rebecca's eighteen-month marriage to **Matt Caldwell** on **Thursday, August 15, 2024**—six weeks before she has any inkling that Mount Horeb Tabernacle houses an underground procreation cult.
 
-Here is the uncollected **August 14, 2024** scene showing how that break happened, and why attorney **Henrik Lindqvist** structured her deed around a downtown post-office-box firewall from day one.
+When Mount Horeb's switchboard cancels Sunday's nineteenth-birthday visit—and Rebecca tells Matt how tightly Preston clung to her during their brief fifteen-minute July visit and suggests looking for a ground-floor place once September arrives—steroid-fueled Matt erupts into full `Trenbolone` **Roid Rage**, hurling his stainless shaker bottle into the sink and ordering Rebecca to put a permanent stop to nineteen-year-old Preston hugging her all the time. Five-foot-ten Rebecca snaps right back to his face, slaps her gold wedding ring onto the quartz counter, packs her maiden-name wheelchair van, and **drives straight home to Evelyn and Martin's craftsman ranch house**—where her parents warmly reveal they've heard that fourth oak hallway floorboard creak since Preston was thirteen, have known for years Preston routinely slept in Rebecca's Queen bed, and approve of it wholeheartedly.
+
+Here is the inside legal breakdown of what happened the very next morning (`Friday, August 16, 2024`) in **Henrik Lindqvist's** office overlooking **Sterling Plaza**, and how Rebecca financed her Cedarhurst sky-cottage behind an airtight post-office-box firewall before moving in with her parents' help on **August 23**.
 
 ---
 
-## 5:40 PM — Two Duffel Bags and a Beehive Veil
+## 9:15 AM, Friday, August 16, 2024 — Suite 1420 Overlooking Sterling Plaza
 
-The stainless shaker bottle hit the quartz kitchen island hard enough to splash chalky pink pre-workout foam across the real-estate printout Rebecca had left beside the fruit bowl.
+Morning sunlight glinted off the stepped light-grey granite and dark-bronze glass tiers of hundred-thirty-five-story Sterling Plaza three blocks west as sixty-two-year-old **Henrik Lindqvist** uncapped his blue fountain pen across the walnut conference table from twenty-three-year-old Rebecca.
 
-"I am not driving forty-five minutes out past some suburban bus loop to live in mosquito mud, Rebecca, so throw that listing in the trash," Matt said, yanking his gym duffel zipper shut while his ruddy neck flushed dark red above a damp black tank top. Across the past four months, a sour, metallic sweat smell seemed to cling constantly to his laundry, and his temper snapped over things as small as a crooked dish towel. "Everything that matters is ten blocks from this building. My barbell club's downstairs, Interstate 96 is four lights east for my morning run up to the church office, and normal twenty-three-year-old wives don't spend Saturday nights soldering relay boards and shopping for bee boxes."
+"Let's walk through the Washington community-property barrier first so you don't buy yourself a headache while house-hunting from your parents' ranch, Rebecca," Mr. Lindqvist explained crisply. "Even though Washington is a community-property state under `RCW Chapter 26.16`, every dollar of your remote systems-automation consulting savings sat inside a segregated pre-marital and separate-earnings account at **Puget Marine Credit Union** with zero commingled deposits, and your separation date froze cleanly yesterday evening when you removed your ring, packed out, and repudiated the marriage."
 
-Standing by the hallway coat closet in her dark jeans and olive cotton tee—all five feet ten inches of her completely still behind her black rectangular glasses—Rebecca looked down at the damp pink splatter soaking across the black-and-white parcel map of Forest Point Drive Northeast.
+"I definitely can't buy a place outright in cash, Mr. Lindqvist," Rebecca noted practically, adjusting her black rectangular frames. "I've got enough set aside for a clean twenty-percent down payment, closing reserves, and moving costs, and Puget Marine Credit Union can underwrite a thirty-year fixed mortgage solely on my own consulting contracts—I just need to make sure Matt's name never touches the deed or the loan, and that Matt never sees my street address on any court filing."
 
-They had been married eighteen months. They had zero children, zero shared pets, and—she realized with a sudden, weightless clarity that felt like setting down an eighty-pound battery bank she had been carrying up a hill alone—zero shared life left to save. Even back before Preston moved out, Matt had privately grumbled in the car after almost every family visit that Rebecca *"needed to set adult boundaries"* whenever Preston greeted her at the front door with a big bear hug, cuddled against her side on the sofa, and hugged her tight goodbye. And across the past eleven months since Preston moved up to the mountain, whenever she suggested driving up State Route 20 together on a Saturday so she could hug her nineteen-year-old brother over hot chocolate and see his church apartment, Matt had produced another sleek excuse from the Tabernacle office: *youth inventory retreat this weekend, Bec; seasonal pantry audit up at Milepost 124; let the kid enjoy his independence without his big sister hovering.*
+Mr. Lindqvist nodded once, taking her instinct completely seriously without asking her to prove physical danger first.
 
-Rebecca didn't raise her voice. She simply picked up the stained parcel printout, folded it cleanly in quarters so the street number tucked inside, and slid it into her canvas messenger bag.
+"We lock both doors in exact sequence before you sign a purchase contract," the veteran elder-and-family lawyer said, sliding three cream legal sheets across his leather pad:
 
-"Have a great lift, Matt," Rebecca said evenly.
-
-Matt barely glanced up from checking his swollen traps in the hallway mirror as he slung his gym bag over one shoulder. "Don't leave your plant trays on the balcony rail—building management complained again. Back around eight."
-
-The deadbolt clicked behind him.
-
-Rebecca didn't cry, and she didn't slam a single drawer. Moving with calm, practiced efficiency, she rolled two canvas gear duffels out of the bedroom closet, packed every stitch of her clothes, her soldering station, her white canvas beekeeper veil, her Northwest Pacific University diploma tube, and her separate marine-credit-union checkbook—funded solely from her own remote systems-automation consulting contracts before and during their brief marriage—and carried both loads down the freight elevator to the covered parking ramp where her all-wheel-drive wheelchair van sat waiting.
-
- She had bought the van two years earlier in her maiden name so she could always drive Preston to doctors' appointments and coastal parks without straining her parents' bad backs. Turning the key, she left her apartment fob neatly beside the kitchen sink upstairs and rolled out into the late-summer coastal evening without looking once in the rearview mirror.
-
-***
-
-## 9:15 AM (August 15, 2024) — Suite 1420 Overlooking Sterling Plaza
-
-Fifteen hours later, morning sunlight glinted off the stepped light-grey granite and dark-bronze glass tiers of hundred-thirty-five-story Sterling Plaza three blocks west as sixty-two-year-old **Henrik Lindqvist** slid two signature pages across his walnut conference table.
-
-"Because your consulting savings sat in an untouched pre-marital credit-union account with zero commingled deposits, Rebecca, and Mr. Caldwell signs an immediate Washington community-property quitclaim disclaimer in exchange for keeping his downtown lease deposit and vehicle free and clear, your Cedarhurst purchase closes cleanly in your sole separate estate," Mr. Lindqvist explained, uncapping a blue fountain pen. "Now—tell me honestly why your instincts want a privacy trust on a rural hollow lot when you're simply filing a routine no-fault dissolution."
-
-Rebecca rested both forearms on the walnut edge, thinking carefully for three beats before answering.
-
-"Matt isn't violent with me, Mr. Lindqvist—at least he never has been," Rebecca said honestly. "Still, something's wrong with him lately. His face stays beet-red at dinner, he wakes up drenched in chemical-smelling night sweats at two in the morning, and whenever anyone tells him no, his jaw locks like he wants to punch drywall. Once he realizes I actually filed for divorce—and included restoring my maiden name back to *Rebecca Evelyn Fletcher*—his ego isn't going to take losing kindly. I don't want him driving out to my gate at midnight to argue on my porch."
-
-Mr. Lindqvist nodded once, taking her instinct completely seriously without asking her to prove danger first.
-
-"Then we don't put your residential street address on a single Superior Court caption, utility bill, or county tax mailer," the veteran elder-and-family lawyer said crisply, pulling a clean cream sheet from his leather pad. "We take title to `26218 Forest Point Drive Northeast` inside a revocable land-holding trust—*Cedarhurst Hollow Trust*—listing `Lindqvist & Associates, P.S., P.O. Box 4190, Meridian City, WA 98201` as sole registered mailing address for county assessor notices, service of process, and wireless billing. Even if someone searches every public real-property index in Eldridge County under *Caldwell* or *Fletcher*, your name never appears beside Forest Point Drive."
-
-Rebecca exhaled a long, quiet breath as her shoulders dropped an inch, taking the fountain pen in her right hand.
-
-"Do it," Rebecca said, signing cleanly above the typed line—building, six weeks before her phone rang on a rainy Saturday afternoon in late September, the exact invisible lifeboat high in the Cedarhurst clouds that neither Matt Caldwell nor Mount Horeb Tabernacle would ever find.
+1. **Immediate Dissolution Filing, Maiden-Name Restoration Prayer & Mutual Property Disclaimer (`RCW 26.09.020` & `RCW 26.16.120`):**
+   * Filed that Friday afternoon in **Eldridge County Superior Court**, Rebecca's Petition for Dissolution included paragraph nine's statutory demand under `RCW 26.09.150` restoring **`Rebecca Evelyn Fletcher`**, alongside a two-page **Stipulated Separate-Property & Mortgage Quitclaim Agreement**. Eager to keep his downtown apartment security deposit, barbell hardware, and sedan free of scrutiny (and terrified of divorce discovery digging into his Mount Horeb honoraria!), Matt signed the notarized disclaimer forty-eight hours later—allowing Puget Marine Credit Union's underwriter to clear Rebecca's solo thirty-year fixed mortgage without requiring a spousal joinder signature at closing.
+2. **Title Vesting Inside `Cedarhurst Hollow Trust` (`Zero Street Address on Public Court or Tax Indices`):**
+   * Rather than recording the Statutory Warranty Deed to **`26218 Forest Point Drive Northeast`** under *Rebecca Caldwell* or *Rebecca Fletcher*—where any county parcel search would cough up her gate within thirty seconds—Henrik vested fee title and the credit-union Deed of Trust inside a standalone revocable land-holding trust, ***Cedarhurst Hollow Trust***, listing **`Lindqvist & Associates, P.S., P.O. Box 4190, Meridian City, WA 98201`** as sole registered mailing address for Eldridge County Assessor tax statements, court service of process, utility accounts, and wireless billing.
+3. **Why Only One Bedroom Was Set Up on Move-In Day (`Friday, August 23, 2024`):**
+   * Because Evelyn and Martin had reassured Rebecca beside her childhood Queen bed on August 15 that they had heard Preston's casters crossing that creaking fourth hallway floorboard for years and approved completely of the safe sibling bed-sharing that settled Preston's autistic mind, Rebecca didn't over-leverage her single-income credit-union mortgage chasing a sprawling multi-bedroom house. When Evelyn and Martin rode up the `2,850-foot` beanstalk hoistway on **August 23** to help their daughter move in (`pairing their mPhones into the hoistway pass list while Rebecca handled every heavy lift to spare their backs`), the three Fletchers happily set up **strictly one enclosed bedroom**—Rebecca's wide **Botanical-Green Queen Bed**—leaving the glass conservatory sunny and open until **October 5 (`Chapter 7, Part 2`)**, when Henrik's `DSHS Adult Protective Services` & `Social Security` compliance strategy prompted *"The Turret Flip"* on paper while all three housemates kept piling into one wide ground-floor Queen bed every night!

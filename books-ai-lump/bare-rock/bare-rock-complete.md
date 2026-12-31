@@ -14,7 +14,7 @@ title: "Bare Rock"
 
 #### 9:20 AM — One Hundred Percent Sunday Wholesome
 
-Twin cream-enamel escalators hummed smoothly downward from the mountain coffee counter into Founders Commons at nine-twenty on a June Sunday morning, carrying smiling valley families in pressed sweaters and floral dresses onto freshly vacuumed crimson carpet while warm cinnamon coffee-cake steam drifted out through the round porthole doors of the Level B1 checkerboard kitchen. Straight ahead behind twin wired-glass double doors gleamed the state-licensed kindergarten-through-eighth-grade classrooms of Horeb Day Academy, their sage-green walls lined with construction-paper daisies and gold-star spelling charts where forty valley children were filing cheerfully into nine-thirty Sunday School before the eleven o'clock traditional worship service downstairs.
+Twin cream-enamel escalators—both keyed downward in Grandfather Horeb's 1964 Sunday morning arrival mode so every arriving worshipper glided strictly down into the mountain until an usher reversed all four units upward after final dismissal—hummed smoothly from the mountain coffee counter into Founders Commons at nine-twenty on a June Sunday morning, carrying smiling valley families in pressed sweaters and floral dresses onto freshly vacuumed crimson carpet while warm cinnamon coffee-cake steam drifted out through the round porthole doors of the Level B1 checkerboard kitchen. Straight ahead behind twin wired-glass double doors gleamed the state-licensed kindergarten-through-eighth-grade classrooms of Horeb Day Academy—the sole reason those upper Ground-to-B1 escalators ran Monday through Friday while the tall B1-to-B2 sanctuary escalators sat powered down six days a week—their sage-green walls lined with construction-paper daisies and gold-star spelling charts where forty valley children were filing cheerfully into nine-thirty Sunday School before the eleven o'clock traditional worship service downstairs.
 
 Right out in the center of the crimson carpet directly ahead of the descending escalator—positioned dead-center where every arriving valley family stepped off the brushed-steel comb plates between the long tufted gold banquette along the left ochre wall and the bright woven peacock tapestry hanging on the right partition—stood a rectangular Welcome Table draped in a warm gold top cloth over a floor-length cream skirt, with a high-backed wooden ladder-back chair tucked centered behind it.
 
@@ -30,7 +30,7 @@ Dressed in light Sunday flats and a soft spring skirt like every other valley te
 
 "Thank you, Hannah—I love your blue glasses!" Kendra said kindly, waiting two extra beats while Danny grabbed a Sunday-school pencil off the tray before walking happily beside her mom and dad toward the adult Bible-history classroom with the relaxed, open laugh of an ordinary valley high-school senior looking forward to graduation week.
 
-Twenty-five feet across the red carpet—having just rolled out from the recessed hallway tucked behind the peacock-tapestry partition next to the glass vestibule doors for the Level B2 sanctuary escalators, where the single gold-plated passenger elevator sat facing the kitchen corridor intentionally out of sight of the main escalator landing—twenty-two-year-old Taylor Dougan stood in laced brown mountain boots with her hands resting quietly atop the black rubber push-handles of her twenty-year-old brother Andy's chrome hospital folding wheelchair, flanked by nineteen-year-old Cindy and eighteen-year-old Cassie.
+Twenty-five feet across the red carpet—having just rolled out from the recessed hallway tucked behind the peacock-tapestry partition next to the glass vestibule doors for the Level B2 sanctuary escalators, where the temperamental single gold-plated passenger elevator broke down so often on Sundays that ushers routinely skirted state elevator rules by guiding wheelchair users and older seniors onto the back-of-house Tolliver freight hoist—twenty-two-year-old Taylor Dougan stood in laced brown mountain boots with her hands resting quietly atop the black rubber push-handles of her twenty-year-old brother Andy's chrome hospital folding wheelchair, flanked by nineteen-year-old Cindy and eighteen-year-old Cassie.
 
 Andy watched the Sloane family disappear innocently into the nine-thirty classroom, then shifted his gaze behind his black rectangular glasses back toward petite Hannah shifting painfully from foot to foot behind the white tablecloth—letting out a low, troubled two-note hum in his chest and tapping two quiet beats against his left armrest.
 
@@ -48,7 +48,7 @@ An hour and forty minutes later down inside Cleft Rock Sanctuary, two hundred va
 
 #### 2:10 PM, Sunday, June 18 — Down to Bare Concrete
 
-Two Sundays later—forty-eight hours after Cassie's nineteenth birthday—the last valley sedan rolled down the Milepost 124 switchbacks after fellowship coffee, and Crown Elder Lawrence Dougan locked the walnut doors of Grandfather Horeb's black-marble parlor on Level B3.
+Two Sundays later—forty-eight hours after Cassie's nineteenth birthday—the last valley sedan rolled down the short Milepost 124 granite bench drive onto State Route 20 after fellowship coffee, and Crown Elder Lawrence Dougan locked the walnut doors of Grandfather Horeb's black-marble parlor on Level B3.
 
 Seated in velvet wingback chairs in front of two glowing backlit LED wall posters of fake Swiss alpine meadows while synthetic leopard carpet cushioned their dress shoes, seventy-six-year-old Harold "Horeb" Dougan and fifty-year-old Lawrence didn't offer any of Lawrence's four children a chair.
 
@@ -160,7 +160,7 @@ Inside the white cinderblock room, the air went utterly still. Andy's hands sett
 
 Behind Taylor, Cassie let out a small, involuntary gasp; Andy immediately reached his warm left hand sideways off his armrest and closed his fingers gently around his youngest sister's wrist, squeezing twice in steady grounding pressure while Cindy rested her palm firmly against Taylor's flannel back.
 
-Taylor stood motionless on the cold slab, waiting for tears—and feeling instead a vast, weightless ringing in her ears, as if four stories of crushing granite had just lifted three inches off her breastbone. The four people who had dined on prime rib beneath crystal chandeliers thirty-five feet above their heads while shoving stale cake scraps through a steel slot to their own daughters and wheelchair-using son—all because the four of them had refused to help trap disabled teenagers like [that nineteen-year-old kid Preston](https://books.raggiesoft.com/rebecca/e001/c004/p004) into underground breeding dormitories—were gone.
+Taylor stood motionless on the cold slab, waiting for tears—and feeling instead a vast, weightless ringing in her ears, as if four stories of crushing granite had just lifted three inches off her breastbone. The four people who had dined on prime rib beneath crystal chandeliers thirty-five feet above their heads while shoving stale cake scraps through a steel slot to their own daughters and wheelchair-using son—all because the four of them had refused to help trap disabled teenagers like [that nineteen-year-old kid Preston](https://books.raggiesoft.com/rebecca/e001/c004/p005) into underground breeding dormitories—were gone.
 
 Out in the hallway behind the trooper, Elder Hollis cleared his throat hoarsely, reaching instinctively for pulpit authority.
 
@@ -400,7 +400,7 @@ Taylor's expression sobered with instant elder-sister resolve, resting a firm pa
 
 "We aren't skimping a dime on life safety for our own home, Andy," Taylor promised him fiercely. "Closing off those four open escalator pits already stops the two-story smoke-chimney draft, and part of our glazing-and-electrical contract this month is wiring an automatic propane standby generator straight onto both recertified 1964 elevators and our emergency lighting—plus running a mountain fire-district coaxial radio repeater antenna right down the hoistway to Level B4. Even if an avalanche knocks out State Route 20's power poles for three days, your wheelchair rides straight up to Star Ground on generator power in ten seconds flat, and mountain paramedics have five bars of radio signal on every floor."
 
-"Then call the commercial glass supplier and the generator electrician in Mount Vernon before five o'clock, Cin—and book Inspector Okafor for mid-January!" Cassie grinned, clapping both hands together. "Because Saturday morning a thirty-yard scrap container backs up to the Tolliver freight bay—and the second we haul Granddad's fake tiger fur off Level B3, we're building our cedar loft and putting in a real family gym right next door."
+"Then call the commercial glass supplier and the generator electrician in Meridian City before five o'clock, Cin—and book Inspector Okafor for mid-January!" Cassie grinned, clapping both hands together. "Because Saturday morning a thirty-yard scrap container backs up to the Tolliver freight bay—and the second we haul Granddad's fake tiger fur off Level B3, we're building our cedar loft and putting in a real family gym right next door."
 
 ## Chapter 5: Tiger Fur in the Freight Shaft
 
@@ -446,7 +446,7 @@ Warm chandelier bulbs gleamed off floor-to-ceiling veneer panels of polished bla
 
 Andy rolled six feet onto the fake leopard rug, braked his wheels, pointed straight at the back black-marble wall, and let out a rolling, incredulous vocal chortle that shook his heavy shoulders until his glasses slid quarter of an inch down his nose.
 
-Framed behind heavy charcoal-velvet swagged valances glowed two tall "windows" displaying flat, evenly backlit LED photographic transparencies of sunny summertime European alpine meadows—forty-six feet underground inside an actual five-thousand-two-hundred-foot North Cascades mountain.
+Framed behind heavy charcoal-velvet swagged valances glowed two tall "windows" displaying flat, evenly backlit LED photographic transparencies of sunny summertime European alpine meadows—forty-six feet underground inside an actual North Cascades granite mountain.
 
 "Granddad froze the four of us barefoot ten feet under his shoes," Cindy marveled, walking over to rap her screwdriver handle against the hollow fiberglass-resin gold headboard and then against the warm acrylic lightbox poster, "so he could sleep on polyester tiger fur staring at a glowing plastic sign of Switzerland."
 
@@ -484,7 +484,7 @@ Cassie's eyes lit up bright, slapping both dusty palms together. "Deal—as long
 
 #### 2:10 PM — Silence at Thirty-Five Kilowatts
 
-Outside on the five-thousand-two-hundred-foot granite bench, a fierce January snow squall whipped white powder sideways through the subalpine hemlocks at thirty miles an hour—and two inches inside the 1960s geometric concrete breeze-block wall of Star Ground, the air sat dead calm at sixty-eight degrees.
+Outside on the quarter-mile granite bench turnout right off State Route 20, a fierce January snow squall whipped white powder sideways through the hemlocks at thirty miles an hour—and two inches inside the 1960s geometric concrete breeze-block wall of Star Ground, the air sat dead calm at sixty-eight degrees.
 
 Standing behind the refurbished walnut counter in her blue-and-black plaid flannel shirt, jeans, thick wool socks, and dark-brown leather mountain boots, twenty-four-year-old Taylor Dougan rested her bare palm flat against one of the square precast concrete openings behind the bakery display case and smiled.
 
