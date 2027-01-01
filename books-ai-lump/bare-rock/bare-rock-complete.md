@@ -2,7 +2,7 @@
 title: "Bare Rock"
 ---
 
-# Book 1: Down to Bare Rock
+# Book 1: Notice to Quit
 
 ## Chapter 1: The Welcome Table and the Wire Grate
 
@@ -498,7 +498,9 @@ Cassie's eyes lit up bright, slapping both dusty palms together. "Deal—as long
 
 "Classic rock and open floor," Taylor laughed, snapping a crisp blue chalk line straight across the clean subfloor. "Monday morning the triple-pane glass truck comes up Route 20 for the upstairs breeze blocks, and by mid-January we're moving into our real home."
 
-## Chapter 6: Glazed Concrete and Nine Feet by Nine
+# Book 2: Milepost One Hundred Twenty-Four
+
+## Chapter 1: Glazed Concrete and Nine Feet by Nine
 
 ### Glazed Concrete and Nine Feet by Nine
 
@@ -566,7 +568,7 @@ Andy rested his palm flat against the solid white-oak headboard for three quiet 
 
 "Our quiet," Taylor whispered back, reaching left across the soft quilt to squeeze Cassie's hand while Cindy reached over to pat Andy's forearm and Taylor clicked off the bedside lamp—leaving three sisters and their brother fast asleep side by side across nine warm square feet of solid oak in the heart of their own mountain.
 
-## Chapter 7: Real Strawberries Under Level B2
+## Chapter 2: Real Strawberries Under Level B2
 
 ### Real Strawberries Under Level B2
 
@@ -652,7 +654,89 @@ Two minutes later—while Cassie walked twenty feet down the cedar aisle to let 
 
 Standing together five minutes later around real living soil four stories inside clean North Cascades granite—golden-blonde Cassie in her baker's apron beside tall Taylor and Cindy, Rebecca smiling beside Professor Morales, Hannah hugging Preston's arm fondly from her slate-teal chair, and Andy and Preston sitting wheel to wheel brushing honest garden dirt off their hands—Cassie looked at the living white strawberry blossom opening under the warm lights and knew every floor of the mountain finally belonged to life.
 
-## Chapter 8: Organs, Grand Pianos, and Salish Sea Soil
+## Chapter 3: One Roof in Sedro-Woolley
+
+### Part 1: Cedar Cubbies and the Walnut Upright
+
+**Date:** 2025-06-21 at 10:15 America/Los_Angeles
+
+#### 10:15 AM — Zero Foster Van Doors
+
+Warm June beeswax polish and fresh western-red-cedar shavings drifted across the covered wooden porch as Cassie Dougan eased her end of the low handcrafted bookshelf clear of the multipane French doors and set all four felt-padded corners smoothly onto the wide honey-oak planks of the garden wing.
+
+"Watch your knuckles on the wainscot rail, Taylor—half an inch to your left," Cassie called softly, brushing a curl of golden-blonde hair out of her eyes with her wrist before straightening up comfortably in her light cotton cardigan and jeans. Six months of real home-cooked meals and forty-minute morning workouts beside Taylor, Andy, and Cindy down in their rubber-floored Level B3 mountain gym had taken the old concrete-cell ache clean out of Cassie's knees and lower back, making it effortless to carry a solid cedar cubby unit forty yards from Taylor's flatbed trailer without losing her breath.
+
+"Dead flush against the baseboard," Taylor smiled, setting her end of the second low cedar shelf neatly alongside the first while twenty-four-year-old Caleb Cole backed carefully through the propped-open French doors carrying a matching dovetailed cedar toy chest filled with smooth sanded maple and cedar building blocks Taylor and Andy had planed down in their unhinged Level B4 workshop.
+
+Across the sunlit family room on the inner white-wainscoted wall stood the centerpiece Caleb, his nineteen-year-old brother Ethan, and their father Thomas Cole had rolled down the temporary porch ramp twenty minutes earlier: a gleaming American upright walnut piano, its music rack holding two well-loved green elementary songbooks whose corners had been turned by generations of Sedro-Woolley second-graders.
+
+Standing beside the piano bench in a soft sage knit cardigan with her silver-streaked chestnut hair pinned into an unhurried, welcoming bun, fifty-eight-year-old Clara Holm pressed two fingers lightly to her lips—her warm hazel eyes glistening bright as she looked from her upright walnut piano across the sunny room to the open apple-and-pear orchard lawn outside, and then over to twenty-year-old Cassie and twenty-two-year-old Cindy holding a crisp cream Superior Court envelope stamped in gold foil.
+
+"When you four girls and your brother called my landline back on the seventh of December," Aunt Clara said quietly, pulling Cassie straight into a warm, lavender-scented hug before squeezing Cindy's hand right beside her, "I was terrified county foster placement was about to split three babies under six across three different towns before sundown. None of you owed Brenda Vane's relatives five minutes of grace after what she put people through down on that basement floor—yet you kept those three little ones out of strangers' vans, sent them down the mountain in warm fleece coats, and kept your promise every single week until all four of them had one home."
+
+Cassie felt a warm lump rise in her throat, hugging the older woman gently back.
+
+Nobody in the Dougan family would ever forget the chill of watching Brenda Vane walk out of West-Spur Solitary Cell Two in Trooper Lindstrom's handcuffs back on December sixth—boasting coldly over her shoulder about her three covenant crowns and complaining that Elder Hollis had cheated her out of credit for a fourth while never asking one single word about how five-year-old Owen, four-year-old Lucas, or curly-haired little Lily up in the Level B3 Cradle Nursery were doing. Right there outside Covenant Banquet Hall before the elders' sedans had even cleared the highway turnout, Cassie, Taylor, Cindy, and Andy had made a four-way sibling vow of their own: not one child born inside Grandfather Horeb's concrete bunker was going to pay for their parents' cruelty, and those three nursery toddlers were never going to be broken apart.
+
+Tracking down Brenda's estranged maternal aunt in Sedro-Woolley that afternoon had felt like finding sunlight behind a storm cloud. Twenty-two years ago, Clara Holm had walked away from her brother-in-law Garrett Vane's cold, hugless logging-camp household for good, spending three decades teaching elementary music in Sedro-Woolley public schools before retiring to a quiet two-bedroom bungalow with her walnut upright piano. She had driven straight up State Route 20 through December slush with three borrowed car seats to take emergency kinship custody of Owen, Lucas, and two-year-old Lily—even though chasing three traumatized, touch-starved toddlers solo at fifty-eight in a tiny bungalow had been a mammoth daily lift, helped along all winter by the direct child-transition stipends Cassie wired out of the dissolved Founders' Reserve.
+
+And nobody at Milepost 124 had seen May's plot twist coming until the state genetic lab sheets came back from Olympia.
+
+Out on the sunlit porch just beyond the open French doors, nineteen-year-old Ethan Cole stepped softly inside wearing a clean blue chambray work shirt—cradling a tiny, sleeping eight-week-old baby boy in a cream cotton romper securely against his chest like the most precious thing on planet Earth while his older brother Caleb reached out instinctively with one big carpenter's finger to tuck the baby's soft cotton sleeve warm over his wrist.
+
+"Still blows my mind looking at Walter Sato's court caption," Caleb admitted softly, his voice thick with quiet awe as Cindy handed Ethan and Aunt Clara their certified copies of yesterday afternoon's unified Eldridge County Superior Court parentage, co-kinship guardianship, and surname decree. "Back in September when Deacon Samuel Whitaker quietly told Brother Gable to write Whitaker's own fifty-four-year-old deacon badge onto Brenda's solitary-cell prenatal line, Sam was just trying to keep Hollis from throwing an eighteen-year-old novice and his big brother into those steel solitary boxes for breaking pre-Elevation rules in early August. The second state child-support swabs cleared Sam at zero percent last month, Ethan and I didn't hesitate ten seconds walking into the Mount Eldridge clinic side by side."
+
+"Twenty-four out of twenty-four paternal markers—ninety-nine-point-nine-nine-plus percent," nineteen-year-old Ethan murmured, looking down at his sleeping newborn son's dark tuft of hair with fierce, steady pride far older than nineteen, before glancing fondly across at his older brother. "And eighteen out of twenty-four with six exclusions right next to me so Uncle Caleb's on paper forever too. The minute Mom, Dad, Caleb, and I heard Miss Holm—who literally taught both of us how to find middle C in second grade—was raising Noah's two big brothers and big sister six blocks from our orchard by herself, there wasn't even a vote to take. Our boy wasn't growing up separated from his brothers and his sister, and Miss Holm wasn't carrying three kids alone in a two-bedroom cottage when our folks' orchard farmhouse had an entire sunny ground-floor garden wing waiting for a loving matron at the heart of the house."
+
+Stepping in from the kitchen hallway carrying a pitcher of fresh orchard apple cider and a plate of warm cinnamon-oat scones alongside her husband Thomas, fifty-two-year-old Laura Cole beamed straight across at Clara Holm.
+
+"Best upgrade this farmhouse ever got," Laura laughed warmly, setting the tray on the oak side table while Thomas clapped Caleb and Ethan proudly across both shoulders. "Between Thomas and me out in the packing shed, Caleb framing custom cabinetry, and Ethan running commercial electrical apprentice shifts in Mount Eldridge, having Aunt Clara running the daytime ship with music in the parlor turns six busy adults and four little Cole kids into a real home—and wait till you hear how fast those three older ones took to their new last name at breakfast."
+
+Right on cue from the orchard porch outside, rapid little sneaker footsteps pattered eagerly across the painted fir floorboards toward the open French doors!
+
+### Part 2: Four Coles on the Patchwork Quilt
+
+**Date:** 2025-06-21 at 11:20 America/Los_Angeles
+
+#### 11:20 AM — Warm Walnut Bass Through Oak Planks
+
+Parked comfortably beside the smooth western-red-cedar toy cubbies he and Taylor had sanded to two-hundred-twenty grit on Wednesday afternoon, twenty-two-year-old Andy Dougan rested his left palm lightly against the side of the cedar shelf and let the room's acoustics wash clean through his chest.
+
+Down on Level B4 behind Grandfather Horeb's rust-orange steel door, every sound for eighteen months had been harsh, metallic, and trapped—fluorescent ballast buzz at sixty hertz, rattling exhaust blades, and their grandparents' closed-circuit sermons looping tinny and cold out of a muted CRT cabinet. Inside the Cole farmhouse's garden wing, every single frequency felt round, warm, and alive. Late-morning June breeze rustled green apple leaves beyond the zero-step French doors; fifty-eight-year-old Aunt Clara Holm sat poised on her padded bench at the upright walnut piano, her fingers touching a gentle, rolling major-key folk lullaby whose mellow wood-soundboard bass traveled straight across the wide honey-oak planks through Andy's front caster tires; and tumbling happily across the threshold from the porch grass came three pairs of small sneakers that never had to walk on cold basement concrete again.
+
+"Aunt Clara! Uncle Caleb! Look at the red blocks!" five-year-old Owen Cole cheered in his forest-green cotton tee and jeans, holding four-year-old Lucas's hand as they hurried straight over to inspect the smooth cedar cubbies—and right between her two protective older brothers trotted three-year-old Lily Cole, pale-blond curls bouncing bright above a soft sky-blue cotton short-sleeve t-shirt, modest knee-length denim overalls, and tiny white canvas sneakers.
+
+Andy smiled warmly behind his black rectangular glasses, letting out a soft, low, contented chest-hum that made Cassie grin right beside his left push-handle.
+
+Back during those grim winter afternoons before their parents locked the four of them downstairs, Andy had rolled past the Level B3 Cradle Nursery half-door enough times to remember how ghostly quiet that room had always been—toddlers sitting in neat rows on sanitized linoleum learning fast not to cry or reach up because stern matrons and rank-chasing mothers brushed past sticky fingers on their way to choir. Even when Cindy had read Sister Miriam's cold clinic files aloud in December—showing that three-year-old Lily's biological line matched Matthew R. Caldwell's seventh state wage-garnishment order while Owen and Lucas traced back to two other vanished stewards—Andy had tapped his armrest hard until Cindy promised him none of those basement men would ever come near those kids.
+
+Watching the four children settle onto the wide oatmeal-linen L-shaped sofa over Aunt Clara's colorful cotton patchwork quilt answered every single tap Andy had ever made.
+
+Before climbing up beside her brothers, three-year-old Lily paused in front of the sofa cushion, looked straight up at twenty-four-year-old Uncle Caleb with bright, trusting eyes, and lifted both small chubby arms straight into the air.
+
+Nobody stepped back. Nobody worried about wrinkling a Sunday shirt, and nobody left her arms hanging empty for even half a heartbeat.
+
+"Up we go, Lily-bug!" Caleb chuckled fondly, scooping his three-year-old niece effortlessly off her sneakers in one gentle, sweeping bear hug—letting her wrap both small arms happily around his neck for five unhurried seconds before settling her right onto the center of the patchwork quilt between five-year-old Owen and four-year-old Lucas!
+
+Right beside Caleb on the sofa corner, nineteen-year-old Ethan shifted his elbow carefully so two-month-old baby Noah—blinking awake with a tiny yawn inside his cream cotton romper—rested snug and level right where all three older kids could lean in close around him. Five-year-old Owen immediately draped one proud big-brother arm behind Lily's sky-blue shoulder while resting his other small hand gently beside baby Noah's cotton bootie; four-year-old Lucas curled warmly against Lily's other side, resting his chin fondly on his sister's shoulder to peek at the baby; and right in the exact middle of her three brothers, little Lily beamed ear to ear, gently patting baby Noah's tiny fist while Caleb kept one broad, protective arm wrapped around the whole sibling pile and Aunt Clara smiled over her shoulder from the walnut piano keys without missing a single warm measure.
+
+![Inside the sunlit ground-floor garden-suite family room of the Cole Family Orchard Farmhouse in Sedro-Woolley with multipane French doors open to the green June apple orchard and handcrafted western-red-cedar kid bookshelves on the right, loving fifty-eight-year-old house matron Great-Aunt Clara Holm smiles at her upright walnut piano on the left while all four Cole children cuddle happily together on the deep oatmeal-linen sofa over a colorful patchwork quilt—three-year-old pale-blond Lily Cole in her soft sky-blue cotton t-shirt and modest denim overalls beaming right between five-year-old Owen Cole and four-year-old Lucas Cole in everyday cotton tees and jeans around two-month-old baby Noah Cole in a cream cotton romper cradled safely in nineteen-year-old Dad Ethan Cole's arms beside twenty-four-year-old Uncle Caleb Cole—as visiting Andy Dougan in his chrome wheelchair, Cassie, and Taylor Dougan watch warmly.]({{CDN}}/raggiesoft-books/images/scenes/bare-rock/e002-c003-p002-cole-orchard-piano-four-kids-cuddle.jpg#fullwidth)
+
+Over by the cedar shelves, Cassie wiped a happy tear clean off her cheek with the back of her wrist, while Taylor rested her warm right hand steadily atop Andy's shoulder.
+
+"Owen Cole, Lucas Cole, Lily Cole, and Noah Cole—all four of them on one family mailbox," Aunt Clara said softly over the final ringing C-major chord, turning on the walnut bench with the calm, unmistakable radiance of a loving matron who finally had a house full of children she never had to send home at the three-o'clock school bell. "Every night after bath time they pile onto that exact patchwork quilt to sing two songs around baby Noah before bed, and Owen insists on checking every nightlight down the hall himself because he says big brothers keep everybody together."
+
+"Hey, Miss Cassie—when the mountain berries turn red next month, can we still come up and see the big glass coffee room and the underground strawberry boxes?" five-year-old Owen asked eagerly from inside the four-sibling cuddle pile, making four-year-old Lucas and little Lily nod so fast her pale-blond curls bounced.
+
+"Every single berry basket you four can carry, Owen—on the house," Cassie promised warmly, smiling straight across at Ethan, Caleb, and Aunt Clara. "In fact, our friends Preston, Becky, and Hannah come up on Saturdays in July to check the alpine runners—and wait till you four meet Hannah's tiny spotted helper horse with his little rubber shoes!"
+
+Three-year-old Lily gasped with pure delight at the words *tiny spotted horse*, clapping both small hands together before snuggling right back against Owen's chest and Uncle Caleb's flannel sleeve.
+
+Andy looked from the four Cole siblings curled warm and safe across the patchwork quilt to his three sisters standing healthy, shoed, and free in June orchard sunshine—then tapped two slow, resonant, deeply satisfied beats against his chrome armrest.
+
+Every single promise they had made outside a basement steel door in December was breathing warm summer air right in front of his wheels.
+
+## Chapter 4: Organs, Grand Pianos, and Salish Sea Soil
 
 ### Organs, Grand Pianos, and Salish Sea Soil
 
@@ -668,7 +752,7 @@ Two things up on the open front acoustic stage hadn't gone anywhere near a salva
 
 Rising along the left stage wall in gleaming walnut casework stood the monumental 1964 custom architectural pipe organ—its burnished tin, spotted-metal, and copper sixteen-foot principal pipes tuned back to concert pitch by a retired Bellingham organ builder in July—balanced across the stage right by the high-gloss black curve of the nine-foot concert ebony grand piano. Without forty rows of bolted oak benches chopping the floor into narrow traps, twenty-three-year-old Andy could spin his wheelchair anywhere across three thousand square feet of smooth hardwood without brushing an elbow, and along the left stone wall the three tall arched stained-glass windows glowed warm gold beside the propped-open dark-oak doorway into Underground Greens.
 
-"Check the fall lease ledger right here, Tay—and look at the sweet family-court photo Aunt Clara Holm just emailed Cassie from Sedro-Woolley," twenty-two-year-old Cindy grinned behind her black rectangular glasses, holding her tablet angled toward Taylor and Andy beside the open doorway. "Between Meridian Community College's botany labs on Mondays and Salish Sea University's College of the Environment and music-acoustics department booking Tuesdays and Saturdays out of Bellingham, Cleft Rock Hall is leased solid through June. And remember how old Deacon Samuel Whitaker's name was signed onto incarcerated Brenda Vane's fourth pregnancy chart last December? When state child-support DNA swabs excluded Whitaker at zero percent in May, he admitted he had only signed that line in September to protect twenty-four-year-old maintenance steward Caleb Cole and his eighteen-year-old novice brother Ethan from getting thrown into Hollis's solitary cells after Caleb secretly snuck Ethan upstairs in early August. Both brothers walked straight in together for the twenty-four-marker state DNA test—Caleb matched eighteen of twenty-four paternal markers with six exclusions as the baby's blood uncle while nineteen-year-old Ethan matched all twenty-four at ninety-nine-point-nine-nine percent as the father—and because both brothers vowed all four of Brenda's kids were going to be raised together, Ethan, Caleb, and their parents Thomas and Laura Cole moved Brenda's estranged great-aunt Clara Holm, her upright piano, and all three older nursery toddlers right into the sunny garden wing of their Sedro-Woolley orchard farmhouse!"
+"Check the fall lease ledger right here, Tay—and look at the October pumpkin-patch snapshot Aunt Clara Holm just sent Cassie from Sedro-Woolley," twenty-two-year-old Cindy grinned behind her black rectangular glasses, holding her tablet angled toward Taylor and Andy beside the open doorway. "Between Meridian Community College's botany labs on Mondays and Salish Sea University's College of the Environment and music-acoustics department booking Tuesdays and Saturdays out of Bellingham, Cleft Rock Hall is leased solid through June—and down at the Cole orchard, Owen, Lucas, little Lily in her sky-blue fleece, and five-month-old Noah are all piled together on Uncle Caleb and Ethan's apple wagon right outside Aunt Clara's garden doors!"
 
 Beside Cindy, Andy tapped two upbeat, rhythmic beats on his chrome wheel rim and pointed happily toward the wide freight hallway as eighteen Salish Sea University environmental-science students rolled in carrying soil-core cases behind Professor Linnea Vestergaard—led right down the center floor by twenty-year-old Preston Fletcher in his matte-charcoal manual wheelchair, twenty-four-year-old Rebecca Fletcher wearing her Salish Sea University graduate engineering badge, and twenty-year-old classmate Hannah Peterson walking tall and steady on her own two feet with her left hand resting lightly atop the upright saddle-leather counterbalance handle of her thirty-one-inch chestnut-and-white pinto service miniature horse, Clover. Four cushioned dark-slate rubber hoof boots whispered softly across the wide-plank maple floor without leaving a scuff—carrying an ADA service miniature horse straight through the double walnut doors of the exact room whose elders had once hidden behind a religious exemption to banish Hannah's beloved golden mare Jasmine out to the cold parking lot.
 

@@ -1051,7 +1051,7 @@ Twenty minutes later, when Elder Hollis glanced politely at his pocket watch to 
 *As Rebecca, Evelyn, and Martin ride the escalator up to Star Ground on October 15, 2023, brother and sister spend the next twelve months separated by forty miles of mountain highway in the exact same storyline. You can read either perspective first—or loop back at their September 28, 2024 reunion to experience the other side before continuing together.*
 
 1. [**Preston's Perspective: Twelve Months Underground**](#perspectives-track-preston-underground) *(Recommended First)* — Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.
-2. [**Rebecca's Mini-Novel: The Year Above the Clouds**](#perspectives-track-rebecca-year-outside) — Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months—from Matt's Tuesday-night lies and steroid rage over Preston's hugs to Unit B-114, her parents' fourth-floorboard blessing, and Dr. Solberg's 2,850-foot sky-cottage.
+2. [**Rebecca's Mini-Novel: The Year Above the Clouds**](#perspectives-track-rebecca-year-outside) — Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months—from winter visits without Kendra, a lonely anniversary beneath the green I-96 river truss, and April's canceled-visit ledger to Unit B-114, her parents' fourth-floorboard blessing, Dr. Solberg's 2,850-foot sky-cottage, and Henrik Lindqvist's forty-eight-hour certified demand.
 
 ***
 
@@ -2093,13 +2093,13 @@ Five feet ahead on the snow-dusted concrete apron, stepping straight out from be
 
 # Rebecca's Mini-Novel: The Year Above the Clouds {#perspectives-track-rebecca-year-outside}
 
-*Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months—from Matt's Tuesday-night lies and steroid rage over Preston's hugs to Unit B-114, her parents' fourth-floorboard blessing, and Dr. Solberg's 2,850-foot sky-cottage.*
+*Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months—from winter visits without Kendra, a lonely anniversary beneath the green I-96 river truss, and April's canceled-visit ledger to Unit B-114, her parents' fourth-floorboard blessing, Dr. Solberg's 2,850-foot sky-cottage, and Henrik Lindqvist's forty-eight-hour certified demand.*
 
 *[← Return to Separation Signpost](#perspectives-split-year-apart-2023-2024) • [Skip Ahead to the Reunion →](#perspectives-reunion-year-apart-2023-2024)*
 
-# Parallel Perspective: The Year Above the Clouds
+# The Year Above the Clouds
 
-## The Year Above the Clouds
+## Chapter 1: Behind the Green Steel Truss
 
 ### Part 1: Tuesday-Night Spackle
 
@@ -2151,7 +2151,95 @@ And when Rebecca, Evelyn, and Martin drove forty miles east up the salted curves
 
 Preston's cheeks were pink, his hair was neatly combed, and whenever Rebecca knelt on the red carpet to wrap him in their six-count sibling hug before heading back up the escalator at three o'clock, her eighteen-year-old brother hugged her warmly back and waved cheerfully from beside Kendra's chair. Looking down from the rising escalator steps as her little brother tapped a proud goodbye against his chrome armrest, Rebecca stepped out into the December mountain snow without a shadow of doubt in the world that letting Preston grow into his own adult life had been the kindest gift their family could have given him.
 
-### Part 2: Canceled Sundays and Chemical Laundry
+### Part 2: The Empty Cushion and the River Viaduct
+
+**Date:** 2024-01-21 at 14:10 America/Los_Angeles
+
+#### 2:10 PM, Sunday, January 21 — One Teacup Less on the Tray
+
+Halfway down the descending cream-enamel steps of the 1964 escalator into Level B1's Founders Commons, Rebecca noticed the missing third teacup on the silver hospitality tray before her boots even touched the heated crimson carpet.
+
+Back in October, November, and December, two steaming ceramic mugs of hot chocolate had always waited on the end table beside the tufted cognac-brown leather Chesterfield sofa—one for eighteen-year-old Preston, one for Kendra Sloane seated right against his left armrest—alongside glasses of plain ice water. Today, resting alone beside a small plate of storehouse oat biscuits sat just one tall water glass packed solid to the rim with ice cubes and crowned with a thick yellow lemon wedge, while Elder Hollis stood waiting by the woven peacock tapestry in his pressed charcoal suit with nobody beside him except Preston sitting quiet and upright in his chrome folding wheelchair.
+
+"Happy New Year, Mr. and Mrs. Fletcher—Mrs. Caldwell," Hollis greeted them warmly, shaking Martin's hand before folding both palms pleasantly over his leather pocket notebook. "Sister Kendra asked me to pass along her fondest Sunday greetings. Our parish board promoted her yesterday morning to lead weekend stock reconciliation down in the lower book depository, so I have the pleasure of hosting your third-Sunday visit myself."
+
+"Good for Kendra—moving right up the ladder!" Martin smiled easily, shrugging his damp winter wool coat over his arm alongside Evelyn.
+
+Rebecca dropped onto both knees on the crimson carpet beside Preston's right wheel with a bright grin—and felt something subtle register in her hands the very second she wrapped both arms around her little brother's winter sweater.
+
+Preston didn't just lean in for their ordinary six-count hello squeeze. His fingers caught the back of Rebecca's olive wool collar half a beat faster than December, holding on for eight quiet, tightly braced counts before easing back with a polite, dutiful nod while Elder Hollis pulled an upholstered armchair three feet closer to the end table than Kendra had ever sat.
+
+"Here we are, Brother Preston—fresh mountain lemon water," Hollis offered genially, setting the ice-jammed citrus glass straight onto the coaster beside Preston's elbow.
+
+Preston's nose twitched half a millimeter behind his oval wire-rimmed lenses, his right hand staying flat on his black vinyl armrest without touching the glass. Reaching smoothly into her canvas tote for two paper napkins without making a production out of it, Rebecca lifted the dripping yellow lemon wedge cleanly off the rim, tipped two-thirds of the packed ice cubes into an empty paper cup on the corner of the tray, wiped the citrus oil off the glass lip, and topped it off from her own plain water bottle. Across the coffee table, Hollis's pastoral smile didn't flicker by a hair—though his grey eyes tracked the wrapped lemon wedge into the napkin saucer with a quiet, unblinking stillness before he steered the conversation straight into road-salt budgets with Martin.
+
+Preston drank half the plain light-ice water in one grateful pull, tapped two affectionate beats against Rebecca's knuckles on his armrest, and smiled whenever Evelyn showed him snapshots of their winter garlic mulch back at the ranch. There wasn't a mark on his hands, his slate-blue sweater smelled of fresh laundry soap, and Wednesday evening's fifteen-minute speakerphone call three nights later still had Kendra's cheerful voice chiming right in across Hollis's desk microphone to thank Evelyn for the oat-bread recipe—smoothing away Rebecca's tiny Sunday question until February arrived down in Meridian City.
+
+***
+
+#### 7:35 PM, Sunday, February 18 — Cold Risotto Under the Green Truss
+
+Rain drummed steadily against the third-floor balcony glass of Apartment 304 while four blocks north, six elevated lanes of Sunday-evening traffic crept at four miles an hour across the hideous olive-green steel superstructure of Interstate 96—right where the concrete-decked box girders bolted onto the towering riveted green steel river truss spanning the black winter current of the Eldridge River.
+
+Seated alone on her wooden stool at the white quartz waterfall island in a soft deep-forest knit sweater, twenty-three-year-old Rebecca rested her chin against her left palm—her thin gold wedding band catching the pendant lamp glow—and stared past two cold ceramic plates of wild-mushroom risotto and an unlit beeswax taper candle at that ugly wall of painted green freeway iron cutting the river sky in half.
+
+One year ago tonight under warm cedar rafters, Preston had rolled proudly down a level aisle balancing two rings on a velvet pillow while Matt Caldwell looked her in the eye and promised they were always going to be a team.
+
+Tonight Matt was an hour and thirty-five minutes late for their first anniversary dinner, his mPhone had gone straight to voicemail since five-forty, and every time a heavy semi-trailer thumped over the expansion joint where the green box girder met the Eldridge River steel truss, a low, dreary urban rumble vibrated faintly through the third-floor window frame. Rebecca hated that bridge with every rural bone in her body. Growing up on her parents' single-story ranch plot where opening the kitchen curtains meant seeing mason bees, cedar raised beds, and open sky, paying downtown rent just to stare straight into wet green freeway girders and glowing red brake lights felt like living inside a concrete parking deck.
+
+![Inside the third-floor kitchen of Downtown Meridian Apartment 304 on a rainy February night—with the hulking olive-green double-deck steel viaduct and river-crossing steel truss of Interstate 96 jammed with evening headlights and taillights four blocks north beyond the sliding glass balcony—twenty-three-year-old Rebecca Fletcher in her black rectangular glasses and deep-forest knit sweater sits alone at the white quartz waterfall island beside two untouched plates of mushroom risotto and an unlit beeswax candle, staring out with quiet homesickness at the green steel freeway blocking the night sky.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/persp-rebecca-c001-p002-lonely-anniversary-green-viaduct.jpg#fullwidth)
+
+At seven-forty-eight the apartment deadbolt finally clicked, and Matt shouldered hurriedly through the foyer carrying his damp black gym duffel—bringing a sharp whiff of wet wool, iron barbell chalk, and faint astringent hand sanitizer across the entryway tile.
+
+"Traffic off the turbine ramp was backed clear past Fourth, babe—sorry, Hollis dropped an emergency Q1 parish depreciation binder on my desk at four-thirty and I barely squeezed forty minutes on the bench press before the gym closed," Matt exhaled fast, dropping a quick, distracted peck onto the top of Rebecca's hair before walking straight past the unlit beeswax taper candle to open the refrigerator for a cold sparkling water. Looking back over the refrigerator door, his eyes finally registered the two linen napkins and her deep-forest sweater. "Oh—shoot. Eighteenth. Happy anniversary, Bec! Let me grab a three-minute shower and nuke my plate—I'll take you out to that steakhouse by the marina Friday night to make up for it, promise."
+
+"Sure, Matt," Rebecca said quietly, picking up the unlit beeswax candle and setting it back inside the pantry drawer before wrapping her untouched risotto plate in foil.
+
+Friday's make-up dinner never happened either—bumped by an evening *"building-committee audit"* forty miles up State Route 20—and standing at the stainless sink rinsing two cold forks while red taillights crawled endlessly across that olive-green steel truss over the Eldridge River, Rebecca realized for the very first time how quiet an apartment could feel with two people living inside it.
+
+### Part 3: Blueberry Muffins and the April Ledger
+
+**Date:** 2024-04-21 at 14:40 America/Los_Angeles
+
+#### 2:40 PM, Sunday, April 21 — The Empty Roll-Under Desk
+
+Sunlight slanted across the hardwood floor of their converted childhood playroom, catching the unlit vertical amber LED diffuser tube mounted between Rebecca's dual-monitor tinkering bench and the thirty-inch roll-under oak computer desk sitting empty on her right.
+
+Normally at two-forty on the third Sunday of the month, Rebecca, Evelyn, and Martin were forty miles east sitting on the crimson carpet of Founders Commons watching Preston grin over a home-baked treat. Instead, resting unopened beside Rebecca's left elbow sat a brushed-tin bakery box tied in white kitchen twine holding a dozen still-warm lemon-free wild-blueberry muffins she had pulled out of her mom's oven at ten this morning—twenty minutes before Sister Miriam's polite switchboard voicemail landed on Evelyn's phone canceling April's family visit across the entire lower fellowship hall for *"eighth-grade achievement-testing room preparation and lower-level boiler descaling."*
+
+Out in the kitchen beyond the wide oak Pocket doorway, Martin's voice murmured evenly as he hung up the ranch landline after trying the parish extension a second time and getting the exact same recorded weekend greeting.
+
+"Switchboard says regular Wednesday phone hours resume at seven, honey," Evelyn said gently, stepping into the doorway in her garden apron and resting a warm hand briefly on Rebecca's shoulder while glancing wistfully once at Preston's empty wheelchair bay under the right-hand desk. "Leave half those muffins here for your dad and take half home—we'll send fresh strawberry bars up in May."
+
+"Yeah, Mom," Rebecca answered softly, though her fingers didn't close her silver laptop lid when her mother stepped back out toward the kettle.
+
+Instead, adjusting her black rectangular glasses, twenty-three-year-old Rebecca opened an encrypted local engineering spreadsheet saved strictly to her own solid-state drive—nowhere near the shared apartment tablet back in Unit 304—and typed three crisp column headers across row one: *Scheduled Contact*, *Actual Duration*, and *Stated Parish Reason*.
+
+![Inside the sunlit Craftsman sibling computer office of the Fletcher ranch home overlooking the green spring backyard raised beds, twenty-three-year-old Rebecca Fletcher in her black rectangular glasses and olive-green chambray shirt sits at her left-hand tinkering desk with an unopened string-tied tin of blueberry muffins beside her elbow and Preston's adjacent roll-under oak computer desk sitting poignantly empty on the right, typing a dated spreadsheet of canceled Sunday visits onto her laptop angled toward her eyes.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/persp-rebecca-c001-p003-april-canceled-visit-sibling-office.jpg#fullwidth)
+
+Looking at seven months of data lined up in monochrome black and white did what scattered weeks never did—it stripped away Elder Hollis's warm baritone and exposed a clean, directional curve.
+
+In October, November, and December, every single third-Sunday visit had run a full forty-five minutes with Kendra Sloane seated beside Preston's wheel, and every Wednesday speakerphone call had lasted fifteen unhurried minutes. Starting January twenty-first, Kendra had vanished completely from the Sunday sofa behind three different job-promotion and stomach-bug excuses while Preston's hello hugs had grown noticeably tighter and quieter. In March, Sunday's visit had been trimmed to twenty-five minutes; by early April, Wednesday speakerphone calls were getting cut off at eight minutes sharp for *"vespers bell rehearsal"*; and now April's entire in-person Sunday had been scrubbed flat with four hours' notice.
+
+Not one row in Rebecca's table proved foul play—boilers genuinely needed descaling in spring, and private K-through-8 schools genuinely proctored state testing in late April—yet as a systems engineer who wired industrial fault sensors for a living, Rebecca knew healthy systems didn't drift steadily toward zero telemetry by accident.
+
+***
+
+#### 8:15 PM, Sunday, May 19 — Two Separate Worlds Under One Roof
+
+Four weeks later, May's third-Sunday Founders Commons visit evaporated too—scrubbed on Friday afternoon by a cheerful parish bulletin citing *"elementary-wing hardwood floor stripping and polyurethane curing fumes on Level B1."*
+
+Standing beside the quartz counter of Apartment 304 on that humid May Sunday evening while Matt slammed two stainless saucepan lids impatiently around the lower cabinet hunting for his large plastic meal-prep tubs, Rebecca watched the thick, sunburned-red cords standing out along the sides of her husband's neck and felt the distance between them widen into an unmistakable canyon.
+
+Since Easter, Matt had stopped riding up to her parents' ranch dinners altogether, claiming Saturday afternoon payroll reconciliations and six-day split routines at Ironworks Athletic Club down on Third. Twelve dense pounds of sudden spring muscle had already stretched the sleeves of his parish polos tight, his temper flared over dropped forks or red traffic signals in half a second, and whenever Rebecca asked directly when Kendra or Preston's autumn housing paperwork would come down for review, Matt tossed out breezy one-sentence reassurances without looking up from his phone.
+
+"Hollis said June's looking jammed too with the regional youth convocation, by the way," Matt remarked offhandedly, snapping four plastic lids down onto plain steamed chicken-and-rice tubs with rigid, mechanical force. "Better off letting the first-year kids power straight through their summer practicum hours anyway—every time parents troop up there, half the fellows spend three days moping instead of working."
+
+Rebecca didn't argue across the quartz island. Keeping her voice calm and level while sunset glare reflected off the olive-green steel girders of the Interstate 96 river viaduct outside, she simply committed his exact phrasing to memory—and thirty minutes later, while Matt's shower ran down the hall, she added row eleven to her private ledger and transferred another twelve hundred dollars of her engineering paycheck straight into the individual Puget Marine Credit Union account that carried her maiden-linked signature alone.
+
+## Chapter 2: Fifteen Counts and Unit B-114
+
+### Part 1: Canceled Sundays and Chemical Laundry
 
 **Date:** 2024-07-28 at 14:15 America/Los_Angeles
 
@@ -2231,7 +2319,7 @@ Rebecca didn't narrow her eyes, didn't challenge his Friday grilled-cheese story
 
 Waiting in the narrow apartment hallway until the bedroom door clicked half-shut and the sports broadcast hummed low inside, Rebecca looked down once at her own palms where Preston had squeezed on with everything he had—then walked silently over to her corner engineering desk, opened a private browser window to zero-step Eldridge County homes far away from that hideous green Interstate 96 river bridge, and began running quiet down-payment math against the separate Puget Marine Credit Union savings account that carried her name alone.
 
-### Part 3: The Wrapped Flannel Box and Unit B-114
+### Part 2: The Wrapped Flannel Box and Unit B-114
 
 **Date:** 2024-08-15 at 17:45 America/Los_Angeles
 
@@ -2311,7 +2399,7 @@ Rebecca's systems-engineering mind didn't miss a beat. Her name wasn't on Unit B
 
 Standing cleanly outside the concrete doorway sill without touching a single vial, box flap, syringe carton, or notebook page, Rebecca pulled out her mPhone, angled the screen toward her eyes, and shot eighteen razor-sharp, timestamped close-up photographs capturing every thirteen-character United States Postal Service tracking barcode, every fraudulent green-and-white customs declaration, every veterinary Trenbolone and oral Methandrostenolone lot label, and both open pages of Matt's cash-split ledger. Rolling the corrugated steel door smoothly back down to the concrete sill, she snapped Matt's brass padlock shut completely undisturbed, drove two blocks back past their apartment garage entrance to drop Matt's spare brass storage key through the locked Unit 304 lobby tenant mail slot so she no longer held possession or access, and turned west out of Downtown Meridian toward her parents' ranch—and straight toward turning Matt Caldwell over to the United States Postal Inspection Service the very next morning.
 
-### Part 4: The Fourth Floorboard and Postal Inspection
+### Part 3: The Fourth Floorboard and Postal Inspection
 
 **Date:** 2024-08-15 at 20:10 America/Los_Angeles
 
@@ -2387,7 +2475,9 @@ A small, dry smile touched the corner of the veteran Postal Inspector's mouth as
 
 Shaking Inspector Boone's hand across the walnut table before walking back out into the bright August sunshine on bare-fingered, steady hands, Rebecca felt the cleanest wave of calm she had known in two years. Federal justice had its own timetable now—and she had a home to go find for her and her brother.
 
-### Part 5: Flux-Pinned Stone and One Queen Bed
+## Chapter 3: Two Thousand Eight Hundred Fifty Feet
+
+### Part 1: Flux-Pinned Stone and One Queen Bed
 
 **Date:** 2024-08-19 at 14:15 America/Los_Angeles
 
@@ -2443,7 +2533,41 @@ Rebecca stepped back onto the round green-and-cream woven rug, adjusting her bla
 
 "All set, Mom," Rebecca smiled back, resting her head briefly against her mother's shoulder as cloud mist drifted lazily past the diamond-leaded casements.
 
-### Part 6: Seven Silent Weeks and the Road to Marblemount
+### Part 2: Forty-Eight Hours on Certified Paper
+
+**Date:** 2024-09-25 at 10:15 America/Los_Angeles
+
+#### 10:15 AM — Eight Days Past September Seventeenth
+
+Rain mist clung to the fourteenth-story plate glass of Henrik Lindqvist's walnut-paneled conference room, framing the towering hundred-and-thirty-five-story concrete-and-bronze monolith of Sterling Plaza across Fourth Avenue as twenty-three-year-old Rebecca Fletcher set her open calendar binder flat on the polished table with her bare left hand.
+
+"Last Tuesday was September seventeenth, Henrik," Rebecca said, her voice steady and razor-clear behind her black rectangular glasses while Evelyn and Martin sat leaned forward on either side of her chair. "Twelve full months to the day since Preston signed that first-year vocational fellowship agreement. Nobody drove him home, my phone number has been hard-blocked at Mount Horeb's switchboard since the week Matt was served with my divorce petition, and when Dad called twice from the ranch landline, an accounting deacon named Arthur Gable claimed all first-year fellows were in a silent three-week autumn retreat and hung up before Dad could finish a sentence."
+
+Across the corner of the walnut table, silver-haired Henrik Lindqvist adjusted his spectacles and slid two crisp documents across the blotter angled straight toward Rebecca's, Evelyn's, and Martin's eyes—his process courier's sworn return from Milepost 124 alongside a formal certified-demand packet stamped for immediate gorge delivery.
+
+"Read line four of Deputy Courier Vance's affidavit from yesterday afternoon," Mr. Lindqvist said quietly.
+
+Rebecca leaned in beside her parents, reading faster than most paralegals.
+
+"Wait a second," Martin frowned, bracing one palm against his canvas lumbar belt as he read over Rebecca's left shoulder. "When your courier walked up to that ground-floor coffee counter to serve our written request for Preston's move-out schedule, Elder Hollis claimed nineteen-year-old Preston verbally elected to extend his silent parish residency into autumn—and refused to bring Preston up to the lobby for thirty seconds to confirm it in person?"
+
+![Inside Henrik Lindqvist's walnut-paneled Downtown Meridian law conference room with the colossal 135-story concrete-and-bronze tower of Sterling Plaza rising outside the rain-misted September window, twenty-three-year-old Rebecca Fletcher in her black rectangular glasses, navy blazer, and bare left ring finger leans forward with fierce protective resolve alongside her parents Evelyn and Martin Fletcher signing emergency verification pages as silver-haired attorney Henrik Lindqvist slides a certified process-server return and forty-eight-hour legal demand across the table angled toward their eyes.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/persp-rebecca-c003-p002-lindqvist-zero-dollar-discovery.jpg#fullwidth)
+
+Every protective instinct inside Rebecca's chest locked into cold, unmistakable clarity.
+
+"Preston cannot *verbally* elect anything—Preston doesn't speak spoken words, and Hollis knows it," Rebecca said, her finger tapping the sworn courier line without a tremor. "And my little brother spent all July counting down September seventeenth on two hands so he could finish his twelve months proud. Not once in nineteen years has Preston voluntarily gone six straight weeks—including his own nineteenth birthday—without hugging Mom, Dad, or me. Look at the timeline in my spreadsheet: every single canceled visit and blocked phone trunk tightened the exact afternoon Matt was served with my dissolution summons. Matt works inside their business office, Henrik, and they are stonewalling our family behind closed church doors hoping we'll wait politely until October."
+
+"Which is why waiting politely ends at noon today," Henrik Lindqvist agreed grimly, opening the original 2023 developmental and medical file he had preserved intact in his vault since last October's dismissal without prejudice. "Because Preston is nineteen and un-adjudicated until a judge signs an order, the county sheriff cannot force entry past a private church elevator today without either a direct distress call from Preston himself or a Superior Court writ of habeas corpus and emergency Vulnerable Adult welfare order. We prepare for both right now. First, all three of you are signing our verified emergency RCW 11.130 co-guardianship and co-conservatorship petition—drafted with an express *jointly and severally* authority clause so your parents' bad backs never slow you down and any one of the three of you can act alone in ten seconds flat—so the instant Preston is either produced or extracted, we walk onto Judge Takahashi's nine-oh-five emergency bench with clerk-certified Letters of Office ready to pull every federal Social Security and bank record tied to his name."
+
+Evelyn reached straight for her pen, her jaw set every bit as fiercely as her daughter's. "And step two?"
+
+"Step two goes up State Route 20 by bonded courier this afternoon and lands on Elder Hollis's walnut desk Friday afternoon," Lindqvist said, tapping the heavy cotton-bond demand letter beside Rebecca's folder. "A formal forty-eight-hour attorney ultimatum putting Mount Horeb Tabernacle and its board on written legal notice: produce Preston Fletcher in person off-premises for an unmonitored family welfare meeting by nine o'clock Monday morning, September thirtieth, or we present our sworn writ petition to Superior Court at opening bell and bring an armed Eldridge County sheriff's deputy straight down their elevator shaft."
+
+Rebecca pulled the emergency co-guardianship verification page squarely in front of her, uncapped her black rollerball pen, and signed her name cleanly across the petitioner line alongside Evelyn and Martin.
+
+Five days—or less—stood between that walnut conference table and getting her little brother out of that mountain for good.
+
+### Part 3: Seven Silent Weeks and the Road to Marblemount
 
 **Date:** 2024-09-28 at 13:15 America/Los_Angeles
 
@@ -4041,7 +4165,57 @@ Flipping open his space-silver MagnaBook Pro on his scissor-arm tray as the left
 
 <aac>Best classmate in Meridian City, and she never even complains about eight-thirty quizzes.</aac>
 
-### Part 4: Salish Sea Soil in Cleft Rock Hall
+### Part 4: A Blue Shirt and Three Brothers
+
+**Date:** 2025-07-12 at 10:30 America/Los_Angeles
+
+#### 10:30 AM — The Gold Elevator Without a Key
+
+Sweet crushed-basil warmth and ripe July alpine strawberries scented the clean air inside Underground Greens as nineteen-year-old Preston Fletcher pinched a dry runner leaf off Cedar Bed Three and dropped it into Rebecca's harvest trug—when out in the Level B2 corridor beyond the propped-open dark-oak doors, the 1964 gold-plated passenger elevator chimed one bright, unhurried bell.
+
+No brass key clicked in the panel. No heavy oxfords marched in step. Instead, echoing cheerfully past the stripped maple floor of Cleft Rock Hall came the excited patter of small rubber-soled sneakers, Cassie Dougan's warm laugh, and a clear, joyful little three-year-old voice calling out in delight at the smell of strawberries!
+
+Preston turned his matte-charcoal manual wheelchair smoothly toward the wide conservatory archway behind his wire-rimmed oval glasses—and for two full seconds, his hands went completely still on his push-rims.
+
+Trotting eagerly across the threshold right between two protective little boys in clean cotton t-shirts and jeans—a sturdy five-year-old holding her right hand and a grinning four-year-old holding her left—came a small, rosy-cheeked three-year-old girl with bright pale-blond curls, modest knee-length denim overalls, and a soft sky-blue cotton short-sleeve shirt.
+
+Right behind them walked a beaming nineteen-year-old young man in a rolled-sleeve work shirt whom Preston dimly recognized from the quiet far end of the men's novice soup tables a year ago—except now he carried a sleeping ten-week-old baby boy in a soft cream cotton romper securely against his chest—flanked by a broad-shouldered twenty-four-year-old brother with the exact same warm eyes and a kind, silver-streaked fifty-eight-year-old woman whose gentle presence radiated the calm warmth of a beloved schoolteacher and house matron.
+
+Preston's chest squeezed tight with instant recognition.
+
+Sixteen months ago—ten minutes before eleven o'clock Sunday sanctuary service in mid-March, one floor up outside the low oak Dutch half-door of the Level B3 Cradle Nursery—that exact pale-blond little girl in a soft blue cotton shirt had tottered up to the wooden ledge, lifted both chubby arms straight into the air calling *"Mama?"*, and stood frozen in bewildered silence while Brenda Vane handed crib sheets across without even glancing down at her own child. All across those dark spring and summer months downstairs—and even months after escaping into the clouds—Preston had carried the quiet, powerless ache of having caught his own left hand mid-reach off his hospital-chair armrest because un-elevated novices weren't allowed to touch a soul, wishing with all his heart he could have scooped that rejected little girl onto his lap so somebody in that building would love her back.
+
+"Preston, Becky, Hannah—meet the whole Sedro-Woolley orchard crew!" Cassie beamed in her flour-dusted baker's apron, gesturing warmly around the cedar strawberry aisle as Andy rolled cheerfully in behind them. "You remember Ethan Cole and his big brother Caleb, and this is Aunt Clara Holm—she runs the whole Cole farmhouse parlor around her walnut piano—plus five-year-old Owen Cole, four-year-old Lucas Cole, three-year-old Lily Cole, and two-and-a-half-month-old baby Noah Cole!"
+
+Beside Preston's left wheel, nineteen-year-old Hannah smiled immediately behind her dark-blue rectangular glasses, keeping one light hand on thirty-one-inch Clover's saddle-leather counterbalance handle as the calm chestnut-and-white pinto miniature horse stood rock-still in her four dark-slate rubber hoof boots so none of the little kids felt startled. Rebecca knelt halfway down beside Bed Two with a welcoming grin, holding out four pint paper cups for berry picking.
+
+Before picking a single strawberry, three-year-old Lily spotted the wide western-red-cedar harvest bench along the warm granite wall—cushioned with one of Cassie's thick woven cotton throws—tugged happily on both of her older brothers' hands, and looked straight up at twenty-four-year-old Uncle Caleb and nineteen-year-old Dad Ethan, lifting both small chubby arms straight up into the air!
+
+Preston's breath caught—watching those exact two small arms go up.
+
+Uncle Caleb didn't hesitate a tenth of a second. Beaming from ear to ear, Caleb scooped three-year-old Lily clean off her white sneakers into a huge, gentle, laughing bear hug—pressing a warm kiss against the crown of her pale-blond curls while Lily giggled and wrapped both arms tight around his neck—before setting her gently down right in the middle of the quilted cedar bench!
+
+In three seconds flat, five-year-old Owen and four-year-old Lucas scrambled happily up onto either side of their little sister, and nineteen-year-old Ethan sat right beside Lucas tilting sleepy two-and-a-half-month-old baby Noah gently inward so all four children nestled straight together into one warm, effortless cuddle pile. Five-year-old Owen wrapped his arm proudly around Lily's sky-blue cotton shoulder; four-year-old Lucas leaned his cheek affectionately against Lily's curls while reaching one careful finger to touch baby Noah's tiny fist; Lily snuggled straight back against her brothers' ribs with pure, radiant security shining in every inch of her face; and fifty-eight-year-old Aunt Clara rested one fond, steady matron's hand across Owen's shoulder and Caleb's arm like the warm anchor holding the whole household together.
+
+"Those four haven't stopped cuddling like puppies since the judge signed all four Cole birth certificates onto one decree three weeks ago," Aunt Clara told Rebecca and Hannah warmly, her eyes crinkling with fondness as Lucas pointed out a bright red alpine strawberry to Lily. "Back in winter when I first brought Owen, Lucas, and little Lily home from that basement nursery, Lily was almost afraid to lift her arms if somebody walked past too fast. Now between her three brothers, Ethan, Caleb, and Thomas and Laura out in the apple orchard, that little girl can't turn around in our kitchen without getting hugged ten times before lunch."
+
+Every tight thread that had lingered behind Preston's sternum since March of last year warmed, softened, and melted completely away.
+
+Sitting ten feet across the accessible cedar pathway in his matte-charcoal wheelchair, Preston let out a long, quiet, deeply moved vocal hum—his eyes shining bright behind his oval lenses as Hannah reached softly over to squeeze his forearm, knowing without a single word why his chest had just let go of a sixteen-month weight.
+
+Hearing Preston's gentle hum, three-year-old Lily looked straight across from between Owen's and Lucas's shoulders. Spotting Preston's friendly smile behind his wire-rimmed glasses—and spotting gentle thirty-one-inch Clover standing calmly beside Hannah's knee—Lily picked the plumpest red strawberry out of Cassie's paper tasting cup, leaned cheerfully forward from her brothers' cuddle while Owen kept a steady big-brother hand on her overall strap, held the berry cup proudly toward Preston, and held her other small open palm straight up in the air for a high-five!
+
+![Inside Milepost 124 Outpost's bright real-soil Underground Greens Conservatory beside thirty-inch western-red-cedar alpine strawberry beds and three glowing stained-glass windows, three-year-old pale-blond Lily Cole in her soft sky-blue cotton t-shirt and modest denim overalls sits snuggled happily on a quilted cedar garden bench holding a paper cup of red strawberries right between her protective older brothers Owen Cole (age 5) and Lucas Cole (age 4) while nineteen-year-old Dad Ethan Cole cradles two-and-a-half-month-old baby Noah Cole in a cream cotton romper beside twenty-four-year-old Uncle Caleb Cole and loving fifty-eight-year-old house matron Great-Aunt Clara Holm, as joyful Lily reaches across the pathway to tap a happy high-five with twenty-year-old Preston Fletcher's extended right hand in his matte-charcoal wheelchair alongside Rebecca Fletcher, Hannah Peterson, and thirty-one-inch pinto service miniature horse Clover in four dark-slate rubber hoof boots.]({{CDN}}/raggiesoft-books/images/scenes/rebecca/e003-c005-p004-lily-cole-blue-shirt-three-brothers-greens.jpg#fullwidth)
+
+Zero brass keys. Zero cold eyes watching down a corridor. Zero rules forbidding kindness.
+
+Rolling two smooth feet closer across the level conservatory floor, Preston extended his open right palm across the sunlit pathway—answering the exact sixteen-month-old ache from the morning he had been forced to freeze his reach outside a locked nursery half-door—and met little Lily Cole's tiny, warm, berry-sweet hand in the gentlest high-five in Eldridge County.
+
+"High-five, Mr. Preston!" five-year-old Owen cheered, tapping Preston's palm gently right after his sister before four-year-old Lucas tapped third and all three older kids tucked right back around baby Noah's blanket with Aunt Clara, Ethan, and Caleb beaming over them.
+
+Preston didn't need to rescue that little girl in the blue shirt anymore. Watching Lily giggle safe and cherished in the middle of her three brothers—held tight by a family who knew exactly how to love—Preston looked over at Rebecca and Hannah with the happiest, most peaceful smile of his entire nineteen years.
+
+### Part 5: Salish Sea Soil in Cleft Rock Hall
 
 **Date:** 2025-10-14 at 10:15 America/Los_Angeles
 
@@ -4071,7 +4245,7 @@ Ten feet ahead at the front accessible cedar lab table, Rebecca looked over her 
 
 The cold knot inside Preston's chest loosened, unraveled, and vanished for good.
 
-He hadn't been foolish for having an honest heart in tenth grade, and Kendra's choices down in a concrete basement had never owned a single inch of who he was. Kendra was forty miles away living her own life under a five-year court perimeter she could never cross; Matt Caldwell was paying child-support wage garnishments across half the county; even that sweet pale-blond toddler girl in the blue shirt Preston had once caught his hand mid-reach from hugging at the Level B3 nursery half-door had smiled back out of a sunny Sedro-Woolley orchard photograph Cassie showed him five minutes ago—growing up surrounded by all three of her siblings after spring state DNA swabs cleared fifty-four-year-old Deacon Samuel Whitaker's cover entry, confirmed nineteen-year-old former novice Ethan Cole as the baby's ninety-nine-point-nine-nine-percent father alongside his older brother Caleb as blood uncle, and brought both brothers, their supportive parents Thomas and Laura Cole, and Brenda's estranged great-aunt Clara Holm, a retired Sedro-Woolley music teacher, together under one farmhouse roof so all four children were raised as one undivided family; the pulpit was gone; the brass elevator locks were scrap metal; Jasmine's polished brass tags hung in an oak shadowbox beside a cloud-level stable door; and the girl who had walked out of Level B3 gripping his wheelchair handles like a walker stood healthy, steady, and smiling right beside him with Clover guarding all three of them.
+He hadn't been foolish for having an honest heart in tenth grade, and Kendra's choices down in a concrete basement had never owned a single inch of who he was. Kendra was forty miles away living her own life under a five-year court perimeter she could never cross; Matt Caldwell was paying child-support wage garnishments across half the county; three-year-old Lily Cole in her favorite sky-blue shirt—the exact little girl whose strawberry-sweet palm had high-fived Preston next door in July—was thriving down at the Sedro-Woolley orchard farmhouse cuddled every night between her brothers Owen, Lucas, and baby Noah under the loving watch of Great-Aunt Clara, Dad Ethan, Uncle Caleb, and Thomas and Laura Cole; the pulpit was gone; the brass elevator locks were scrap metal; Jasmine's polished brass tags hung in an oak shadowbox beside a cloud-level stable door; and the girl who had walked out of Level B3 gripping his wheelchair handles like a walker stood healthy, steady, and smiling right beside him with Clover guarding all three of them.
 
 Unlocking his brakes with a steady, unhurried smile, Preston stroked Clover's soft forelock once and rolled straight down the wide center floor—right across the clean maple planks where Father Horeb's pulpit had once loomed—and parked front and center facing eighteen Salish Sea University and Meridian Community College horticulture students.
 
