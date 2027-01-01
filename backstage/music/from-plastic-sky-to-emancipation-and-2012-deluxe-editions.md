@@ -106,7 +106,7 @@ Crowning the box set on Disc 7 *(and issued simultaneously as the standalone alb
 
 ## 6. Cross-Reference Guide: Box Set vs. The Two Companion 2-Disc Deluxe Editions
 
-For streaming listeners bouncing between the original albums, the two **2-Disc Deluxe Editions** (cleared for global streaming platforms), and the **7-Disc Box Set** in [**The Listening Room**](https://music.raggiesoft.com/the-stardust-engine):
+For streaming listeners bouncing between the original albums, the two **2-Disc Deluxe Editions** (cleared for global streaming platforms), and the **7-Disc Box Set** in [**RaggieSoft Engine Room**](https://music.raggiesoft.com/the-stardust-engine):
 
 | Release | Format & Scope | Disc 1 Contents | Bonus / Archival Discs |
 | :--- | :--- | :--- | :--- |

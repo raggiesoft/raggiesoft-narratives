@@ -146,7 +146,7 @@ Beside a cold, clear granite-bed mountain stream they christen **Cedar Run**, a 
      - **Interactive Homestead Builder:** Toggle through **Stages 1–4** of the Cedar Run shelter (Dome Tent → Split-Cedar Platform → Stone-Hearth Porch Cabin → Winterized Homestead).
      - **Kettle River & Spur 470-B Trail Map:** Explore Cedar Run Creek, the Washed-Out Spur, Walt's Boundary Forty, and Kettle Ford along `WA-20` (100% volcano-free Northeast Washington geography).
      - **Meet the Bridger Triplets:** Visual cards & field-pack inventories for Luke, Tessa, and Sadie.
-     - **The Cedar Run Songbook:** Stream 128 kbps previews, read full lyrics & story notes, and jump straight to **The Listening Room** (`https://music.raggiesoft.com`).
+     - **The Cedar Run Songbook:** Stream 128 kbps previews, read full lyrics & story notes, and jump straight to **RaggieSoft Engine Room** (`https://music.raggiesoft.com`).
      - **Enter the Story Crossroads:** Direct launch cards into Episode 1 and all 3 Crossroads paths on **RaggieSoft Book Reader** (`https://books.raggiesoft.com/cedar-run`).
 2. **`https://books.raggiesoft.com/cedar-run` (`books/cedar-run/` + `crossroads.json`)**
    - Full **RaggieSoft Story Crossroads** interactive novel stamped with the **3-Way Circular Imprint Seal** (`stamp-crossroads-cover.py --book cedar-run`), enforced by `paige.php`'s automated `forbidden_terms` anti-bleed gate across all 3 paths, and playable seamlessly on Web, macOS/iOS/iPadOS SwiftUI, and Windows `.NET 10` WPF.
