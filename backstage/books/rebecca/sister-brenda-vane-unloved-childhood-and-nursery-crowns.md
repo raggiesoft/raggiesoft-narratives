@@ -5,7 +5,7 @@ category: "Rebecca to the Rescue & Bare Rock — Character & Psychology Dossier"
 property: "books"
 date: "2024-12-07"
 location: "Upper Eldridge Foothills, Mount Horeb Tabernacle Levels B3–B4 & Sedro-Woolley, Washington"
-relatedBookUrl: "https://books.raggiesoft.com/rebecca/e001/c004/p003"
+relatedBookUrl: "https://books.raggiesoft.com/rebecca/e002/c001/p003"
 relatedBookLabel: "Rebecca to the Rescue — Chapter 4, Part 3 & Bare Rock — Chapter 3"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-brenda-strict-arrival-b4-14.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/rebecca-sister-brenda-vane-og.jpg"
@@ -13,7 +13,7 @@ imageAlt: "Inside windowless painted-cinderblock basement Room B4-14 beside the 
 summary: "Off-camera backstory and psychological portrait of twenty-six-year-old caretaker Sister Brenda Vane—tracing the loveless foothill logging household that left her unable to love even her own three children, why she saw Father Horeb's Elevation ledger purely as a status ladder, why she punished Preston Fletcher for wanting gentle hugs, and what happened to her three toddlers after Trooper Mara Lindstrom led her out of West Solitary."
 ---
 
-Across [***Rebecca to the Rescue* — Chapter 4, Part 3**](https://books.raggiesoft.com/rebecca/e001/c004/p003) and [***Bare Rock* — Chapter 3**](https://books.raggiesoft.com/bare-rock/e001/c003/p001), twenty-six-year-old **Sister Brenda Vane** stands as the exact psychological opposite of both gentle, terrified **Hannah Peterson** and conflicted **Kendra Sloane**.
+Across [***Rebecca to the Rescue* — Chapter 4, Part 3**](https://books.raggiesoft.com/rebecca/e002/c001/p003) and [***Bare Rock* — Chapter 3**](https://books.raggiesoft.com/bare-rock/e001/c003/p001), twenty-six-year-old **Sister Brenda Vane** stands as the exact psychological opposite of both gentle, terrified **Hannah Peterson** and conflicted **Kendra Sloane**.
 
 Where most eighteen- and nineteen-year-old novices walk toward `Level B2`'s *Covenant Medallion* assuming *Elevation* is simply an ordinary church promotion—and where young women who learn the truth behind the locked oak door of *The Garden of Eden* against their will come back shattered—Brenda Vane heard an older cousin's whispered leak weeks *before* her nineteenth birthday in `2017`, bought `100%` into Father Horeb Dougan's underground system, and spent seven years treating pregnancies like points on a wall chart.
 

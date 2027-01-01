@@ -8,7 +8,7 @@ location: "Milepost 124 Outpost (Formerly Mount Horeb Tabernacle), State Route 2
 sender: "Taylor R. Dougan, Managing Member & Cindy M. Dougan, Records Officer — Dougan Mountain Properties, LLC"
 recipient: "Board of Elders, Mount Horeb Tabernacle; Office of the Inspector General (SSA); & Washington DSHS Division of Child Support"
 subject: "Immediate Termination of Tenancy at Will, Preservation of Subpoenaed Level B4 Records, and Certified Paternity Transcript Release"
-relatedBookUrl: "https://books.raggiesoft.com/rebecca/e001/c008/p001"
+relatedBookUrl: "https://books.raggiesoft.com/rebecca/e003/c002/p001"
 relatedBookLabel: "Book 1, Chapter 8: The Subpoenaed Ledger and the Maiden Name"
 image: "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/milepost-124-b4-filing-cabinets-office.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/dougan-lease-termination-dshs-og.jpg"
@@ -16,7 +16,7 @@ imageAlt: "Inside the windowless painted-cinderblock Level B4 administrative fil
 summary: "In-universe December 2024 legal notices bridging Chapter 8 of Rebecca to the Rescue directly into Chapters 1–3 of Bare Rock: how grandfather Harold 'Horeb' Dougan's greedy private property LLC handed 100% ownership of the five-level granite building to his four imprisoned grandchildren overnight, terminating Matt Caldwell's paycheck right as seven state DNA child-support orders hit."
 ---
 
-Readers finishing [***Rebecca to the Rescue* — Chapter 8 (*"The Subpoenaed Ledger and the Maiden Name"*)**](https://books.raggiesoft.com/rebecca/e001/c008/p001) watch **Matt Caldwell** fold unconditionally in divorce mediation on November 12, 2024 after `SSA-OIG` grand-jury subpoenas and his downtown gym ER toxicology expose his double life.
+Readers finishing [***Rebecca to the Rescue* — Chapter 8 (*"The Subpoenaed Ledger and the Maiden Name"*)**](https://books.raggiesoft.com/rebecca/e003/c002/p001) watch **Matt Caldwell** fold unconditionally in divorce mediation on November 12, 2024 after `SSA-OIG` grand-jury subpoenas and his downtown gym ER toxicology expose his double life.
 
 Three weeks later—on **December 5–6, 2024**, the opening night of our companion novel ***Bare Rock***—that federal `SSA-OIG` audit triggers the final collapse of **Mount Horeb Tabernacle** itself.
 

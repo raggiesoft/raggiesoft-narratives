@@ -8,7 +8,7 @@ location: "Eldridge County Superior Court & Lindqvist & Associates, P.S., Downto
 sender: "Henrik A. Lindqvist, WSBA #19408 — Lindqvist & Associates, P.S."
 recipient: "Office of the Inspector General, Social Security Administration (Seattle Field Division) & Eldridge County Superior Court"
 subject: "In re Guardianship & Conservatorship of Preston M. Fletcher; Federal Representative Payee Fraud Referral & Dissolution Discovery Exhibits"
-relatedBookUrl: "https://books.raggiesoft.com/rebecca/e001/c008/p001"
+relatedBookUrl: "https://books.raggiesoft.com/rebecca/e003/c002/p001"
 relatedBookLabel: "Book 1, Chapter 8: The Subpoenaed Ledger and the Maiden Name"
 image: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-superior-court-emergency-joint-guardianship.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/rebecca-ssa-oig-guardianship-og.jpg"

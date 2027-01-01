@@ -2,7 +2,7 @@
 title: "Rebecca to the Rescue"
 ---
 
-# Book 1: Sanctuary in the Clouds
+# Book 1: Raised Beds and Brass Keys
 
 ## Chapter 1: Raised Beds and Thunder
 
@@ -1057,9 +1057,9 @@ Twenty minutes later, when Elder Hollis glanced politely at his pocket watch to 
 
 #### Preston's Perspective: Twelve Months Underground {#perspectives-track-preston-underground}
 
-# Book 1: Sanctuary in the Clouds
+# Book 2: Twelve Months Apart
 
-## Chapter 4: Plastic Daisies and Brass Keys
+## Chapter 1: Plastic Daisies and Brass Keys
 
 ### Part 1: Zero Dollars and Checkerboard Tile
 
@@ -1819,7 +1819,7 @@ Curled close against his chest in clean, dry cotton—her damp hair smelling fai
 
 Wrapping both arms securely around her tiny ninety-eight-pound shoulders without an ounce of fear that anyone in this bed would ever yank his wrists or squeeze the breath out of his ribs, Preston closed his eyes in the warm candlelight. Fifty-eight feet beneath a cold granite mountain, cuddling with Hannah felt completely, unmistakably safe—and two weeks from tonight, neither of them intended to spend another day locked inside it.
 
-## Chapter 5: Star Recall
+## Chapter 2: Star Recall
 
 ### Part 1: The First of the High Honors
 
@@ -2493,9 +2493,9 @@ She stepped one boot up onto the driver's running board—and inside its dashboa
 
 ***
 
-# Book 1: Sanctuary in the Clouds
+# Book 2: Twelve Months Apart
 
-## Chapter 5: Star Recall
+## Chapter 2: Star Recall
 
 ### Part 3: Twelve Minutes From Marblemount
 
@@ -2653,7 +2653,7 @@ Checking both mirrors with both hands back on the wheel, Rebecca backed smoothly
 
 "Ten minutes to my gate, you two," Rebecca said softly. "Wait until you see where we're going."
 
-## Chapter 6: Two Thousand Eight Hundred Fifty Feet
+## Chapter 3: Two Thousand Eight Hundred Fifty Feet
 
 ### Rebecca to the Rescue
 
@@ -2889,7 +2889,9 @@ Preston stiffened in the middle of the mattress while Hannah gasped and clutched
 | 348 | **8:45 PM** | **9:15 PM** | **9:45 PM** | **9:55 PM** | — |
 | 348 | **9:45 PM** | **10:15 PM** | **10:45 PM** | **10:55 PM** | — |
 
-## Chapter 7: Warm Springs and Joint Authority
+# Book 3: Sanctuary in the Clouds
+
+## Chapter 1: Warm Springs and Joint Authority
 
 ### Part 1: Ninety-Eight Degrees and Emergency Letters
 
@@ -3211,7 +3213,7 @@ Rebecca crossed the walnut floor in three steady steps and rested a warm, ground
 
 Ms. Vega's eyes crinkled warmly at the corners as she slipped her pen into her wool coat pocket. "I am filing an unqualified recommendation for permanent plenary co-guardianship, co-conservatorship, and a permanent five-year Vulnerable Adult Protection Order against Kendra Sloane, Matthew Caldwell, and Mount Horeb Tabernacle, zero hesitation," she said. "And with Mr. Chen's Adult Protective Services clearance attached as an exhibit to my Court Visitor report, nobody in that church or your dissolution case will ever get traction playing games with state hotlines again. Judge Takahashi will see all four of you on November eighteenth to slam that legal door shut permanently."
 
-## Chapter 8: The Subpoenaed Ledger and the Maiden Name
+## Chapter 2: The Subpoenaed Ledger and the Maiden Name
 
 ### Part 1: Seven Names Below Level B2
 
@@ -3443,7 +3445,7 @@ Walking across the walnut floor in her own forest-green sleep tee and grey sweat
 
 Preston nodded happily, pointing straight up through the uncurtained glass roof at the winter stars and linking his fingers together before locking his wheels beside his oak nightstand so Rebecca could steady his transfer right into the middle of the warm sunroom Queen mattress. With Hannah curling straight in against Preston's left side holding onto her Safe Person and Rebecca climbing onto his right side beneath the thick cotton quilt as the white cast-iron stove hummed softly at the far bay window and ten thousand stars shone unobstructed overhead, Preston cuddled warmly with both women—and knew tomorrow belonged entirely to the three of them.
 
-## Chapter 9: Bank A to Floor Eight
+## Chapter 3: Bank A to Floor Eight
 
 ### Bank A to Floor Eight
 
@@ -3637,7 +3639,7 @@ Looking down at the green cedar cutting on their slate bench, then over at Hanna
 | 348 | — | **10:35 PM** | **10:45 PM** | **11:15 PM** | **11:42 PM** |
 | 348 | — | **11:35 PM** | **11:45 PM** | 12:15 AM | 12:42 AM |
 
-## Chapter 10: Scissor Arm and Direct Voice
+## Chapter 4: Scissor Arm and Direct Voice
 
 ### Part 1: A Desktop in the Clouds and Preston in the Middle
 
@@ -3843,7 +3845,7 @@ Preston looked down at the brushed-aluminum keyboard resting cleanly over his la
 | 348 | — | **10:35 PM** | **10:45 PM** | **11:15 PM** | **11:42 PM** |
 | 348 | — | **11:35 PM** | **11:45 PM** | 12:15 AM | 12:42 AM |
 
-## Chapter 11: Cleft Rock Hall
+## Chapter 5: Cleft Rock Hall
 
 ### Part 1: Jasmine's Brass Tags and What the Table Was For
 

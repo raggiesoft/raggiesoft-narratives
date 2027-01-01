@@ -5,7 +5,7 @@ category: "Campuses & Places — Architectural Field Guide"
 property: "worlds"
 date: "2025-03-29"
 location: "State Route 20 Milepost 124 (10 Miles West of the Ross Dam Winter Gate), Eldridge County, Washington"
-relatedBookUrl: "https://books.raggiesoft.com/rebecca/e001/c004/p002"
+relatedBookUrl: "https://books.raggiesoft.com/rebecca/e002/c001/p002"
 relatedBookLabel: "Rebecca to the Rescue — Chapter 4 & Bare Rock"
 image: "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/milepost-124-b2-tall-escalators-and-banquet-glass.jpg"
 ogImage: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/milepost-124-outpost-og.jpg"
@@ -119,7 +119,7 @@ Every vertical shaft across the complex—**`Fire Stair W`**, **`Fire Stair E`**
 
 ## 4. Fifty-Eight Feet Under Granite: What Crossing Washington's `25-Foot` Firefighter & `30-Foot` Underground Building Thresholds Means
 
-Dropping `Level B3` to **`-46 feet`** and `Level B4` to **`-58 feet`** beneath the `★ Ground` exit door pushes the lower half of the building past **two major real-world Washington State life-safety depth thresholds**—creating both the exact legal trap that forced Mount Horeb Tabernacle's elevators to let **Preston Fletcher** and **Hannah Peterson** escape in [***Rebecca to the Rescue***](https://books.raggiesoft.com/rebecca/e001/c005/p002) and the smart zoning blueprint **Cindy and Taylor Dougan** use in [***Bare Rock***](https://books.raggiesoft.com/bare-rock/e001/c004/p001):
+Dropping `Level B3` to **`-46 feet`** and `Level B4` to **`-58 feet`** beneath the `★ Ground` exit door pushes the lower half of the building past **two major real-world Washington State life-safety depth thresholds**—creating both the exact legal trap that forced Mount Horeb Tabernacle's elevators to let **Preston Fletcher** and **Hannah Peterson** escape in [***Rebecca to the Rescue***](https://books.raggiesoft.com/rebecca/e002/c002/p002) and the smart zoning blueprint **Cindy and Taylor Dougan** use in [***Bare Rock***](https://books.raggiesoft.com/bare-rock/e001/c004/p001):
 
 ### A. The `25-Foot` Elevator Firefighters' Service Threshold (`WA L&I` / `Chapter 296-96 WAC` & `ASME A17.3 § 3.11.3`)
 
