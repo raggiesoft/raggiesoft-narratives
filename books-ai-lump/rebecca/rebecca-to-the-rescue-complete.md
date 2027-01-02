@@ -96,7 +96,7 @@ Preston tapped the oak edge of his roll-under desk urgently twice, then pointed 
 
 Preston smiled proudly behind his wire-rimmed glasses, resting his hand over the disconnected practice keypad without even having to look down at the numbers. His right index finger tapped the top-left corner key—*one*—slid straight down the diagonal to the raised tactile dot in the dead center of the pad—*five*—and dropped to the bottom-right corner—*nine*—before repeating the diagonal sweep a second time: *one-five-nine, one-five-nine*.
 
-"One-five-nine, twice in a row, plus let us hear your voice," Rebecca nodded warmly, tapping his knuckle in approval. Dad had chosen that exact diagonal sweep instead of nine-one-one years ago because office switchboards sometimes blocked or rerouted emergency prefixes, whereas those three rising musical tones—low, middle, high—punched loud and clear through any phone line on Earth and were impossible to miss by touch even in the dark. "The second Mom, Dad, or I hear one-five-nine and your voice, we never hang up thinking it's a wrong number—we ask straight yes-or-no questions so you can answer with your voice sounds, and we come get you."
+"One-five-nine, twice in a row, plus let us hear your voice," Rebecca nodded warmly, tapping his knuckle in approval. Dad had chosen that exact diagonal sweep instead of nine-one-one years ago because office switchboards sometimes blocked or rerouted emergency prefixes, whereas those three rising musical tones—low, middle, high—punched loud and clear through any phone line on Earth and were impossible to miss by touch even in the dark. From the very afternoon Dad taught it to him, they had kept it strictly inside their four-person family vault—Mom, Dad, Rebecca, and Preston were the only four people in the world who knew what those three tones meant, never sharing the code with teachers, aides, or friends outside the house. "The second Mom, Dad, or I hear one-five-nine and your voice, we never hang up thinking it's a wrong number—we ask straight yes-or-no questions so you can answer with your voice sounds, and we come get you."
 
 ***
 
@@ -1581,7 +1581,7 @@ Preston's heart slammed hard against his sternum. Letting out a sharp intake of 
 
 "It routes through their private basement phone switchboard—no text messages, voice audio only, so keep your call fast and quiet in case someone at the front office checks the line," Cindy whispered swiftly over Taylor's shoulder, adjusting her black rectangular glasses. "Do *not* waste ten seconds packing a suitcase, and don't tell Kendra a single word. Do you have somebody on the outside with a wheelchair van who knows your emergency phone code and your voice sounds well enough to recognize you right away and come get you?"
 
-Preston tapped his metal armrest once—firm and unmistakable—then hesitated with sudden, cold dread behind his glasses, miming a stamped court page, handcuffs closing around his sister's wrists, and four locked hospital walls far away: <sgn>Becky—yes! Only Hollis showed me the October court paper Mom, Dad, and Becky signed—said if I flash one-five-nine or ask Becky to take me early, police arrest Becky and state locks me in a Seattle nursing ward!</sgn>
+Preston tapped his metal armrest once—firm and unmistakable, keeping the actual three digits of his family's private phone signal locked safely inside his own head where only Mom, Dad, Becky, and he ever carried them—then hesitated with sudden, cold dread behind his glasses, miming a stamped court page, handcuffs closing around his sister's wrists, and four locked hospital walls far away: <sgn>Becky, Mom, and Dad—yes! Only Hollis showed me the October court paper Mom, Dad, and Becky signed—said if I signal distress or ask Becky to take me home early, police arrest Becky and state locks me in a Seattle nursing ward!</sgn>
 
 Behind Taylor's shoulder, Cindy let out a fierce, low hiss of pure bookkeeper fury and pressed straight up to the wire mesh so Preston could see every word behind her black rectangular glasses.
 
@@ -1935,7 +1935,7 @@ Lowering the open clamshell six inches in front of his chest before she could mi
 
 Six crisp, rising musical tones punched straight out onto the line, and the instant Preston clapped the plastic receiver back against his ear, he let out a ragged, trembling vocal cry straight into the mouthpiece—his unmistakable panicked brother-sound.
 
-"Pres?!" Every trace of puzzled caution vanished from his sister's voice in a quarter of a second. Nobody else on Earth knew their childhood *one-five-nine* Come-Get-Me signal or that voice, and Rebecca didn't waste half a breath asking him to form words she knew he couldn't speak. "Pres, I hear you—I've got you! I'm right down Route 20 in Marblemount loading garden boards at the hardware store—twelve minutes down the mountain! Give me your voice sounds, yes or no—are you up at the Mount Horeb church building right now?!"
+"Pres?!" Every trace of puzzled caution vanished from his sister's voice in a quarter of a second. Mom, Dad, Rebecca, and Preston were the absolute only four people on Earth who knew their childhood *one-five-nine* Come-Get-Me signal, and combined with his unmistakable voice, Rebecca didn't waste half a breath asking him to form words she knew he couldn't speak. "Pres, I hear you—I've got you! I'm right down Route 20 in Marblemount loading garden boards at the hardware store—twelve minutes down the mountain! Give me your voice sounds, yes or no—are you up at the Mount Horeb church building right now?!"
 
 "Mm-hm!" Preston let out a sharp, urgent affirmative cry, tears stinging hot behind his wire-rimmed lenses at the miracle that Becky was twelve minutes down the gorge instead of an hour away.
 
@@ -2647,7 +2647,7 @@ For one second she heard nothing except a faint electronic hum—and then three 
 
 Right behind the sixth tone came a ragged, trembling vocal cry that stopped Rebecca's breath cold.
 
-"Pres?!" Adrenaline flooded straight to her fingertips. Nobody else on Earth knew that childhood diagonal keypad SOS or that voice. "Pres, I hear you—I've got you! I'm right down Route 20 in Marblemount loading garden boards at the hardware store—twelve minutes down the mountain! Give me your voice sounds, yes or no—are you up at the Mount Horeb church building right now?!"
+"Pres?!" Adrenaline flooded straight to her fingertips. Across the entire planet, only four people—Mom, Dad, Preston, and Rebecca herself—knew what that childhood *one-five-nine* diagonal keypad SOS meant, and nobody else had that voice. "Pres, I hear you—I've got you! I'm right down Route 20 in Marblemount loading garden boards at the hardware store—twelve minutes down the mountain! Give me your voice sounds, yes or no—are you up at the Mount Horeb church building right now?!"
 
 *"Mm-hm!"* came Preston's choked, urgent cry down the line.
 
